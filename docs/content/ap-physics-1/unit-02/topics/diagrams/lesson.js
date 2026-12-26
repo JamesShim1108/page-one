@@ -119,5 +119,5 @@ export const lesson = build("2.2", {
         "Three: gravity straight down, and one tension along each cord, up and to the left and up and to the right.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

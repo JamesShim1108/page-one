@@ -97,5 +97,5 @@ export const lesson = build("2.8", {
         "Plot the weight mg on the vertical axis and the stretch on the horizontal axis. At rest, mg = kΔx, so the slope is k.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

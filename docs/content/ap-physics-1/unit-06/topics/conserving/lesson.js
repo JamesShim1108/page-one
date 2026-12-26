@@ -125,5 +125,5 @@ export const lesson = build("6.4", {
         "The rotational inertia depends on the square of the radius, so it falls by a huge factor. With the same angular momentum, ω grows by that factor.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

@@ -103,5 +103,5 @@ export const lesson = build("5.6", {
         "The end of the rod. τ = Mg(L/2) and I = ⅓ML² give α = 3g/(2L), so the end has the acceleration 1.5g. The coin has only g and is left behind.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

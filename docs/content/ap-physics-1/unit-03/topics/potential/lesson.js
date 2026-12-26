@@ -117,5 +117,5 @@ export const lesson = build("3.3", {
         "mgh = 1,000 × 10 × 300 = 3,000,000 J, or about 0.8 kilowatt-hours. A useful plant needs a very large lake.",
     },
   ],
-  sourceIds: ["ced", "albert3"],
+  sourceIds: ["ced", "albert3", "princeton"],
 });

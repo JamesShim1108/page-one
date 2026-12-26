@@ -63,4 +63,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-physics-1-unit-8-cheat-sheet/",
     note: "Checked for coverage of the unit’s topics and for common mistakes, such as using the object’s density in place of the fluid’s density for the buoyant force.",
   },
+  {
+    id: "fiveable",
+    label: "Fiveable: AP Physics 1 study guides for Units 5 to 8",
+    url: "https://fiveable.me/ap-physics-1-revised",
+    note: "Checked for the misconceptions that its topic guides list for torque, rolling, work by a torque, and buoyancy.",
+  },
+  {
+    id: "princeton",
+    label: "The Princeton Review: Guide to the AP Physics 1 Exam",
+    url: "https://www.princetonreview.com/college-advice/ap-physics-1-exam",
+    note: "Checked for the list of tested topics.",
+  },
 ];

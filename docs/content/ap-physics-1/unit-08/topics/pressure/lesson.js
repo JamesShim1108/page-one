@@ -113,5 +113,5 @@ export const lesson = build("8.2", {
         "The air outside. You lower the pressure in the straw, and the greater pressure of the air on the drink pushes it up. Even with a perfect vacuum, water would rise only about 10 m.",
     },
   ],
-  sourceIds: ["ced", "albert8"],
+  sourceIds: ["ced", "albert8", "fiveable", "princeton"],
 });

@@ -82,5 +82,5 @@ export const lesson = build("1.4", {
         "The view alone cannot tell you, because only relative velocity is visible. Look at something that is fixed to the ground, such as the platform.",
     },
   ],
-  sourceIds: ["ced", "albert"],
+  sourceIds: ["ced", "albert", "princeton"],
 });

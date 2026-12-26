@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "courseId": "phys1",
-  "revision": "77ea0ad571df5b1f",
+  "revision": "ef61306489f30bae",
   "records": [
     {
       "id": "phys1",
@@ -5296,7 +5296,7 @@
       "aliases": [],
       "sectionId": "solve",
       "heading": "Choose a clever axis",
-      "text": "Choose a clever axis\nPut the axis where an unknown force acts.\nIf a system is at rest, the net torque is zero about every axis. So choose the axis that makes the work easy. Put it where an unknown force acts, and that force drops out.\nA uniform 4 m plank with a weight of 200 N rests on supports at both ends. A 600 N person stands 1 m from the left end. How hard does the right support push? Take the left end as the axis. Clockwise: 600(1) + 200(2) = 1,000 N·m. Counterclockwise: 4F. So F = 250 N. The left support holds the rest: 800 − 250 = 550 N.\nThe support that is closer to the person should carry more. 550 N on the left and 250 N on the right fit the picture.",
+      "text": "Choose a clever axis\nPut the axis where an unknown force acts.\nIf a system is at rest, the net torque is zero about every axis. So choose the axis that makes the work easy. Put it where an unknown force acts, and that force drops out.\nA uniform 4 m plank with a weight of 200 N rests on supports at both ends. A 600 N person stands 1 m from the left end. How hard does the right support push? Take the left end as the axis. Clockwise: 600(1) + 200(2) = 1,000 N·m. Counterclockwise: 4F. So F = 250 N. The left support holds the rest: 800 − 250 = 550 N.\nIf a force acts at a slant, only its part across the beam counts. A level 2 m beam that weighs 80 N is hinged at the wall, and a cable at its far end makes a 30° angle with the beam. About the hinge: F_T(2) sin 30° = 80(1), so F_T = 80 N.\nThe support that is closer to the person should carry more. 550 N on the left and 250 N on the right fit the picture.",
       "excerpt": "Put the axis where an unknown force acts.",
       "route": "/topic/phys1-5-5?section=solve"
     },
@@ -5333,7 +5333,7 @@
       "route": "/topic/phys1-5-5?section=solve&block=solve-block-2"
     },
     {
-      "id": "phys1-5-5/solve/solve-block-4",
+      "id": "phys1-5-5/solve/solve-block-3",
       "type": "passage",
       "courseId": "phys1",
       "unitId": "phys1-5",
@@ -5342,11 +5342,27 @@
       "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
       "aliases": [],
       "sectionId": "solve",
-      "blockId": "solve-block-4",
+      "blockId": "solve-block-3",
+      "heading": "Choose a clever axis",
+      "text": "If a force acts at a slant, only its part across the beam counts. A level 2 m beam that weighs 80 N is hinged at the wall, and a cable at its far end makes a 30° angle with the beam. About the hinge: F_T(2) sin 30° = 80(1), so F_T = 80 N.",
+      "excerpt": "If a force acts at a slant, only its part across the beam counts. A level 2 m beam that weighs 80 N is hinged at the wall, and a cable at its far end makes a 30° angle with the beam. About the hinge: F_T(2) sin 30° = 80(1), so F_T = 80 N.",
+      "route": "/topic/phys1-5-5?section=solve&block=solve-block-3"
+    },
+    {
+      "id": "phys1-5-5/solve/solve-block-5",
+      "type": "passage",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-5",
+      "code": "5.5",
+      "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
+      "aliases": [],
+      "sectionId": "solve",
+      "blockId": "solve-block-5",
       "heading": "Choose a clever axis",
       "text": "The support that is closer to the person should carry more. 550 N on the left and 250 N on the right fit the picture.",
       "excerpt": "The support that is closer to the person should carry more. 550 N on the left and 250 N on the right fit the picture.",
-      "route": "/topic/phys1-5-5?section=solve&block=solve-block-4"
+      "route": "/topic/phys1-5-5?section=solve&block=solve-block-5"
     },
     {
       "id": "phys1-5-6",
@@ -5628,7 +5644,7 @@
       "aliases": [],
       "sectionId": "work",
       "heading": "Work over an angle",
-      "text": "Work over an angle\nW = τΔθ, in radians.\nWhen a constant torque turns a system through an angle, its work is W = τΔθ, with the angle in radians. The work is positive if the torque points the way the system turns, and negative if it points against the turning.\nYou turn a crank with 5 N·m through 4 full turns: Δθ = 4(2π) = 25 rad, so W = 5(25) = 126 J.\nThe net work equals the change in rotational kinetic energy. If this crank starts a flywheel with I = 1 kg·m² from rest, and friction can be ignored, then ½ω² = 126, and ω = 16 rad/s.\nWith 4 in place of 25, the answer would be about six times too small.",
+      "text": "Work over an angle\nW = τΔθ, in radians.\nWhen a constant torque turns a system through an angle, its work is W = τΔθ, with the angle in radians. The work is positive if the torque points the way the system turns, and negative if it points against the turning.\nYou turn a crank with 5 N·m through 4 full turns: Δθ = 4(2π) = 25 rad, so W = 5(25) = 126 J.\nThe net work equals the change in rotational kinetic energy. If this crank starts a flywheel with I = 1 kg·m² from rest, and friction can be ignored, then ½ω² = 126, and ω = 16 rad/s.\nWith 4 in place of 25, the answer would be about six times too small.\nIf nothing turns, no work is done. You can hang on a stuck bolt with a huge torque, and as long as it does not move, W = 0.",
       "excerpt": "W = τΔθ, in radians.",
       "route": "/topic/phys1-6-2?section=work"
     },
@@ -5695,6 +5711,22 @@
       "text": "With 4 in place of 25, the answer would be about six times too small.",
       "excerpt": "With 4 in place of 25, the answer would be about six times too small.",
       "route": "/topic/phys1-6-2?section=work&block=work-block-4"
+    },
+    {
+      "id": "phys1-6-2/work/work-block-5",
+      "type": "passage",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-2",
+      "code": "6.2",
+      "title": "Torque and Work",
+      "aliases": [],
+      "sectionId": "work",
+      "blockId": "work-block-5",
+      "heading": "Work over an angle",
+      "text": "If nothing turns, no work is done. You can hang on a stuck bolt with a huge torque, and as long as it does not move, W = 0.",
+      "excerpt": "If nothing turns, no work is done. You can hang on a stuck bolt with a huge torque, and as long as it does not move, W = 0.",
+      "route": "/topic/phys1-6-2?section=work&block=work-block-5"
     },
     {
       "id": "phys1-6-2/graph",

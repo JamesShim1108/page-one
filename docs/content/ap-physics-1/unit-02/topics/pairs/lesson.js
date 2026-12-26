@@ -104,5 +104,5 @@ export const lesson = build("2.3", {
         "The two forces act on different objects. The cart moves if the horse’s pull on it is larger than the friction on it. The horse moves because the ground pushes its hooves forward harder than the cart pulls it back.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

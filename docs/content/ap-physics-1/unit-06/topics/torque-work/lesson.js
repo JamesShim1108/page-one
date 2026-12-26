@@ -20,6 +20,7 @@ export const lesson = build("6.2", {
           "Radians, not turns",
           "With 4 in place of 25, the answer would be about six times too small.",
         ],
+        "If nothing turns, no work is done. You can hang on a stuck bolt with a huge torque, and as long as it does not move, W = 0.",
       ],
       "W = τΔθ, in radians.",
     ),
@@ -79,5 +80,5 @@ export const lesson = build("6.2", {
         "W = τΔθ, P = τω, and K = ½Iω². Force becomes torque, distance becomes angle, and mass becomes rotational inertia.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

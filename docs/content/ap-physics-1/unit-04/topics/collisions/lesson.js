@@ -98,5 +98,5 @@ export const lesson = build("4.4", {
         "The momentum stays at zero. The kinetic energy grows, because the energy of the spring turns into motion. It is like a perfectly inelastic collision in reverse.",
     },
   ],
-  sourceIds: ["ced", "albert4"],
+  sourceIds: ["ced", "albert4", "princeton"],
 });

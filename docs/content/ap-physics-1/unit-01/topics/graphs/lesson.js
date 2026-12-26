@@ -160,5 +160,5 @@ export const lesson = build("1.3", {
         "Multiply m/s by s, and you get m. In Unit 3 the area under a force–displacement graph is work, for the same reason.",
     },
   ],
-  sourceIds: ["ced", "albert"],
+  sourceIds: ["ced", "albert", "princeton"],
 });

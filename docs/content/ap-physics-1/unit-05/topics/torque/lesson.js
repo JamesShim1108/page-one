@@ -142,5 +142,5 @@ export const lesson = build("5.3", {
         "A longer wrench, and a push at a right angle to it. With 40 cm in place of 20 cm, the same force gives twice the torque.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

@@ -112,5 +112,5 @@ export const lesson = build("2.1", {
         "It slides the opposite way. The force between her and the canoe is internal, so the center of mass of the two stays in place.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

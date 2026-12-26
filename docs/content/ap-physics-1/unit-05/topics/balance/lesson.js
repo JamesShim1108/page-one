@@ -49,6 +49,7 @@ export const lesson = build("5.5", {
       [
         "If a system is at rest, the net torque is zero about every axis. So choose the axis that makes the work easy. Put it where an unknown force acts, and that force drops out.",
         "A uniform 4 m plank with a weight of 200 N rests on supports at both ends. A 600 N person stands 1 m from the left end. How hard does the right support push? Take the left end as the axis. Clockwise: 600(1) + 200(2) = 1,000 N·m. Counterclockwise: 4F. So F = 250 N. The left support holds the rest: 800 − 250 = 550 N.",
+        "If a force acts at a slant, only its part across the beam counts. A level 2 m beam that weighs 80 N is hinged at the wall, and a cable at its far end makes a 30° angle with the beam. About the hinge: F_T(2) sin 30° = 80(1), so F_T = 80 N.",
         order(
           "Solve a balance problem",
           "Put the steps in order.",
@@ -83,5 +84,5 @@ export const lesson = build("5.5", {
         "Under the center of mass. The torques of the two sides balance there, so you can hold the broom on one finger. It is closer to the brush, which is heavier.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

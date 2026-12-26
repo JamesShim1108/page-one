@@ -81,5 +81,5 @@ export const lesson = build("2.4", {
         "No. Your body tends to keep going straight. The car turns, and the door pushes you to the left so that you turn with it.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

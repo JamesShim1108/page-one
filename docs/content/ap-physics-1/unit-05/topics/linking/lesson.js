@@ -127,5 +127,5 @@ export const lesson = build("5.2", {
         "2.5 turns each second. The chain gives both rims the same speed, so 10 × 1 = 4 × 2.5.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

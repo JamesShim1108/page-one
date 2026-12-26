@@ -110,5 +110,5 @@ export const lesson = build("2.5", {
         "Kinematics gives the acceleration: 0 = 400 + 2a(40), so a = −5 m/s². Then F = 1,200 × 5 = 6,000 N, opposite to the motion.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

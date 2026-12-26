@@ -110,5 +110,5 @@ export const lesson = build("6.6", {
         "Where it is closest to the Sun. The line is short there, so it has to turn faster to sweep the same area. The exam does not ask for this law by name, but the reasoning with L is the same.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

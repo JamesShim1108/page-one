@@ -22438,6 +22438,1758 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s21-001",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-bates-turtles",
+      "blank": "multitudes",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "multitudes"
+        },
+        {
+          "id": "B",
+          "text": "footprints"
+        },
+        {
+          "id": "C",
+          "text": "few"
+        },
+        {
+          "id": "D",
+          "text": "shadows"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "From a mile away, the turtles make the sand look black. Only a very great number of them could do that.",
+      "rationales": {
+        "B": "Footprints do not “tumble head first” into the water.",
+        "C": "A few turtles could not make the sand look black.",
+        "D": "The animals themselves are walking toward the river, and nothing is said about shadows."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-bates-turtles",
+        "intro": "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+        "text": "On arriving at the edge of the forest I mounted the sentinel’s stage, just in time to see the turtles retreating to the water on the opposite side of the sand-bank, after having laid their eggs. The sight was well worth the trouble of ascending the shaky ladder. They were about a mile off, but the surface of the sands was blackened with the multitudes which were waddling towards the river; the margin of the praia was rather steep, and they all seemed to tumble head first down the declivity into the water.",
+        "source": {
+          "author": "Henry Walter Bates",
+          "title": "The Naturalist on the River Amazons",
+          "year": 1863,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/2440",
+          "basis": "us-pre-1931",
+          "gutenberg": 2440
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-002",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-johnson-school",
+      "stem": "As used in the text, what does the word “stood” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Rose to his feet"
+        },
+        {
+          "id": "B",
+          "text": "Put up with"
+        },
+        {
+          "id": "C",
+          "text": "Stayed in one place"
+        },
+        {
+          "id": "D",
+          "text": "Ranked"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "He compares his studies with his behavior, in which he did “not always so well.” To stand well in something is to have a high place in it.",
+      "rationales": {
+        "A": "This is the usual meaning, but “in my studies” is not about his body.",
+        "B": "He says that his school days were pleasant.",
+        "C": "The text is about how good a student he was."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-johnson-school",
+        "intro": "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator is remembering his childhood in Connecticut.",
+        "text": "My school days ran along very pleasantly. I stood well in my studies, not always so well with regard to my behavior. I was never guilty of any serious misconduct, but my love of fun sometimes got me into trouble. I remember, however, that my sense of humor was so sly that most of the trouble usually fell on the head of the other fellow. My ability to play on the piano at school exercises was looked upon as little short of marvelous in a boy of my age. I was not chummy with many of my mates, but, on the whole, was about as popular as it is good for a boy to be.",
+        "source": {
+          "author": "James Weldon Johnson",
+          "title": "The Autobiography of an Ex-Colored Man",
+          "year": 1912,
+          "publication": "Sherman, French & Company",
+          "url": "https://www.gutenberg.org/ebooks/11012",
+          "basis": "us-pre-1931",
+          "gutenberg": 11012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-003",
+      "skillId": "rw-central-ideas",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-eliot-animals",
+      "stem": "According to the text, why does the terrier bark?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It wants to frighten the donkey away."
+        },
+        {
+          "id": "B",
+          "text": "It is glad that Eppie and her father have come home."
+        },
+        {
+          "id": "C",
+          "text": "It is hungry and wants to be fed."
+        },
+        {
+          "id": "D",
+          "text": "It is afraid of the kitten under the loom."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The text calls the bark “the sign of an excited welcome.”",
+      "rationales": {
+        "A": "The bark does send the donkey off, but the text gives another reason for it.",
+        "C": "Nothing in the text is about food for the dog.",
+        "D": "It rushes at the kitten and calls it a “feeble creature.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-eliot-animals",
+        "intro": "The following text is from George Eliot’s 1861 novel Silas Marner. Eppie and her father, Silas, are coming home, and a donkey has followed them.",
+        "text": "But the sound of a sharp bark inside, as Eppie put the key in the door, modified the donkey’s views, and he limped away again without bidding. The sharp bark was the sign of an excited welcome that was awaiting them from a knowing brown terrier, who, after dancing at their legs in a hysterical manner, rushed with a worrying noise at a tortoise-shell kitten under the loom, and then rushed back with a sharp bark again, as much as to say, “I have done my duty by this feeble creature, you perceive”; while the lady-mother of the kitten sat sunning her white bosom in the window, and looked round with a sleepy air of expecting caresses, though she was not going to take any trouble for them.",
+        "source": {
+          "author": "George Eliot",
+          "title": "Silas Marner",
+          "year": 1861,
+          "publication": "William Blackwood and Sons",
+          "url": "https://www.gutenberg.org/ebooks/550",
+          "basis": "us-pre-1931",
+          "gutenberg": 550
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-004",
+      "skillId": "rw-central-ideas",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-eliot-comfort",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kind words are worth more than gifts of food."
+        },
+        {
+          "id": "B",
+          "text": "The people of Raveloe did not care that Silas had been robbed."
+        },
+        {
+          "id": "C",
+          "text": "Even people who mean well find it hard to speak without some selfishness."
+        },
+        {
+          "id": "D",
+          "text": "People should say nothing at all to a neighbor who is in trouble."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "Our “goodwill gets adulterated” before we speak, because language carries our own concerns with it. The villagers are kind, and their kindness still comes out clumsily.",
+      "rationales": {
+        "A": "The narrator says that food can be given without a “flavour of our own egoism” and that words rarely can.",
+        "B": "The text says that there was “a fair proportion of kindness” among them.",
+        "D": "The narrator explains why comfort often fails and gives no such advice."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-eliot-comfort",
+        "intro": "The following text is from George Eliot’s 1861 novel Silas Marner. The people of the village of Raveloe have been trying to comfort Silas, who was robbed.",
+        "text": "I suppose one reason why we are seldom able to comfort our neighbours with our words is that our goodwill gets adulterated, in spite of ourselves, before it can pass our lips. We can send black puddings and pettitoes without giving them a flavour of our own egoism; but language is a stream that is almost sure to smack of a mingled soil. There was a fair proportion of kindness in Raveloe; but it was often of a beery and bungling sort, and took the shape least allied to the complimentary and hypocritical.",
+        "source": {
+          "author": "George Eliot",
+          "title": "Silas Marner",
+          "year": 1861,
+          "publication": "William Blackwood and Sons",
+          "url": "https://www.gutenberg.org/ebooks/550",
+          "basis": "us-pre-1931",
+          "gutenberg": 550
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-005",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-eliot-wedding",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It names a custom of the village and then gives reasons for it."
+        },
+        {
+          "id": "B",
+          "text": "It describes a wedding and then tells what happened after it."
+        },
+        {
+          "id": "C",
+          "text": "It compares the weddings of rich people with those of poor people."
+        },
+        {
+          "id": "D",
+          "text": "It gives an opinion of the village and then shows that the opinion is wrong."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "The first sentence says that one time of the year was held to be “especially suitable.” The rest explains why: the flowers, the milk, the free time, and the warm weather.",
+      "rationales": {
+        "B": "The text is about the best time for a wedding, and no wedding takes place in it.",
+        "C": "Nothing in the text is about money or rank.",
+        "D": "The narrator agrees with the villagers and does not correct them."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-eliot-wedding",
+        "intro": "The following text is from George Eliot’s 1861 novel Silas Marner.",
+        "text": "There was one time of the year which was held in Raveloe to be especially suitable for a wedding. It was when the great lilacs and laburnums in the old-fashioned gardens showed their golden and purple wealth above the lichen-tinted walls, and when there were calves still young enough to want bucketfuls of fragrant milk. People were not so busy then as they must become when the full cheese-making and the mowing had set in; and besides, it was a time when a light bridal dress could be worn with comfort and seen to advantage.",
+        "source": {
+          "author": "George Eliot",
+          "title": "Silas Marner",
+          "year": 1861,
+          "publication": "William Blackwood and Sons",
+          "url": "https://www.gutenberg.org/ebooks/550",
+          "basis": "us-pre-1931",
+          "gutenberg": 550
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-006",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-wells-audience",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It lists the questions that the guests ask and then gives the host’s answers."
+        },
+        {
+          "id": "B",
+          "text": "It tells a story from the beginning and then explains what it means."
+        },
+        {
+          "id": "C",
+          "text": "It describes a quiet room and then tells how an argument starts."
+        },
+        {
+          "id": "D",
+          "text": "It moves from the man who has been speaking to the people who have been listening."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "At first the narrator watches the host with his pipe. Then he takes his eyes off the host’s face and looks “round at his audience,” one person after another.",
+      "rationales": {
+        "A": "No one asks a question or gives an answer.",
+        "B": "The story is over when the text begins, and no one explains it.",
+        "C": "The room stays nearly silent to the end."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-wells-audience",
+        "intro": "The following text is from H. G. Wells’s 1895 novel The Time Machine. The Time Traveller has just finished telling his guests a story about a journey to the future.",
+        "text": "He took up his pipe, and began, in his old accustomed manner, to tap with it nervously upon the bars of the grate. There was a momentary stillness. Then chairs began to creak and shoes to scrape upon the carpet. I took my eyes off the Time Traveller’s face, and looked round at his audience. They were in the dark, and little spots of colour swam before them. The Medical Man seemed absorbed in the contemplation of our host. The Editor was looking hard at the end of his cigar—the sixth. The Journalist fumbled for his watch. The others, as far as I remember, were motionless.",
+        "source": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "year": 1895,
+          "publication": "William Heinemann",
+          "url": "https://www.gutenberg.org/ebooks/35",
+          "basis": "us-pre-1931",
+          "gutenberg": 35
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-007",
+      "skillId": "rw-cross-text",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-johnson-journey",
+        "tp-p-johnson-factory"
+      ],
+      "stem": "The two texts are from the same novel. Based on the texts, how does the journey in Text 1 differ from the one in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In Text 1 he travels to New York, and in Text 2 he travels away from it."
+        },
+        {
+          "id": "B",
+          "text": "In Text 1 he is a child who is taken along, and in Text 2 he chooses to go."
+        },
+        {
+          "id": "C",
+          "text": "In Text 1 he looks for work, and in Text 2 he goes to school."
+        },
+        {
+          "id": "D",
+          "text": "In Text 1 he travels alone, and in Text 2 he travels with his mother."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The boy of Text 1 kneels on the seat and falls asleep while his mother travels with him. The man of Text 2 feels “a desire like a fever” and decides for himself.",
+      "rationales": {
+        "A": "In both texts he is on his way to New York.",
+        "C": "In Text 1 he is a small boy, and in Text 2 he has just lost his job.",
+        "D": "In Text 1 his mother is with him, and she is not mentioned in Text 2."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-johnson-journey",
+          "intro": "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator is remembering how he and his mother left Georgia when he was small.",
+          "text": "On the day after the coin was put around my neck my mother and I started on what seemed to me an endless journey. I knelt on the seat and watched through the train window the corn and cotton fields pass swiftly by until I fell asleep. When I fully awoke, we were being driven through the streets of a large city—Savannah. I sat up and blinked at the bright lights. At Savannah we boarded a steamer which finally landed us in New York. From New York we went to a town in Connecticut, which became the home of my boyhood.",
+          "source": {
+            "author": "James Weldon Johnson",
+            "title": "The Autobiography of an Ex-Colored Man",
+            "year": 1912,
+            "publication": "Sherman, French & Company",
+            "url": "https://www.gutenberg.org/ebooks/11012",
+            "basis": "us-pre-1931",
+            "gutenberg": 11012
+          }
+        },
+        {
+          "id": "tp-p-johnson-factory",
+          "intro": "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator, who grew up in the North, is working in Florida.",
+          "text": "Just when I was beginning to look upon Jacksonville as my permanent home and was beginning to plan about marrying the young school teacher, raising a family, and working in a cigar factory the rest of my life, for some reason, which I do not now remember, the factory at which I worked was indefinitely shut down. Some of the men got work in other factories in town; some decided to go to Key West and Tampa, others made up their minds to go to New York for work. All at once a desire like a fever seized me to see the North again and I cast my lot with those bound for New York.",
+          "source": {
+            "author": "James Weldon Johnson",
+            "title": "The Autobiography of an Ex-Colored Man",
+            "year": 1912,
+            "publication": "Sherman, French & Company",
+            "url": "https://www.gutenberg.org/ebooks/11012",
+            "basis": "us-pre-1931",
+            "gutenberg": 11012
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-008",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-wells-plight",
+        "tp-p-wells-lamp"
+      ],
+      "stem": "Based on the texts, how do the details about the machine in Text 2 relate to the description of the man in Text 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They cast doubt on it, since the machine looks new and unused."
+        },
+        {
+          "id": "B",
+          "text": "They have nothing to do with it, since the machine never left the house."
+        },
+        {
+          "id": "C",
+          "text": "They fit with it, since both the man and the machine look as if they have been through a rough journey."
+        },
+        {
+          "id": "D",
+          "text": "They explain it, since the machine has hurt everyone who has used it."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The man is dusty and smeared with green, and he limps. The machine has brown spots, “bits of grass and moss,” and a rail that is “bent awry.” Each one bears signs of hard use.",
+      "rationales": {
+        "A": "The machine has stains on it, and one of its rails is bent.",
+        "B": "Grass and moss on the machine suggest that it has been outdoors.",
+        "D": "The texts mention only one man who used the machine."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-wells-plight",
+          "intro": "The following text is from H. G. Wells’s 1895 novel The Time Machine. Several guests at dinner have been waiting for their host, the Time Traveller, who has just opened the door.",
+          "text": "He was in an amazing plight. His coat was dusty and dirty, and smeared with green down the sleeves; his hair disordered, and as it seemed to me greyer—either with dust and dirt or because its colour had actually faded. His face was ghastly pale; his chin had a brown cut on it—a cut half-healed; his expression was haggard and drawn, as by intense suffering. For a moment he hesitated in the doorway, as if he had been dazzled by the light. Then he came into the room. He walked with just such a limp as I have seen in footsore tramps. We stared at him in silence, expecting him to speak.",
+          "source": {
+            "author": "H. G. Wells",
+            "title": "The Time Machine",
+            "year": 1895,
+            "publication": "William Heinemann",
+            "url": "https://www.gutenberg.org/ebooks/35",
+            "basis": "us-pre-1931",
+            "gutenberg": 35
+          }
+        },
+        {
+          "id": "tp-p-wells-lamp",
+          "intro": "The following text is from H. G. Wells’s 1895 novel The Time Machine. The Time Traveller has said that he built a machine that travels through time, and his guests are not sure that they believe him.",
+          "text": "He caught up the lamp swiftly, and carried it, flaring red, through the door into the corridor. We followed him. There in the flickering light of the lamp was the machine sure enough, squat, ugly, and askew, a thing of brass, ebony, ivory, and translucent glimmering quartz. Solid to the touch—for I put out my hand and felt the rail of it—and with brown spots and smears upon the ivory, and bits of grass and moss upon the lower parts, and one rail bent awry.",
+          "source": {
+            "author": "H. G. Wells",
+            "title": "The Time Machine",
+            "year": 1895,
+            "publication": "William Heinemann",
+            "url": "https://www.gutenberg.org/ebooks/35",
+            "basis": "us-pre-1931",
+            "gutenberg": 35
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-009",
+      "skillId": "rw-cross-text",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-bates-hummingbird",
+        "tp-p-bates-macaw"
+      ],
+      "stem": "Based on the texts, how does the way that Bates writes about the hummingbird in Text 1 differ from the way that he writes about the macaw in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Text 1 tells what one bird did on one day, and Text 2 describes what a kind of bird is like."
+        },
+        {
+          "id": "B",
+          "text": "Text 1 is about a rare bird, and Text 2 is about a common one."
+        },
+        {
+          "id": "C",
+          "text": "Text 1 describes a bird that he has read about, and Text 2 describes one that he has seen."
+        },
+        {
+          "id": "D",
+          "text": "Text 1 praises a bird for its beauty, and Text 2 finds nothing to admire."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "In Text 1 he watches a single hummingbird as it washes itself. In Text 2 he gives the range, the size, the color, and the food of the hyacinthine macaw in general.",
+      "rationales": {
+        "B": "It is the other way around: hummingbirds were “plentiful,” and the macaw is among the “rarest.”",
+        "C": "He saw both birds himself.",
+        "D": "Text 2 calls the macaw “splendid” and one of the “finest” parrots."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-bates-hummingbird",
+          "intro": "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+          "text": "In the orange groves and other parts, humming-birds were plentiful, but I did not notice more than three species. I saw one day a little pigmy belonging to the genus Phæthornis in the act of washing itself in a brook; perched on a thin branch, one end of which was under water. It dipped itself, then fluttered its wings and pruned its feathers, and seemed thoroughly to enjoy itself alone in the shady nook which it had chosen—a place overshadowed by broad leaves of ferns and Heliconiæ. I thought, as I watched it, that there was no need for poets to invent elves and gnomes whilst Nature furnishes us with such marvellous little sprites ready at hand.",
+          "source": {
+            "author": "Henry Walter Bates",
+            "title": "The Naturalist on the River Amazons",
+            "year": 1863,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/2440",
+            "basis": "us-pre-1931",
+            "gutenberg": 2440
+          }
+        },
+        {
+          "id": "tp-p-bates-macaw",
+          "intro": "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+          "text": "We saw here, for the first time, the splendid Hyacinthine macaw (Macrocercus hyacinthinus, Lath., the Araruna of the natives), one of the finest and rarest species of the Parrot family. It only occurs in the interior of Brazil, from 16° S. lat. to the southern border of the Amazons valley. It is three feet long from the beak to the tip of the tail, and is entirely of a soft hyacinthine blue colour, except round the eyes, where the skin is naked and white. It flies in pairs, and feeds on the hard nuts of several palms, but especially of the Mucujá (Acrocomia lasiospatha). These nuts, which are so hard as to be difficult to break with a heavy hammer, are crushed to a pulp by the powerful beak of this macaw.",
+          "source": {
+            "author": "Henry Walter Bates",
+            "title": "The Naturalist on the River Amazons",
+            "year": 1863,
+            "publication": "John Murray",
+            "url": "https://www.gutenberg.org/ebooks/2440",
+            "basis": "us-pre-1931",
+            "gutenberg": 2440
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-010",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-eliot-guineas",
+        "tp-p-johnson-graduation"
+      ],
+      "stem": "Both texts describe a person’s pleasure. Based on the texts, on what does the pleasure of the man in Text 1 depend, and not that of the narrator in Text 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "On a special meal that other people have prepared"
+        },
+        {
+          "id": "B",
+          "text": "On something that he owns and can enjoy with no one else present"
+        },
+        {
+          "id": "C",
+          "text": "On the praise of a crowd of parents and friends"
+        },
+        {
+          "id": "D",
+          "text": "On the hope that he will soon be rich"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "Silas wants to see his guineas “on the table before him” as he eats by himself. The young man of Text 2 is pleased by the applause, the friends, and the congratulations, all of which come from other people.",
+      "rationales": {
+        "A": "He eats his own supper, and what he looks forward to is the sight of the coins.",
+        "C": "This is what pleases the narrator of Text 2.",
+        "D": "He has his gold already, and he wants to look at it."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-eliot-guineas",
+          "intro": "The following text is from George Eliot’s 1861 novel Silas Marner. Silas Marner, a weaver who lives alone, has come home to his supper. Guineas are gold coins.",
+          "text": "As soon as he was warm he began to think it would be a long while to wait till after supper before he drew out his guineas, and it would be pleasant to see them on the table before him as he ate his unwonted feast. For joy is the best of wine, and Silas’s guineas were a golden wine of that sort.",
+          "source": {
+            "author": "George Eliot",
+            "title": "Silas Marner",
+            "year": 1861,
+            "publication": "William Blackwood and Sons",
+            "url": "https://www.gutenberg.org/ebooks/550",
+            "basis": "us-pre-1931",
+            "gutenberg": 550
+          }
+        },
+        {
+          "id": "tp-p-johnson-graduation",
+          "intro": "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man.",
+          "text": "All of these newly awakened ideas and thoughts took the form of a definite aspiration on the day I graduated from the grammar school. And what a day that was! The girls in white dresses, with fresh ribbons in their hair; the boys in new suits and creaky shoes; the great crowd of parents and friends; the flowers, the prizes and congratulations, made the day seem to me one of the greatest importance. I was on the program, and played a piano solo which was received by the audience with that amount of applause which I had come to look upon as being only the just due of my talent.",
+          "source": {
+            "author": "James Weldon Johnson",
+            "title": "The Autobiography of an Ex-Colored Man",
+            "year": 1912,
+            "publication": "Sherman, French & Company",
+            "url": "https://www.gutenberg.org/ebooks/11012",
+            "basis": "us-pre-1931",
+            "gutenberg": 11012
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-011",
+      "skillId": "rw-inferences",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-wells-wait",
+      "blank": "he has never returned",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "he has written to me"
+        },
+        {
+          "id": "B",
+          "text": "he has sold the machine"
+        },
+        {
+          "id": "C",
+          "text": "he has never returned"
+        },
+        {
+          "id": "D",
+          "text": "he has grown old at home"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "The narrator has waited for three years and is “beginning now to fear” that he will wait for his whole life. That fits with a man who has not come back.",
+      "rationales": {
+        "A": "If he had written, the narrator would not fear that he must “wait a lifetime.”",
+        "B": "Nothing in the text is about a sale.",
+        "D": "The man “vanished,” so he is not at home."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-wells-wait",
+        "intro": "The following text is from H. G. Wells’s 1895 novel The Time Machine. The narrator has just learned that the Time Traveller has disappeared from his house.",
+        "text": "At that I understood. At the risk of disappointing Richardson I stayed on, waiting for the Time Traveller; waiting for the second, perhaps still stranger story, and the specimens and photographs he would bring with him. But I am beginning now to fear that I must wait a lifetime. The Time Traveller vanished three years ago. And, as everybody knows now, he has never returned.",
+        "source": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "year": 1895,
+          "publication": "William Heinemann",
+          "url": "https://www.gutenberg.org/ebooks/35",
+          "basis": "us-pre-1931",
+          "gutenberg": 35
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-012",
+      "skillId": "rw-inferences",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-bates-tide",
+      "blank": "the extreme flatness of the land",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the great depth of the water"
+        },
+        {
+          "id": "B",
+          "text": "the extreme flatness of the land"
+        },
+        {
+          "id": "C",
+          "text": "the strong winds of the coast"
+        },
+        {
+          "id": "D",
+          "text": "the steep slope of the river"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "The tide can climb 530 miles inland only if the ground hardly rises. The next sentence calls this a “uniformity of level” and gives a second sign of it.",
+      "rationales": {
+        "A": "The next sentence speaks of “this uniformity of level,” which is about height and not depth.",
+        "C": "Wind is not mentioned, and it would not explain broad, lake-like waters.",
+        "D": "A steep river would stop the tide close to the sea."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Inferences",
+      "passage": {
+        "id": "tp-p-bates-tide",
+        "intro": "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+        "text": "The fact of the tide being felt 530 miles up the Amazons, passing from the main stream to one of its affluents 380 miles from its mouth, and thence to a branch in the third degree, is a proof of the extreme flatness of the land which forms the lower part of the Amazonian valley. This uniformity of level is shown also in the broad lake-like expanses of water formed near their mouths by the principal affluents which cross the valley to join the main river.",
+        "source": {
+          "author": "Henry Walter Bates",
+          "title": "The Naturalist on the River Amazons",
+          "year": 1863,
+          "publication": "John Murray",
+          "url": "https://www.gutenberg.org/ebooks/2440",
+          "basis": "us-pre-1931",
+          "gutenberg": 2440
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-013",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "A class recorded how loud four places in their school were at noon. They wanted to know where a student could best read in peace. The quietest place was the library, at 38 decibels.",
+      "blank": "the library, at 38 decibels.",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the library, at 38 decibels."
+        },
+        {
+          "id": "B",
+          "text": "the gym, at 81 decibels."
+        },
+        {
+          "id": "C",
+          "text": "the art room, at 52 decibels."
+        },
+        {
+          "id": "D",
+          "text": "the library, at 52 decibels."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "The lowest number in the table is 38 decibels, and it belongs to the library.",
+      "rationales": {
+        "B": "This is the loudest place, not the quietest.",
+        "C": "This is the second-quietest place, since the library is lower.",
+        "D": "The place is right, but 52 is the number for the art room."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Noise at noon",
+        "columns": [
+          "Place",
+          "Decibels"
+        ],
+        "rows": [
+          [
+            "Gym",
+            "81"
+          ],
+          [
+            "Cafeteria",
+            "76"
+          ],
+          [
+            "Art room",
+            "52"
+          ],
+          [
+            "Library",
+            "38"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-014",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A farmer grew the same kind of bean in two fields for three years. In one field she planted clover between the rows, and in the other she left the soil bare. The clover takes water that the beans could use, so in a wet year it makes little difference. The farmer claimed that in a dry year, however, the clover helped, because it kept the soil from drying out.",
+      "stem": "Which choice most effectively uses data from the table to support the farmer’s claim?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In the wet year of 2021, the field with clover gave 2.9 tons and the bare field gave 3.0 tons."
+        },
+        {
+          "id": "B",
+          "text": "In the dry year of 2022, the field with clover gave 2.4 tons and the bare field gave 1.5 tons."
+        },
+        {
+          "id": "C",
+          "text": "The bare field gave 3.0 tons in 2021 and only 1.5 tons in 2022."
+        },
+        {
+          "id": "D",
+          "text": "The field with clover gave more beans in 2021 than it did in 2022."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The claim needs a dry year and both fields. In 2022 the field with clover gave far more than the bare one.",
+      "rationales": {
+        "A": "This is a wet year, and the claim is about a dry one.",
+        "C": "This shows that a dry year hurts the bare field but says nothing about clover.",
+        "D": "This compares two years in one field and does not show what the clover did."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Beans harvested (tons)",
+        "columns": [
+          "Year",
+          "Rain",
+          "With clover",
+          "Bare soil"
+        ],
+        "rows": [
+          [
+            "2021",
+            "Wet",
+            "2.9",
+            "3.0"
+          ],
+          [
+            "2022",
+            "Dry",
+            "2.4",
+            "1.5"
+          ],
+          [
+            "2023",
+            "Average",
+            "2.8",
+            "2.7"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-015",
+      "skillId": "rw-command-of-evidence",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "A company gave a free fitness watch to every worker who asked for one. A year later, it compared the workers who had asked for a watch with those who had not. The first group walked more each day. The company concluded that wearing the watch had made people walk more.",
+      "stem": "Which choice best describes data from the table that weaken the company’s conclusion?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Workers with a watch walked 9,100 steps a day at the end of the year, and the others walked 6,200."
+        },
+        {
+          "id": "B",
+          "text": "Workers without a watch walked about as much at the end of the year as they had at the start."
+        },
+        {
+          "id": "C",
+          "text": "More workers asked for a watch than did not."
+        },
+        {
+          "id": "D",
+          "text": "Workers who asked for a watch already walked 8,900 steps a day before they got one."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "If the watch were the cause, the first group should have walked much less before it got the watches. But it already walked 8,900 steps, so people who like to walk may simply have been the ones who asked.",
+      "rationales": {
+        "A": "This is the difference that led to the conclusion.",
+        "B": "This fits the conclusion, since people with no watch did not change.",
+        "C": "The size of the groups does not tell what caused the difference."
+      },
+      "variant": "quantitative",
+      "table": {
+        "title": "Average steps per day",
+        "columns": [
+          "Group",
+          "Workers",
+          "Before",
+          "After one year"
+        ],
+        "rows": [
+          [
+            "Asked for a watch",
+            "310",
+            "8,900",
+            "9,100"
+          ],
+          [
+            "Did not ask",
+            "240",
+            "6,100",
+            "6,200"
+          ]
+        ],
+        "data": "illustrative"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Command of Evidence"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-016",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "The river floods almost every spring, so farmers along its banks plant their rice after the water goes down. The mud that it leaves behind feeds the young plants.",
+      "blank": "spring, so",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "spring, so"
+        },
+        {
+          "id": "B",
+          "text": "spring so,"
+        },
+        {
+          "id": "C",
+          "text": "spring,"
+        },
+        {
+          "id": "D",
+          "text": "spring"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "“The river floods” and “farmers plant” are both complete. A comma with “so” joins them and shows cause and result.",
+      "rationales": {
+        "B": "The comma belongs before “so,” where the first sentence ends.",
+        "C": "The comma needs a word such as “so” after it to join these two sentences.",
+        "D": "Without a mark or a joining word, the two sentences run together."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-017",
+      "skillId": "rw-boundaries",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "When the bell rings at the end of the day, the students put their chairs on the tables so that the floor can be swept. The last one to leave turns off the lights.",
+      "blank": "day, the students",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "day. The students"
+        },
+        {
+          "id": "B",
+          "text": "day, the students"
+        },
+        {
+          "id": "C",
+          "text": "day; the students"
+        },
+        {
+          "id": "D",
+          "text": "day the students,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "“When the bell rings at the end of the day” sets the time and depends on the rest. A comma follows an opening part like this.",
+      "rationales": {
+        "A": "The part before the period begins with “When” and cannot stand alone.",
+        "C": "A semicolon needs a complete sentence on each side, and the first part is not one.",
+        "D": "This puts the comma between the subject and its verb."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-018",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The poet Phillis Wheatley published her first book in London in 1773. It was the first book of poems by an African American writer. She was about twenty years old at the time.",
+      "blank": "1773. It was",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1773. It was"
+        },
+        {
+          "id": "B",
+          "text": "1773, it was"
+        },
+        {
+          "id": "C",
+          "text": "1773 it was"
+        },
+        {
+          "id": "D",
+          "text": "1773; being"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "“The poet published her first book” and “It was the first book of poems” are complete sentences. A period can separate them.",
+      "rationales": {
+        "B": "This joins two complete sentences with only a comma.",
+        "C": "This runs two complete sentences together.",
+        "D": "What follows the semicolon has no main verb, so it is not a complete sentence."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-019",
+      "skillId": "rw-boundaries",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A baker who wants a crisp crust has several choices: a hot stone, a pan of steaming water, or a heavy pot with a lid. Each one keeps steam near the bread.",
+      "blank": "choices:",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "choices;"
+        },
+        {
+          "id": "B",
+          "text": "choices"
+        },
+        {
+          "id": "C",
+          "text": "choices:"
+        },
+        {
+          "id": "D",
+          "text": "choices, such as:"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The first part is a complete sentence that promises a list. A colon introduces it.",
+      "rationales": {
+        "A": "What follows is a list and not a complete sentence, so a semicolon does not fit.",
+        "B": "Something has to mark the start of the list.",
+        "D": "A colon should not come right after “such as.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-020",
+      "skillId": "rw-boundaries",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "The engineer Mary Golda Ross, the first known Native American woman in her field, worked on designs for spacecraft whose details stayed secret for years. She also urged young people to study mathematics.",
+      "blank": "field,",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "field"
+        },
+        {
+          "id": "B",
+          "text": "field, she"
+        },
+        {
+          "id": "C",
+          "text": "field;"
+        },
+        {
+          "id": "D",
+          "text": "field,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "explanation": "The main sentence is “The engineer Mary Golda Ross worked on designs.” The description in the middle needs a comma on each side.",
+      "rationales": {
+        "A": "The words that begin with “the first” are extra, and they need a comma at the end as well.",
+        "B": "“She” would give the sentence a second subject.",
+        "C": "A semicolon would cut the subject off from “worked.”"
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Boundaries"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-021",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Each of the paintings in the hall has a small card that tells who painted it and when. Visitors often read the card first and then step back to look.",
+      "blank": "has",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "have"
+        },
+        {
+          "id": "B",
+          "text": "has"
+        },
+        {
+          "id": "C",
+          "text": "are having"
+        },
+        {
+          "id": "D",
+          "text": "having"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "“Each” is singular. Cross out “of the paintings in the hall,” and you get “Each has a small card.”",
+      "rationales": {
+        "A": "The subject is “each,” and not “paintings.”",
+        "C": "This form is plural and does not fit a fact that is always true.",
+        "D": "“Having” alone cannot be the main verb of a sentence."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-022",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "By the time the rescue boat reached the island, the sailors had built a shelter from driftwood and dried their clothes by a fire. They were cold and hungry, but no one was hurt.",
+      "blank": "had built",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "had built"
+        },
+        {
+          "id": "B",
+          "text": "have built"
+        },
+        {
+          "id": "C",
+          "text": "build"
+        },
+        {
+          "id": "D",
+          "text": "will build"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Two things happened in the past, and the shelter came first. “Had built” shows the earlier one.",
+      "rationales": {
+        "B": "This form connects a past action with the present, but the whole story is in the past.",
+        "C": "The rest of the sentence is in the past.",
+        "D": "The shelter was finished before the boat came."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-023",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The twins entered the contest separately, but the judges could not tell the two sisters’ drawings apart. In the end, both of them won a prize, and they shared the box of paints.",
+      "blank": "sisters’",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "sisters"
+        },
+        {
+          "id": "B",
+          "text": "sister’s"
+        },
+        {
+          "id": "C",
+          "text": "sisters’"
+        },
+        {
+          "id": "D",
+          "text": "sisters’s"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "There are two sisters, and the drawings are theirs. Write the plural, “sisters,” and add an apostrophe.",
+      "rationales": {
+        "A": "The drawings belong to the sisters, so an apostrophe is needed.",
+        "B": "This means that only one sister made the drawings.",
+        "D": "A plural that ends in s takes only an apostrophe."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-024",
+      "skillId": "rw-form-structure-sense",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Known for her careful notes, the astronomer filled nine shelves of notebooks. In one of them she drew the same crater on eleven different nights. Each drawing shows the shadows at a new angle.",
+      "blank": "the astronomer filled nine shelves of notebooks.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the notebooks of the astronomer fill nine shelves in the library."
+        },
+        {
+          "id": "B",
+          "text": "the astronomer filled nine shelves of notebooks."
+        },
+        {
+          "id": "C",
+          "text": "nine shelves of notebooks were filled by the astronomer."
+        },
+        {
+          "id": "D",
+          "text": "it took the astronomer nine shelves to hold her notebooks."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The opening phrase describes a person. The astronomer has to come directly after the comma.",
+      "rationales": {
+        "A": "This says that the notebooks were known for their notes and that they belong to “her.”",
+        "C": "This says that the shelves were known for “her” careful notes.",
+        "D": "The word right after the comma has to name the person who was known."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-conventions",
+      "skillTitle": "Form, Structure, and Sense"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-025",
+      "skillId": "rw-transitions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "Many people think that a goldfish forgets everything after a few seconds. In fact, tests have shown that goldfish can remember which color of light means food for at least three months.",
+      "blank": "In fact,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "For example,"
+        },
+        {
+          "id": "B",
+          "text": "As a result,"
+        },
+        {
+          "id": "C",
+          "text": "In fact,"
+        },
+        {
+          "id": "D",
+          "text": "Meanwhile,"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "The second sentence corrects the first with evidence. “In fact” introduces what is really true.",
+      "rationales": {
+        "A": "The tests go against the belief and are not a case of it.",
+        "B": "The belief did not cause the results of the tests.",
+        "D": "The two statements are not about things that happen at the same time."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-026",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "A cast-iron pan takes longer to heat than a thin steel one. Once it is hot, though, it stays hot, so a cold steak does not cool it down.",
+      "blank": "though,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "though,"
+        },
+        {
+          "id": "B",
+          "text": "for instance,"
+        },
+        {
+          "id": "C",
+          "text": "therefore,"
+        },
+        {
+          "id": "D",
+          "text": "likewise,"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The first sentence gives a drawback, and the second gives an advantage. “Though” marks the turn.",
+      "rationales": {
+        "B": "The sentence is not an example of slow heating.",
+        "C": "Staying hot does not follow from what the first sentence says.",
+        "D": "Slow heating is a drawback, and staying hot is an advantage."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-027",
+      "skillId": "rw-transitions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "The first telephone books listed only names. Callers asked an operator for the person whom they wanted, and the operator, who knew everyone in town, made the connection. In 1879 a doctor in Lowell, Massachusetts, worried that an outbreak of measles would make all four of the town’s operators sick at once. Accordingly, he suggested that each customer be given a number that any substitute could use.",
+      "blank": "Accordingly,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nevertheless,"
+        },
+        {
+          "id": "B",
+          "text": "Similarly,"
+        },
+        {
+          "id": "C",
+          "text": "In other words,"
+        },
+        {
+          "id": "D",
+          "text": "Accordingly,"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "The doctor feared that no one would be left who knew all the names. His idea was a response to that fear, so a word of result fits.",
+      "rationales": {
+        "A": "His suggestion follows from his worry and does not go against it.",
+        "B": "The suggestion is not a second case of the same thing.",
+        "C": "The suggestion is a new step and does not repeat the worry."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-028",
+      "skillId": "rw-transitions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "Critics of the plan to remove the old dam point out that the lake behind it draws visitors to the town. Those visitors do spend money there. That said, the repairs that the dam needs would cost more each year than the visitors bring in.",
+      "blank": "That said,",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Moreover,"
+        },
+        {
+          "id": "B",
+          "text": "That said,"
+        },
+        {
+          "id": "C",
+          "text": "Consequently,"
+        },
+        {
+          "id": "D",
+          "text": "To illustrate,"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "The text first grants that the critics are partly right. Then it gives a fact that outweighs their point.",
+      "rationales": {
+        "A": "The new point works against the critics and does not add to what they say.",
+        "C": "The visitors’ spending does not cause the repairs to cost more.",
+        "D": "The cost of the repairs is not an example of what visitors spend."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Transitions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-029",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "easy",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• A sundial is one of the oldest tools for telling time.\n• Its upright part is called a gnomon.\n• The gnomon casts a shadow that points to the hour.\n• It cannot show the time at night or under thick clouds.\n• Some sundials from Egypt are more than 3,000 years old.",
+      "stem": "The student wants to tell what a sundial needs in order to work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sundials are among the oldest tools for telling time, and some from Egypt are more than 3,000 years old."
+        },
+        {
+          "id": "B",
+          "text": "The upright part of a sundial, which is called a gnomon, points to the hour."
+        },
+        {
+          "id": "C",
+          "text": "At night, people in Egypt had to find other ways to tell the time."
+        },
+        {
+          "id": "D",
+          "text": "A sundial needs sunlight, because its upright part shows the hour by casting a shadow."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The goal asks for what makes it work. Without sunlight there is no shadow, which is why it fails at night and under clouds.",
+      "rationales": {
+        "A": "This is about their age and not about how they work.",
+        "B": "It is the shadow that points to the hour, and this leaves out the light.",
+        "C": "The notes do not say what people did at night."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-030",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• The Eads Bridge in St. Louis opened in 1874.\n• It holds up its road with steel arches.\n• The Brooklyn Bridge in New York opened in 1883.\n• It hangs its road from steel cables.\n• Both bridges are still in use.",
+      "stem": "The student wants to contrast the two bridges’ designs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The Eads Bridge rests on steel arches, while the Brooklyn Bridge hangs from steel cables."
+        },
+        {
+          "id": "B",
+          "text": "The Eads Bridge opened in 1874, nine years before the Brooklyn Bridge."
+        },
+        {
+          "id": "C",
+          "text": "Both the Eads Bridge and the Brooklyn Bridge are made of steel and are still in use."
+        },
+        {
+          "id": "D",
+          "text": "The Brooklyn Bridge, which opened in 1883, hangs its road from steel cables."
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "A contrast of designs needs how each bridge is held up. One uses arches, and the other uses cables.",
+      "rationales": {
+        "B": "This contrasts their dates and not their designs.",
+        "C": "This tells what they share.",
+        "D": "This describes only one of the bridges."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-031",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "medium",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Eunice Foote was an American scientist.\n• In 1856 she reported an experiment with glass cylinders of different gases in sunlight.\n• The cylinder with carbon dioxide became the warmest.\n• She wrote that air with more of this gas would give Earth a warmer climate.\n• John Tyndall reported related results in 1859.",
+      "stem": "The student wants to introduce the scientist Eunice Foote to readers who have never heard of her. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Foote’s cylinder with carbon dioxide became warmer than the others did."
+        },
+        {
+          "id": "B",
+          "text": "Eunice Foote, an American scientist, showed in 1856 that carbon dioxide traps heat in sunlight and saw what that could mean for the climate."
+        },
+        {
+          "id": "C",
+          "text": "John Tyndall reported his results in 1859, three years after a related experiment."
+        },
+        {
+          "id": "D",
+          "text": "Glass cylinders of gases were used in 1856 to learn how sunlight warms the air."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "An introduction says who the person was and why she matters. This choice gives her name, her work, its date, and its importance.",
+      "rationales": {
+        "A": "This gives a detail as if readers already knew who she was.",
+        "C": "This introduces a different scientist and does not name Foote.",
+        "D": "This leaves out Foote altogether."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s21-032",
+      "skillId": "rw-rhetorical-synthesis",
+      "difficulty": "hard",
+      "format": "single-select",
+      "originalText": "While researching a topic, a student has taken the following notes:\n• Lavender comes from dry hills near the Mediterranean and needs little water.\n• Agave comes from deserts in Mexico and needs little water.\n• Ferns come from shady forests and need moist soil.\n• Water lilies grow in ponds.\n• All four can be bought at most garden stores.",
+      "stem": "The student wants to make a generalization about the four plants that a gardener could use. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lavender and agave need little water, because they come from dry places."
+        },
+        {
+          "id": "B",
+          "text": "All four plants can be bought at most garden stores."
+        },
+        {
+          "id": "C",
+          "text": "Lavender, agave, ferns, and water lilies come from hills, deserts, forests, and ponds."
+        },
+        {
+          "id": "D",
+          "text": "How much water a plant needs tends to match the place that it comes from: dry hills or deserts mean little, and forests or ponds mean more."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "A generalization states a pattern that covers every case. All four plants need about as much water as their first homes gave them.",
+      "rationales": {
+        "A": "This is about two of the plants, and the goal is a statement about all four.",
+        "B": "This covers all four but tells nothing about how to grow them.",
+        "C": "This lists where each one is from and draws no general rule."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-expression-ideas",
+      "skillTitle": "Rhetorical Synthesis"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-rs-001",
       "skillId": "rw-rhetorical-synthesis",
       "difficulty": "easy",

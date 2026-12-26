@@ -148,5 +148,5 @@ export const lesson = build("8.3", {
         "It falls. In the boat, the stone made the boat push aside the stone’s weight in water. On the bottom, it pushes aside only its own volume, which is less, because stone is denser than water.",
     },
   ],
-  sourceIds: ["ced", "albert8"],
+  sourceIds: ["ced", "albert8", "fiveable", "princeton"],
 });

@@ -185,5 +185,5 @@ export const lesson = build("2.9", {
         "μ_s mg = mv²/r gives v = √(μ_s gr). Half the coefficient gives √(1/2), or about 71% of the speed. The mass of the car does not matter.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

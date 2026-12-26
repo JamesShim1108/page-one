@@ -87,5 +87,5 @@ export const lesson = build("3.1", {
         "1.5² = 2.25 times as long. The kinetic energy grows with the square of the speed, and so does the distance.",
     },
   ],
-  sourceIds: ["ced", "albert3"],
+  sourceIds: ["ced", "albert3", "princeton"],
 });

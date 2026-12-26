@@ -610,6 +610,29 @@ const douglassBondage = source(
   202,
 );
 
+const johnson = source(
+  "James Weldon Johnson",
+  "The Autobiography of an Ex-Colored Man",
+  1912,
+  "Sherman, French & Company",
+  11012,
+);
+const wells = source("H. G. Wells", "The Time Machine", 1895, "William Heinemann", 35);
+const bates = source(
+  "Henry Walter Bates",
+  "The Naturalist on the River Amazons",
+  1863,
+  "John Murray",
+  2440,
+);
+const eliotSilas = source(
+  "George Eliot",
+  "Silas Marner",
+  1861,
+  "William Blackwood and Sons",
+  550,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -2914,5 +2937,116 @@ export const passages = [
       "The following text is from Frederick Douglass’s 1855 autobiography My Bondage and My Freedom. Douglass had escaped from slavery and was giving talks against it.",
     text: "In a little less than four years, therefore, after becoming a public lecturer, I was induced to write out the leading facts connected with my experience in slavery, giving names of persons, places, and dates—thus putting it in the power of any who doubted, to ascertain the truth or falsehood of my story of being a fugitive slave.",
     source: douglassBondage,
+  },
+  {
+    id: "tp-p-johnson-school",
+    intro:
+      "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator is remembering his childhood in Connecticut.",
+    text: "My school days ran along very pleasantly. I stood well in my studies, not always so well with regard to my behavior. I was never guilty of any serious misconduct, but my love of fun sometimes got me into trouble. I remember, however, that my sense of humor was so sly that most of the trouble usually fell on the head of the other fellow. My ability to play on the piano at school exercises was looked upon as little short of marvelous in a boy of my age. I was not chummy with many of my mates, but, on the whole, was about as popular as it is good for a boy to be.",
+    source: johnson,
+  },
+  {
+    id: "tp-p-johnson-graduation",
+    intro:
+      "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man.",
+    text: "All of these newly awakened ideas and thoughts took the form of a definite aspiration on the day I graduated from the grammar school. And what a day that was! The girls in white dresses, with fresh ribbons in their hair; the boys in new suits and creaky shoes; the great crowd of parents and friends; the flowers, the prizes and congratulations, made the day seem to me one of the greatest importance. I was on the program, and played a piano solo which was received by the audience with that amount of applause which I had come to look upon as being only the just due of my talent.",
+    source: johnson,
+  },
+  {
+    id: "tp-p-johnson-factory",
+    intro:
+      "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator, who grew up in the North, is working in Florida.",
+    text: "Just when I was beginning to look upon Jacksonville as my permanent home and was beginning to plan about marrying the young school teacher, raising a family, and working in a cigar factory the rest of my life, for some reason, which I do not now remember, the factory at which I worked was indefinitely shut down. Some of the men got work in other factories in town; some decided to go to Key West and Tampa, others made up their minds to go to New York for work. All at once a desire like a fever seized me to see the North again and I cast my lot with those bound for New York.",
+    source: johnson,
+  },
+  {
+    id: "tp-p-johnson-journey",
+    intro:
+      "The following text is from James Weldon Johnson’s 1912 novel The Autobiography of an Ex-Colored Man. The narrator is remembering how he and his mother left Georgia when he was small.",
+    text: "On the day after the coin was put around my neck my mother and I started on what seemed to me an endless journey. I knelt on the seat and watched through the train window the corn and cotton fields pass swiftly by until I fell asleep. When I fully awoke, we were being driven through the streets of a large city—Savannah. I sat up and blinked at the bright lights. At Savannah we boarded a steamer which finally landed us in New York. From New York we went to a town in Connecticut, which became the home of my boyhood.",
+    source: johnson,
+  },
+  {
+    id: "tp-p-wells-plight",
+    intro:
+      "The following text is from H. G. Wells’s 1895 novel The Time Machine. Several guests at dinner have been waiting for their host, the Time Traveller, who has just opened the door.",
+    text: "He was in an amazing plight. His coat was dusty and dirty, and smeared with green down the sleeves; his hair disordered, and as it seemed to me greyer—either with dust and dirt or because its colour had actually faded. His face was ghastly pale; his chin had a brown cut on it—a cut half-healed; his expression was haggard and drawn, as by intense suffering. For a moment he hesitated in the doorway, as if he had been dazzled by the light. Then he came into the room. He walked with just such a limp as I have seen in footsore tramps. We stared at him in silence, expecting him to speak.",
+    source: wells,
+  },
+  {
+    id: "tp-p-wells-audience",
+    intro:
+      "The following text is from H. G. Wells’s 1895 novel The Time Machine. The Time Traveller has just finished telling his guests a story about a journey to the future.",
+    text: "He took up his pipe, and began, in his old accustomed manner, to tap with it nervously upon the bars of the grate. There was a momentary stillness. Then chairs began to creak and shoes to scrape upon the carpet. I took my eyes off the Time Traveller’s face, and looked round at his audience. They were in the dark, and little spots of colour swam before them. The Medical Man seemed absorbed in the contemplation of our host. The Editor was looking hard at the end of his cigar—the sixth. The Journalist fumbled for his watch. The others, as far as I remember, were motionless.",
+    source: wells,
+  },
+  {
+    id: "tp-p-wells-wait",
+    intro:
+      "The following text is from H. G. Wells’s 1895 novel The Time Machine. The narrator has just learned that the Time Traveller has disappeared from his house.",
+    text: "At that I understood. At the risk of disappointing Richardson I stayed on, waiting for the Time Traveller; waiting for the second, perhaps still stranger story, and the specimens and photographs he would bring with him. But I am beginning now to fear that I must wait a lifetime. The Time Traveller vanished three years ago. And, as everybody knows now, he has never returned.",
+    source: wells,
+  },
+  {
+    id: "tp-p-wells-lamp",
+    intro:
+      "The following text is from H. G. Wells’s 1895 novel The Time Machine. The Time Traveller has said that he built a machine that travels through time, and his guests are not sure that they believe him.",
+    text: "He caught up the lamp swiftly, and carried it, flaring red, through the door into the corridor. We followed him. There in the flickering light of the lamp was the machine sure enough, squat, ugly, and askew, a thing of brass, ebony, ivory, and translucent glimmering quartz. Solid to the touch—for I put out my hand and felt the rail of it—and with brown spots and smears upon the ivory, and bits of grass and moss upon the lower parts, and one rail bent awry.",
+    source: wells,
+  },
+  {
+    id: "tp-p-bates-turtles",
+    intro:
+      "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+    text: "On arriving at the edge of the forest I mounted the sentinel’s stage, just in time to see the turtles retreating to the water on the opposite side of the sand-bank, after having laid their eggs. The sight was well worth the trouble of ascending the shaky ladder. They were about a mile off, but the surface of the sands was blackened with the multitudes which were waddling towards the river; the margin of the praia was rather steep, and they all seemed to tumble head first down the declivity into the water.",
+    source: bates,
+  },
+  {
+    id: "tp-p-bates-hummingbird",
+    intro:
+      "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+    text: "In the orange groves and other parts, humming-birds were plentiful, but I did not notice more than three species. I saw one day a little pigmy belonging to the genus Phæthornis in the act of washing itself in a brook; perched on a thin branch, one end of which was under water. It dipped itself, then fluttered its wings and pruned its feathers, and seemed thoroughly to enjoy itself alone in the shady nook which it had chosen—a place overshadowed by broad leaves of ferns and Heliconiæ. I thought, as I watched it, that there was no need for poets to invent elves and gnomes whilst Nature furnishes us with such marvellous little sprites ready at hand.",
+    source: bates,
+  },
+  {
+    id: "tp-p-bates-macaw",
+    intro:
+      "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+    text: "We saw here, for the first time, the splendid Hyacinthine macaw (Macrocercus hyacinthinus, Lath., the Araruna of the natives), one of the finest and rarest species of the Parrot family. It only occurs in the interior of Brazil, from 16° S. lat. to the southern border of the Amazons valley. It is three feet long from the beak to the tip of the tail, and is entirely of a soft hyacinthine blue colour, except round the eyes, where the skin is naked and white. It flies in pairs, and feeds on the hard nuts of several palms, but especially of the Mucujá (Acrocomia lasiospatha). These nuts, which are so hard as to be difficult to break with a heavy hammer, are crushed to a pulp by the powerful beak of this macaw.",
+    source: bates,
+  },
+  {
+    id: "tp-p-bates-tide",
+    intro:
+      "The following text is from Henry Walter Bates’s 1863 book The Naturalist on the River Amazons.",
+    text: "The fact of the tide being felt 530 miles up the Amazons, passing from the main stream to one of its affluents 380 miles from its mouth, and thence to a branch in the third degree, is a proof of the extreme flatness of the land which forms the lower part of the Amazonian valley. This uniformity of level is shown also in the broad lake-like expanses of water formed near their mouths by the principal affluents which cross the valley to join the main river.",
+    source: bates,
+  },
+  {
+    id: "tp-p-eliot-comfort",
+    intro:
+      "The following text is from George Eliot’s 1861 novel Silas Marner. The people of the village of Raveloe have been trying to comfort Silas, who was robbed.",
+    text: "I suppose one reason why we are seldom able to comfort our neighbours with our words is that our goodwill gets adulterated, in spite of ourselves, before it can pass our lips. We can send black puddings and pettitoes without giving them a flavour of our own egoism; but language is a stream that is almost sure to smack of a mingled soil. There was a fair proportion of kindness in Raveloe; but it was often of a beery and bungling sort, and took the shape least allied to the complimentary and hypocritical.",
+    source: eliotSilas,
+  },
+  {
+    id: "tp-p-eliot-guineas",
+    intro:
+      "The following text is from George Eliot’s 1861 novel Silas Marner. Silas Marner, a weaver who lives alone, has come home to his supper. Guineas are gold coins.",
+    text: "As soon as he was warm he began to think it would be a long while to wait till after supper before he drew out his guineas, and it would be pleasant to see them on the table before him as he ate his unwonted feast. For joy is the best of wine, and Silas’s guineas were a golden wine of that sort.",
+    source: eliotSilas,
+  },
+  {
+    id: "tp-p-eliot-wedding",
+    intro: "The following text is from George Eliot’s 1861 novel Silas Marner.",
+    text: "There was one time of the year which was held in Raveloe to be especially suitable for a wedding. It was when the great lilacs and laburnums in the old-fashioned gardens showed their golden and purple wealth above the lichen-tinted walls, and when there were calves still young enough to want bucketfuls of fragrant milk. People were not so busy then as they must become when the full cheese-making and the mowing had set in; and besides, it was a time when a light bridal dress could be worn with comfort and seen to advantage.",
+    source: eliotSilas,
+  },
+  {
+    id: "tp-p-eliot-animals",
+    intro:
+      "The following text is from George Eliot’s 1861 novel Silas Marner. Eppie and her father, Silas, are coming home, and a donkey has followed them.",
+    text: "But the sound of a sharp bark inside, as Eppie put the key in the door, modified the donkey’s views, and he limped away again without bidding. The sharp bark was the sign of an excited welcome that was awaiting them from a knowing brown terrier, who, after dancing at their legs in a hysterical manner, rushed with a worrying noise at a tortoise-shell kitten under the loom, and then rushed back with a sharp bark again, as much as to say, “I have done my duty by this feeble creature, you perceive”; while the lady-mother of the kitten sat sunning her white bosom in the window, and looked round with a sleepy air of expecting caresses, though she was not going to take any trouble for them.",
+    source: eliotSilas,
   },
 ];

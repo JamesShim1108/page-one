@@ -98,5 +98,5 @@ export const lesson = build("8.1", {
         "V = 240 m³, and m = 1.2(240) = 290 kg. That is more than most motorcycles.",
     },
   ],
-  sourceIds: ["ced", "albert8"],
+  sourceIds: ["ced", "albert8", "fiveable", "princeton"],
 });

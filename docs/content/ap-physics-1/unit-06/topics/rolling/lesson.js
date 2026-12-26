@@ -94,5 +94,5 @@ export const lesson = build("6.5", {
         "No. On the smooth hill there is no torque, so the ball keeps spinning at the same rate. The energy of the spin does not turn into height.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

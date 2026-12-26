@@ -181,5 +181,5 @@ export const lesson = build("1.5", {
         "Back in the cart. The ball keeps its horizontal velocity of 4 m/s, so it stays above the cart the whole time. From the ground its path is an arc, and from the cart it is a straight line up and down.",
     },
   ],
-  sourceIds: ["ced", "albert"],
+  sourceIds: ["ced", "albert", "princeton"],
 });

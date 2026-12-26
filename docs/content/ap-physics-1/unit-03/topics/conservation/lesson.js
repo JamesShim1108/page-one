@@ -165,5 +165,5 @@ export const lesson = build("3.4", {
         "The top of the loop is at 2r. Energy: mgh = mg(2r) + ½m(gr), so h = 2.5r.",
     },
   ],
-  sourceIds: ["ced", "albert3"],
+  sourceIds: ["ced", "albert3", "princeton"],
 });

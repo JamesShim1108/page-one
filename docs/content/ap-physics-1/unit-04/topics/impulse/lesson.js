@@ -145,5 +145,5 @@ export const lesson = build("4.2", {
         "After the same time, the momentum (Δp = FΔt). After the same distance, the kinetic energy (ΔK = Fd).",
     },
   ],
-  sourceIds: ["ced", "albert4"],
+  sourceIds: ["ced", "albert4", "princeton"],
 });

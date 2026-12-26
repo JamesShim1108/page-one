@@ -124,5 +124,5 @@ export const lesson = build("6.3", {
         "Far from them, and at a right angle to the door. The ball then has a larger angular momentum about the hinges, because r is larger.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

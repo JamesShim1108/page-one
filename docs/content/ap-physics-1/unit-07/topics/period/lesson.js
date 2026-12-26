@@ -106,5 +106,5 @@ export const lesson = build("7.2", {
         "Raise it. A shorter pendulum has a shorter period, so the clock ticks faster.",
     },
   ],
-  sourceIds: ["ced", "albert7"],
+  sourceIds: ["ced", "albert7", "fiveable", "princeton"],
 });

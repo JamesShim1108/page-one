@@ -99,5 +99,5 @@ export const lesson = build("7.4", {
         "Momentum: the speed falls to half. The kinetic energy ½(2m)(v/2)² is half of what it was. E = ½kA², so the amplitude becomes A/√2, or about 0.71A.",
     },
   ],
-  sourceIds: ["ced", "albert7"],
+  sourceIds: ["ced", "albert7", "fiveable", "princeton"],
 });

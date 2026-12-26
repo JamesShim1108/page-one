@@ -131,5 +131,5 @@ export const lesson = build("8.4", {
         "v = √(2 · 10 · 0.5) = 3.2 m/s. It falls 0.5 m, which takes √(0.1) = 0.32 s. So it lands 1.0 m away. Unit 1 and Unit 8 in one problem.",
     },
   ],
-  sourceIds: ["ced", "albert8"],
+  sourceIds: ["ced", "albert8", "fiveable", "princeton"],
 });

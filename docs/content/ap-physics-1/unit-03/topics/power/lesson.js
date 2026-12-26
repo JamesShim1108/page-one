@@ -90,5 +90,5 @@ export const lesson = build("3.5", {
         "The slope is the power. The area under a power–time graph is the energy that was transferred. The pattern is the same as for position and velocity.",
     },
   ],
-  sourceIds: ["ced", "albert3"],
+  sourceIds: ["ced", "albert3", "princeton"],
 });

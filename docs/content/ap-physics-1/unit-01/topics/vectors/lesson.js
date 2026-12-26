@@ -184,5 +184,5 @@ export const lesson = build("1.1", {
         "20 N, toward the weaker person’s side. Take one direction as positive: 50 + (−30) = 20.",
     },
   ],
-  sourceIds: ["ced", "albert"],
+  sourceIds: ["ced", "albert", "princeton"],
 });

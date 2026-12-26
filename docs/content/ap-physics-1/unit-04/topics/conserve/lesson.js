@@ -160,5 +160,5 @@ export const lesson = build("4.3", {
         "It gets smaller. The rain brings no horizontal momentum. The same horizontal momentum is now shared by more mass.",
     },
   ],
-  sourceIds: ["ced", "albert4"],
+  sourceIds: ["ced", "albert4", "princeton"],
 });

@@ -101,5 +101,5 @@ export const lesson = build("7.1", {
         "The velocity is zero at the two ends, where it turns around. The net force is zero in the middle, where it moves fastest.",
     },
   ],
-  sourceIds: ["ced", "albert7"],
+  sourceIds: ["ced", "albert7", "fiveable", "princeton"],
 });

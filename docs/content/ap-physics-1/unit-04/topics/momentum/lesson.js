@@ -75,5 +75,5 @@ export const lesson = build("4.1", {
         "The bullet. K = p²/(2m), so with the same momentum, the smaller mass has more kinetic energy.",
     },
   ],
-  sourceIds: ["ced", "albert4"],
+  sourceIds: ["ced", "albert4", "princeton"],
 });

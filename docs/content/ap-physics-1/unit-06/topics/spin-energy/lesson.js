@@ -62,5 +62,5 @@ export const lesson = build("6.1", {
         "Double the angular velocity. Twice the mass gives twice the energy, and twice ω gives four times the energy.",
     },
   ],
-  sourceIds: ["ced", "albert6"],
+  sourceIds: ["ced", "albert6", "fiveable", "princeton"],
 });

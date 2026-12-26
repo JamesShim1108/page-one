@@ -108,5 +108,5 @@ export const lesson = build("1.2", {
         "Negative while it brakes, zero while it waits, and positive while it speeds up. The velocity is never negative.",
     },
   ],
-  sourceIds: ["ced", "albert"],
+  sourceIds: ["ced", "albert", "princeton"],
 });

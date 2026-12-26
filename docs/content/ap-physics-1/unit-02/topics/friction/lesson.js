@@ -120,5 +120,5 @@ export const lesson = build("2.7", {
         "Static friction, and it points forward. Friction prevents the shoe from sliding backward, so it is the force that moves you.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

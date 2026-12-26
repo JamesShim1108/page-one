@@ -125,5 +125,5 @@ export const lesson = build("2.6", {
         "0.11 ÷ 0.53² = 0.39. A person weighs a little less than 40% as much there, and has the same mass.",
     },
   ],
-  sourceIds: ["ced", "albert2"],
+  sourceIds: ["ced", "albert2", "princeton"],
 });

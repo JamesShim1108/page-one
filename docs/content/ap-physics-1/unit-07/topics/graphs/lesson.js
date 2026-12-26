@@ -138,5 +138,5 @@ export const lesson = build("7.3", {
         "Simple harmonic motion. The x-value of the point is A cos(2πft). That is why the period of a spring contains 2π.",
     },
   ],
-  sourceIds: ["ced", "albert7"],
+  sourceIds: ["ced", "albert7", "fiveable", "princeton"],
 });

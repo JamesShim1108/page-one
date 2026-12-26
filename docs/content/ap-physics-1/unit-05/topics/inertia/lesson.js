@@ -121,5 +121,5 @@ export const lesson = build("5.4", {
         "Its mass is far from the axis, the rope, so it adds a lot of rotational inertia. The walker tips more slowly and has time to correct.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

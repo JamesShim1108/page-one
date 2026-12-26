@@ -105,5 +105,5 @@ export const lesson = build("5.1", {
         "2π/60 = 0.105 rad/s, clockwise. Its angular acceleration is zero, because the angular velocity does not change.",
     },
   ],
-  sourceIds: ["ced", "albert5"],
+  sourceIds: ["ced", "albert5", "fiveable", "princeton"],
 });

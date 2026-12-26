@@ -137,5 +137,5 @@ export const lesson = build("3.2", {
         "No. The work against gravity is the same, mgh. The ramp lets you use a smaller force over a longer distance.",
     },
   ],
-  sourceIds: ["ced", "albert3"],
+  sourceIds: ["ced", "albert3", "princeton"],
 });
