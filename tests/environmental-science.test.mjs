@@ -33,6 +33,11 @@ const KEYS = {
   "4-6-q05": 2e7 * 0.05 * 0.6,
   "4-8-q05": ((90 - 18) / 90) * 100,
   "4-9-q05": ((8 - 2.2) / 8) * 100,
+  "9-2-q06": 3 * 10000,
+  "9-3-q06": 12000 * 25,
+  "9-6-q06": Math.round(((48 - 19) / 48) * 100),
+  "9-8-q05": Math.round(((14 - 1) / 14) * 100),
+  "9-9-q06": Math.log2(8000 / 1000),
 };
 
 test("AP Environmental Science calculated keys agree with an independent calculation", async () => {
@@ -107,4 +112,13 @@ test("every kit lesson has an activity, key terms, and a quick check in each cou
       assert.equal(letters.size, 4, `${lesson.id} should use every answer position`);
     }
   }
+});
+
+test("AP Environmental Science Unit 9 has all ten CED topics in order", async () => {
+  const unit = await generated("apes/units/apes-9.json");
+  assert.deepEqual(
+    unit.topics.map((topic) => topic.code),
+    Array.from({ length: 10 }, (_, index) => `9.${index + 1}`),
+  );
+  assert.ok(unit.topics.every((topic) => topic.status === "ready"));
 });

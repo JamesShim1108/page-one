@@ -10,8 +10,8 @@
     "subject": "Science",
     "order": 9,
     "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
-    "readyTopicCount": 89,
-    "questionCount": 712,
+    "readyTopicCount": 99,
+    "questionCount": 792,
     "unitStates": [
       1,
       1,
@@ -21,7 +21,7 @@
       1,
       1,
       1,
-      0
+      1
     ],
     "previewTopics": [
       {
@@ -1851,19 +1851,218 @@
       "number": 9,
       "title": "Global Change",
       "period": "AP Exam weighting 15–20%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+      "quizzes": [
+        {
+          "id": "apes-9-practice",
+          "courseId": "apes",
+          "unitId": "apes-9",
+          "title": "Unit 9 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-9-1",
+              "questionIds": [
+                "apes-9-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-2",
+              "questionIds": [
+                "apes-9-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-3",
+              "questionIds": [
+                "apes-9-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-4",
+              "questionIds": [
+                "apes-9-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-5",
+              "questionIds": [
+                "apes-9-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-6",
+              "questionIds": [
+                "apes-9-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-7",
+              "questionIds": [
+                "apes-9-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-8",
+              "questionIds": [
+                "apes-9-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-9",
+              "questionIds": [
+                "apes-9-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-10",
+              "questionIds": [
+                "apes-9-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-1",
+              "questionIds": [
+                "apes-9-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-2",
+              "questionIds": [
+                "apes-9-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-3",
+              "questionIds": [
+                "apes-9-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-4",
+              "questionIds": [
+                "apes-9-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-5",
+              "questionIds": [
+                "apes-9-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-6",
+              "questionIds": [
+                "apes-9-6-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-7",
+              "questionIds": [
+                "apes-9-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-8",
+              "questionIds": [
+                "apes-9-8-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-9",
+              "questionIds": [
+                "apes-9-9-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-10",
+              "questionIds": [
+                "apes-9-10-q07"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "apes-9-1-quiz",
+          "title": "Stratospheric Ozone Depletion topic quiz"
+        },
+        {
+          "id": "apes-9-2-quiz",
+          "title": "Reducing Ozone Depletion topic quiz"
+        },
+        {
+          "id": "apes-9-3-quiz",
+          "title": "The Greenhouse Effect topic quiz"
+        },
+        {
+          "id": "apes-9-4-quiz",
+          "title": "Increases in the Greenhouse Gases topic quiz"
+        },
+        {
+          "id": "apes-9-5-quiz",
+          "title": "Global Climate Change topic quiz"
+        },
+        {
+          "id": "apes-9-6-quiz",
+          "title": "Ocean Warming topic quiz"
+        },
+        {
+          "id": "apes-9-7-quiz",
+          "title": "Ocean Acidification topic quiz"
+        },
+        {
+          "id": "apes-9-8-quiz",
+          "title": "Invasive Species topic quiz"
+        },
+        {
+          "id": "apes-9-9-quiz",
+          "title": "Endangered Species topic quiz"
+        },
+        {
+          "id": "apes-9-10-quiz",
+          "title": "Human Impacts on Biodiversity topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "apes-9-1",
+        "courseId": "apes",
+        "unitId": "apes-9",
+        "order": 1,
+        "code": "9.1",
+        "title": "Stratospheric Ozone Depletion",
+        "period": "Unit 9",
+        "status": "ready",
+        "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "apes-9-frq-1",
+          "title": "White coral, thin shells",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-9-frq-2",
+          "title": "A highway through the forest",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     }
   ]
 }

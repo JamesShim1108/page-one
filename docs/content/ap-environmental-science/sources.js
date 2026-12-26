@@ -225,4 +225,40 @@ export const sources = [
     url: "https://images.nasa.gov/details/iss036e035635",
     note: "The photograph in Topic 8.5.",
   },
+  {
+    id: "fiveable-9",
+    label: "Fiveable: AP Environmental Science Unit 9 review",
+    url: "https://fiveable.me/ap-enviro/unit-9",
+    note: "Checked for common mistakes, such as mixing up bleaching and acidification.",
+  },
+  {
+    id: "albert-9",
+    label: "Albert: AP Environmental Science Unit 9 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-9-cheat-sheet/",
+    note: "Checked for coverage of the unit’s ten topics, for values such as GWP and pH, and for common mistakes.",
+  },
+  {
+    id: "princeton-10",
+    label: "The Princeton Review: AP Environmental Science, environmental policy drill",
+    url: "https://content.randomhouse.com/assets/9780525568629/pdfs/Chapter_10_Drill.pdf",
+    note: "Checked for the laws and treaties that its practice questions test. No questions are reproduced.",
+  },
+  {
+    id: "noaa-cores",
+    label: "NOAA Climate.gov: Climate change, atmospheric carbon dioxide",
+    url: "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide",
+    note: "The ice core record and recent CO₂ levels in Topic 9.5.",
+  },
+  {
+    id: "nasa-ozone",
+    label: "NASA: The Antarctic ozone hole, 2010",
+    url: "https://images.nasa.gov/details/GSFC_20171208_Archive_e001962",
+    note: "The map in Topic 9.1.",
+  },
+  {
+    id: "nasa-reef",
+    label: "NASA: Coral reefs in the Red Sea (Expedition 9)",
+    url: "https://images.nasa.gov/details/iss009e23808",
+    note: "The photograph in Topic 9.6.",
+  },
 ];

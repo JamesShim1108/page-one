@@ -1,0 +1,151 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const frag = stimulus(
+  table(
+    "Birds in patches of forest (made up for practice)",
+    ["Size of the patch (ha)", "Species of forest birds", "Nests lost to predators"],
+    [
+      ["5", "6", "70%"],
+      ["50", "15", "45%"],
+      ["500", "31", "22%"],
+      ["5,000", "44", "12%"],
+    ],
+  ),
+);
+
+export const bank = build("9.10", [
+  question(
+    "hippco",
+    1,
+    "easy",
+    "What does the H in HIPPCO stand for?",
+    [
+      ["Hunting for food and sport", "This belongs to overexploitation."],
+      ["Habitat destruction", null],
+      ["The growth of the human population", "This is one of the Ps."],
+      ["Heat", "This belongs to climate change."],
+    ],
+    "A",
+    "It is the leading cause of the loss of biodiversity.",
+    "What does every species need to live in?",
+  ),
+  question(
+    "fragments",
+    1,
+    "easy",
+    "What is habitat fragmentation?",
+    [
+      [
+        "The planting of new trees in a grassland",
+        "This changes a habitat but does not break it up.",
+      ],
+      ["The spread of one species over a continent", "This is a change in range."],
+      ["The recovery of a forest after a fire", "This is succession."],
+      ["The breaking of a habitat into pieces", null],
+    ],
+    "B",
+    "Roads, pipelines, farms, and logging divide large habitats.",
+    "What is a fragment?",
+  ),
+  question(
+    "fragments",
+    1,
+    "medium",
+    "Why does a road through a forest harm species that live only deep in the forest?",
+    [
+      ["It creates more edge.", null],
+      ["The road brings them more food.", "Few of them can use it."],
+      ["The road makes the forest larger over time.", "It makes it smaller."],
+      ["The road stops rain from falling.", "It does not affect rain."],
+    ],
+    "C",
+    "The edges are hotter, drier, and windier, and more predators hunt there.",
+    "How does the edge differ from the middle?",
+  ),
+  question(
+    "hippco",
+    1,
+    "medium",
+    "Which case is an example of overexploitation?",
+    [
+      ["A river is polluted by a factory.", "This is pollution."],
+      ["A marsh is drained for houses.", "This is habitat destruction."],
+      ["Sharks are caught faster than they can breed.", null],
+      ["A new snake eats the birds of an island.", "This is an invasive species."],
+    ],
+    "D",
+    "People take more than the population can replace.",
+    "“Exploit” means to use.",
+  ),
+  question(
+    "fragments",
+    5,
+    "medium",
+    "What pattern do the data show?",
+    [
+      ["Small patches have more species.", "They have fewer."],
+      ["The size of a patch does not matter.", "Both measures change with size."],
+      ["Larger patches lose more nests to predators.", "They lose fewer."],
+      ["Larger patches have more species and lose fewer nests.", null],
+    ],
+    "B",
+    "From 5 to 5,000 ha, species rise from 6 to 44, and nests lost fall from 70% to 12%.",
+    "Follow both columns down.",
+    frag,
+  ),
+  question(
+    "fragments",
+    7,
+    "medium",
+    "A county can protect 500 hectares of forest. Which choice do the data favor for forest birds?",
+    [
+      [
+        "100 patches of 5 ha, because there would be more of them",
+        "A 5 ha patch has only 6 species and loses 70% of its nests.",
+      ],
+      ["One patch of 500 ha", null],
+      ["No protection, because birds can fly away", "They still need forest to nest in."],
+      [
+        "10 patches of 50 ha, because they are easier to visit",
+        "Each would have 15 species, and visits are not the goal.",
+      ],
+    ],
+    "A",
+    "It would hold about 31 species, and only 22% of nests would be lost.",
+    "Compare one large patch with many small ones.",
+    frag,
+  ),
+  question(
+    "fixes",
+    1,
+    "medium",
+    "How do habitat corridors protect biodiversity?",
+    [
+      ["They keep animals inside a fence.", "They let animals move."],
+      ["They stop all people from living nearby.", "This is not their purpose."],
+      ["They let separate groups meet and breed.", null],
+      ["They turn forests into farmland.", "This would harm biodiversity."],
+    ],
+    "A",
+    "Movement between patches keeps up genetic diversity and lets animals find food and mates.",
+    "What can animals do in a corridor that they cannot do across a highway?",
+  ),
+  question(
+    "fixes",
+    7,
+    "hard",
+    "Farmers in one country now raise only two breeds of cattle, chosen for their milk. Which is a likely long-term risk?",
+    [
+      ["One disease could harm most of the herd.", null],
+      ["The country will have too many kinds of cattle.", "It has fewer."],
+      [
+        "The farmers will produce no milk next year.",
+        "These breeds give a great deal of milk.",
+      ],
+      ["The cattle will become a new wild species.", "Domestic cattle depend on people."],
+    ],
+    "C",
+    "Domestication for a few traits lowers genetic diversity, so there are fewer animals that can resist a new disease.",
+    "What is lost when dozens of breeds become two?",
+  ),
+]);

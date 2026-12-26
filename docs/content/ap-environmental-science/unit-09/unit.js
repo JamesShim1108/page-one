@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,38 @@ export const unit = {
   number: 9,
   title: "Global Change",
   period: "AP Exam weighting 15–20%",
-  status: "soon",
+  status: "ready",
+  description:
+    "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+  quizzes: [
+    {
+      id: "apes-9-practice",
+      courseId: "apes",
+      unitId: "apes-9",
+      title: "Unit 9 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("9.1", [6]),
+        mix("9.2", [6]),
+        mix("9.3", [6]),
+        mix("9.4", [6]),
+        mix("9.5", [6]),
+        mix("9.6", [6]),
+        mix("9.7", [6]),
+        mix("9.8", [6]),
+        mix("9.9", [6]),
+        mix("9.10", [6]),
+        mix("9.1", [7]),
+        mix("9.2", [7]),
+        mix("9.3", [7]),
+        mix("9.4", [7]),
+        mix("9.5", [7]),
+        mix("9.6", [7]),
+        mix("9.7", [7]),
+        mix("9.8", [7]),
+        mix("9.9", [7]),
+        mix("9.10", [7]),
+      ],
+    },
+  ],
 };
