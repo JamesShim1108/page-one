@@ -7,7 +7,6 @@ import {
   contextCrumbs,
   quizEntry,
 } from "../ui.js";
-import { icon } from "../icons.js";
 import { cover, coverArt, coverCaption, coverKind } from "../covers.js";
 import { HOME_QUESTIONS } from "../home-questions.js";
 
@@ -307,8 +306,8 @@ export function unitPage(data, peekAttempt = () => null) {
     ["Skills", writing.filter((item) => item.exerciseType === "skill")],
     ["Free response", writing.filter((item) => item.exerciseType === "frq")],
   ].filter(([, items]) => items.length);
-  // The AP-format Practice Test has its own card; other unit quizzes stay under
-  // Practice Quiz with the topic quizzes.
+  // The AP-format Practice Test has its own link; other unit quizzes stay under
+  // Unit quiz with the topic quizzes.
   const test = unit.practiceTest || null,
     practiceQuizzes = quizzes.filter((quiz) => quiz.practiceTest !== true);
   const practice =
@@ -317,15 +316,7 @@ export function unitPage(data, peekAttempt = () => null) {
       : `/unit/${unit.id}?section=practice`;
   const modes = [
     {
-      title: "Lessons",
-      icon: "book",
-      text: "Read and practice, one topic at a time.",
-      path: `/unit/${unit.id}?section=learn`,
-      available: unit.topicCount > 0,
-    },
-    {
-      title: "Practice Test",
-      icon: "clipboard",
+      title: "Practice test",
       text: test
         ? `${test.questionCount} multiple-choice questions in AP-style source sets.`
         : "An AP-style practice test will appear here.",
@@ -333,8 +324,7 @@ export function unitPage(data, peekAttempt = () => null) {
       available: Boolean(test),
     },
     {
-      title: "Practice Quiz",
-      icon: "target",
+      title: "Unit quiz",
       text: "Questions from every topic, with the reason after each one.",
       path: practice,
       available: Boolean(practiceQuizzes.length || unit.topicQuizzes?.length),
@@ -342,8 +332,7 @@ export function unitPage(data, peekAttempt = () => null) {
     ...(hasMcq(unit)
       ? [
           {
-            title: "Multiple Choice",
-            icon: "list",
+            title: "Multiple choice",
             text: `${unit.mcq.unitQuizzes.length + unit.mcq.topicSets.length} four-choice sets for this unit.`,
             path: `/mcq/${unit.id}`,
             available: true,
@@ -352,7 +341,6 @@ export function unitPage(data, peekAttempt = () => null) {
       : []),
     {
       title: "Terms",
-      icon: "cards",
       text: unit.termSets.length
         ? `${unit.termSets.length} class sets. Lists and flashcards.`
         : "Class term sets will appear here.",
@@ -361,8 +349,7 @@ export function unitPage(data, peekAttempt = () => null) {
       pending: !unit.termSets.length,
     },
     {
-      title: "Writing Practice",
-      icon: "pen",
+      title: "Writing practice",
       text: "Write a response and score it with the rubric.",
       path:
         writing.length === 1
@@ -373,15 +360,13 @@ export function unitPage(data, peekAttempt = () => null) {
     ...(unit.hasGuide
       ? [
           {
-            title: "Study Guide",
-            icon: "list",
+            title: "Study guide",
             text: "Timelines, comparisons, and reading prompts.",
             path: `/guide/${unit.id}`,
             available: true,
           },
           {
-            title: "Maps & Connections",
-            icon: "map",
+            title: "Maps and connections",
             text: "Trade routes, places, and the evidence that links them.",
             path: `/guide/${unit.id}?section=networks`,
             available: true,
@@ -397,14 +382,15 @@ export function unitPage(data, peekAttempt = () => null) {
       <h1>${esc(unit.title)}</h1>
       ${unit.description ? `<p class="hub-description">${esc(unit.description)}</p>` : ""}
     </header>
+    <div class="unit-columns">
     ${
       open.length
-        ? `<nav class="study-mode-grid" aria-label="Unit study modes">${open
+        ? `<nav class="unit-links" aria-label="Practice and study tools"><h2>In this unit</h2><ul>${open
             .map(
               (mode) =>
-                `<a class="study-mode" href="#${esc(mode.path)}">${icon(mode.icon, "mode-icon")}<h2>${mode.title}</h2><p>${mode.text}</p></a>`,
+                `<li><a href="#${esc(mode.path)}">${esc(mode.title)}</a><p>${mode.text}</p></li>`,
             )
-            .join("")}</nav>`
+            .join("")}</ul></nav>`
         : ""
     }
     <section id="learn" class="hub-section" aria-labelledby="learn-title">
@@ -431,6 +417,7 @@ export function unitPage(data, peekAttempt = () => null) {
       </div>
       <div id="writing" class="unit-tools writing-groups">${writing.length ? `<h2 class="list-title">${writing.every((item) => item.exerciseType === "frq") ? "Free response" : "Writing"}</h2>` : ""}${writingGroups.map(([group, items]) => `<section class="writing-group">${writingGroups.length > 1 ? `<h3 class="group-name">${group}</h3>` : ""}${items.map((quiz) => `<div class="unit-tool writing-tool"><h3>${esc(quiz.topic || quiz.title)}</h3><p>${quiz.exerciseType === "dbq" && quiz.availability === "blocked" ? "Blocked pending source verification." : writingSize(quiz)}</p>${quiz.availability === "blocked" ? `<span class="muted">Unavailable until verified documents are added.</span>` : link(`/writing/${quiz.id}`, "Open", "btn secondary")}</div>`).join("")}</section>`).join("")}</div>
     </section>
+    </div>
   </div>`;
 }
 

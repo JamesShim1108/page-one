@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,48 @@ export const unit = {
   number: 4,
   title: "Political Patterns and Processes",
   period: "AP Exam weighting 12–17%",
-  status: "soon",
+  status: "ready",
+  description:
+    "How the world is divided into states, who drew the lines, and what holds countries together or pulls them apart.",
+  quizzes: [
+    {
+      id: "hug-4-practice",
+      courseId: "hug",
+      unitId: "hug-4",
+      title: "Unit 4 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("4.1", [4]),
+        mix("4.2", [4]),
+        mix("4.3", [4]),
+        mix("4.4", [4]),
+        mix("4.5", [4]),
+        mix("4.6", [4]),
+        mix("4.7", [4]),
+        mix("4.8", [4]),
+        mix("4.9", [4]),
+        mix("4.10", [4]),
+        mix("4.1", [6]),
+        mix("4.2", [6]),
+        mix("4.3", [6]),
+        mix("4.4", [6]),
+        mix("4.5", [6]),
+        mix("4.6", [6]),
+        mix("4.7", [6]),
+        mix("4.8", [6]),
+        mix("4.9", [6]),
+        mix("4.10", [6]),
+        mix("4.1", [7]),
+        mix("4.2", [7]),
+        mix("4.3", [7]),
+        mix("4.4", [7]),
+        mix("4.5", [7]),
+        mix("4.6", [7]),
+        mix("4.7", [7]),
+        mix("4.8", [7]),
+        mix("4.9", [7]),
+        mix("4.10", [7]),
+      ],
+    },
+  ],
 };

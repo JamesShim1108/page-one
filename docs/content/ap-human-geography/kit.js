@@ -1,6 +1,7 @@
 // AP Human Geography topic titles and skills, passed to the shared course kit.
 import { courseKit } from "../course-kit.js";
 
+export { routeMap } from "../maps/index.js";
 export { order, question, section, sort, stimulus, table } from "../course-kit.js";
 
 const kit = courseKit({
@@ -34,6 +35,16 @@ const kit = courseKit({
     3.6: "Contemporary Causes of Diffusion",
     3.7: "Diffusion of Religion and Language",
     3.8: "Effects of Diffusion",
+    4.1: "Introduction to Political Geography",
+    4.2: "Political Processes",
+    4.3: "Political Power and Territoriality",
+    4.4: "Defining Political Boundaries",
+    4.5: "The Function of Political Boundaries",
+    4.6: "Internal Boundaries",
+    4.7: "Forms of Governance",
+    4.8: "Defining Devolutionary Factors",
+    4.9: "Challenges to Sovereignty",
+    "4.10": "Consequences of Centrifugal and Centripetal Forces",
   },
   frqStyle: {
     exam: "AP Human Geography",

@@ -112,7 +112,6 @@ const STATIC_READING_RESOURCES = Object.freeze([
   "app/polish/nav-indicator.js",
   "app/polish/page-enter.js",
   "app/polish/scroll-state.js",
-  "app/polish/spotlight.js",
   "app/practice/algebra.js",
   "app/practice/answers.js",
   "app/practice/intervals.js",

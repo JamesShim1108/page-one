@@ -435,7 +435,19 @@
     margin-bottom: 0.5rem;
   }
 
-  /* Breadcrumbs (Courses / AP World / Unit 1) measured 22px tall. */
+  /* One link up, as in a phone app. The full trail wraps to two lines here. */
+  .breadcrumbs > :not(.crumb-up) {
+    display: none;
+  }
+  .breadcrumbs .crumb-up::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: 0 0.35rem 0 0.15rem;
+    border: solid currentColor;
+    border-width: 0 0 2px 2px;
+    rotate: 45deg;
+  }
   .breadcrumbs a {
     display: inline-flex;
     align-items: center;
@@ -560,8 +572,7 @@
 
 /* Meta and helper text that the component files shrink below 13px at
    phone width (measured at 390px): lesson meta, unit/topic/course row
-   descriptions, and quick-check progress at 12.8px; study-mode eyebrows
-   at 9.6px; stimulus eyebrows at 11.2px; search "Reading match" at
+   descriptions, and quick-check progress at 12.8px; stimulus eyebrows at 11.2px; search "Reading match" at
    12.16px; term status pills at 10.88px; terms counts, hint, source,
    and save notes, reading-settings help, and quiz footnotes at 12.8px.
    Raised to 13px on phones only. */
@@ -569,8 +580,6 @@
   .lesson-meta,
   .unit-row p,
   .topic-row p,
-  .study-mode p,
-  .study-mode .eyebrow,
   .stimulus .eyebrow,
   .quick-shell .quiz-progress,
   .question-actions p,

@@ -125,9 +125,7 @@ test("ready units with a practice test meet the AP set structure in generated ou
     assert.ok(writing.length > 0, `Unit ${number} needs an SAQ`);
     const html = unitPage(data);
     assert.ok(html.includes(`href="#/quiz/${summary.id}"`));
-    assert.ok(
-      html.indexOf("<h2>Practice Test</h2>") < html.indexOf("<h2>Practice Quiz</h2>"),
-    );
+    assert.ok(html.indexOf(">Practice test</a>") < html.indexOf(">Unit quiz</a>"));
   }
 });
 

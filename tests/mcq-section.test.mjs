@@ -25,7 +25,7 @@ test("each unit hub lists Multiple Choice as its own mode next to practice", asy
     const data = await store().page("unit", `precalculus-${number}`);
     const html = unitPage(data);
     assert.match(html, new RegExp(`href="#/mcq/precalculus-${number}"`));
-    assert.match(html, /Multiple Choice/);
+    assert.match(html, />Multiple choice<\/a>/);
   }
 });
 

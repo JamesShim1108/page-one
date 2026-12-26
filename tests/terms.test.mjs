@@ -249,14 +249,10 @@ test("all unit hubs put modes first and never make unavailable practice clickabl
   for (let number = 1; number <= 9; number++) {
     const unit = data(`world/units/world-${number}.json`);
     const html = unitPage(unit);
-    assert.ok(html.indexOf('aria-label="Unit study modes"') < html.indexOf('id="learn"'));
-    // A mode that has nothing in it yet is left out, so no card leads to an empty page.
-    assert.equal(
-      html.includes("<h2>Practice Test</h2>"),
-      Boolean(unit.unit.practiceTest),
-    );
-    assert.equal(html.includes("<h2>Terms</h2>"), unit.unit.termSets.length > 0);
-    assert.equal(html.includes("<h2>Lessons</h2>"), unit.unit.topicCount > 0);
+    assert.ok(html.indexOf('class="unit-links"') < html.indexOf('id="learn"'));
+    // A mode that has nothing in it yet is left out, so no link leads to an empty page.
+    assert.equal(html.includes(">Practice test</a>"), Boolean(unit.unit.practiceTest));
+    assert.equal(html.includes(">Terms</a>"), unit.unit.termSets.length > 0);
     assert.doesNotMatch(html, /Not ready for this unit yet/);
     if (unit.unit.practiceTest)
       assert.ok(html.includes(`href="#/quiz/${unit.unit.practiceTest.id}"`));

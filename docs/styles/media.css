@@ -425,6 +425,10 @@
 .transfer-check > summary::-webkit-details-marker {
   display: none;
 }
+/* The instruction is needed once in a lesson. */
+[data-reading-section] ~ [data-reading-section] .recall summary span {
+  display: none;
+}
 .recall summary span {
   padding-left: 0.45rem;
   color: var(--muted);

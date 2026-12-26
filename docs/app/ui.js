@@ -21,13 +21,15 @@ export function link(path, label, className = "") {
   return `<a href="#${escapeHtml(path)}" class="${escapeHtml(className)}">${label}</a>`;
 }
 
+// Phones show only the last link, as a way back up.
 export function breadcrumbs(items) {
+  const up = items.findLastIndex(([, path]) => path);
   return `<nav class="breadcrumbs" aria-label="Breadcrumb">
     ${items
       .map(
         ([label, path], index) => `
       ${index ? '<span aria-hidden="true">/</span>' : ""}
-      ${path ? link(path, escapeHtml(label)) : `<span aria-current="page">${escapeHtml(label)}</span>`}
+      ${path ? link(path, escapeHtml(label), index === up ? "crumb-up" : "") : `<span aria-current="page">${escapeHtml(label)}</span>`}
     `,
       )
       .join("")}
