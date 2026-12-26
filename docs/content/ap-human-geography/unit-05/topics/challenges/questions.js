@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const stores = stimulus(
+  table(
+    "Four neighborhoods (made up for practice)",
+    [
+      "Neighborhood",
+      "Distance to a grocery store",
+      "Households with no car",
+      "Typical income",
+    ],
+    [
+      ["1", "0.5 miles", "8%", "High"],
+      ["2", "4 miles", "45%", "Low"],
+      ["3", "5 miles", "2%", "High"],
+      ["4", "0.3 miles", "50%", "Low"],
+    ],
+  ),
+);
+
+export const bank = build("5.11", [
+  question(
+    "innovations",
+    1,
+    "easy",
+    "What is aquaculture?",
+    [
+      ["Growing plants in water without soil", "This is hydroponics."],
+      ["Raising fish and shellfish on farms", null],
+      ["Watering crops with drops at the roots", "This is drip irrigation."],
+      ["Fishing in the open sea with large nets", "This catches wild fish."],
+    ],
+    "A",
+    "About half of the fish and shellfish that people eat now comes from farms.",
+    "“Aqua” is water, and “-culture” is the same as in agriculture.",
+  ),
+  question(
+    "access",
+    1,
+    "easy",
+    "What is a food desert?",
+    [
+      [
+        "A dry region where no crops can grow",
+        "The term has nothing to do with climate.",
+      ],
+      ["A farm that has lost all of its soil", "This is land degradation."],
+      ["A country that exports most of its food", "This is an exporter."],
+      ["An area where fresh, affordable food is hard to get", null],
+    ],
+    "C",
+    "It is usually a poor city neighborhood or a rural area, far from a large grocery store, where many people have no car.",
+    "Think of a neighborhood with only a gas station shop.",
+  ),
+  question(
+    "choices",
+    1,
+    "easy",
+    "In community-supported agriculture, how do people get their food?",
+    [
+      ["They pay a farm in advance for a share of the harvest", null],
+      ["They receive it from the government", "This is food aid."],
+      ["They order it from a restaurant each week", "No farmer is directly involved."],
+      ["They grow all of it in their own yards", "This is home gardening."],
+    ],
+    "B",
+    "The farmer has money for seeds in the spring, and the members share the risk of a poor season.",
+    "How does the community support the farm?",
+  ),
+  question(
+    "innovations",
+    2,
+    "medium",
+    "Which is a common argument against genetically modified crops?",
+    [
+      ["They always produce smaller harvests", "Many produce larger ones."],
+      ["They cannot be grown outdoors", "They are grown on millions of acres."],
+      ["They may reduce the variety of crops", null],
+      ["They need more pesticide in every case", "Some were made to need less."],
+    ],
+    "A",
+    "If most farmers plant the same few seeds, a new disease could destroy a large part of the harvest.",
+    "What happens when everyone plants the same thing?",
+  ),
+  question(
+    "choices",
+    2,
+    "medium",
+    "How does fair trade try to help coffee farmers?",
+    [
+      ["It lets them sell only to people nearby", "The coffee is sold around the world."],
+      ["It gives them free land in rich countries", "It does not."],
+      ["It forbids the use of any machines", "This is not a part of it."],
+      ["It promises them a minimum price", null],
+    ],
+    "C",
+    "Buyers pay a little more, and farms have to meet rules about pay and the environment.",
+    "What is the greatest worry of someone who sells one crop on the world market?",
+  ),
+  question(
+    "access",
+    2,
+    "medium",
+    "A city grows outward, and houses cover the best farmland around it. Which challenge does this show?",
+    [
+      ["Growth of aquaculture on the coast", "This is about fish."],
+      ["Land lost to suburbanization", null],
+      ["Fair trade in coffee and cacao", "This is about prices for farmers."],
+      ["Salinization of the fields", "This is about salt in the soil."],
+    ],
+    "D",
+    "Cities often began beside good soil, so their growth covers some of the most productive land.",
+    "What was the land used for, and what is it used for now?",
+  ),
+  question(
+    "access",
+    3,
+    "hard",
+    "Which neighborhood in the table best fits the idea of a food desert?",
+    [
+      ["Neighborhood 1", "It has a store nearby, and most people have a car."],
+      ["Neighborhood 3", "The store is far away, but nearly everyone can drive there."],
+      ["Neighborhood 2", null],
+      ["Neighborhood 4", "Few people have a car, but the store is close."],
+    ],
+    "A",
+    "The store is 4 miles away, and 45 percent of the households have no car. Low income makes it worse.",
+    "Distance alone is not enough. Who can get to the store?",
+    stores,
+  ),
+  question(
+    "choices",
+    5,
+    "hard",
+    "A government pays farmers to grow corn. Which effect is most likely?",
+    [
+      ["Corn becomes cheaper than it would have been", null],
+      [
+        "Corn disappears from most processed foods",
+        "Cheap corn is used in more of them.",
+      ],
+      [
+        "Farmers in other countries can sell more corn",
+        "They have to compete with cheap corn.",
+      ],
+      ["Farmers grow less corn than before", "Payments encourage them to grow more."],
+    ],
+    "C",
+    "Subsidies change what is planted, what is eaten, and what farmers abroad can earn.",
+    "What happens to the price when more of something is produced?",
+  ),
+]);

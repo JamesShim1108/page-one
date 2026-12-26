@@ -1,0 +1,145 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const harvest = stimulus(
+  table(
+    "Women’s harvest per acre, as a percent of men’s (made up for practice)",
+    ["What the women have", "Harvest"],
+    [
+      ["Fewer tools and no training", "77%"],
+      ["The same seeds, tools, and training as men", "98%"],
+    ],
+  ),
+);
+
+export const bank = build("5.12", [
+  question(
+    "roles",
+    1,
+    "easy",
+    "In many parts of Africa south of the Sahara, who grows a large share of the food that families eat?",
+    [
+      ["Machines that are run by large companies", "Most farms there are small."],
+      ["Women, on small plots near home", null],
+      ["Workers who come from other continents", "Most of the farmers are local."],
+      ["Soldiers, as a part of their training", "This is not usual."],
+    ],
+    "A",
+    "Women do much of the planting, weeding, and harvesting, and also process and cook the food.",
+    "Think of subsistence farming and of who feeds the family.",
+  ),
+  question(
+    "barriers",
+    2,
+    "easy",
+    "Which barrier do many women farmers face?",
+    [
+      [
+        "They are not strong enough to do farm work all day",
+        "They already do much of the work.",
+      ],
+      ["They do not want to earn any money", "Many do."],
+      ["Their crops grow more slowly than men’s", "Crops do not know who planted them."],
+      ["They cannot own or inherit the land they work", null],
+    ],
+    "C",
+    "Without land in her own name, a farmer may not be able to get a loan.",
+    "What would a bank ask for before lending money?",
+  ),
+  question(
+    "roles",
+    2,
+    "easy",
+    "How do the roles of women usually change when farming becomes commercial and uses machines?",
+    [
+      ["Men often take over the paid field work", null],
+      ["They do all of the work with machines", "Men more often do this work."],
+      ["Their roles do not change at all", "They often change a great deal."],
+      [
+        "They always become the owners of the farms and machines",
+        "Ownership often stays with men.",
+      ],
+    ],
+    "B",
+    "The type of production affects who does what. Women may move into processing, packing, or unpaid work.",
+    "Who usually gets the training and the loan for a tractor?",
+  ),
+  question(
+    "barriers",
+    3,
+    "medium",
+    "In the table, what happens when women get the same seeds, tools, and training as men?",
+    [
+      ["Their harvest falls below that of the men", "It rises to 98 percent."],
+      ["Their harvest stays the same as before", "It rises from 77 percent."],
+      ["Their harvest becomes about equal to that of the men", null],
+      ["They stop farming and move to the city", "The table does not say this."],
+    ],
+    "A",
+    "The gap came from what the farmers had, and not from how well they farmed.",
+    "Compare 77 with 98.",
+    harvest,
+  ),
+  question(
+    "change",
+    2,
+    "medium",
+    "Why do many aid programs lend money to women in particular?",
+    [
+      ["Women always live closer to a bank", "They often live far from one."],
+      ["Men are not allowed to borrow money", "They are."],
+      ["Women do not have to pay the loans back to the lender", "They do."],
+      ["Women often spend it on food and school for children", null],
+    ],
+    "C",
+    "Small loans of this kind are called microloans. Studies disagree about how much they raise incomes.",
+    "Who gains when the lender chooses women?",
+  ),
+  question(
+    "change",
+    2,
+    "medium",
+    "How can education for girls affect farming in a region?",
+    [
+      [
+        "It makes the soil in the region less fertile",
+        "Education does not change the soil.",
+      ],
+      ["Women may learn new methods and earn more", null],
+      ["It has an effect only in cities", "Rural areas change too."],
+      ["It leads women to have more children", "It usually leads to fewer."],
+    ],
+    "D",
+    "It also tends to lower the birth rate, which links this topic to Unit 2.",
+    "What could someone do who can read, count, and keep records?",
+  ),
+  question(
+    "roles",
+    5,
+    "hard",
+    "In the United States, more than a third of farmers are women. In some countries, women do most of the farm work but own little land. What does this comparison show?",
+    [
+      ["Women’s work is the same all over the world", "The two cases differ."],
+      ["Only rich countries have many women who farm", "Women farm in every region."],
+      ["Women’s roles vary with place and type of farming", null],
+      ["Women cannot farm where machines are used", "Many U.S. women do."],
+    ],
+    "A",
+    "Avoid general claims about “women in agriculture.” Name the place and the type of farming.",
+    "Compare the two cases. What differs?",
+  ),
+  question(
+    "barriers",
+    1,
+    "hard",
+    "A government gives land titles to women as well as men. Which chain of effects is most likely?",
+    [
+      ["Easier loans, then better seeds, then more food", null],
+      ["Fewer farms, then more forest, then less trade", "Nothing leads to this."],
+      ["Higher taxes, then less land, then fewer women", "This does not follow."],
+      ["Less food, then fewer schools, then more poverty", "Titles usually help."],
+    ],
+    "C",
+    "With a title, a farmer can borrow, buy better inputs, and raise the harvest.",
+    "What can you do with proof that you own your land?",
+  ),
+]);

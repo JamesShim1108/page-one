@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.3", [
+  question(
+    "hearths",
+    2,
+    "easy",
+    "What does domestication mean?",
+    [
+      ["Moving animals to new pastures each season", "This is herding."],
+      ["Changing wild plants and animals for human use", null],
+      ["Trading food between two different regions", "This is exchange."],
+      ["Building permanent homes near a river", "This is settlement."],
+    ],
+    "A",
+    "People kept seeds from the best plants and bred the calmest animals, year after year.",
+    "How is a dog different from a wolf?",
+  ),
+  question(
+    "hearths",
+    1,
+    "easy",
+    "Where were wheat and barley first domesticated?",
+    [
+      ["Mexico and Central America", "Corn and beans come from there."],
+      [
+        "The islands of Southeast Asia",
+        "Rice, bananas, and chickens are linked with that part of the world.",
+      ],
+      ["The Andes of South America", "Potatoes come from there."],
+      ["The Fertile Crescent", null],
+    ],
+    "C",
+    "This region of Southwest Asia includes parts of today’s Iraq, Syria, and Turkey. Farming began there about 11,000 years ago.",
+    "Which name tells you that the soil was good?",
+  ),
+  question(
+    "exchange",
+    2,
+    "easy",
+    "Which food was unknown in Europe before the Columbian Exchange?",
+    [
+      ["Potatoes", null],
+      ["Beef and milk", "Cattle had been raised in Europe for thousands of years."],
+      [
+        "Olives and grapes",
+        "They have grown around the Mediterranean since ancient times.",
+      ],
+      [
+        "Wheat and barley",
+        "It came to Europe from Southwest Asia thousands of years earlier.",
+      ],
+    ],
+    "B",
+    "Potatoes come from the Andes. Tomatoes, corn, and chili peppers are also from the Americas.",
+    "Which one was first grown in the Americas?",
+  ),
+  question(
+    "hearths",
+    2,
+    "medium",
+    "Why do geographers think that farming began in several places and did not spread from only one?",
+    [
+      ["All early farmers grew the same crops", "They grew very different ones."],
+      [
+        "Early people sailed across every ocean",
+        "Regular ocean crossings came much later.",
+      ],
+      ["Distant regions had different first crops", null],
+      [
+        "Farming began everywhere in the same year",
+        "The dates differ by thousands of years.",
+      ],
+    ],
+    "A",
+    "Corn in Mexico, rice in China, and wheat in Southwest Asia point to separate hearths.",
+    "If it had spread from one place, what would you expect the first crops to be?",
+  ),
+  question(
+    "exchange",
+    2,
+    "medium",
+    "How did the Columbian Exchange affect the population of Europe and Asia in the long run?",
+    [
+      [
+        "It fell, because the new crops were poisonous",
+        "Some people feared this, but they were wrong.",
+      ],
+      ["It fell, because the farmers moved to the Americas", "Far too few people left."],
+      ["It did not change, because no one ate the new crops", "They became basic foods."],
+      ["It grew, because the new crops fed more people", null],
+    ],
+    "C",
+    "Potatoes and corn give many calories per acre, and they grow on land where wheat and rice do poorly.",
+    "What happens to a population when the same land can feed more people?",
+  ),
+  question(
+    "spread",
+    1,
+    "medium",
+    "Settlers brought wheat seeds with them from Europe to the Great Plains. What kind of diffusion is this?",
+    [
+      ["Hierarchical", "This spreads from important people or places to others."],
+      ["Relocation", null],
+      ["Stimulus", "This spreads an idea that changes along the way."],
+      ["Contagious", "This spreads from person to person nearby."],
+    ],
+    "D",
+    "The seeds moved because the people who carried them moved.",
+    "Did the idea travel by itself, or did people carry it with them?",
+  ),
+  question(
+    "exchange",
+    2,
+    "hard",
+    "Which was a result of the Columbian Exchange in the Americas and not in Europe?",
+    [
+      ["New foods led to a larger population", "This happened in Europe and Asia."],
+      ["Silver paid for wars and for trade", "Silver flowed out of the Americas."],
+      ["Diseases killed a large part of the people", null],
+      ["Tomatoes became part of the cooking", "The people of Mexico had long used them."],
+    ],
+    "A",
+    "Native Americans had no immunity to smallpox and measles. In many places, most of the people died.",
+    "Which way did the diseases travel?",
+  ),
+  question(
+    "spread",
+    2,
+    "hard",
+    "Rice was domesticated in Asia. By 1700, it was a major crop in South Carolina, grown by enslaved Africans who knew how to raise it. What does this add to the story of the exchange?",
+    [
+      ["Knowledge crossed the ocean along with crops", null],
+      ["Rice can grow without any human knowledge", "It took a great deal of skill."],
+      [
+        "The spread of crops was always voluntary",
+        "Enslaved people were forced to come.",
+      ],
+      [
+        "Crops spread only from the Americas to Europe",
+        "Rice went in another direction.",
+      ],
+    ],
+    "C",
+    "People carried skills as well as seeds, and many had no choice about going.",
+    "Who knew how to grow the rice?",
+  ),
+]);
