@@ -16057,6 +16057,1977 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-math-s17-001",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "A printer uses 3 cartridges of ink for every 1,050 pages. At this rate, x cartridges are needed for 2,800 pages, so 350x = 2,800. What is the value of x?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "Divide both sides by 350: x = 2,800/350 = 8.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-002",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "If 7(2x − 3) − 4(2x − 3) = 27, what is the value of 2x − 3?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Treat 2x − 3 as one quantity. Seven of them minus four of them is three of them, so 3(2x − 3) = 27 and 2x − 3 = 9. There is no need to find x.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-003",
+      "skillId": "math-linear-equations-one",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "−5/2"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "Then 9x + 6 = 12x − 5, which has one solution.",
+        "C": "The coefficient on the left is 3a and not a.",
+        "D": "This makes the constants equal and leaves one solution, x = 0."
+      },
+      "stem": "a(3x + 2) = 12x − 5\n\nIn the given equation, a is a constant. For which value of a does the equation have no solution?",
+      "explanation": "There is no solution when the x-terms match and the constants do not. The x-terms match when 3a = 12, so a = 4. Then 12x + 8 = 12x − 5, which is never true.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in one variable"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-004",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7m + 3b = 413"
+        },
+        {
+          "id": "B",
+          "text": "10(m + b) = 413"
+        },
+        {
+          "id": "C",
+          "text": "m + b = 413"
+        },
+        {
+          "id": "D",
+          "text": "3m + 7b = 413"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This gives each item the price of the other.",
+        "B": "This charges $10 for each item sold.",
+        "C": "This counts the items and not the dollars."
+      },
+      "stem": "A bakery sells muffins for $3 each and loaves of bread for $7 each. On Monday, it sold m muffins and b loaves of bread for a total of $413. Which equation represents this situation?",
+      "explanation": "The muffins bring in 3m dollars and the bread brings in 7b dollars. Together they make 3m + 7b = 413.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-005",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2x − 3y = 12"
+        },
+        {
+          "id": "B",
+          "text": "3x − 2y = 8"
+        },
+        {
+          "id": "C",
+          "text": "2x + 3y = 12"
+        },
+        {
+          "id": "D",
+          "text": "6x − 4y = 0"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "At (6, 0), the left side is 18.",
+        "C": "At (0, −4), the left side is −12.",
+        "D": "This line passes through the origin."
+      },
+      "stem": "In the xy-plane, line k passes through the points (0, −4) and (6, 0). Which equation defines line k?",
+      "explanation": "Test both points. In 2x − 3y = 12, the point (0, −4) gives 0 + 12 = 12, and the point (6, 0) gives 12 − 0 = 12. Both are true.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-006",
+      "skillId": "math-linear-equations-two",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "In the xy-plane, line p is defined by 5x − 2y = 9. Line q is perpendicular to line p and passes through the point (10, 1). What is the y-coordinate of the y-intercept of line q?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "Line p has a slope of 5/2, so line q has a slope of −2/5. From (10, 1), go back 10 units to x = 0. The value of y rises by 10(2/5) = 4, to 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-007",
+      "skillId": "math-linear-functions",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "The function f is defined by f(x) = 4x − 15. For what value of x is f(x) = 21?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Set 4x − 15 equal to 21. Then 4x = 36, and x = 9.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-008",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The cost of each day of the rental"
+        },
+        {
+          "id": "B",
+          "text": "The cost of a rental that lasts for 30 days"
+        },
+        {
+          "id": "C",
+          "text": "The number of days that a person can afford"
+        },
+        {
+          "id": "D",
+          "text": "The part of the cost that does not depend on the number of days"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This is 45, the number that is multiplied by d.",
+        "B": "This would be 45(30) + 30.",
+        "C": "The variable d stands for the number of days."
+      },
+      "stem": "The function C(d) = 45d + 30 gives the total cost, in dollars, of renting a kayak for d days. What is the best interpretation of the number 30 in this context?",
+      "explanation": "When d changes, 45d changes, and 30 stays the same. It is a fixed charge, such as a fee for a life jacket.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-009",
+      "skillId": "math-linear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "g(x) = −3x + 11"
+        },
+        {
+          "id": "B",
+          "text": "g(x) = 3x + 2"
+        },
+        {
+          "id": "C",
+          "text": "g(x) = −3x + 20"
+        },
+        {
+          "id": "D",
+          "text": "g(x) = −(1/3)x + 12"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "Here g(3) is 2, since 11 is the value at 3 and not at 0.",
+        "B": "Here g(8) is 26, but the values fall as x rises.",
+        "D": "The slope is upside down, so g(8) is not −4."
+      },
+      "stem": "For the linear function g, g(3) = 11 and g(8) = −4. Which equation defines g?",
+      "explanation": "The slope is (−4 − 11)/(8 − 3) = −3. Then 11 = −3(3) + b, so b = 20.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-010",
+      "skillId": "math-linear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "This is the number of minutes that it takes to empty the tank.",
+        "C": "This is the amount of water at the start.",
+        "D": "This is the number of minutes that it takes to remove 1 gallon."
+      },
+      "stem": "The graph shows the amount of water, in gallons, that is left in a tank x minutes after a pump is turned on. How many gallons does the pump remove each minute?",
+      "figure": {
+        "type": "plot",
+        "alt": "A line in the xy-plane that falls from (0, 60) to (15, 0).",
+        "x": {
+          "min": 0,
+          "max": 18,
+          "step": 3,
+          "label": "Minutes"
+        },
+        "y": {
+          "min": 0,
+          "max": 70,
+          "step": 10,
+          "label": "Gallons"
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                0,
+                60
+              ],
+              [
+                0.125,
+                59.5
+              ],
+              [
+                0.25,
+                59
+              ],
+              [
+                0.375,
+                58.5
+              ],
+              [
+                0.5,
+                58
+              ],
+              [
+                0.625,
+                57.5
+              ],
+              [
+                0.75,
+                57
+              ],
+              [
+                0.875,
+                56.5
+              ],
+              [
+                1,
+                56
+              ],
+              [
+                1.125,
+                55.5
+              ],
+              [
+                1.25,
+                55
+              ],
+              [
+                1.375,
+                54.5
+              ],
+              [
+                1.5,
+                54
+              ],
+              [
+                1.625,
+                53.5
+              ],
+              [
+                1.75,
+                53
+              ],
+              [
+                1.875,
+                52.5
+              ],
+              [
+                2,
+                52
+              ],
+              [
+                2.125,
+                51.5
+              ],
+              [
+                2.25,
+                51
+              ],
+              [
+                2.375,
+                50.5
+              ],
+              [
+                2.5,
+                50
+              ],
+              [
+                2.625,
+                49.5
+              ],
+              [
+                2.75,
+                49
+              ],
+              [
+                2.875,
+                48.5
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3.125,
+                47.5
+              ],
+              [
+                3.25,
+                47
+              ],
+              [
+                3.375,
+                46.5
+              ],
+              [
+                3.5,
+                46
+              ],
+              [
+                3.625,
+                45.5
+              ],
+              [
+                3.75,
+                45
+              ],
+              [
+                3.875,
+                44.5
+              ],
+              [
+                4,
+                44
+              ],
+              [
+                4.125,
+                43.5
+              ],
+              [
+                4.25,
+                43
+              ],
+              [
+                4.375,
+                42.5
+              ],
+              [
+                4.5,
+                42
+              ],
+              [
+                4.625,
+                41.5
+              ],
+              [
+                4.75,
+                41
+              ],
+              [
+                4.875,
+                40.5
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                5.125,
+                39.5
+              ],
+              [
+                5.25,
+                39
+              ],
+              [
+                5.375,
+                38.5
+              ],
+              [
+                5.5,
+                38
+              ],
+              [
+                5.625,
+                37.5
+              ],
+              [
+                5.75,
+                37
+              ],
+              [
+                5.875,
+                36.5
+              ],
+              [
+                6,
+                36
+              ],
+              [
+                6.125,
+                35.5
+              ],
+              [
+                6.25,
+                35
+              ],
+              [
+                6.375,
+                34.5
+              ],
+              [
+                6.5,
+                34
+              ],
+              [
+                6.625,
+                33.5
+              ],
+              [
+                6.75,
+                33
+              ],
+              [
+                6.875,
+                32.5
+              ],
+              [
+                7,
+                32
+              ],
+              [
+                7.125,
+                31.5
+              ],
+              [
+                7.25,
+                31
+              ],
+              [
+                7.375,
+                30.5
+              ],
+              [
+                7.5,
+                30
+              ],
+              [
+                7.625,
+                29.5
+              ],
+              [
+                7.75,
+                29
+              ],
+              [
+                7.875,
+                28.5
+              ],
+              [
+                8,
+                28
+              ],
+              [
+                8.125,
+                27.5
+              ],
+              [
+                8.25,
+                27
+              ],
+              [
+                8.375,
+                26.5
+              ],
+              [
+                8.5,
+                26
+              ],
+              [
+                8.625,
+                25.5
+              ],
+              [
+                8.75,
+                25
+              ],
+              [
+                8.875,
+                24.5
+              ],
+              [
+                9,
+                24
+              ],
+              [
+                9.125,
+                23.5
+              ],
+              [
+                9.25,
+                23
+              ],
+              [
+                9.375,
+                22.5
+              ],
+              [
+                9.5,
+                22
+              ],
+              [
+                9.625,
+                21.5
+              ],
+              [
+                9.75,
+                21
+              ],
+              [
+                9.875,
+                20.5
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                10.125,
+                19.5
+              ],
+              [
+                10.25,
+                19
+              ],
+              [
+                10.375,
+                18.5
+              ],
+              [
+                10.5,
+                18
+              ],
+              [
+                10.625,
+                17.5
+              ],
+              [
+                10.75,
+                17
+              ],
+              [
+                10.875,
+                16.5
+              ],
+              [
+                11,
+                16
+              ],
+              [
+                11.125,
+                15.5
+              ],
+              [
+                11.25,
+                15
+              ],
+              [
+                11.375,
+                14.5
+              ],
+              [
+                11.5,
+                14
+              ],
+              [
+                11.625,
+                13.5
+              ],
+              [
+                11.75,
+                13
+              ],
+              [
+                11.875,
+                12.5
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                12.125,
+                11.5
+              ],
+              [
+                12.25,
+                11
+              ],
+              [
+                12.375,
+                10.5
+              ],
+              [
+                12.5,
+                10
+              ],
+              [
+                12.625,
+                9.5
+              ],
+              [
+                12.75,
+                9
+              ],
+              [
+                12.875,
+                8.5
+              ],
+              [
+                13,
+                8
+              ],
+              [
+                13.125,
+                7.5
+              ],
+              [
+                13.25,
+                7
+              ],
+              [
+                13.375,
+                6.5
+              ],
+              [
+                13.5,
+                6
+              ],
+              [
+                13.625,
+                5.5
+              ],
+              [
+                13.75,
+                5
+              ],
+              [
+                13.875,
+                4.5
+              ],
+              [
+                14,
+                4
+              ],
+              [
+                14.125,
+                3.5
+              ],
+              [
+                14.25,
+                3
+              ],
+              [
+                14.375,
+                2.5
+              ],
+              [
+                14.5,
+                2
+              ],
+              [
+                14.625,
+                1.5
+              ],
+              [
+                14.75,
+                1
+              ],
+              [
+                14.875,
+                0.5
+              ],
+              [
+                15,
+                0
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "The tank loses 60 gallons in 15 minutes, so it loses 60/15 = 4 gallons each minute.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-011",
+      "skillId": "math-linear-systems",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A theater sold 210 tickets for a play. Adult tickets cost $12 each, and student tickets cost $7 each. The theater collected $2,070 in all. How many student tickets were sold?",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "explanation": "If all 210 had been adult tickets, the total would have been $2,520. That is $450 too much. Each student ticket brings in $5 less, so there were 450/5 = 90 student tickets.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-012",
+      "skillId": "math-linear-systems",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "−6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "−8"
+        },
+        {
+          "id": "D",
+          "text": "−9/2"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "The second equation is −4/3 of the first, and not −1 of it.",
+        "B": "This has the wrong sign, because the second equation is −4/3 of the first.",
+        "D": "This multiplies 6 by −3/4, which is the ratio upside down."
+      },
+      "stem": "6x − 9y = 15\nkx + 12y = −20\n\nIn the given system of equations, k is a constant. The system has infinitely many solutions. What is the value of k?",
+      "explanation": "Both equations must describe one line. Since 12 is −4/3 of −9, and −20 is −4/3 of 15, k must be −4/3 of 6, which is −8.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-013",
+      "skillId": "math-linear-systems",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "3x + y = 19\n3x − y = 5\n\nThe solution to the given system of equations is (x, y). What is the value of x?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Add the equations. The y-terms cancel, so 6x = 24 and x = 4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Systems of two linear equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-014",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "An elevator can hold at most 2,500 pounds. A worker who weighs 180 pounds wants to bring up boxes that weigh 65 pounds each. What is the greatest number of boxes that can go up with the worker in one trip?",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "explanation": "The boxes can weigh at most 2,500 − 180 = 2,320 pounds. Since 2,320/65 is about 35.7, there is room for 35 boxes. A 36th would be too much.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-015",
+      "skillId": "math-linear-inequalities",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "(3, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 4)"
+        },
+        {
+          "id": "C",
+          "text": "(2, 7)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 7)"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "The first inequality needs y to be greater than 5, and 5 is not.",
+        "B": "The first inequality needs y to be greater than 7.",
+        "C": "The second inequality needs y to be 6 or less."
+      },
+      "stem": "y > 2x − 1\ny ≤ −x + 8\n\nWhich point (x, y) is a solution to the given system of inequalities in the xy-plane?",
+      "explanation": "For (1, 7), the first inequality says 7 > 1, and the second says 7 ≤ 7. Both are true. A point on the line y = 2x − 1, such as (3, 5), is not a solution, because that inequality has no “or equal to.”",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-algebra",
+      "skillTitle": "Linear inequalities in one or two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-016",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4x²(2x − 3)"
+        },
+        {
+          "id": "B",
+          "text": "4x²(2x − 12)"
+        },
+        {
+          "id": "C",
+          "text": "4x(2x − 3)"
+        },
+        {
+          "id": "D",
+          "text": "−4x⁵"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "rationales": {
+        "B": "The second term must also be divided by 4.",
+        "C": "This is 8x² − 12x.",
+        "D": "Terms with different powers of x cannot be combined."
+      },
+      "stem": "Which expression is equivalent to 8x³ − 12x²?",
+      "explanation": "Both terms have a factor of 4x². Dividing each by 4x² leaves 2x − 3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-017",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The expression (3x − 5)(2x + 7) can be written as 6x² + bx − 35, where b is a constant. What is the value of b?",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "The x-terms come from 3x(7) = 21x and −5(2x) = −10x. Their sum is 11x, so b = 11.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-018",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8/(2x − 1)"
+        },
+        {
+          "id": "B",
+          "text": "(8x − 7)/((x − 2)(x + 1))"
+        },
+        {
+          "id": "C",
+          "text": "(8x − 1)/((x − 2)(x + 1))"
+        },
+        {
+          "id": "D",
+          "text": "15/((x − 2)(x + 1))"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "rationales": {
+        "A": "Fractions are not added by adding the tops and the bottoms.",
+        "C": "This multiplies each top by its own bottom.",
+        "D": "This is the product and not the sum."
+      },
+      "stem": "Which expression is equivalent to 3/(x − 2) + 5/(x + 1), where x > 2?",
+      "explanation": "Give both fractions the denominator (x − 2)(x + 1). The top becomes 3(x + 1) + 5(x − 2) = 3x + 3 + 5x − 10 = 8x − 7.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-019",
+      "skillId": "math-equivalent-expressions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "If x > 0 and √(x⁵) · √(x³) = xⁿ, where n is a constant, what is the value of n?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "The product is √(x⁵ · x³) = √(x⁸) = x⁴. In powers, x to the 5/2 times x to the 3/2 is x to the 8/2.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Equivalent expressions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-020",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "easy",
+      "format": "grid-in",
+      "stem": "(x − 7)² = 0\n\nWhat value of x is the solution to the given equation?",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "Only 0 has a square of 0, so x − 7 = 0 and x = 7.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-021",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "2x² − 7x − 15 = 0\n\nWhat is the positive solution to the given equation?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "The left side factors as (2x + 3)(x − 5). The solutions are −3/2 and 5, and the positive one is 5.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-022",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "−11"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "Then b² − 144 is 25, so there are two real solutions.",
+        "B": "Then b² − 144 is 0, so there is one real solution.",
+        "D": "Then b² − 144 is 81, so there are two real solutions."
+      },
+      "stem": "4x² + bx + 9 = 0\n\nIn the given equation, b is a constant. The equation has no real solutions. Which of the following could be the value of b?",
+      "explanation": "There are no real solutions when b² − 4(4)(9) is negative, which means b² < 144. So b must be between −12 and 12.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-023",
+      "skillId": "math-nonlinear-equations",
+      "difficulty": "hard",
+      "format": "grid-in",
+      "stem": "|2x − 9| = 15\n\nWhat is the sum of the solutions to the given equation?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Either 2x − 9 = 15, so x = 12, or 2x − 9 = −15, so x = −3. The sum is 12 + (−3) = 9.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear equations in one variable and systems of equations in two variables"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-024",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "easy",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "1,000"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "rationales": {
+        "A": "This multiplies 5, 2, and 3.",
+        "B": "This multiplies 5 by 2 first and then uses the exponent.",
+        "D": "This adds 5 and 8."
+      },
+      "stem": "The function f is defined by f(x) = 5 · 2ˣ. What is the value of f(3)?",
+      "explanation": "Work out the power first: 2³ = 8. Then 5 · 8 = 40.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-025",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "N(t) = 640(2)^(3t)"
+        },
+        {
+          "id": "B",
+          "text": "N(t) = 640(2)^(t/3)"
+        },
+        {
+          "id": "C",
+          "text": "N(t) = 640(3)^(t/2)"
+        },
+        {
+          "id": "D",
+          "text": "N(t) = 640 + 2t/3"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "rationales": {
+        "A": "This doubles three times in every hour.",
+        "C": "This triples the number every 2 hours.",
+        "D": "This adds the same small number each hour."
+      },
+      "stem": "A sample contains 640 bacteria. The number of bacteria doubles every 3 hours. Which function gives the number of bacteria after t hours?",
+      "explanation": "After 3 hours, the number should be 640(2), and after 6 hours, 640(2)(2). The exponent counts groups of 3 hours, so it is t/3.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-026",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "hard",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "rationales": {
+        "A": "This counts only the high point at (0, 3).",
+        "B": "This counts only the two outer points.",
+        "D": "A line a little lower than y = 3 would meet the curve four times."
+      },
+      "stem": "The graph of the function y = f(x) is shown. How many solutions does the equation f(x) = 3 have?",
+      "figure": {
+        "type": "plot",
+        "alt": "A curve in the xy-plane shaped like a letter W with rounded bottoms. It has low points at (−2, −1) and (2, −1) and a high point between them at (0, 3).",
+        "x": {
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "label": "x"
+        },
+        "y": {
+          "min": -2,
+          "max": 6,
+          "step": 1,
+          "label": "y"
+        },
+        "lines": [
+          {
+            "points": [
+              [
+                -3,
+                5.25
+              ],
+              [
+                -2.95,
+                4.5284
+              ],
+              [
+                -2.9,
+                3.862
+              ],
+              [
+                -2.85,
+                3.2488
+              ],
+              [
+                -2.8,
+                2.6864
+              ],
+              [
+                -2.75,
+                2.1729
+              ],
+              [
+                -2.7,
+                1.706
+              ],
+              [
+                -2.65,
+                1.2839
+              ],
+              [
+                -2.6,
+                0.9044
+              ],
+              [
+                -2.55,
+                0.5656
+              ],
+              [
+                -2.5,
+                0.2656
+              ],
+              [
+                -2.45,
+                0.0025
+              ],
+              [
+                -2.4,
+                -0.2256
+              ],
+              [
+                -2.35,
+                -0.4205
+              ],
+              [
+                -2.3,
+                -0.584
+              ],
+              [
+                -2.25,
+                -0.7178
+              ],
+              [
+                -2.2,
+                -0.8236
+              ],
+              [
+                -2.15,
+                -0.9031
+              ],
+              [
+                -2.1,
+                -0.958
+              ],
+              [
+                -2.05,
+                -0.9897
+              ],
+              [
+                -2,
+                -1
+              ],
+              [
+                -1.95,
+                -0.9902
+              ],
+              [
+                -1.9,
+                -0.962
+              ],
+              [
+                -1.85,
+                -0.9166
+              ],
+              [
+                -1.8,
+                -0.8556
+              ],
+              [
+                -1.75,
+                -0.7803
+              ],
+              [
+                -1.7,
+                -0.692
+              ],
+              [
+                -1.65,
+                -0.592
+              ],
+              [
+                -1.6,
+                -0.4816
+              ],
+              [
+                -1.55,
+                -0.362
+              ],
+              [
+                -1.5,
+                -0.2344
+              ],
+              [
+                -1.45,
+                -0.0999
+              ],
+              [
+                -1.4,
+                0.0404
+              ],
+              [
+                -1.35,
+                0.1854
+              ],
+              [
+                -1.3,
+                0.334
+              ],
+              [
+                -1.25,
+                0.4854
+              ],
+              [
+                -1.2,
+                0.6384
+              ],
+              [
+                -1.15,
+                0.7923
+              ],
+              [
+                -1.1,
+                0.946
+              ],
+              [
+                -1.05,
+                1.0989
+              ],
+              [
+                -1,
+                1.25
+              ],
+              [
+                -0.95,
+                1.3986
+              ],
+              [
+                -0.9,
+                1.544
+              ],
+              [
+                -0.85,
+                1.6855
+              ],
+              [
+                -0.8,
+                1.8224
+              ],
+              [
+                -0.75,
+                1.9541
+              ],
+              [
+                -0.7,
+                2.08
+              ],
+              [
+                -0.65,
+                2.1996
+              ],
+              [
+                -0.6,
+                2.3124
+              ],
+              [
+                -0.55,
+                2.4179
+              ],
+              [
+                -0.5,
+                2.5156
+              ],
+              [
+                -0.45,
+                2.6053
+              ],
+              [
+                -0.4,
+                2.6864
+              ],
+              [
+                -0.35,
+                2.7588
+              ],
+              [
+                -0.3,
+                2.822
+              ],
+              [
+                -0.25,
+                2.876
+              ],
+              [
+                -0.2,
+                2.9204
+              ],
+              [
+                -0.15,
+                2.9551
+              ],
+              [
+                -0.1,
+                2.98
+              ],
+              [
+                -0.05,
+                2.995
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0.05,
+                2.995
+              ],
+              [
+                0.1,
+                2.98
+              ],
+              [
+                0.15,
+                2.9551
+              ],
+              [
+                0.2,
+                2.9204
+              ],
+              [
+                0.25,
+                2.876
+              ],
+              [
+                0.3,
+                2.822
+              ],
+              [
+                0.35,
+                2.7588
+              ],
+              [
+                0.4,
+                2.6864
+              ],
+              [
+                0.45,
+                2.6053
+              ],
+              [
+                0.5,
+                2.5156
+              ],
+              [
+                0.55,
+                2.4179
+              ],
+              [
+                0.6,
+                2.3124
+              ],
+              [
+                0.65,
+                2.1996
+              ],
+              [
+                0.7,
+                2.08
+              ],
+              [
+                0.75,
+                1.9541
+              ],
+              [
+                0.8,
+                1.8224
+              ],
+              [
+                0.85,
+                1.6855
+              ],
+              [
+                0.9,
+                1.544
+              ],
+              [
+                0.95,
+                1.3986
+              ],
+              [
+                1,
+                1.25
+              ],
+              [
+                1.05,
+                1.0989
+              ],
+              [
+                1.1,
+                0.946
+              ],
+              [
+                1.15,
+                0.7923
+              ],
+              [
+                1.2,
+                0.6384
+              ],
+              [
+                1.25,
+                0.4854
+              ],
+              [
+                1.3,
+                0.334
+              ],
+              [
+                1.35,
+                0.1854
+              ],
+              [
+                1.4,
+                0.0404
+              ],
+              [
+                1.45,
+                -0.0999
+              ],
+              [
+                1.5,
+                -0.2344
+              ],
+              [
+                1.55,
+                -0.362
+              ],
+              [
+                1.6,
+                -0.4816
+              ],
+              [
+                1.65,
+                -0.592
+              ],
+              [
+                1.7,
+                -0.692
+              ],
+              [
+                1.75,
+                -0.7803
+              ],
+              [
+                1.8,
+                -0.8556
+              ],
+              [
+                1.85,
+                -0.9166
+              ],
+              [
+                1.9,
+                -0.962
+              ],
+              [
+                1.95,
+                -0.9902
+              ],
+              [
+                2,
+                -1
+              ],
+              [
+                2.05,
+                -0.9897
+              ],
+              [
+                2.1,
+                -0.958
+              ],
+              [
+                2.15,
+                -0.9031
+              ],
+              [
+                2.2,
+                -0.8236
+              ],
+              [
+                2.25,
+                -0.7178
+              ],
+              [
+                2.3,
+                -0.584
+              ],
+              [
+                2.35,
+                -0.4205
+              ],
+              [
+                2.4,
+                -0.2256
+              ],
+              [
+                2.45,
+                0.0025
+              ],
+              [
+                2.5,
+                0.2656
+              ],
+              [
+                2.55,
+                0.5656
+              ],
+              [
+                2.6,
+                0.9044
+              ],
+              [
+                2.65,
+                1.2839
+              ],
+              [
+                2.7,
+                1.706
+              ],
+              [
+                2.75,
+                2.1729
+              ],
+              [
+                2.8,
+                2.6864
+              ],
+              [
+                2.85,
+                3.2488
+              ],
+              [
+                2.9,
+                3.862
+              ],
+              [
+                2.95,
+                4.5284
+              ],
+              [
+                3,
+                5.25
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "explanation": "Draw the line y = 3. It meets the curve once on the left arm, once at the high point (0, 3), and once on the right arm.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-027",
+      "skillId": "math-nonlinear-functions",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "The function f is defined by f(x) = (x − 3)(x + 11). For what value of x does f(x) reach its minimum?",
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "explanation": "The graph crosses the x-axis at 3 and at −11. The lowest point of the parabola is halfway between them, at (3 − 11)/2 = −4.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-advanced",
+      "skillTitle": "Nonlinear functions"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-028",
+      "skillId": "math-percentages",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "After a 15% discount, a jacket costs $68. What was the price of the jacket, in dollars, before the discount?",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "The price after the discount is 85% of the old price. So 0.85p = 68, and p = 80. Adding 15% of 68 would give too little, because the 15% was taken from the larger price.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Percentages"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-029",
+      "skillId": "math-ratios-rates",
+      "difficulty": "medium",
+      "format": "single-select",
+      "choices": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "96.8"
+        },
+        {
+          "id": "C",
+          "text": "0.75"
+        },
+        {
+          "id": "D",
+          "text": "66"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "rationales": {
+        "B": "This multiplies by 5,280/3,600 instead of dividing.",
+        "C": "This is the speed in miles per minute.",
+        "D": "This does not change the units."
+      },
+      "stem": "A car travels at a constant speed of 66 feet per second. What is its speed in miles per hour? (1 mile = 5,280 feet)",
+      "explanation": "In one hour there are 3,600 seconds, so the car goes 66(3,600) = 237,600 feet. Divide by 5,280 feet per mile to get 45 miles.",
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-data-analysis",
+      "skillTitle": "Ratios, rates, proportional relationships, and units"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-math-s17-030",
+      "skillId": "math-circles",
+      "difficulty": "medium",
+      "format": "grid-in",
+      "stem": "A circle has a radius of 12 inches. An arc of the circle has a length of 5π inches. What is the measure, in degrees, of the central angle for this arc?",
+      "acceptedAnswers": [
+        "75"
+      ],
+      "explanation": "The whole circle is 2π(12) = 24π inches around. The arc is 5π/24π = 5/24 of it, and 5/24 of 360° is 75°.",
+      "tests": [
+        "sat"
+      ],
+      "sectionId": "math",
+      "domainId": "math-geometry-trig",
+      "skillTitle": "Circles"
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-math-s2-001",
       "skillId": "math-linear-functions",
       "difficulty": "medium",

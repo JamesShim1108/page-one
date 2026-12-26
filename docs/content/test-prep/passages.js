@@ -501,6 +501,42 @@ const allen = government(
   31994,
 );
 
+const muirMountains = source(
+  "John Muir",
+  "The Mountains of California",
+  1894,
+  "The Century Co.",
+  10012,
+);
+const addams = source(
+  "Jane Addams",
+  "Twenty Years at Hull-House",
+  1910,
+  "Macmillan",
+  1325,
+);
+const huxley = source(
+  "Thomas H. Huxley",
+  "Science & Education",
+  1893,
+  "D. Appleton and Company",
+  7150,
+);
+const dewey = source(
+  "John Dewey",
+  "The School and Society",
+  1899,
+  "University of Chicago Press",
+  53910,
+);
+const lincolnPapers = source(
+  "Abraham Lincoln",
+  "Letter to Joseph Hooker",
+  1863,
+  "The Papers and Writings of Abraham Lincoln, Volume 6",
+  2658,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -2385,5 +2421,124 @@ export const passages = [
       "Text 1 is from Charles Darwin’s 1881 book on earthworms. “Mould” here means soil.",
     text: "They periodically expose the mould to the air, and sift it so that no stones larger than the particles which they can swallow are left in it. They mingle the whole intimately together, like a gardener who prepares fine soil for his choicest plants.",
     source: darwin,
+  },
+  {
+    id: "tp-p-muir-treetop",
+    intro:
+      "The following text is from John Muir's 1894 book The Mountains of California. Muir has spent hours at the top of a tall tree in order to enjoy a windstorm.",
+    text: "When the storm began to abate, I dismounted and sauntered down through the calming woods. The storm-tones died away, and, turning toward the east, I beheld the countless hosts of the forests hushed and tranquil, towering above one another on the slopes of the hills like a devout audience. The setting sun filled them with amber light, and seemed to say, while they listened, “My peace I give unto you.”",
+    source: muirMountains,
+  },
+  {
+    id: "tp-p-muir-argali",
+    intro:
+      "The following text is from John Muir's 1894 book The Mountains of California. The argali is a large wild sheep of Asia. Georges Cuvier was a French naturalist.",
+    text: "Cuvier conjectures that since central Asia seems to be the region where the sheep first appeared, and from which it has been distributed, the argali may have been distributed over this continent from Asia by crossing Bering Strait on ice. This conjecture is not so ill founded as at first sight would appear; for the Strait is only about fifty miles wide, is interrupted by three islands, and is jammed with ice nearly every winter.",
+    source: muirMountains,
+  },
+  {
+    id: "tp-p-muir-ritter",
+    intro:
+      "The following text is from John Muir's 1894 book The Mountains of California. Muir is climbing a mountain by himself.",
+    text: "I thus made my way into a wilderness of crumbling spires and battlements, built together in bewildering combinations, and glazed in many places with a thin coating of ice, which I had to hammer off with stones. The situation was becoming gradually more perilous; but, having passed several dangerous spots, I dared not think of descending; for, so steep was the entire ascent, one would inevitably fall to the glacier in case a single misstep were made.",
+    source: muirMountains,
+  },
+  {
+    id: "tp-p-muir-silence",
+    intro:
+      "The following text is from John Muir's 1894 book The Mountains of California. Muir is looking out from the top of a mountain.",
+    text: "Standing here in the deep, brooding silence all the wilderness seems motionless, as if the work of creation were done. But in the midst of this outer steadfastness we know there is incessant motion and change. Ever and anon, avalanches are falling from yonder peaks. These cliff-bound glaciers, seemingly wedged and immovable, are flowing like water and grinding the rocks beneath them. The lakes are lapping their granite shores and wearing them away, and every one of these rills and young rivers is fretting the air into music, and carrying the mountains to the plains.",
+    source: muirMountains,
+  },
+  {
+    id: "tp-p-addams-inventor",
+    intro:
+      "The following text is from Jane Addams's 1910 book Twenty Years at Hull-House. Addams is describing a neighbor.",
+    text: "Still another of these impressive old women was an inveterate inventor. Although she had seen prosperous days in England, when we knew her, she subsisted largely upon the samples given away at the demonstration counters of the department stores, and on bits of food which she cooked on a coal shovel in the furnace of the apartment house whose basement back room she occupied. Although her inventions were not practicable, various experts to whom they were submitted always pronounced them suggestive and ingenious.",
+    source: addams,
+  },
+  {
+    id: "tp-p-addams-roses",
+    intro:
+      "The following text is from Jane Addams's 1910 book Twenty Years at Hull-House. An Italian woman has admired some roses at Hull-House, a community center in Chicago.",
+    text: "She would not believe for an instant that they had been grown in America. She said that she had lived in Chicago for six years and had never seen any roses, whereas in Italy she had seen them every summer in great profusion. During all that time, of course, the woman had lived within ten blocks of a florist's window; she had not been more than a five-cent car ride away from the public parks; but she had never dreamed of faring forth for herself, and no one had taken her. Her conception of America had been the untidy street in which she lived and had made her long struggle to adapt herself to American ways. But in spite of some untoward experiences, we were constantly impressed with the uniform kindness and courtesy we received.",
+    source: addams,
+  },
+  {
+    id: "tp-p-huxley-magnet",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education. Huxley is advising a teacher of science.",
+    text: "Don't be satisfied with telling him that a magnet attracts iron. Let him see that it does; let him feel the pull of the one upon the other for himself. And, especially, tell him that it is his duty to doubt until he is compelled, by the absolute authority of Nature, to believe that which is written in books. Pursue this discipline carefully and conscientiously, and you may make sure that, however scanty may be the measure of information which you have poured into the boy's mind, you have created an intellectual habit of priceless value in practical life.",
+    source: huxley,
+  },
+  {
+    id: "tp-p-huxley-revival",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education. The Renascence is the Renaissance.",
+    text: 'The period of the Renascence is commonly called that of the "Revival of Letters," as if the influences then brought to bear upon the mind of Western Europe had been wholly exhausted in the field of literature. I think it is very commonly forgotten that the revival of science, effected by the same agency, although less conspicuous, was not less momentous. In fact, the few and scattered students of nature of that day picked up the clue to her secrets exactly as it fell from the hands of the Greeks a thousand years before.',
+    source: huxley,
+  },
+  {
+    id: "tp-p-huxley-languages",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education. He is describing a new college.",
+    text: "Instruction in English, French, and German is provided, and thus the three greatest literatures of the modern world are made accessible to the student. French and German, and especially the latter language, are absolutely indispensable to those who desire full knowledge in any department of science.",
+    source: huxley,
+  },
+  {
+    id: "tp-p-huxley-candid",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education. Huxley is speaking in favor of teaching science in schools.",
+    text: "And this is one of the most important of questions, because my side (I am afraid I am a terribly candid friend) sometimes spoils its cause by going in for too much. There are other forms of culture beside physical science; and I should be profoundly sorry to see the fact forgotten, or even to observe a tendency to starve, or cripple, literary, or aesthetic, culture for the sake of science.",
+    source: huxley,
+  },
+  {
+    id: "tp-p-huxley-chess",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education.",
+    text: "The chess-board is the world, the pieces are the phenomena of the universe, the rules of the game are what we call the laws of Nature. The player on the other side is hidden from us. We know that his play is always fair, just and patient. But also we know, to our cost, that he never overlooks a mistake, or makes the smallest allowance for ignorance. To the man who plays well, the highest stakes are paid, with that sort of overflowing generosity with which the strong shows delight in strength. And one who plays ill is checkmated—without haste, but without remorse.",
+    source: huxley,
+  },
+  {
+    id: "tp-p-dewey-desks",
+    intro:
+      "The following text is from John Dewey's 1899 book The School and Society. Dewey was a philosopher who ran an experimental school in Chicago.",
+    text: "Some few years ago I was looking about the school supply stores in the city, trying to find desks and chairs which seemed thoroughly suitable from all points of view—artistic, hygienic, and educational—to the needs of the children. We had a good deal of difficulty in finding what we needed, and finally one dealer, more intelligent than the rest, made this remark: “I am afraid we have not what you want. You want something at which the children may work; these are all for listening.” That tells the story of the traditional education.",
+    source: dewey,
+  },
+  {
+    id: "tp-p-dewey-listening",
+    intro:
+      "The following text is from John Dewey's 1899 book The School and Society. Dewey has been describing the furniture of an ordinary classroom.",
+    text: "It is all made “for listening”—for simply studying lessons out of a book is only another kind of listening; it marks the dependency of one mind upon another. The attitude of listening means, comparatively speaking, passivity, absorption; that there are certain ready-made materials which are there, which have been prepared by the school superintendent, the board, the teacher, and of which the child is to take in as much as possible in the least possible time.",
+    source: dewey,
+  },
+  {
+    id: "tp-p-lincoln-hooker",
+    intro:
+      "The following text is from an 1863 letter by President Abraham Lincoln to Joseph Hooker, whom he has just made commander of an army.",
+    text: "I have placed you at the head of the Army of the Potomac. Of course I have done this upon what appear to me to be sufficient reasons, and yet I think it best for you to know that there are some things in regard to which I am not quite satisfied with you. I believe you to be a brave and skillful soldier, which of course I like. . . . You have confidence in yourself, which is a valuable if not an indispensable quality. You are ambitious, which within reasonable bounds does good rather than harm; but I think that during General Burnside's command of the army you have taken counsel of your ambition and thwarted him as much as you could, in which you did a great wrong to the country and to a most meritorious and honorable brother officer.",
+    source: lincolnPapers,
+  },
+  {
+    id: "tp-p-muir-ouzel",
+    intro:
+      "The following text is from John Muir's 1894 book The Mountains of California. The water ouzel is a small bird.",
+    text: "Among all the countless waterfalls I have met in the course of ten years’ exploration in the Sierra, whether among the icy peaks, or warm foot-hills, or in the profound yosemitic cañons of the middle region, not one was found without its Ouzel. No cañon is too cold for this little bird, none too lonely, provided it be rich in falling water. Find a fall, or cascade, or rushing rapid, anywhere upon a clear stream, and there you will surely find its complementary Ouzel, flitting about in the spray, diving in foaming eddies, whirling like a leaf among beaten foam-bells; ever vigorous and enthusiastic, yet self-contained, and neither seeking nor shunning your company.",
+    source: muirMountains,
+  },
+  {
+    id: "tp-p-huxley-bookwork",
+    intro:
+      "The following text is from Thomas H. Huxley's 1893 collection Science & Education. He is discussing men who begin to study medicine.",
+    text: "Not only are men trained in mere book-work, ignorant of what observation means, but the habit of learning from books alone begets a disgust of observation. The book-learned student will rather trust to what he sees in a book than to the witness of his own eyes.",
+    source: huxley,
+  },
+  {
+    id: "tp-p-thoreau-jackknife",
+    intro:
+      "The following text is from Henry David Thoreau's 1854 book Walden. Rodgers was a well-known maker of knives.",
+    text: "How could youths better learn to live than by at once trying the experiment of living? Methinks this would exercise their minds as much as mathematics. . . . Which would have advanced the most at the end of a month—the boy who had made his own jackknife from the ore which he had dug and smelted, reading as much as would be necessary for this—or the boy who had attended the lectures on metallurgy at the Institute in the meanwhile, and had received a Rodgers' penknife from his father?",
+    source: thoreau,
   },
 ];

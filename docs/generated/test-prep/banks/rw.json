@@ -16068,6 +16068,958 @@
     },
     {
       "schemaVersion": 1,
+      "id": "tp-rw-s17-001",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-muir-treetop",
+      "stem": "As used in the text, what does the word “abate” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "die down"
+        },
+        {
+          "id": "B",
+          "text": "move inland"
+        },
+        {
+          "id": "C",
+          "text": "grow stronger"
+        },
+        {
+          "id": "D",
+          "text": "change color"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Right after the storm begins to “abate,” its sounds have “died away” and the forests are “hushed.” So the storm is getting weaker.",
+      "rationales": {
+        "B": "The text describes the storm’s sounds as they fade, and not the direction of the storm.",
+        "C": "The next sentence says that the “storm-tones died away.”",
+        "D": "The color in the text comes from the setting sun."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-muir-treetop",
+        "intro": "The following text is from John Muir's 1894 book The Mountains of California. Muir has spent hours at the top of a tall tree in order to enjoy a windstorm.",
+        "text": "When the storm began to abate, I dismounted and sauntered down through the calming woods. The storm-tones died away, and, turning toward the east, I beheld the countless hosts of the forests hushed and tranquil, towering above one another on the slopes of the hills like a devout audience. The setting sun filled them with amber light, and seemed to say, while they listened, “My peace I give unto you.”",
+        "source": {
+          "author": "John Muir",
+          "title": "The Mountains of California",
+          "year": 1894,
+          "publication": "The Century Co.",
+          "url": "https://www.gutenberg.org/ebooks/10012",
+          "basis": "us-pre-1931",
+          "gutenberg": 10012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-002",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-muir-argali",
+      "stem": "As used in the text, what does the word “conjecture” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "a voyage by sea"
+        },
+        {
+          "id": "B",
+          "text": "a proven law of nature"
+        },
+        {
+          "id": "C",
+          "text": "a careless error"
+        },
+        {
+          "id": "D",
+          "text": "an educated guess"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "Cuvier reasons from where the sheep live to how they “may have” spread. This is a guess that is based on evidence.",
+      "rationales": {
+        "A": "The sheep are said to have crossed on ice, and “this conjecture” names an idea.",
+        "B": "The text says that the sheep “may have been” distributed this way, so nothing has been proved.",
+        "C": "Muir says that the idea is “not so ill founded” as it seems."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-muir-argali",
+        "intro": "The following text is from John Muir's 1894 book The Mountains of California. The argali is a large wild sheep of Asia. Georges Cuvier was a French naturalist.",
+        "text": "Cuvier conjectures that since central Asia seems to be the region where the sheep first appeared, and from which it has been distributed, the argali may have been distributed over this continent from Asia by crossing Bering Strait on ice. This conjecture is not so ill founded as at first sight would appear; for the Strait is only about fifty miles wide, is interrupted by three islands, and is jammed with ice nearly every winter.",
+        "source": {
+          "author": "John Muir",
+          "title": "The Mountains of California",
+          "year": 1894,
+          "publication": "The Century Co.",
+          "url": "https://www.gutenberg.org/ebooks/10012",
+          "basis": "us-pre-1931",
+          "gutenberg": 10012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-003",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-muir-ritter",
+      "blank": "perilous",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "familiar"
+        },
+        {
+          "id": "B",
+          "text": "perilous"
+        },
+        {
+          "id": "C",
+          "text": "tedious"
+        },
+        {
+          "id": "D",
+          "text": "solitary"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "D",
+      "explanation": "He has passed “dangerous spots,” and a “single misstep” would make him fall. His situation is becoming more dangerous.",
+      "rationales": {
+        "A": "Muir is in a “wilderness” of spires that he finds “bewildering.”",
+        "C": "One misstep would mean a fall to the glacier, so he is hardly bored.",
+        "D": "He has been alone from the start, so this could not be “gradually” changing."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-muir-ritter",
+        "intro": "The following text is from John Muir's 1894 book The Mountains of California. Muir is climbing a mountain by himself.",
+        "text": "I thus made my way into a wilderness of crumbling spires and battlements, built together in bewildering combinations, and glazed in many places with a thin coating of ice, which I had to hammer off with stones. The situation was becoming gradually more perilous; but, having passed several dangerous spots, I dared not think of descending; for, so steep was the entire ascent, one would inevitably fall to the glacier in case a single misstep were made.",
+        "source": {
+          "author": "John Muir",
+          "title": "The Mountains of California",
+          "year": 1894,
+          "publication": "The Century Co.",
+          "url": "https://www.gutenberg.org/ebooks/10012",
+          "basis": "us-pre-1931",
+          "gutenberg": 10012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-004",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-muir-silence",
+      "blank": "incessant",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "occasional"
+        },
+        {
+          "id": "B",
+          "text": "imaginary"
+        },
+        {
+          "id": "C",
+          "text": "incessant"
+        },
+        {
+          "id": "D",
+          "text": "harmful"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "A",
+      "explanation": "“But” sets the word against “motionless” and “steadfastness.” The examples show movement that never stops.",
+      "rationales": {
+        "A": "The glaciers, lakes, and streams in the examples never stop.",
+        "B": "He says that “we know” of the motion, and he gives real examples.",
+        "D": "The text shows the motion as natural, and nothing suggests that it does harm."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-muir-silence",
+        "intro": "The following text is from John Muir's 1894 book The Mountains of California. Muir is looking out from the top of a mountain.",
+        "text": "Standing here in the deep, brooding silence all the wilderness seems motionless, as if the work of creation were done. But in the midst of this outer steadfastness we know there is incessant motion and change. Ever and anon, avalanches are falling from yonder peaks. These cliff-bound glaciers, seemingly wedged and immovable, are flowing like water and grinding the rocks beneath them. The lakes are lapping their granite shores and wearing them away, and every one of these rills and young rivers is fretting the air into music, and carrying the mountains to the plains.",
+        "source": {
+          "author": "John Muir",
+          "title": "The Mountains of California",
+          "year": 1894,
+          "publication": "The Century Co.",
+          "url": "https://www.gutenberg.org/ebooks/10012",
+          "basis": "us-pre-1931",
+          "gutenberg": 10012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-005",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-addams-inventor",
+      "blank": "ingenious",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ingenious"
+        },
+        {
+          "id": "B",
+          "text": "profitable"
+        },
+        {
+          "id": "C",
+          "text": "ordinary"
+        },
+        {
+          "id": "D",
+          "text": "dangerous"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "B",
+      "explanation": "“Although” sets the experts’ view against the fact that the inventions could not be used. The word must be a compliment that goes with “suggestive.”",
+      "rationales": {
+        "B": "The inventions were “not practicable,” and the woman lived on free samples.",
+        "C": "“Although” calls for praise that balances the word “not.”",
+        "D": "“Although” leads us to expect a compliment and not a second complaint."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-addams-inventor",
+        "intro": "The following text is from Jane Addams's 1910 book Twenty Years at Hull-House. Addams is describing a neighbor.",
+        "text": "Still another of these impressive old women was an inveterate inventor. Although she had seen prosperous days in England, when we knew her, she subsisted largely upon the samples given away at the demonstration counters of the department stores, and on bits of food which she cooked on a coal shovel in the furnace of the apartment house whose basement back room she occupied. Although her inventions were not practicable, various experts to whom they were submitted always pronounced them suggestive and ingenious.",
+        "source": {
+          "author": "Jane Addams",
+          "title": "Twenty Years at Hull-House",
+          "year": 1910,
+          "publication": "Macmillan",
+          "url": "https://www.gutenberg.org/ebooks/1325",
+          "basis": "us-pre-1931",
+          "gutenberg": 1325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-006",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-addams-roses",
+      "stem": "As used in the text, what does the word “uniform” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "official"
+        },
+        {
+          "id": "B",
+          "text": "consistent"
+        },
+        {
+          "id": "C",
+          "text": "matching in dress"
+        },
+        {
+          "id": "D",
+          "text": "surprising"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "C",
+      "explanation": "The kindness is set against “some untoward experiences.” Apart from these few, it was the same from one person to the next.",
+      "rationales": {
+        "A": "The kindness comes from neighbors and not from an office.",
+        "C": "This is a common meaning of the word, but kindness does not wear clothes.",
+        "D": "It would explain why they were “impressed,” but the word itself describes the kindness."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-addams-roses",
+        "intro": "The following text is from Jane Addams's 1910 book Twenty Years at Hull-House. An Italian woman has admired some roses at Hull-House, a community center in Chicago.",
+        "text": "She would not believe for an instant that they had been grown in America. She said that she had lived in Chicago for six years and had never seen any roses, whereas in Italy she had seen them every summer in great profusion. During all that time, of course, the woman had lived within ten blocks of a florist's window; she had not been more than a five-cent car ride away from the public parks; but she had never dreamed of faring forth for herself, and no one had taken her. Her conception of America had been the untidy street in which she lived and had made her long struggle to adapt herself to American ways. But in spite of some untoward experiences, we were constantly impressed with the uniform kindness and courtesy we received.",
+        "source": {
+          "author": "Jane Addams",
+          "title": "Twenty Years at Hull-House",
+          "year": 1910,
+          "publication": "Macmillan",
+          "url": "https://www.gutenberg.org/ebooks/1325",
+          "basis": "us-pre-1931",
+          "gutenberg": 1325
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-007",
+      "skillId": "rw-words-in-context",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-huxley-magnet",
+      "blank": "scanty",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ancient"
+        },
+        {
+          "id": "B",
+          "text": "reliable"
+        },
+        {
+          "id": "C",
+          "text": "scanty"
+        },
+        {
+          "id": "D",
+          "text": "complete"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "“However” introduces a drawback: even if the boy has learned few facts, he has gained a habit of “priceless value.” The word must mean “small in amount.”",
+      "rationales": {
+        "A": "The age of the information is never raised.",
+        "B": "“However” calls for a weakness that the “habit of priceless value” makes up for.",
+        "D": "If the information were complete, the habit would have nothing to make up for."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-huxley-magnet",
+        "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education. Huxley is advising a teacher of science.",
+        "text": "Don't be satisfied with telling him that a magnet attracts iron. Let him see that it does; let him feel the pull of the one upon the other for himself. And, especially, tell him that it is his duty to doubt until he is compelled, by the absolute authority of Nature, to believe that which is written in books. Pursue this discipline carefully and conscientiously, and you may make sure that, however scanty may be the measure of information which you have poured into the boy's mind, you have created an intellectual habit of priceless value in practical life.",
+        "source": {
+          "author": "Thomas H. Huxley",
+          "title": "Science & Education",
+          "year": 1893,
+          "publication": "D. Appleton and Company",
+          "url": "https://www.gutenberg.org/ebooks/7150",
+          "basis": "us-pre-1931",
+          "gutenberg": 7150
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-008",
+      "skillId": "rw-words-in-context",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-huxley-revival",
+      "blank": "conspicuous",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "recent"
+        },
+        {
+          "id": "B",
+          "text": "valuable"
+        },
+        {
+          "id": "C",
+          "text": "difficult"
+        },
+        {
+          "id": "D",
+          "text": "conspicuous"
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "B",
+      "explanation": "The revival of science is “very commonly forgotten,” but it was just as important. So it was less noticeable, though “not less momentous.”",
+      "rationales": {
+        "A": "The two revivals took place in the same period and had “the same agency.”",
+        "B": "This would repeat “momentous,” and the sentence sets the two words against each other.",
+        "C": "Nothing in the text compares how hard the two revivals were."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-huxley-revival",
+        "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education. The Renascence is the Renaissance.",
+        "text": "The period of the Renascence is commonly called that of the \"Revival of Letters,\" as if the influences then brought to bear upon the mind of Western Europe had been wholly exhausted in the field of literature. I think it is very commonly forgotten that the revival of science, effected by the same agency, although less conspicuous, was not less momentous. In fact, the few and scattered students of nature of that day picked up the clue to her secrets exactly as it fell from the hands of the Greeks a thousand years before.",
+        "source": {
+          "author": "Thomas H. Huxley",
+          "title": "Science & Education",
+          "year": 1893,
+          "publication": "D. Appleton and Company",
+          "url": "https://www.gutenberg.org/ebooks/7150",
+          "basis": "us-pre-1931",
+          "gutenberg": 7150
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-009",
+      "skillId": "rw-words-in-context",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-huxley-languages",
+      "stem": "As used in the text, what does the word “indispensable” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "necessary"
+        },
+        {
+          "id": "B",
+          "text": "insulting"
+        },
+        {
+          "id": "C",
+          "text": "entertaining"
+        },
+        {
+          "id": "D",
+          "text": "mysterious"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "C",
+      "explanation": "Students who want “full knowledge in any department of science” must have these languages. So the languages are something that they cannot do without.",
+      "rationales": {
+        "B": "The text praises the teaching of these languages.",
+        "C": "Huxley’s reason is “full knowledge” of science and not pleasure.",
+        "D": "The languages are “made accessible,” so they are not hidden."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-huxley-languages",
+        "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education. He is describing a new college.",
+        "text": "Instruction in English, French, and German is provided, and thus the three greatest literatures of the modern world are made accessible to the student. French and German, and especially the latter language, are absolutely indispensable to those who desire full knowledge in any department of science.",
+        "source": {
+          "author": "Thomas H. Huxley",
+          "title": "Science & Education",
+          "year": 1893,
+          "publication": "D. Appleton and Company",
+          "url": "https://www.gutenberg.org/ebooks/7150",
+          "basis": "us-pre-1931",
+          "gutenberg": 7150
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-010",
+      "skillId": "rw-words-in-context",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-huxley-candid",
+      "stem": "As used in the text, what does the word “candid” most nearly mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "loyal"
+        },
+        {
+          "id": "B",
+          "text": "frank"
+        },
+        {
+          "id": "C",
+          "text": "silent"
+        },
+        {
+          "id": "D",
+          "text": "confused"
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "He supports his “side,” and yet he says that it “sometimes spoils its cause.” A friend who tells you your faults is a frank one.",
+      "rationales": {
+        "A": "He is loyal, but the word describes how he can say that his own side makes mistakes.",
+        "C": "He is speaking openly about a fault.",
+        "D": "He states clearly what he thinks is wrong."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Words in Context",
+      "passage": {
+        "id": "tp-p-huxley-candid",
+        "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education. Huxley is speaking in favor of teaching science in schools.",
+        "text": "And this is one of the most important of questions, because my side (I am afraid I am a terribly candid friend) sometimes spoils its cause by going in for too much. There are other forms of culture beside physical science; and I should be profoundly sorry to see the fact forgotten, or even to observe a tendency to starve, or cripple, literary, or aesthetic, culture for the sake of science.",
+        "source": {
+          "author": "Thomas H. Huxley",
+          "title": "Science & Education",
+          "year": 1893,
+          "publication": "D. Appleton and Company",
+          "url": "https://www.gutenberg.org/ebooks/7150",
+          "basis": "us-pre-1931",
+          "gutenberg": 7150
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-011",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-huxley-chess",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It explains the rules of a game and then tells the story of a famous match."
+        },
+        {
+          "id": "B",
+          "text": "It describes two kinds of players and then asks the reader which one is wiser."
+        },
+        {
+          "id": "C",
+          "text": "It sets out a comparison part by part and then shows what follows for those who play well or badly."
+        },
+        {
+          "id": "D",
+          "text": "It presents a common belief about nature and then gives evidence that the belief is false."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "First he says what the board, the pieces, the rules, and the hidden player stand for. Then he tells what happens to “the man who plays well” and to “one who plays ill.”",
+      "rationales": {
+        "A": "No real match is described, because the game stands for something else.",
+        "B": "Both kinds appear at the end, but the text asks the reader nothing.",
+        "D": "Huxley does not argue against a belief here."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-huxley-chess",
+        "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education.",
+        "text": "The chess-board is the world, the pieces are the phenomena of the universe, the rules of the game are what we call the laws of Nature. The player on the other side is hidden from us. We know that his play is always fair, just and patient. But also we know, to our cost, that he never overlooks a mistake, or makes the smallest allowance for ignorance. To the man who plays well, the highest stakes are paid, with that sort of overflowing generosity with which the strong shows delight in strength. And one who plays ill is checkmated—without haste, but without remorse.",
+        "source": {
+          "author": "Thomas H. Huxley",
+          "title": "Science & Education",
+          "year": 1893,
+          "publication": "D. Appleton and Company",
+          "url": "https://www.gutenberg.org/ebooks/7150",
+          "basis": "us-pre-1931",
+          "gutenberg": 7150
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-012",
+      "skillId": "rw-text-structure",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-dewey-desks",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To use a small event to make a larger point about schools"
+        },
+        {
+          "id": "B",
+          "text": "To advise teachers on where to buy the best school furniture"
+        },
+        {
+          "id": "C",
+          "text": "To argue that dealers know more about teaching than teachers do"
+        },
+        {
+          "id": "D",
+          "text": "To show that desks were once made with greater care than they are now"
+        }
+      ],
+      "answer": "A",
+      "nearMiss": "D",
+      "explanation": "The dealer’s remark about desks “for listening” turns, in the last sentence, into “the story of the traditional education.”",
+      "rationales": {
+        "B": "The search for desks fails, and Dewey names no store to use.",
+        "C": "One dealer was “more intelligent than the rest,” but he is not compared with teachers.",
+        "D": "The desks are criticized for their purpose and not for how they are made."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-dewey-desks",
+        "intro": "The following text is from John Dewey's 1899 book The School and Society. Dewey was a philosopher who ran an experimental school in Chicago.",
+        "text": "Some few years ago I was looking about the school supply stores in the city, trying to find desks and chairs which seemed thoroughly suitable from all points of view—artistic, hygienic, and educational—to the needs of the children. We had a good deal of difficulty in finding what we needed, and finally one dealer, more intelligent than the rest, made this remark: “I am afraid we have not what you want. You want something at which the children may work; these are all for listening.” That tells the story of the traditional education.",
+        "source": {
+          "author": "John Dewey",
+          "title": "The School and Society",
+          "year": 1899,
+          "publication": "University of Chicago Press",
+          "url": "https://www.gutenberg.org/ebooks/53910",
+          "basis": "us-pre-1931",
+          "gutenberg": 53910
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-013",
+      "skillId": "rw-central-ideas",
+      "difficulty": "medium",
+      "format": "single-select",
+      "passageId": "tp-p-dewey-listening",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Students learn more from books than they do from listening to a teacher."
+        },
+        {
+          "id": "B",
+          "text": "The usual way of teaching leaves students to take in what others have prepared."
+        },
+        {
+          "id": "C",
+          "text": "School boards and superintendents seldom agree with teachers about what children should learn."
+        },
+        {
+          "id": "D",
+          "text": "Children ought to be taught as much as possible in the shortest possible time."
+        }
+      ],
+      "answer": "B",
+      "nearMiss": "A",
+      "explanation": "Listening means “passivity,” and the material is “ready-made” by the superintendent, the board, and the teacher. The child only takes it in.",
+      "rationales": {
+        "A": "The text says that studying from a book “is only another kind of listening.”",
+        "C": "They are named together, and no disagreement is mentioned.",
+        "D": "Dewey describes this as part of the attitude that he is criticizing."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-information-ideas",
+      "skillTitle": "Central Ideas and Details",
+      "passage": {
+        "id": "tp-p-dewey-listening",
+        "intro": "The following text is from John Dewey's 1899 book The School and Society. Dewey has been describing the furniture of an ordinary classroom.",
+        "text": "It is all made “for listening”—for simply studying lessons out of a book is only another kind of listening; it marks the dependency of one mind upon another. The attitude of listening means, comparatively speaking, passivity, absorption; that there are certain ready-made materials which are there, which have been prepared by the school superintendent, the board, the teacher, and of which the child is to take in as much as possible in the least possible time.",
+        "source": {
+          "author": "John Dewey",
+          "title": "The School and Society",
+          "year": 1899,
+          "publication": "University of Chicago Press",
+          "url": "https://www.gutenberg.org/ebooks/53910",
+          "basis": "us-pre-1931",
+          "gutenberg": 53910
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-014",
+      "skillId": "rw-text-structure",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageId": "tp-p-lincoln-hooker",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It lists several rumors about a general and then explains why none of them is true."
+        },
+        {
+          "id": "B",
+          "text": "It describes a general’s victories and then warns him about the dangers of the next battle."
+        },
+        {
+          "id": "C",
+          "text": "It admits doubts about a general and then takes them back after considering his strengths."
+        },
+        {
+          "id": "D",
+          "text": "It credits a general with several good qualities and then blames him for how he used one of them."
+        }
+      ],
+      "answer": "D",
+      "nearMiss": "C",
+      "explanation": "Lincoln praises Hooker’s courage, skill, and confidence. He then grants that ambition can do good and says that Hooker’s ambition led him to do “a great wrong.”",
+      "rationales": {
+        "A": "Lincoln states what he himself thinks and denies nothing.",
+        "B": "No victories are mentioned, and neither is a coming battle.",
+        "C": "The strengths come first, and the sharpest criticism comes last."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-lincoln-hooker",
+        "intro": "The following text is from an 1863 letter by President Abraham Lincoln to Joseph Hooker, whom he has just made commander of an army.",
+        "text": "I have placed you at the head of the Army of the Potomac. Of course I have done this upon what appear to me to be sufficient reasons, and yet I think it best for you to know that there are some things in regard to which I am not quite satisfied with you. I believe you to be a brave and skillful soldier, which of course I like. . . . You have confidence in yourself, which is a valuable if not an indispensable quality. You are ambitious, which within reasonable bounds does good rather than harm; but I think that during General Burnside's command of the army you have taken counsel of your ambition and thwarted him as much as you could, in which you did a great wrong to the country and to a most meritorious and honorable brother officer.",
+        "source": {
+          "author": "Abraham Lincoln",
+          "title": "Letter to Joseph Hooker",
+          "year": 1863,
+          "publication": "The Papers and Writings of Abraham Lincoln, Volume 6",
+          "url": "https://www.gutenberg.org/ebooks/2658",
+          "basis": "us-pre-1931",
+          "gutenberg": 2658
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-015",
+      "skillId": "rw-text-structure",
+      "difficulty": "easy",
+      "format": "single-select",
+      "passageId": "tp-p-muir-ouzel",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To compare the ouzel with other birds of the mountains"
+        },
+        {
+          "id": "B",
+          "text": "To explain why the ouzel is becoming hard to find"
+        },
+        {
+          "id": "C",
+          "text": "To show how faithfully the ouzel lives beside falling water"
+        },
+        {
+          "id": "D",
+          "text": "To describe how Muir taught himself to climb waterfalls"
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "D",
+      "explanation": "“Not one was found without its Ouzel,” and at any fall or rapid “you will surely find” one.",
+      "rationales": {
+        "A": "No other bird is mentioned.",
+        "B": "Muir found one at every waterfall.",
+        "D": "Muir explores the range, but the text does not say how he climbs."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Text Structure and Purpose",
+      "passage": {
+        "id": "tp-p-muir-ouzel",
+        "intro": "The following text is from John Muir's 1894 book The Mountains of California. The water ouzel is a small bird.",
+        "text": "Among all the countless waterfalls I have met in the course of ten years’ exploration in the Sierra, whether among the icy peaks, or warm foot-hills, or in the profound yosemitic cañons of the middle region, not one was found without its Ouzel. No cañon is too cold for this little bird, none too lonely, provided it be rich in falling water. Find a fall, or cascade, or rushing rapid, anywhere upon a clear stream, and there you will surely find its complementary Ouzel, flitting about in the spray, diving in foaming eddies, whirling like a leaf among beaten foam-bells; ever vigorous and enthusiastic, yet self-contained, and neither seeking nor shunning your company.",
+        "source": {
+          "author": "John Muir",
+          "title": "The Mountains of California",
+          "year": 1894,
+          "publication": "The Century Co.",
+          "url": "https://www.gutenberg.org/ebooks/10012",
+          "basis": "us-pre-1931",
+          "gutenberg": 10012
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tp-rw-s17-016",
+      "skillId": "rw-cross-text",
+      "difficulty": "hard",
+      "format": "single-select",
+      "passageIds": [
+        "tp-p-huxley-bookwork",
+        "tp-p-thoreau-jackknife"
+      ],
+      "stem": "Based on the texts, both authors would most likely agree with which statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Students should give up reading books and learn a trade instead."
+        },
+        {
+          "id": "B",
+          "text": "Lectures are a better way to learn than books are."
+        },
+        {
+          "id": "C",
+          "text": "Direct experience teaches students something that instruction alone does not."
+        },
+        {
+          "id": "D",
+          "text": "Knowledge of science is more useful than knowledge of mathematics."
+        }
+      ],
+      "answer": "C",
+      "nearMiss": "B",
+      "explanation": "Huxley says that a student who learns “from books alone” does not trust “the witness of his own eyes.” Thoreau suggests that the boy who makes his own knife will have “advanced the most.”",
+      "rationales": {
+        "A": "Thoreau’s first boy reads “as much as would be necessary,” and Huxley objects only to learning from books “alone.”",
+        "B": "Thoreau favors the boy who made a knife over the one who “attended the lectures.”",
+        "D": "Thoreau mentions mathematics as an exercise for the mind, and neither author ranks the two."
+      },
+      "tests": [
+        "psat89",
+        "psat10",
+        "psatnmsqt",
+        "sat"
+      ],
+      "sectionId": "rw",
+      "domainId": "rw-craft-structure",
+      "skillTitle": "Cross-Text Connections",
+      "passages": [
+        {
+          "id": "tp-p-huxley-bookwork",
+          "intro": "The following text is from Thomas H. Huxley's 1893 collection Science & Education. He is discussing men who begin to study medicine.",
+          "text": "Not only are men trained in mere book-work, ignorant of what observation means, but the habit of learning from books alone begets a disgust of observation. The book-learned student will rather trust to what he sees in a book than to the witness of his own eyes.",
+          "source": {
+            "author": "Thomas H. Huxley",
+            "title": "Science & Education",
+            "year": 1893,
+            "publication": "D. Appleton and Company",
+            "url": "https://www.gutenberg.org/ebooks/7150",
+            "basis": "us-pre-1931",
+            "gutenberg": 7150
+          }
+        },
+        {
+          "id": "tp-p-thoreau-jackknife",
+          "intro": "The following text is from Henry David Thoreau's 1854 book Walden. Rodgers was a well-known maker of knives.",
+          "text": "How could youths better learn to live than by at once trying the experiment of living? Methinks this would exercise their minds as much as mathematics. . . . Which would have advanced the most at the end of a month—the boy who had made his own jackknife from the ore which he had dug and smelted, reading as much as would be necessary for this—or the boy who had attended the lectures on metallurgy at the Institute in the meanwhile, and had received a Rodgers' penknife from his father?",
+          "source": {
+            "author": "Henry David Thoreau",
+            "title": "Walden",
+            "year": 1854,
+            "publication": "Ticknor and Fields",
+            "url": "https://www.gutenberg.org/ebooks/205",
+            "basis": "us-pre-1931",
+            "gutenberg": 205
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "tp-rw-rs-001",
       "skillId": "rw-rhetorical-synthesis",
       "difficulty": "easy",
