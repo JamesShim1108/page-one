@@ -67,4 +67,15 @@ export const assets = [
     license: "Original work by Page One",
     variants: [{ file: "./assets/spider-soul-640.webp", width: 640, height: 349 }],
   },
+  {
+    id: "lit-compass",
+    title: "Donne’s compass",
+    file: "./assets/compass-1000.webp",
+    width: 1000,
+    height: 640,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/compass-640.webp", width: 640, height: 410 }],
+  },
 ];

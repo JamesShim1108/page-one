@@ -402,6 +402,26 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["gilman-wallpaper.txt"],
     label: "Project Gutenberg #1952 (Gilman, The Yellow Wallpaper)",
   },
+  "frost-stopping-": {
+    files: ["frost-new-hampshire.txt"],
+    label: "Project Gutenberg #58611 (Frost, New Hampshire, 1923)",
+  },
+  "frost-fire-": {
+    files: ["frost-new-hampshire.txt"],
+    label: "Project Gutenberg #58611 (Frost, New Hampshire, 1923)",
+  },
+  "mckay-": {
+    files: ["mckay-harlem-shadows.txt"],
+    label: "Project Gutenberg #64989 (McKay, Harlem Shadows, 1922)",
+  },
+  "blake-": {
+    files: ["blake-songs.txt"],
+    label: "Project Gutenberg #1934 (Blake, Songs of Innocence and of Experience)",
+  },
+  "donne-": {
+    files: ["donne-poems-1.txt"],
+    label: "Project Gutenberg #48688 (The Poems of John Donne, Volume 1)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

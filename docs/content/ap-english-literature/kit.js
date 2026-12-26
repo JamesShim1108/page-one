@@ -45,6 +45,11 @@ const kit = courseKit({
     7.3: "Place and Pace",
     7.4: "Two Accounts",
     7.5: "What Keeps Coming Back",
+    8.1: "Where the Pattern Breaks",
+    8.2: "Irony and Paradox",
+    8.3: "Two Ways to Read It",
+    8.4: "Comparisons That Surprise",
+    8.5: "Saying Something Larger",
   },
   frqStyle: {
     exam: "AP English Literature",

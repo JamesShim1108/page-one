@@ -11,8 +11,8 @@
     "sourceReview": "ced_review",
     "order": 15,
     "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
-    "readyTopicCount": 36,
-    "questionCount": 344,
+    "readyTopicCount": 41,
+    "questionCount": 394,
     "unitStates": [
       1,
       1,
@@ -21,7 +21,7 @@
       1,
       1,
       1,
-      0,
+      1,
       0
     ],
     "previewTopics": [
@@ -1420,19 +1420,198 @@
       "number": 8,
       "title": "Poetry III",
       "period": "Multiple-choice weighting 36–45% with Units 2 and 5",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read Frost, McKay, Blake, and Donne. Find where a pattern breaks, follow a strange comparison to its end, and leave room for a second reading.",
+      "quizzes": [
+        {
+          "id": "lit-8-practice",
+          "courseId": "lit",
+          "unitId": "lit-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-8-1",
+              "questionIds": [
+                "lit-8-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-8-2",
+              "questionIds": [
+                "lit-8-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-8-3",
+              "questionIds": [
+                "lit-8-3-q04"
+              ]
+            },
+            {
+              "topicId": "lit-8-4",
+              "questionIds": [
+                "lit-8-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-8-5",
+              "questionIds": [
+                "lit-8-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-8-1",
+              "questionIds": [
+                "lit-8-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-8-2",
+              "questionIds": [
+                "lit-8-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-8-3",
+              "questionIds": [
+                "lit-8-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-8-4",
+              "questionIds": [
+                "lit-8-4-q06"
+              ]
+            },
+            {
+              "topicId": "lit-8-5",
+              "questionIds": [
+                "lit-8-5-q06"
+              ]
+            },
+            {
+              "topicId": "lit-8-1",
+              "questionIds": [
+                "lit-8-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-8-2",
+              "questionIds": [
+                "lit-8-2-q08"
+              ]
+            },
+            {
+              "topicId": "lit-8-3",
+              "questionIds": [
+                "lit-8-3-q08"
+              ]
+            },
+            {
+              "topicId": "lit-8-4",
+              "questionIds": [
+                "lit-8-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-8-5",
+              "questionIds": [
+                "lit-8-5-q08"
+              ]
+            },
+            {
+              "topicId": "lit-8-1",
+              "questionIds": [
+                "lit-8-1-q10"
+              ]
+            },
+            {
+              "topicId": "lit-8-2",
+              "questionIds": [
+                "lit-8-2-q10"
+              ]
+            },
+            {
+              "topicId": "lit-8-3",
+              "questionIds": [
+                "lit-8-3-q10"
+              ]
+            },
+            {
+              "topicId": "lit-8-4",
+              "questionIds": [
+                "lit-8-4-q10"
+              ]
+            },
+            {
+              "topicId": "lit-8-5",
+              "questionIds": [
+                "lit-8-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-8-1-quiz",
+          "title": "Where the Pattern Breaks topic quiz"
+        },
+        {
+          "id": "lit-8-2-quiz",
+          "title": "Irony and Paradox topic quiz"
+        },
+        {
+          "id": "lit-8-3-quiz",
+          "title": "Two Ways to Read It topic quiz"
+        },
+        {
+          "id": "lit-8-4-quiz",
+          "title": "Comparisons That Surprise topic quiz"
+        },
+        {
+          "id": "lit-8-5-quiz",
+          "title": "Saying Something Larger topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "lit-8-1",
+        "courseId": "lit",
+        "unitId": "lit-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Where the Pattern Breaks",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "Frost’s poem hands a rhyme from each stanza to the next. In the last one, there is nobody left to hand it to."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-8-frq-1",
+          "title": "This cultured hell",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-8-frq-2",
+          "title": "What the tree was fed",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,
