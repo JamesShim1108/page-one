@@ -936,4 +936,72 @@ export const excerpts = {
     text: "If they be two, they are two so\n  As stiffe twin compasses are two,\nThy soule the fixt foot, makes no show\n  To move, but doth, if the'other doe.\n\nAnd though it in the center sit,\n  Yet when the other far doth rome,\nIt leanes, and hearkens after it,\n  And growes erect, as that comes home.\n\nSuch wilt thou be to mee, who must\n  Like th'other foot, obliquely runne;\nThy firmnes makes my circle just,\n  And makes me end, where I begunne.",
     note: "A “valediction” is a farewell. A “compass” here is a tool with two legs, used for drawing circles. This edition keeps the spelling of Donne’s time: “rome” is roam, “doth” is does, and “runne” is run. “Hearkens” means listens. “Obliquely” means at a slant. “Just” means perfect.",
   },
+  collinsProposal: {
+    id: "pride-collins-proposal",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 9: Longer Fiction or Drama III",
+    ced_review: "pending",
+    attribution:
+      "Jane Austen, Pride and Prejudice, 1813, Chapter 19. Mr. Collins, a clergyman who has known Elizabeth Bennet for a few days, asks her to marry him. The passage gives part of his speech and part of what follows her refusal.",
+    citation: "Jane Austen, Pride and Prejudice (1813). Project Gutenberg eBook #1342.",
+    text: "“My reasons for marrying are, first, that I think it a right thing for every clergyman in easy circumstances (like myself) to set the example of matrimony in his parish; secondly, that I am convinced it will add very greatly to my happiness; and, thirdly, which perhaps I ought to have mentioned earlier, that it is the particular advice and recommendation of the very noble lady whom I have the honour of calling patroness. . . .\n\n. . . As I must, therefore, conclude that you are not serious in your rejection of me, I shall choose to attribute it to your wish of increasing my love by suspense, according to the usual practice of elegant females.”\n\n“I do assure you, sir, that I have no pretensions whatever to that kind of elegance which consists in tormenting a respectable man. . . . My feelings in every respect forbid it. Can I speak plainer? Do not consider me now as an elegant female intending to plague you, but as a rational creature speaking the truth from her heart.”\n\n“You are uniformly charming!” cried he, with an air of awkward gallantry . . .",
+    note: "A “patroness” is a rich woman who has given him his position. “Attribute it to” means explain it by. “Pretensions” are claims. “Gallantry” is showy politeness toward women.",
+  },
+  elizabethLetter: {
+    id: "pride-elizabeth-letter",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 9: Longer Fiction or Drama III",
+    ced_review: "pending",
+    attribution:
+      "Jane Austen, Pride and Prejudice, 1813, Chapter 36. Elizabeth has always disliked Mr. Darcy and trusted Mr. Wickham. Darcy has written her a letter that shows that Wickham lied, and she has just read it for the second time.",
+    citation: "Jane Austen, Pride and Prejudice (1813). Project Gutenberg eBook #1342.",
+    text: "She grew absolutely ashamed of herself. Of neither Darcy nor Wickham could she think, without feeling that she had been blind, partial, prejudiced, absurd.\n\n“How despicably have I acted!” she cried. “I, who have prided myself on my discernment! I, who have valued myself on my abilities! who have often disdained the generous candour of my sister, and gratified my vanity in useless or blameless distrust. How humiliating is this discovery! Yet, how just a humiliation! Had I been in love, I could not have been more wretchedly blind. But vanity, not love, has been my folly. Pleased with the preference of one, and offended by the neglect of the other, on the very beginning of our acquaintance, I have courted prepossession and ignorance, and driven reason away where either were concerned. Till this moment, I never knew myself.”",
+    note: "“Discernment” is good judgment. “Candour” here means the habit of thinking well of people. “Gratified” means pleased. “Prepossession” means an opinion that is formed too early.",
+  },
+  hamletPrayer: {
+    id: "hamlet-prayer",
+    type: "source",
+    verse: true,
+    sourceType: "primary",
+    kind: "Tragedy",
+    source: "CED Unit 9: Longer Fiction or Drama III",
+    ced_review: "pending",
+    attribution:
+      "William Shakespeare, Hamlet, Act 3, Scene 3, written about 1600. Claudius, now king, secretly killed Hamlet’s father and married his mother. Hamlet has just made sure that he is guilty. He finds the King alone on his knees. The King does not see him.",
+    citation: "William Shakespeare, Hamlet. Project Gutenberg eBook #1524.",
+    text: "HAMLET.\nNow might I do it pat, now he is praying.\nAnd now I’ll do’t. And so he goes to heaven;\nAnd so am I reveng’d. That would be scann’d:\nA villain kills my father, and for that\nI, his sole son, do this same villain send\nTo heaven. O, this is hire and salary, not revenge.\nHe took my father grossly, full of bread,\nWith all his crimes broad blown, as flush as May;\nAnd how his audit stands, who knows save heaven?\nBut in our circumstance and course of thought,\n’Tis heavy with him. And am I then reveng’d,\nTo take him in the purging of his soul,\nWhen he is fit and season’d for his passage? No.\nUp, sword, and know thou a more horrid hent:\n. . .\n\nKING.\nMy words fly up, my thoughts remain below.\nWords without thoughts never to heaven go.",
+    note: "“Pat” means easily. “Would be scann’d” means has to be thought about. “Hire and salary” are payment for a service. “Grossly, full of bread” means without time to repent. “Audit” is his account with God. “Hent” means a time to act. Between the two parts, Hamlet leaves, and the King stands up.",
+  },
+  dollDoor: {
+    id: "ibsen-doll-door",
+    type: "source",
+    sourceType: "primary",
+    kind: "Play, translated from Norwegian",
+    source: "CED Unit 9: Longer Fiction or Drama III",
+    ced_review: "pending",
+    attribution:
+      "Henrik Ibsen, the end of A Doll’s House, 1879. Nora has been married to Torvald Helmer for eight years. She has told him that she is leaving him and their children in order to find out who she is.",
+    citation:
+      "Henrik Ibsen, A Doll's House (1879), in English translation. Project Gutenberg eBook #2542.",
+    text: "Helmer. May I write to you, Nora?\n\nNora. No—never. You must not do that.\n\nHelmer. But at least let me send you—\n\nNora. Nothing—nothing—\n\nHelmer. Let me help you if you are in want.\n\nNora. No. I can receive nothing from a stranger.\n\nHelmer. Nora—can I never be anything more than a stranger to you?\n\nNora (taking her bag). Ah, Torvald, the most wonderful thing of all would have to happen.\n\nHelmer. Tell me what that would be!\n\nNora. Both you and I would have to be so changed that—. Oh, Torvald, I don't believe any longer in wonderful things happening.\n\nHelmer. But I will believe in it. Tell me! So changed that—?\n\nNora. That our life together would be a real wedlock. Goodbye. (She goes out through the hall.)\n\nHelmer (sinks down on a chair at the door and buries his face in his hands). Nora! Nora! (Looks round, and rises.) Empty. She is gone. (A hope flashes across his mind.) The most wonderful thing of all—?\n\n(The sound of a door shutting is heard from below.)",
+    note: "“Wedlock” means marriage. “In want” means without enough money to live on.",
+  },
+  huckLetter: {
+    id: "huck-letter",
+    type: "source",
+    sourceType: "primary",
+    kind: "Novel",
+    source: "CED Unit 9: Longer Fiction or Drama III",
+    ced_review: "pending",
+    attribution:
+      "Mark Twain, Adventures of Huckleberry Finn, 1884, Chapter 31. Huck, a boy of about thirteen, has traveled down the Mississippi with Jim, a man who has escaped from slavery. Jim has been caught. Huck has been taught that helping him is a sin, and he has written a letter to tell Jim’s owner where he is.",
+    citation:
+      "Mark Twain, Adventures of Huckleberry Finn (1884). Project Gutenberg eBook #76.",
+    text: "I felt good and all washed clean of sin for the first time I had ever felt so in my life, and I knowed I could pray now. But I didn’t do it straight off, but laid the paper down and set there thinking . . . And got to thinking over our trip down the river; and I see Jim before me all the time: in the day and in the night-time, sometimes moonlight, sometimes storms, and we a-floating along, talking and singing and laughing. But somehow I couldn’t seem to strike no places to harden me against him, but only the other kind. I’d see him standing my watch on top of his’n, ’stead of calling me, so I could go on sleeping; and see him how glad he was when I come back out of the fog . . . and how good he always was . . .\n\nIt was a close place. I took it up, and held it in my hand. I was a-trembling, because I’d got to decide, forever, betwixt two things, and I knowed it. I studied a minute, sort of holding my breath, and then says to myself:\n\n“All right, then, I’ll go to hell”—and tore it up.\n\nIt was awful thoughts and awful words, but they was said. And I let them stay said; and never thought no more about reforming. I shoved the whole thing out of my head, and said I would take up wickedness again, which was in my line, being brung up to it, and the other warn’t.",
+    note: "“Standing my watch” means staying awake to guard the raft. “A close place” is a tight spot. “Betwixt” means between. “Reforming” means becoming a better person.",
+  },
 };

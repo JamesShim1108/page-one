@@ -50,6 +50,11 @@ const kit = courseKit({
     8.3: "Two Ways to Read It",
     8.4: "Comparisons That Surprise",
     8.5: "Saying Something Larger",
+    9.1: "The People Who Stay the Same",
+    9.2: "When Events Collide",
+    9.3: "Endings That Stay Open",
+    9.4: "A Narrator Who Changes",
+    9.5: "The Whole Work in Forty Minutes",
   },
   frqStyle: {
     exam: "AP English Literature",

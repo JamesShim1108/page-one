@@ -422,6 +422,18 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["donne-poems-1.txt"],
     label: "Project Gutenberg #48688 (The Poems of John Donne, Volume 1)",
   },
+  "pride-": {
+    files: ["austen-pride.txt"],
+    label: "Project Gutenberg #1342 (Austen, Pride and Prejudice)",
+  },
+  "hamlet-": {
+    files: ["shakespeare-hamlet.txt"],
+    label: "Project Gutenberg #1524 (Shakespeare, Hamlet)",
+  },
+  "huck-": {
+    files: ["twain-huck-finn.txt"],
+    label: "Project Gutenberg #76 (Twain, Adventures of Huckleberry Finn)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

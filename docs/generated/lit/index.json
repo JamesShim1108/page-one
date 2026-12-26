@@ -11,8 +11,8 @@
     "sourceReview": "ced_review",
     "order": 15,
     "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
-    "readyTopicCount": 41,
-    "questionCount": 394,
+    "readyTopicCount": 46,
+    "questionCount": 444,
     "unitStates": [
       1,
       1,
@@ -22,7 +22,7 @@
       1,
       1,
       1,
-      0
+      1
     ],
     "previewTopics": [
       {
@@ -1620,19 +1620,198 @@
       "number": 9,
       "title": "Longer Fiction or Drama III",
       "period": "Multiple-choice weighting 15–18% with Units 3 and 6",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read Austen, Shakespeare, Ibsen, and Twain. Use the people who never change, study a chance that is missed, listen to a door, and get ready for the last essay.",
+      "quizzes": [
+        {
+          "id": "lit-9-practice",
+          "courseId": "lit",
+          "unitId": "lit-9",
+          "title": "Unit 9 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lit-9-1",
+              "questionIds": [
+                "lit-9-1-q04"
+              ]
+            },
+            {
+              "topicId": "lit-9-2",
+              "questionIds": [
+                "lit-9-2-q04"
+              ]
+            },
+            {
+              "topicId": "lit-9-3",
+              "questionIds": [
+                "lit-9-3-q04"
+              ]
+            },
+            {
+              "topicId": "lit-9-4",
+              "questionIds": [
+                "lit-9-4-q04"
+              ]
+            },
+            {
+              "topicId": "lit-9-5",
+              "questionIds": [
+                "lit-9-5-q04"
+              ]
+            },
+            {
+              "topicId": "lit-9-1",
+              "questionIds": [
+                "lit-9-1-q06"
+              ]
+            },
+            {
+              "topicId": "lit-9-2",
+              "questionIds": [
+                "lit-9-2-q06"
+              ]
+            },
+            {
+              "topicId": "lit-9-3",
+              "questionIds": [
+                "lit-9-3-q06"
+              ]
+            },
+            {
+              "topicId": "lit-9-4",
+              "questionIds": [
+                "lit-9-4-q06"
+              ]
+            },
+            {
+              "topicId": "lit-9-5",
+              "questionIds": [
+                "lit-9-5-q06"
+              ]
+            },
+            {
+              "topicId": "lit-9-1",
+              "questionIds": [
+                "lit-9-1-q08"
+              ]
+            },
+            {
+              "topicId": "lit-9-2",
+              "questionIds": [
+                "lit-9-2-q08"
+              ]
+            },
+            {
+              "topicId": "lit-9-3",
+              "questionIds": [
+                "lit-9-3-q08"
+              ]
+            },
+            {
+              "topicId": "lit-9-4",
+              "questionIds": [
+                "lit-9-4-q08"
+              ]
+            },
+            {
+              "topicId": "lit-9-5",
+              "questionIds": [
+                "lit-9-5-q08"
+              ]
+            },
+            {
+              "topicId": "lit-9-1",
+              "questionIds": [
+                "lit-9-1-q10"
+              ]
+            },
+            {
+              "topicId": "lit-9-2",
+              "questionIds": [
+                "lit-9-2-q10"
+              ]
+            },
+            {
+              "topicId": "lit-9-3",
+              "questionIds": [
+                "lit-9-3-q10"
+              ]
+            },
+            {
+              "topicId": "lit-9-4",
+              "questionIds": [
+                "lit-9-4-q10"
+              ]
+            },
+            {
+              "topicId": "lit-9-5",
+              "questionIds": [
+                "lit-9-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lit-9-1-quiz",
+          "title": "The People Who Stay the Same topic quiz"
+        },
+        {
+          "id": "lit-9-2-quiz",
+          "title": "When Events Collide topic quiz"
+        },
+        {
+          "id": "lit-9-3-quiz",
+          "title": "Endings That Stay Open topic quiz"
+        },
+        {
+          "id": "lit-9-4-quiz",
+          "title": "A Narrator Who Changes topic quiz"
+        },
+        {
+          "id": "lit-9-5-quiz",
+          "title": "The Whole Work in Forty Minutes topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "lit-9-1",
+        "courseId": "lit",
+        "unitId": "lit-9",
+        "order": 1,
+        "code": "9.1",
+        "title": "The People Who Stay the Same",
+        "period": "Unit 9",
+        "status": "ready",
+        "summary": "Mr. Collins proposes in numbered points. Elizabeth reads a letter twice. Only one of them will ever be wrong and know it."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lit-9-frq-1",
+          "title": "The thing that did not happen",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lit-9-frq-2",
+          "title": "A close place",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     }
   ]
 }
