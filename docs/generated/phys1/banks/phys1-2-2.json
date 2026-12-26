@@ -1,0 +1,665 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-2",
+    "courseId": "phys1",
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "quizzes": [
+      {
+        "id": "phys1-2-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-2-1-quiz",
+        "title": "Systems and Center of Mass topic quiz"
+      },
+      {
+        "id": "phys1-2-2-quiz",
+        "title": "Forces and Free-Body Diagrams topic quiz"
+      },
+      {
+        "id": "phys1-2-3-quiz",
+        "title": "Newton’s Third Law topic quiz"
+      },
+      {
+        "id": "phys1-2-4-quiz",
+        "title": "Newton’s First Law topic quiz"
+      },
+      {
+        "id": "phys1-2-5-quiz",
+        "title": "Newton’s Second Law topic quiz"
+      },
+      {
+        "id": "phys1-2-6-quiz",
+        "title": "Gravitational Force topic quiz"
+      },
+      {
+        "id": "phys1-2-7-quiz",
+        "title": "Kinetic and Static Friction topic quiz"
+      },
+      {
+        "id": "phys1-2-8-quiz",
+        "title": "Spring Forces topic quiz"
+      },
+      {
+        "id": "phys1-2-9-quiz",
+        "title": "Circular Motion topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "phys1-2-1",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Systems and Center of Mass",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-2-frq-1",
+        "title": "Two blocks and a pulley",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-2-frq-2",
+        "title": "Around the banked curve",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-2-2",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 2,
+    "code": "2.2",
+    "title": "Forces and Free-Body Diagrams",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "One dot, a few arrows, and nothing else. A correct free-body diagram is most of the solution."
+  },
+  "framework": null,
+  "contentRevision": "e0f314400f979854",
+  "questions": [
+    {
+      "id": "phys1-2-2-q01",
+      "topicId": "phys1-2-2",
+      "concept": "forces",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball is moving up through the air after it has left your hand. Ignore air resistance. Which forces act on the ball?",
+      "choices": [
+        "Gravity and the force of the throw",
+        "Gravity only",
+        "No force, until the ball starts to fall",
+        "The force of the throw only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The only object that still acts on the ball is Earth.",
+      "choiceExplanations": [
+        "The hand no longer touches the ball, so it exerts no force.",
+        "The only object that still acts on the ball is Earth.",
+        "Gravity acts on the way up as well. It is what slows the ball down.",
+        "The throw is over, and Earth still pulls."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "For each force, name the object that exerts it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-2-q02",
+      "topicId": "phys1-2-2",
+      "concept": "draw",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "What does the free-body diagram of a lamp that hangs at rest from a cord show?",
+      "choices": [
+        "Gravity down, and the lamp’s pull on the cord",
+        "Only gravity down",
+        "Gravity down, a normal force up, and tension up",
+        "Gravity down, and tension up"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Two objects act on the lamp: Earth and the cord. The arrows have the same length, because the lamp is at rest.",
+      "choiceExplanations": [
+        "That second force acts on the cord, not on the lamp.",
+        "Then the lamp would fall.",
+        "The lamp touches only the cord, so there is no normal force.",
+        "Two objects act on the lamp: Earth and the cord. The arrows have the same length, because the lamp is at rest."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What touches the lamp?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-2-q03",
+      "topicId": "phys1-2-2",
+      "concept": "ramp",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A box with a weight of 80 N rests on a ramp that makes a 30° angle with the ground. What is the component of the weight along the ramp?",
+      "choices": [
+        "40 N",
+        "80 N",
+        "46 N",
+        "69 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The part along the ramp is mg sin θ = 80 sin 30° = 40 N.",
+      "choiceExplanations": [
+        "The part along the ramp is mg sin θ = 80 sin 30° = 40 N.",
+        "This is the full weight, which points straight down.",
+        "This is 80 tan 30°.",
+        "This is 80 cos 30°, the part into the ramp."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "On a flat surface the part along it would be zero. Which function gives zero at 0°?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-2-q04",
+      "topicId": "phys1-2-2",
+      "concept": "draw",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The diagram shows all the forces on a crate that is on a level floor. Which motion fits the diagram?",
+      "choices": [
+        "The crate speeds up to the right.",
+        "The crate slows down as it moves to the right.",
+        "The crate moves right at a constant speed.",
+        "The crate rises from the floor."
+      ],
+      "correctAnswer": 2,
+      "explanation": "All the forces balance, so the velocity is constant. The crate could also be at rest.",
+      "choiceExplanations": [
+        "Then the push would have to be longer than friction.",
+        "Then friction would have to be longer than the push.",
+        "All the forces balance, so the velocity is constant. The crate could also be at rest.",
+        "Then the normal force would have to be longer than gravity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the lengths of the opposite arrows.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Forces on a crate",
+          "alt": "A dot with four arrows. The normal force up and gravity down have the same length. A push to the right and friction to the left have the same length.",
+          "window": {
+            "x": [
+              -5.717,
+              5.717
+            ],
+            "y": [
+              -3.5,
+              3.5
+            ]
+          },
+          "axes": false,
+          "tickLabels": false,
+          "grid": false,
+          "height": 280,
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                0,
+                2.6
+              ],
+              "arrow": true,
+              "label": "F_N",
+              "labelPosition": "e"
+            },
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                0,
+                -2.6
+              ],
+              "arrow": true,
+              "label": "F_g",
+              "labelPosition": "e"
+            },
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2.6,
+                0
+              ],
+              "arrow": true,
+              "label": "push",
+              "labelAt": 2.6,
+              "labelPosition": "ne"
+            },
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                -2.6,
+                0
+              ],
+              "arrow": true,
+              "label": "F_f",
+              "labelAt": -2.6,
+              "labelPosition": "nw"
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "phys1-2-2-q05",
+      "topicId": "phys1-2-2",
+      "concept": "forces",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "On the microscopic level, what are contact forces such as the normal force and friction?",
+      "choices": [
+        "Gravitational forces between the atoms of the two surfaces",
+        "Forces that act without any interaction between particles",
+        "Magnetic forces that act only between metals",
+        "Electric forces between the atoms of the two surfaces"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When surfaces touch, the electric forces between their atoms add up to the forces that we notice.",
+      "choiceExplanations": [
+        "Gravity between atoms is far too weak to matter.",
+        "Every force comes from an interaction.",
+        "Wood and rubber exert contact forces too.",
+        "When surfaces touch, the electric forces between their atoms add up to the forces that we notice."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which basic force acts between charged particles in atoms?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-2-q06",
+      "topicId": "phys1-2-2",
+      "concept": "ramp",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A block slides down a ramp with friction. In which direction does the normal force on the block point?",
+      "choices": [
+        "Straight up, opposite to gravity",
+        "At a right angle to the ramp, away from it",
+        "Down along the ramp, with the motion",
+        "Up along the ramp, against the motion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Normal” means perpendicular. The surface can push only away from itself.",
+      "choiceExplanations": [
+        "That holds only on a level surface.",
+        "“Normal” means perpendicular. The surface can push only away from itself.",
+        "No contact force pushes the block down the ramp.",
+        "This is the direction of friction."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does the word normal mean in geometry?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-2-q07",
+      "topicId": "phys1-2-2",
+      "concept": "draw",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A student draws the free-body diagram of a box on a ramp with these arrows: F_g, F_N, F_f, mg sin θ, and mg cos θ. What should she change?",
+      "choices": [
+        "Add an arrow for the motion down the ramp.",
+        "Remove F_N, because it is part of mg cos θ.",
+        "Remove mg sin θ and mg cos θ, because they are parts of F_g.",
+        "Remove F_g, because its parts are already there."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A free-body diagram shows each force once. The components belong in the equations or in a separate sketch.",
+      "choiceExplanations": [
+        "Motion is not a force.",
+        "The normal force is a force of its own, from the ramp.",
+        "A free-body diagram shows each force once. The components belong in the equations or in a separate sketch.",
+        "Keep the real force, and take out its parts."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which arrows count the same force twice?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-2-q08",
+      "topicId": "phys1-2-2",
+      "concept": "draw",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A child pulls a 4 kg wagon on level ground with a force of 20 N at 60° above the horizontal. How large is the vertical component of the pull, and what does it do to the normal force?",
+      "choices": [
+        "17 N, and it makes the normal force smaller",
+        "17 N, and it makes the normal force larger",
+        "10 N, and it makes the normal force smaller",
+        "10 N, and it makes the normal force larger"
+      ],
+      "correctAnswer": 0,
+      "explanation": "20 sin 60° = 17 N up. The ground now needs to push with only 40 − 17 = 23 N.",
+      "choiceExplanations": [
+        "20 sin 60° = 17 N up. The ground now needs to push with only 40 − 17 = 23 N.",
+        "The size is right. An upward pull takes over some of the floor’s job.",
+        "The effect is right, but 20 cos 60° = 10 N is the horizontal part.",
+        "10 N is the horizontal part, and an upward pull makes the normal force smaller."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which side of the triangle is across from the 60° angle?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-2-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-2",
+      "title": "Topic 2.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-2-2-q01",
+        "phys1-2-2-q02",
+        "phys1-2-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-2-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-2",
+      "title": "Forces and Free-Body Diagrams topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-2-2-q04",
+        "phys1-2-2-q05",
+        "phys1-2-2-q06",
+        "phys1-2-2-q07",
+        "phys1-2-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "forces": {
+      "id": "forces",
+      "title": "A force has two ends",
+      "section": "forces",
+      "topicId": "phys1-2-2"
+    },
+    "draw": {
+      "id": "draw",
+      "title": "Draw a free-body diagram",
+      "section": "draw",
+      "topicId": "phys1-2-2"
+    },
+    "ramp": {
+      "id": "ramp",
+      "title": "Tilt the axes on a ramp",
+      "section": "ramp",
+      "topicId": "phys1-2-2"
+    }
+  },
+  "assets": {}
+}

@@ -78,7 +78,7 @@ function build(node) {
     power.append(unseen("^("), ...inside(node.inside), unseen(")"));
     return [power];
   }
-  if (node.type === "base") {
+  if (node.type === "base" || node.type === "index") {
     const base = element("math-base");
     base.append(unseen("_"), ...inside(node.inside));
     return [base];

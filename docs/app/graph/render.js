@@ -28,6 +28,7 @@
 //   rectangles: [{ expr: "x^2", from: 0, to: 2, count: "n", rule: "left" }],
 //                                                 left, right, midpoint, or trapezoid sum
 //   segments: [{ from: [1, 1], to: [3, 9], dashed: true, label: "slope 4", labelAt: 2 }],
+//                                                 arrow: true puts a head on the end
 //   asymptotes: [{ x: 2 }, { y: 1 }, { slope: 2, intercept: 0 }],
 //   points: [{ at: [2, 4], open: true, label: "(2, 4)", position: "ne" }],
 //                                                 mark: false shows the label alone
@@ -54,6 +55,13 @@ const escapeXml = (value) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+
+// F_net and v_y put the letters after the underscore below the line.
+const lowered = (text) =>
+  escapeXml(text).replace(
+    /([A-Za-zα-ωΑ-Ω])_([A-Za-z]{1,4})(?![\w])/gu,
+    '$1<tspan class="graph-index" dy="4">$2</tspan><tspan dy="-4">\u200b</tspan>',
+  );
 
 function hashText(text) {
   let hash = 2166136261;
@@ -382,7 +390,7 @@ const LABEL_OFFSETS = {
 
 function labelText(text, x, y, position, className) {
   const [dx, dy, anchor] = LABEL_OFFSETS[position] || LABEL_OFFSETS.ne;
-  return `<text class="${className}" x="${r2(x + dx)}" y="${r2(y + dy)}" text-anchor="${anchor}">${escapeXml(text)}</text>`;
+  return `<text class="${className}" x="${r2(x + dx)}" y="${r2(y + dy)}" text-anchor="${anchor}">${lowered(text)}</text>`;
 }
 
 // True when the figure gets live controls: tracing needs a scale to read, so a
@@ -473,11 +481,11 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
   const axisLabels = { x: "x", y: "y", ...(block.axisLabels || {}) };
   if (showAxes)
     parts.push(
-      `<text class="graph-axis-label" x="${MARGIN.left + plotW - 4}" y="${r2((xAxisY ?? MARGIN.top + plotH) - 6)}" text-anchor="end">${escapeXml(axisLabels.x)}</text>`,
+      `<text class="graph-axis-label" x="${MARGIN.left + plotW - 4}" y="${r2((xAxisY ?? MARGIN.top + plotH) - 6)}" text-anchor="end">${lowered(axisLabels.x)}</text>`,
     );
   if (showAxes)
     parts.push(
-      `<text class="graph-axis-label" x="${r2((yAxisX ?? MARGIN.left) + 6)}" y="${MARGIN.top + 13}" text-anchor="start">${escapeXml(axisLabels.y)}</text>`,
+      `<text class="graph-axis-label" x="${r2((yAxisX ?? MARGIN.left) + 6)}" y="${MARGIN.top + 13}" text-anchor="start">${lowered(axisLabels.y)}</text>`,
     );
 
   // Everything plotted is clipped to the frame.
@@ -551,6 +559,18 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
       ),
     );
   };
+
+  // An arrow points to the end of its segment, such as a force or a velocity.
+  for (const segment of model.segments)
+    if (segment.source.arrow && [...segment.from, ...segment.to].every(Number.isFinite)) {
+      const [x1, y1] = [px(segment.to[0]), py(segment.to[1])];
+      const angle = Math.atan2(y1 - py(segment.from[1]), x1 - px(segment.from[0]));
+      const wing = (turn) =>
+        `${r2(x1 - 11 * Math.cos(angle + turn))} ${r2(y1 - 11 * Math.sin(angle + turn))}`;
+      plotted.push(
+        `<path class="graph-curve ${inkClass({ color: segment.source.color })}" d="M${wing(0.45)}L${r2(x1)} ${r2(y1)}L${wing(-0.45)}"/>`,
+      );
+    }
 
   for (const segment of model.segments)
     if (segment.label && [...segment.from, ...segment.to].every(Number.isFinite))

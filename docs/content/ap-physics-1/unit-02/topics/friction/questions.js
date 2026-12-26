@@ -1,0 +1,168 @@
+import { bank as build, question, stimulus, graph } from "../../../kit.js";
+
+export const bank = build("2.7", [
+  question(
+    "kinetic",
+    2,
+    "easy",
+    "A 15 kg box slides on a level floor. The coefficient of kinetic friction is 0.20. How large is the friction on the box?",
+    [
+      ["3 N", "This uses the mass in place of the weight."],
+      ["30 N", null],
+      ["75 N", "This divides by the wrong number. Multiply the normal force by 0.20."],
+      ["150 N", "This is the normal force."],
+    ],
+    "A",
+    "F_N = 150 N, and F_f = 0.20(150) = 30 N.",
+    "Find the normal force first.",
+  ),
+  question(
+    "static",
+    2,
+    "medium",
+    "A 100 N crate is at rest on a level floor with μ_s = 0.50 and μ_k = 0.30. You push it horizontally with 20 N. How large is the friction on the crate?",
+    [
+      [
+        "50 N",
+        "This is the largest possible static friction. The crate needs only enough to balance the push.",
+      ],
+      ["30 N", "This is kinetic friction, but the crate does not slide."],
+      ["0 N", "Then the crate would start to move."],
+      ["20 N", null],
+    ],
+    "B",
+    "The push is less than the limit of 50 N, so the crate stays at rest, and friction balances the push.",
+    "Does the crate move? What does that say about the net force?",
+  ),
+  question(
+    "static",
+    3,
+    "easy",
+    "You walk forward without slipping. What pushes you forward?",
+    [
+      ["Static friction from the ground", null],
+      [
+        "The force of your leg muscles on your body",
+        "This force is internal. Only an external force can speed you up.",
+      ],
+      ["The normal force from the ground", "On level ground it points straight up."],
+      [
+        "Kinetic friction from the ground",
+        "Your shoe does not slide on the ground while it pushes.",
+      ],
+    ],
+    "D",
+    "Your shoe pushes the ground backward, and static friction from the ground pushes your shoe forward.",
+    "Does the bottom of your shoe slide?",
+  ),
+  question(
+    "ramp",
+    2,
+    "medium",
+    "A board is tilted slowly. A block on it begins to slide when the board makes an angle of 35° with the horizontal. What is the coefficient of static friction? (sin 35° = 0.57, cos 35° = 0.82, tan 35° = 0.70)",
+    [
+      ["0.57", "This is the sine. The normal force is smaller on a ramp, too."],
+      ["0.82", "This is the cosine."],
+      ["0.70", null],
+      ["It cannot be found without the mass.", "The mass cancels."],
+    ],
+    "D",
+    "At the moment of slipping, mg sin θ = μ_s mg cos θ, so μ_s = tan θ = 0.70.",
+    "Write the balance along the ramp at the moment of slipping.",
+  ),
+  question(
+    "kinetic",
+    3,
+    "medium",
+    "A brick slides across a table on its largest face. Then it is turned and slides on its smallest face. The materials are the same. How does the friction change?",
+    [
+      [
+        "It is smaller on the small face, because less area touches.",
+        "The friction depends on the normal force and the materials, not on the area.",
+      ],
+      [
+        "It is larger on the small face, because the pressure is greater.",
+        "The pressure is greater, but the area is smaller. The two effects cancel.",
+      ],
+      [
+        "It is larger on the small face, because the brick is taller.",
+        "The height of the brick does not appear in F_f = μ_kF_N.",
+      ],
+      [
+        "It stays the same, because the normal force and the materials are the same.",
+        null,
+      ],
+    ],
+    "A",
+    "F_f = μ_kF_N. Neither the coefficient nor the normal force has changed.",
+    "Which quantities appear in the equation for friction?",
+  ),
+  question(
+    "kinetic",
+    2,
+    "hard",
+    "A 10 kg sled is pulled across level ground by a rope with a tension of 50 N at 37° above the horizontal. (sin 37° = 0.60, cos 37° = 0.80) The coefficient of kinetic friction is 0.20. How large is the friction?",
+    [
+      ["20 N", "This uses the full weight. The rope holds up part of it."],
+      ["14 N", null],
+      ["8 N", "This multiplies the horizontal pull by 0.20."],
+      ["26 N", "This adds the upward pull to the weight. It should be subtracted."],
+    ],
+    "D",
+    "F_N = 100 − 50(0.60) = 70 N, and F_f = 0.20(70) = 14 N.",
+    "Is the normal force equal to the weight here?",
+  ),
+  question(
+    "static",
+    2,
+    "medium",
+    "The graph shows the friction on a 6 kg block on a level floor as a student pushes harder and harder. What is the coefficient of kinetic friction?",
+    [
+      ["0.40", "This uses 24 N, the largest static friction."],
+      ["3.0", "This divides 18 N by the mass. Divide by the weight."],
+      ["0.30", null],
+      ["0.75", "This compares the two friction forces with each other."],
+    ],
+    "A",
+    "Once the block slides, friction is 18 N. The normal force is 60 N, so μ_k = 18/60 = 0.30.",
+    "Which part of the graph shows a block that slides?",
+    stimulus(
+      graph(
+        "Friction on a block that is pushed",
+        "A graph of friction against push. Friction rises along a straight line from the origin to 24 N at a push of 24 N. Then it drops to 18 N and stays there.",
+        [0, 50],
+        [0, 30],
+        {
+          height: 270,
+          ticks: { x: 6, y: 6 },
+          axisLabels: { x: "push (N)", y: "friction (N)" },
+          functions: [
+            { expr: "x", domain: [0, 24] },
+            { expr: "18", domain: [24, 50] },
+          ],
+          segments: [{ from: [24, 24], to: [24, 18], dashed: true, color: 4 }],
+          points: [{ at: [24, 24] }],
+          interactive: false,
+        },
+      ),
+    ),
+  ),
+  question(
+    "ramp",
+    2,
+    "hard",
+    "A block slides down a 37° ramp with μ_k = 0.25. (sin 37° = 0.60, cos 37° = 0.80) What is its acceleration?",
+    [
+      ["4.0 m/s²", null],
+      [
+        "8.0 m/s²",
+        "This adds friction to the pull of gravity. Friction points up the ramp.",
+      ],
+      ["3.5 m/s²", "This uses μ_k g for the friction. The normal force is mg cos θ."],
+      ["6.0 m/s²", "This leaves out friction."],
+    ],
+    "C",
+    "a = g sin θ − μ_k g cos θ = 6.0 − 0.25(8.0) = 4.0 m/s².",
+    "The normal force on a ramp is less than mg.",
+  ),
+]);

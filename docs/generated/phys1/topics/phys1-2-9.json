@@ -1,0 +1,621 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-2",
+    "courseId": "phys1",
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "quizzes": [
+      {
+        "id": "phys1-2-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-2-1-quiz",
+        "title": "Systems and Center of Mass topic quiz"
+      },
+      {
+        "id": "phys1-2-2-quiz",
+        "title": "Forces and Free-Body Diagrams topic quiz"
+      },
+      {
+        "id": "phys1-2-3-quiz",
+        "title": "Newton’s Third Law topic quiz"
+      },
+      {
+        "id": "phys1-2-4-quiz",
+        "title": "Newton’s First Law topic quiz"
+      },
+      {
+        "id": "phys1-2-5-quiz",
+        "title": "Newton’s Second Law topic quiz"
+      },
+      {
+        "id": "phys1-2-6-quiz",
+        "title": "Gravitational Force topic quiz"
+      },
+      {
+        "id": "phys1-2-7-quiz",
+        "title": "Kinetic and Static Friction topic quiz"
+      },
+      {
+        "id": "phys1-2-8-quiz",
+        "title": "Spring Forces topic quiz"
+      },
+      {
+        "id": "phys1-2-9-quiz",
+        "title": "Circular Motion topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "phys1-2-1",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Systems and Center of Mass",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-2-frq-1",
+        "title": "Two blocks and a pulley",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-2-frq-2",
+        "title": "Around the banked curve",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-2-9",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Circular Motion",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "To go in a circle at a steady speed, you have to accelerate the whole time, toward the center."
+  },
+  "framework": null,
+  "contentRevision": "bbfe2ff4a61772c5",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-2-9",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Circular Motion",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-2-9-centripetal-acceleration",
+        "topicId": "phys1-2-9",
+        "term": "Centripetal acceleration",
+        "definition": "The part of an acceleration that points toward the center of a circular path, of size v²/r."
+      },
+      {
+        "id": "phys1-2-9-tangential-acceleration",
+        "topicId": "phys1-2-9",
+        "term": "Tangential acceleration",
+        "definition": "The part of an acceleration along a circular path. It changes the speed."
+      },
+      {
+        "id": "phys1-2-9-period",
+        "topicId": "phys1-2-9",
+        "term": "Period",
+        "definition": "The time for one full cycle or turn."
+      },
+      {
+        "id": "phys1-2-9-frequency",
+        "topicId": "phys1-2-9",
+        "term": "Frequency",
+        "definition": "The number of cycles or turns in each unit of time, equal to 1/T."
+      }
+    ],
+    "sections": [
+      {
+        "id": "center",
+        "title": "Acceleration toward the center",
+        "conceptTitle": "Acceleration toward the center",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The velocity of an object in a circle points along the circle, and it keeps turning. A change in direction is a change in velocity, so there is an acceleration. It points to the center of the circle, and its size is a_c = v²/r."
+          },
+          {
+            "type": "graph",
+            "caption": "Velocity and acceleration in a circle",
+            "alt": "A circle with an object on it. A velocity arrow is tangent to the circle, and an acceleration arrow points from the object to the center. A slider moves the object around the circle.",
+            "window": {
+              "x": [
+                -5.6,
+                5.6
+              ],
+              "y": [
+                -4.3,
+                4.6
+              ]
+            },
+            "height": 340,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "parametric": [
+              {
+                "x": "3cos(t)",
+                "y": "3sin(t)",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ],
+                "to": [
+                  "3*cos(d*pi/180) - 2*sin(d*pi/180)",
+                  "3*sin(d*pi/180) + 2*cos(d*pi/180)"
+                ],
+                "arrow": true,
+                "color": 1
+              },
+              {
+                "from": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ],
+                "to": [
+                  "1.2*cos(d*pi/180)",
+                  "1.2*sin(d*pi/180)"
+                ],
+                "arrow": true,
+                "color": 3
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ]
+              },
+              {
+                "mark": false,
+                "at": [
+                  "3*cos(d*pi/180) - 2.4*sin(d*pi/180)",
+                  "3*sin(d*pi/180) + 2.4*cos(d*pi/180)"
+                ],
+                "label": "v",
+                "position": "n"
+              },
+              {
+                "mark": false,
+                "at": [
+                  "0.7*cos(d*pi/180)",
+                  "0.7*sin(d*pi/180)"
+                ],
+                "label": "a",
+                "position": "e"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "d",
+                "min": 0,
+                "max": 360,
+                "step": 15,
+                "value": 45,
+                "label": "Angle around the circle (°)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the speed changes too, there is a second part: the tangential acceleration, which lies along the circle. The total acceleration is the vector sum of the two."
+          },
+          {
+            "type": "paragraph",
+            "text": "The period T is the time for one full turn, and the frequency f = 1/T is the number of turns each second. At a constant speed, v = 2πr/T."
+          }
+        ],
+        "takeaway": "a_c = v²/r, toward the center."
+      },
+      {
+        "id": "supply",
+        "title": "What supplies the force?",
+        "conceptTitle": "What supplies the force?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Multiply by the mass, and you get the net force that a circle needs: mv²/r toward the center. This is called the centripetal force, but it is not a new kind of force. It is the sum of the real ones."
+          },
+          {
+            "type": "table",
+            "caption": "Who pulls toward the center?",
+            "columns": [
+              "Motion",
+              "Force toward the center"
+            ],
+            "rows": [
+              [
+                "A satellite in orbit",
+                "Gravity"
+              ],
+              [
+                "A car on a flat curve",
+                "Static friction from the road"
+              ],
+              [
+                "A ball on a string, on a smooth table",
+                "Tension"
+              ],
+              [
+                "A ball on a string that swings in a flat circle in the air (conical pendulum)",
+                "The horizontal part of the tension"
+              ],
+              [
+                "A car on a banked curve",
+                "The horizontal part of the normal force, and sometimes of friction"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Never draw “centripetal force”",
+            "text": "It does not belong on a free-body diagram. Draw gravity, the normal force, tension, and friction. Then set their sum toward the center equal to mv²/r."
+          },
+          {
+            "type": "sort",
+            "title": "What turns it?",
+            "prompt": "Name the force that points toward the center.",
+            "bins": [
+              "Gravity",
+              "Static friction",
+              "Tension",
+              "Normal force"
+            ],
+            "items": [
+              {
+                "text": "The Moon goes around Earth.",
+                "bin": 0,
+                "why": "Earth’s pull is the force that keeps the Moon in its orbit."
+              },
+              {
+                "text": "A coin rides on a turntable without slipping.",
+                "bin": 1,
+                "why": "The turntable drags the coin inward without sliding under it."
+              },
+              {
+                "text": "A child swings a yo-yo in a circle on a smooth table.",
+                "bin": 2,
+                "why": "The string pulls the yo-yo inward."
+              },
+              {
+                "text": "Riders stick to the inside wall of a spinning drum.",
+                "bin": 3,
+                "why": "The wall pushes the riders inward, at a right angle to its surface."
+              },
+              {
+                "text": "A bus takes a flat curve.",
+                "bin": 1,
+                "why": "The tires do not slide sideways, so the road’s friction is static."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Let go of the string, and the ball does not fly outward. With no net force, it moves in a straight line along the tangent, as the first law says."
+          }
+        ],
+        "takeaway": "mv²/r is a sum of real forces."
+      },
+      {
+        "id": "loop",
+        "title": "Vertical circles",
+        "conceptTitle": "Vertical circles",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At the top of a loop, a roller-coaster car has two forces on it, and both point down toward the center: gravity and the normal force. So F_N + mg = mv²/r. At the bottom, the normal force points up to the center and gravity points away: F_N − mg = mv²/r."
+          },
+          {
+            "type": "paragraph",
+            "text": "The slower the car goes at the top, the less the track has to push. At the lowest possible speed the normal force is zero, and gravity alone turns the car: mg = mv²/r, so v = √(gr)."
+          },
+          {
+            "type": "paragraph",
+            "text": "On a banked curve with no friction, the tilt alone turns the car: tan θ = v²/(gr). Each angle has one right speed. Go faster, and the car tends to slide up the bank."
+          },
+          {
+            "type": "callout",
+            "title": "You are heaviest at the bottom",
+            "text": "At the bottom of the loop, F_N = mg + mv²/r. That is why a dip in the road pushes you into the seat."
+          }
+        ],
+        "takeaway": "At the top, the least speed is √(gr)."
+      },
+      {
+        "id": "orbits",
+        "title": "Orbits",
+        "conceptTitle": "Orbits",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a satellite in a circular orbit, gravity is the only force: GMm/r² = mv²/r. The satellite’s mass cancels, and v = √(GM/r). Higher orbits are slower."
+          },
+          {
+            "type": "paragraph",
+            "text": "Put v = 2πr/T into the equation, and you get Kepler’s third law for circular orbits: T² = (4π²/(GM))r³. The period depends on the size of the orbit and on the mass in the middle, and on nothing else."
+          },
+          {
+            "type": "paragraph",
+            "text": "Moving a satellite to an orbit with 4 times the radius multiplies T² by 64. So T becomes 8 times as long."
+          }
+        ],
+        "takeaway": "T² is proportional to r³."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "Rain on a curve",
+        "body": "A car takes a flat curve at the highest speed that the dry road allows. Then it rains, and the coefficient of static friction falls to half.",
+        "transferQuestion": "How does the highest safe speed change?",
+        "feedback": "μ_s mg = mv²/r gives v = √(μ_s gr). Half the coefficient gives √(1/2), or about 71% of the speed. The mass of the car does not matter."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert2"
+    ],
+    "summary": "To go in a circle at a steady speed, you have to accelerate the whole time, toward the center.",
+    "minutes": 12,
+    "learningGoals": [
+      "2.9.A Describe the motion of an object that moves in a circle.",
+      "2.9.B Describe circular orbits with Kepler’s third law."
+    ],
+    "bigIdea": "Circular motion needs a net force toward the center of size mv²/r. Real forces have to supply it.",
+    "context": "This is the second law again, for a path that bends."
+  },
+  "bankPath": "phys1/banks/phys1-2-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert2",
+      "label": "Albert: AP Physics 1 Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of Topics 2.1 to 2.9 and for common mistakes, such as drawing a centripetal force or treating mg and the normal force as a third-law pair."
+    }
+  ],
+  "assets": {}
+}

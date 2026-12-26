@@ -1,0 +1,422 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-4",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Reference Frames and Relative Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Your coffee is still, and it is also moving at 250 meters per second. It depends on who measures."
+  },
+  "framework": null,
+  "contentRevision": "ea6c784053cee987",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-1-4",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Reference Frames and Relative Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-1-4-reference-frame",
+        "topicId": "phys1-1-4",
+        "term": "Reference frame",
+        "definition": "The point of view, or set of axes, from which an observer measures position and velocity."
+      },
+      {
+        "id": "phys1-1-4-inertial-frame",
+        "topicId": "phys1-1-4",
+        "term": "Inertial frame",
+        "definition": "A reference frame that does not accelerate."
+      },
+      {
+        "id": "phys1-1-4-relative-velocity",
+        "topicId": "phys1-1-4",
+        "term": "Relative velocity",
+        "definition": "The velocity of an object as an observer measures it, with the observer’s own motion taken into account."
+      }
+    ],
+    "sections": [
+      {
+        "id": "frames",
+        "title": "Who is measuring?",
+        "conceptTitle": "Who is measuring?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A reference frame is the point of view from which position and velocity are measured. On a plane, your cup is at rest in the frame of your seat, and it moves at 250 m/s in the frame of the ground. Both statements are correct."
+          },
+          {
+            "type": "paragraph",
+            "text": "An inertial frame is one that does not accelerate. The ground is close enough to one for this course, and so is a train that moves in a straight line at a steady speed."
+          }
+        ],
+        "takeaway": "Every velocity needs “relative to what?”"
+      },
+      {
+        "id": "adding",
+        "title": "Combine the velocities",
+        "conceptTitle": "Combine the velocities",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To change frames, add velocities with their signs. The velocity of a walker relative to the ground is the walker’s velocity relative to the train plus the train’s velocity relative to the ground."
+          },
+          {
+            "type": "table",
+            "caption": "A train moves at +20 m/s, and right is positive",
+            "columns": [
+              "Walker relative to the train",
+              "Walker relative to the ground"
+            ],
+            "rows": [
+              [
+                "+2 m/s (toward the front)",
+                "+22 m/s"
+              ],
+              [
+                "0 (standing still)",
+                "+20 m/s"
+              ],
+              [
+                "−2 m/s (toward the back)",
+                "+18 m/s"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To get the velocity of A relative to B when you know both relative to the ground, subtract: v(A relative to B) = v(A) − v(B). A car at +30 m/s passes a truck at +25 m/s. Relative to the truck, the car moves at +5 m/s. Relative to the car, the truck moves at −5 m/s."
+          },
+          {
+            "type": "callout",
+            "title": "Two cars that meet",
+            "text": "Cars that drive toward each other at 30 m/s and 25 m/s have a relative speed of 55 m/s: 30 − (−25) = 55. The signs do the work, as long as you put them in."
+          },
+          {
+            "type": "sort",
+            "title": "What does the truck driver see?",
+            "prompt": "The truck moves at +25 m/s. Find the velocity of each object relative to the truck.",
+            "bins": [
+              "Moves forward",
+              "At rest",
+              "Moves backward"
+            ],
+            "items": [
+              {
+                "text": "A car at +30 m/s",
+                "bin": 0,
+                "why": "30 − 25 = +5 m/s."
+              },
+              {
+                "text": "A car at +25 m/s",
+                "bin": 1,
+                "why": "25 − 25 = 0. The two stay side by side."
+              },
+              {
+                "text": "A bicycle at +8 m/s",
+                "bin": 2,
+                "why": "8 − 25 = −17 m/s. It falls behind."
+              },
+              {
+                "text": "A tree",
+                "bin": 2,
+                "why": "0 − 25 = −25 m/s. The tree seems to rush backward."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "On the AP Physics 1 exam, relative velocity is along one line only."
+          }
+        ],
+        "takeaway": "Relative velocity: subtract the observer’s velocity."
+      },
+      {
+        "id": "acceleration",
+        "title": "What everyone agrees on",
+        "conceptTitle": "What everyone agrees on",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Drop a ball in a train that moves at a constant velocity. You see it fall straight down. A person on the ground sees it move forward as it falls. You disagree about its velocity, and you both measure an acceleration of 10 m/s² downward."
+          },
+          {
+            "type": "paragraph",
+            "text": "All inertial observers measure the same acceleration, because adding a constant velocity does not change how fast the velocity changes."
+          }
+        ],
+        "takeaway": "Same acceleration in every inertial frame."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "The other train",
+        "body": "You sit in a train at a station. Out of the window, the train beside yours starts to slide backward, or so it seems.",
+        "transferQuestion": "Which train is moving? How could you find out?",
+        "feedback": "The view alone cannot tell you, because only relative velocity is visible. Look at something that is fixed to the ground, such as the platform."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert"
+    ],
+    "summary": "Your coffee is still, and it is also moving at 250 meters per second. It depends on who measures.",
+    "minutes": 6,
+    "learningGoals": [
+      "1.4.A Describe the reference frame of an observer.",
+      "1.4.B Compare motion as different inertial observers measure it."
+    ],
+    "bigIdea": "Observers who move at constant velocity disagree about an object’s velocity but agree about its acceleration.",
+    "context": "So far every velocity was measured from the ground. That was a choice."
+  },
+  "bankPath": "phys1/banks/phys1-1-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Physics 1 Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for common mistakes, such as thinking that acceleration is zero at the top of a toss."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,401 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-1-frq-1",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "exerciseType": "frq",
+    "promptTitle": "Mathematical routines, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a sketch of the ball’s horizontal velocity as a function of time, from the throw to the landing.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-5",
+            "sectionId": "separate",
+            "label": "Two motions at once"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Take down as positive. Describe a sketch of the ball’s vertical velocity as a function of time.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "slopes",
+            "label": "Slope and area"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Derive an expression for the horizontal distance D from the building to the landing point, in terms of H, v₀, and g. Begin with an equation from the equation sheet.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-5",
+            "sectionId": "solve",
+            "label": "Solve for the time first"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Calculate the speed of the ball just before it lands, for H = 20 m and v₀ = 15 m/s.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-5",
+            "sectionId": "separate",
+            "label": "Two motions at once"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) The student throws a second ball from the same roof with speed 2v₀. Does it take more time, less time, or the same time to land? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-5",
+            "sectionId": "compare",
+            "label": "Compare without numbers"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Horizontal line",
+        "points": 1,
+        "guidance": "Earn the point for a horizontal line at v₀, above the time axis."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Starts at zero",
+        "points": 1,
+        "guidance": "Earn the point for a graph that starts at the origin."
+      },
+      {
+        "id": "a2-p2",
+        "field": "a2",
+        "label": "(a) (ii) Straight line",
+        "points": 1,
+        "guidance": "Earn the point for a straight line with a constant positive slope."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Vertical equation",
+        "points": 1,
+        "guidance": "Earn the point for an equation of constant acceleration for the vertical motion, such as y = y₀ + v₀t + ½at²."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Time",
+        "points": 1,
+        "guidance": "Earn the point for t = √(2H/g)."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Distance",
+        "points": 1,
+        "guidance": "Earn the point for D = v₀√(2H/g)."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Vertical velocity",
+        "points": 1,
+        "guidance": "Earn the point for v_y = 20 m/s, for example from v_y² = 2gH."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Speed",
+        "points": 1,
+        "guidance": "Earn the point for combining the components to get 25 m/s, with units."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Same time",
+        "points": 1,
+        "guidance": "Earn the point for saying that the time is the same."
+      },
+      {
+        "id": "d1-p2",
+        "field": "d1",
+        "label": "(d) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the time depends only on H and g, or that the vertical motions are identical."
+      }
+    ],
+    "modelResponse": "(a) (i) The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity stays the same.\n\n(a) (ii) The graph is a straight line that starts at the origin and rises with the slope g.\n\n(b) (i) Vertical motion: H = 0 + ½gt², so t = √(2H/g). Horizontal motion: D = v₀t = v₀√(2H/g).\n\n(c) (i) v_y² = 2(10)(20) = 400, so v_y = 20 m/s. The speed is √(15² + 20²) = 25 m/s.\n\n(d) (i) The time is the same. t = √(2H/g) does not contain v₀. Both balls start with no vertical velocity, and both have the same downward acceleration.",
+    "alternateModel": "In (c), you may use the time instead: t = √(2(20)/10) = 2 s, and v_y = 10(2) = 20 m/s.",
+    "commonErrors": [
+      "Using v₀ in the vertical equation. The ball leaves horizontally, so its first vertical velocity is zero.",
+      "Adding 15 and 20 to get 35 m/s. The two components are perpendicular.",
+      "Saying in (d) that the faster ball lands sooner. It lands farther away, at the same time."
+    ],
+    "title": "A ball from the roof",
+    "headline": "Derive, calculate, and sketch the motion of a ball that is thrown sideways.",
+    "prompt": "A student throws a ball horizontally from the flat roof of a building of height H. The ball leaves with speed v₀ and lands on the level ground. Air resistance is negligible."
+  }
+}

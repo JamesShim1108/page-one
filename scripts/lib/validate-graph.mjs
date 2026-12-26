@@ -315,6 +315,8 @@ export function validateGraph(block, location) {
   (block.segments || []).forEach((segment, index) => {
     const at = `${location} segments[${index}]`;
     checkStyle(segment, at);
+    if (segment.arrow !== undefined && typeof segment.arrow !== "boolean")
+      fail(at, "arrow must be true or false");
     if (!isCoordPair(segment.from) || !isCoordPair(segment.to))
       fail(at, "needs from: [x, y] and to: [x, y]");
     if (segment.labelAt !== undefined && !isNum(segment.labelAt))

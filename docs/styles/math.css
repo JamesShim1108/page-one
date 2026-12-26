@@ -786,6 +786,7 @@ body:has(.question-actions) .calc-launcher {
 
 /* Fractions, exponents, and roots inside a line of text (math/typeset.js). */
 .math-run {
+  position: relative;
   white-space: nowrap;
 }
 .math-run--long {

@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-4",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Reference Frames and Relative Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Your coffee is still, and it is also moving at 250 meters per second. It depends on who measures."
+  },
+  "framework": null,
+  "contentRevision": "ea6c784053cee987",
+  "questions": [
+    {
+      "id": "phys1-1-4-q01",
+      "topicId": "phys1-1-4",
+      "concept": "adding",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A boat’s deck is long and straight. The boat moves at 9 m/s to the north. A sailor walks at 2 m/s toward the south, relative to the deck. What is the sailor’s velocity relative to the shore?",
+      "choices": [
+        "11 m/s north",
+        "7 m/s north",
+        "7 m/s south",
+        "2 m/s south"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Take north as positive: +9 + (−2) = +7 m/s.",
+      "choiceExplanations": [
+        "The sailor walks against the boat’s motion, so the velocities have opposite signs.",
+        "Take north as positive: +9 + (−2) = +7 m/s.",
+        "The boat’s motion is the larger one, and it is to the north.",
+        "This is relative to the deck."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Give each velocity a sign, and then add.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-4-q02",
+      "topicId": "phys1-1-4",
+      "concept": "adding",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Two trains move toward each other on parallel tracks at 35 m/s and 25 m/s relative to the ground. What is the speed of one train as seen from the other?",
+      "choices": [
+        "10 m/s",
+        "30 m/s",
+        "35 m/s",
+        "60 m/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "35 − (−25) = 60 m/s. The gap between the trains closes by 60 m each second.",
+      "choiceExplanations": [
+        "This would be right if they moved in the same direction.",
+        "This is the average of the two speeds.",
+        "This is relative to the ground.",
+        "35 − (−25) = 60 m/s. The gap between the trains closes by 60 m each second."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How fast does the gap between them shrink?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-4-q03",
+      "topicId": "phys1-1-4",
+      "concept": "acceleration",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A train moves at a constant 30 m/s. A passenger drops a phone. A person on the platform and the passenger both film the fall. What do they agree on?",
+      "choices": [
+        "The acceleration of the phone",
+        "The velocity of the phone as it lands",
+        "The displacement of the phone during the fall",
+        "The path of the phone"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Both observers are in inertial frames, so both measure 10 m/s² downward.",
+      "choiceExplanations": [
+        "Both observers are in inertial frames, so both measure 10 m/s² downward.",
+        "They differ by the 30 m/s of the train.",
+        "On the platform, the phone also moves forward with the train.",
+        "The passenger sees a straight line, and the person on the platform sees a curve."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What stays the same when you add a constant velocity?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-4-q04",
+      "topicId": "phys1-1-4",
+      "concept": "frames",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which of these is an inertial frame, or very nearly one?",
+      "choices": [
+        "A car that brakes for a red light",
+        "A bus that turns a corner at a steady speed",
+        "A train that moves at a steady speed on a straight track",
+        "A rocket that lifts off from its launch pad"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An inertial frame does not accelerate. A constant velocity is allowed.",
+      "choiceExplanations": [
+        "It slows down, so it accelerates.",
+        "Its direction changes, so it accelerates.",
+        "An inertial frame does not accelerate. A constant velocity is allowed.",
+        "Its speed grows, so it accelerates."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for zero acceleration, not for zero velocity.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-4-q05",
+      "topicId": "phys1-1-4",
+      "concept": "adding",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "East is positive. Car A moves at +18 m/s and car B at +27 m/s, both relative to the road. What is the velocity of car A relative to car B?",
+      "choices": [
+        "+9 m/s",
+        "+45 m/s",
+        "−45 m/s",
+        "−9 m/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Subtract the velocity of the observer, which is car B: 18 − 27 = −9 m/s. Car A seems to slide backward.",
+      "choiceExplanations": [
+        "This is the velocity of car B relative to car A.",
+        "This would add the two. Subtract the observer’s velocity.",
+        "Both cars move east, so the difference is smaller than each speed.",
+        "Subtract the velocity of the observer, which is car B: 18 − 27 = −9 m/s. Car A seems to slide backward."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Who is the observer here?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-4-q06",
+      "topicId": "phys1-1-4",
+      "concept": "frames",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is right?",
+      "choices": [
+        "Dana, because the book does not slide on the seat",
+        "Both, because each uses a different frame",
+        "Neither of them, because velocity cannot be measured",
+        "Lee, because the ground is the true frame"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Velocity is always measured relative to an observer. Both answers are correct in their own frames.",
+      "choiceExplanations": [
+        "That is true in the frame of the plane. Lee uses a different frame.",
+        "Velocity is always measured relative to an observer. Both answers are correct in their own frames.",
+        "It can be measured, relative to a chosen frame.",
+        "No inertial frame is more correct than another."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Did they measure relative to the same thing?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-4-q07",
+      "topicId": "phys1-1-4",
+      "concept": "adding",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway goes from one end to the other in the direction of motion, turns, and walks back against it. How long does the whole trip take?",
+      "choices": [
+        "60 s",
+        "40 s",
+        "80 s",
+        "20 s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With the motion: 60 ÷ 3.0 = 20 s. Against it: 60 ÷ 1.0 = 60 s. The total is 80 s.",
+      "choiceExplanations": [
+        "This uses 2.0 m/s both ways, as if the walkway did not move.",
+        "This uses 3.0 m/s both ways. On the way back the walkway works against the child.",
+        "With the motion: 60 ÷ 3.0 = 20 s. Against it: 60 ÷ 1.0 = 60 s. The total is 80 s.",
+        "This is only the first half."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the child’s velocity relative to the building for each way.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-4-q08",
+      "topicId": "phys1-1-4",
+      "concept": "acceleration",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Ignore air resistance. What does a person beside the road see?",
+      "choices": [
+        "The ball follows an arc and lands back in the car.",
+        "The ball rises straight up and lands in front of the car.",
+        "The ball follows an arc and lands behind the car.",
+        "The ball rises straight up and lands behind the car."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The ball has a forward velocity of 20 m/s all the time, the same as the car. Add the up-and-down motion, and the path is an arc.",
+      "choiceExplanations": [
+        "The ball has a forward velocity of 20 m/s all the time, the same as the car. Add the up-and-down motion, and the path is an arc.",
+        "The ball has the same forward velocity as the car, so it does not get ahead.",
+        "The arc is right, but the ball and the car move forward at the same rate.",
+        "The ball keeps the car’s forward velocity while it is in the air."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the ball’s horizontal velocity, seen from the road?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-1-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-4",
+      "title": "Topic 1.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-1-4-q01",
+        "phys1-1-4-q02",
+        "phys1-1-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-1-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-4",
+      "title": "Reference Frames and Relative Motion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-1-4-q04",
+        "phys1-1-4-q05",
+        "phys1-1-4-q06",
+        "phys1-1-4-q07",
+        "phys1-1-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "frames": {
+      "id": "frames",
+      "title": "Who is measuring?",
+      "section": "frames",
+      "topicId": "phys1-1-4"
+    },
+    "adding": {
+      "id": "adding",
+      "title": "Combine the velocities",
+      "section": "adding",
+      "topicId": "phys1-1-4"
+    },
+    "acceleration": {
+      "id": "acceleration",
+      "title": "What everyone agrees on",
+      "section": "acceleration",
+      "topicId": "phys1-1-4"
+    }
+  },
+  "assets": {}
+}

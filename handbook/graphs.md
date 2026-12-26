@@ -140,7 +140,7 @@ A slider gives a one-letter name a value the reader can change. Use the name in 
 
 ### Segment labels
 
-Segments take `label`, `labelAt` (an x-value), and `labelPosition`, like functions: `{ from: [0, -3], to: [4, 13], label: "slope 4", labelAt: 2 }`.
+A segment with `arrow: true` ends in an arrowhead, for forces, velocities, and other vectors. Segments take `label`, `labelAt` (an x-value), and `labelPosition`, like functions: `{ from: [0, -3], to: [4, 13], label: "slope 4", labelAt: 2 }`.
 
 ### Shaded regions and Riemann sums
 

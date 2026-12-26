@@ -1,0 +1,534 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-2",
+    "courseId": "phys1",
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "quizzes": [
+      {
+        "id": "phys1-2-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-2-1-quiz",
+        "title": "Systems and Center of Mass topic quiz"
+      },
+      {
+        "id": "phys1-2-2-quiz",
+        "title": "Forces and Free-Body Diagrams topic quiz"
+      },
+      {
+        "id": "phys1-2-3-quiz",
+        "title": "Newton’s Third Law topic quiz"
+      },
+      {
+        "id": "phys1-2-4-quiz",
+        "title": "Newton’s First Law topic quiz"
+      },
+      {
+        "id": "phys1-2-5-quiz",
+        "title": "Newton’s Second Law topic quiz"
+      },
+      {
+        "id": "phys1-2-6-quiz",
+        "title": "Gravitational Force topic quiz"
+      },
+      {
+        "id": "phys1-2-7-quiz",
+        "title": "Kinetic and Static Friction topic quiz"
+      },
+      {
+        "id": "phys1-2-8-quiz",
+        "title": "Spring Forces topic quiz"
+      },
+      {
+        "id": "phys1-2-9-quiz",
+        "title": "Circular Motion topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "phys1-2-1",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Systems and Center of Mass",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-2-frq-1",
+        "title": "Two blocks and a pulley",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-2-frq-2",
+        "title": "Around the banked curve",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-2-1",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Systems and Center of Mass",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+  },
+  "framework": null,
+  "contentRevision": "b4ea58aef1b1231b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-2-1",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 1,
+    "code": "2.1",
+    "title": "Systems and Center of Mass",
+    "period": "Unit 2",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-2-1-system",
+        "topicId": "phys1-2-1",
+        "term": "System",
+        "definition": "The object or group of objects that you choose to study."
+      },
+      {
+        "id": "phys1-2-1-center-of-mass",
+        "topicId": "phys1-2-1",
+        "term": "Center of mass",
+        "definition": "The average position of a system’s mass. For many problems, the whole system can be treated as one object at this point."
+      },
+      {
+        "id": "phys1-2-1-external-force",
+        "topicId": "phys1-2-1",
+        "term": "External force",
+        "definition": "A force on a system from something outside it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "boundary",
+        "title": "Draw a boundary",
+        "conceptTitle": "Draw a boundary",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A system is the object or group of objects that you choose to study. Everything else is the environment. Two skaters who hold hands can be two systems, or one."
+          },
+          {
+            "type": "paragraph",
+            "text": "The choice decides which forces are internal and which are external. If the system is one skater, the other skater’s pull comes from outside. If the system is both skaters, that pull is internal."
+          },
+          {
+            "type": "sort",
+            "title": "Internal or external?",
+            "prompt": "The system is a truck together with the trailer that it pulls.",
+            "bins": [
+              "Internal",
+              "External"
+            ],
+            "items": [
+              {
+                "text": "The pull of the truck’s hitch on the trailer",
+                "bin": 0,
+                "why": "The truck and the trailer are both inside the system."
+              },
+              {
+                "text": "The push of the road on the truck’s tires",
+                "bin": 1,
+                "why": "The road is outside the system."
+              },
+              {
+                "text": "The pull of Earth on the trailer",
+                "bin": 1,
+                "why": "Earth is outside the system."
+              },
+              {
+                "text": "The pull of the trailer back on the truck",
+                "bin": 0,
+                "why": "Both objects are inside the system."
+              },
+              {
+                "text": "Air resistance on the front of the truck",
+                "bin": 1,
+                "why": "The air is outside the system."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the parts do not matter to the question, treat the whole system as a single object. A rolling suitcase full of clothes is one object when you ask how fast it speeds up."
+          }
+        ],
+        "takeaway": "Internal or external depends on your boundary."
+      },
+      {
+        "id": "center",
+        "title": "Find the center of mass",
+        "conceptTitle": "Find the center of mass",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The center of mass is the average position of the mass, where heavier parts count for more. If the shape is symmetric and its mass is spread evenly, the center of mass lies on each line of symmetry. The center of mass of a ring is in the middle, where there is no ring at all."
+          },
+          {
+            "type": "paragraph",
+            "text": "For separate objects, multiply each position by its mass, add, and divide by the total mass: x_cm = (m₁x₁ + m₂x₂ + …)/(m₁ + m₂ + …)."
+          },
+          {
+            "type": "graph",
+            "caption": "Two masses on a light rod",
+            "alt": "A line from 0 to 10 m. A mass of 1 kg sits at 0, and a second mass sits at 10. A slider sets the second mass from 1 to 9 kg, and a marker shows the center of mass between them.",
+            "window": {
+              "x": [
+                -1.5,
+                14
+              ],
+              "y": [
+                -1.6,
+                2
+              ]
+            },
+            "height": 190,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  10,
+                  0
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "label": "1 kg at 0",
+                "position": "n"
+              },
+              {
+                "at": [
+                  10,
+                  0
+                ],
+                "label": "{m} kg at 10 m",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  "10*m/(1+m)",
+                  0
+                ],
+                "color": 2,
+                "label": "center of mass",
+                "position": "s"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "m",
+                "min": 1,
+                "max": 9,
+                "step": 1,
+                "value": 4,
+                "label": "Second mass (kg)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "With 1 kg at 0 and 4 kg at 10 m, x_cm = (1 · 0 + 4 · 10)/5 = 8 m. The center of mass is closer to the larger mass."
+          },
+          {
+            "type": "callout",
+            "title": "Two dimensions, same rule",
+            "text": "On a flat surface, find the average of the x-values and the average of the y-values one at a time. The exam uses five or fewer objects."
+          }
+        ],
+        "takeaway": "The center of mass sits closer to the heavier part."
+      },
+      {
+        "id": "moves",
+        "title": "The center of mass follows the rules",
+        "conceptTitle": "The center of mass follows the rules",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Throw a hammer, and it tumbles. Its center of mass still follows a smooth arc, like any thrown ball. The parts of a system can do different things while the system as a whole moves in a simple way."
+          },
+          {
+            "type": "paragraph",
+            "text": "Internal forces cannot change the motion of the center of mass. If two skaters at rest push each other apart, they glide in opposite directions, and their center of mass stays where it was."
+          }
+        ],
+        "takeaway": "Only external forces move the center of mass."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "Walking in a canoe",
+        "body": "A person stands at one end of a canoe that floats at rest on still water. Ignore the drag of the water. She walks to the other end.",
+        "transferQuestion": "What does the canoe do?",
+        "feedback": "It slides the opposite way. The force between her and the canoe is internal, so the center of mass of the two stays in place."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert2"
+    ],
+    "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line.",
+    "minutes": 7,
+    "learningGoals": [
+      "2.1.A Describe the properties and interactions of a system.",
+      "2.1.B Find the center of mass of a system."
+    ],
+    "bigIdea": "Draw a boundary around what you study. Everything inside moves, on average, like one object at the center of mass.",
+    "context": "Unit 1 described motion. Unit 2 explains it with forces, and the first step is to choose what the forces act on."
+  },
+  "bankPath": "phys1/banks/phys1-2-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert2",
+      "label": "Albert: AP Physics 1 Unit 2 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-2-cheat-sheet/",
+      "note": "Checked for coverage of Topics 2.1 to 2.9 and for common mistakes, such as drawing a centripetal force or treating mg and the normal force as a third-law pair."
+    }
+  ],
+  "assets": {}
+}

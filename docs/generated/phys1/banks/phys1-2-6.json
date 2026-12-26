@@ -1,0 +1,585 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-2",
+    "courseId": "phys1",
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "quizzes": [
+      {
+        "id": "phys1-2-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-2-1-quiz",
+        "title": "Systems and Center of Mass topic quiz"
+      },
+      {
+        "id": "phys1-2-2-quiz",
+        "title": "Forces and Free-Body Diagrams topic quiz"
+      },
+      {
+        "id": "phys1-2-3-quiz",
+        "title": "Newton’s Third Law topic quiz"
+      },
+      {
+        "id": "phys1-2-4-quiz",
+        "title": "Newton’s First Law topic quiz"
+      },
+      {
+        "id": "phys1-2-5-quiz",
+        "title": "Newton’s Second Law topic quiz"
+      },
+      {
+        "id": "phys1-2-6-quiz",
+        "title": "Gravitational Force topic quiz"
+      },
+      {
+        "id": "phys1-2-7-quiz",
+        "title": "Kinetic and Static Friction topic quiz"
+      },
+      {
+        "id": "phys1-2-8-quiz",
+        "title": "Spring Forces topic quiz"
+      },
+      {
+        "id": "phys1-2-9-quiz",
+        "title": "Circular Motion topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "phys1-2-1",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Systems and Center of Mass",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-2-frq-1",
+        "title": "Two blocks and a pulley",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-2-frq-2",
+        "title": "Around the banked curve",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-2-6",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 6,
+    "code": "2.6",
+    "title": "Gravitational Force",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "Every mass pulls on every other mass. What a bathroom scale shows is something else."
+  },
+  "framework": null,
+  "contentRevision": "2cdede1d6df141a3",
+  "questions": [
+    {
+      "id": "phys1-2-6-q01",
+      "topicId": "phys1-2-6",
+      "concept": "law",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "Two planets attract each other with a force F. The distance between their centers becomes 3 times as large. What is the new force?",
+      "choices": [
+        "F/3",
+        "F/9",
+        "F/6",
+        "9F"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The force is proportional to 1/r², and 3² = 9.",
+      "choiceExplanations": [
+        "The distance is squared.",
+        "The force is proportional to 1/r², and 3² = 9.",
+        "The force depends on the square of 3, which is 9, not on 2 × 3.",
+        "A larger distance makes the force smaller."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What happens to r² when r triples?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-6-q02",
+      "topicId": "phys1-2-6",
+      "concept": "field",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A planet has twice Earth’s mass and twice Earth’s radius. What is the gravitational field at its surface? (Earth: 10 N/kg)",
+      "choices": [
+        "10 N/kg",
+        "20 N/kg",
+        "2.5 N/kg",
+        "5 N/kg"
+      ],
+      "correctAnswer": 3,
+      "explanation": "g = GM/r². The mass gives a factor of 2, and the radius gives a factor of 1/4: 10 × 2/4 = 5 N/kg.",
+      "choiceExplanations": [
+        "The radius is squared, so the two changes do not cancel.",
+        "This leaves out the larger radius.",
+        "This leaves out the larger mass.",
+        "g = GM/r². The mass gives a factor of 2, and the radius gives a factor of 1/4: 10 × 2/4 = 5 N/kg."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Work out one factor at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-6-q03",
+      "topicId": "phys1-2-6",
+      "concept": "apparent",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 60 kg person stands on a scale in an elevator that accelerates upward at 2 m/s². What does the scale read?",
+      "choices": [
+        "720 N",
+        "480 N",
+        "120 N",
+        "600 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F_N − 600 = 60(2), so F_N = 720 N.",
+      "choiceExplanations": [
+        "F_N − 600 = 60(2), so F_N = 720 N.",
+        "This would be right for an acceleration of 2 m/s² downward.",
+        "This is the net force on the person.",
+        "This is the weight. The scale also has to accelerate the person."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write ΣF = ma with up as positive.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-6-q04",
+      "topicId": "phys1-2-6",
+      "concept": "apparent",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Why do astronauts in orbit around Earth feel weightless?",
+      "choices": [
+        "There is no gravity at the height of their orbit.",
+        "Their gravitational mass is zero in space.",
+        "They and their ship fall together, so nothing pushes on them.",
+        "Earth’s pull is canceled by the pull of the Moon."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The feeling of weight comes from the normal force. In free fall, there is none.",
+      "choiceExplanations": [
+        "Gravity there is almost as strong as on the ground. It holds them in orbit.",
+        "Mass does not change with location.",
+        "The feeling of weight comes from the normal force. In free fall, there is none.",
+        "The Moon’s pull is far weaker."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What do you feel when you stand on the ground: gravity, or the floor?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-6-q05",
+      "topicId": "phys1-2-6",
+      "concept": "masses",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which experiment measures inertial mass, not gravitational mass?",
+      "choices": [
+        "Hanging an object from a spring scale at rest",
+        "Placing an object on one side of a balance",
+        "Measuring the force between two lead balls that attract each other",
+        "Pushing an object with a known force and measuring its acceleration"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Inertial mass is the resistance to a change in motion: m = F_net/a.",
+      "choiceExplanations": [
+        "This balances the pull of gravity, so it uses gravitational mass.",
+        "A balance compares the pull of gravity on two sides.",
+        "This uses the gravitational force.",
+        "Inertial mass is the resistance to a change in motion: m = F_net/a."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one would also work far away from any planet?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-6-q06",
+      "topicId": "phys1-2-6",
+      "concept": "field",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Why does a hammer fall with the same acceleration as a feather on the Moon, where there is no air?",
+      "choices": [
+        "The Moon pulls on both with the same force.",
+        "The larger pull on the hammer acts on a larger mass.",
+        "Objects on the Moon have no mass.",
+        "The Moon’s gravity is too weak to pull on the feather."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The force is proportional to the mass, so a = F_g/m is the same for both.",
+      "choiceExplanations": [
+        "The pull on the hammer is much larger.",
+        "The force is proportional to the mass, so a = F_g/m is the same for both.",
+        "Mass does not depend on the place.",
+        "The feather falls, so it is pulled."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the force and the mass of the hammer with those of the feather.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-6-q07",
+      "topicId": "phys1-2-6",
+      "concept": "law",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A satellite is 2 Earth radii above the surface of Earth. How does the gravitational force on it compare with the force at the surface?",
+      "choices": [
+        "1/2 as large",
+        "1/4 as large",
+        "1/9 as large",
+        "1/3 as large"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The distance from the center is 1 + 2 = 3 radii, and 1/3² = 1/9.",
+      "choiceExplanations": [
+        "Square the distance, and measure from the center.",
+        "This uses 2 radii. Add the radius of Earth to the height.",
+        "The distance from the center is 1 + 2 = 3 radii, and 1/3² = 1/9.",
+        "The distance from the center is 3 radii, but it has to be squared."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How far is the satellite from the center of Earth?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-6-q08",
+      "topicId": "phys1-2-6",
+      "concept": "apparent",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "You stand on a scale in an elevator that is moving down. The scale reads more than your weight. What is the elevator doing?",
+      "choices": [
+        "Slowing down as it moves down",
+        "Moving down at a constant speed",
+        "Falling freely",
+        "Speeding up as it moves down"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
+      "choiceExplanations": [
+        "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
+        "Then the scale would read exactly your weight.",
+        "Then the scale would read zero.",
+        "Then the acceleration is down, and the scale would read less."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The reading tells you the direction of the acceleration.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-2-6-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-6",
+      "title": "Topic 2.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-2-6-q01",
+        "phys1-2-6-q02",
+        "phys1-2-6-q03"
+      ]
+    },
+    {
+      "id": "phys1-2-6-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-6",
+      "title": "Gravitational Force topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-2-6-q04",
+        "phys1-2-6-q05",
+        "phys1-2-6-q06",
+        "phys1-2-6-q07",
+        "phys1-2-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "law": {
+      "id": "law",
+      "title": "Newton’s law of gravitation",
+      "section": "law",
+      "topicId": "phys1-2-6"
+    },
+    "field": {
+      "id": "field",
+      "title": "The gravitational field",
+      "section": "field",
+      "topicId": "phys1-2-6"
+    },
+    "apparent": {
+      "id": "apparent",
+      "title": "What the scale says",
+      "section": "apparent",
+      "topicId": "phys1-2-6"
+    },
+    "masses": {
+      "id": "masses",
+      "title": "Two kinds of mass",
+      "section": "masses",
+      "topicId": "phys1-2-6"
+    }
+  },
+  "assets": {}
+}

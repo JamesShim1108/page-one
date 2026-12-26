@@ -299,6 +299,20 @@ function centralPlaces() {
   );
 }
 
+// A ball in flight, shown at equal times. The marks below are evenly spaced, and the
+// marks at the side are not: gravity changes only the vertical motion.
+function flight() {
+  let out = line("M22 284H226M22 284V112", 1.3);
+  const place = (t) => [38 + 21.5 * t, 268 - 40 * t + 4.45 * t * t];
+  out += accent(path(range(0, 8.4, 60).map(place)), 1.6);
+  for (let t = 0; t <= 8; t += 1) {
+    const [x, y] = place(t);
+    out += line(`M${n(x)} 284V278`, 1.6) + line(`M22 ${n(y)}H28`, 1.6);
+    out += dot(x, y, 6.5, t === 4 ? "var(--cover-accent)" : "currentColor");
+  }
+  return out;
+}
+
 // Families of supply and demand lines. Each crossing is an equilibrium, and the marked
 // path follows the price as demand grows and then supply catches up.
 function markets() {
@@ -380,6 +394,11 @@ const COVERS = {
     "science",
     contours,
     "Contour lines: where they crowd together, the slope is steep",
+  ],
+  phys1: [
+    "science",
+    flight,
+    "A thrown ball at equal times: steady across, changing up and down",
   ],
   bio: ["science", helix, "DNA, with ten base pairs to a turn"],
   gov: ["society", chamber, "The 435 voting seats of the House of Representatives"],

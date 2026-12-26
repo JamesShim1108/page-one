@@ -1,0 +1,648 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-3",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Representing Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One motion can be a story, a row of dots, a graph, or an equation. Learn to go from any one to any other."
+  },
+  "framework": null,
+  "contentRevision": "871832ae720635bc",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-1-3",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Representing Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-1-3-motion-diagram",
+        "topicId": "phys1-1-3",
+        "term": "Motion diagram",
+        "definition": "A picture that shows an object’s position at equal time intervals."
+      },
+      {
+        "id": "phys1-1-3-free-fall",
+        "topicId": "phys1-1-3",
+        "term": "Free fall",
+        "definition": "Motion in which gravity is the only force that acts."
+      },
+      {
+        "id": "phys1-1-3-constant-acceleration",
+        "topicId": "phys1-1-3",
+        "term": "Constant acceleration",
+        "definition": "Acceleration that keeps the same size and direction, so the velocity–time graph is a straight line."
+      }
+    ],
+    "sections": [
+      {
+        "id": "dots",
+        "title": "Motion diagrams",
+        "conceptTitle": "Motion diagrams",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Mark where an object is once every second. Evenly spaced dots mean a steady velocity. Dots that spread out mean that the object speeds up, and dots that crowd together mean that it slows down."
+          },
+          {
+            "type": "graph",
+            "caption": "Three motions, one dot for each second",
+            "alt": "Three rows of six dots. In row A the dots are evenly spaced. In row B the gaps grow from left to right. In row C the gaps shrink from left to right.",
+            "window": {
+              "x": [
+                -3,
+                27
+              ],
+              "y": [
+                0,
+                4
+              ]
+            },
+            "height": 200,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "points": [
+              {
+                "at": [
+                  0,
+                  3
+                ],
+                "label": "A",
+                "position": "w"
+              },
+              {
+                "at": [
+                  5,
+                  3
+                ]
+              },
+              {
+                "at": [
+                  10,
+                  3
+                ]
+              },
+              {
+                "at": [
+                  15,
+                  3
+                ]
+              },
+              {
+                "at": [
+                  20,
+                  3
+                ]
+              },
+              {
+                "at": [
+                  25,
+                  3
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "label": "B",
+                "position": "w",
+                "color": 2
+              },
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "color": 2
+              },
+              {
+                "at": [
+                  4,
+                  2
+                ],
+                "color": 2
+              },
+              {
+                "at": [
+                  9,
+                  2
+                ],
+                "color": 2
+              },
+              {
+                "at": [
+                  16,
+                  2
+                ],
+                "color": 2
+              },
+              {
+                "at": [
+                  25,
+                  2
+                ],
+                "color": 2
+              },
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "label": "C",
+                "position": "w",
+                "color": 3
+              },
+              {
+                "at": [
+                  9,
+                  1
+                ],
+                "color": 3
+              },
+              {
+                "at": [
+                  16,
+                  1
+                ],
+                "color": 3
+              },
+              {
+                "at": [
+                  21,
+                  1
+                ],
+                "color": 3
+              },
+              {
+                "at": [
+                  24,
+                  1
+                ],
+                "color": 3
+              },
+              {
+                "at": [
+                  25,
+                  1
+                ],
+                "color": 3
+              }
+            ],
+            "interactive": false
+          }
+        ],
+        "takeaway": "Look at the gaps, not at the dots."
+      },
+      {
+        "id": "slopes",
+        "title": "Slope and area",
+        "conceptTitle": "Slope and area",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The slope of a position–time graph is the velocity. The slope of a velocity–time graph is the acceleration. The area between a velocity–time graph and the time axis is the displacement, and area below the axis counts as negative."
+          },
+          {
+            "type": "table",
+            "caption": "Reading motion graphs",
+            "columns": [
+              "Graph",
+              "Slope",
+              "Area"
+            ],
+            "rows": [
+              [
+                "Position–time",
+                "Velocity",
+                "—"
+              ],
+              [
+                "Velocity–time",
+                "Acceleration",
+                "Displacement"
+              ],
+              [
+                "Acceleration–time",
+                "—",
+                "Change in velocity"
+              ]
+            ]
+          },
+          {
+            "type": "graph",
+            "caption": "A velocity–time graph with a slider",
+            "alt": "A straight line that starts at 8 meters per second when t is 0. A slider sets the acceleration from −4 to 4 meters per second squared. The area between the line and the time axis from 0 to 5 seconds is shaded.",
+            "window": {
+              "x": [
+                0,
+                5.6
+              ],
+              "y": [
+                -12,
+                28
+              ]
+            },
+            "height": 320,
+            "ticks": {
+              "x": 1,
+              "y": 4
+            },
+            "axisLabels": {
+              "x": "t (s)",
+              "y": "v (m/s)"
+            },
+            "functions": [
+              {
+                "expr": "8 + a*x",
+                "domain": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "regions": [
+              {
+                "expr": "8 + a*x",
+                "base": "0",
+                "from": 0,
+                "to": 5
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  5,
+                  "8 + 5*a"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "a",
+                "min": -4,
+                "max": 4,
+                "step": 1,
+                "value": 2,
+                "label": "Acceleration (m/s²)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Set the slider to −4. The line crosses the axis at t = 2 s. There the object stops and turns around, and after that its displacement is negative."
+          },
+          {
+            "type": "callout",
+            "title": "Read the axis label first",
+            "text": "A line that slopes down on a position–time graph means moving backward. The same line on a velocity–time graph means slowing down until it reaches zero. Most wrong answers on graph questions come from reading one as the other."
+          }
+        ],
+        "takeaway": "Slope goes down a level. Area goes up a level."
+      },
+      {
+        "id": "equations",
+        "title": "Three equations for constant acceleration",
+        "conceptTitle": "Three equations for constant acceleration",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the acceleration is constant, three equations connect everything. They are on the exam’s equation sheet."
+          },
+          {
+            "type": "table",
+            "caption": "Which equation?",
+            "columns": [
+              "Equation",
+              "Does not contain"
+            ],
+            "rows": [
+              [
+                "v = v₀ + at",
+                "Position"
+              ],
+              [
+                "x = x₀ + v₀t + ½at²",
+                "Final velocity"
+              ],
+              [
+                "v² = v₀² + 2a(x − x₀)",
+                "Time"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Choose the equation that leaves out what you neither know nor want. A car goes from rest to 20 m/s over 50 m. What is its acceleration? Time is not mentioned, so use the third equation: 400 = 0 + 2a(50), and a = 4 m/s²."
+          },
+          {
+            "type": "order",
+            "title": "Solve a constant-acceleration problem",
+            "prompt": "Put the steps in a sensible order.",
+            "steps": [
+              "Choose a positive direction",
+              "List what you know, with signs and units",
+              "Choose the equation that leaves out the quantity you do not need",
+              "Solve with symbols, and then put in numbers",
+              "Check the sign, the unit, and the size of the answer"
+            ],
+            "why": "The signs in your list depend on the direction that you chose, so the direction comes first."
+          },
+          {
+            "type": "callout",
+            "title": "Only for constant acceleration",
+            "text": "If the slope of the velocity–time graph changes, these equations do not work for the whole trip. Use the area, or split the trip into parts."
+          }
+        ],
+        "takeaway": "Pick the equation by what is missing."
+      },
+      {
+        "id": "fall",
+        "title": "Free fall",
+        "conceptTitle": "Free fall",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Near Earth’s surface, an object that moves under gravity alone has an acceleration of about 9.8 m/s² downward. On the exam you may use 10 m/s². The mass does not matter, and it does not matter whether the object goes up or down."
+          },
+          {
+            "type": "paragraph",
+            "text": "Drop a stone from rest, and take down as positive. After 3 s its speed is v = 10(3) = 30 m/s, and it has fallen ½(10)(3²) = 45 m."
+          }
+        ],
+        "takeaway": "Free fall: 10 m/s² down, always."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Same idea, new place",
+        "title": "Area under other curves",
+        "body": "On a velocity–time graph, each thin strip has a height in m/s and a width in s.",
+        "transferQuestion": "Why is the area a displacement? Think of the units.",
+        "feedback": "Multiply m/s by s, and you get m. In Unit 3 the area under a force–displacement graph is work, for the same reason."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert"
+    ],
+    "summary": "One motion can be a story, a row of dots, a graph, or an equation. Learn to go from any one to any other.",
+    "minutes": 12,
+    "learningGoals": [
+      "1.3.A Describe an object’s position, velocity, and acceleration with diagrams, graphs, and equations."
+    ],
+    "bigIdea": "On motion graphs, the slope takes you one step down (position → velocity → acceleration), and the area takes you one step back up as a change.",
+    "context": "You know what velocity and acceleration mean. This topic shows them, and then predicts with them."
+  },
+  "bankPath": "phys1/banks/phys1-1-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Physics 1 Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for common mistakes, such as thinking that acceleration is zero at the top of a toss."
+    }
+  ],
+  "assets": {}
+}

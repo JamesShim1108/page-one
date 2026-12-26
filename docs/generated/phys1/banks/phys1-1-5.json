@@ -1,0 +1,576 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-5",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 5,
+    "code": "1.5",
+    "title": "Vectors and Motion in Two Dimensions",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Sideways and up-and-down do not talk to each other. That one fact solves every projectile problem."
+  },
+  "framework": null,
+  "contentRevision": "3a4f84addb208dde",
+  "questions": [
+    {
+      "id": "phys1-1-5-q01",
+      "topicId": "phys1-1-5",
+      "concept": "components",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A ball is kicked at 25 m/s, 37° above the horizontal. (sin 37° = 0.60 and cos 37° = 0.80) What is the horizontal component of its velocity?",
+      "choices": [
+        "15 m/s",
+        "20 m/s",
+        "31 m/s",
+        "25 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The horizontal side touches the angle, so use cosine: 25 × 0.80 = 20 m/s.",
+      "choiceExplanations": [
+        "This is the vertical component, 25 × 0.60.",
+        "The horizontal side touches the angle, so use cosine: 25 × 0.80 = 20 m/s.",
+        "A component cannot be larger than the vector.",
+        "This is the full velocity, along the angle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which side of the triangle touches the angle?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-5-q02",
+      "topicId": "phys1-1-5",
+      "concept": "separate",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "At the same moment, one ball is dropped and another is thrown horizontally at 15 m/s from the same height. Ignore air resistance. Which one reaches the level ground first?",
+      "choices": [
+        "The dropped ball, because its path is shorter",
+        "The thrown ball, because it is faster",
+        "It depends on the masses of the balls",
+        "Neither, because they land together"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both start with no vertical velocity and have the same vertical acceleration, so both take the same time.",
+      "choiceExplanations": [
+        "Its path is shorter, but the thrown ball moves faster along its path.",
+        "Its extra speed is sideways, which does not change the fall.",
+        "In free fall the mass does not matter.",
+        "Both start with no vertical velocity and have the same vertical acceleration, so both take the same time."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare only the vertical motions.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-5-q03",
+      "topicId": "phys1-1-5",
+      "concept": "solve",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A marble rolls off a table 1.25 m high at 2.0 m/s. How far from the foot of the table does it land?",
+      "choices": [
+        "1.0 m",
+        "0.50 m",
+        "1.6 m",
+        "2.5 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "1.25 = ½(10)t² gives t = 0.50 s. Then x = 2.0 × 0.50 = 1.0 m.",
+      "choiceExplanations": [
+        "1.25 = ½(10)t² gives t = 0.50 s. Then x = 2.0 × 0.50 = 1.0 m.",
+        "This is the time in the air, in seconds.",
+        "This rounds or skips a root. Check t = √(2h/g).",
+        "This multiplies the speed by the height."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the time from the vertical motion first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-5-q04",
+      "topicId": "phys1-1-5",
+      "concept": "solve",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball is thrown at an angle from level ground. Ignore air resistance. What is true at the highest point of its path?",
+      "choices": [
+        "Its velocity is zero.",
+        "Its acceleration is zero.",
+        "Its velocity is horizontal, and its acceleration is down.",
+        "Its velocity and acceleration point in the same direction."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the top v_y = 0, but v_x has not changed. The acceleration is 10 m/s² down at every point.",
+      "choiceExplanations": [
+        "Only the vertical part is zero.",
+        "Gravity acts during the whole flight.",
+        "At the top v_y = 0, but v_x has not changed. The acceleration is 10 m/s² down at every point.",
+        "The velocity is horizontal there, and the acceleration is down."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the two components one at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-5-q05",
+      "topicId": "phys1-1-5",
+      "concept": "compare",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two balls follow the paths in the graph. Which ball is in the air longer?",
+      "choices": [
+        "Ball 1, because it lands farther away",
+        "Ball 2, because its path is steeper",
+        "Ball 2, because it has a smaller velocity",
+        "Neither, because they reach the same height"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The time to rise to a given height and fall back depends only on that height. Both rise to 5 m.",
+      "choiceExplanations": [
+        "Distance along the ground does not decide the time.",
+        "Steepness does not matter by itself. Compare the heights.",
+        "The time depends only on the vertical part of the velocity, which is equal for both.",
+        "The time to rise to a given height and fall back depends only on that height. Both rise to 5 m."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which feature of the path fixes the time?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Two kicks from level ground",
+          "alt": "Two arcs that start at the same point. Arc 1 rises to 5 m and lands at 40 m. Arc 2 also rises to 5 m, and it lands at 20 m.",
+          "window": {
+            "x": [
+              -2,
+              44
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "height": 240,
+          "ticks": {
+            "x": 10,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "x (m)",
+            "y": "y (m)"
+          },
+          "functions": [
+            {
+              "expr": "x/2 - x^2/80",
+              "domain": [
+                0,
+                40
+              ],
+              "label": "1",
+              "labelAt": 30
+            },
+            {
+              "expr": "x - x^2/20",
+              "domain": [
+                0,
+                20
+              ],
+              "color": 2,
+              "label": "2",
+              "labelAt": 4,
+              "labelPosition": "nw"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-5-q06",
+      "topicId": "phys1-1-5",
+      "concept": "separate",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A ball is thrown horizontally at 12 m/s from a cliff. What is its speed after 0.50 s?",
+      "choices": [
+        "17 m/s",
+        "13 m/s",
+        "5.0 m/s",
+        "12 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "v_x = 12 m/s and v_y = 10 × 0.50 = 5.0 m/s. The speed is √(12² + 5.0²) = 13 m/s.",
+      "choiceExplanations": [
+        "This adds 12 and 5. Perpendicular components do not add like that.",
+        "v_x = 12 m/s and v_y = 10 × 0.50 = 5.0 m/s. The speed is √(12² + 5.0²) = 13 m/s.",
+        "This is only the vertical part.",
+        "This leaves out the vertical velocity."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Combine the two components with the Pythagorean theorem.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-5-q07",
+      "topicId": "phys1-1-5",
+      "concept": "solve",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A ball is thrown from level ground with v_x = 8 m/s and v_y = 15 m/s. How far away does it land?",
+      "choices": [
+        "12 m",
+        "45 m",
+        "24 m",
+        "34 m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ball rises for 15 ÷ 10 = 1.5 s and falls for 1.5 s, so it is in the air for 3.0 s. 8 × 3.0 = 24 m.",
+      "choiceExplanations": [
+        "This uses the time to the top, 1.5 s. The ball also has to come down.",
+        "This multiplies the time by the vertical velocity.",
+        "The ball rises for 15 ÷ 10 = 1.5 s and falls for 1.5 s, so it is in the air for 3.0 s. 8 × 3.0 = 24 m.",
+        "This doubles the first speed, 17 m/s. Multiply the time by v_x."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How long is it in the air, up and down?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-5-q08",
+      "topicId": "phys1-1-5",
+      "concept": "compare",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A ball is thrown horizontally from a cliff and lands a distance D from its base. It is thrown again from a cliff that is 4 times as high, at the same speed. How far from the base does it land?",
+      "choices": [
+        "2D",
+        "4D",
+        "16D",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "explanation": "t = √(2h/g), so 4 times the height gives twice the time. The horizontal speed is the same, so the distance doubles.",
+      "choiceExplanations": [
+        "t = √(2h/g), so 4 times the height gives twice the time. The horizontal speed is the same, so the distance doubles.",
+        "The time depends on the square root of the height.",
+        "Squaring the height goes the wrong way. Solve h = ½gt² for t.",
+        "A higher cliff gives more time, so the ball goes farther."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How does the fall time depend on the height?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-1-5-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-5",
+      "title": "Topic 1.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-1-5-q01",
+        "phys1-1-5-q02",
+        "phys1-1-5-q03"
+      ]
+    },
+    {
+      "id": "phys1-1-5-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-5",
+      "title": "Vectors and Motion in Two Dimensions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-1-5-q04",
+        "phys1-1-5-q05",
+        "phys1-1-5-q06",
+        "phys1-1-5-q07",
+        "phys1-1-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "components": {
+      "id": "components",
+      "title": "Break a vector into parts",
+      "section": "components",
+      "topicId": "phys1-1-5"
+    },
+    "separate": {
+      "id": "separate",
+      "title": "Two motions at once",
+      "section": "separate",
+      "topicId": "phys1-1-5"
+    },
+    "solve": {
+      "id": "solve",
+      "title": "Solve for the time first",
+      "section": "solve",
+      "topicId": "phys1-1-5"
+    },
+    "compare": {
+      "id": "compare",
+      "title": "Compare without numbers",
+      "section": "compare",
+      "topicId": "phys1-1-5"
+    }
+  },
+  "assets": {}
+}

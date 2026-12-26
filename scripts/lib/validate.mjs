@@ -920,6 +920,7 @@ const FRQ_POINTS = {
   apes: [10],
   psych: [7],
   macro: [10, 5],
+  phys1: [10, 12, 8],
   bio: [9, 4],
   gov: [3, 4, 6],
   stats: [10],

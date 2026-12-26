@@ -1,0 +1,521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-1",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Scalars and Vectors in One Dimension",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+  },
+  "framework": null,
+  "contentRevision": "d9b68c46f4265354",
+  "questions": [
+    {
+      "id": "phys1-1-1-q01",
+      "topicId": "phys1-1-1",
+      "concept": "kinds",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which of these is a vector?",
+      "choices": [
+        "A mass of 3 kg",
+        "A displacement of 6 m to the west",
+        "A time of 4 s",
+        "A speed of 12 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A vector has a size and a direction, and “to the west” is a direction.",
+      "choiceExplanations": [
+        "Mass has a size and no direction.",
+        "A vector has a size and a direction, and “to the west” is a direction.",
+        "Time does not point anywhere in space.",
+        "Speed is only the size of a velocity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the one that says which way.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-1-q02",
+      "topicId": "phys1-1-1",
+      "concept": "signs",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "Right is positive. A dog runs 12 m to the right and then 7 m to the left. What is its displacement?",
+      "choices": [
+        "+19 m",
+        "−5 m",
+        "−19 m",
+        "+5 m"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(+12) + (−7) = +5 m. The dog ends 5 m to the right of where it started.",
+      "choiceExplanations": [
+        "This adds the two distances and ignores the turn.",
+        "The dog ends to the right of its starting point, so the sign is positive.",
+        "Neither the size nor the sign fits: the second part undoes some of the first.",
+        "(+12) + (−7) = +5 m. The dog ends 5 m to the right of where it started."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Did the dog end up 19 m from where it started?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-1-q03",
+      "topicId": "phys1-1-1",
+      "concept": "signs",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Up is positive. Ball A has a velocity of −14 m/s, and ball B has a velocity of +9 m/s. Which statement is correct?",
+      "choices": [
+        "Ball A is faster, and it is moving down.",
+        "Ball A is slowing down, because its velocity is negative.",
+        "The balls have the same speed in opposite directions.",
+        "Ball B is faster, because +9 is greater than −14."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The speeds are 14 m/s and 9 m/s. The minus sign says that ball A moves down.",
+      "choiceExplanations": [
+        "The speeds are 14 m/s and 9 m/s. The minus sign says that ball A moves down.",
+        "You need the acceleration to know whether a ball slows down.",
+        "The directions are opposite, but 14 is not 9.",
+        "The sign only gives the direction. Compare 14 with 9."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does the minus sign tell you, and what does the number tell you?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-1-q04",
+      "topicId": "phys1-1-1",
+      "concept": "arrows",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Vector P is drawn as an arrow 4 cm long that points left, and it stands for 20 m/s. With the same scale, how would you draw a velocity of 30 m/s to the right?",
+      "choices": [
+        "An arrow 4 cm long that points right",
+        "An arrow 6 cm long that points left",
+        "An arrow 6 cm long that points right",
+        "An arrow 14 cm long that points right"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each centimeter stands for 20 ÷ 4 = 5 m/s. So 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
+      "choiceExplanations": [
+        "The length has to grow with the speed.",
+        "The length is right, but this arrow points the wrong way.",
+        "Each centimeter stands for 20 ÷ 4 = 5 m/s. So 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
+        "The scale is 5 m/s for each centimeter, so lengths multiply. They do not add."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check both the length and the way it points.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "phys1-1-1-q05",
+      "topicId": "phys1-1-1",
+      "concept": "signs",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "East is positive. A drone flies +40 m, −65 m, and then +10 m. What are its displacement and the distance that it flew?",
+      "choices": [
+        "Displacement +15 m, distance 115 m",
+        "Displacement −15 m, distance 15 m",
+        "Displacement 115 m, distance −15 m",
+        "Displacement −15 m, distance 115 m"
+      ],
+      "correctAnswer": 3,
+      "explanation": "40 − 65 + 10 = −15 m. The distance is 40 + 65 + 10 = 115 m.",
+      "choiceExplanations": [
+        "The distance is right. Add the displacements again: 40 − 65 + 10.",
+        "This gives the size of the displacement as the distance.",
+        "The two are switched. A distance is never negative.",
+        "40 − 65 + 10 = −15 m. The distance is 40 + 65 + 10 = 115 m."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "One of the two can be negative, and the other cannot.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-1-q06",
+      "topicId": "phys1-1-1",
+      "concept": "signs",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A student chooses up as positive and writes +15 m/s for a ball that is thrown up. Later in the same problem, she writes +10 m/s² for the acceleration due to gravity. What is wrong?",
+      "choices": [
+        "The first velocity should be negative, because gravity pulls the ball down.",
+        "The acceleration should be −10 m/s², because it points down.",
+        "Both signs should be positive only while the ball is rising.",
+        "Nothing is wrong, because gravity always has a positive sign."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Once up is positive, everything that points down is negative. Gravity points down during the whole flight.",
+      "choiceExplanations": [
+        "The sign of a velocity shows the direction of motion, which is up.",
+        "Once up is positive, everything that points down is negative. Gravity points down during the whole flight.",
+        "The choice of direction holds for the whole problem.",
+        "The sign depends on the direction that she chose as positive."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which way does each of the two vectors point?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-1-q07",
+      "topicId": "phys1-1-1",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A car goes around a circular track at a steady 40 m/s and returns to its starting point. Which of these quantities is not zero for the full lap?",
+      "choices": [
+        "Its displacement",
+        "The change in its speed",
+        "The distance that it traveled",
+        "The change in its velocity from start to finish"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Distance adds up the whole path, so it equals the length of the track.",
+      "choiceExplanations": [
+        "It starts and ends at the same point, so its displacement is zero.",
+        "The speed is a steady 40 m/s.",
+        "Distance adds up the whole path, so it equals the length of the track.",
+        "It returns with the same speed in the same direction, so the change is zero."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which quantity cares about the path?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-1-q08",
+      "topicId": "phys1-1-1",
+      "concept": "signs",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Vectors F and G lie along one line. F has a magnitude of 8 and G has a magnitude of 5. What are the only two possible magnitudes of F + G?",
+      "choices": [
+        "3 and 13",
+        "8 and 5",
+        "−3 and 13",
+        "0 and 13"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If they point the same way, the sum is 8 + 5 = 13. If they point in opposite ways, it is 8 − 5 = 3.",
+      "choiceExplanations": [
+        "If they point the same way, the sum is 8 + 5 = 13. If they point in opposite ways, it is 8 − 5 = 3.",
+        "These are the magnitudes of the two vectors by themselves.",
+        "A magnitude is never negative.",
+        "The sum is 0 only if the two have the same size."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Along one line they can point the same way or in opposite ways.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-1-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-1",
+      "title": "Topic 1.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-1-1-q01",
+        "phys1-1-1-q02",
+        "phys1-1-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-1-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-1",
+      "title": "Scalars and Vectors in One Dimension topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-1-1-q04",
+        "phys1-1-1-q05",
+        "phys1-1-1-q06",
+        "phys1-1-1-q07",
+        "phys1-1-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "kinds": {
+      "id": "kinds",
+      "title": "Size, or size and direction",
+      "section": "kinds",
+      "topicId": "phys1-1-1"
+    },
+    "arrows": {
+      "id": "arrows",
+      "title": "Draw it as an arrow",
+      "section": "arrows",
+      "topicId": "phys1-1-1"
+    },
+    "signs": {
+      "id": "signs",
+      "title": "Signs are directions",
+      "section": "signs",
+      "topicId": "phys1-1-1"
+    }
+  },
+  "assets": {}
+}

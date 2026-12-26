@@ -1,0 +1,723 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-3",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 3,
+    "code": "1.3",
+    "title": "Representing Motion",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One motion can be a story, a row of dots, a graph, or an equation. Learn to go from any one to any other."
+  },
+  "framework": null,
+  "contentRevision": "871832ae720635bc",
+  "questions": [
+    {
+      "id": "phys1-1-3-q01",
+      "topicId": "phys1-1-3",
+      "concept": "slopes",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the acceleration of the toy car during the first 2 s?",
+      "choices": [
+        "6 m/s²",
+        "3 m/s²",
+        "0.33 m/s²",
+        "12 m/s²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The slope of a velocity–time graph is the acceleration: (6 − 0)/(2 − 0) = 3 m/s².",
+      "choiceExplanations": [
+        "This is the velocity at 2 s. Divide by the time.",
+        "The slope of a velocity–time graph is the acceleration: (6 − 0)/(2 − 0) = 3 m/s².",
+        "This is the run over the rise.",
+        "This multiplies the velocity by the time. Slope is a quotient."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Rise over run.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A toy car on a straight track",
+          "alt": "A velocity–time graph made of three straight pieces. The velocity rises from 0 to 6 meters per second in the first 2 seconds, stays at 6 until 5 seconds, and falls to 0 at 8 seconds.",
+          "window": {
+            "x": [
+              0,
+              9
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "height": 280,
+          "ticks": {
+            "x": 1,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "v (m/s)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2,
+                6
+              ]
+            },
+            {
+              "from": [
+                2,
+                6
+              ],
+              "to": [
+                5,
+                6
+              ]
+            },
+            {
+              "from": [
+                5,
+                6
+              ],
+              "to": [
+                8,
+                0
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                6
+              ]
+            },
+            {
+              "at": [
+                5,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-3-q02",
+      "topicId": "phys1-1-3",
+      "concept": "slopes",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How far does the toy car travel from t = 0 to t = 8 s?",
+      "choices": [
+        "48 m",
+        "18 m",
+        "24 m",
+        "33 m"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Add the areas: ½(2)(6) + (3)(6) + ½(3)(6) = 6 + 18 + 9 = 33 m.",
+      "choiceExplanations": [
+        "This is 6 × 8, as if it moved at 6 m/s the whole time.",
+        "This is only the part with the steady velocity.",
+        "This uses an average of 3 m/s, but the velocity is 6 m/s for 3 s.",
+        "Add the areas: ½(2)(6) + (3)(6) + ½(3)(6) = 6 + 18 + 9 = 33 m."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Split the shape into a triangle, a rectangle, and another triangle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A toy car on a straight track",
+          "alt": "A velocity–time graph made of three straight pieces. The velocity rises from 0 to 6 meters per second in the first 2 seconds, stays at 6 until 5 seconds, and falls to 0 at 8 seconds.",
+          "window": {
+            "x": [
+              0,
+              9
+            ],
+            "y": [
+              -1,
+              8
+            ]
+          },
+          "height": 280,
+          "ticks": {
+            "x": 1,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "v (m/s)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2,
+                6
+              ]
+            },
+            {
+              "from": [
+                2,
+                6
+              ],
+              "to": [
+                5,
+                6
+              ]
+            },
+            {
+              "from": [
+                5,
+                6
+              ],
+              "to": [
+                8,
+                0
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                6
+              ]
+            },
+            {
+              "at": [
+                5,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-3-q03",
+      "topicId": "phys1-1-3",
+      "concept": "slopes",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "At what time do the two carts have the same velocity?",
+      "choices": [
+        "At 2 s, where the graphs have equal slopes",
+        "At 0 s, where both graphs begin",
+        "At no time from 0 s to 6 s",
+        "At 4 s, where the graphs cross"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Velocity is slope. The slope of the line is 2 m/s, and the curve has the slope 2 m/s at t = 2 s.",
+      "choiceExplanations": [
+        "Velocity is slope. The slope of the line is 2 m/s, and the curve has the slope 2 m/s at t = 2 s.",
+        "They start at the same position, but cart 2 starts from rest.",
+        "Cart 2 starts slower than cart 1 and ends faster, so the two must match once.",
+        "There the carts have the same position. Compare the slopes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where is the curve as steep as the line?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Positions of two carts",
+          "alt": "A position–time graph. Cart 1 is a straight line from the origin to 12 meters at 6 seconds. Cart 2 is a curve that starts at the origin, is flat at first, and gets steeper. It meets the line at 4 seconds and 8 meters, and it reaches 18 meters at 6 seconds.",
+          "window": {
+            "x": [
+              0,
+              7
+            ],
+            "y": [
+              0,
+              20
+            ]
+          },
+          "height": 300,
+          "ticks": {
+            "x": 1,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "x (m)"
+          },
+          "functions": [
+            {
+              "expr": "2x",
+              "domain": [
+                0,
+                6
+              ],
+              "label": "cart 1",
+              "labelAt": 5.4,
+              "labelPosition": "se"
+            },
+            {
+              "expr": "x^2/2",
+              "domain": [
+                0,
+                6
+              ],
+              "color": 2,
+              "label": "cart 2",
+              "labelAt": 5,
+              "labelPosition": "nw"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-3-q04",
+      "topicId": "phys1-1-3",
+      "concept": "equations",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A car brakes from 24 m/s to a stop over 48 m, with constant acceleration. What is the size of the acceleration?",
+      "choices": [
+        "0.50 m/s²",
+        "12 m/s²",
+        "6.0 m/s²",
+        "2.0 m/s²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Time is not given, so use v² = v₀² + 2aΔx: 0 = 576 + 2a(48), and a = −6.0 m/s².",
+      "choiceExplanations": [
+        "This divides the velocity by the distance.",
+        "Do not leave out the 2 in v² = v₀² + 2aΔx.",
+        "Time is not given, so use v² = v₀² + 2aΔx: 0 = 576 + 2a(48), and a = −6.0 m/s².",
+        "48 ÷ 24 is the time that the trip would take at a steady 24 m/s."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which equation has no time in it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-3-q05",
+      "topicId": "phys1-1-3",
+      "concept": "fall",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A stone is dropped from rest. How does the distance that it falls in the first 4 s compare with the distance that it falls in the first 2 s?",
+      "choices": [
+        "It is 2 times as large.",
+        "It is 8 times as large.",
+        "It is 3 times as large.",
+        "It is 4 times as large."
+      ],
+      "correctAnswer": 3,
+      "explanation": "From rest, the distance is ½gt². Twice the time gives 2² = 4 times the distance: 80 m and 20 m.",
+      "choiceExplanations": [
+        "The speed doubles, but the distance grows with the square of the time.",
+        "The time is squared in the equation, not cubed.",
+        "From 2 s to 4 s it falls 3 times as far as before. The question asks for the total.",
+        "From rest, the distance is ½gt². Twice the time gives 2² = 4 times the distance: 80 m and 20 m."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How does the distance depend on t?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-3-q06",
+      "topicId": "phys1-1-3",
+      "concept": "dots",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A motion diagram marks the position of a cart once every second. From left to right, the gaps between the dots get smaller and smaller. The cart moves to the right. What can you conclude?",
+      "choices": [
+        "It moves at a constant velocity.",
+        "It slows down.",
+        "It is at rest.",
+        "It speeds up."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A smaller gap means that the cart covered less distance in the same time.",
+      "choiceExplanations": [
+        "Then the gaps would all be equal.",
+        "A smaller gap means that the cart covered less distance in the same time.",
+        "Then all the dots would lie on top of each other.",
+        "Then the gaps would grow."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does the size of one gap stand for?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-3-q07",
+      "topicId": "phys1-1-3",
+      "concept": "equations",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "For which motion can you use v = v₀ + at for the whole trip?",
+      "choices": [
+        "A car whose acceleration rises steadily from 0 to 4 m/s²",
+        "A skydiver whose acceleration shrinks as the air pushes back",
+        "A cart that rolls down a straight ramp with no friction",
+        "A bus that speeds up, cruises, and then brakes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The equation holds only while the acceleration is constant. On a straight ramp without friction, it is.",
+      "choiceExplanations": [
+        "The equation needs one constant value of a.",
+        "The acceleration changes during the fall.",
+        "The equation holds only while the acceleration is constant. On a straight ramp without friction, it is.",
+        "Each stage has a different acceleration, so you need three steps."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "In which case does the acceleration keep one value?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-1-3-q08",
+      "topicId": "phys1-1-3",
+      "concept": "slopes",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A ball’s velocity is given by a straight line on a velocity–time graph, from +12 m/s at t = 0 to −8 m/s at t = 4 s. What is its displacement from t = 0 to t = 4 s?",
+      "choices": [
+        "8 m",
+        "18 m",
+        "40 m",
+        "20 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For a straight line, the average velocity is (12 + (−8))/2 = 2 m/s, and 2 × 4 = 8 m.",
+      "choiceExplanations": [
+        "For a straight line, the average velocity is (12 + (−8))/2 = 2 m/s, and 2 × 4 = 8 m.",
+        "This is 14.4 m plus 3.2 m or so, with the second part counted as positive.",
+        "This uses 10 m/s. The average velocity is (12 + (−8))/2.",
+        "This is the change in velocity in m/s, not a displacement."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Area below the axis counts as negative.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-1-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-3",
+      "title": "Topic 1.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-1-3-q01",
+        "phys1-1-3-q02",
+        "phys1-1-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-1-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "topicId": "phys1-1-3",
+      "title": "Representing Motion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-1-3-q04",
+        "phys1-1-3-q05",
+        "phys1-1-3-q06",
+        "phys1-1-3-q07",
+        "phys1-1-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "dots": {
+      "id": "dots",
+      "title": "Motion diagrams",
+      "section": "dots",
+      "topicId": "phys1-1-3"
+    },
+    "slopes": {
+      "id": "slopes",
+      "title": "Slope and area",
+      "section": "slopes",
+      "topicId": "phys1-1-3"
+    },
+    "equations": {
+      "id": "equations",
+      "title": "Three equations for constant acceleration",
+      "section": "equations",
+      "topicId": "phys1-1-3"
+    },
+    "fall": {
+      "id": "fall",
+      "title": "Free fall",
+      "section": "fall",
+      "topicId": "phys1-1-3"
+    }
+  },
+  "assets": {}
+}

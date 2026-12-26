@@ -1,0 +1,583 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-1-1",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Scalars and Vectors in One Dimension",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+  },
+  "framework": null,
+  "contentRevision": "d9b68c46f4265354",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-1-1",
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "order": 1,
+    "code": "1.1",
+    "title": "Scalars and Vectors in One Dimension",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-1-1-scalar",
+        "topicId": "phys1-1-1",
+        "term": "Scalar",
+        "definition": "A quantity with a size but no direction, such as mass or speed."
+      },
+      {
+        "id": "phys1-1-1-vector",
+        "topicId": "phys1-1-1",
+        "term": "Vector",
+        "definition": "A quantity with both a size and a direction, such as velocity or force."
+      },
+      {
+        "id": "phys1-1-1-magnitude",
+        "topicId": "phys1-1-1",
+        "term": "Magnitude",
+        "definition": "The size of a vector, which is never negative."
+      }
+    ],
+    "sections": [
+      {
+        "id": "kinds",
+        "title": "Size, or size and direction",
+        "conceptTitle": "Size, or size and direction",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "“I walked 3 kilometers” tells you a size. “I walked 3 kilometers north” tells you where I ended up. The first is a scalar, which has only a magnitude, or size. The second is a vector, which has a magnitude and a direction."
+          },
+          {
+            "type": "table",
+            "caption": "Two families of quantities",
+            "columns": [
+              "Scalars",
+              "Vectors"
+            ],
+            "rows": [
+              [
+                "Distance",
+                "Position, displacement"
+              ],
+              [
+                "Speed",
+                "Velocity"
+              ],
+              [
+                "Time, mass",
+                "Acceleration"
+              ],
+              [
+                "Energy",
+                "Force, momentum"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Scalar or vector?",
+            "prompt": "Does the statement give a direction?",
+            "bins": [
+              "Scalar",
+              "Vector"
+            ],
+            "items": [
+              {
+                "text": "The car’s mass is 1,200 kg.",
+                "bin": 0,
+                "why": "Mass has a size only."
+              },
+              {
+                "text": "The wind blows at 8 m/s toward the east.",
+                "bin": 1,
+                "why": "It has a size and a direction, so it is a velocity."
+              },
+              {
+                "text": "The runner covered 400 m in all.",
+                "bin": 0,
+                "why": "This is a distance. It says nothing about direction."
+              },
+              {
+                "text": "The elevator moved 12 m down.",
+                "bin": 1,
+                "why": "This is a displacement: a size and a direction."
+              },
+              {
+                "text": "The speedometer reads 25 m/s.",
+                "bin": 0,
+                "why": "A speedometer does not know which way the car points."
+              }
+            ]
+          }
+        ],
+        "takeaway": "A vector points. A scalar does not."
+      },
+      {
+        "id": "arrows",
+        "title": "Draw it as an arrow",
+        "conceptTitle": "Draw it as an arrow",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A vector is drawn as an arrow. The arrow points the way the vector points, and a longer arrow means a larger magnitude. In a symbol, an arrow goes above the letter."
+          },
+          {
+            "type": "graph",
+            "caption": "Two velocities on one line",
+            "alt": "A number line of velocity from −8 to 8 meters per second. An arrow from 0 to 6 is labeled A, and a shorter arrow from 0 to −3 is labeled B.",
+            "window": {
+              "x": [
+                -8,
+                8
+              ],
+              "y": [
+                -1.5,
+                2.5
+              ]
+            },
+            "height": 180,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  0,
+                  1.2
+                ],
+                "to": [
+                  6,
+                  1.2
+                ],
+                "arrow": true,
+                "label": "A: 6 m/s",
+                "labelAt": 3,
+                "labelPosition": "n"
+              },
+              {
+                "from": [
+                  0,
+                  -0.4
+                ],
+                "to": [
+                  -3,
+                  -0.4
+                ],
+                "arrow": true,
+                "color": 2,
+                "label": "B: 3 m/s",
+                "labelAt": -1.5,
+                "labelPosition": "n"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  1.2
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  -0.4
+                ],
+                "color": 2
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Arrow A is twice as long as arrow B, so A is twice as fast. They point in opposite directions."
+          }
+        ],
+        "takeaway": "Length shows size. The tip shows direction."
+      },
+      {
+        "id": "signs",
+        "title": "Signs are directions",
+        "conceptTitle": "Signs are directions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Along one line there are only two directions. Call one of them positive, and the other is negative. If right is positive, then A is +6 m/s and B is −3 m/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "To add vectors along a line, add the numbers with their signs. Walk 5 m right and then 8 m left, and your displacement is (+5) + (−8) = −3 m. You are 3 m to the left of where you started."
+          },
+          {
+            "type": "graph",
+            "caption": "Walk right, then left",
+            "alt": "A slider sets a second walk, from 9 m left to 9 m right. An arrow of 5 m to the right starts at 0, the second arrow starts at 5, and a third arrow shows the sum from 0 to where the second one ends.",
+            "window": {
+              "x": [
+                -6,
+                16
+              ],
+              "y": [
+                -2.2,
+                3
+              ]
+            },
+            "height": 240,
+            "tickLabels": false,
+            "axes": false,
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  0,
+                  2
+                ],
+                "to": [
+                  5,
+                  2
+                ],
+                "arrow": true,
+                "label": "first: +5 m",
+                "labelAt": 2.5,
+                "labelPosition": "n"
+              },
+              {
+                "from": [
+                  5,
+                  0.8
+                ],
+                "to": [
+                  "5 + b",
+                  0.8
+                ],
+                "arrow": true,
+                "color": 2,
+                "label": "second: {b} m",
+                "labelAt": 5,
+                "labelPosition": "ne"
+              },
+              {
+                "from": [
+                  0,
+                  -0.8
+                ],
+                "to": [
+                  "5 + b",
+                  -0.8
+                ],
+                "arrow": true,
+                "color": 3,
+                "label": "sum",
+                "labelAt": 0,
+                "labelPosition": "se"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "at": [
+                  0,
+                  -0.8
+                ],
+                "color": 3
+              }
+            ],
+            "sliders": [
+              {
+                "name": "b",
+                "min": -9,
+                "max": 9,
+                "step": 1,
+                "value": -8,
+                "label": "Second walk (m)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Negative does not mean small",
+            "text": "A velocity of −20 m/s is faster than a velocity of +5 m/s. The sign says which way. The size is the speed."
+          },
+          {
+            "type": "callout",
+            "title": "Do not change your mind halfway",
+            "text": "You may choose either direction as positive. Write the choice down, and keep it to the end of the problem. A sign that flips in the middle is one of the most common errors in this unit."
+          }
+        ],
+        "takeaway": "Choose positive once, then add with signs."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Look ahead",
+        "title": "Forces add the same way",
+        "body": "In Unit 2, two people push a box from opposite sides with 30 N and 50 N.",
+        "transferQuestion": "What is the size of the net force?",
+        "feedback": "20 N, toward the weaker person’s side. Take one direction as positive: 50 + (−30) = 20."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert"
+    ],
+    "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing.",
+    "minutes": 6,
+    "learningGoals": [
+      "1.1.A Tell scalars from vectors, and describe a vector by its size and direction.",
+      "1.1.B Add vectors along one line, using signs for the two directions."
+    ],
+    "bigIdea": "Pick a positive direction once. After that, a sign is a direction.",
+    "context": "Every later unit adds things that point: velocities, forces, momenta. Here you learn to do it along one line."
+  },
+  "bankPath": "phys1/banks/phys1-1-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Physics 1 Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for common mistakes, such as thinking that acceleration is zero at the top of a toss."
+    }
+  ],
+  "assets": {}
+}

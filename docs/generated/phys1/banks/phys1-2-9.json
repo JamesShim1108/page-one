@@ -1,0 +1,585 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-2",
+    "courseId": "phys1",
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "quizzes": [
+      {
+        "id": "phys1-2-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-2",
+        "title": "Unit 2 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-2-1",
+            "questionIds": [
+              "phys1-2-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-2",
+            "questionIds": [
+              "phys1-2-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-3",
+            "questionIds": [
+              "phys1-2-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-4",
+            "questionIds": [
+              "phys1-2-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-5",
+            "questionIds": [
+              "phys1-2-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-6",
+            "questionIds": [
+              "phys1-2-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-7",
+            "questionIds": [
+              "phys1-2-7-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-8",
+            "questionIds": [
+              "phys1-2-8-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-2-9",
+            "questionIds": [
+              "phys1-2-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-2-1-quiz",
+        "title": "Systems and Center of Mass topic quiz"
+      },
+      {
+        "id": "phys1-2-2-quiz",
+        "title": "Forces and Free-Body Diagrams topic quiz"
+      },
+      {
+        "id": "phys1-2-3-quiz",
+        "title": "Newton’s Third Law topic quiz"
+      },
+      {
+        "id": "phys1-2-4-quiz",
+        "title": "Newton’s First Law topic quiz"
+      },
+      {
+        "id": "phys1-2-5-quiz",
+        "title": "Newton’s Second Law topic quiz"
+      },
+      {
+        "id": "phys1-2-6-quiz",
+        "title": "Gravitational Force topic quiz"
+      },
+      {
+        "id": "phys1-2-7-quiz",
+        "title": "Kinetic and Static Friction topic quiz"
+      },
+      {
+        "id": "phys1-2-8-quiz",
+        "title": "Spring Forces topic quiz"
+      },
+      {
+        "id": "phys1-2-9-quiz",
+        "title": "Circular Motion topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "phys1-2-1",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "order": 1,
+      "code": "2.1",
+      "title": "Systems and Center of Mass",
+      "period": "Unit 2",
+      "status": "ready",
+      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-2-frq-1",
+        "title": "Two blocks and a pulley",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-2-frq-2",
+        "title": "Around the banked curve",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-2-9",
+    "courseId": "phys1",
+    "unitId": "phys1-2",
+    "order": 9,
+    "code": "2.9",
+    "title": "Circular Motion",
+    "period": "Unit 2",
+    "status": "ready",
+    "summary": "To go in a circle at a steady speed, you have to accelerate the whole time, toward the center."
+  },
+  "framework": null,
+  "contentRevision": "bbfe2ff4a61772c5",
+  "questions": [
+    {
+      "id": "phys1-2-9-q01",
+      "topicId": "phys1-2-9",
+      "concept": "center",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A child rides on a carousel at 3 m/s, 4.5 m from the center. What is the size of the child’s acceleration?",
+      "choices": [
+        "0 m/s²",
+        "2.0 m/s²",
+        "13.5 m/s²",
+        "0.67 m/s²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "a_c = v²/r = 9/4.5 = 2.0 m/s², toward the center.",
+      "choiceExplanations": [
+        "The speed is steady, but the direction changes all the time.",
+        "a_c = v²/r = 9/4.5 = 2.0 m/s², toward the center.",
+        "This multiplies the speed by the radius.",
+        "This leaves out the square on the speed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square the speed before you divide.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-9-q02",
+      "topicId": "phys1-2-9",
+      "concept": "supply",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A car rounds a flat, level curve without skidding. Which force points toward the center of the curve?",
+      "choices": [
+        "The centripetal force from the engine",
+        "Kinetic friction from the road",
+        "The normal force from the road",
+        "Static friction from the road"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Only the road pushes sideways on the car, and the tires do not slip.",
+      "choiceExplanations": [
+        "“Centripetal” describes the net force. It is not a separate one.",
+        "The tires do not slide sideways, so the friction is static.",
+        "On a flat road it points straight up.",
+        "Only the road pushes sideways on the car, and the tires do not slip."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Do the tires slide sideways?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-9-q03",
+      "topicId": "phys1-2-9",
+      "concept": "supply",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball on a string moves in a circle on a smooth table. The string breaks. What path does the ball follow, seen from above?",
+      "choices": [
+        "A straight line along the tangent of the circle",
+        "A spiral that slowly moves outward",
+        "The same circle for a short time",
+        "Straight outward, away from the center"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With no net force, the ball keeps the velocity that it has when the string breaks. That velocity is along the tangent.",
+      "choiceExplanations": [
+        "With no net force, the ball keeps the velocity that it has when the string breaks. That velocity is along the tangent.",
+        "Without the string, no force bends the path at all.",
+        "A circle needs a force toward the center, and it is gone.",
+        "No force pushes the ball outward."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "In which direction is the ball moving when the string breaks?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-9-q04",
+      "topicId": "phys1-2-9",
+      "concept": "loop",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the least speed at which a car can go through the top of a circular loop with a radius of 10 m and stay on the track?",
+      "choices": [
+        "100 m/s",
+        "14 m/s",
+        "10 m/s",
+        "1.0 m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the least speed, gravity alone turns the car: mg = mv²/r. So v = √(10 × 10) = 10 m/s.",
+      "choiceExplanations": [
+        "This is v². Take the square root.",
+        "This is √(2gr), the speed after a fall of 10 m.",
+        "At the least speed, gravity alone turns the car: mg = mv²/r. So v = √(10 × 10) = 10 m/s.",
+        "This divides g by r before the root."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the normal force at the least possible speed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-9-q05",
+      "topicId": "phys1-2-9",
+      "concept": "loop",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 50 kg person rides through the bottom of a circular dip with a radius of 20 m at 10 m/s. How large is the normal force on the person?",
+      "choices": [
+        "250 N",
+        "500 N",
+        "300 N",
+        "750 N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F_N − mg = mv²/r. So F_N = 500 + 50(100)/20 = 750 N.",
+      "choiceExplanations": [
+        "This is mv²/r, the net force. The seat also has to balance the weight.",
+        "This is the weight. The person accelerates upward, so the seat pushes harder.",
+        "Check the size of mv²/r: 50 × 100 ÷ 20.",
+        "F_N − mg = mv²/r. So F_N = 500 + 50(100)/20 = 750 N."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "At the bottom, the center is above the person.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-9-q06",
+      "topicId": "phys1-2-9",
+      "concept": "orbits",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Satellite B orbits Earth in a circle with 4 times the radius of the orbit of satellite A. How does the period of B compare with the period of A?",
+      "choices": [
+        "4 times as long",
+        "8 times as long",
+        "64 times as long",
+        "16 times as long"
+      ],
+      "correctAnswer": 1,
+      "explanation": "T² is proportional to r³. 4³ = 64, and √64 = 8.",
+      "choiceExplanations": [
+        "The period also depends on the speed, which is lower for B.",
+        "T² is proportional to r³. 4³ = 64, and √64 = 8.",
+        "This is the factor for T². Take the square root.",
+        "T² grows with r³, not with r⁴."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the factor for T² first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-9-q07",
+      "topicId": "phys1-2-9",
+      "concept": "orbits",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two satellites move in the same circular orbit. One has twice the mass of the other. How do their speeds compare?",
+      "choices": [
+        "The heavier one is faster, because gravity pulls it harder.",
+        "The heavier one is slower, because it is harder to move.",
+        "They have the same speed, because the mass cancels.",
+        "The heavier one is √2 times as fast."
+      ],
+      "correctAnswer": 2,
+      "explanation": "GMm/r² = mv²/r gives v = √(GM/r). The mass of the satellite is not in it.",
+      "choiceExplanations": [
+        "The pull is twice as large, but so is the mass that it has to turn.",
+        "The pull on it is also twice as large.",
+        "GMm/r² = mv²/r gives v = √(GM/r). The mass of the satellite is not in it.",
+        "The satellite’s mass cancels, so no factor is left."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write the second law for the satellite, and look for m.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-9-q08",
+      "topicId": "phys1-2-9",
+      "concept": "center",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A car on a circular track is speeding up. Which statement describes its acceleration?",
+      "choices": [
+        "It points partly toward the center and partly forward.",
+        "It points exactly forward, along the track.",
+        "It points exactly away from the center.",
+        "It points exactly toward the center."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The part toward the center turns the car, and the tangential part speeds it up. The total is their vector sum.",
+      "choiceExplanations": [
+        "The part toward the center turns the car, and the tangential part speeds it up. The total is their vector sum.",
+        "The direction of motion changes too, so there is a part toward the center.",
+        "No part of the acceleration points outward.",
+        "That is true only at a constant speed."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The velocity changes in two ways. Which part goes with each?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-2-9-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-9",
+      "title": "Topic 2.9 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-2-9-q01",
+        "phys1-2-9-q02",
+        "phys1-2-9-q03"
+      ]
+    },
+    {
+      "id": "phys1-2-9-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-2",
+      "topicId": "phys1-2-9",
+      "title": "Circular Motion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-2-9-q04",
+        "phys1-2-9-q05",
+        "phys1-2-9-q06",
+        "phys1-2-9-q07",
+        "phys1-2-9-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "center": {
+      "id": "center",
+      "title": "Acceleration toward the center",
+      "section": "center",
+      "topicId": "phys1-2-9"
+    },
+    "supply": {
+      "id": "supply",
+      "title": "What supplies the force?",
+      "section": "supply",
+      "topicId": "phys1-2-9"
+    },
+    "loop": {
+      "id": "loop",
+      "title": "Vertical circles",
+      "section": "loop",
+      "topicId": "phys1-2-9"
+    },
+    "orbits": {
+      "id": "orbits",
+      "title": "Orbits",
+      "section": "orbits",
+      "topicId": "phys1-2-9"
+    }
+  },
+  "assets": {}
+}

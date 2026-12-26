@@ -9,6 +9,7 @@
 //   { type: "power", inside }       ^(inside)
 //   { type: "root", sign, inside, group }
 //   { type: "base", inside }        the _a of log_a
+//   { type: "index", inside }       the _y of v_y, or the _net of F_net
 //   { type: "fraction", top, bottom }
 // A factorial sign is plain text, but it stays with the number or group before it.
 
@@ -25,6 +26,12 @@ const CALLED = new RegExp(
   "u",
 );
 const WIDEST = 44;
+
+// One letter, as in v_y, or a letter after others that touch it, as in mv_y and ΔU_g.
+const isSymbol = (item) =>
+  item?.type === "atom" &&
+  /^[A-Za-zα-ωΑ-Ω]{1,3}$/u.test(item.text) &&
+  item.text !== "log";
 
 // Splits a line into atoms (numbers and names), groups, powers, roots, and other marks.
 function scan(text) {
@@ -55,6 +62,14 @@ function scan(text) {
     ) {
       items.push({ type: "base", inside: text[at + 1] });
       at += 2;
+    } else if (
+      mark === "_" &&
+      isSymbol(items.at(-1)) &&
+      /^_[A-Za-z]{1,4}(?![\w])/.test(text.slice(at))
+    ) {
+      const [, inside] = /^_([A-Za-z]{1,4})/.exec(text.slice(at));
+      items.push({ type: "index", inside });
+      at += 1 + inside.length;
     } else if (
       mark === "!" &&
       (items.at(-1)?.type === "group" || /^(?:\d+|[a-z])$/.test(items.at(-1)?.text ?? ""))
@@ -94,8 +109,11 @@ const isFunction = (item) =>
   item?.type === "base" ||
   (item?.type === "atom" &&
     new RegExp(`^(?:${FUNCTION})[${SUPERSCRIPT}${SUBSCRIPT}]*$`, "u").test(item.text));
+// GMm/r² is a product of three symbols, not a word.
 const isWord = (item) =>
-  item?.type === "atom" && /^[A-Za-z]{3,}$/.test(item.text) && !isFunction(item);
+  item?.type === "atom" &&
+  /^(?!GMm$|mgh$)[A-Za-z]{3,}$/.test(item.text) &&
+  !isFunction(item);
 const sourceOf = (items) => items.map((item) => item.source).join("");
 
 // The run of items that touch each other just before the slash.
@@ -118,7 +136,7 @@ function topOf(items, slash) {
 
 function bottomOf(items, slash) {
   const first = items[slash + 1];
-  if (!first || ["mark", "power", "base"].includes(first.type)) return null;
+  if (!first || ["mark", "power", "base", "index"].includes(first.type)) return null;
   let to = slash + 2;
   // 1/ln 2 has only one reading.
   if (isFunction(first) && isSpace(items[to]) && items[to + 1]?.type === "atom") to += 2;
@@ -128,6 +146,7 @@ function bottomOf(items, slash) {
     const joins =
       next.type === "power" ||
       next.type === "base" ||
+      next.type === "index" ||
       next.type === "factorial" ||
       (last.type === "group" &&
         next.type === "atom" &&
@@ -231,7 +250,9 @@ const SHORT =
 export const keepShortMath = (text) => String(text).replace(SHORT, "$1\u00a0$2\u00a0$3");
 
 export const hasMath = (text) =>
-  /[\p{L}\p{N})] ?\/ ?[\p{L}\p{N}(√∛]|\^\(|log_\w|[√∛]/u.test(text);
+  /[\p{L}\p{N})] ?\/ ?[\p{L}\p{N}(√∛]|\^\(|log_\w|[A-Za-zα-ωΑ-Ω]_[A-Za-z]|[√∛]/u.test(
+    text,
+  );
 
 // The original line. parseMath() must never lose or change a character.
 export const mathSource = (nodes) =>
@@ -241,7 +262,7 @@ export const mathSource = (nodes) =>
       const inside = node.inside && mathSource(node.inside);
       if (node.type === "group") return `(${inside})`;
       if (node.type === "power") return `^(${inside})`;
-      if (node.type === "base") return `_${inside}`;
+      if (node.type === "base" || node.type === "index") return `_${inside}`;
       if (node.type === "root") return node.sign + (node.group ? `(${inside})` : inside);
       const part = ({ group, inside: nested }) =>
         group ? `(${mathSource(nested)})` : mathSource(nested);

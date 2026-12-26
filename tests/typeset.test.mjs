@@ -24,6 +24,20 @@ test("fractions, exponents, and roots are found in a line of text", () => {
   assert.deepEqual(kinds("(log_a x)/(log_a b)"), ["fraction"]);
 });
 
+test("letters after an underscore are set below the line", () => {
+  assert.deepEqual(parseMath("v_y = 10"), [
+    "v",
+    { type: "index", source: undefined, inside: ["y"] },
+    " = 10",
+  ]);
+  assert.deepEqual(kinds("ΔU_g + K_i = F_net"), ["index", "index", "index"]);
+  assert.deepEqual(kinds("tan θ = v_y/v_x"), ["fraction"]);
+  assert.deepEqual(kinds("a = F_net/m"), ["fraction"]);
+  assert.deepEqual(kinds("a snake_case name"), []);
+  for (const line of ["v_x² + v_y²", "μ_s F_N ≥ F_f", "τ_net/I"])
+    assert.equal(mathSource(parseMath(line)), line);
+});
+
 test("factorials and series terms stay inside their fractions", () => {
   const [term] = parseMath("xⁿ/n!");
   assert.deepEqual(term.bottom.inside, ["n!"]);
