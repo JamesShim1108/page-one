@@ -178,6 +178,10 @@ export const lessons = [
         "Inside a triangle.",
         [
           "The three angles add to 180°. If two sides are equal, the angles across from them are equal too. An outside angle equals the sum of the two inside angles that do not touch it.",
+          [
+            "More than three sides",
+            "Draw lines from one corner to all the others, and the shape falls into triangles. A shape with n sides makes n − 2 of them, so its angles add to (n − 2)180°. A hexagon has 4(180°) = 720°, and if all six angles are equal, each one is 120°.",
+          ],
           example(
             "A chain of two steps",
             "In triangle ABC, AB = BC, and angle B is 44°. Side AC is extended past C to D. What is angle BCD?",

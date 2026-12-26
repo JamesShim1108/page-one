@@ -570,6 +570,10 @@ export const lessons = [
               ["the artist’s work", "one artist"],
               ["the artists’ work", "two or more artists"],
               ["the artists work", "no apostrophe: the artists do some work"],
+              [
+                "the children’s work",
+                "more than one child: a plural without -s takes ’s",
+              ],
             ],
           ),
           [
