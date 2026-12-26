@@ -15,6 +15,19 @@ export const HOME_QUESTIONS = [
     ],
   },
   {
+    from: "AP Macroeconomics",
+    path: "/course/macro",
+    more: "Open AP Macroeconomics",
+    text: "Many unemployed people give up and stop looking for work. What happens to the unemployment rate?",
+    options: ["It rises", "It falls", "It stays the same"],
+    correct: 1,
+    notes: [
+      "They are no longer counted as unemployed, because they are not looking.",
+      "Right. The rate counts only people who are looking for a job, so it can fall with no one hired.",
+      "The count of unemployed people has gone down, so the rate changes.",
+    ],
+  },
+  {
     from: "AP Statistics",
     path: "/course/stats",
     more: "Open AP Statistics",

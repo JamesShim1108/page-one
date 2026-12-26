@@ -253,7 +253,7 @@ export function questionView(attempt, engine, assets, quick = false, ui = {}) {
         ${choiceMarkup}
       </fieldset>`
       }
-      ${checked || attempt.index > 0 ? "" : `<p class="elimination-hint">Tap <s>A</s> beside a choice to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
+      ${checked || attempt.index > 0 ? "" : `<p class="elimination-hint">Choose <s>A</s> beside an answer to cross it out.</p>`}${eliminationIds.length ? `<button type="button" class="text-link elimination-reset" data-action="reset-eliminations" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}">Clear eliminated choices</button>` : ""}
       <div class="question-self-report">${quick ? "" : `<button type="button" class="btn secondary question-flag" data-action="toggle-flag" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" aria-pressed="${attempt.flags?.[id] ? "true" : "false"}">${flagLabel}</button>`}
         <label><input type="checkbox" data-question-confidence="unsure" data-quiz="${esc(attempt.quizId)}" data-question="${esc(id)}" ${confidence ? "checked" : ""} ${checked ? "disabled" : ""}> I guessed / Not sure</label>
         ${reportContext ? reportButton(reportContext) : ""}

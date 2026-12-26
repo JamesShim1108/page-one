@@ -132,19 +132,32 @@
   text-decoration: line-through;
   text-decoration-thickness: 0.12em;
 }
+/* A crossed-out letter beside each choice, as in the testing app. Its name for screen
+   readers is the hidden word, and a line under the first question says what it does. */
 .elimination-control {
-  min-width: 7rem;
+  width: 44px;
   min-height: 44px;
+  padding: 0.3rem 0.35rem;
+  align-self: center;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: var(--paper);
   color: var(--muted);
-  padding: 0.5rem 0.7rem;
+  font-size: var(--text-md);
+  line-height: 1.2;
   cursor: pointer;
 }
-.elimination-icon,
-.elimination-hint {
-  display: none;
+.elimination-control:not([data-tp-eliminate]) {
+  border-color: transparent;
+  background: none;
+}
+.elimination-word {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .elimination-hint {
   margin: 0.4rem 0 0;
@@ -157,8 +170,7 @@
   color: #60441b;
 }
 .elimination-control:disabled {
-  cursor: not-allowed;
-  opacity: 0.65;
+  visibility: hidden;
 }
 .elimination-state {
   align-self: center;
@@ -521,12 +533,6 @@
     font-size: 0.94rem;
     padding: 0.8rem;
     gap: 0.65rem;
-  }
-  .choice-row {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .elimination-control {
-    width: 100%;
   }
   .answer-mark {
     white-space: normal;

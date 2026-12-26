@@ -207,45 +207,12 @@
     text-underline-offset: 3px;
   }
 
-  /* Choices: keep "Eliminate" as a small control beside the choice. */
   .choice-row {
-    grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.35rem;
   }
-  /* A 44px icon leaves the width for the answer. Its name for screen readers is still
-     the hidden word, and a line under the choices says what it does. */
   .elimination-control {
-    width: 44px;
-    min-width: 0;
-    min-height: 44px;
-    padding: 0.3rem 0.35rem;
-    font-size: var(--text-sm);
-    line-height: 1.2;
-    white-space: normal;
     align-self: start;
     margin-top: 0.35rem;
-  }
-  .elimination-control:not([data-tp-eliminate]) {
-    border-color: transparent;
-    background: none;
-  }
-  .elimination-word {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-  .elimination-icon {
-    display: inline;
-    font-size: var(--text-sm);
-  }
-  .elimination-hint {
-    display: block;
-  }
-  .elimination-control:disabled {
-    visibility: hidden;
   }
   .elimination-state {
     grid-column: 1 / -1;

@@ -42,16 +42,17 @@ const enrollmentRank = (course) => {
   return rank < 0 ? BY_ENROLLMENT.length : rank;
 };
 
-// One block per unit: filled when the unit has lessons.
-function unitBlocks(course) {
+// What a course holds. A course that is still being written says how far it has come.
+function courseSize(course) {
   const states = course.unitStates || [];
-  if (!states.length) return "";
   const ready = states.filter(Boolean).length;
-  const label =
-    ready === states.length
-      ? `all ${states.length} units ready`
-      : `${ready} of ${states.length} units ready`;
-  return `<span class="unit-blocks" aria-hidden="true">${states.map((state) => `<i${state ? ' class="on"' : ""}></i>`).join("")}</span><span>${label}</span>`;
+  return [
+    ready === states.length ? `${ready} units` : `${ready} of ${states.length} units`,
+    `${course.readyTopicCount} topics`,
+    course.questionCount ? `${number(course.questionCount)} questions` : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
 }
 
 function shelf(courses) {
@@ -213,7 +214,7 @@ export function courseListPage({ courses }) {
     groups.set(subject, [...(groups.get(subject) || []), course]);
   }
   return `<div class="container">${breadcrumbs([["Home", "/"], ["Courses"]])}
-    <div class="page-intro"><h1>Courses</h1><p>Units follow the College Board’s course descriptions. A filled block is a unit that you can study now.</p></div>
+    <div class="page-intro"><h1>Courses</h1><p>Units follow the College Board’s course descriptions.</p></div>
     <div class="course-index">${[...groups]
       .map(
         ([subject, list]) =>
@@ -223,7 +224,7 @@ export function courseListPage({ courses }) {
         <span class="cover cover--small" data-cover="${coverKind(course.id)}">${coverArt(course.id)}</span>
         <span class="course-line-text"><span class="course-line-name">${esc(course.title)}</span>
         <span class="course-line-info">${esc(course.description)}</span>
-        <span class="course-line-units">${isReady(course) ? unitBlocks(course) : "Coming soon"}</span></span></a></li>`,
+        <span class="course-line-units">${isReady(course) ? courseSize(course) : "Coming soon"}</span></span></a></li>`,
             )
             .join("")}</ul></section>`,
       )
@@ -400,13 +401,17 @@ export function unitPage(data, peekAttempt = () => null) {
   ];
   // Show what a student can open now, and say nothing about the rest.
   const open = modes.filter((mode) => mode.available && !mode.pending);
+  // Practice and writing are already on this page. When there is nothing else to open,
+  // they take the side column, and the list of links is only for phones.
+  const onPage = ["Practice test", "Unit quiz", "Writing practice"];
+  const simple = open.every((mode) => onPage.includes(mode.title));
   const [, low, high] = (unit.period || "").match(/(\d+)\s*[–-]\s*(\d+)\s*%/) || [];
   return `<div class="container unit-hub" data-cover="${coverKind(unit.courseId)}">${breadcrumbs(crumbs)}
     <header class="study-heading"><p class="unit-kicker">Unit ${unit.number}<span>${high ? `${low}–${high}% of the exam` : esc(unit.period)}</span></p>
       <h1>${esc(unit.title)}</h1>
       ${unit.description ? `<p class="hub-description">${esc(unit.description)}</p>` : ""}
     </header>
-    <div class="unit-columns">
+    <div class="unit-columns${simple ? " unit-columns--simple" : ""}">
     ${
       open.length
         ? `<nav class="unit-links" aria-label="Practice and study tools"><h2>In this unit</h2><ul>${open
@@ -434,6 +439,7 @@ export function unitPage(data, peekAttempt = () => null) {
         })
         .join("")}</div>
       ${topics.length ? "" : '<p class="study-empty">Lessons for this unit are being prepared.</p>'}
+      ${simple ? `</section><section class="unit-side" aria-label="Practice for this unit">` : ""}
       <div id="practice" class="unit-tools">${test || practiceQuizzes.length || unit.topicQuizzes?.length ? '<h2 class="list-title">Practice</h2>' : ""}
         ${test ? `<div class="unit-tool"><h3>${esc(test.title)}</h3><p>${test.questionCount} questions. Each set of two to four questions is based on one source, as on the AP exam. Timing is not enforced.</p>${quizEntry(test, peekAttempt(test.id), "Start practice test")}</div>` : ""}
         ${practiceQuizzes.map((quiz) => `<div class="unit-tool"><h3>${esc(quiz.title)}</h3><p>${quiz.selections.reduce((sum, selection) => sum + selection.questionIds.length, 0)} questions from across the unit.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start unit practice")}</div>`).join("")}
