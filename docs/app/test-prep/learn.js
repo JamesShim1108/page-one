@@ -4,6 +4,7 @@ import { escapeHtml as esc, link, arrow, breadcrumbs } from "../ui.js";
 import { lessonStatus } from "./lesson-progress.js";
 import { skillLevel } from "./progress.js";
 import { testSkills } from "./smart-set.js";
+import { strategyPath, strategyStatus } from "./strategy.js";
 import { levelMeter } from "./views.js";
 
 const lessonPath = (test, skill) => `/test-skill/${test.id}?skill=${skill.id}`;
@@ -45,7 +46,18 @@ function lessonRow(test, skill, number, lessons, progress) {
     ${levelMeter(skillLevel(progress, skill.id))}</a></li>`;
 }
 
-export function learnPage({ test, lessons, progress }) {
+function strategySection(test, strategy, lessons) {
+  if (!strategy.length) return "";
+  return `<section class="tp-learn-section" aria-labelledby="learn-strategy"><h2 id="learn-strategy">Taking the test</h2>
+    <ul class="link-rows tp-strategy">${strategy
+      .map((lesson) => {
+        const state = strategyStatus(lessons, lesson);
+        return `<li><a href="#${esc(strategyPath(test, lesson))}"><strong>${esc(lesson.title)}</strong><span>${lesson.minutes} min${state === "new" ? "" : state === "done" ? ", finished" : ", started"}</span></a></li>`;
+      })
+      .join("")}</ul></section>`;
+}
+
+export function learnPage({ test, testPrep, lessons, progress }) {
   const skills = testSkills(test);
   const done = skills.filter(
     (skill) => lessonStatus(lessons, skill).state === "done",
@@ -70,9 +82,9 @@ export function learnPage({ test, lessons, progress }) {
     )
     .join("");
   return `<div class="container tp-page tp-learn">
-    ${breadcrumbs([["Home", "/"], ["PSAT / SAT", "/test-prep"], [test.title, `/test-prep/${test.id}`], ["Learn"]])}
-    <div class="page-intro"><p class="eyebrow">${esc(test.title)}</p><h1>Lessons</h1>
-      <p>One short lesson for each of the ${skills.length} skills on the test. Each one has a few ideas to read, a check after each idea, and a quiz that tells you right away how you did.</p></div>
+    ${breadcrumbs([["Home", "/"], ["PSAT / SAT", "/test-prep"], [test.title, `/test-prep/${test.id}`], ["Lessons"]])}
+    <div class="page-intro"><h1>${esc(test.title)} lessons</h1>
+      <p>One for each of the ${skills.length} skills, and a few on taking the test. Each has short parts with a question after every one.</p></div>
     <section class="tp-learn-next" aria-labelledby="learn-next"><div>
       <p class="eyebrow">${next ? (done || lessonStatus(lessons, next).state === "started" ? "Continue" : "Start here") : "All done"}</p>
       <h2 id="learn-next">${next ? esc(next.title) : "You finished every lesson"}</h2>
@@ -81,6 +93,7 @@ export function learnPage({ test, lessons, progress }) {
       <div class="actions">${next ? link(lessonPath(test, next), `Open the lesson ${arrow}`, "btn") : link(`/test-practice/${test.id}?mode=smart`, `Do a mixed set ${arrow}`, "btn")}${link(`/test-practice/${test.id}?mode=random`, "Random problem", "btn secondary")}</div>
     </section>
     ${units}
+    ${strategySection(test, testPrep?.strategy || [], lessons)}
     <p class="tp-learn-foot">${link(`/test-prep/${test.id}`, `Practice sets and full tests ${arrow}`, "text-link")}</p>
   </div>`;
 }

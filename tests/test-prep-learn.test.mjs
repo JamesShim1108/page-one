@@ -149,3 +149,25 @@ test("a random session keeps going, and a skipped problem is not counted", () =>
   session.setFilter("section", "math");
   assert.equal(readFilters(sat, { section: "math" }).skill, "");
 });
+
+test("each lesson on taking the test opens, links to practice, and is listed", async () => {
+  const { createStrategyPage } = await import("../docs/app/test-prep/strategy.js");
+  const read = async (path) =>
+    JSON.parse(
+      await (
+        await import("node:fs/promises")
+      ).readFile(new URL(`../docs/generated/test-prep/${path}`, import.meta.url), "utf8"),
+    );
+  const testPrep = await read("index.json");
+  const { lessons } = await read("lessons/strategy.json");
+  assert.deepEqual(
+    testPrep.strategy.map((entry) => entry.id),
+    lessons.map((lesson) => lesson.id),
+  );
+  for (const test of testPrep.tests)
+    for (const lesson of lessons) {
+      const html = createStrategyPage({ test, testPrep, lesson, store: {} }).page();
+      assert.ok(html.includes(`#/test-practice/${test.id}?`), lesson.id);
+      assert.equal(html.match(/data-tp-check=/g).length, lesson.parts.length);
+    }
+});

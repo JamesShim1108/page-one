@@ -158,6 +158,8 @@ Each test has a scale family (`psat89`, `psat`, `sat`); `sameScaleFamily` must b
 
 ## Lessons
 
+Lessons on taking the test (the calculator, testing the choices, time, wrong answers) are in `docs/content/test-prep/strategy.js`. They use the same builders and rules, have no quiz, and open at `#/test-learn/<test>?lesson=<id>`.
+
 Every skill has one lesson, in `docs/content/test-prep/lessons/`, with builders in `kit.js` there. A lesson is a `lead`, three to five parts, and a three-line `recap`. Each part has a few short blocks and ends with one `check()`, which gives a reason for every wrong choice. The page then shows the skill's guide from `guides.js`, its lab, and a quiz of four questions from the bank.
 
 - Blocks: a string is a paragraph (60 words at most), `[title, text]` is a callout, and `example`, `pair`, `reading`, `table`, `sort`, `order`, `plot`, and `shapes` do the rest. Every part needs at least one block that is not a paragraph.

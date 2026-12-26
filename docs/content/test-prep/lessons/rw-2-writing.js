@@ -413,7 +413,7 @@ export const lessons = [
   }),
 
   lesson("rw-form-structure-sense", {
-    minutes: 9,
+    minutes: 11,
     lead: "Verbs, pronouns, apostrophes, and phrases that must sit next to the right word. The choices tell you which rule is being tested, so look at them first.",
     parts: [
       part(
@@ -496,6 +496,36 @@ export const lessons = [
             ["has welcomed", null],
           ],
           "“Since 2010” covers past time up to now, so use “has” with the verb.",
+        ),
+      ),
+      part(
+        "Every sentence needs a real verb.",
+        [
+          "A verb with “to” in front, or an -ing verb alone, cannot run a sentence. Look for the main verb. If the sentence has none, the blank must supply it. If it has one, the blank must not add a second.",
+          table(
+            "Which forms can run a sentence?",
+            ["Can run it", "Cannot run it alone"],
+            [
+              ["the river floods", "the river flooding"],
+              ["the river flooded", "the river to flood"],
+              ["the river has flooded", "the river having flooded"],
+            ],
+          ),
+          pair(
+            "“The museum, opened in 1990, displaying maps from many countries.”",
+            "“Opened in 1990” is extra, and “displaying” cannot run the sentence.",
+            "“The museum, opened in 1990, displays maps from many countries.”",
+            "Lift out the extra part: “The museum displays maps.”",
+          ),
+        ],
+        check(
+          "“The engineers who designed the bridge ______ a new kind of steel.”",
+          [
+            ["to use", "Then the sentence has no main verb."],
+            ["using", "An -ing form alone cannot be the main verb."],
+            ["used", null],
+          ],
+          "“Designed” belongs to “who,” so the engineers still need a verb of their own: “The engineers used a new kind of steel.”",
         ),
       ),
       part(

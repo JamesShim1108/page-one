@@ -95,55 +95,50 @@ function validateCheck(check, at) {
   }
 }
 
-export function validateLessons(lessons, skills, location) {
-  const seen = new Set();
+// The rules that every lesson keeps. Returns the place of the answer in each check.
+function validateLesson(lesson, at) {
   const positions = [];
-  for (const lesson of lessons) {
-    const at = `${location} ${lesson.skillId}`;
-    requireValue(skills.has(lesson.skillId), at, `unknown skill ${lesson.skillId}`);
-    requireValue(!seen.has(lesson.skillId), at, "each skill has one lesson");
-    seen.add(lesson.skillId);
-    requireText(lesson.lead, at);
+  requireText(lesson.lead, at);
+  requireValue(
+    Number.isInteger(lesson.minutes) && lesson.minutes >= 4 && lesson.minutes <= 15,
+    at,
+    "minutes is 4 to 15",
+  );
+  const [fewest, most] = LESSON_LIMITS.parts;
+  requireValue(
+    lesson.parts?.length >= fewest && lesson.parts.length <= most,
+    at,
+    `a lesson has ${fewest} to ${most} parts`,
+  );
+  requireValue(lesson.recap?.length === 3, at, "the recap has three lines");
+  lesson.recap.forEach((line) => requireText(line, at));
+  let words = 0;
+  lesson.parts.forEach((part, index) => {
+    const place = `${at} part ${index + 1}`;
+    requireText(part.title, place);
+    requireValue(part.blocks?.length > 0, place, "a part needs blocks");
+    for (const block of part.blocks) {
+      validateLessonBlock(block, place);
+      words += wordCount(blockText(block));
+    }
     requireValue(
-      Number.isInteger(lesson.minutes) && lesson.minutes >= 4 && lesson.minutes <= 15,
-      at,
-      "minutes is 4 to 15",
+      part.blocks.some((block) => HANDS_ON.has(block.type)),
+      place,
+      "a part needs an example, activity, table, or drawing, and not only paragraphs",
     );
-    const [fewest, most] = LESSON_LIMITS.parts;
-    requireValue(
-      lesson.parts?.length >= fewest && lesson.parts.length <= most,
-      at,
-      `a lesson has ${fewest} to ${most} parts`,
-    );
-    requireValue(lesson.recap?.length === 3, at, "the recap has three lines");
-    lesson.recap.forEach((line) => requireText(line, at));
-    let words = 0;
-    lesson.parts.forEach((part, index) => {
-      const place = `${at} part ${index + 1}`;
-      requireText(part.title, place);
-      requireValue(part.blocks?.length > 0, place, "a part needs blocks");
-      for (const block of part.blocks) {
-        validateLessonBlock(block, place);
-        words += wordCount(blockText(block));
-      }
-      requireValue(
-        part.blocks.some((block) => HANDS_ON.has(block.type)),
-        place,
-        "a part needs an example, activity, table, or drawing, and not only paragraphs",
-      );
-      validateCheck(part.check, `${place} check`);
-      const { options } = part.check;
-      positions.push(options.findIndex((option) => option.why === null));
-    });
-    const [short, long] = LESSON_LIMITS.words;
-    requireValue(
-      words >= short && words <= long,
-      at,
-      `a lesson has ${short} to ${long} words in its blocks, and this one has ${words}`,
-    );
-  }
-  for (const id of skills.keys())
-    requireValue(seen.has(id), location, `skill ${id} has no lesson`);
+    validateCheck(part.check, `${place} check`);
+    positions.push(part.check.options.findIndex((option) => option.why === null));
+  });
+  const [short, long] = LESSON_LIMITS.words;
+  requireValue(
+    words >= short && words <= long,
+    at,
+    `a lesson has ${short} to ${long} words in its blocks, and this one has ${words}`,
+  );
+  return positions;
+}
+
+function requireMixedAnswers(positions, location) {
   for (const position of [0, 1, 2]) {
     const share = positions.filter((entry) => entry === position).length;
     requireValue(
@@ -152,6 +147,42 @@ export function validateLessons(lessons, skills, location) {
       `${share} of ${positions.length} checks have the answer in place ${position + 1}`,
     );
   }
+}
+
+export function validateLessons(lessons, skills, location) {
+  const seen = new Set();
+  const positions = [];
+  for (const lesson of lessons) {
+    const at = `${location} ${lesson.skillId}`;
+    requireValue(skills.has(lesson.skillId), at, `unknown skill ${lesson.skillId}`);
+    requireValue(!seen.has(lesson.skillId), at, "each skill has one lesson");
+    seen.add(lesson.skillId);
+    positions.push(...validateLesson(lesson, at));
+  }
+  for (const id of skills.keys())
+    requireValue(seen.has(id), location, `skill ${id} has no lesson`);
+  requireMixedAnswers(positions, location);
+  return lessons;
+}
+
+// Lessons on taking the test, which belong to no skill.
+export function validateStrategy(lessons, location) {
+  const positions = lessons.flatMap((lesson) => {
+    const at = `${location} ${lesson.id}`;
+    requireValue(
+      /^strategy-[a-z-]+$/.test(lesson.id),
+      at,
+      "the ID starts with strategy-",
+    );
+    requireText(lesson.title, at);
+    return validateLesson(lesson, at);
+  });
+  requireValue(
+    new Set(lessons.map((lesson) => lesson.id)).size === lessons.length,
+    location,
+    "lesson IDs are unique",
+  );
+  requireMixedAnswers(positions, location);
   return lessons;
 }
 
@@ -195,4 +226,24 @@ export async function compileLessons({ root, skills, emit, readModule, exists })
       { minutes, checks: parts.length },
     ]),
   );
+}
+
+// Returns [{ id, title, minutes, checks }] for the index.
+export async function compileStrategy({ root, emit, readModule, exists }) {
+  const file = join(root, "strategy.js");
+  if (!(await exists(file))) return [];
+  const lessons = validateStrategy(
+    await readModule(file, "lessons"),
+    "test-prep/strategy.js",
+  );
+  emit("test-prep/lessons/strategy.json", {
+    schemaVersion: 1,
+    lessons: lessons.map(ship),
+  });
+  return lessons.map(({ id, title, minutes, parts }) => ({
+    id,
+    title,
+    minutes,
+    checks: parts.length,
+  }));
 }

@@ -465,6 +465,25 @@ async function selectPage(route, data, generation) {
     selected.html = skill.page;
     selected.enhance = skill.enhance;
   } else if (route.type === "test-learn") {
+    const lessonId = route.params.get("lesson");
+    if (lessonId) {
+      const [{ createStrategyPage }, { createLessonStore }, lesson] = await Promise.all([
+        import("./test-prep/strategy.js"),
+        import("./test-prep/lesson-progress.js"),
+        content.testStrategy(lessonId),
+      ]);
+      if (generation !== routeGeneration) return null;
+      const strategy = createStrategyPage({
+        ...data,
+        lesson,
+        store: createLessonStore(),
+      });
+      selected.title = strategy.title;
+      selected.description = `${strategy.title}: a short lesson on taking the ${data.test.title}.`;
+      selected.html = strategy.page;
+      selected.enhance = strategy.enhance;
+      return selected;
+    }
     const { learnPage } = await import("./test-prep/learn.js");
     const { createLessonStore } = await import("./test-prep/lesson-progress.js");
     const { createProgressStore } = await import("./test-prep/progress.js");

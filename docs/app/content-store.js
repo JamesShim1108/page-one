@@ -178,6 +178,13 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     };
   }
 
+  // One lesson on taking the test, such as how to use the calculator.
+  async function testStrategy(lessonId) {
+    if (!lessonId) return null;
+    const { lessons } = await load("test-prep/lessons/strategy.json");
+    return lessons.find((entry) => entry.id === lessonId) || null;
+  }
+
   async function testKindsPage(testId = "") {
     const page = await testPracticePage(testId);
     if (!page?.test) return null;
@@ -274,6 +281,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     page,
     testPrepBank,
     testLesson,
+    testStrategy,
     sessionData,
     sessionContent,
     searchIndexes,

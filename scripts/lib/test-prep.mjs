@@ -18,7 +18,7 @@ import {
   NOT_AFFILIATED,
   gridInEntryProblem,
 } from "../../docs/app/test-prep/engine.js";
-import { compileLessons } from "./test-prep-lessons.mjs";
+import { compileLessons, compileStrategy } from "./test-prep-lessons.mjs";
 import { labs } from "../../docs/app/test-prep/labs.js";
 
 export const TEST_IDS = Object.freeze(["psat89", "psat10", "psatnmsqt", "sat"]);
@@ -1509,6 +1509,7 @@ export async function compileTestPrep({
   });
 
   const lessons = await compileLessons({ root, skills, emit, readModule, exists });
+  const strategy = await compileStrategy({ root, emit, readModule, exists });
 
   const count = (testId, predicate) =>
     items.filter(({ place }) => place.tests.includes(testId) && predicate(place)).length;
@@ -1587,7 +1588,12 @@ export async function compileTestPrep({
         };
       }),
     }));
-  const body = { notice: NOT_AFFILIATED, sources, tests: testRecords };
+  const body = {
+    notice: NOT_AFFILIATED,
+    sources,
+    tests: testRecords,
+    ...(strategy.length ? { strategy } : {}),
+  };
   const revision = createHash("sha256").update(json(body)).digest("hex").slice(0, 16);
   emit("test-prep/index.json", { schemaVersion: 1, revision, ...body });
   return { tests: testRecords, itemCount: items.length };
