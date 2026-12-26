@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 2,
+    "code": "9.2",
+    "title": "Second Derivatives of Parametric Equations",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "The second derivative has one famous trap: you must divide by dx/dt again."
+  },
+  "framework": null,
+  "contentRevision": "a65eadb4b04b8419",
+  "questions": [
+    {
+      "id": "calcbc-9-2-q01",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Which expression gives d²y/dx² for a parametric curve?",
+      "choices": [
+        "(d²y/dt²)/(d²x/dt²)",
+        "(d/dt[dy/dx])/(dx/dt)",
+        "(d²y/dt²) · (dt/dx)² + dy/dt",
+        "d/dt[dy/dx]"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rate of dy/dx with respect to x is its rate with respect to t, divided by dx/dt.",
+      "choiceExplanations": [
+        "This is the common mistake. It is not a ratio of second derivatives.",
+        "The rate of dy/dx with respect to x is its rate with respect to t, divided by dx/dt.",
+        "This is not the rule. Differentiate dy/dx with respect to t first.",
+        "Divide this by dx/dt."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Treat dy/dx as a new function of t.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-9-2-q02",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If x = 2t and y = t², what is d²y/dx²?",
+      "choices": [
+        "1",
+        "2",
+        "t/2",
+        "1/2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dx = 2t/2 = t. Its derivative is 1, and 1/2 is the answer. You can check with y = x²/4.",
+      "choiceExplanations": [
+        "This is the derivative of dy/dx with respect to t. Divide by dx/dt.",
+        "This is d²y/dt².",
+        "Divide the derivative of the slope, which is 1, by dx/dt.",
+        "dy/dx = 2t/2 = t. Its derivative is 1, and 1/2 is the answer. You can check with y = x²/4."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find dy/dx first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-2-q03",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If x = t³ and y = t⁵, what is d²y/dx² for t ≠ 0?",
+      "choices": [
+        "10/(9t)",
+        "10t²/3",
+        "5t²/3",
+        "10t/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "dy/dx = 5t⁴/(3t²) = 5t²/3. Its derivative is 10t/3, and (10t/3)/(3t²) = 10/(9t).",
+      "choiceExplanations": [
+        "dy/dx = 5t⁴/(3t²) = 5t²/3. Its derivative is 10t/3, and (10t/3)/(3t²) = 10/(9t).",
+        "This is a ratio of second derivatives.",
+        "This is the slope of the curve.",
+        "This is d/dt[dy/dx]. Divide by dx/dt."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide by dx/dt = 3t² twice, once in each step.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-2-q04",
+      "topicId": "calcbc-9-2",
+      "concept": "concavity",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For a curve, d²y/dx² = (t² + 5)/(4t³). For which values of t is the curve concave down?",
+      "choices": [
+        "t > 0",
+        "All values except 0",
+        "t < 0",
+        "No values"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The top is always positive, and t³ is negative when t < 0.",
+      "choiceExplanations": [
+        "Here the second derivative is positive.",
+        "The sign changes at t = 0.",
+        "The top is always positive, and t³ is negative when t < 0.",
+        "Test t = −1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which part of the fraction can be negative?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-2-q05",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If x = eᵗ and y = teᵗ, what is d²y/dx²?",
+      "choices": [
+        "eᵗ",
+        "t + 2",
+        "1/(t + 1)",
+        "e^(−t)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dt = eᵗ + teᵗ, so dy/dx = 1 + t. Its derivative is 1, and 1/eᵗ = e^(−t).",
+      "choiceExplanations": [
+        "Divide by dx/dt. Do not multiply.",
+        "This is (d²y/dt²)/(d²x/dt²).",
+        "The slope is t + 1. Take its derivative, and divide by dx/dt.",
+        "dy/dt = eᵗ + teᵗ, so dy/dx = 1 + t. Its derivative is 1, and 1/eᵗ = e^(−t)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use the product rule for dy/dt.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-2-q06",
+      "topicId": "calcbc-9-2",
+      "concept": "concavity",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For the circle x = 3cos t, y = 3sin t, what is d²y/dx² at t = π/2?",
+      "choices": [
+        "1/3",
+        "−1/3",
+        "−√3/3",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "dy/dx = −cot t, whose derivative is csc² t. Divide by −3sin t: −1/(3sin³ t). At π/2 this is −1/3.",
+      "choiceExplanations": [
+        "The circle bends down at the top.",
+        "dy/dx = −cot t, whose derivative is csc² t. Divide by −3sin t: −1/(3sin³ t). At π/2 this is −1/3.",
+        "The sine of π/2 is 1, and there is no root.",
+        "This is dy/dx at the top."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where is the point, and which way does the circle bend there?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-2-q07",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For x = t² and y = t⁴, a student writes d²y/dx² = 12t²/2 = 6t². Which statement is true?",
+      "choices": [
+        "The student is right.",
+        "The answer should be 4t.",
+        "The answer should be 2.",
+        "The answer should be 2t²."
+      ],
+      "correctAnswer": 2,
+      "explanation": "y = x², so the second derivative is 2. The formula gives 4t/(2t) = 2.",
+      "choiceExplanations": [
+        "Check with y = x².",
+        "This is the derivative of dy/dx = 2t² with respect to t. Divide by 2t.",
+        "y = x², so the second derivative is 2. The formula gives 4t/(2t) = 2.",
+        "This is dy/dx."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write y in terms of x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-2-q08",
+      "topicId": "calcbc-9-2",
+      "concept": "formula",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For a curve, dx/dt = e^(2t) and dy/dx = 5t. What is d²y/dx² at t = ln 2?",
+      "choices": [
+        "5/4",
+        "20",
+        "5 ln 2",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The derivative of dy/dx with respect to t is 5. At t = ln 2, dx/dt = e^(2 ln 2) = 4, so the answer is 5/4.",
+      "choiceExplanations": [
+        "The derivative of dy/dx with respect to t is 5. At t = ln 2, dx/dt = e^(2 ln 2) = 4, so the answer is 5/4.",
+        "Divide by 4. Do not multiply.",
+        "This is dy/dx at t = ln 2.",
+        "This is the derivative of 5t. Divide by dx/dt."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "You already have dy/dx.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-2-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-2",
+      "title": "Topic 9.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-2-q01",
+        "calcbc-9-2-q02",
+        "calcbc-9-2-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-2-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-2",
+      "title": "Second Derivatives of Parametric Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-2-q04",
+        "calcbc-9-2-q05",
+        "calcbc-9-2-q06",
+        "calcbc-9-2-q07",
+        "calcbc-9-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "Divide by dx/dt again",
+      "section": "formula",
+      "topicId": "calcbc-9-2"
+    },
+    "concavity": {
+      "id": "concavity",
+      "title": "Which way does it bend?",
+      "section": "concavity",
+      "topicId": "calcbc-9-2"
+    }
+  },
+  "assets": {}
+}

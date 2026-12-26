@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-5",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 5,
+    "code": "9.5",
+    "title": "Integrating Vector-Valued Functions",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Know the velocity and one position, and you can find every other position. You need one constant for each direction."
+  },
+  "framework": null,
+  "contentRevision": "3bbc8dae655ee9fb",
+  "questions": [
+    {
+      "id": "calcbc-9-5-q01",
+      "topicId": "calcbc-9-5",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫ ⟨2t, 6t²⟩ dt?",
+      "choices": [
+        "⟨2, 12t⟩",
+        "⟨t² + C₁, 2t³ + C₂⟩",
+        "⟨t² + C, 3t³⟩",
+        "t² + 2t³ + C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Integrate each part, and give each its own constant.",
+      "choiceExplanations": [
+        "This is the derivative.",
+        "Integrate each part, and give each its own constant.",
+        "6t² gives 6t³/3 = 2t³, and each part needs its own constant.",
+        "The answer is a vector with two parts."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Go backward, one part at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q02",
+      "topicId": "calcbc-9-5",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is ∫[0, 1] ⟨4t³, 2⟩ dt?",
+      "choices": [
+        "⟨4, 2⟩",
+        "3",
+        "⟨1, 0⟩",
+        "⟨1, 2⟩"
+      ],
+      "correctAnswer": 3,
+      "explanation": "t⁴ goes from 0 to 1, and 2t goes from 0 to 2.",
+      "choiceExplanations": [
+        "This is the value of the function at t = 1.",
+        "The answer is a vector. Do not add the parts.",
+        "The integral of 2 from 0 to 1 is 2.",
+        "t⁴ goes from 0 to 1, and 2t goes from 0 to 2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Do two separate integrals.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q03",
+      "topicId": "calcbc-9-5",
+      "concept": "start",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If r′(t) = ⟨2t, cos t⟩ and r(0) = ⟨1, 3⟩, what is r(t)?",
+      "choices": [
+        "⟨t² + 1, sin t + 3⟩",
+        "⟨t² + 3, sin t + 1⟩",
+        "⟨t², sin t⟩",
+        "⟨t² + 1, −sin t + 3⟩"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r(t) = ⟨t² + C₁, sin t + C₂⟩. At t = 0 this is ⟨C₁, C₂⟩ = ⟨1, 3⟩.",
+      "choiceExplanations": [
+        "r(t) = ⟨t² + C₁, sin t + C₂⟩. At t = 0 this is ⟨C₁, C₂⟩ = ⟨1, 3⟩.",
+        "The constants are switched.",
+        "Use the starting point to find the constants.",
+        "The antiderivative of cos t is sin t."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Integrate, and then put in t = 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q04",
+      "topicId": "calcbc-9-5",
+      "concept": "start",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If r′(t) = ⟨eᵗ, 4t⟩ and r(0) = ⟨2, 1⟩, what is r(1)?",
+      "choices": [
+        "⟨e + 2, 3⟩",
+        "⟨e − 1, 2⟩",
+        "⟨e + 1, 3⟩",
+        "⟨e, 4⟩"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+      "choiceExplanations": [
+        "e⁰ = 1, so the change in the first part is e − 1.",
+        "This is the change. Add the start.",
+        "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+        "This is r′(1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "New position = old position + change.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q05",
+      "topicId": "calcbc-9-5",
+      "concept": "start",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If r′(t) = ⟨6t, 3t²⟩ and r(2) = ⟨5, 10⟩, what is r(0)?",
+      "choices": [
+        "⟨17, 18⟩",
+        "⟨5, 10⟩",
+        "⟨12, 8⟩",
+        "⟨−7, 2⟩"
+      ],
+      "correctAnswer": 3,
+      "explanation": "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩.",
+      "choiceExplanations": [
+        "Going back in time, subtract the change.",
+        "The position changes between t = 0 and t = 2.",
+        "This is the change from t = 0 to t = 2.",
+        "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the change, and undo it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q06",
+      "topicId": "calcbc-9-5",
+      "concept": "twice",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A ball has acceleration ⟨0, −10⟩, v(0) = ⟨3, 25⟩, and r(0) = ⟨0, 0⟩. What is r(2)?",
+      "choices": [
+        "⟨6, 5⟩",
+        "⟨6, 30⟩",
+        "⟨6, 10⟩",
+        "⟨6, 50⟩"
+      ],
+      "correctAnswer": 1,
+      "explanation": "v(t) = ⟨3, 25 − 10t⟩ and r(t) = ⟨3t, 25t − 5t²⟩. At t = 2, this is ⟨6, 30⟩.",
+      "choiceExplanations": [
+        "This is not the height. The velocity at t = 2 is ⟨3, 5⟩.",
+        "v(t) = ⟨3, 25 − 10t⟩ and r(t) = ⟨3t, 25t − 5t²⟩. At t = 2, this is ⟨6, 30⟩.",
+        "The antiderivative of −10t is −5t².",
+        "This leaves out the acceleration."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Integrate twice, and use the start each time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q07",
+      "topicId": "calcbc-9-5",
+      "concept": "start",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A path has r′(t) = ⟨1, 2t⟩ and passes through (3, 5) at t = 1. What are the constants in r(t) = ⟨t + C₁, t² + C₂⟩?",
+      "choices": [
+        "C₁ = 3, C₂ = 5",
+        "C₁ = 4, C₂ = 6",
+        "C₁ = 2, C₂ = 4",
+        "C₁ = 2, C₂ = 3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1 + C₁ = 3 and 1 + C₂ = 5.",
+      "choiceExplanations": [
+        "This would be right if the point were given at t = 0.",
+        "Subtract 1. Do not add it.",
+        "1 + C₁ = 3 and 1 + C₂ = 5.",
+        "t² = 1 at t = 1, so C₂ = 5 − 1."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Put t = 1 into both parts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-5-q08",
+      "topicId": "calcbc-9-5",
+      "concept": "start",
+      "difficulty": "hard",
+      "skill": "notation",
+      "prompt": "For a path, dx/dt = √(1 + t³) and x(2) = 4. Which expression gives x(5)?",
+      "choices": [
+        "4 + ∫[2, 5] √(1 + t³) dt",
+        "4 + √(1 + 5³)",
+        "4 + ∫[0, 5] √(1 + t³) dt",
+        "∫[2, 5] √(1 + t³) dt"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The new position is the old position plus the integral of the rate from t = 2 to t = 5.",
+      "choiceExplanations": [
+        "The new position is the old position plus the integral of the rate from t = 2 to t = 5.",
+        "This adds a rate to a position.",
+        "The value 4 is given at t = 2.",
+        "This is only the change in x."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Start at the time when you know x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-5-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-5",
+      "title": "Topic 9.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-5-q01",
+        "calcbc-9-5-q02",
+        "calcbc-9-5-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-5-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-5",
+      "title": "Integrating Vector-Valued Functions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-5-q04",
+        "calcbc-9-5-q05",
+        "calcbc-9-5-q06",
+        "calcbc-9-5-q07",
+        "calcbc-9-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "parts": {
+      "id": "parts",
+      "title": "One part at a time, backward",
+      "section": "parts",
+      "topicId": "calcbc-9-5"
+    },
+    "start": {
+      "id": "start",
+      "title": "Use the starting point",
+      "section": "start",
+      "topicId": "calcbc-9-5"
+    },
+    "twice": {
+      "id": "twice",
+      "title": "From acceleration to position",
+      "section": "twice",
+      "topicId": "calcbc-9-5"
+    }
+  },
+  "assets": {}
+}

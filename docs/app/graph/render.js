@@ -18,6 +18,10 @@
 //   curves: [{ through: [[0, 1], [2, 3], [4, 0]], label: "g" }],
 //   polar: [{ expr: "2 + 2cos(θ)", domain: [0, "2pi"], label: "r", labelAt: 1.2 }],
 //                                                 r = f(θ), labelAt is an angle
+//   parametric: [{ x: "3cos(t)", y: "2sin(t)", domain: [0, "2pi"], arrows: [1, 4] }],
+//                                                 x(t) and y(t), arrows show direction
+//   polarRegions: [{ expr: "2 + 2cos(θ)", base: "0", from: 0, to: "pi", color: 1 }],
+//                                                 shades between two polar curves
 //   grid: "polar",                                circles and rays instead of squares
 //   regions: [{ expr: "x^2", base: "0", from: 0, to: 2, color: 1 }],
 //                                                 shades between expr and base (default 0)
@@ -202,6 +206,23 @@ export function samplePolar(r, [from, to], samples = 720) {
   return pieces;
 }
 
+// Points (x(t), y(t)) of a parametric curve, split where either one is undefined.
+export function sampleParametric(x, y, [from, to], samples = 720) {
+  const pieces = [];
+  let current = [];
+  for (let k = 0; k <= samples; k += 1) {
+    const t = from + ((to - from) * k) / samples;
+    const point = [x(t), y(t)];
+    if (point.every(Number.isFinite)) current.push(point);
+    else {
+      if (current.length > 1) pieces.push(current);
+      current = [];
+    }
+  }
+  if (current.length > 1) pieces.push(current);
+  return pieces;
+}
+
 export function graphLayout(block, view = block.window) {
   const [xMin, xMax] = view.x;
   const [yMin, yMax] = view.y;
@@ -274,6 +295,20 @@ export function graphModel(block, values = sliderValues(block)) {
         label: curve.label ? fillLabel(curve.label, values) : "",
       };
     }),
+    parametric: (block.parametric || []).map((curve) => ({
+      source: curve,
+      x: compileExpression(curve.x, { variable: "t", parameters }),
+      y: compileExpression(curve.y, { variable: "t", parameters }),
+      domain: curve.domain.map(at),
+      label: curve.label ? fillLabel(curve.label, values) : "",
+    })),
+    polarRegions: (block.polarRegions || []).map((region) => ({
+      source: region,
+      outer: compileExpression(region.expr, { variable: "θ", parameters }),
+      inner: compileExpression(region.base ?? "0", { variable: "θ", parameters }),
+      from: at(region.from),
+      to: at(region.to),
+    })),
     curves: (block.curves || []).map((curve) => ({
       source: curve,
       points: monotoneSpline([...curve.through].sort((p, q) => p[0] - q[0])),
@@ -460,6 +495,14 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
       `<path class="graph-region ${fillClass(region.source)}" d="${closed([...edge(top), ...edge(base).reverse()])}"/>`,
     );
   }
+  for (const region of model.polarRegions) {
+    const { from, to, outer, inner } = region;
+    if (!(to > from)) continue;
+    const edge = (f) => samplePolar(f, [from, to], 180).flat();
+    plotted.push(
+      `<path class="graph-region ${fillClass(region.source)}" d="${closed([...edge(outer), ...edge(inner).reverse()])}"/>`,
+    );
+  }
   for (const sum of model.rectangles)
     if (sum.count >= 1)
       for (const shape of sumShapes(sum))
@@ -557,6 +600,36 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
       Number.isFinite(radius)
         ? [[radius * Math.cos(theta), radius * Math.sin(theta)]]
         : pieces.flat(),
+    );
+  });
+
+  model.parametric.forEach((curve, index) => {
+    const pieces = sampleParametric(curve.x, curve.y, curve.domain);
+    for (const piece of pieces)
+      plotted.push(
+        `<path class="graph-curve ${inkClass(curve.source)}" data-graph-curve="t${index}" d="${pathFrom(piece, layout)}"/>`,
+      );
+    // An arrowhead at time t points the way that the curve is traced.
+    for (const t of curve.source.arrows || []) {
+      const step = (curve.domain[1] - curve.domain[0]) / 2000;
+      const [x0, y0] = [px(curve.x(t - step)), py(curve.y(t - step))];
+      const [x1, y1] = [px(curve.x(t + step)), py(curve.y(t + step))];
+      const angle = Math.atan2(y1 - y0, x1 - x0);
+      const tip = [
+        (x0 + x1) / 2 + 6 * Math.cos(angle),
+        (y0 + y1) / 2 + 6 * Math.sin(angle),
+      ];
+      const wing = (turn) =>
+        `${r2(tip[0] - 12 * Math.cos(angle + turn))} ${r2(tip[1] - 12 * Math.sin(angle + turn))}`;
+      plotted.push(
+        `<path class="graph-curve ${inkClass(curve.source)}" d="M${wing(0.5)}L${r2(tip[0])} ${r2(tip[1])}L${wing(-0.5)}"/>`,
+      );
+    }
+    const t = curve.source.labelAt;
+    labelFor(
+      { labelPosition: curve.source.labelPosition },
+      curve.label,
+      t === undefined ? pieces.flat() : [[curve.x(t), curve.y(t)]],
     );
   });
 

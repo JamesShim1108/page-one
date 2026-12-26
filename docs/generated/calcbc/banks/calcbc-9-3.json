@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-3",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 3,
+    "code": "9.3",
+    "title": "Finding Arc Lengths of Curves Given by Parametric Equations",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Arc length again, and this time the formula is easier to remember than the old one."
+  },
+  "framework": null,
+  "contentRevision": "22944e8673d4c319",
+  "questions": [
+    {
+      "id": "calcbc-9-3-q01",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Which integral gives the length of the curve x(t), y(t) for a ≤ t ≤ b?",
+      "choices": [
+        "∫[a, b] √(1 + (dy/dt)²) dt",
+        "∫[a, b] √((dx/dt)² + (dy/dt)²) dt",
+        "∫[a, b] (dx/dt + dy/dt) dt",
+        "∫[a, b] ((dx/dt)² + (dy/dt)²) dt"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each tiny piece is the hypotenuse of a right triangle with sides dx and dy.",
+      "choiceExplanations": [
+        "This leaves out the motion in the x direction.",
+        "Each tiny piece is the hypotenuse of a right triangle with sides dx and dy.",
+        "This is not a length. Use the Pythagorean theorem.",
+        "Take the square root."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think of a tiny right triangle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-9-3-q02",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which integral gives the length of x = t³, y = t² for 0 ≤ t ≤ 1?",
+      "choices": [
+        "∫[0, 1] √(t⁶ + t⁴) dt",
+        "∫[0, 1] √(3t² + 2t) dt",
+        "∫[0, 1] √(9t² + 4t) dt",
+        "∫[0, 1] √(9t⁴ + 4t²) dt"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dx/dt = 3t² and dy/dt = 2t. Their squares are 9t⁴ and 4t².",
+      "choiceExplanations": [
+        "This squares x and y and not their derivatives.",
+        "The derivatives have to be squared.",
+        "(3t²)² = 9t⁴ and (2t)² = 4t².",
+        "dx/dt = 3t² and dy/dt = 2t. Their squares are 9t⁴ and 4t²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Differentiate, square, add, and take the root.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-3-q03",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the length of the path x = 3t, y = 4t + 1 for 0 ≤ t ≤ 2?",
+      "choices": [
+        "10",
+        "14",
+        "7",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The integrand is √(9 + 16) = 5, and 5 · 2 = 10.",
+      "choiceExplanations": [
+        "The integrand is √(9 + 16) = 5, and 5 · 2 = 10.",
+        "This adds 6 and 8. Use the Pythagorean theorem.",
+        "This adds the two rates.",
+        "This is the length for each unit of t. There are 2 units."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is a line. What is the speed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-3-q04",
+      "topicId": "calcbc-9-3",
+      "concept": "traps",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the length of the path x = 5cos t, y = 5sin t for 0 ≤ t ≤ π?",
+      "choices": [
+        "10π",
+        "25π",
+        "5π",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The integrand is √(25sin² t + 25cos² t) = 5, and 5 · π = 5π, which is half of the circumference.",
+      "choiceExplanations": [
+        "This is the whole circle.",
+        "Take the square root of 25.",
+        "The integrand is √(25sin² t + 25cos² t) = 5, and 5 · π = 5π, which is half of the circumference.",
+        "This is the diameter and not the arc."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What part of the circle is it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-3-q05",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the length of x = t³/3 − t, y = t² for 0 ≤ t ≤ 3?",
+      "choices": [
+        "6",
+        "9",
+        "10",
+        "12"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(t² − 1)² + (2t)² = (t² + 1)², so the length is ∫[0, 3] (t² + 1) dt = 9 + 3 = 12.",
+      "choiceExplanations": [
+        "This is the change in x.",
+        "This is the change in y.",
+        "This is the speed at t = 3.",
+        "(t² − 1)² + (2t)² = (t² + 1)², so the length is ∫[0, 3] (t² + 1) dt = 9 + 3 = 12."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Expand, and look for a perfect square.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-3-q06",
+      "topicId": "calcbc-9-3",
+      "concept": "traps",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For x = 3cos 2t, y = 3sin 2t, a student finds ∫[0, 2π] √((dx/dt)² + (dy/dt)²) dt = 12π. The circumference of the circle is 6π. What explains the difference?",
+      "choices": [
+        "The student forgot to take the square root.",
+        "The path goes around the circle twice.",
+        "The formula does not work for circles.",
+        "The circle has a radius of 6."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The angle is 2t, which goes from 0 to 4π. The integral measures the distance that the point travels.",
+      "choiceExplanations": [
+        "Then the answer would be 72π.",
+        "The angle is 2t, which goes from 0 to 4π. The integral measures the distance that the point travels.",
+        "It does.",
+        "The radius is 3."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How far does the angle 2t turn?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-3-q07",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "The length of a path is ∫[0, 2] √(4 + 36t⁴) dt. Which could be the path?",
+      "choices": [
+        "x = 4t, y = 36t⁵",
+        "x = 2, y = 6t²",
+        "x = 2t, y = 2t³",
+        "x = 2t, y = 6t³"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dx/dt = 2 and dy/dt = 6t², whose squares are 4 and 36t⁴.",
+      "choiceExplanations": [
+        "The numbers under the root are the squares of the derivatives.",
+        "These are the derivatives. Find the functions.",
+        "dx/dt = 2 and dy/dt = 6t², whose squares are 4 and 36t⁴.",
+        "Then dy/dt = 18t²."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Take the square root of each part, and then find antiderivatives.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-3-q08",
+      "topicId": "calcbc-9-3",
+      "concept": "formula",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is the length of the path x = eᵗcos t, y = eᵗsin t for 0 ≤ t ≤ ln 3?",
+      "choices": [
+        "2√2",
+        "3√2",
+        "4",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The squares of the derivatives add up to 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",
+      "choiceExplanations": [
+        "The squares of the derivatives add up to 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",
+        "Subtract the value at t = 0.",
+        "Take the square root before you integrate.",
+        "This leaves out the factor of √2."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Expand both squares. The middle terms cancel.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-3-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-3",
+      "title": "Topic 9.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-3-q01",
+        "calcbc-9-3-q02",
+        "calcbc-9-3-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-3-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-3",
+      "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-3-q04",
+        "calcbc-9-3-q05",
+        "calcbc-9-3-q06",
+        "calcbc-9-3-q07",
+        "calcbc-9-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "The same tiny triangle",
+      "section": "formula",
+      "topicId": "calcbc-9-3"
+    },
+    "traps": {
+      "id": "traps",
+      "title": "How far, and how many times?",
+      "section": "traps",
+      "topicId": "calcbc-9-3"
+    }
+  },
+  "assets": {}
+}

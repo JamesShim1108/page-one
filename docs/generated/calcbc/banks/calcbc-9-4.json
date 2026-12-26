@@ -1,0 +1,574 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 4,
+    "code": "9.4",
+    "title": "Defining and Differentiating Vector-Valued Functions",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "A vector-valued function is a parametric curve in new clothes. Its derivative is an arrow that points where the path is going."
+  },
+  "framework": null,
+  "contentRevision": "7471cd7485902cb2",
+  "questions": [
+    {
+      "id": "calcbc-9-4-q01",
+      "topicId": "calcbc-9-4",
+      "concept": "package",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If r(t) = ⟨t³, sin 2t⟩, what is r′(t)?",
+      "choices": [
+        "⟨3t², cos 2t⟩",
+        "⟨3t², 2cos 2t⟩",
+        "3t² + 2cos 2t",
+        "⟨3t², −2cos 2t⟩"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Differentiate each part. The chain rule gives the factor of 2.",
+      "choiceExplanations": [
+        "Use the chain rule on sin 2t.",
+        "Differentiate each part. The chain rule gives the factor of 2.",
+        "The answer is a vector with two parts.",
+        "The derivative of sine is cosine, with no change of sign."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Take one part at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-4-q02",
+      "topicId": "calcbc-9-4",
+      "concept": "package",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the magnitude of the vector ⟨−5, 12⟩?",
+      "choices": [
+        "7",
+        "17",
+        "169",
+        "13"
+      ],
+      "correctAnswer": 3,
+      "explanation": "√((−5)² + 12²) = √169 = 13.",
+      "choiceExplanations": [
+        "This adds the parts. Use the Pythagorean theorem.",
+        "This adds 5 and 12.",
+        "Take the square root.",
+        "√((−5)² + 12²) = √169 = 13."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square, add, and take the root.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-4-q03",
+      "topicId": "calcbc-9-4",
+      "concept": "package",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If r(t) = ⟨e^(3t), ln t⟩, what is r′(1)?",
+      "choices": [
+        "⟨3e³, 1⟩",
+        "⟨3e³, 0⟩",
+        "⟨3e, 1⟩",
+        "⟨e³, 1⟩"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r′(t) = ⟨3e^(3t), 1/t⟩. Put in t = 1.",
+      "choiceExplanations": [
+        "r′(t) = ⟨3e^(3t), 1/t⟩. Put in t = 1.",
+        "This is ln 1. The derivative of ln t is 1/t.",
+        "The exponent is 3t, which is 3.",
+        "The chain rule gives a factor of 3."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Differentiate first, and then put in 1.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-4-q04",
+      "topicId": "calcbc-9-4",
+      "concept": "tangent",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "For a path r(t), r′(2) = ⟨4, −6⟩. What is the slope of the line tangent to the path at t = 2?",
+      "choices": [
+        "−2/3",
+        "−2",
+        "−3/2",
+        "3/2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope is y′/x′ = −6/4 = −3/2.",
+      "choiceExplanations": [
+        "This is x′/y′. Turn it over.",
+        "This adds the parts.",
+        "The slope is y′/x′ = −6/4 = −3/2.",
+        "The y part is negative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Up over sideways.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-4-q05",
+      "topicId": "calcbc-9-4",
+      "concept": "package",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "If r(t) = ⟨t² + 1, cos 3t⟩, what is r″(0)?",
+      "choices": [
+        "⟨2, 9⟩",
+        "⟨0, 0⟩",
+        "⟨2, −3⟩",
+        "⟨2, −9⟩"
+      ],
+      "correctAnswer": 3,
+      "explanation": "r′(t) = ⟨2t, −3sin 3t⟩ and r″(t) = ⟨2, −9cos 3t⟩.",
+      "choiceExplanations": [
+        "The second derivative of cos 3t is −9cos 3t.",
+        "This is r′(0).",
+        "The chain rule is used twice, which gives 9.",
+        "r′(t) = ⟨2t, −3sin 3t⟩ and r″(t) = ⟨2, −9cos 3t⟩."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Differentiate twice before you put in 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-4-q06",
+      "topicId": "calcbc-9-4",
+      "concept": "tangent",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which vector is parallel to the line tangent to r(t) = ⟨t², t³⟩ at t = 2?",
+      "choices": [
+        "⟨4, 8⟩",
+        "⟨1, 3⟩",
+        "⟨1, 1⟩",
+        "⟨3, 1⟩"
+      ],
+      "correctAnswer": 1,
+      "explanation": "r′(2) = ⟨4, 12⟩, which is 4 times ⟨1, 3⟩.",
+      "choiceExplanations": [
+        "This is r(2), the position.",
+        "r′(2) = ⟨4, 12⟩, which is 4 times ⟨1, 3⟩.",
+        "This has a slope of 1. The path has a slope of 3.",
+        "The slope is 3 and not 1/3."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find r′(2), and look for a multiple of it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-4-q07",
+      "topicId": "calcbc-9-4",
+      "concept": "tangent",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For a path r(t), r′(3) = ⟨0, −2⟩. What is happening at t = 3?",
+      "choices": [
+        "The point is at (0, −2).",
+        "The point has stopped moving.",
+        "The point is moving straight down and not to the side.",
+        "The path has a horizontal tangent line."
+      ],
+      "correctAnswer": 2,
+      "explanation": "x′ = 0 means no motion to the side, and y′ = −2 means motion downward.",
+      "choiceExplanations": [
+        "r(3) gives the position. This is the derivative.",
+        "Then both parts would be 0.",
+        "x′ = 0 means no motion to the side, and y′ = −2 means motion downward.",
+        "x′ = 0, so the tangent is vertical."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Read each part as a rate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-4-q08",
+      "topicId": "calcbc-9-4",
+      "concept": "package",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Let r(t) = ⟨f(2t), t·f(t)⟩, where f(1) = 4, f′(1) = −1, and f′(2) = 3. What is r′(1)?",
+      "choices": [
+        "⟨6, 3⟩",
+        "⟨6, −1⟩",
+        "⟨−2, 3⟩",
+        "⟨3, 3⟩"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The first part is 2f′(2t) = 2 · 3 = 6. The second is f(t) + t·f′(t) = 4 − 1 = 3.",
+      "choiceExplanations": [
+        "The first part is 2f′(2t) = 2 · 3 = 6. The second is f(t) + t·f′(t) = 4 − 1 = 3.",
+        "Use the product rule on t·f(t).",
+        "At t = 1, the inside of f(2t) is 2, so use f′(2).",
+        "The chain rule gives a factor of 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "One part needs the chain rule, and the other needs the product rule.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-4-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-4",
+      "title": "Topic 9.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-4-q01",
+        "calcbc-9-4-q02",
+        "calcbc-9-4-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-4-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-4",
+      "title": "Defining and Differentiating Vector-Valued Functions topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-4-q04",
+        "calcbc-9-4-q05",
+        "calcbc-9-4-q06",
+        "calcbc-9-4-q07",
+        "calcbc-9-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "package": {
+      "id": "package",
+      "title": "Two functions in one package",
+      "section": "package",
+      "topicId": "calcbc-9-4"
+    },
+    "tangent": {
+      "id": "tangent",
+      "title": "The arrow along the path",
+      "section": "tangent",
+      "topicId": "calcbc-9-4"
+    }
+  },
+  "assets": {}
+}

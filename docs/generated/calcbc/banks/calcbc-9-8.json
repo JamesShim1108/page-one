@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-8",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 8,
+    "code": "9.8",
+    "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Area under a graph is made of rectangles. Area inside a polar curve is made of pizza slices."
+  },
+  "framework": null,
+  "contentRevision": "0340396fbaf1486a",
+  "questions": [
+    {
+      "id": "calcbc-9-8-q01",
+      "topicId": "calcbc-9-8",
+      "concept": "wedge",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "Which integral gives the area swept out by r = f(θ) from θ = α to θ = β?",
+      "choices": [
+        "∫[α, β] f(θ) dθ",
+        "(1/2) ∫[α, β] (f(θ))² dθ",
+        "(1/2) ∫[α, β] f(θ) dθ",
+        "π ∫[α, β] (f(θ))² dθ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A thin slice of a circle has area (1/2)r² dθ.",
+      "choiceExplanations": [
+        "This is the formula for a graph in x and y.",
+        "A thin slice of a circle has area (1/2)r² dθ.",
+        "A slice has area (1/2)r² dθ, so square f(θ).",
+        "This is like a volume."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the area of a slice of a circle?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcbc-9-8-q02",
+      "topicId": "calcbc-9-8",
+      "concept": "wedge",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the area swept out by r = 2 from θ = 0 to θ = π/2?",
+      "choices": [
+        "4π",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(1/2) ∫[0, π/2] 4 dθ = 2 · π/2 = π, which is one quarter of a circle with radius 2.",
+      "choiceExplanations": [
+        "This is the area of the full circle, for a full turn.",
+        "This is twice the area of the slice.",
+        "This uses r = 2 and not r² = 4.",
+        "(1/2) ∫[0, π/2] 4 dθ = 2 · π/2 = π, which is one quarter of a circle with radius 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It is a quarter of a circle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-8-q03",
+      "topicId": "calcbc-9-8",
+      "concept": "wedge",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the area swept out by r = √θ from θ = 0 to θ = π?",
+      "choices": [
+        "π²/4",
+        "π/2",
+        "(2/3)π^(3/2)",
+        "π²/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(1/2) ∫[0, π] θ dθ = (1/2)(π²/2) = π²/4.",
+      "choiceExplanations": [
+        "(1/2) ∫[0, π] θ dθ = (1/2)(π²/2) = π²/4.",
+        "The antiderivative of θ is θ²/2.",
+        "Square r before you integrate.",
+        "This is the integral of θ. Multiply it by 1/2."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is (√θ)²?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-8-q04",
+      "topicId": "calcbc-9-8",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the area inside the curve r = 4sin θ?",
+      "choices": [
+        "8π",
+        "2π",
+        "4π",
+        "16π"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(1/2) ∫[0, π] 16sin² θ dθ = 8 · π/2 = 4π. It is a circle with a radius of 2.",
+      "choiceExplanations": [
+        "The limits 0 to 2π count the circle twice.",
+        "This is half of the area. The circle needs every angle from 0 to π.",
+        "(1/2) ∫[0, π] 16sin² θ dθ = 8 · π/2 = 4π. It is a circle with a radius of 2.",
+        "The radius of the circle is 2 and not 4."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "For which angles is the circle drawn once?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-8-q05",
+      "topicId": "calcbc-9-8",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "Which integral gives the area of one petal of r = 6sin 3θ?",
+      "choices": [
+        "(1/2) ∫[0, 2π] 36sin² 3θ dθ",
+        "(1/2) ∫[0, π] 36sin² 3θ dθ",
+        "(1/2) ∫[0, π/3] 6sin 3θ dθ",
+        "(1/2) ∫[0, π/3] 36sin² 3θ dθ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "r = 0 at θ = 0 and next at θ = π/3, so one petal lies between these angles.",
+      "choiceExplanations": [
+        "This covers the whole curve, more than once.",
+        "This covers all three petals.",
+        "Square r.",
+        "r = 0 at θ = 0 and next at θ = π/3, so one petal lies between these angles."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where is sin 3θ equal to 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-8-q06",
+      "topicId": "calcbc-9-8",
+      "concept": "compute",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the area inside the cardioid r = 1 + sin θ?",
+      "choices": [
+        "2π",
+        "3π/2",
+        "π/2",
+        "3π"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(1/2) ∫[0, 2π] (1 + 2sin θ + sin² θ) dθ = (1/2)(2π + 0 + π) = 3π/2.",
+      "choiceExplanations": [
+        "sin² θ adds π to the integral. Do not leave it out.",
+        "(1/2) ∫[0, 2π] (1 + 2sin θ + sin² θ) dθ = (1/2)(2π + 0 + π) = 3π/2.",
+        "The 1 in (1 + sin θ)² gives 2π.",
+        "Do not forget the factor of 1/2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Expand the square. Over a full turn, sin θ adds up to 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-8-q07",
+      "topicId": "calcbc-9-8",
+      "concept": "wedge",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The area swept out by r = 3 from θ = 0 to θ = k is 9. What is k?",
+      "choices": [
+        "1",
+        "6",
+        "2",
+        "π"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(1/2)(9)(k) = 9, so k = 2 radians.",
+      "choiceExplanations": [
+        "Then the area would be 4.5.",
+        "Square the radius.",
+        "(1/2)(9)(k) = 9, so k = 2 radians.",
+        "Then the area would be 9π/2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write the area in terms of k.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-8-q08",
+      "topicId": "calcbc-9-8",
+      "concept": "limits",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "The curve r = 1 + 2cos θ has a small inner loop. Which integral gives the area of the loop?",
+      "choices": [
+        "(1/2) ∫[2π/3, 4π/3] (1 + 2cos θ)² dθ",
+        "(1/2) ∫[π/3, 5π/3] (1 + 2cos θ)² dθ",
+        "(1/2) ∫[−2π/3, 2π/3] (1 + 2cos θ)² dθ",
+        "(1/2) ∫[0, π] (1 + 2cos θ)² dθ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r = 0 when cos θ = −1/2, at 2π/3 and 4π/3. Between them r is negative, and the small loop is drawn.",
+      "choiceExplanations": [
+        "r = 0 when cos θ = −1/2, at 2π/3 and 4π/3. Between them r is negative, and the small loop is drawn.",
+        "cos θ = −1/2 at 2π/3 and 4π/3.",
+        "This is the large loop.",
+        "This starts on the large loop."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find where r = 0. Where is r negative?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-8-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-8",
+      "title": "Topic 9.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-8-q01",
+        "calcbc-9-8-q02",
+        "calcbc-9-8-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-8-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-8",
+      "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-8-q04",
+        "calcbc-9-8-q05",
+        "calcbc-9-8-q06",
+        "calcbc-9-8-q07",
+        "calcbc-9-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "wedge": {
+      "id": "wedge",
+      "title": "Why there is a half and a square",
+      "section": "wedge",
+      "topicId": "calcbc-9-8"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "The limits are the hard part",
+      "section": "limits",
+      "topicId": "calcbc-9-8"
+    },
+    "compute": {
+      "id": "compute",
+      "title": "Square, then use one identity",
+      "section": "compute",
+      "topicId": "calcbc-9-8"
+    }
+  },
+  "assets": {}
+}

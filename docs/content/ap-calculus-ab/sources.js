@@ -146,4 +146,28 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
     note: "Checked for coverage of the twelve AB topics and for exam tips.",
   },
+  {
+    id: "fiveable-9",
+    label: "Fiveable: AP Calculus Unit 9 review",
+    url: "https://fiveable.me/ap-calc/unit-9",
+    note: "Checked for coverage of the nine BC topics and for how each formula is stated.",
+  },
+  {
+    id: "albert-9",
+    label: "Albert: AP Calculus BC Unit 9 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-bc-unit-9-cheat-sheet/",
+    note: "Checked for coverage of parametric, vector, and polar topics and for common mistakes.",
+  },
+  {
+    id: "fiveable-10",
+    label: "Fiveable: AP Calculus Unit 10 review",
+    url: "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+    note: "Checked for the conditions of each test and for common mistakes.",
+  },
+  {
+    id: "albert-10",
+    label: "Albert: AP Calculus BC Unit 10 cheat sheet",
+    url: "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+    note: "Checked for coverage of the fifteen BC topics and for exam tips.",
+  },
 ];

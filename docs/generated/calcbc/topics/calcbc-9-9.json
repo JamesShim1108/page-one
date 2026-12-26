@@ -1,0 +1,575 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 9,
+    "code": "9.9",
+    "title": "Finding the Area of the Region Bounded by Two Polar Curves",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Outer minus inner is back. The new part is deciding which curve is outside, and between which angles."
+  },
+  "framework": null,
+  "contentRevision": "a3fa20c815298d36",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-9-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 9,
+    "code": "9.9",
+    "title": "Finding the Area of the Region Bounded by Two Polar Curves",
+    "period": "Unit 9",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-9-9-area-between-polar-curves",
+        "topicId": "calcbc-9-9",
+        "term": "Area between polar curves",
+        "definition": "The integral (1/2) ∫ (R² − r²) dθ, where R is farther from the pole."
+      },
+      {
+        "id": "calcbc-9-9-point-of-intersection",
+        "topicId": "calcbc-9-9",
+        "term": "Point of intersection",
+        "definition": "A point that lies on both curves. In polar form, check the pole separately."
+      }
+    ],
+    "sections": [
+      {
+        "id": "outside",
+        "title": "Inside one and outside the other",
+        "conceptTitle": "Inside one and outside the other",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Inside r = 4cos θ and outside r = 2",
+            "alt": "A circle of radius 2 centered at the origin and a circle of radius 2 centered at (2, 0). The crescent that is inside the right circle and outside the left one is shaded. The circles meet at (1, 1.73) and (1, −1.73).",
+            "window": {
+              "x": [
+                -2.5,
+                4.5
+              ],
+              "y": [
+                -2.7,
+                2.7
+              ]
+            },
+            "height": 342,
+            "grid": "polar",
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "polar": [
+              {
+                "expr": "4cos(θ)",
+                "domain": [
+                  0,
+                  "pi"
+                ],
+                "label": "r = 4cos θ",
+                "labelAt": 0.45,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "2",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 2,
+                "label": "r = 2",
+                "labelAt": 2.3,
+                "labelPosition": "nw"
+              }
+            ],
+            "polarRegions": [
+              {
+                "expr": "4cos(θ)",
+                "base": "2",
+                "from": "-pi/3",
+                "to": "pi/3"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  1.732
+                ],
+                "label": "θ = π/3",
+                "position": "n"
+              },
+              {
+                "at": [
+                  1,
+                  -1.732
+                ],
+                "label": "θ = −π/3",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Set up the area of the shaded crescent",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Set the curves equal: 4cos θ = 2.",
+              "Solve: θ = −π/3 and θ = π/3.",
+              "Decide which is outside: 4cos θ is larger between these angles.",
+              "Write (1/2) ∫[−π/3, π/3] (16cos² θ − 4) dθ."
+            ],
+            "why": "The value is 4π/3 + 2√3, about 7.65."
+          },
+          {
+            "type": "callout",
+            "title": "Square, and then subtract",
+            "text": "R² − r² is not (R − r)². With R = 4cos θ and r = 2, the wrong one gives the area inside a different curve."
+          }
+        ],
+        "takeaway": "Outer squared minus inner squared."
+      },
+      {
+        "id": "both",
+        "title": "Inside both curves",
+        "conceptTitle": "Inside both curves",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Inside both r = 4cos θ and r = 2",
+            "alt": "The same two circles. The overlap in the middle is shaded in two colors: a wedge from θ = −π/3 to π/3 that ends on the circle r = 2, and two thin pieces beyond those angles that end on the circle r = 4cos θ.",
+            "window": {
+              "x": [
+                -2.5,
+                4.5
+              ],
+              "y": [
+                -2.7,
+                2.7
+              ]
+            },
+            "height": 342,
+            "grid": "polar",
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "polar": [
+              {
+                "expr": "4cos(θ)",
+                "domain": [
+                  0,
+                  "pi"
+                ]
+              },
+              {
+                "expr": "2",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 2
+              }
+            ],
+            "polarRegions": [
+              {
+                "expr": "2",
+                "from": "-pi/3",
+                "to": "pi/3",
+                "color": 2
+              },
+              {
+                "expr": "4cos(θ)",
+                "from": "pi/3",
+                "to": "pi/2"
+              },
+              {
+                "expr": "4cos(θ)",
+                "from": "-pi/2",
+                "to": "-pi/3"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Now do not subtract. As you turn, ask which curve you hit first. From 0 to π/3, you hit r = 2. From π/3 to π/2, you hit r = 4cos θ. Use the nearer curve in each piece, and add."
+          },
+          {
+            "type": "paragraph",
+            "text": "By symmetry, double the top half: ∫[0, π/3] 4 dθ + ∫[π/3, π/2] 16cos² θ dθ = 8π/3 − 2√3, about 4.91."
+          }
+        ],
+        "takeaway": "Use the nearer curve in each piece."
+      },
+      {
+        "id": "choose",
+        "title": "Subtract, or add?",
+        "conceptTitle": "Subtract, or add?",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "What does the region need?",
+            "prompt": "The curves are r = 4cos θ and r = 2.",
+            "bins": [
+              "Outer² − inner²",
+              "Pieces that you add"
+            ],
+            "items": [
+              {
+                "text": "Inside r = 4cos θ and outside r = 2",
+                "bin": 0,
+                "why": "One curve is the far edge, and the other is the near edge."
+              },
+              {
+                "text": "Inside both curves",
+                "bin": 1,
+                "why": "The far edge changes at θ = π/3."
+              },
+              {
+                "text": "Inside r = 2 and outside r = 4cos θ, for angles from 0 to π/2",
+                "bin": 0,
+                "why": "The far edge is r = 2. This piece starts at π/3."
+              },
+              {
+                "text": "The part that the two circles share above the x-axis",
+                "bin": 1,
+                "why": "First r = 2 is the edge, and then r = 4cos θ."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Curves can also meet at the pole and give no solution to r₁ = r₂. The curves r = sin θ and r = cos θ both pass through the pole, but at different angles. A sketch shows this at once."
+          }
+        ],
+        "takeaway": "Sketch first, always."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Check with the whole",
+        "body": "The circle r = 4cos θ has a radius of 2, so its area is 4π.",
+        "transferQuestion": "Use the two areas in this lesson to check your work.",
+        "feedback": "The crescent and the overlap make up the whole circle: (4π/3 + 2√3) + (8π/3 − 2√3) = 12π/3 = 4π. It works."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-9",
+      "albert-9"
+    ],
+    "summary": "Outer minus inner is back. The new part is deciding which curve is outside, and between which angles.",
+    "minutes": 8,
+    "learningGoals": [
+      "CHA-5.D Calculate areas of regions defined by polar curves using definite integrals."
+    ],
+    "bigIdea": "Area between two polar curves = (1/2) ∫[α, β] (R² − r²) dθ.",
+    "context": "You know how to find the area between two graphs. In polar form, “top” becomes “farther from the pole.”"
+  },
+  "bankPath": "calcbc/banks/calcbc-9-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-9",
+      "label": "Fiveable: AP Calculus Unit 9 review",
+      "url": "https://fiveable.me/ap-calc/unit-9",
+      "note": "Checked for coverage of the nine BC topics and for how each formula is stated."
+    },
+    {
+      "id": "albert-9",
+      "label": "Albert: AP Calculus BC Unit 9 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-9-cheat-sheet/",
+      "note": "Checked for coverage of parametric, vector, and polar topics and for common mistakes."
+    }
+  ],
+  "assets": {}
+}

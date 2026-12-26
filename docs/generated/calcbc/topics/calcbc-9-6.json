@@ -1,0 +1,563 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 6,
+    "code": "9.6",
+    "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "This topic is a free-response favorite. A particle moves in the plane, and you say where, how fast, and how far."
+  },
+  "framework": null,
+  "contentRevision": "7491421613df0b31",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-9-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 6,
+    "code": "9.6",
+    "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions",
+    "period": "Unit 9",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-9-6-speed-in-the-plane",
+        "topicId": "calcbc-9-6",
+        "term": "Speed in the plane",
+        "definition": "The length of the velocity vector, √((x′)² + (y′)²)."
+      },
+      {
+        "id": "calcbc-9-6-displacement-vector",
+        "topicId": "calcbc-9-6",
+        "term": "Displacement vector",
+        "definition": "The change in position: the integral of the velocity vector."
+      },
+      {
+        "id": "calcbc-9-6-distance-traveled",
+        "topicId": "calcbc-9-6",
+        "term": "Distance traveled",
+        "definition": "The integral of the speed over an interval of time."
+      }
+    ],
+    "sections": [
+      {
+        "id": "words",
+        "title": "Five words",
+        "conceptTitle": "Five words",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Motion in the plane",
+            "columns": [
+              "Word",
+              "How to find it",
+              "What it is"
+            ],
+            "rows": [
+              [
+                "Position",
+                "⟨x(t), y(t)⟩",
+                "a vector"
+              ],
+              [
+                "Velocity",
+                "⟨x′(t), y′(t)⟩",
+                "a vector"
+              ],
+              [
+                "Acceleration",
+                "⟨x″(t), y″(t)⟩",
+                "a vector"
+              ],
+              [
+                "Speed",
+                "√((x′)² + (y′)²)",
+                "a number"
+              ],
+              [
+                "Distance",
+                "∫[a, b] speed dt",
+                "a number"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The signs of the velocity tell you the direction. If x′(t) < 0, the particle is moving to the left. If y′(t) > 0, it is moving up. It is at rest only when both are 0 at the same time."
+          },
+          {
+            "type": "sort",
+            "title": "Which way is it going?",
+            "prompt": "Read each velocity.",
+            "bins": [
+              "Left and up",
+              "Right and down",
+              "Straight up",
+              "At rest"
+            ],
+            "items": [
+              {
+                "text": "⟨−2, 5⟩",
+                "bin": 0,
+                "why": "x′ is negative, and y′ is positive."
+              },
+              {
+                "text": "⟨3, −1⟩",
+                "bin": 1,
+                "why": "x′ is positive, and y′ is negative."
+              },
+              {
+                "text": "⟨0, 4⟩",
+                "bin": 2,
+                "why": "It is not moving sideways at that moment."
+              },
+              {
+                "text": "⟨0, 0⟩",
+                "bin": 3,
+                "why": "Both parts are 0."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Vectors have two parts. Speed and distance are numbers."
+      },
+      {
+        "id": "far",
+        "title": "Displacement or distance?",
+        "conceptTitle": "Displacement or distance?",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "v(t) = ⟨2t, t² − 1⟩, from t = 0 to t = 3, starting at the origin",
+            "alt": "A curve starts at the origin, dips a little below the x-axis, reaching its lowest point at (1, −0.67), and then rises to the right to (9, 6). A dashed line joins the origin to (9, 6).",
+            "window": {
+              "x": [
+                -1,
+                10.5
+              ],
+              "y": [
+                -1.6,
+                7
+              ]
+            },
+            "height": 333,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "parametric": [
+              {
+                "x": "t^2",
+                "y": "t^3/3 - t",
+                "domain": [
+                  0,
+                  3
+                ],
+                "arrows": [
+                  2
+                ]
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  9,
+                  6
+                ],
+                "dashed": true,
+                "label": "displacement",
+                "labelAt": 5.2,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "label": "t = 0",
+                "position": "nw"
+              },
+              {
+                "at": [
+                  9,
+                  6
+                ],
+                "label": "t = 3",
+                "position": "n"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Displacement is the integral of the velocity: ∫[0, 3] ⟨2t, t² − 1⟩ dt = ⟨9, 6⟩. It goes straight from the start to the end, and its length is √117, about 10.8."
+          },
+          {
+            "type": "paragraph",
+            "text": "Distance is the integral of the speed. Here, √(4t² + (t² − 1)²) = √(t⁴ + 2t² + 1) = t² + 1. So the distance is ∫[0, 3] (t² + 1) dt = 12. The path bends, so it is longer than the dashed line."
+          },
+          {
+            "type": "callout",
+            "title": "Do not integrate x′ and y′ and then combine",
+            "text": "√(9² + 6²) is the length of the displacement and not the distance traveled. Take the root first, and then integrate."
+          }
+        ],
+        "takeaway": "Root first, then integrate."
+      },
+      {
+        "id": "speeding",
+        "title": "Is it speeding up?",
+        "conceptTitle": "Is it speeding up?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To see whether the speed is increasing, differentiate it. Its derivative has the same sign as x′x″ + y′y″."
+          },
+          {
+            "type": "order",
+            "title": "Is the particle speeding up? v = ⟨−2, 5⟩ and a = ⟨1, 2⟩",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Multiply the x parts: (−2)(1) = −2.",
+              "Multiply the y parts: (5)(2) = 10.",
+              "Add: 8.",
+              "The sum is positive, so the speed is increasing."
+            ],
+            "why": "If the sum were negative, the particle would be slowing down."
+          }
+        ],
+        "takeaway": "Positive sum: faster."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Put the setup on paper",
+        "body": "This question often allows a calculator. The number alone earns little.",
+        "transferQuestion": "For x′(t) = cos(t²) and y′(t) = e^(0.5t), write the speed at t = 1.5 and the distance traveled from t = 0 to t = 1.5.",
+        "feedback": "Speed = √((x′(1.5))² + (y′(1.5))²). Distance = ∫[0, 1.5] √((x′(t))² + (y′(t))²) dt. Write both before you touch the calculator, and set it to radians."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-9",
+      "albert-9"
+    ],
+    "summary": "This topic is a free-response favorite. A particle moves in the plane, and you say where, how fast, and how far.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-8.B Determine values for positions and rates of change in problems involving planar motion."
+    ],
+    "bigIdea": "Speed is the length of the velocity vector. Distance is the integral of speed.",
+    "context": "In Units 4 and 8, particles moved along a line. Now they have a whole plane, and the same five words come back."
+  },
+  "bankPath": "calcbc/banks/calcbc-9-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-9",
+      "label": "Fiveable: AP Calculus Unit 9 review",
+      "url": "https://fiveable.me/ap-calc/unit-9",
+      "note": "Checked for coverage of the nine BC topics and for how each formula is stated."
+    },
+    {
+      "id": "albert-9",
+      "label": "Albert: AP Calculus BC Unit 9 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-9-cheat-sheet/",
+      "note": "Checked for coverage of parametric, vector, and polar topics and for common mistakes."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,534 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 7,
+    "code": "9.7",
+    "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y."
+  },
+  "framework": null,
+  "contentRevision": "12d89d58a891237b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-9-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 7,
+    "code": "9.7",
+    "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+    "period": "Unit 9",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-9-7-polar-coordinates",
+        "topicId": "calcbc-9-7",
+        "term": "Polar coordinates",
+        "definition": "A pair (r, θ) that gives a distance from the pole and an angle."
+      },
+      {
+        "id": "calcbc-9-7-pole",
+        "topicId": "calcbc-9-7",
+        "term": "Pole",
+        "definition": "The origin in polar coordinates, where r = 0."
+      },
+      {
+        "id": "calcbc-9-7-cardioid",
+        "topicId": "calcbc-9-7",
+        "term": "Cardioid",
+        "definition": "A heart-shaped polar curve, such as r = 2 + 2cos θ."
+      }
+    ],
+    "sections": [
+      {
+        "id": "convert",
+        "title": "Direction and distance",
+        "conceptTitle": "Direction and distance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In polar coordinates, (r, θ) means: face the angle θ, and walk r units. If r is negative, walk backward."
+          },
+          {
+            "type": "paragraph",
+            "text": "A right triangle links the two systems: x = r cos θ and y = r sin θ. The polar point (4, π/6) is (4 · √3/2, 4 · 1/2) = (2√3, 2)."
+          },
+          {
+            "type": "sort",
+            "title": "Match each polar point with (x, y)",
+            "prompt": "Use x = r cos θ and y = r sin θ.",
+            "bins": [
+              "(0, 3)",
+              "(−3, 0)",
+              "(3, 0)"
+            ],
+            "items": [
+              {
+                "text": "(3, π/2)",
+                "bin": 0,
+                "why": "Face straight up, and walk 3."
+              },
+              {
+                "text": "(3, π)",
+                "bin": 1,
+                "why": "Face left, and walk 3."
+              },
+              {
+                "text": "(−3, π)",
+                "bin": 2,
+                "why": "Face left, and walk 3 backward."
+              },
+              {
+                "text": "(−3, 3π/2)",
+                "bin": 0,
+                "why": "Face down, and walk 3 backward."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Face the angle. Walk r."
+      },
+      {
+        "id": "slope",
+        "title": "The slope of a polar curve",
+        "conceptTitle": "The slope of a polar curve",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "r = 2 + 2cos θ and its tangent line at θ = π/2",
+            "alt": "A heart-shaped curve, called a cardioid, with its point at the origin and its round side reaching x = 4. A dashed line with slope 1 touches it at (0, 2).",
+            "window": {
+              "x": [
+                -2.5,
+                5
+              ],
+              "y": [
+                -3.5,
+                4
+              ]
+            },
+            "height": 432,
+            "grid": "polar",
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "polar": [
+              {
+                "expr": "2 + 2cos(θ)",
+                "domain": [
+                  0,
+                  "2pi"
+                ]
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  -2.2,
+                  -0.2
+                ],
+                "to": [
+                  1.9,
+                  3.9
+                ],
+                "dashed": true,
+                "color": 3
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "label": "θ = π/2",
+                "position": "nw"
+              }
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find the slope of r = 2 + 2cos θ at θ = π/2",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write x = (2 + 2cos θ)cos θ and y = (2 + 2cos θ)sin θ.",
+              "Use the product rule on each one.",
+              "Put in θ = π/2: dx/dθ = −2 and dy/dθ = −2.",
+              "Divide: dy/dx = (−2)/(−2) = 1."
+            ],
+            "why": "Every polar slope works like this. Only the function r changes."
+          },
+          {
+            "type": "callout",
+            "title": "dr/dθ is not the slope",
+            "text": "At θ = π/2, dr/dθ = −2sin θ = −2, but the slope of the curve is 1. The two answer different questions."
+          }
+        ],
+        "takeaway": "Write x and y, differentiate both, and divide."
+      },
+      {
+        "id": "rates",
+        "title": "What dr/dθ does tell you",
+        "conceptTitle": "What dr/dθ does tell you",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "dr/dθ says how r changes as you turn. The distance from the pole is |r|. So look at the signs of both r and dr/dθ."
+          },
+          {
+            "type": "table",
+            "caption": "Is the curve moving toward the pole?",
+            "columns": [
+              "Value of r",
+              "dr/dθ > 0",
+              "dr/dθ < 0"
+            ],
+            "rows": [
+              [
+                "r > 0",
+                "farther away",
+                "closer"
+              ],
+              [
+                "r < 0",
+                "closer",
+                "farther away"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For r = 2 + 2cos θ at θ = π/2, r = 2 and dr/dθ = −2. The signs are opposite, so the curve is getting closer to the pole."
+          }
+        ],
+        "takeaway": "Same signs: farther. Opposite signs: closer."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Interpret in words",
+        "body": "For a polar curve, r(2) = 1.5 and dr/dθ = 0.4 at θ = 2.",
+        "transferQuestion": "What do these numbers say about the point on the curve?",
+        "feedback": "At θ = 2, the point is 1.5 units from the pole. Because r is positive and dr/dθ is positive, the distance from the pole is increasing there, by 0.4 units for each radian."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-9",
+      "albert-9"
+    ],
+    "summary": "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-3.G Calculate derivatives of functions written in polar coordinates."
+    ],
+    "bigIdea": "x = r cos θ, y = r sin θ, and dy/dx = (dy/dθ)/(dx/dθ).",
+    "context": "A polar curve is a parametric curve in disguise. The parameter is the angle, θ."
+  },
+  "bankPath": "calcbc/banks/calcbc-9-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-9",
+      "label": "Fiveable: AP Calculus Unit 9 review",
+      "url": "https://fiveable.me/ap-calc/unit-9",
+      "note": "Checked for coverage of the nine BC topics and for how each formula is stated."
+    },
+    {
+      "id": "albert-9",
+      "label": "Albert: AP Calculus BC Unit 9 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-9-cheat-sheet/",
+      "note": "Checked for coverage of parametric, vector, and polar topics and for common mistakes."
+    }
+  ],
+  "assets": {}
+}

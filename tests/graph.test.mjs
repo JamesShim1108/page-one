@@ -355,6 +355,33 @@ test("polar curves plot (r cos θ, r sin θ), including negative radii", () => {
   );
 });
 
+test("parametric curves and polar regions draw, and bad ones are rejected", () => {
+  const block = {
+    ...base,
+    functions: undefined,
+    window: { x: [-4, 4], y: [-4, 4] },
+    parametric: [{ x: "3cos(t)", y: "2sin(t)", domain: [0, "2pi"], arrows: [1] }],
+    polarRegions: [{ expr: "2 + cos(θ)", base: "1", from: 0, to: "pi" }],
+  };
+  validateGraph(block, "parametric test");
+  const svg = renderGraph(block);
+  assert.match(svg, /data-graph-curve="t0"/);
+  assert.match(svg, /graph-region/);
+  const [curve] = graphModel(block).parametric;
+  assert.ok(near(curve.x(Math.PI), -3) && near(curve.y(Math.PI / 2), 2));
+  const wrong = (extra) => () => validateGraph({ ...block, ...extra }, "t");
+  assert.throws(wrong({ parametric: [{ x: "t", y: "t" }] }), /needs a domain/);
+  assert.throws(
+    wrong({ parametric: [{ x: "t", y: "t", domain: [0, 3], arrows: [5] }] }),
+    /arrows/,
+  );
+  assert.throws(wrong({ parametric: [{ x: "9 + t", y: "t", domain: [0, 3] }] }), /too/);
+  assert.throws(
+    wrong({ polarRegions: [{ expr: "1/θ", from: 0, to: "pi" }] }),
+    /undefined inside/,
+  );
+});
+
 test("the build rejects polar curves and axes settings that would draw wrongly", () => {
   const polar = (curve, extra = {}) => ({ ...base, polar: [curve], ...extra });
   assert.throws(() => validateGraph(polar({ expr: "2 +" }), "t"), /polar\[0\]/);

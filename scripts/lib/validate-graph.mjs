@@ -25,6 +25,8 @@ const ALLOWED = new Set([
   "functions",
   "curves",
   "polar",
+  "parametric",
+  "polarRegions",
   "regions",
   "rectangles",
   "segments",
@@ -57,6 +59,7 @@ export function validateGraph(block, location) {
   if (block.sliders !== undefined && !Array.isArray(block.sliders))
     fail(location, "sliders must be a list");
   const variables = new Set((block.functions || []).map((fn) => fn.variable || "x"));
+  if (block.parametric?.length) variables.add("t");
   const names = new Set();
   (block.sliders || []).forEach((slider, index) => {
     const at = `${location} sliders[${index}]`;
@@ -174,6 +177,7 @@ export function validateGraph(block, location) {
     (block.functions?.length || 0) +
     (block.curves?.length || 0) +
     (block.polar?.length || 0) +
+    (block.parametric?.length || 0) +
     (block.segments?.length || 0) +
     (block.points?.length || 0);
   if (!drawn)
@@ -242,6 +246,57 @@ export function validateGraph(block, location) {
         visible += 1;
     }
     if (!visible) fail(at, `"${curve.expr}" never appears inside the window`);
+  });
+
+  (block.parametric || []).forEach((curve, index) => {
+    const at = `${location} parametric[${index}]`;
+    let x;
+    let y;
+    try {
+      x = compileExpression(curve.x, { variable: "t", parameters });
+      y = compileExpression(curve.y, { variable: "t", parameters });
+    } catch (error) {
+      fail(at, error.message);
+    }
+    checkStyle(curve, at);
+    checkPlaceholders(curve.label, at);
+    if (!isPolarDomain(curve.domain))
+      fail(at, 'needs a domain [from, to] with from < to, such as [0, "2pi"]');
+    if (curve.labelAt !== undefined && !isNum(curve.labelAt))
+      fail(at, "labelAt must be a value of t");
+    const [from, to] = curve.domain.map(resolveAngle);
+    if (
+      curve.arrows !== undefined &&
+      (!Array.isArray(curve.arrows) ||
+        curve.arrows.some((t) => !isNum(t) || t <= from || t >= to))
+    )
+      fail(at, "arrows must be values of t inside the domain");
+    let visible = 0;
+    for (let k = 0; k <= 360; k += 1) {
+      const t = from + ((to - from) * k) / 360;
+      const [a, b] = [x(t), y(t)];
+      if (a >= xMin && a <= xMax && b >= yMin && b <= yMax) visible += 1;
+    }
+    if (visible < 60) fail(at, "shows too little of its curve inside the window");
+  });
+
+  (block.polarRegions || []).forEach((region, index) => {
+    const at = `${location} polarRegions[${index}]`;
+    checkStyle(region, at);
+    if (!isPolarDomain([region.from, region.to]))
+      fail(at, "needs angles from and to with from < to");
+    const [from, to] = [region.from, region.to].map(resolveAngle);
+    for (const source of [region.expr, region.base ?? "0"]) {
+      let r;
+      try {
+        r = compileExpression(source, { variable: "θ", parameters });
+      } catch (error) {
+        fail(at, error.message);
+      }
+      for (let k = 0; k <= 60; k += 1)
+        if (!Number.isFinite(r(from + ((to - from) * k) / 60)))
+          fail(at, `"${source}" is undefined inside the region`);
+    }
   });
 
   (block.curves || []).forEach((curve, index) => {

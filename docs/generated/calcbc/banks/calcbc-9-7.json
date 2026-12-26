@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-7",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 7,
+    "code": "9.7",
+    "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y."
+  },
+  "framework": null,
+  "contentRevision": "12d89d58a891237b",
+  "questions": [
+    {
+      "id": "calcbc-9-7-q01",
+      "topicId": "calcbc-9-7",
+      "concept": "convert",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "What are the rectangular coordinates of the polar point (4, π/6)?",
+      "choices": [
+        "(2, 2√3)",
+        "(2√3, 2)",
+        "(2√3, −2)",
+        "(4√3, 4)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "x = 4cos(π/6) = 2√3 and y = 4sin(π/6) = 2.",
+      "choiceExplanations": [
+        "Cosine goes with x, and sine goes with y.",
+        "x = 4cos(π/6) = 2√3 and y = 4sin(π/6) = 2.",
+        "The sine of π/6 is positive.",
+        "Multiply 4 by √3/2 and by 1/2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "x = r cos θ and y = r sin θ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-7-q02",
+      "topicId": "calcbc-9-7",
+      "concept": "rates",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If r = 3 + 2cos θ, what is dr/dθ at θ = π/6?",
+      "choices": [
+        "1",
+        "−√3",
+        "3 + √3",
+        "−1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dr/dθ = −2sin θ, and sin(π/6) = 1/2.",
+      "choiceExplanations": [
+        "The derivative of cosine is −sine.",
+        "This uses the cosine of π/6.",
+        "This is the value of r.",
+        "dr/dθ = −2sin θ, and sin(π/6) = 1/2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Differentiate r as you would any function.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-7-q03",
+      "topicId": "calcbc-9-7",
+      "concept": "slope",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A polar curve has x = r cos θ, where r depends on θ. What is dx/dθ?",
+      "choices": [
+        "(dr/dθ)cos θ − r sin θ",
+        "(dr/dθ)sin θ + r cos θ",
+        "−r sin θ",
+        "(dr/dθ)(−sin θ)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Differentiate the first times the second, plus the first times the derivative of the second.",
+      "choiceExplanations": [
+        "Differentiate the first times the second, plus the first times the derivative of the second.",
+        "This is dy/dθ.",
+        "This would be right only if r were constant.",
+        "Use the product rule."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "It is a product of two functions of θ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-7-q04",
+      "topicId": "calcbc-9-7",
+      "concept": "slope",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the slope of the line tangent to the circle r = 3 at θ = π/3?",
+      "choices": [
+        "√3",
+        "0",
+        "−√3/3",
+        "−√3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x = 3cos θ and y = 3sin θ, so dy/dx = 3cos θ/(−3sin θ) = −cot(π/3) = −√3/3.",
+      "choiceExplanations": [
+        "This is the slope of the radius.",
+        "dr/dθ = 0, but this is not the slope.",
+        "x = 3cos θ and y = 3sin θ, so dy/dx = 3cos θ/(−3sin θ) = −cot(π/3) = −√3/3.",
+        "Cosine over sine is 1/√3 here."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write x and y, and then differentiate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-7-q05",
+      "topicId": "calcbc-9-7",
+      "concept": "slope",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the slope of the line tangent to the spiral r = 2θ at θ = π/2?",
+      "choices": [
+        "2",
+        "−π/2",
+        "2/π",
+        "−2/π"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dx/dθ = 2cos θ − 2θsin θ = −π, and dy/dθ = 2sin θ + 2θcos θ = 2. The slope is −2/π.",
+      "choiceExplanations": [
+        "This is dr/dθ and also dy/dθ. Divide by dx/dθ.",
+        "This is upside down.",
+        "Check the sign of dx/dθ.",
+        "dx/dθ = 2cos θ − 2θsin θ = −π, and dy/dθ = 2sin θ + 2θcos θ = 2. The slope is −2/π."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "x = 2θcos θ and y = 2θsin θ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-7-q06",
+      "topicId": "calcbc-9-7",
+      "concept": "rates",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For r = 1 + 2cos θ, what is happening at θ = π/2?",
+      "choices": [
+        "The curve is at the pole.",
+        "The curve is getting closer to the pole.",
+        "The distance from the pole is not changing.",
+        "The curve is getting farther from the pole."
+      ],
+      "correctAnswer": 1,
+      "explanation": "r = 1 > 0 and dr/dθ = −2sin(π/2) = −2 < 0. The signs are opposite.",
+      "choiceExplanations": [
+        "r = 1 there.",
+        "r = 1 > 0 and dr/dθ = −2sin(π/2) = −2 < 0. The signs are opposite.",
+        "dr/dθ = −2.",
+        "r is positive, and dr/dθ is negative."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the signs of r and dr/dθ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-7-q07",
+      "topicId": "calcbc-9-7",
+      "concept": "slope",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "At which angle in the interval 0 < θ < π/2 does the curve r = 4sin θ have a vertical tangent line?",
+      "choices": [
+        "π/6",
+        "π/3",
+        "π/4",
+        "There is no such angle."
+      ],
+      "correctAnswer": 2,
+      "explanation": "x = 4sin θ cos θ = 2sin 2θ, so dx/dθ = 4cos 2θ, which is 0 at θ = π/4. There, dy/dθ = 4sin 2θ = 4.",
+      "choiceExplanations": [
+        "Here dx/dθ = 4cos(π/3) = 2, which is not 0.",
+        "Here dx/dθ = 4cos(2π/3) = −2, which is not 0.",
+        "x = 4sin θ cos θ = 2sin 2θ, so dx/dθ = 4cos 2θ, which is 0 at θ = π/4. There, dy/dθ = 4sin 2θ = 4.",
+        "Set dx/dθ equal to 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write x with a double angle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-7-q08",
+      "topicId": "calcbc-9-7",
+      "concept": "rates",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "For a polar curve, r = −0.7 and dr/dθ = −1 at θ = π/3. What is happening there?",
+      "choices": [
+        "The curve is getting farther from the pole.",
+        "The curve is passing through the pole.",
+        "The slope of the tangent line is −1.",
+        "The curve is getting closer to the pole."
+      ],
+      "correctAnswer": 0,
+      "explanation": "r is negative and becoming more negative, so |r| is growing.",
+      "choiceExplanations": [
+        "r is negative and becoming more negative, so |r| is growing.",
+        "r would be 0.",
+        "dr/dθ is not the slope.",
+        "r is moving away from 0."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The distance from the pole is |r|.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-7-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-7",
+      "title": "Topic 9.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-7-q01",
+        "calcbc-9-7-q02",
+        "calcbc-9-7-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-7-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-7",
+      "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-7-q04",
+        "calcbc-9-7-q05",
+        "calcbc-9-7-q06",
+        "calcbc-9-7-q07",
+        "calcbc-9-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "convert": {
+      "id": "convert",
+      "title": "Direction and distance",
+      "section": "convert",
+      "topicId": "calcbc-9-7"
+    },
+    "slope": {
+      "id": "slope",
+      "title": "The slope of a polar curve",
+      "section": "slope",
+      "topicId": "calcbc-9-7"
+    },
+    "rates": {
+      "id": "rates",
+      "title": "What dr/dθ does tell you",
+      "section": "rates",
+      "topicId": "calcbc-9-7"
+    }
+  },
+  "assets": {}
+}

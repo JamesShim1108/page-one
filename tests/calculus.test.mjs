@@ -843,3 +843,119 @@ test("AP Calculus Unit 8 has 12 topics in AB and 13 in BC, in CED order", async 
   assert.deepEqual(await codes("calcbc"), all);
   assert.deepEqual(await codes("calcab"), all.slice(0, 12));
 });
+
+// Unit 9. A path is a pair of functions, and every key is measured from the path itself.
+const slopeOf =
+  ([x, y]) =>
+  (t) =>
+    near(y, t) / near(x, t);
+const bendOf = (path) => (t) => near(slopeOf(path), t, 1e-3) / near(path[0], t);
+const lengthOf = ([x, y], a, b) =>
+  simpson((t) => Math.hypot(near(x, t), near(y, t)), a, b);
+const polarPath = (r) => [(a) => r(a) * cos(a), (a) => r(a) * sin(a)];
+const sweep = (r, a, b) => simpson((angle) => pow2(r(angle)) / 2, a, b);
+const PLANE = [
+  ["9-1-q01", "3", 3, () => slopeOf([(t) => t * t + 1, (t) => t ** 3])(2)],
+  [
+    "9-1-q05",
+    "−3/2",
+    -1.5,
+    () => slopeOf([(t) => 2 * cos(t), (t) => 3 * sin(t)])(PI / 4),
+  ],
+  ["9-1-q08", "2 and −2", 2, () => slopeOf([(t) => t * t - 4, (t) => t ** 3 - 4 * t])(2)],
+  ["9-2-q02", "1/2", 0.5, () => bendOf([(t) => 2 * t, (t) => t * t])(1)],
+  ["9-2-q03", "10/(9t)", 10 / 18, () => bendOf([(t) => t ** 3, (t) => t ** 5])(2)],
+  ["9-2-q05", "e^(−t)", exp(-1), () => bendOf([exp, (t) => t * exp(t)])(1)],
+  [
+    "9-2-q06",
+    "−1/3",
+    -1 / 3,
+    () => bendOf([(t) => 3 * cos(t), (t) => 3 * sin(t)])(PI / 2),
+  ],
+  [
+    "9-2-q07",
+    "The answer should be 2.",
+    2,
+    () => bendOf([(t) => t * t, (t) => t ** 4])(1),
+  ],
+  ["9-2-q08", "5/4", 1.25, () => near((t) => 5 * t, log(2)) / exp(2 * log(2))],
+  ["9-3-q03", "10", 10, () => lengthOf([(t) => 3 * t, (t) => 4 * t + 1], 0, 2)],
+  [
+    "9-3-q04",
+    "5π",
+    5 * PI,
+    () => lengthOf([(t) => 5 * cos(t), (t) => 5 * sin(t)], 0, PI),
+  ],
+  ["9-3-q05", "12", 12, () => lengthOf([(t) => t ** 3 / 3 - t, (t) => t * t], 0, 3)],
+  [
+    "9-3-q08",
+    "2√2",
+    2 * sqrt(2),
+    () => lengthOf([(t) => exp(t) * cos(t), (t) => exp(t) * sin(t)], 0, log(3)),
+  ],
+  ["9-5-q04", "⟨e + 1, 3⟩", E + 1, () => 2 + simpson(exp, 0, 1)],
+  ["9-5-q05", "⟨−7, 2⟩", -7, () => 5 - simpson((t) => 6 * t, 0, 2)],
+  ["9-5-q06", "⟨6, 30⟩", 30, () => simpson((t) => 25 - 10 * t, 0, 2)],
+  ["9-6-q04", "21", 21, () => simpson((t) => Math.hypot(4 * t, t * t - 4), 0, 3)],
+  ["9-6-q05", "(5, 2)", 2, () => 2 + simpson((t) => 3 * t * t - 4, 0, 2)],
+  ["9-6-q08", "3√5", 3 * sqrt(5), () => Math.hypot(3, 2 * 3)],
+  ["9-7-q02", "−1", -1, () => near((a) => 3 + 2 * cos(a), PI / 6)],
+  ["9-7-q04", "−√3/3", -sqrt(3) / 3, () => slopeOf(polarPath(() => 3))(PI / 3)],
+  ["9-7-q05", "−2/π", -2 / PI, () => slopeOf(polarPath((a) => 2 * a))(PI / 2)],
+  ["9-7-q07", "π/4", 0, () => near(polarPath((a) => 4 * sin(a))[0], PI / 4)],
+  ["9-8-q02", "π", PI, () => sweep(() => 2, 0, PI / 2)],
+  ["9-8-q03", "π²/4", (PI * PI) / 4, () => sweep(sqrt, 0, PI)],
+  ["9-8-q04", "4π", 4 * PI, () => sweep((a) => 4 * sin(a), 0, PI)],
+  ["9-8-q06", "3π/2", 1.5 * PI, () => sweep((a) => 1 + sin(a), 0, 2 * PI)],
+  ["9-8-q07", "2", 9, () => sweep(() => 3, 0, 2)],
+  ["9-9-q02", "4π", 4 * PI, () => sweep(() => 3, 0, PI) - sweep(() => 1, 0, PI)],
+  [
+    "9-9-q05",
+    "8 + π",
+    8 + PI,
+    () => sweep((a) => 2 + 2 * cos(a), -PI / 2, PI / 2) - sweep(() => 2, 0, PI),
+  ],
+  [
+    "9-9-q08",
+    "π",
+    PI,
+    () =>
+      sweep((a) => 3 * cos(a), -PI / 3, PI / 3) -
+      sweep((a) => 1 + cos(a), -PI / 3, PI / 3),
+  ],
+];
+
+test("AP Calculus BC Unit 9 keys match measurements of each path", async () => {
+  for (const [id, text, exact, measure] of PLANE) {
+    assert.equal(await keyIn("calcbc", id), text);
+    const measured = measure();
+    assert.ok(abs(exact - measured) < 3e-3, `${id}: ${exact} and ${measured}`);
+  }
+});
+
+test("AP Calculus BC Unit 9 lessons and free-response keys match measurements", async () => {
+  const heart = (a) => 2 + 2 * sin(a);
+  const path = [(t) => t ** 3 / 3 - 4 * t + 1, (t) => 2 * t * t - 2];
+  assert.ok(abs(slopeOf(path)(1) + 4 / 3) < 1e-4);
+  assert.ok(abs(bendOf(path)(1) - 20 / 27) < 1e-3);
+  assert.deepEqual(
+    path.map((part) => part(3)),
+    [-2, 16],
+  );
+  assert.ok(abs(lengthOf(path, 0, 3) - 21) < 1e-3);
+  const region =
+    sweep(heart, PI / 6, (5 * PI) / 6) - sweep(() => 3, PI / 6, (5 * PI) / 6);
+  assert.ok(abs(region - ((9 * sqrt(3)) / 2 - PI)) < 1e-4);
+  assert.ok(abs(slopeOf(polarPath(heart))(0) - 1) < 1e-4);
+  // The crescent and the overlap in 9.9, and one arch of the cycloid in 9.3.
+  const wide = (a) => 4 * cos(a);
+  const crescent = sweep(wide, -PI / 3, PI / 3) - sweep(() => 2, -PI / 3, PI / 3);
+  const overlap = 2 * (sweep(() => 2, 0, PI / 3) + sweep(wide, PI / 3, PI / 2));
+  assert.ok(abs(crescent - ((4 * PI) / 3 + 2 * sqrt(3))) < 1e-4);
+  assert.ok(abs(overlap - ((8 * PI) / 3 - 2 * sqrt(3))) < 1e-4);
+  assert.ok(abs(lengthOf([(t) => t - sin(t), (t) => 1 - cos(t)], 0, 2 * PI) - 8) < 1e-3);
+  assert.deepEqual(
+    (await generated("calcbc/units/calcbc-9.json")).topics.map((topic) => topic.code),
+    Array.from({ length: 9 }, (_, index) => `9.${index + 1}`),
+  );
+});

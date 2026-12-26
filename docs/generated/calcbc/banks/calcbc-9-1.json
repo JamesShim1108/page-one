@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-9",
+    "courseId": "calcbc",
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "quizzes": [
+      {
+        "id": "calcbc-9-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-1",
+            "questionIds": [
+              "calcbc-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-2",
+            "questionIds": [
+              "calcbc-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-3",
+            "questionIds": [
+              "calcbc-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-4",
+            "questionIds": [
+              "calcbc-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-5",
+            "questionIds": [
+              "calcbc-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-6",
+            "questionIds": [
+              "calcbc-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-7",
+            "questionIds": [
+              "calcbc-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-8",
+            "questionIds": [
+              "calcbc-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "calcbc-9-9",
+            "questionIds": [
+              "calcbc-9-9-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-9-1-quiz",
+        "title": "Defining and Differentiating Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-2-quiz",
+        "title": "Second Derivatives of Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-3-quiz",
+        "title": "Finding Arc Lengths of Curves Given by Parametric Equations topic quiz"
+      },
+      {
+        "id": "calcbc-9-4-quiz",
+        "title": "Defining and Differentiating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-5-quiz",
+        "title": "Integrating Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-6-quiz",
+        "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions topic quiz"
+      },
+      {
+        "id": "calcbc-9-7-quiz",
+        "title": "Defining Polar Coordinates and Differentiating in Polar Form topic quiz"
+      },
+      {
+        "id": "calcbc-9-8-quiz",
+        "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve topic quiz"
+      },
+      {
+        "id": "calcbc-9-9-quiz",
+        "title": "Finding the Area of the Region Bounded by Two Polar Curves topic quiz"
+      }
+    ],
+    "topicCount": 9,
+    "firstTopic": {
+      "id": "calcbc-9-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-9-frq-1",
+        "title": "A particle in the plane",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-9-frq-2",
+        "title": "A heart and a circle",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-9-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-9",
+    "order": 1,
+    "code": "9.1",
+    "title": "Defining and Differentiating Parametric Equations",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+  },
+  "framework": null,
+  "contentRevision": "14609ac34f64771c",
+  "questions": [
+    {
+      "id": "calcbc-9-1-q01",
+      "topicId": "calcbc-9-1",
+      "concept": "slope",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "A curve is given by x = t² + 1 and y = t³. What is dy/dx at t = 2?",
+      "choices": [
+        "1/3",
+        "3",
+        "8/5",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "dx/dt = 2t = 4 and dy/dt = 3t² = 12, so dy/dx = 12/4 = 3.",
+      "choiceExplanations": [
+        "This is dx/dt divided by dy/dt.",
+        "dx/dt = 2t = 4 and dy/dt = 3t² = 12, so dy/dx = 12/4 = 3.",
+        "This is y/x at t = 2.",
+        "This is dy/dt. Divide by dx/dt."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find both rates, and divide.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-1-q02",
+      "topicId": "calcbc-9-1",
+      "concept": "path",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which equation describes the curve x = 2t, y = t² + 1?",
+      "choices": [
+        "y = 4x² + 1",
+        "y = x² + 1",
+        "y = x²/2 + 1",
+        "y = x²/4 + 1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "t = x/2, so y = (x/2)² + 1 = x²/4 + 1.",
+      "choiceExplanations": [
+        "t is x/2 and not 2x.",
+        "This would need x = t.",
+        "Square all of x/2.",
+        "t = x/2, so y = (x/2)² + 1 = x²/4 + 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Solve the first equation for t.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-1-q03",
+      "topicId": "calcbc-9-1",
+      "concept": "special",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "When does a parametric curve have a horizontal tangent line?",
+      "choices": [
+        "When dy/dt = 0 and dx/dt ≠ 0",
+        "When dx/dt = dy/dt",
+        "When t = 0",
+        "When dx/dt = 0 and dy/dt ≠ 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The slope is (dy/dt)/(dx/dt), which is 0 when only the top is 0.",
+      "choiceExplanations": [
+        "The slope is (dy/dt)/(dx/dt), which is 0 when only the top is 0.",
+        "Then the slope is 1.",
+        "The value of t itself does not matter.",
+        "This gives a vertical tangent."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which part of the fraction must be 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-1-q04",
+      "topicId": "calcbc-9-1",
+      "concept": "special",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A curve is given by x = t² − 4t and y = t³ − 3t. At which value of t is the tangent line vertical?",
+      "choices": [
+        "t = 1",
+        "t = 0",
+        "t = 2",
+        "t = 4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "dx/dt = 2t − 4 = 0 at t = 2, and dy/dt = 3(4) − 3 = 9 is not 0.",
+      "choiceExplanations": [
+        "Here dy/dt = 0, so the tangent is horizontal.",
+        "Here x = 0, but dx/dt = −4.",
+        "dx/dt = 2t − 4 = 0 at t = 2, and dy/dt = 3(4) − 3 = 9 is not 0.",
+        "Here x = 0 again, but dx/dt = 4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Set dx/dt equal to 0, and check dy/dt.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-1-q05",
+      "topicId": "calcbc-9-1",
+      "concept": "slope",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the slope of the line tangent to x = 2cos t, y = 3sin t at t = π/4?",
+      "choices": [
+        "3/2",
+        "−2/3",
+        "3√2/2",
+        "−3/2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "dy/dx = 3cos t/(−2sin t). At π/4, sine and cosine are equal, so the slope is −3/2.",
+      "choiceExplanations": [
+        "The derivative of cos t is −sin t.",
+        "This is dx/dt over dy/dt.",
+        "This is dy/dt. Divide by dx/dt.",
+        "dy/dx = 3cos t/(−2sin t). At π/4, sine and cosine are equal, so the slope is −3/2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Watch the sign of the derivative of cosine.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-1-q06",
+      "topicId": "calcbc-9-1",
+      "concept": "path",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "How does the path x = sin t, y = cos t, for 0 ≤ t ≤ 2π, differ from the path x = cos t, y = sin t?",
+      "choices": [
+        "It is an ellipse and not a circle.",
+        "It starts at (0, 1) and goes around clockwise.",
+        "It goes around twice.",
+        "It has a radius that is twice as large."
+      ],
+      "correctAnswer": 1,
+      "explanation": "At t = 0 it is at (0, 1), and at t = π/2 it is at (1, 0).",
+      "choiceExplanations": [
+        "x² + y² = 1 for both.",
+        "At t = 0 it is at (0, 1), and at t = π/2 it is at (1, 0).",
+        "Both go around once.",
+        "Both have a radius of 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the points at t = 0 and t = π/2.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-1-q07",
+      "topicId": "calcbc-9-1",
+      "concept": "slope",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "At t = 1, a curve has dx/dt = −2 and dy/dt = 5. Which statement is true at that moment?",
+      "choices": [
+        "The point moves right and up, with a slope of 5/2.",
+        "The point moves left and down, with a slope of 5/2.",
+        "The point moves left and up, with a slope of −5/2.",
+        "The point moves left and up, with a slope of −2/5."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A negative dx/dt means left, and a positive dy/dt means up. The slope is 5/(−2).",
+      "choiceExplanations": [
+        "dx/dt is negative.",
+        "dy/dt is positive.",
+        "A negative dx/dt means left, and a positive dy/dt means up. The slope is 5/(−2).",
+        "The slope is upside down."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Take the signs one at a time, and then divide.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-1-q08",
+      "topicId": "calcbc-9-1",
+      "concept": "slope",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The curve x = t² − 4, y = t³ − 4t passes through the origin twice. What are the slopes of its tangent lines there?",
+      "choices": [
+        "2 and −2",
+        "4 and −4",
+        "1/2 and −1/2",
+        "0 and 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x = 0 when t = ±2, and y = 0 for both. dy/dx = (3t² − 4)/(2t), which is 8/4 = 2 and 8/(−4) = −2.",
+      "choiceExplanations": [
+        "x = 0 when t = ±2, and y = 0 for both. dy/dx = (3t² − 4)/(2t), which is 8/4 = 2 and 8/(−4) = −2.",
+        "Divide 8 by 2t = 4 and by −4.",
+        "Put dy/dt on top.",
+        "The curve is at the origin when t = 2 and t = −2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "First find the two values of t.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-9-1-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-1",
+      "title": "Topic 9.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-9-1-q01",
+        "calcbc-9-1-q02",
+        "calcbc-9-1-q03"
+      ]
+    },
+    {
+      "id": "calcbc-9-1-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-9",
+      "topicId": "calcbc-9-1",
+      "title": "Defining and Differentiating Parametric Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-9-1-q04",
+        "calcbc-9-1-q05",
+        "calcbc-9-1-q06",
+        "calcbc-9-1-q07",
+        "calcbc-9-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "path": {
+      "id": "path",
+      "title": "A curve with a clock",
+      "section": "path",
+      "topicId": "calcbc-9-1"
+    },
+    "slope": {
+      "id": "slope",
+      "title": "Slope is a ratio of two rates",
+      "section": "slope",
+      "topicId": "calcbc-9-1"
+    },
+    "special": {
+      "id": "special",
+      "title": "Flat, vertical, or stuck",
+      "section": "special",
+      "topicId": "calcbc-9-1"
+    }
+  },
+  "assets": {}
+}
