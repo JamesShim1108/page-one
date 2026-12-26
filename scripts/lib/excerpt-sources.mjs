@@ -447,6 +447,54 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["eo-8802.txt"],
     label: "National Archives (Executive Order 8802, 1941), as plain text",
   },
+  "truman-doctrine-": {
+    files: ["truman-doctrine.txt"],
+    label: "The Avalon Project (Truman, March 12, 1947), as plain text",
+  },
+  "brown-v-board-": {
+    files: ["brown.txt"],
+    label: "National Archives (Brown v. Board of Education, 1954), as plain text",
+  },
+  "eisenhower-farewell-": {
+    files: ["eisenhower-farewell.txt"],
+    label: "The Avalon Project (Eisenhower, January 17, 1961), as plain text",
+  },
+  "johnson-michigan-": {
+    files: ["johnson-michigan.txt"],
+    label: "The American Presidency Project (Johnson, May 22, 1964), as plain text",
+  },
+  "johnson-promise-": {
+    files: ["johnson-promise.txt"],
+    label: "The American Presidency Project (Johnson, March 15, 1965), as plain text",
+  },
+  "johnson-immigration-": {
+    files: ["johnson-immigration.txt"],
+    label: "The American Presidency Project (Johnson, October 3, 1965), as plain text",
+  },
+  "nixon-environment-": {
+    files: ["nixon-1970.txt"],
+    label: "The American Presidency Project (Nixon, January 22, 1970), as plain text",
+  },
+  "carter-confidence-": {
+    files: ["carter-confidence.txt"],
+    label: "The American Presidency Project (Carter, July 15, 1979), as plain text",
+  },
+  "reagan-1981-": {
+    files: ["reagan-1981.txt"],
+    label: "The Avalon Project (Reagan, First Inaugural Address, 1981), as plain text",
+  },
+  "reagan-berlin-": {
+    files: ["reagan-berlin.txt"],
+    label: "The American Presidency Project (Reagan, June 12, 1987), as plain text",
+  },
+  "bush-2001-": {
+    files: ["bush-2001.txt"],
+    label: "The American Presidency Project (Bush, September 20, 2001), as plain text",
+  },
+  "clinton-1996-": {
+    files: ["clinton-1996.txt"],
+    label: "The American Presidency Project (Clinton, January 23, 1996), as plain text",
+  },
   "bellamy-": {
     files: ["bellamy-backward.txt"],
     label: "Project Gutenberg #624 (Bellamy, Looking Backward)",

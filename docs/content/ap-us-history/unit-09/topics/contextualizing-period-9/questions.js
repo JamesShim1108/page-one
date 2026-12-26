@@ -1,0 +1,166 @@
+// Original practice questions for Topic 9.1.
+import { mc, topicBank } from "../../../kit.js";
+
+export const bank = topicBank("9.1", [
+  mc(
+    "q01",
+    "three-shifts",
+    "1.A",
+    "The conservative movement that rose after 1980 generally wanted",
+    1,
+    "lower taxes and fewer federal programs",
+    [
+      [
+        "a larger role for unions in politics",
+        "Unions were mostly allied with Democrats.",
+      ],
+      ["an end to private ownership of business", "This was not a conservative aim."],
+      [
+        "a return to the high tax rates that had been used to pay for World War II",
+        "Top rates were cut sharply.",
+      ],
+    ],
+    "It also stood for traditional social values and a strong defense.",
+    "The unions choice is close because some union members did vote for Reagan, but the movement did not aim to strengthen unions.",
+    { kc: ["KC-9.1"] },
+  ),
+  mc(
+    "q02",
+    "three-shifts",
+    "5.B",
+    "Which event did the most to force the United States to rethink its foreign policy in the early 1990s?",
+    2,
+    "The breakup of the Soviet Union",
+    [
+      ["The end of the draft", "This was in 1973."],
+      ["The election of Ronald Reagan", "This was in 1980."],
+      [
+        "The attacks on New York and Washington by members of Al Qaeda",
+        "This came in 2001.",
+      ],
+    ],
+    "For more than forty years, policy had been built around one rival.",
+    "The attacks choice is close because they changed foreign policy as well, but ten years later.",
+    { r: "causation", kc: ["KC-9.3"] },
+  ),
+  mc(
+    "q03",
+    "three-shifts",
+    "1.B",
+    "Which change in the American economy began before 1980 and sped up after it?",
+    0,
+    "The move of jobs from factories to services",
+    [
+      ["The move of workers from cities to farms", "The number of farmers kept falling."],
+      ["The growth of union membership", "It was falling."],
+      [
+        "The rise of railroads as the main way to travel between cities",
+        "Cars and planes had taken over.",
+      ],
+    ],
+    "Hospitals, stores, offices, and restaurants came to employ most workers.",
+    "The union choice is close because it also concerns work, but the change went the other way.",
+    { kc: ["KC-9.2"] },
+  ),
+  mc(
+    "q04",
+    "using-context",
+    "4.B",
+    "Which of the following would be the best context for an essay on the election of 1980?",
+    3,
+    "High inflation, the Iran hostage crisis, and the growth of conservative groups in the 1970s",
+    [
+      ["The fall of the Berlin Wall in 1989", "This came after the election."],
+      [
+        "The fact that voters choose a president every four years",
+        "This is true of every election.",
+      ],
+      ["Ronald Reagan’s tax cut of 1981", "This was a result of the election."],
+    ],
+    "Each of these came before the election and helps to explain it.",
+    "The tax cut choice is close because it is tied to Reagan, but it is an effect and not context.",
+    { kc: ["KC-9.1.I"] },
+  ),
+  mc(
+    "q05",
+    "using-context",
+    "4.A",
+    "Debates over immigration in the 1990s and 2000s are best understood in the context of",
+    1,
+    "the law of 1965 and new migration from Latin America and Asia",
+    [
+      ["the closing of the frontier in 1890", "This was a century earlier."],
+      ["a sharp fall in the number of immigrants after 1980", "The number rose."],
+      [
+        "the end of all limits on immigration by an act of Congress in the 1970s",
+        "Limits remained.",
+      ],
+    ],
+    "By 2000, about one person in nine had been born in another country.",
+    "The end of all limits choice is close because the old quotas did end, but other limits took their place.",
+    { kc: ["KC-9.2.II"] },
+  ),
+  mc(
+    "q06",
+    "three-shifts",
+    "5.B",
+    "Which debate in this period shows the clearest continuity with the 1930s?",
+    3,
+    "The debate over how much the federal government should do for people in need",
+    [
+      ["The debate over whether to join NATO", "NATO dates from 1949."],
+      ["The debate over privacy on the internet", "This was new."],
+      [
+        "The debate over whether the Soviet Union would be the first to land a person on the moon",
+        "This belonged to the 1960s.",
+      ],
+    ],
+    "Social Security and Medicare were at the center of the argument.",
+    "The privacy choice is close because the role of government is part of it, but the technology was new.",
+    { r: "continuity", kc: ["KC-9.1.I"] },
+  ),
+  mc(
+    "q07",
+    "using-context",
+    "3.B",
+    "Which evidence best supports the claim that digital technology changed daily life after 1980?",
+    2,
+    "The share of adults who use the internet rose from almost none to about nine in ten",
+    [
+      [
+        "Computers had filled whole rooms in the 1950s",
+        "This was before the period and not in homes.",
+      ],
+      [
+        "Some companies made large profits in the 1990s",
+        "This does not show daily life.",
+      ],
+      [
+        "Many people have strong opinions about whether children should have telephones at school",
+        "Opinions do not measure the change.",
+      ],
+    ],
+    "The figure covers most adults and shows a change over time.",
+    "The 1950s choice is close because it is part of the history of computers, but it is about the time before the change.",
+    { kc: ["KC-9.2.I"] },
+  ),
+  mc(
+    "q08",
+    "three-shifts",
+    "1.A",
+    "After September 11, 2001, the main aim of American foreign policy became",
+    0,
+    "the fight against terrorism",
+    [
+      ["the containment of the Soviet Union", "It had broken up in 1991."],
+      ["the return of colonies to Britain and France", "This was not an aim."],
+      [
+        "a promise to stay out of all wars in Asia and the Middle East for a generation",
+        "It led to two long wars there.",
+      ],
+    ],
+    "The United States sent troops to Afghanistan in 2001 and to Iraq in 2003.",
+    "The containment choice is close because it had guided policy for decades, but its target was gone.",
+    { kc: ["KC-9.3.II"] },
+  ),
+]);

@@ -390,4 +390,100 @@ export const sources = [
     url: "https://www.census.gov/library/working-papers/2005/demo/POP-twps0076.html",
     note: "Black population of Chicago, Detroit, and New York, 1910–1930.",
   },
+  {
+    id: "fiveable-apush-unit-8",
+    label: "Fiveable: AP U.S. History, Unit 8",
+    url: "https://fiveable.me/apush/unit-8",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "truman-1947",
+    label: "Harry S. Truman, Address to Congress (March 12, 1947), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/trudoc.asp",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "brown-1954",
+    label: "Brown v. Board of Education (1954), National Archives",
+    url: "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "eisenhower-1961",
+    label: "Dwight D. Eisenhower, Farewell Address (1961), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/eisenhower001.asp",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-1964",
+    label:
+      "Lyndon B. Johnson, Remarks at the University of Michigan (1964), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-the-university-michigan",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-1965",
+    label:
+      "Lyndon B. Johnson, The American Promise (1965), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-immigration",
+    label:
+      "Lyndon B. Johnson, Remarks at the Signing of the Immigration Bill (1965), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-the-signing-the-immigration-bill-liberty-island-new-york",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "nixon-1970",
+    label: "Richard Nixon, State of the Union (1970), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/annual-message-the-congress-the-state-the-union-2",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "carter-1979",
+    label:
+      "Jimmy Carter, Address on Energy and National Goals (1979), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-the-nation-energy-and-national-goals-the-malaise-speech",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "fiveable-apush-unit-9",
+    label: "Fiveable: AP U.S. History, Unit 9",
+    url: "https://fiveable.me/apush/unit-9",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "reagan-1981",
+    label: "Ronald Reagan, First Inaugural Address (1981), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/reagan1.asp",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "reagan-1987",
+    label:
+      "Ronald Reagan, Remarks at the Brandenburg Gate (1987), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "bush-2001",
+    label:
+      "George W. Bush, Address to Congress (September 20, 2001), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-united-states-response-the-terrorist-attacks",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "clinton-1996",
+    label: "Bill Clinton, State of the Union (1996), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-10",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "census-foreign-born",
+    label: "U.S. Census Bureau, The Foreign-Born Population in the United States: 2022",
+    url: "https://www.census.gov/library/publications/2024/acs/acsbr-019.html",
+    note: "Number and share of people born in another country, 1970–2022, with Census Working Papers 81 and 96.",
+  },
 ];

@@ -1,0 +1,944 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apush",
+    "title": "AP U.S. History",
+    "shortTitle": "AP U.S. History",
+    "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
+    "status": "ready",
+    "period": "1491–present",
+    "subject": "History",
+    "order": 4,
+    "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
+    "sourceReview": "ced_review"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apush-8",
+    "courseId": "apush",
+    "number": 8,
+    "title": "Period 8",
+    "period": "1945–1980",
+    "status": "ready",
+    "description": "The Cold War, the suburbs, the freedom movement, and Vietnam: how a confident nation came to doubt its leaders.",
+    "quizzes": [
+      {
+        "id": "apush-8-practice",
+        "courseId": "apush",
+        "unitId": "apush-8",
+        "title": "Unit 8 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-8-2",
+            "questionIds": [
+              "apush-8-2-q01",
+              "apush-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "apush-8-6",
+            "questionIds": [
+              "apush-8-6-q03",
+              "apush-8-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-8-10",
+            "questionIds": [
+              "apush-8-10-q04",
+              "apush-8-10-q07"
+            ]
+          },
+          {
+            "topicId": "apush-8-4",
+            "questionIds": [
+              "apush-8-4-q03",
+              "apush-8-4-q05"
+            ]
+          },
+          {
+            "topicId": "apush-8-8",
+            "questionIds": [
+              "apush-8-8-q02",
+              "apush-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "apush-8-9",
+            "questionIds": [
+              "apush-8-9-q03",
+              "apush-8-9-q05"
+            ]
+          },
+          {
+            "topicId": "apush-8-3",
+            "questionIds": [
+              "apush-8-3-q03",
+              "apush-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "apush-8-7",
+            "questionIds": [
+              "apush-8-7-q01",
+              "apush-8-7-q03"
+            ]
+          },
+          {
+            "topicId": "apush-8-11",
+            "questionIds": [
+              "apush-8-11-q03",
+              "apush-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "apush-8-13",
+            "questionIds": [
+              "apush-8-13-q02",
+              "apush-8-13-q04"
+            ]
+          },
+          {
+            "topicId": "apush-8-14",
+            "questionIds": [
+              "apush-8-14-q02",
+              "apush-8-14-q06"
+            ]
+          },
+          {
+            "topicId": "apush-8-5",
+            "questionIds": [
+              "apush-8-5-q02",
+              "apush-8-5-q06"
+            ]
+          },
+          {
+            "topicId": "apush-8-12",
+            "questionIds": [
+              "apush-8-12-q03",
+              "apush-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "apush-8-1",
+            "questionIds": [
+              "apush-8-1-q04",
+              "apush-8-1-q05"
+            ]
+          },
+          {
+            "topicId": "apush-8-15",
+            "questionIds": [
+              "apush-8-15-q02",
+              "apush-8-15-q04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-8-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-8",
+        "title": "Unit 8 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-8-2",
+            "questionIds": [
+              "apush-8-2-t01",
+              "apush-8-2-t02",
+              "apush-8-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-4",
+            "questionIds": [
+              "apush-8-4-t01",
+              "apush-8-4-t02",
+              "apush-8-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-6",
+            "questionIds": [
+              "apush-8-6-t01",
+              "apush-8-6-t02",
+              "apush-8-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-7",
+            "questionIds": [
+              "apush-8-7-t01",
+              "apush-8-7-t02",
+              "apush-8-7-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-9",
+            "questionIds": [
+              "apush-8-9-t01",
+              "apush-8-9-t02",
+              "apush-8-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-10",
+            "questionIds": [
+              "apush-8-10-t01",
+              "apush-8-10-t02",
+              "apush-8-10-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-13",
+            "questionIds": [
+              "apush-8-13-t01",
+              "apush-8-13-t02",
+              "apush-8-13-t03"
+            ]
+          },
+          {
+            "topicId": "apush-8-14",
+            "questionIds": [
+              "apush-8-14-t01",
+              "apush-8-14-t02",
+              "apush-8-14-t03"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": {
+      "id": "apush-8-practice-test",
+      "title": "Unit 8 Practice Test",
+      "questionCount": 24
+    },
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apush-8-1-quiz",
+        "title": "Contextualizing Period 8 topic quiz"
+      },
+      {
+        "id": "apush-8-2-quiz",
+        "title": "The Cold War from 1945 to 1980 topic quiz"
+      },
+      {
+        "id": "apush-8-3-quiz",
+        "title": "The Red Scare topic quiz"
+      },
+      {
+        "id": "apush-8-4-quiz",
+        "title": "Economy After 1945 topic quiz"
+      },
+      {
+        "id": "apush-8-5-quiz",
+        "title": "Culture after 1945 topic quiz"
+      },
+      {
+        "id": "apush-8-6-quiz",
+        "title": "Early Steps in the Civil Rights Movement (1940s and 1950s) topic quiz"
+      },
+      {
+        "id": "apush-8-7-quiz",
+        "title": "America as a World Power topic quiz"
+      },
+      {
+        "id": "apush-8-8-quiz",
+        "title": "The Vietnam War topic quiz"
+      },
+      {
+        "id": "apush-8-9-quiz",
+        "title": "The Great Society topic quiz"
+      },
+      {
+        "id": "apush-8-10-quiz",
+        "title": "The African American Civil Rights Movement (1960s) topic quiz"
+      },
+      {
+        "id": "apush-8-11-quiz",
+        "title": "The Civil Rights Movement Expands topic quiz"
+      },
+      {
+        "id": "apush-8-12-quiz",
+        "title": "Youth Culture of the 1960s topic quiz"
+      },
+      {
+        "id": "apush-8-13-quiz",
+        "title": "The Environment and Natural Resources from 1968 to 1980 topic quiz"
+      },
+      {
+        "id": "apush-8-14-quiz",
+        "title": "Society in Transition topic quiz"
+      },
+      {
+        "id": "apush-8-15-quiz",
+        "title": "Continuity and Change in Period 8 topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "apush-8-1",
+      "courseId": "apush",
+      "unitId": "apush-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Contextualizing Period 8",
+      "period": "1945–1980",
+      "status": "ready",
+      "summary": "In 1945, the United States was the richest and strongest nation on Earth. The next thirty-five years were an argument over how to use that strength, abroad and at home."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apush-8-saq-01",
+        "title": "Unit 8 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-8-saq-02",
+        "title": "Unit 8 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-8-leq-civil-rights",
+        "title": "LEQ: How far did it go?",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apush-8-10",
+    "courseId": "apush",
+    "unitId": "apush-8",
+    "order": 10,
+    "code": "8.10",
+    "title": "The African American Civil Rights Movement (1960s)",
+    "period": "1945–1980",
+    "status": "ready",
+    "summary": "Four students sat down at a lunch counter in 1960. Five years later, Congress had passed the two strongest civil rights laws in the nation’s history."
+  },
+  "framework": {
+    "id": "apush-themes",
+    "name": "Course themes",
+    "title": "Use the course themes to choose your evidence",
+    "intro": "The themes connect developments across all nine periods. A piece of evidence can fit more than one theme; choose the one that answers the prompt.",
+    "sourceNote": "Theme names, codes, and descriptions follow the AP U.S. History Course and Exam Description (fall 2026).",
+    "themes": [
+      {
+        "id": "NAT",
+        "shortTitle": "Identity",
+        "title": "American and National Identity",
+        "description": "This theme focuses on how and why definitions of American and national identity and values have developed among the diverse and changing population of North America as well as on related topics, such as citizenship, constitutionalism, foreign policy, assimilation, and American exceptionalism.",
+        "question": "Who counted as American, and what did people believe the nation stood for?",
+        "example": "Debates over ratifying the Constitution turned on what kind of republic Americans wanted."
+      },
+      {
+        "id": "WXT",
+        "shortTitle": "Work and exchange",
+        "title": "Work, Exchange, and Technology",
+        "description": "This theme focuses on the factors behind the development of systems of economic exchange, particularly the role of technology, economic markets, and government.",
+        "question": "How did people earn a living, trade, and use new technology?",
+        "example": "Canals and railroads tied farmers in the West to markets in the East."
+      },
+      {
+        "id": "GEO",
+        "shortTitle": "Geography",
+        "title": "Geography and the Environment",
+        "description": "This theme focuses on the role of geography and both the natural and human-made environments in the social and political developments in what would become the United States.",
+        "question": "How did land, climate, and resources shape choices, and how did people change them?",
+        "example": "The Chesapeake's climate suited tobacco, which shaped its labor system."
+      },
+      {
+        "id": "MIG",
+        "shortTitle": "Migration",
+        "title": "Migration and Settlement",
+        "description": "This theme focuses on why and how the various people who moved to and within the United States both adapted to and transformed their new social and physical environments.",
+        "question": "Why did people move, and how did they change the places they settled?",
+        "example": "The Great Migration brought African Americans from the rural South to northern cities."
+      },
+      {
+        "id": "PCE",
+        "shortTitle": "Politics",
+        "title": "Politics and Power",
+        "description": "This theme focuses on how different social and political groups have influenced society and government in the United States as well as how political beliefs and institutions have changed over time.",
+        "question": "Who held power, how did they use it, and who challenged it?",
+        "example": "The New Deal expanded the federal government's role in the economy."
+      },
+      {
+        "id": "WOR",
+        "shortTitle": "World",
+        "title": "America in the World",
+        "description": "This theme focuses on the interactions between nations that affected North American history in the colonial period and on the influence of the United States on world affairs.",
+        "question": "How did contact, trade, diplomacy, and war connect America to other nations?",
+        "example": "The Seven Years' War left Britain in debt and changed its policies toward the colonies."
+      },
+      {
+        "id": "ARC",
+        "shortTitle": "Culture",
+        "title": "American and Regional Culture",
+        "description": "This theme focuses on the how and why national, regional, and group cultures developed and changed as well as how culture has shaped government policy and the economy.",
+        "question": "How did beliefs, religion, arts, and media develop and shape public life?",
+        "example": "The Second Great Awakening inspired many Americans to join reform movements."
+      },
+      {
+        "id": "SOC",
+        "shortTitle": "Society",
+        "title": "Social Structures",
+        "description": "This theme focuses on how and why systems of social organization develop and change as well as the impact that these systems have on the broader society.",
+        "question": "How were people ranked by race, class, and gender, and how did that change?",
+        "example": "The growth of a middle class in the Gilded Age changed ideas about leisure and family."
+      }
+    ]
+  },
+  "contentRevision": "7ff7c0c679278db0",
+  "questions": [
+    {
+      "id": "apush-8-10-q01",
+      "topicId": "apush-8-10",
+      "concept": "direct-action",
+      "difficulty": "Core",
+      "skill": "developments",
+      "subskill": "1.A",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.A"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "The sit-ins that began in Greensboro, North Carolina, in 1960 were started by",
+      "choices": [
+        "members of Congress",
+        "lawyers for the NAACP in a courtroom",
+        "white store owners who wished to serve every customer in the same way",
+        "Black college students at a lunch counter"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Within weeks, sit-ins had spread to dozens of cities, and the students founded their own group, SNCC.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "They were not part of the protest.",
+        "This was another method.",
+        "The stores refused to serve the students.",
+        "Within weeks, sit-ins had spread to dozens of cities, and the students founded their own group, SNCC."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The lawyers choice is close because lawyers later defended the students, but the action was direct and began outside of court.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Identify a historical concept, development, or process."
+    },
+    {
+      "id": "apush-8-10-q02",
+      "topicId": "apush-8-10",
+      "concept": "direct-action",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.A"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "Martin Luther King Jr. defended nonviolent protest on the ground that it",
+      "choices": [
+        "would let Black Southerners avoid all conflict with white officials",
+        "brought hidden injustice into the open, so that people had to deal with it",
+        "was the only kind of protest that was allowed by the law",
+        "would let leaders keep the laws on segregation for some years"
+      ],
+      "correctAnswer": 1,
+      "explanation": "He made the case in 1963 in a letter from a jail in Birmingham, Alabama.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "He said that it created tension on purpose.",
+        "He made the case in 1963 in a letter from a jail in Birmingham, Alabama.",
+        "Many protesters broke unjust laws and went to jail.",
+        "He argued against waiting."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The avoid all conflict choice is close because nonviolence sounds like peace and quiet, but its aim was to force a change.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-8-10-q03",
+      "topicId": "apush-8-10",
+      "concept": "direct-action",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.A"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "How did the events in Birmingham in the spring of 1963 help to bring about a civil rights law?",
+      "choices": [
+        "Pictures of police dogs and fire hoses shocked the nation",
+        "The city’s leaders asked Congress to pass a law",
+        "The protesters won a case in the Supreme Court that same week",
+        "President Kennedy was elected with the promise of a law against segregated lunch counters in Birmingham"
+      ],
+      "correctAnswer": 0,
+      "explanation": "President Kennedy sent a bill to Congress in June, and it passed in 1964 after his death.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "President Kennedy sent a bill to Congress in June, and it passed in 1964 after his death.",
+        "City officials fought the protests.",
+        "The change came through public opinion.",
+        "He had been elected in 1960."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The Supreme Court choice is close because court rulings did help the movement, but here television and newspapers mattered most.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-8-10-q04",
+      "topicId": "apush-8-10",
+      "concept": "laws-and-courts",
+      "difficulty": "Core",
+      "skill": "developments",
+      "subskill": "1.A",
+      "learningObjective": "8.M",
+      "keyConcepts": [
+        "KC-8.2.I.B.ii"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "The Civil Rights Act of 1964",
+      "choices": [
+        "gave Black men the right to vote for the first time",
+        "ended the war in Vietnam",
+        "banned discrimination in public places and in jobs",
+        "set up separate schools for Black children that had to be equal to those of white children"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It covered race, color, religion, sex, and national origin.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The Fifteenth Amendment had done this in 1870.",
+        "It had nothing to do with the war.",
+        "It covered race, color, religion, sex, and national origin.",
+        "It worked against segregation."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The right to vote choice is close because voting was the next goal, and the Voting Rights Act followed in 1965.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Identify a historical concept, development, or process."
+    },
+    {
+      "id": "apush-8-10-q05",
+      "topicId": "apush-8-10",
+      "concept": "laws-and-courts",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "8.M",
+      "keyConcepts": [
+        "KC-8.2.I.B.ii"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "The Voting Rights Act of 1965 raised the number of Black voters in the South mainly because it",
+      "choices": [
+        "lowered the voting age to eighteen",
+        "required every citizen to vote",
+        "gave the states full control over who could vote in elections for president and for Congress",
+        "ended literacy tests and sent federal officials to register voters"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In Mississippi, the share of Black adults who were registered rose from about 7 percent to about 60 percent in three years.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This was done by an amendment in 1971.",
+        "No federal law requires this.",
+        "It took power away from states that had abused it.",
+        "In Mississippi, the share of Black adults who were registered rose from about 7 percent to about 60 percent in three years."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The voting age choice is close because it also widened the vote, but it was for all young people and came later.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-8-10-q06",
+      "topicId": "apush-8-10",
+      "concept": "laws-and-courts",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "8.M",
+      "keyConcepts": [
+        "KC-8.2.III.B.ii"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "In cases such as Miranda v. Arizona and Gideon v. Wainwright, the Supreme Court under Earl Warren",
+      "choices": [
+        "widened the rights of people accused of crimes",
+        "gave the police more freedom to question suspects",
+        "returned to the ruling in Plessy v. Ferguson",
+        "refused to hear any case that dealt with the rights of individuals in the states"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gideon gave poor defendants a lawyer, and Miranda required the police to tell suspects their rights.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Gideon gave poor defendants a lawyer, and Miranda required the police to tell suspects their rights.",
+        "Miranda limited the police.",
+        "The Court had overturned it.",
+        "It heard many such cases."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The more freedom choice is close because critics wished for this, but the rulings went the other way.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-8-10-q07",
+      "topicId": "apush-8-10",
+      "concept": "after-1965",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.C"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "Supporters of “Black Power” after 1965 generally",
+      "choices": [
+        "wanted to end all protest",
+        "trusted that white liberals would lead the movement",
+        "called for Black pride and Black control of their own communities",
+        "thought that the laws of 1964 and 1965 had already solved the problems of Black Americans in Northern cities"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Stokely Carmichael and the Black Panthers questioned whether nonviolence was enough.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "They wanted stronger protest.",
+        "They wanted Black leaders.",
+        "Stokely Carmichael and the Black Panthers questioned whether nonviolence was enough.",
+        "They pointed to poverty and police violence."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The white liberals choice is close because the earlier movement had many white allies, but Black Power broke with this idea.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-8-10-q08",
+      "topicId": "apush-8-10",
+      "concept": "after-1965",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.C"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "Which of the following best explains the uprisings in cities such as Los Angeles, Newark, and Detroit in the 1960s?",
+      "choices": [
+        "A new law that brought back segregation in the North",
+        "Anger at poverty, poor housing, and police violence",
+        "Orders from Martin Luther King Jr.",
+        "The success of the Great Society in ending unemployment among young Black men in the cities"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The laws of 1964 and 1965 had been aimed mostly at the South.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Segregation in the North did not rest on a new law.",
+        "The laws of 1964 and 1965 had been aimed mostly at the South.",
+        "He opposed violence.",
+        "Their unemployment was still very high."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The segregation choice is close because Northern cities were divided by race, but by custom, prices, and housing policy.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-8-10-t01",
+      "topicId": "apush-8-10",
+      "concept": "direct-action",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.A",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.A"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "Which of the following claims does Johnson make in the excerpt?",
+      "choices": [
+        "The federal government had led the way before anyone protested",
+        "Protesters had moved the nation to act",
+        "Violence was the best way to win equal rights",
+        "The Constitution would have to be changed before Black citizens could vote"
+      ],
+      "correctAnswer": 1,
+      "explanation": "He says that their actions “awakened the conscience of this Nation.”",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "He gives the credit to protesters.",
+        "He says that their actions “awakened the conscience of this Nation.”",
+        "He praises respect for law and order.",
+        "He does not say this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The federal government choice is close because the speech asks for a federal law, but he says that others made it possible.",
+      "stimulusId": "johnson-promise-1965",
+      "stimulusBlocks": [
+        {
+          "id": "johnson-promise-1965",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 8.10, KC-8.2.I.A: civil rights activists and leaders combated racial discrimination using a variety of strategies",
+          "ced_review": "pending",
+          "attribution": "Lyndon B. Johnson, speech to Congress, March 15, 1965",
+          "citation": "Lyndon B. Johnson, Special Message to the Congress: The American Promise (March 15, 1965). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "The speaker uses “Negro,” a common word for Black Americans at the time.",
+          "text": "The real hero of this struggle is the American Negro. His actions and protests, his courage to risk safety and even to risk his life, have awakened the conscience of this Nation. His demonstrations have been designed to call attention to injustice, designed to provoke change, designed to stir reform.\n\nHe has called upon us to make good the promise of America. And who among us can say that we would have made the same progress were it not for his persistent bravery, and his faith in American democracy.\n\nFor at the real heart of battle for equality is a deep-seated belief in the democratic process. Equality depends not on the force of arms or tear gas but upon the force of moral right; not on recourse to violence but on respect for law and order."
+        }
+      ],
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify and describe a claim and/or argument in a text-based or non-text-based source."
+    },
+    {
+      "id": "apush-8-10-t02",
+      "topicId": "apush-8-10",
+      "concept": "laws-and-courts",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "8.M",
+      "keyConcepts": [
+        "KC-8.2.I.B.ii"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "The speech was given to win support for which law?",
+      "choices": [
+        "The Civil Rights Act of 1875",
+        "The Immigration Act of 1924",
+        "The Fourteenth Amendment, which made people born in the nation its citizens",
+        "The Voting Rights Act of 1965"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Police had attacked marchers in Selma, Alabama, one week before.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This was passed during Reconstruction.",
+        "This set quotas by nation.",
+        "This was ratified in 1868.",
+        "Police had attacked marchers in Selma, Alabama, one week before."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The 1875 act choice is close because it also promised equal rights, but the Supreme Court had struck it down in 1883.",
+      "stimulusId": "johnson-promise-1965",
+      "stimulusBlocks": [
+        {
+          "id": "johnson-promise-1965",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 8.10, KC-8.2.I.A: civil rights activists and leaders combated racial discrimination using a variety of strategies",
+          "ced_review": "pending",
+          "attribution": "Lyndon B. Johnson, speech to Congress, March 15, 1965",
+          "citation": "Lyndon B. Johnson, Special Message to the Congress: The American Promise (March 15, 1965). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "The speaker uses “Negro,” a common word for Black Americans at the time.",
+          "text": "The real hero of this struggle is the American Negro. His actions and protests, his courage to risk safety and even to risk his life, have awakened the conscience of this Nation. His demonstrations have been designed to call attention to injustice, designed to provoke change, designed to stir reform.\n\nHe has called upon us to make good the promise of America. And who among us can say that we would have made the same progress were it not for his persistent bravery, and his faith in American democracy.\n\nFor at the real heart of battle for equality is a deep-seated belief in the democratic process. Equality depends not on the force of arms or tear gas but upon the force of moral right; not on recourse to violence but on respect for law and order."
+        }
+      ],
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-8-10-t03",
+      "topicId": "apush-8-10",
+      "concept": "direct-action",
+      "difficulty": "Core",
+      "skill": "contextualization",
+      "subskill": "4.A",
+      "learningObjective": "8.L",
+      "keyConcepts": [
+        "KC-8.2.I.A"
+      ],
+      "themes": [
+        "SOC",
+        "PCE"
+      ],
+      "prompt": "Which event led most directly to the speech?",
+      "choices": [
+        "An attack on people who were marching for the vote in Selma",
+        "The arrest of Rosa Parks in Montgomery",
+        "The integration of Central High School in Little Rock",
+        "The murder of Martin Luther King Jr. in Memphis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Television stations showed the beating of the marchers on the evening of March 7, 1965.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Television stations showed the beating of the marchers on the evening of March 7, 1965.",
+        "This was in 1955.",
+        "This was in 1957.",
+        "This came three years after the speech."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The Rosa Parks choice is close because it is one of the best-known events of the movement, but it took place ten years earlier.",
+      "stimulusId": "johnson-promise-1965",
+      "stimulusBlocks": [
+        {
+          "id": "johnson-promise-1965",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 8.10, KC-8.2.I.A: civil rights activists and leaders combated racial discrimination using a variety of strategies",
+          "ced_review": "pending",
+          "attribution": "Lyndon B. Johnson, speech to Congress, March 15, 1965",
+          "citation": "Lyndon B. Johnson, Special Message to the Congress: The American Promise (March 15, 1965). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "The speaker uses “Negro,” a common word for Black Americans at the time.",
+          "text": "The real hero of this struggle is the American Negro. His actions and protests, his courage to risk safety and even to risk his life, have awakened the conscience of this Nation. His demonstrations have been designed to call attention to injustice, designed to provoke change, designed to stir reform.\n\nHe has called upon us to make good the promise of America. And who among us can say that we would have made the same progress were it not for his persistent bravery, and his faith in American democracy.\n\nFor at the real heart of battle for equality is a deep-seated belief in the democratic process. Equality depends not on the force of arms or tear gas but upon the force of moral right; not on recourse to violence but on respect for law and order."
+        }
+      ],
+      "skillLabel": "Contextualization",
+      "skillCode": "4",
+      "subskillText": "Identify and describe a historical context for a specific historical development or process."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apush-8-10-quick",
+      "courseId": "apush",
+      "unitId": "apush-8",
+      "topicId": "apush-8-10",
+      "title": "Topic 8.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apush-8-10-q01",
+        "apush-8-10-q02",
+        "apush-8-10-q03"
+      ]
+    },
+    {
+      "id": "apush-8-10-quiz",
+      "courseId": "apush",
+      "unitId": "apush-8",
+      "topicId": "apush-8-10",
+      "title": "The African American Civil Rights Movement (1960s) topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apush-8-10-q01",
+        "apush-8-10-q02",
+        "apush-8-10-q03",
+        "apush-8-10-q04",
+        "apush-8-10-q05",
+        "apush-8-10-q06",
+        "apush-8-10-q07",
+        "apush-8-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "direct-action": {
+      "id": "direct-action",
+      "title": "How direct action worked",
+      "section": "direct-action",
+      "topicId": "apush-8-10"
+    },
+    "laws-and-courts": {
+      "id": "laws-and-courts",
+      "title": "What the three branches did",
+      "section": "laws-and-courts",
+      "topicId": "apush-8-10"
+    },
+    "after-1965": {
+      "id": "after-1965",
+      "title": "After the victories",
+      "section": "after-1965",
+      "topicId": "apush-8-10"
+    }
+  },
+  "assets": {}
+}

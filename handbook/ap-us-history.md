@@ -1,6 +1,6 @@
 # AP U.S. History
 
-The course folder is `docs/content/ap-us-history/` (course ID `apush`). Units 1–7 are ready: lessons, questions, Practice Tests, and writing prompts. Units 8–9 are not written yet. This page describes what the course needs that World History does not, and how to add content.
+The course folder is `docs/content/ap-us-history/` (course ID `apush`). All nine units are ready: 105 topics with lessons and questions, a Practice Test for each unit, and writing prompts. DBQs, terms, and a full mock exam are not written yet. This page describes what the course needs that World History does not, and how to add content.
 
 Everything here follows the AP U.S. History Course and Exam Description (CED) **effective fall 2026**, which describes the exam from **May 2027** onward. That exam changed the short-answer and long essay sections, so do not copy older APUSH practice formats.
 

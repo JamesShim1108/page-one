@@ -1143,4 +1143,225 @@ export const excerpts = {
     citation:
       "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series Q 153 and R 104.",
   },
+  trumanDoctrine: {
+    id: "truman-doctrine-1947",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.2, KC-8.1.I.B.i: the United States sought to contain communism through a variety of measures",
+    ced_review: "pending",
+    attribution:
+      "Harry S. Truman, asking Congress for aid to Greece and Turkey, March 12, 1947",
+    citation:
+      "Harry S. Truman, Address to a Joint Session of Congress (March 12, 1947). The Avalon Project, Yale Law School.",
+    note: "“Subjugation” means bringing people under control by force.",
+    text: "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one.\n\nOne way of life is based upon the will of the majority, and is distinguished by free institutions, representative government, free elections, guarantees of individual liberty, freedom of speech and religion, and freedom from political oppression.\n\nThe second way of life is based upon the will of a minority forcibly imposed upon the majority. It relies upon terror and oppression, a controlled press and radio; fixed elections, and the suppression of personal freedoms.\n\nI believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.",
+  },
+  brownDecision: {
+    id: "brown-v-board-1954",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.6, KC-8.2.I.B.i: the three branches of the federal government used measures including Brown v. Board of Education (1954) to promote greater racial equality",
+    ced_review: "pending",
+    attribution:
+      "Chief Justice Earl Warren, for a unanimous Supreme Court, Brown v. Board of Education of Topeka, May 17, 1954",
+    citation:
+      "Brown v. Board of Education of Topeka, 347 U.S. 483 (1954). National Archives.",
+    note: "“Inherently” means by its nature. “Facilities” here means schools.",
+    text: 'To separate them from others of similar age and qualifications solely because of their race generates a feeling of inferiority as to their status in the community that may affect their hearts and minds in a way unlikely ever to be undone. . . .\n\nWe conclude that, in the field of public education, the doctrine of "separate but equal" has no place. Separate educational facilities are inherently unequal.',
+  },
+  eisenhowerFarewell: {
+    id: "eisenhower-farewell-1961",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.7, KC-8.1.II.C.i: Americans debated the merits of a large nuclear arsenal and the military–industrial complex",
+    ced_review: "pending",
+    attribution: "Dwight D. Eisenhower, farewell address to the nation, January 17, 1961",
+    citation:
+      "Dwight D. Eisenhower, Farewell Address (January 17, 1961). The Avalon Project, Yale Law School.",
+    note: "“Imperative” means necessary. “Conjunction” means joining together. The source prints “military-industrial” as one word.",
+    text: "This conjunction of an immense military establishment and a large arms industry is new in the American experience. The total influence -- economic, political, even spiritual -- is felt in every city, every State house, every office of the Federal government. We recognize the imperative need for this development. Yet we must not fail to comprehend its grave implications. . . .\n\nIn the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the militaryindustrial complex. The potential for the disastrous rise of misplaced power exists and will persist.\n\nWe must never let the weight of this combination endanger our liberties or democratic processes.",
+  },
+  johnsonGreatSociety: {
+    id: "johnson-michigan-1964",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.9, KC-8.2.III.B.i: liberal ideas found expression in Lyndon Johnson’s Great Society",
+    ced_review: "pending",
+    attribution: "Lyndon B. Johnson, speech at the University of Michigan, May 22, 1964",
+    citation:
+      "Lyndon B. Johnson, Remarks at the University of Michigan (May 22, 1964). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Abundance” means having plenty.",
+    text: "The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time. But that is just the beginning.\n\nThe Great Society is a place where every child can find knowledge to enrich his mind and to enlarge his talents. . . . It is a place where the city of man serves not only the needs of the body and the demands of commerce but the desire for beauty and the hunger for community.\n\nIt is a place where man can renew contact with nature. . . . It is a place where men are more concerned with the quality of their goals than the quantity of their goods.",
+  },
+  johnsonVotingRights: {
+    id: "johnson-promise-1965",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.10, KC-8.2.I.A: civil rights activists and leaders combated racial discrimination using a variety of strategies",
+    ced_review: "pending",
+    attribution: "Lyndon B. Johnson, speech to Congress, March 15, 1965",
+    citation:
+      "Lyndon B. Johnson, Special Message to the Congress: The American Promise (March 15, 1965). The American Presidency Project, University of California, Santa Barbara.",
+    note: "The speaker uses “Negro,” a common word for Black Americans at the time.",
+    text: "The real hero of this struggle is the American Negro. His actions and protests, his courage to risk safety and even to risk his life, have awakened the conscience of this Nation. His demonstrations have been designed to call attention to injustice, designed to provoke change, designed to stir reform.\n\nHe has called upon us to make good the promise of America. And who among us can say that we would have made the same progress were it not for his persistent bravery, and his faith in American democracy.\n\nFor at the real heart of battle for equality is a deep-seated belief in the democratic process. Equality depends not on the force of arms or tear gas but upon the force of moral right; not on recourse to violence but on respect for law and order.",
+  },
+  nixonEnvironment: {
+    id: "nixon-environment-1970",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.13, KC-8.2.II.D: the federal government established new environmental programs and regulations",
+    ced_review: "pending",
+    attribution: "Richard Nixon, State of the Union message, January 22, 1970",
+    citation:
+      "Richard Nixon, Annual Message to the Congress on the State of the Union (January 22, 1970). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “birthright” is something that a person is entitled to from birth.",
+    text: "Clean air, clean water, open spaces-these should once again be the birthright of every American. If we act now, they can be.\n\nWe still think of air as free. But clean air is not free, and neither is clean water. The price tag on pollution control is high. Through our years of past carelessness we incurred a debt to nature, and now that debt is being called.\n\nThe program I shall propose to Congress will be the most comprehensive and costly program in this field in America's history.\n\nIt is not a program for just one year. A year's plan in this field is no plan at all.",
+  },
+  carterConfidence: {
+    id: "carter-confidence-1979",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.14, KC-8.2.III.E: public confidence and trust in government’s ability to solve social and economic problems declined in the 1970s",
+    ced_review: "pending",
+    attribution: "Jimmy Carter, speech to the nation on television, July 15, 1979",
+    citation:
+      "Jimmy Carter, Address to the Nation on Energy and National Goals (July 15, 1979). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Erosion” means a slow wearing away.",
+    text: "The threat is nearly invisible in ordinary ways. It is a crisis of confidence. It is a crisis that strikes at the very heart and soul and spirit of our national will. We can see this crisis in the growing doubt about the meaning of our own lives and in the loss of a unity of purpose for our Nation.\n\nThe erosion of our confidence in the future is threatening to destroy the social and the political fabric of America. . . .\n\nOur people are losing that faith, not only in government itself but in the ability as citizens to serve as the ultimate rulers and shapers of our democracy.",
+  },
+  johnsonImmigration: {
+    id: "johnson-immigration-1965",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.9, KC-8.3.I.C: immigrants sought access to opportunities in the United States, especially after new immigration laws in 1965",
+    ced_review: "pending",
+    attribution:
+      "Lyndon B. Johnson, speech at the Statue of Liberty when he signed the Immigration and Nationality Act, October 3, 1965",
+    citation:
+      "Lyndon B. Johnson, Remarks at the Signing of the Immigration Bill (October 3, 1965). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Merit” means worth or ability.",
+    text: "Yet the fact is that for over four decades the immigration policy of the United States has been twisted and has been distorted by the harsh injustice of the national origins quota system.\n\nUnder that system the ability of new immigrants to come to America depended upon the country of their birth. Only 3 countries were allowed to supply 70 percent of all the immigrants.\n\nFamilies were kept apart because a husband or a wife or a child had been born in the wrong place. . . .\n\nThis system violated the basic principle of American democracy--the principle that values and rewards each man on the basis of his merit as a man.",
+  },
+  birthsAndTelevision: {
+    id: "births-television-1940-1970",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 8.4, KC-8.3.I.A: a burgeoning private sector, federal spending, the baby boom, and technological developments helped spur economic growth",
+    ced_review: "pending",
+    attribution: "Births and televisions, compiled by the U.S. Census Bureau",
+    caption: "Births and televisions in the United States, 1940–1970",
+    columns: ["Year", "Births in the year", "Homes with a television"],
+    rows: [
+      ["1940", "2,559,000", "None"],
+      ["1945", "2,858,000", "Almost none"],
+      ["1950", "3,632,000", "3,875,000"],
+      ["1955", "4,104,000", "30,700,000"],
+      ["1960", "4,258,000", "45,750,000"],
+      ["1965", "3,760,000", "52,700,000"],
+      ["1970", "3,731,000", "59,550,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series B 1 and R 105.",
+  },
+  littleRockPhoto: {
+    id: "little-rock-photo-1959",
+    type: "source",
+    medium: "image",
+    sourceType: "primary",
+    assetId: "apush-little-rock-rally",
+    source: "CED Topic 8.6, KC-8.2.I: progress toward racial equality was slow",
+    ced_review: "pending",
+    attribution:
+      "John T. Bledsoe, photograph of a rally at the Arkansas state capitol, Little Rock, 1959, for U.S. News and World Report",
+    alt: "A crowd of white people, mostly men, stands on the steps of a large stone building with columns. Some carry American flags. Their signs read: Race mixing is communism, and Stop the race mixing.",
+    description:
+      "A crowd of white men, women, and a few young people stands on the steps of the state capitol, a stone building with tall columns. Several hold American flags. Two signs read “Race mixing is communism.” Another reads “Stop the race mixing.” A man in a checked shirt speaks into a microphone.",
+    citation:
+      "Library of Congress, Prints and Photographs Division, U.S. News and World Report Magazine Collection, LC-DIG-ppmsca-19754.",
+  },
+  reaganGovernment: {
+    id: "reagan-1981-government",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.2, KC-9.1.I.A: Ronald Reagan’s victory in the election of 1980 allowed conservatives to enact significant tax cuts and continue the deregulation of many industries",
+    ced_review: "pending",
+    attribution: "Ronald Reagan, first inaugural address, January 20, 1981",
+    citation:
+      "Ronald Reagan, First Inaugural Address (January 20, 1981). The Avalon Project, Yale Law School.",
+    note: "An “elite” is a small group with special power or knowledge.",
+    text: "The economic ills we suffer have come upon us over several decades. They will not go away in days, weeks, or months, but they will go away. . . .\n\nIn this present crisis, government is not the solution to our problem; government is the problem. From time to time, we have been tempted to believe that society has become too complex to be managed by self-rule, that government by an elite group is superior to government for, by, and of the people. But if no one among us is capable of governing himself, then who among us has the capacity to govern someone else?",
+  },
+  reaganBerlin: {
+    id: "reagan-berlin-1987",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.3, KC-9.3.I.A: Reagan asserted U.S. opposition to communism through speeches, diplomatic efforts, and a buildup of weapons",
+    ced_review: "pending",
+    attribution:
+      "Ronald Reagan, speech at the Brandenburg Gate in West Berlin, June 12, 1987",
+    citation:
+      "Ronald Reagan, Remarks on East-West Relations at the Brandenburg Gate (June 12, 1987). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Token gestures” are small acts that change little. “Liberalization” means giving people more freedom.",
+    text: "Are these the beginnings of profound changes in the Soviet state? Or are they token gestures, intended to raise false hopes in the West, or to strengthen the Soviet system without changing it? We welcome change and openness; for we believe that freedom and security go together, that the advance of human liberty can only strengthen the cause of world peace. There is one sign the Soviets can make that would be unmistakable, that would advance dramatically the cause of freedom and peace.\n\nGeneral Secretary Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!",
+  },
+  bushTerror: {
+    id: "bush-2001-terror",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.6, KC-9.3.II.A: in the wake of the attacks of 2001, the United States launched military efforts against terrorism",
+    ced_review: "pending",
+    attribution: "George W. Bush, speech to Congress, September 20, 2001",
+    citation:
+      "George W. Bush, Address Before a Joint Session of the Congress (September 20, 2001). The American Presidency Project, University of California, Santa Barbara.",
+    note: "Al Qaida is another spelling of Al Qaeda, the group that carried out the attacks of September 11.",
+    text: "The enemy of America is not our many Muslim friends; it is not our many Arab friends. Our enemy is a radical network of terrorists and every government that supports them.\n\nOur war on terror begins with Al Qaida, but it does not end there. It will not end until every terrorist group of global reach has been found, stopped, and defeated.\n\nAmericans are asking, why do they hate us? They hate what we see right here in this Chamber, a democratically elected government. Their leaders are self-appointed. They hate our freedoms—our freedom of religion, our freedom of speech, our freedom to vote and assemble and disagree with each other.",
+  },
+  clintonBigGovernment: {
+    id: "clinton-1996-government",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.2, KC-9.1.I.B: some efforts to reduce the size and scope of government met with inertia and liberal opposition",
+    ced_review: "pending",
+    attribution: "Bill Clinton, State of the Union address, January 23, 1996",
+    citation:
+      "Bill Clinton, Address Before a Joint Session of the Congress on the State of the Union (January 23, 1996). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Bureaucratic” means full of offices and rules. “To fend for themselves” means to look after themselves with no help.",
+    text: "We know big Government does not have all the answers. We know there's not a program for every problem. We know, and we have worked to give the American people a smaller, less bureaucratic Government in Washington. And we have to give the American people one that lives within its means. The era of big Government is over.\n\nBut we cannot go back to the time when our citizens were left to fend for themselves. Instead, we must go forward as one America, one nation working together to meet the challenges we face together. Self-reliance and teamwork are not opposing virtues; we must have both.",
+  },
+  foreignBornTable: {
+    id: "foreign-born-1970-2022",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 9.5, KC-9.2.II.B: international migration from Latin America and Asia increased dramatically",
+    ced_review: "pending",
+    attribution: "People born in another country, counted by the U.S. Census Bureau",
+    caption: "Foreign-born population of the United States, 1970–2022",
+    columns: ["Year", "Number of people", "Share of the population"],
+    rows: [
+      ["1970", "9.6 million", "4.7 percent"],
+      ["1980", "14.1 million", "6.2 percent"],
+      ["1990", "19.8 million", "7.9 percent"],
+      ["2000", "31.1 million", "11.1 percent"],
+      ["2010", "40.0 million", "12.9 percent"],
+      ["2022", "46.2 million", "13.9 percent"],
+    ],
+    citation:
+      "U.S. Census Bureau, Working Papers 81 and 96, and The Foreign-Born Population in the United States: 2022 (2024).",
+  },
 };
