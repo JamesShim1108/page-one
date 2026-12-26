@@ -24,7 +24,7 @@
   font-size: var(--text-md);
 }
 .inspect-badges b {
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 .inspect-guide {
   margin: 24px 0 0;
@@ -55,7 +55,7 @@
   display: inline-block;
   min-width: 30px;
   color: var(--green);
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 .inspect-guide dd {
   margin: 8px 0 0;
@@ -80,7 +80,7 @@
 }
 .writing-invite > p:last-child {
   margin: 16px 0 0;
-  font: 0.875rem/1.6 var(--mono);
+  font: 0.875rem/1.6 var(--sans);
 }
 .guide-surface {
   padding: clamp(22px, 3vw, 36px);
@@ -109,7 +109,7 @@
   padding-bottom: 0;
 }
 .guide-timeline dt {
-  font: 1rem/1.6 var(--mono);
+  font: 1rem/1.6 var(--sans);
 }
 .guide-timeline dd {
   margin: 0;
@@ -180,7 +180,7 @@
   font-size: 3.25rem;
 }
 .writing-meta {
-  font: 1rem/1.6 var(--mono);
+  font: 1rem/1.6 var(--sans);
   color: var(--muted);
 }
 .writing-layout {
@@ -238,7 +238,7 @@
   padding-top: 10px;
 }
 .ape-steps b {
-  font: 600 0.9375rem/1.6 var(--mono);
+  font: 600 0.9375rem/1.6 var(--sans);
   display: block;
 }
 .ape-steps span {
@@ -524,7 +524,7 @@
   stroke-width: 2;
 }
 .network-nodes text {
-  font: 10px var(--mono);
+  font: 10px var(--sans);
   fill: var(--ink);
 }
 .network-place-grid {
@@ -653,7 +653,7 @@
 }
 .document-card dt {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: var(--text-xs);
 }
 .document-card dd {

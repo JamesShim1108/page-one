@@ -8,6 +8,8 @@
 // reads. Nothing here runs in the browser.
 import { ced } from "./ced.js";
 
+export { order, sort } from "../activities.js";
+
 const courseId = "apush";
 
 function find(code) {
@@ -137,6 +139,40 @@ function question(code, input) {
     ...(blocks ? { stimulusId: blocks[0].id, stimulusBlocks: blocks } : {}),
   };
 }
+
+/**
+ * A short way to write a question: mc(id, section, sub-skill, stem, position of the
+ * correct choice, correct choice, three [choice, why wrong] pairs, why, distinguisher,
+ * and any of r, kc, lo, stim, level).
+ */
+export const mc = (id, s, sub, q, at, right, wrong, why, d, more = {}) => ({
+  id,
+  s,
+  sub,
+  q,
+  at,
+  right,
+  wrong,
+  why,
+  d,
+  ...more,
+});
+
+/** A picture from assets.js. `look` is an optional [question, answer]. */
+export const image = (assetId, alt, caption, look) => ({
+  type: "image",
+  assetId: `${courseId}-${assetId}`,
+  alt,
+  caption,
+  ...(look ? { look: { ask: look[0], answer: look[1] } } : {}),
+});
+
+export const table = (caption, columns, rows) => ({
+  type: "table",
+  caption,
+  columns,
+  rows,
+});
 
 /**
  * The question bank for a topic. Questions whose id starts with "q" feed the

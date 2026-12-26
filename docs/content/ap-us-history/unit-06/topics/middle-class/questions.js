@@ -1,0 +1,156 @@
+// Original practice questions for Topic 6.10.
+import { mc, topicBank } from "../../../kit.js";
+
+export const bank = topicBank("6.10", [
+  mc(
+    "q01",
+    "white-collar",
+    "5.B",
+    "Which of the following most directly caused the growth of a distinctive middle class in the late 1800s?",
+    1,
+    "Large corporations’ need for managers and clerks",
+    [
+      [
+        "A federal law that raised the pay of factory workers",
+        "Congress did not set pay for factory work.",
+      ],
+      ["The return of many families to small farms", "People moved toward cities."],
+      ["The end of private colleges in the North", "New colleges were founded."],
+    ],
+    "Office work grew with the size of business.",
+    "The law choice is close because higher pay could raise families into the middle class, but no such law existed.",
+    { r: "causation" },
+  ),
+  mc(
+    "q02",
+    "white-collar",
+    "1.B",
+    "How did women’s paid work change between 1870 and 1900?",
+    3,
+    "More women worked as clerks, typists, and sales staff",
+    [
+      [
+        "Most women left paid work in order to stay at home with children",
+        "The number of women in paid work rose.",
+      ],
+      [
+        "Women took over most jobs in coal mines",
+        "Mining was done almost entirely by men.",
+      ],
+      ["Women gained equal pay with men by law", "They were paid less."],
+    ],
+    "The typewriter and the department store opened new kinds of jobs.",
+    "The equal pay choice is close because women did enter new fields, but at lower wages than men.",
+  ),
+  mc(
+    "q03",
+    "education",
+    "1.A",
+    "The Morrill Act of 1862 supported higher education by",
+    2,
+    "granting land to states to fund colleges",
+    [
+      ["requiring rich families to pay for colleges", "Private gifts were by choice."],
+      ["closing colleges that did not admit women", "It did not do this."],
+      ["paying the travel costs of students from Europe", "It had no such provision."],
+    ],
+    "States sold the land to pay for colleges that taught farming and engineering.",
+    "The rich families choice is close because private gifts did build many colleges, but the act used public land.",
+  ),
+  mc(
+    "q04",
+    "education",
+    "1.B",
+    "According to the Gospel of Wealth, the rich should",
+    0,
+    "use their fortunes to improve society",
+    [
+      [
+        "give up their businesses to their workers",
+        "Carnegie defended private ownership.",
+      ],
+      [
+        "pay very high taxes to the national government",
+        "He preferred that the rich decide how to give.",
+      ],
+      ["keep their fortunes within their families", "He thought that this did harm."],
+    ],
+    "Libraries, universities, and concert halls were built with such gifts.",
+    "The taxes choice is close because Carnegie did favor a tax on large estates, but the core of the idea was giving by the rich themselves.",
+    { kc: ["KC-6.3.I.B"] },
+  ),
+  mc(
+    "q05",
+    "leisure",
+    "4.A",
+    "The popularity of Coney Island in the 1890s is best understood in the context of",
+    1,
+    "more free time and cheap city transport",
+    [
+      ["a decline in the population of New York City", "The city grew quickly."],
+      ["a law that closed theaters on weekends", "Theaters were popular too."],
+      ["the wish of most workers to move to farms", "The movement was toward cities."],
+    ],
+    "Streetcars and trains carried crowds to the beach for a small fare.",
+    "The theaters choice is close because it is about leisure, but there was no such law.",
+  ),
+  mc(
+    "q06",
+    "leisure",
+    "3.B",
+    "Which evidence best shows that new forms of leisure were not open to all Americans?",
+    3,
+    "Black players were kept out of the major baseball leagues",
+    [
+      ["Vaudeville shows charged low prices", "This made them more open."],
+      [
+        "Department stores had large windows",
+        "This does not concern who was allowed in.",
+      ],
+      ["Bicycles became popular with women", "This shows wider access."],
+    ],
+    "After 1887, owners agreed not to sign Black players.",
+    "The bicycles choice is close because the cost of a bicycle did limit who had one, but this evidence shows women gaining freedom.",
+  ),
+  mc(
+    "q07",
+    "education",
+    "5.A",
+    "Women’s colleges and Black colleges founded in this period were similar in that both",
+    0,
+    "taught students whom most other colleges would not admit",
+    [
+      [
+        "were paid for by the federal government and by no one else",
+        "Churches and private donors gave much of the money.",
+      ],
+      ["trained students only for factory work", "They offered many subjects."],
+      ["closed when public high schools opened", "Many still exist."],
+    ],
+    "They gave an education to people who were shut out elsewhere.",
+    "The federal government choice is close because the act of 1890 did send some public money to Black colleges, but it was not their only support.",
+    { r: "comparison" },
+  ),
+  mc(
+    "q08",
+    "leisure",
+    "5.B",
+    "The growth of department stores and advertising contributed most directly to",
+    2,
+    "a culture in which buying goods was part of daily life",
+    [
+      [
+        "a fall in the production of clothing and other factory goods",
+        "Production rose.",
+      ],
+      [
+        "the decline of city centers",
+        "The stores drew people into the centers of cities.",
+      ],
+      ["the end of small farms in the South", "This was not related."],
+    ],
+    "Stores and advertisements encouraged people to want new things.",
+    "The city centers choice is close because the stores did change city centers, but they made them busier.",
+    { r: "causation" },
+  ),
+]);

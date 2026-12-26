@@ -1,0 +1,922 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apush",
+    "title": "AP U.S. History",
+    "shortTitle": "AP U.S. History",
+    "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
+    "status": "ready",
+    "period": "1491–present",
+    "subject": "History",
+    "order": 4,
+    "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
+    "sourceReview": "ced_review"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apush-6",
+    "courseId": "apush",
+    "number": 6,
+    "title": "Period 6",
+    "period": "1865–1898",
+    "status": "ready",
+    "description": "Railroads, trusts, tenements, strikes, and the Populists: how industry remade the country, and who paid for it.",
+    "quizzes": [
+      {
+        "id": "apush-6-practice",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-q01",
+              "apush-6-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-q02",
+              "apush-6-2-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-7",
+            "questionIds": [
+              "apush-6-7-q02",
+              "apush-6-7-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-q02",
+              "apush-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-q01",
+              "apush-6-9-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-q04",
+              "apush-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-q02",
+              "apush-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-q01",
+              "apush-6-13-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-5",
+            "questionIds": [
+              "apush-6-5-q03",
+              "apush-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-q04",
+              "apush-6-8-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-11",
+            "questionIds": [
+              "apush-6-11-q03",
+              "apush-6-11-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-10",
+            "questionIds": [
+              "apush-6-10-q01",
+              "apush-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-1",
+            "questionIds": [
+              "apush-6-1-q04",
+              "apush-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-14",
+            "questionIds": [
+              "apush-6-14-q02",
+              "apush-6-14-q06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-6-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-t01",
+              "apush-6-2-t02",
+              "apush-6-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-t01",
+              "apush-6-3-t02",
+              "apush-6-3-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-t01",
+              "apush-6-4-t02",
+              "apush-6-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-t01",
+              "apush-6-6-t02",
+              "apush-6-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-t01",
+              "apush-6-8-t02",
+              "apush-6-8-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-t01",
+              "apush-6-9-t02",
+              "apush-6-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-t01",
+              "apush-6-12-t02",
+              "apush-6-12-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-t01",
+              "apush-6-13-t02",
+              "apush-6-13-t03"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": {
+      "id": "apush-6-practice-test",
+      "title": "Unit 6 Practice Test",
+      "questionCount": 24
+    },
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apush-6-1-quiz",
+        "title": "Contextualizing Period 6 topic quiz"
+      },
+      {
+        "id": "apush-6-2-quiz",
+        "title": "Westward Expansion: Economic Development topic quiz"
+      },
+      {
+        "id": "apush-6-3-quiz",
+        "title": "Westward Expansion: Social and Cultural Development topic quiz"
+      },
+      {
+        "id": "apush-6-4-quiz",
+        "title": "The “New South” topic quiz"
+      },
+      {
+        "id": "apush-6-5-quiz",
+        "title": "Technological Innovation topic quiz"
+      },
+      {
+        "id": "apush-6-6-quiz",
+        "title": "The Rise of Industrial Capitalism topic quiz"
+      },
+      {
+        "id": "apush-6-7-quiz",
+        "title": "Labor in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-8-quiz",
+        "title": "Immigration and Migration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-9-quiz",
+        "title": "Responses to Immigration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-10-quiz",
+        "title": "Development of the Middle Class topic quiz"
+      },
+      {
+        "id": "apush-6-11-quiz",
+        "title": "Reform in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-12-quiz",
+        "title": "Controversies over the Role of Government in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-13-quiz",
+        "title": "Politics in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-14-quiz",
+        "title": "Continuity and Change in Period 6 topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "apush-6-1",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Contextualizing Period 6",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apush-6-saq-01",
+        "title": "Unit 6 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-saq-02",
+        "title": "Unit 6 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-leq-industry",
+        "title": "LEQ: How much did industry change?",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apush-6-12",
+    "courseId": "apush",
+    "unitId": "apush-6",
+    "order": 12,
+    "code": "6.12",
+    "title": "Controversies over the Role of Government in the Gilded Age",
+    "period": "1865–1898",
+    "status": "ready",
+    "summary": "The government gave land to railroads and refused seeds to hungry farmers. What did “laissez-faire” really mean?"
+  },
+  "framework": {
+    "id": "apush-themes",
+    "name": "Course themes",
+    "title": "Use the course themes to choose your evidence",
+    "intro": "The themes connect developments across all nine periods. A piece of evidence can fit more than one theme; choose the one that answers the prompt.",
+    "sourceNote": "Theme names, codes, and descriptions follow the AP U.S. History Course and Exam Description (fall 2026).",
+    "themes": [
+      {
+        "id": "NAT",
+        "shortTitle": "Identity",
+        "title": "American and National Identity",
+        "description": "This theme focuses on how and why definitions of American and national identity and values have developed among the diverse and changing population of North America as well as on related topics, such as citizenship, constitutionalism, foreign policy, assimilation, and American exceptionalism.",
+        "question": "Who counted as American, and what did people believe the nation stood for?",
+        "example": "Debates over ratifying the Constitution turned on what kind of republic Americans wanted."
+      },
+      {
+        "id": "WXT",
+        "shortTitle": "Work and exchange",
+        "title": "Work, Exchange, and Technology",
+        "description": "This theme focuses on the factors behind the development of systems of economic exchange, particularly the role of technology, economic markets, and government.",
+        "question": "How did people earn a living, trade, and use new technology?",
+        "example": "Canals and railroads tied farmers in the West to markets in the East."
+      },
+      {
+        "id": "GEO",
+        "shortTitle": "Geography",
+        "title": "Geography and the Environment",
+        "description": "This theme focuses on the role of geography and both the natural and human-made environments in the social and political developments in what would become the United States.",
+        "question": "How did land, climate, and resources shape choices, and how did people change them?",
+        "example": "The Chesapeake's climate suited tobacco, which shaped its labor system."
+      },
+      {
+        "id": "MIG",
+        "shortTitle": "Migration",
+        "title": "Migration and Settlement",
+        "description": "This theme focuses on why and how the various people who moved to and within the United States both adapted to and transformed their new social and physical environments.",
+        "question": "Why did people move, and how did they change the places they settled?",
+        "example": "The Great Migration brought African Americans from the rural South to northern cities."
+      },
+      {
+        "id": "PCE",
+        "shortTitle": "Politics",
+        "title": "Politics and Power",
+        "description": "This theme focuses on how different social and political groups have influenced society and government in the United States as well as how political beliefs and institutions have changed over time.",
+        "question": "Who held power, how did they use it, and who challenged it?",
+        "example": "The New Deal expanded the federal government's role in the economy."
+      },
+      {
+        "id": "WOR",
+        "shortTitle": "World",
+        "title": "America in the World",
+        "description": "This theme focuses on the interactions between nations that affected North American history in the colonial period and on the influence of the United States on world affairs.",
+        "question": "How did contact, trade, diplomacy, and war connect America to other nations?",
+        "example": "The Seven Years' War left Britain in debt and changed its policies toward the colonies."
+      },
+      {
+        "id": "ARC",
+        "shortTitle": "Culture",
+        "title": "American and Regional Culture",
+        "description": "This theme focuses on the how and why national, regional, and group cultures developed and changed as well as how culture has shaped government policy and the economy.",
+        "question": "How did beliefs, religion, arts, and media develop and shape public life?",
+        "example": "The Second Great Awakening inspired many Americans to join reform movements."
+      },
+      {
+        "id": "SOC",
+        "shortTitle": "Society",
+        "title": "Social Structures",
+        "description": "This theme focuses on how and why systems of social organization develop and change as well as the impact that these systems have on the broader society.",
+        "question": "How were people ranked by race, class, and gender, and how did that change?",
+        "example": "The growth of a middle class in the Gilded Age changed ideas about leisure and family."
+      }
+    ]
+  },
+  "contentRevision": "75e9951858a274d0",
+  "questions": [
+    {
+      "id": "apush-6-12-q01",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Supporters of laissez-faire argued that the government should",
+      "choices": [
+        "give direct aid to workers who lost their jobs",
+        "own the railroads and set their rates",
+        "break up the largest corporations",
+        "leave the economy alone, even in hard times"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They believed that competition would bring growth in the long run.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "They opposed this.",
+        "This was a Populist demand.",
+        "This was a demand of antitrust reformers.",
+        "They believed that competition would bring growth in the long run."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The break up choice is close because some people wanted more competition, but laissez-faire opposed government action to create it.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-6-12-q02",
+      "topicId": "apush-6-12",
+      "concept": "first-regulations",
+      "difficulty": "Core",
+      "skill": "developments",
+      "subskill": "1.A",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Congress created the Interstate Commerce Commission in 1887 to",
+      "choices": [
+        "oversee the rates that railroads charged",
+        "build new railroads in the West",
+        "set the wages and hours of railroad workers",
+        "collect tariffs on foreign trade"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It was the first federal agency set up to regulate a private industry.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "It was the first federal agency set up to regulate a private industry.",
+        "Private companies built the railroads.",
+        "It dealt with rates.",
+        "This was the work of the customs service."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The build choice is close because Congress did support railroads, but the commission was meant to control them.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Identify a historical concept, development, or process."
+    },
+    {
+      "id": "apush-6-12-q03",
+      "topicId": "apush-6-12",
+      "concept": "first-regulations",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Why did the Interstate Commerce Act and the Sherman Antitrust Act have little effect at first?",
+      "choices": [
+        "The states refused to let the laws be published or enforced",
+        "Courts read them narrowly, and enforcement was weak",
+        "Farmers and workers opposed both laws",
+        "The laws applied only to small businesses"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the E. C. Knight case, for example, the Court let a sugar monopoly stand.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Federal laws did not need the states’ approval.",
+        "In the E. C. Knight case, for example, the Court let a sugar monopoly stand.",
+        "Many of them had asked for such laws.",
+        "They were aimed at large ones."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The opposed choice is close because unions were later hurt by the Sherman Act, but farmers and workers had supported regulation.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-6-12-q04",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.B",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which evidence best challenges the claim that the federal government followed laissez-faire in this period?",
+      "choices": [
+        "It gave no aid to the many people who lost their work after the panic of 1893",
+        "It vetoed a bill to give seeds to farmers in Texas",
+        "It gave land to railroads and protected manufacturers with high tariffs",
+        "It did not set a minimum wage for factory workers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both policies used the power of the government to help business.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Giving no aid is laissez-faire.",
+        "Refusing aid is laissez-faire.",
+        "Both policies used the power of the government to help business.",
+        "This supports the claim."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The panic choice is close because it is about the role of government, but doing nothing is what laissez-faire asks for.",
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify the evidence used in a source to support an argument."
+    },
+    {
+      "id": "apush-6-12-q05",
+      "topicId": "apush-6-12",
+      "concept": "overseas",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.I.E.ii"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following best explains American interest in Hawaii in the 1890s?",
+      "choices": [
+        "Farmers from the Great Plains wanted land for wheat",
+        "Hawaii had asked to join the Union since 1867",
+        "Russia had offered to sell the islands",
+        "Sugar planters and naval planners saw economic and military value there"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The islands were on the route to Asia and had a harbor for ships.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The main crop was sugar.",
+        "Its queen opposed annexation.",
+        "Russia sold Alaska.",
+        "The islands were on the route to Asia and had a harbor for ships."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The asked to join choice is close because planters there did ask for annexation, but the kingdom did not.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-6-12-q06",
+      "topicId": "apush-6-12",
+      "concept": "first-regulations",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "The Supreme Court’s decision in the Wabash case (1886) contributed to federal regulation because it",
+      "choices": [
+        "ordered Congress to buy the railroads",
+        "limited the power of states to regulate railroads",
+        "upheld every law that the Grange had supported",
+        "ended the use of railroads for trade between states"
+      ],
+      "correctAnswer": 1,
+      "explanation": "States could no longer set rates on traffic that crossed their borders, so reformers turned to Congress.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The Court gave no such order.",
+        "States could no longer set rates on traffic that crossed their borders, so reformers turned to Congress.",
+        "It struck down a state law.",
+        "It dealt with who could regulate that trade."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The upheld choice is close because an earlier case, Munn v. Illinois, had supported a Granger law.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-6-12-q07",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Core",
+      "skill": "contextualization",
+      "subskill": "4.A",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "The march of Coxey’s Army on Washington in 1894 is best understood in the context of",
+      "choices": [
+        "high unemployment after the panic of 1893",
+        "the end of the Civil War and the return of soldiers",
+        "the purchase of Alaska from Russia",
+        "the success of federal programs to give work to the jobless"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The marchers asked Congress to pay the jobless to build roads.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The marchers asked Congress to pay the jobless to build roads.",
+        "This was almost thirty years earlier.",
+        "This took place in 1867.",
+        "There were no such programs."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The federal programs choice is close because it is what Coxey asked for, but the government refused.",
+      "skillLabel": "Contextualization",
+      "skillCode": "4",
+      "subskillText": "Identify and describe a historical context for a specific historical development or process."
+    },
+    {
+      "id": "apush-6-12-q08",
+      "topicId": "apush-6-12",
+      "concept": "overseas",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.I.E.ii"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "In the late 1800s, many policymakers looked for more influence in Asia and Latin America mainly in order to",
+      "choices": [
+        "reduce the size of the American navy",
+        "encourage more immigration from Asia",
+        "find markets and raw materials for American industry",
+        "carry out the ideas of laissez-faire"
+      ],
+      "correctAnswer": 2,
+      "explanation": "They thought that the economy needed buyers and resources overseas.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The navy grew.",
+        "Congress had barred Chinese laborers.",
+        "They thought that the economy needed buyers and resources overseas.",
+        "This was government action to help trade."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The laissez-faire choice is close because it is an economic idea of the time, but it calls for less government action and not more.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-6-12-t01",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.A",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following best states Cleveland’s argument in the excerpt?",
+      "choices": [
+        "The farmers of Texas were not in need of any help",
+        "The states should pay for seeds from their own taxes",
+        "Helping people in distress is not a proper use of federal power",
+        "The Constitution requires Congress to feed the hungry in a time of drought"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He writes that he can find “no warrant” in the Constitution for such spending.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "He accepts that there was real distress.",
+        "He speaks of private charity and not of state taxes.",
+        "He writes that he can find “no warrant” in the Constitution for such spending.",
+        "He finds no such power in it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The not in need choice is close because he does refuse help, but his reason is the limit on federal power.",
+      "stimulusId": "cleveland-texas-seed",
+      "stimulusBlocks": [
+        {
+          "id": "cleveland-texas-seed",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.12, KC-6.1.II.A: some argued that laissez-faire policies promoted economic growth and opposed government intervention during economic downturns",
+          "ced_review": "pending",
+          "attribution": "President Grover Cleveland, in a message to the House of Representatives, vetoing a bill to buy seeds for farmers in Texas after a drought, 1887",
+          "citation": "Grover Cleveland, Veto Message, February 16, 1887. The American Presidency Project, University of California, Santa Barbara.",
+          "note": "A “warrant” is a permission or a legal basis. The “General Government” is the national government.",
+          "text": "I can find no warrant for such an appropriation in the Constitution, and I do not believe that the power and duty of the General Government ought to be extended to the relief of individual suffering which is in no manner properly related to the public service or benefit. A prevalent tendency to disregard the limited mission of this power and duty should, I think, be steadfastly resisted, to the end that the lesson should be constantly enforced that though the people support the Government the Government should not support the people.\n\nThe friendliness and charity of our countrymen can always be relied upon to relieve their fellow-citizens in misfortune. This has been repeatedly and quite lately demonstrated. Federal aid in such cases encourages the expectation of paternal care on the part of the Government and weakens the sturdiness of our national character, while it prevents the indulgence among our people of that kindly sentiment and conduct which strengthens the bonds of a common brotherhood."
+        }
+      ],
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify and describe a claim and/or argument in a text-based or non-text-based source."
+    },
+    {
+      "id": "apush-6-12-t02",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Core",
+      "skill": "connections",
+      "subskill": "5.A",
+      "reasoning": "comparison",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following groups would most strongly have opposed the view in the excerpt?",
+      "choices": [
+        "Social Darwinists, who thought that aid made people weaker",
+        "Populists, who wanted the government to aid farmers",
+        "Manufacturers, who wanted low taxes and few rules",
+        "Members of the Supreme Court who ruled for E. C. Knight"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The People’s Party called for federal loans on crops and for public ownership of railroads.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "They held a similar view.",
+        "The People’s Party called for federal loans on crops and for public ownership of railroads.",
+        "They generally agreed with limited government.",
+        "They also took a narrow view of federal power."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The manufacturers choice is close because they did want tariffs from the government, but they did not want aid for farmers.",
+      "stimulusId": "cleveland-texas-seed",
+      "stimulusBlocks": [
+        {
+          "id": "cleveland-texas-seed",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.12, KC-6.1.II.A: some argued that laissez-faire policies promoted economic growth and opposed government intervention during economic downturns",
+          "ced_review": "pending",
+          "attribution": "President Grover Cleveland, in a message to the House of Representatives, vetoing a bill to buy seeds for farmers in Texas after a drought, 1887",
+          "citation": "Grover Cleveland, Veto Message, February 16, 1887. The American Presidency Project, University of California, Santa Barbara.",
+          "note": "A “warrant” is a permission or a legal basis. The “General Government” is the national government.",
+          "text": "I can find no warrant for such an appropriation in the Constitution, and I do not believe that the power and duty of the General Government ought to be extended to the relief of individual suffering which is in no manner properly related to the public service or benefit. A prevalent tendency to disregard the limited mission of this power and duty should, I think, be steadfastly resisted, to the end that the lesson should be constantly enforced that though the people support the Government the Government should not support the people.\n\nThe friendliness and charity of our countrymen can always be relied upon to relieve their fellow-citizens in misfortune. This has been repeatedly and quite lately demonstrated. Federal aid in such cases encourages the expectation of paternal care on the part of the Government and weakens the sturdiness of our national character, while it prevents the indulgence among our people of that kindly sentiment and conduct which strengthens the bonds of a common brotherhood."
+        }
+      ],
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Comparison",
+      "subskillText": "Identify patterns among or connections between historical developments and processes."
+    },
+    {
+      "id": "apush-6-12-t03",
+      "topicId": "apush-6-12",
+      "concept": "laissez-faire",
+      "difficulty": "Apply",
+      "skill": "contextualization",
+      "subskill": "4.B",
+      "learningObjective": "6.J",
+      "keyConcepts": [
+        "KC-6.1.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which later development represents the greatest change from the view that Cleveland expresses?",
+      "choices": [
+        "The Supreme Court’s ruling in Plessy v. Ferguson in 1896",
+        "The refusal of Congress to help the marchers of 1894",
+        "The growth of private charities in cities after 1890",
+        "Federal relief for farmers and the jobless in the New Deal of the 1930s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In the 1930s, the national government accepted a duty to help people through hard times.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This case was about segregation.",
+        "This continued his view.",
+        "He praised private charity.",
+        "In the 1930s, the national government accepted a duty to help people through hard times."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The private charities choice is close because it is also about help for the poor, but it fits what Cleveland wanted.",
+      "stimulusId": "cleveland-texas-seed",
+      "stimulusBlocks": [
+        {
+          "id": "cleveland-texas-seed",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.12, KC-6.1.II.A: some argued that laissez-faire policies promoted economic growth and opposed government intervention during economic downturns",
+          "ced_review": "pending",
+          "attribution": "President Grover Cleveland, in a message to the House of Representatives, vetoing a bill to buy seeds for farmers in Texas after a drought, 1887",
+          "citation": "Grover Cleveland, Veto Message, February 16, 1887. The American Presidency Project, University of California, Santa Barbara.",
+          "note": "A “warrant” is a permission or a legal basis. The “General Government” is the national government.",
+          "text": "I can find no warrant for such an appropriation in the Constitution, and I do not believe that the power and duty of the General Government ought to be extended to the relief of individual suffering which is in no manner properly related to the public service or benefit. A prevalent tendency to disregard the limited mission of this power and duty should, I think, be steadfastly resisted, to the end that the lesson should be constantly enforced that though the people support the Government the Government should not support the people.\n\nThe friendliness and charity of our countrymen can always be relied upon to relieve their fellow-citizens in misfortune. This has been repeatedly and quite lately demonstrated. Federal aid in such cases encourages the expectation of paternal care on the part of the Government and weakens the sturdiness of our national character, while it prevents the indulgence among our people of that kindly sentiment and conduct which strengthens the bonds of a common brotherhood."
+        }
+      ],
+      "skillLabel": "Contextualization",
+      "skillCode": "4",
+      "subskillText": "Explain how a specific historical development or process is situated within a broader historical context."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apush-6-12-quick",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "topicId": "apush-6-12",
+      "title": "Topic 6.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apush-6-12-q01",
+        "apush-6-12-q02",
+        "apush-6-12-q03"
+      ]
+    },
+    {
+      "id": "apush-6-12-quiz",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "topicId": "apush-6-12",
+      "title": "Controversies over the Role of Government in the Gilded Age topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apush-6-12-q01",
+        "apush-6-12-q02",
+        "apush-6-12-q03",
+        "apush-6-12-q04",
+        "apush-6-12-q05",
+        "apush-6-12-q06",
+        "apush-6-12-q07",
+        "apush-6-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "laissez-faire": {
+      "id": "laissez-faire",
+      "title": "Hands off, for whom?",
+      "section": "laissez-faire",
+      "topicId": "apush-6-12"
+    },
+    "first-regulations": {
+      "id": "first-regulations",
+      "title": "The first regulations",
+      "section": "first-regulations",
+      "topicId": "apush-6-12"
+    },
+    "overseas": {
+      "id": "overseas",
+      "title": "Looking overseas",
+      "section": "overseas",
+      "topicId": "apush-6-12"
+    }
+  },
+  "assets": {}
+}

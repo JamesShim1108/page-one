@@ -343,7 +343,7 @@ textarea:focus-visible {
   min-height: 34px;
   border: 1px solid var(--green);
   background: var(--soft);
-  font: 1rem/1.6 var(--mono);
+  font: 1rem/1.6 var(--sans);
   border-radius: var(--radius-xs);
 }
 .model-answer {
@@ -360,7 +360,7 @@ textarea:focus-visible {
   margin: 18px 0;
 }
 .model-answer dt {
-  font: 600 0.9375rem/1.6 var(--mono);
+  font: 600 0.9375rem/1.6 var(--sans);
 }
 .model-answer dd {
   margin: 6px 0 18px;

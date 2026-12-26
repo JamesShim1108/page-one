@@ -1,6 +1,6 @@
 # AP U.S. History
 
-The course folder is `docs/content/ap-us-history/` (course ID `apush`). The infrastructure is in place; no lessons, questions, terms, or writing prompts have been written yet, so the course is listed as coming soon. This page describes what the course needs that World History does not, and how to add content.
+The course folder is `docs/content/ap-us-history/` (course ID `apush`). Units 1–6 are ready: lessons, questions, Practice Tests, and writing prompts. Units 7–9 are not written yet. This page describes what the course needs that World History does not, and how to add content.
 
 Everything here follows the AP U.S. History Course and Exam Description (CED) **effective fall 2026**, which describes the exam from **May 2027** onward. That exam changed the short-answer and long essay sections, so do not copy older APUSH practice formats.
 
@@ -8,16 +8,16 @@ Everything here follows the AP U.S. History Course and Exam Description (CED) **
 
 | File                    | What it holds                                                                                                                                                                            |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `course.js`             | Identity, catalog copy, `status: "soon"`, and `sourceReview: "ced_review"`.                                                                                                              |
+| `course.js`             | Identity, catalog copy, `status: "ready"`, and `sourceReview: "ced_review"`.                                                                                                             |
 | `ced.js`                | The CED framework: 9 units, 105 topics, titles, thematic focus, learning objectives (quoted), key concept codes, suggested skills, and topic kinds. The build checks content against it. |
 | `skills.js`             | The six historical thinking skills with CED sub-skills (1.A–6.D) and the three reasoning processes with their sub-processes. Skill 6 is marked `mcq: false`.                             |
 | `framework.js`          | The eight course themes, using the CED codes (NAT, WXT, GEO, MIG, PCE, WOR, ARC, SOC). They replace InSPECT as lenses for sections and writing parts.                                    |
 | `exam-format.js`        | The May 2027 exam: sections, timing, weights, set sizes, stimulus media, unit weighting, and the period rule for each writing slot.                                                      |
 | `writing-kit.js`        | Builders for SAQs, the DBQ, DBQ documents, and the LEQ, with CED rubric wording. `pairedInterpretationPrompts` writes the standard paired-historian SAQ parts.                           |
-| `excerpts.js`           | Empty registry for passages, images, and data tables used as stimuli.                                                                                                                    |
-| `assets.js`             | Empty manifest for cartoons, posters, photographs, and maps.                                                                                                                             |
+| `excerpts.js`           | Passages, images, and data tables used as stimuli.                                                                                                                                       |
+| `assets.js`             | Cartoons, posters, photographs, and maps, with source and license.                                                                                                                       |
 | `sources.js`            | CED, CED clarifications, exam updates, and the AP Central exam page.                                                                                                                     |
-| `unit-01/` … `unit-09/` | One `unit.js` per CED period, `status: "soon"`. Titles are `Period N` with the CED dates; the build checks them.                                                                         |
+| `unit-01/` … `unit-09/` | One `unit.js` per CED period. Titles are `Period N` with the CED dates; the build checks them.                                                                                           |
 
 Shared code that changed for this course is optional for other courses: World History and AP Precalculus build exactly as before.
 
@@ -132,7 +132,9 @@ Write from the CED and College Board materials (AP Central, AP Classroom) first,
 
 Do not imply College Board affiliation, and label every score as a practice estimate.
 
-## Adding the first topic
+## Adding a topic
+
+From Unit 6 on, `kit.js` gives short builders: `topicLesson`, `section`, `mc`, `topicBank`, `image`, `table`, `order`, and `sort`. Copy a Unit 6 folder and change it. Practice Test questions have IDs with a `t` number and come in sets of three per stimulus.
 
 1. Create `unit-0N/topics/<name>/lesson.js` and `questions.js` from `handbook/templates/`. Use `id: "apush-N-M"`, `code: "N.M"`, and the exact CED title from `ced.js`.
 2. Add the topic's sources to `sources.js` and stimuli to `excerpts.js`.

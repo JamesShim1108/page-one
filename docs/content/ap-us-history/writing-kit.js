@@ -49,7 +49,7 @@ export function saq({
   unitNumber,
   number,
   headline,
-  prompt = "Using the sources above, answer (a), (b), and (c).",
+  prompt = "Use what is shown below to answer (a), (b), and (c).",
   stimulusBlocks,
   parts,
   sourceIds,

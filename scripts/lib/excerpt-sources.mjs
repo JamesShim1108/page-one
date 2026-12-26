@@ -377,6 +377,49 @@ export const EXCERPT_SOURCES = Object.freeze({
     label:
       "Project Gutenberg #48364 (Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate), file 48364-0.txt",
   },
+  "zitkala-": {
+    files: ["zitkala-stories.txt"],
+    label: "Project Gutenberg #10376 (Zitkala-Sa, American Indian Stories, 1921)",
+  },
+  "up-from-slavery-": {
+    files: ["washington-slavery.txt"],
+    label: "Project Gutenberg #2376 (Booker T. Washington, Up from Slavery, 1901)",
+  },
+  "wells-": {
+    files: ["wells-southern-horrors.txt"],
+    label: "Project Gutenberg #14975 (Ida B. Wells, Southern Horrors, 1892)",
+  },
+  "carnegie-": {
+    files: ["carnegie-wealth.txt"],
+    label:
+      "Swarthmore College transcription of the North American Review, June 1889 (Carnegie, Wealth), as plain text",
+  },
+  "riis-": {
+    files: ["riis-other-half.txt"],
+    label: "Project Gutenberg #45502 (Riis, How the Other Half Lives, 1890)",
+  },
+  "sumner-": {
+    files: ["sumner-social-classes.txt"],
+    label: "Project Gutenberg #18603 (Sumner, What Social Classes Owe to Each Other)",
+  },
+  "cleveland-": {
+    files: ["cleveland-texas-seed.txt"],
+    label:
+      "The American Presidency Project (Cleveland, veto of February 16, 1887), as plain text",
+  },
+  "omaha-": {
+    files: ["omaha-platform.txt"],
+    label:
+      "The American Presidency Project (Populist Party Platform of 1892), as plain text",
+  },
+  "plunkitt-": {
+    files: ["plunkitt.txt"],
+    label: "Project Gutenberg #2810 (Riordon, Plunkitt of Tammany Hall, 1905)",
+  },
+  "bellamy-": {
+    files: ["bellamy-backward.txt"],
+    label: "Project Gutenberg #624 (Bellamy, Looking Backward)",
+  },
   "hayes-inaugural-": {
     files: ["inaugural-1877-Hayes.txt"],
     label: "NLTK inaugural corpus, 1877-Hayes.txt (C-SPAN transcript)",

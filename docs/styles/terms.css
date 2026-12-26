@@ -232,7 +232,7 @@
 }
 .term-number {
   color: var(--muted);
-  font: 0.8rem var(--mono);
+  font: 0.8rem var(--sans);
   min-width: 1.3rem;
   padding-top: 0.3rem;
 }
@@ -247,7 +247,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-xs);
   color: var(--muted);
-  font: 0.68rem var(--mono);
+  font: 0.68rem var(--sans);
   font-weight: 500;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -385,7 +385,7 @@
   font-size: var(--text-lg);
 }
 #terms-position {
-  font: 0.9rem var(--mono);
+  font: 0.9rem var(--sans);
 }
 .terms-settings {
   position: relative;

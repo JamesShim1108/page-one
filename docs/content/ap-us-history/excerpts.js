@@ -797,4 +797,191 @@ export const excerpts = {
     note: "Hayes uses “local self-government” to mean that Southern states would run their own affairs without federal troops. “The white and … the colored people” means white and Black Southerners.",
     text: "The people of those States are still impoverished, and the inestimable blessing of wise, honest, and peaceful local self-government is not fully enjoyed. Whatever difference of opinion may exist as to the cause of this condition of things, the fact is clear that in the progress of events the time has come when such government is the imperative necessity required by all the varied interests, public and private, of those States. But it must not be forgotten that only a local government which recognizes and maintains inviolate the rights of all is a true self-government.\n\nLet me assure my countrymen of the Southern States that it is my earnest desire to regard and promote their truest interest -- the interests of the white and of the colored people both and equally -- and to put forth my best efforts in behalf of a civil policy which will forever wipe out in our political affairs the color line and the distinction between North and South, to the end that we may have not merely a united North or a united South, but a united country.",
   },
+
+  // ---------- Unit 6 ----------
+  wheatTable: {
+    id: "wheat-1870-1895",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 6.2, KC-6.1.III.A: improvements in mechanization helped agricultural production to increase and contributed to declines in food prices",
+    ced_review: "pending",
+    attribution: "Wheat harvests and prices, compiled by the U.S. Census Bureau",
+    caption: "Wheat in the United States, 1870–1895",
+    columns: ["Year", "Harvest, in millions of bushels", "Average price per bushel"],
+    rows: [
+      ["1870", "254", "$1.04"],
+      ["1875", "314", "$1.01"],
+      ["1880", "502", "$0.95"],
+      ["1885", "400", "$0.77"],
+      ["1890", "449", "$0.84"],
+      ["1895", "542", "$0.51"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series K 507 and K 508.",
+  },
+  railSteelTable: {
+    id: "rail-steel-1865-1890",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 6.6, KC-6.1.I: large-scale industrial production, technological change, and pro-growth government policies generated rapid economic development",
+    ced_review: "pending",
+    attribution:
+      "Railroad mileage and steel production, compiled by the U.S. Census Bureau",
+    caption: "Railroads and steel in the United States, 1865–1890",
+    columns: ["Year", "Miles of railroad in operation", "Steel produced, in short tons"],
+    rows: [
+      ["1865", "35,085", "15,000"],
+      ["1870", "52,922", "77,000"],
+      ["1875", "74,096", "437,000"],
+      ["1880", "93,262", "1,397,000"],
+      ["1885", "128,320", "1,917,000"],
+      ["1890", "166,703", "4,779,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series Q 321 and P 265.",
+  },
+  zitkalaSchool: {
+    id: "zitkala-braids",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.3, KC-6.2.II.E: many American Indians preserved their cultures and tribal identities despite government policies promoting assimilation",
+    ced_review: "pending",
+    attribution:
+      "Zitkála-Šá (Gertrude Bonnin), a Yankton Dakota writer, remembering the boarding school that she entered in Indiana as a child in 1884. She first published this account in a national magazine in 1900",
+    citation:
+      "Zitkala-Sa, American Indian Stories (Washington, 1921). Project Gutenberg eBook #10376.",
+    note: "“Shingled” means cut short.",
+    text: "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities. People had stared at me. I had been tossed about in the air like a wooden puppet. And now my long hair was shingled like a coward's! In my anguish I moaned for my mother, but no one came to comfort me. Not a soul reasoned quietly with me, as my own mother used to do; for now I was only one of many little animals driven by a herder.",
+  },
+  washingtonAtlanta: {
+    id: "up-from-slavery-atlanta",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.4, KC-6.3.II.C: African American reformers continued to fight for political and social equality",
+    ced_review: "pending",
+    attribution:
+      "Booker T. Washington, principal of the Tuskegee Institute, in a speech to a mostly white audience at the Cotton States Exposition in Atlanta, Georgia, 1895",
+    citation:
+      "Booker T. Washington, Up from Slavery (New York, 1901). Project Gutenberg eBook #2376.",
+    note: "“Bettering their condition in a foreign land” refers to plans for Black Americans to move to Africa.",
+    text: 'To those of my race who depend on bettering their condition in a foreign land or who underestimate the importance of cultivating friendly relations with the Southern white man, who is their next-door neighbour, I would say: "Cast down your bucket where you are"--cast it down in making friends in every manly way of the people of all races by whom we are surrounded.\n\nNo race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem. It is at the bottom of life we must begin, and not at the top. Nor should we permit our grievances to overshadow our opportunities.',
+  },
+  wellsHorrors: {
+    id: "wells-horrors",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.4, KC-6.3.II.C: facing increased violence and discrimination, African American reformers continued to fight for political and social equality",
+    ced_review: "pending",
+    attribution:
+      "Ida B. Wells, a journalist who had been driven out of Memphis, Tennessee, for her reports on lynching, in a pamphlet published in New York, 1892",
+    citation:
+      "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (New York, 1892). Project Gutenberg eBook #14975.",
+    note: "Here “the race” means African Americans.",
+    text: "Thoughtful Afro-Americans with the strong arm of the government withdrawn and with the hope to stop such wholesale massacres urged the race to sacrifice its political rights for sake of peace. They honestly believed the race should fit itself for government, and when that should be done, the objection to race participation in politics would be removed. But the sacrifice did not remove the trouble, nor move the South to justice.",
+  },
+  carnegieWealth: {
+    id: "carnegie-wealth",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.6 and 6.10, KC-6.3.I.B: some business leaders argued that the wealthy had a moral obligation to help the less fortunate and improve society",
+    ced_review: "pending",
+    attribution:
+      "Andrew Carnegie, owner of the largest steel company in the United States, in a magazine article, 1889",
+    citation:
+      "Andrew Carnegie, “Wealth,” North American Review 148, no. 391 (June 1889). Text from Swarthmore College.",
+    note: "“Unostentatious” means without showing off.",
+    text: "This, then, is held to be the duty of the man of Wealth: First, to set an example of modest, unostentatious living, shunning display or extravagance; to provide moderately for the legitimate wants of those dependent upon him; and after doing so to consider all surplus revenues which come to him simply as trust funds, which he is called upon to administer, and strictly bound as a matter of duty to administer in the manner which, in his judgment, is best calculated to produce the most beneficial results for the community--the man of wealth thus becoming the mere agent and trustee for his poorer brethren, bringing to their service his superior wisdom, experience and ability to administer, doing for them better than they would or could do for themselves.",
+  },
+  riisTenements: {
+    id: "riis-boundary",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.8, KC-6.2.I.A: as cities became areas of economic growth, they attracted immigrants and migrants",
+    ced_review: "pending",
+    attribution:
+      "Jacob Riis, a newspaper reporter and Danish immigrant, in the introduction to a book of words and pictures about New York City, 1890",
+    citation:
+      "Jacob A. Riis, How the Other Half Lives (New York, 1890). Project Gutenberg eBook #45502.",
+    note: "“Pauperism” means deep poverty.",
+    text: ". . . because they are the hot-beds of the epidemics that carry death to rich and poor alike; the nurseries of pauperism and crime that fill our jails and police courts; that throw off a scum of forty thousand human wrecks to the island asylums and workhouses year by year; that turned out in the last eight years a round half million beggars to prey upon our charities; that maintain a standing army of ten thousand tramps with all that that implies; because, above all, they touch the family life with deadly moral contagion. This is their worst crime, inseparable from the system.\n\nThat we have to own it the child of our own wrong does not excuse it, even though it gives it claim upon our utmost patience and tenderest charity. What are you going to do about it? is the question of to-day.",
+  },
+  sumnerForgotten: {
+    id: "sumner-forgotten",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.9, KC-6.3.I.A: social commentators advocated theories later described as Social Darwinism",
+    ced_review: "pending",
+    attribution:
+      "William Graham Sumner, professor of political and social science at Yale, in a book, 1883",
+    citation:
+      "William Graham Sumner, What Social Classes Owe to Each Other (New York, 1883). Project Gutenberg eBook #18603.",
+    note: "A “maxim” is a short rule for living. Sumner is being sarcastic when he gives the maxim.",
+    text: 'Their schemes, therefore, may always be reduced to this type--that A and B decide what C shall do for D.\n\nIn all the discussions attention is concentrated on A and B, the noble social reformers, and on D, the "poor man." I call C the Forgotten Man, because I have never seen that any notice was taken of him in any of the discussions.\n\nPoverty is the best policy. If you get wealth, you will have to support other people; if you do not get wealth, it will be the duty of other people to support you.',
+  },
+  clevelandTexasSeed: {
+    id: "cleveland-texas-seed",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.12, KC-6.1.II.A: some argued that laissez-faire policies promoted economic growth and opposed government intervention during economic downturns",
+    ced_review: "pending",
+    attribution:
+      "President Grover Cleveland, in a message to the House of Representatives, vetoing a bill to buy seeds for farmers in Texas after a drought, 1887",
+    citation:
+      "Grover Cleveland, Veto Message, February 16, 1887. The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “warrant” is a permission or a legal basis. The “General Government” is the national government.",
+    text: "I can find no warrant for such an appropriation in the Constitution, and I do not believe that the power and duty of the General Government ought to be extended to the relief of individual suffering which is in no manner properly related to the public service or benefit. A prevalent tendency to disregard the limited mission of this power and duty should, I think, be steadfastly resisted, to the end that the lesson should be constantly enforced that though the people support the Government the Government should not support the people.\n\nThe friendliness and charity of our countrymen can always be relied upon to relieve their fellow-citizens in misfortune. This has been repeatedly and quite lately demonstrated. Federal aid in such cases encourages the expectation of paternal care on the part of the Government and weakens the sturdiness of our national character, while it prevents the indulgence among our people of that kindly sentiment and conduct which strengthens the bonds of a common brotherhood.",
+  },
+  omahaPlatform: {
+    id: "omaha-platform",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.13, KC-6.1.III.C: economic instability inspired agrarian activists to create the People’s (Populist) Party",
+    ced_review: "pending",
+    attribution:
+      "Preamble to the platform of the People’s Party, adopted at a convention in Omaha, Nebraska, July 4, 1892",
+    citation:
+      "People’s Party Platform (July 4, 1892). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Ermine” is the fur on a judge’s robe and stands for the courts. “Subsidized” here means paid to take a side.",
+    text: ". . . we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists. The urban workmen are denied the right to organize for self-protection; imported pauperized labor beats down their wages . . .\n\nThe fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires.",
+  },
+  plunkittHelp: {
+    id: "plunkitt-fire",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.13, KC-6.2.I.D: political machines thrived, in part by providing immigrants and the poor with social services",
+    ced_review: "pending",
+    attribution:
+      "George Washington Plunkitt, a district leader of Tammany Hall in New York City, talking with a reporter about his long career, published in 1905",
+    citation:
+      "William L. Riordon, Plunkitt of Tammany Hall (New York, 1905). Project Gutenberg eBook #2810.",
+    note: "The Charity Organization Society was a private group that studied each family before it gave help.",
+    text: "If there's a fire in Ninth, Tenth, or Eleventh Avenue, for example, any hour of the day or night, I'm usually there with some of my election district captains as soon as the fire engines. If a family is burned out I don't ask whether they are Republicans or Democrats, and I don't refer them to the Charity Organization Society, which would investigate their case in a month or two and decide they were worthy of help about the time they are dead from starvation. I just get quarters for them, buy clothes for them if their clothes were burned up, and fix them up till they get things runnin' again. It's philanthropy, but it's politics, too--mighty good politics. Who can tell how many votes one of these fires bring me?",
+  },
+  bellamyCoach: {
+    id: "bellamy-coach",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.11, KC-6.3.I.C: critics, including utopians and socialists, championed alternative visions for the economy and U.S. society",
+    ced_review: "pending",
+    attribution:
+      "Edward Bellamy, in a novel whose narrator lives in the year 2000 and looks back on the society of the 1880s, 1888",
+    citation:
+      "Edward Bellamy, Looking Backward, 2000 to 1887 (Boston, 1888). Project Gutenberg eBook #624.",
+    note: "“Prodigious” means huge.",
+    text: ". . . to compare society as it then was to a prodigious coach which the masses of humanity were harnessed to and dragged toilsomely along a very hilly and sandy road. The driver was hunger, and permitted no lagging, though the pace was necessarily very slow.\n\nBy the rule of the coach a man could leave his seat to whom he wished, but on the other hand there were many accidents by which it might at any time be wholly lost.",
+  },
 };

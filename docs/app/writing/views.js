@@ -45,12 +45,12 @@ function fieldsFor(quiz) {
 function typeLabel(quiz) {
   return (
     {
-      saq: "SOURCE-BASED SAQ",
-      leq: "LEQ-STYLE ESSAY",
-      dbq: "DOCUMENT-BASED QUESTION",
-      skill: "SKILL DRILL",
-      frq: "FREE-RESPONSE QUESTION",
-    }[quiz.exerciseType] || "SHORT-ANSWER QUESTION"
+      saq: "Short answer with a source",
+      leq: "Long essay",
+      dbq: "Document-based question",
+      skill: "Skill drill",
+      frq: "Free-response question",
+    }[quiz.exerciseType] || "Short-answer question"
   );
 }
 
@@ -313,7 +313,7 @@ export function writingPage(data, store) {
     : "";
   return `<div class="container writing-page">${breadcrumbs(contextCrumbs(data, "Writing practice"))}
     <header class="writing-head"><p class="eyebrow">Unit ${unit.number}</p>
-      <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz).toLowerCase()} · ${fields.length} ${quiz.exerciseType === "frq" ? "part" : "response field"}${fields.length === 1 ? "" : "s"} · untimed</p>
+      <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz)}${fields.length > 1 ? ` · ${fields.length} parts` : ""} · No timer</p>
     </header>
     <div class="writing-layout"><div class="writing-paper">
       ${promptContext(quiz, "writing-context--wide")}

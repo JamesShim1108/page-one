@@ -48,7 +48,10 @@ test("lesson images are public domain, credited, and described", async () => {
           images += 1;
           const asset = data.assets[block.assetId];
           assert.equal(asset.license, "Public domain");
-          assert.match(asset.sourceUrl, /^https:\/\/commons\.wikimedia\.org\//);
+          assert.match(
+            asset.sourceUrl,
+            /^https:\/\/(commons\.wikimedia\.org|www\.loc\.gov)\//,
+          );
           assert.ok(block.alt.length > 40 && block.look.ask && block.look.answer);
         }
     }

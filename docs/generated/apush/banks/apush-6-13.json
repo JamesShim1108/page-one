@@ -1,0 +1,922 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apush",
+    "title": "AP U.S. History",
+    "shortTitle": "AP U.S. History",
+    "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
+    "status": "ready",
+    "period": "1491–present",
+    "subject": "History",
+    "order": 4,
+    "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
+    "sourceReview": "ced_review"
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apush-6",
+    "courseId": "apush",
+    "number": 6,
+    "title": "Period 6",
+    "period": "1865–1898",
+    "status": "ready",
+    "description": "Railroads, trusts, tenements, strikes, and the Populists: how industry remade the country, and who paid for it.",
+    "quizzes": [
+      {
+        "id": "apush-6-practice",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-q01",
+              "apush-6-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-q02",
+              "apush-6-2-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-7",
+            "questionIds": [
+              "apush-6-7-q02",
+              "apush-6-7-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-q02",
+              "apush-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-q01",
+              "apush-6-9-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-q04",
+              "apush-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-q02",
+              "apush-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-q01",
+              "apush-6-13-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-5",
+            "questionIds": [
+              "apush-6-5-q03",
+              "apush-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-q04",
+              "apush-6-8-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-11",
+            "questionIds": [
+              "apush-6-11-q03",
+              "apush-6-11-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-10",
+            "questionIds": [
+              "apush-6-10-q01",
+              "apush-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-1",
+            "questionIds": [
+              "apush-6-1-q04",
+              "apush-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-14",
+            "questionIds": [
+              "apush-6-14-q02",
+              "apush-6-14-q06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-6-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-t01",
+              "apush-6-2-t02",
+              "apush-6-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-t01",
+              "apush-6-3-t02",
+              "apush-6-3-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-t01",
+              "apush-6-4-t02",
+              "apush-6-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-t01",
+              "apush-6-6-t02",
+              "apush-6-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-t01",
+              "apush-6-8-t02",
+              "apush-6-8-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-t01",
+              "apush-6-9-t02",
+              "apush-6-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-t01",
+              "apush-6-12-t02",
+              "apush-6-12-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-t01",
+              "apush-6-13-t02",
+              "apush-6-13-t03"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": {
+      "id": "apush-6-practice-test",
+      "title": "Unit 6 Practice Test",
+      "questionCount": 24
+    },
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apush-6-1-quiz",
+        "title": "Contextualizing Period 6 topic quiz"
+      },
+      {
+        "id": "apush-6-2-quiz",
+        "title": "Westward Expansion: Economic Development topic quiz"
+      },
+      {
+        "id": "apush-6-3-quiz",
+        "title": "Westward Expansion: Social and Cultural Development topic quiz"
+      },
+      {
+        "id": "apush-6-4-quiz",
+        "title": "The “New South” topic quiz"
+      },
+      {
+        "id": "apush-6-5-quiz",
+        "title": "Technological Innovation topic quiz"
+      },
+      {
+        "id": "apush-6-6-quiz",
+        "title": "The Rise of Industrial Capitalism topic quiz"
+      },
+      {
+        "id": "apush-6-7-quiz",
+        "title": "Labor in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-8-quiz",
+        "title": "Immigration and Migration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-9-quiz",
+        "title": "Responses to Immigration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-10-quiz",
+        "title": "Development of the Middle Class topic quiz"
+      },
+      {
+        "id": "apush-6-11-quiz",
+        "title": "Reform in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-12-quiz",
+        "title": "Controversies over the Role of Government in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-13-quiz",
+        "title": "Politics in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-14-quiz",
+        "title": "Continuity and Change in Period 6 topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "apush-6-1",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Contextualizing Period 6",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apush-6-saq-01",
+        "title": "Unit 6 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-saq-02",
+        "title": "Unit 6 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-leq-industry",
+        "title": "LEQ: How much did industry change?",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apush-6-13",
+    "courseId": "apush",
+    "unitId": "apush-6",
+    "order": 13,
+    "code": "6.13",
+    "title": "Politics in the Gilded Age",
+    "period": "1865–1898",
+    "status": "ready",
+    "summary": "Four in five voters turned out, elections were decided by a hair, and the two parties agreed on more than they admitted. Then farmers started a third one."
+  },
+  "framework": {
+    "id": "apush-themes",
+    "name": "Course themes",
+    "title": "Use the course themes to choose your evidence",
+    "intro": "The themes connect developments across all nine periods. A piece of evidence can fit more than one theme; choose the one that answers the prompt.",
+    "sourceNote": "Theme names, codes, and descriptions follow the AP U.S. History Course and Exam Description (fall 2026).",
+    "themes": [
+      {
+        "id": "NAT",
+        "shortTitle": "Identity",
+        "title": "American and National Identity",
+        "description": "This theme focuses on how and why definitions of American and national identity and values have developed among the diverse and changing population of North America as well as on related topics, such as citizenship, constitutionalism, foreign policy, assimilation, and American exceptionalism.",
+        "question": "Who counted as American, and what did people believe the nation stood for?",
+        "example": "Debates over ratifying the Constitution turned on what kind of republic Americans wanted."
+      },
+      {
+        "id": "WXT",
+        "shortTitle": "Work and exchange",
+        "title": "Work, Exchange, and Technology",
+        "description": "This theme focuses on the factors behind the development of systems of economic exchange, particularly the role of technology, economic markets, and government.",
+        "question": "How did people earn a living, trade, and use new technology?",
+        "example": "Canals and railroads tied farmers in the West to markets in the East."
+      },
+      {
+        "id": "GEO",
+        "shortTitle": "Geography",
+        "title": "Geography and the Environment",
+        "description": "This theme focuses on the role of geography and both the natural and human-made environments in the social and political developments in what would become the United States.",
+        "question": "How did land, climate, and resources shape choices, and how did people change them?",
+        "example": "The Chesapeake's climate suited tobacco, which shaped its labor system."
+      },
+      {
+        "id": "MIG",
+        "shortTitle": "Migration",
+        "title": "Migration and Settlement",
+        "description": "This theme focuses on why and how the various people who moved to and within the United States both adapted to and transformed their new social and physical environments.",
+        "question": "Why did people move, and how did they change the places they settled?",
+        "example": "The Great Migration brought African Americans from the rural South to northern cities."
+      },
+      {
+        "id": "PCE",
+        "shortTitle": "Politics",
+        "title": "Politics and Power",
+        "description": "This theme focuses on how different social and political groups have influenced society and government in the United States as well as how political beliefs and institutions have changed over time.",
+        "question": "Who held power, how did they use it, and who challenged it?",
+        "example": "The New Deal expanded the federal government's role in the economy."
+      },
+      {
+        "id": "WOR",
+        "shortTitle": "World",
+        "title": "America in the World",
+        "description": "This theme focuses on the interactions between nations that affected North American history in the colonial period and on the influence of the United States on world affairs.",
+        "question": "How did contact, trade, diplomacy, and war connect America to other nations?",
+        "example": "The Seven Years' War left Britain in debt and changed its policies toward the colonies."
+      },
+      {
+        "id": "ARC",
+        "shortTitle": "Culture",
+        "title": "American and Regional Culture",
+        "description": "This theme focuses on the how and why national, regional, and group cultures developed and changed as well as how culture has shaped government policy and the economy.",
+        "question": "How did beliefs, religion, arts, and media develop and shape public life?",
+        "example": "The Second Great Awakening inspired many Americans to join reform movements."
+      },
+      {
+        "id": "SOC",
+        "shortTitle": "Society",
+        "title": "Social Structures",
+        "description": "This theme focuses on how and why systems of social organization develop and change as well as the impact that these systems have on the broader society.",
+        "question": "How were people ranked by race, class, and gender, and how did that change?",
+        "example": "The growth of a middle class in the Gilded Age changed ideas about leisure and family."
+      }
+    ]
+  },
+  "contentRevision": "b187d3698ded0d88",
+  "questions": [
+    {
+      "id": "apush-6-13-q01",
+      "topicId": "apush-6-13",
+      "concept": "two-parties",
+      "difficulty": "Core",
+      "skill": "connections",
+      "subskill": "5.A",
+      "reasoning": "comparison",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.3.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "On which issue did Republicans and Democrats differ most clearly during the Gilded Age?",
+      "choices": [
+        "The use of patronage to reward supporters",
+        "The level of the tariff",
+        "The right of business to own private property",
+        "The need to win close national elections"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Republicans wanted high tariffs to protect industry, and most Democrats wanted lower ones.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Both parties used it.",
+        "Republicans wanted high tariffs to protect industry, and most Democrats wanted lower ones.",
+        "Both parties supported it.",
+        "Both parties shared this need."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The patronage choice is close because reformers argued about it, but the dispute ran inside both parties.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Comparison",
+      "subskillText": "Identify patterns among or connections between historical developments and processes."
+    },
+    {
+      "id": "apush-6-13-q02",
+      "topicId": "apush-6-13",
+      "concept": "machines",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.2.I.D"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Political machines won the support of many immigrants because they",
+      "choices": [
+        "provided jobs and help that city governments did not",
+        "refused to take money from businesses",
+        "wanted to limit immigration to the cities",
+        "ran the city without any corruption"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A boss could offer work, coal, or a place to live in return for votes.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "A boss could offer work, coal, or a place to live in return for votes.",
+        "Machines took bribes and fees.",
+        "Immigrant votes were a source of their power.",
+        "Graft was common."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The without corruption choice is close because bosses claimed to serve the people, but their methods were often corrupt.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-6-13-q03",
+      "topicId": "apush-6-13",
+      "concept": "two-parties",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.3.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "The Pendleton Act of 1883 was a direct response to",
+      "choices": [
+        "the defeat of William Jennings Bryan in 1896",
+        "a strike by workers on the nation’s railroads",
+        "the murder of a president by a man who wanted a government job",
+        "the discovery of fraud in the building of a railroad across the West"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The killing of James Garfield turned public opinion against the spoils system.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The act came thirteen years earlier.",
+        "The act was about federal jobs.",
+        "The killing of James Garfield turned public opinion against the spoils system.",
+        "Such a scandal did take place, but it did not lead to this act."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The fraud choice is close because corruption was a wider concern, but the act dealt with how jobs were filled.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-6-13-q04",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "subskill": "1.B",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Why did many farmers support the free coinage of silver?",
+      "choices": [
+        "They owned most of the silver mines",
+        "They wanted the value of each dollar that they owed to rise",
+        "They hoped to pay higher tariffs",
+        "They expected more money in use to raise crop prices"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Higher prices would make fixed debts easier to pay.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "Mine owners did support silver, but few farmers owned mines.",
+        "They wanted the opposite.",
+        "Most of them opposed high tariffs.",
+        "Higher prices would make fixed debts easier to pay."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The value choice is close because it is about the money supply, but a dollar that rose in value made debts harder to pay.",
+      "skillLabel": "Developments and Processes",
+      "skillCode": "1",
+      "subskillText": "Explain a historical concept, development, or process."
+    },
+    {
+      "id": "apush-6-13-q05",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following best explains the defeat of Bryan in 1896?",
+      "choices": [
+        "He failed to win the votes of farmers in the South and on the Great Plains",
+        "He failed to win the votes of the industrial Northeast and Midwest",
+        "He refused to speak in public during the campaign",
+        "He had supported the gold standard"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Many workers feared higher prices and trusted the tariff to protect their jobs.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "These were his strongest regions.",
+        "Many workers feared higher prices and trusted the tariff to protect their jobs.",
+        "He gave hundreds of speeches.",
+        "He attacked it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The South and the Plains choice is close because it names regions that mattered, but he carried most of them.",
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    },
+    {
+      "id": "apush-6-13-q06",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.B",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which evidence best supports the claim that the Populists had a lasting influence?",
+      "choices": [
+        "An income tax and the direct election of senators later became amendments",
+        "The People’s Party won the presidency in 1896",
+        "The federal government bought the railroads in 1900",
+        "The People’s Party was formed in Omaha in 1892"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Sixteenth and Seventeenth Amendments were added in 1913.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The Sixteenth and Seventeenth Amendments were added in 1913.",
+        "It did not.",
+        "This did not happen.",
+        "This shows only how it began."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The railroads choice is close because it was a demand in the platform, but it never became law.",
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify the evidence used in a source to support an argument."
+    },
+    {
+      "id": "apush-6-13-q07",
+      "topicId": "apush-6-13",
+      "concept": "machines",
+      "difficulty": "Core",
+      "skill": "sourcing",
+      "subskill": "2.A",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.2.I.D"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "George Washington Plunkitt of Tammany Hall called it “honest graft” to buy land where he knew that the city would build. This phrase shows that he",
+      "choices": [
+        "wanted to end corruption in the city",
+        "believed that city officials should not be allowed to own land",
+        "saw nothing wrong with using office for personal profit",
+        "had never held a public office"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He drew a line between stealing and taking an opportunity, and he put himself on the good side of it.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "He was defending his own conduct.",
+        "He bought land himself.",
+        "He drew a line between stealing and taking an opportunity, and he put himself on the good side of it.",
+        "He had been a state senator."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The end corruption choice is close because he did criticize outright theft, but he did so to excuse his own profits.",
+      "skillLabel": "Sourcing and Situation",
+      "skillCode": "2",
+      "subskillText": "Identify a source’s point of view, purpose, historical situation, and/or audience."
+    },
+    {
+      "id": "apush-6-13-q08",
+      "topicId": "apush-6-13",
+      "concept": "two-parties",
+      "difficulty": "Core",
+      "skill": "contextualization",
+      "subskill": "4.A",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.3.II.A"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "The Republican habit of “waving the bloody shirt” is best understood in the context of",
+      "choices": [
+        "the strikes of textile workers",
+        "the war with Spain in 1898",
+        "the reform of the slaughterhouses in Chicago",
+        "lasting divisions from the Civil War"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Republicans reminded Northern voters that Democrats had been the party of secession.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "The phrase was not about labor.",
+        "The phrase was used long before.",
+        "This came after 1900.",
+        "Republicans reminded Northern voters that Democrats had been the party of secession."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The war with Spain choice is close because it is about a war, but the memory was of the 1860s.",
+      "skillLabel": "Contextualization",
+      "skillCode": "4",
+      "subskillText": "Identify and describe a historical context for a specific historical development or process."
+    },
+    {
+      "id": "apush-6-13-t01",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Core",
+      "skill": "claims-evidence",
+      "subskill": "3.A",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following claims is best supported by the excerpt?",
+      "choices": [
+        "The authors believed that the two major parties had already solved the problems of farmers",
+        "The authors believed that the economic system took wealth from those who produced it",
+        "The authors believed that newspapers were giving the public a fair picture",
+        "The authors believed that workers were free to form unions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They write that “the fruits of the toil of millions are boldly stolen” to build fortunes for a few.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "They accuse both parties of doing nothing.",
+        "They write that “the fruits of the toil of millions are boldly stolen” to build fortunes for a few.",
+        "They say that newspapers were paid or silenced.",
+        "They say that workers were denied this right."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The two major parties choice is close because the parties are named in the excerpt, but the authors attack them.",
+      "stimulusId": "omaha-platform",
+      "stimulusBlocks": [
+        {
+          "id": "omaha-platform",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.13, KC-6.1.III.C: economic instability inspired agrarian activists to create the People’s (Populist) Party",
+          "ced_review": "pending",
+          "attribution": "Preamble to the platform of the People’s Party, adopted at a convention in Omaha, Nebraska, July 4, 1892",
+          "citation": "People’s Party Platform (July 4, 1892). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "“Ermine” is the fur on a judge’s robe and stands for the courts. “Subsidized” here means paid to take a side.",
+          "text": ". . . we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists. The urban workmen are denied the right to organize for self-protection; imported pauperized labor beats down their wages . . .\n\nThe fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires."
+        }
+      ],
+      "skillLabel": "Claims and Evidence in Sources",
+      "skillCode": "3",
+      "subskillText": "Identify and describe a claim and/or argument in a text-based or non-text-based source."
+    },
+    {
+      "id": "apush-6-13-t02",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Apply",
+      "skill": "sourcing",
+      "subskill": "2.B",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "The authors most likely mentioned “the urban workmen” in order to",
+      "choices": [
+        "win the support of city workers for a party led by farmers",
+        "show that city workers were the cause of farmers’ problems",
+        "persuade farmers to move to the cities for work",
+        "praise the factory owners who had raised wages"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A new party needed more votes than farmers alone could give.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "A new party needed more votes than farmers alone could give.",
+        "They present workers as fellow victims.",
+        "They do not suggest this.",
+        "They say that wages were beaten down."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The cause choice is close because farmers and workers did have different interests, but the platform tries to unite them.",
+      "stimulusId": "omaha-platform",
+      "stimulusBlocks": [
+        {
+          "id": "omaha-platform",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.13, KC-6.1.III.C: economic instability inspired agrarian activists to create the People’s (Populist) Party",
+          "ced_review": "pending",
+          "attribution": "Preamble to the platform of the People’s Party, adopted at a convention in Omaha, Nebraska, July 4, 1892",
+          "citation": "People’s Party Platform (July 4, 1892). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "“Ermine” is the fur on a judge’s robe and stands for the courts. “Subsidized” here means paid to take a side.",
+          "text": ". . . we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists. The urban workmen are denied the right to organize for self-protection; imported pauperized labor beats down their wages . . .\n\nThe fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires."
+        }
+      ],
+      "skillLabel": "Sourcing and Situation",
+      "skillCode": "2",
+      "subskillText": "Explain the point of view, purpose, historical situation, and/or audience of a source."
+    },
+    {
+      "id": "apush-6-13-t03",
+      "topicId": "apush-6-13",
+      "concept": "populists",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "subskill": "5.B",
+      "reasoning": "causation",
+      "learningObjective": "6.K",
+      "keyConcepts": [
+        "KC-6.1.III.C"
+      ],
+      "themes": [
+        "PCE"
+      ],
+      "prompt": "Which of the following developments most directly led to the views in the excerpt?",
+      "choices": [
+        "The defeat of Spain and the taking of new territory",
+        "The end of the national debate over the money supply",
+        "Falling crop prices and rising debts among farmers",
+        "A sharp fall in the number of large corporations"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hard times on the farm after 1870 turned the Alliances into a political party.",
+      "sourceIds": [
+        "ced"
+      ],
+      "choiceExplanations": [
+        "This came in 1898.",
+        "The debate was at its height.",
+        "Hard times on the farm after 1870 turned the Alliances into a political party.",
+        "Large corporations were growing."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The money supply choice is close because money was a main concern of the authors, but the debate had not ended.",
+      "stimulusId": "omaha-platform",
+      "stimulusBlocks": [
+        {
+          "id": "omaha-platform",
+          "type": "source",
+          "sourceType": "primary",
+          "source": "CED Topic 6.13, KC-6.1.III.C: economic instability inspired agrarian activists to create the People’s (Populist) Party",
+          "ced_review": "pending",
+          "attribution": "Preamble to the platform of the People’s Party, adopted at a convention in Omaha, Nebraska, July 4, 1892",
+          "citation": "People’s Party Platform (July 4, 1892). The American Presidency Project, University of California, Santa Barbara.",
+          "note": "“Ermine” is the fur on a judge’s robe and stands for the courts. “Subsidized” here means paid to take a side.",
+          "text": ". . . we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists. The urban workmen are denied the right to organize for self-protection; imported pauperized labor beats down their wages . . .\n\nThe fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires."
+        }
+      ],
+      "skillLabel": "Making Connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation",
+      "subskillText": "Explain how a historical development or process relates to another historical development or process."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apush-6-13-quick",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "topicId": "apush-6-13",
+      "title": "Topic 6.13 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apush-6-13-q01",
+        "apush-6-13-q02",
+        "apush-6-13-q03"
+      ]
+    },
+    {
+      "id": "apush-6-13-quiz",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "topicId": "apush-6-13",
+      "title": "Politics in the Gilded Age topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apush-6-13-q01",
+        "apush-6-13-q02",
+        "apush-6-13-q03",
+        "apush-6-13-q04",
+        "apush-6-13-q05",
+        "apush-6-13-q06",
+        "apush-6-13-q07",
+        "apush-6-13-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "two-parties": {
+      "id": "two-parties",
+      "title": "Two parties and the spoils",
+      "section": "two-parties",
+      "topicId": "apush-6-13"
+    },
+    "machines": {
+      "id": "machines",
+      "title": "Machines and bosses",
+      "section": "machines",
+      "topicId": "apush-6-13"
+    },
+    "populists": {
+      "id": "populists",
+      "title": "The Populists and 1896",
+      "section": "populists",
+      "topicId": "apush-6-13"
+    }
+  },
+  "assets": {}
+}

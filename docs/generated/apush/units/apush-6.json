@@ -19,19 +19,450 @@
     "number": 6,
     "title": "Period 6",
     "period": "1865–1898",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Railroads, trusts, tenements, strikes, and the Populists: how industry remade the country, and who paid for it.",
+    "quizzes": [
+      {
+        "id": "apush-6-practice",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-q01",
+              "apush-6-6-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-q02",
+              "apush-6-2-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-7",
+            "questionIds": [
+              "apush-6-7-q02",
+              "apush-6-7-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-q02",
+              "apush-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-q01",
+              "apush-6-9-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-q04",
+              "apush-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-q02",
+              "apush-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-q01",
+              "apush-6-13-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-5",
+            "questionIds": [
+              "apush-6-5-q03",
+              "apush-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-q04",
+              "apush-6-8-q05"
+            ]
+          },
+          {
+            "topicId": "apush-6-11",
+            "questionIds": [
+              "apush-6-11-q03",
+              "apush-6-11-q08"
+            ]
+          },
+          {
+            "topicId": "apush-6-10",
+            "questionIds": [
+              "apush-6-10-q01",
+              "apush-6-10-q07"
+            ]
+          },
+          {
+            "topicId": "apush-6-1",
+            "questionIds": [
+              "apush-6-1-q04",
+              "apush-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apush-6-14",
+            "questionIds": [
+              "apush-6-14-q02",
+              "apush-6-14-q06"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apush-6-practice-test",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "title": "Unit 6 Practice Test",
+        "quizType": "unit",
+        "practiceTest": true,
+        "selections": [
+          {
+            "topicId": "apush-6-2",
+            "questionIds": [
+              "apush-6-2-t01",
+              "apush-6-2-t02",
+              "apush-6-2-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-3",
+            "questionIds": [
+              "apush-6-3-t01",
+              "apush-6-3-t02",
+              "apush-6-3-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-4",
+            "questionIds": [
+              "apush-6-4-t01",
+              "apush-6-4-t02",
+              "apush-6-4-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-6",
+            "questionIds": [
+              "apush-6-6-t01",
+              "apush-6-6-t02",
+              "apush-6-6-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-8",
+            "questionIds": [
+              "apush-6-8-t01",
+              "apush-6-8-t02",
+              "apush-6-8-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-9",
+            "questionIds": [
+              "apush-6-9-t01",
+              "apush-6-9-t02",
+              "apush-6-9-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-12",
+            "questionIds": [
+              "apush-6-12-t01",
+              "apush-6-12-t02",
+              "apush-6-12-t03"
+            ]
+          },
+          {
+            "topicId": "apush-6-13",
+            "questionIds": [
+              "apush-6-13-t01",
+              "apush-6-13-t02",
+              "apush-6-13-t03"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
-    "practiceTest": null,
+    "practiceTest": {
+      "id": "apush-6-practice-test",
+      "title": "Unit 6 Practice Test",
+      "questionCount": 24
+    },
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "apush-6-1-quiz",
+        "title": "Contextualizing Period 6 topic quiz"
+      },
+      {
+        "id": "apush-6-2-quiz",
+        "title": "Westward Expansion: Economic Development topic quiz"
+      },
+      {
+        "id": "apush-6-3-quiz",
+        "title": "Westward Expansion: Social and Cultural Development topic quiz"
+      },
+      {
+        "id": "apush-6-4-quiz",
+        "title": "The “New South” topic quiz"
+      },
+      {
+        "id": "apush-6-5-quiz",
+        "title": "Technological Innovation topic quiz"
+      },
+      {
+        "id": "apush-6-6-quiz",
+        "title": "The Rise of Industrial Capitalism topic quiz"
+      },
+      {
+        "id": "apush-6-7-quiz",
+        "title": "Labor in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-8-quiz",
+        "title": "Immigration and Migration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-9-quiz",
+        "title": "Responses to Immigration in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-10-quiz",
+        "title": "Development of the Middle Class topic quiz"
+      },
+      {
+        "id": "apush-6-11-quiz",
+        "title": "Reform in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-12-quiz",
+        "title": "Controversies over the Role of Government in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-13-quiz",
+        "title": "Politics in the Gilded Age topic quiz"
+      },
+      {
+        "id": "apush-6-14-quiz",
+        "title": "Continuity and Change in Period 6 topic quiz"
+      }
+    ],
+    "topicCount": 14,
+    "firstTopic": {
+      "id": "apush-6-1",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Contextualizing Period 6",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "apush-6-saq-01",
+        "title": "Unit 6 SAQ 01",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-saq-02",
+        "title": "Unit 6 SAQ 02",
+        "partCount": 3,
+        "exerciseType": "saq",
+        "availability": "available"
+      },
+      {
+        "id": "apush-6-leq-industry",
+        "title": "LEQ: How much did industry change?",
+        "partCount": 2,
+        "exerciseType": "leq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "apush-6-1",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Contextualizing Period 6",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context."
+    },
+    {
+      "id": "apush-6-2",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 2,
+      "code": "6.2",
+      "title": "Westward Expansion: Economic Development",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Farmers on the Plains grew more wheat than ever, and many of them went broke. Machines, railroads, and prices explain why."
+    },
+    {
+      "id": "apush-6-3",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 3,
+      "code": "6.3",
+      "title": "Westward Expansion: Social and Cultural Development",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "For some, the West meant a new start. For the Lakota, the Nez Perce, and Mexican American landowners, the same years meant war, reservations, and loss, and also resistance."
+    },
+    {
+      "id": "apush-6-4",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 4,
+      "code": "6.4",
+      "title": "The “New South”",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Boosters promised a South of factories and progress. Most Southerners still picked cotton on someone else’s land, and Jim Crow became law."
+    },
+    {
+      "id": "apush-6-5",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 5,
+      "code": "6.5",
+      "title": "Technological Innovation",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Cheap steel, electric light, and a refrigerated railroad car did more than speed up factories. They changed what people ate, where they lived, and when they worked."
+    },
+    {
+      "id": "apush-6-6",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 6,
+      "code": "6.6",
+      "title": "The Rise of Industrial Capitalism",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Carnegie owned the mines, the ships, and the mills. Rockefeller owned the competition. How a few companies came to control whole industries."
+    },
+    {
+      "id": "apush-6-7",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 7,
+      "code": "6.7",
+      "title": "Labor in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Wages bought more than before, and work was dangerous, long, and unsure. Why workers organized, and why they usually lost."
+    },
+    {
+      "id": "apush-6-8",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 8,
+      "code": "6.8",
+      "title": "Immigration and Migration in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Between 1880 and 1890 alone, more than five million people arrived. Where they came from, why they left, and the city streets that they made their own."
+    },
+    {
+      "id": "apush-6-9",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 9,
+      "code": "6.9",
+      "title": "Responses to Immigration in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Some Americans opened settlement houses. Others closed the door. The debate over who could become an American, and on what terms."
+    },
+    {
+      "id": "apush-6-10",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 10,
+      "code": "6.10",
+      "title": "Development of the Middle Class",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Big companies needed clerks and managers, and the clerks needed something to do on Saturday. The rise of the office, the college, and the amusement park."
+    },
+    {
+      "id": "apush-6-11",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 11,
+      "code": "6.11",
+      "title": "Reform in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "A minister, a novelist, a printer in San Francisco, and a million women with a pledge card each had a plan to fix the Gilded Age."
+    },
+    {
+      "id": "apush-6-12",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 12,
+      "code": "6.12",
+      "title": "Controversies over the Role of Government in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "The government gave land to railroads and refused seeds to hungry farmers. What did “laissez-faire” really mean?"
+    },
+    {
+      "id": "apush-6-13",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 13,
+      "code": "6.13",
+      "title": "Politics in the Gilded Age",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "Four in five voters turned out, elections were decided by a hair, and the two parties agreed on more than they admitted. Then farmers started a third one."
+    },
+    {
+      "id": "apush-6-14",
+      "courseId": "apush",
+      "unitId": "apush-6",
+      "order": 14,
+      "code": "6.14",
+      "title": "Continuity and Change in Period 6",
+      "period": "1865–1898",
+      "status": "ready",
+      "summary": "How much did industry really change the country? Learn to argue about continuity and change, with the whole unit as evidence."
+    }
+  ]
 }

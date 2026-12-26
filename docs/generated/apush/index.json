@@ -11,15 +11,15 @@
     "order": 4,
     "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
     "sourceReview": "ced_review",
-    "readyTopicCount": 54,
-    "questionCount": 568,
+    "readyTopicCount": 68,
+    "questionCount": 704,
     "unitStates": [
       1,
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0
@@ -1445,19 +1445,295 @@
       "number": 6,
       "title": "Period 6",
       "period": "1865–1898",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Railroads, trusts, tenements, strikes, and the Populists: how industry remade the country, and who paid for it.",
+      "quizzes": [
+        {
+          "id": "apush-6-practice",
+          "courseId": "apush",
+          "unitId": "apush-6",
+          "title": "Unit 6 practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apush-6-6",
+              "questionIds": [
+                "apush-6-6-q01",
+                "apush-6-6-q05"
+              ]
+            },
+            {
+              "topicId": "apush-6-2",
+              "questionIds": [
+                "apush-6-2-q02",
+                "apush-6-2-q05"
+              ]
+            },
+            {
+              "topicId": "apush-6-7",
+              "questionIds": [
+                "apush-6-7-q02",
+                "apush-6-7-q08"
+              ]
+            },
+            {
+              "topicId": "apush-6-4",
+              "questionIds": [
+                "apush-6-4-q02",
+                "apush-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "apush-6-9",
+              "questionIds": [
+                "apush-6-9-q01",
+                "apush-6-9-q07"
+              ]
+            },
+            {
+              "topicId": "apush-6-12",
+              "questionIds": [
+                "apush-6-12-q04",
+                "apush-6-12-q06"
+              ]
+            },
+            {
+              "topicId": "apush-6-3",
+              "questionIds": [
+                "apush-6-3-q02",
+                "apush-6-3-q07"
+              ]
+            },
+            {
+              "topicId": "apush-6-13",
+              "questionIds": [
+                "apush-6-13-q01",
+                "apush-6-13-q04"
+              ]
+            },
+            {
+              "topicId": "apush-6-5",
+              "questionIds": [
+                "apush-6-5-q03",
+                "apush-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "apush-6-8",
+              "questionIds": [
+                "apush-6-8-q04",
+                "apush-6-8-q05"
+              ]
+            },
+            {
+              "topicId": "apush-6-11",
+              "questionIds": [
+                "apush-6-11-q03",
+                "apush-6-11-q08"
+              ]
+            },
+            {
+              "topicId": "apush-6-10",
+              "questionIds": [
+                "apush-6-10-q01",
+                "apush-6-10-q07"
+              ]
+            },
+            {
+              "topicId": "apush-6-1",
+              "questionIds": [
+                "apush-6-1-q04",
+                "apush-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "apush-6-14",
+              "questionIds": [
+                "apush-6-14-q02",
+                "apush-6-14-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apush-6-practice-test",
+          "courseId": "apush",
+          "unitId": "apush-6",
+          "title": "Unit 6 Practice Test",
+          "quizType": "unit",
+          "practiceTest": true,
+          "selections": [
+            {
+              "topicId": "apush-6-2",
+              "questionIds": [
+                "apush-6-2-t01",
+                "apush-6-2-t02",
+                "apush-6-2-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-3",
+              "questionIds": [
+                "apush-6-3-t01",
+                "apush-6-3-t02",
+                "apush-6-3-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-4",
+              "questionIds": [
+                "apush-6-4-t01",
+                "apush-6-4-t02",
+                "apush-6-4-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-6",
+              "questionIds": [
+                "apush-6-6-t01",
+                "apush-6-6-t02",
+                "apush-6-6-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-8",
+              "questionIds": [
+                "apush-6-8-t01",
+                "apush-6-8-t02",
+                "apush-6-8-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-9",
+              "questionIds": [
+                "apush-6-9-t01",
+                "apush-6-9-t02",
+                "apush-6-9-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-12",
+              "questionIds": [
+                "apush-6-12-t01",
+                "apush-6-12-t02",
+                "apush-6-12-t03"
+              ]
+            },
+            {
+              "topicId": "apush-6-13",
+              "questionIds": [
+                "apush-6-13-t01",
+                "apush-6-13-t02",
+                "apush-6-13-t03"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
-      "practiceTest": null,
+      "practiceTest": {
+        "id": "apush-6-practice-test",
+        "title": "Unit 6 Practice Test",
+        "questionCount": 24
+      },
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "apush-6-1-quiz",
+          "title": "Contextualizing Period 6 topic quiz"
+        },
+        {
+          "id": "apush-6-2-quiz",
+          "title": "Westward Expansion: Economic Development topic quiz"
+        },
+        {
+          "id": "apush-6-3-quiz",
+          "title": "Westward Expansion: Social and Cultural Development topic quiz"
+        },
+        {
+          "id": "apush-6-4-quiz",
+          "title": "The “New South” topic quiz"
+        },
+        {
+          "id": "apush-6-5-quiz",
+          "title": "Technological Innovation topic quiz"
+        },
+        {
+          "id": "apush-6-6-quiz",
+          "title": "The Rise of Industrial Capitalism topic quiz"
+        },
+        {
+          "id": "apush-6-7-quiz",
+          "title": "Labor in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-8-quiz",
+          "title": "Immigration and Migration in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-9-quiz",
+          "title": "Responses to Immigration in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-10-quiz",
+          "title": "Development of the Middle Class topic quiz"
+        },
+        {
+          "id": "apush-6-11-quiz",
+          "title": "Reform in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-12-quiz",
+          "title": "Controversies over the Role of Government in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-13-quiz",
+          "title": "Politics in the Gilded Age topic quiz"
+        },
+        {
+          "id": "apush-6-14-quiz",
+          "title": "Continuity and Change in Period 6 topic quiz"
+        }
+      ],
+      "topicCount": 14,
+      "firstTopic": {
+        "id": "apush-6-1",
+        "courseId": "apush",
+        "unitId": "apush-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Contextualizing Period 6",
+        "period": "1865–1898",
+        "status": "ready",
+        "summary": "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "apush-6-saq-01",
+          "title": "Unit 6 SAQ 01",
+          "partCount": 3,
+          "exerciseType": "saq",
+          "availability": "available"
+        },
+        {
+          "id": "apush-6-saq-02",
+          "title": "Unit 6 SAQ 02",
+          "partCount": 3,
+          "exerciseType": "saq",
+          "availability": "available"
+        },
+        {
+          "id": "apush-6-leq-industry",
+          "title": "LEQ: How much did industry change?",
+          "partCount": 2,
+          "exerciseType": "leq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,

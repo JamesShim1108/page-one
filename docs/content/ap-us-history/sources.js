@@ -212,4 +212,124 @@ export const sources = [
     url: "https://github.com/nltk/nltk_data",
     note: "Public-domain presidential address quoted in the Unit 5 Practice Test and short-answer questions. Quotations are checked against the corpus transcript.",
   },
+  {
+    id: "fiveable-apush-unit-6",
+    label: "Fiveable: AP U.S. History Unit 6 review",
+    url: "https://fiveable.me/apush/unit-6",
+    note: "Checked for coverage, common mistakes, and the topics that students miss most.",
+  },
+  {
+    id: "historical-statistics",
+    label:
+      "U.S. Census Bureau: Historical Statistics of the United States, Colonial Times to 1970",
+    url: "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html",
+    note: "Railroad mileage (series Q 321), steel production (P 265), and wheat harvests and prices (K 507–508).",
+  },
+  {
+    id: "dhs-yearbook",
+    label:
+      "U.S. Department of Homeland Security: Yearbook of Immigration Statistics, Table 1",
+    url: "https://ohss.dhs.gov/topics/immigration/yearbook/2022/table1",
+    note: "Number of immigrants in each year.",
+  },
+  {
+    id: "zitkala-1921",
+    label: "Zitkala-Sa, American Indian Stories (1921), Project Gutenberg eBook #10376",
+    url: "https://www.gutenberg.org/ebooks/10376",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "jackson-1881",
+    label:
+      "Helen Hunt Jackson, A Century of Dishonor (1881), Project Gutenberg eBook #50560",
+    url: "https://www.gutenberg.org/ebooks/50560",
+    note: "Used for Jackson’s argument about broken treaties in Topic 6.3.",
+  },
+  {
+    id: "grady-1886",
+    label: "Henry W. Grady, “The New South” (1886), in the American Yawp Reader",
+    url: "https://www.americanyawp.com/reader/18-industrial-america/henry-grady-on-the-new-south-1886/",
+    note: "Text of the speech quoted in Topic 6.4.",
+  },
+  {
+    id: "washington-1901",
+    label: "Booker T. Washington, Up from Slavery (1901), Project Gutenberg eBook #2376",
+    url: "https://www.gutenberg.org/ebooks/2376",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "wells-1892",
+    label:
+      "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (1892), Project Gutenberg eBook #14975",
+    url: "https://www.gutenberg.org/ebooks/14975",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "plessy-1896",
+    label:
+      "Legal Information Institute, Cornell Law School: Plessy v. Ferguson, 163 U.S. 537 (1896)",
+    url: "https://www.law.cornell.edu/supremecourt/text/163/537",
+    note: "The majority opinion and Justice Harlan’s dissent.",
+  },
+  {
+    id: "carnegie-1889",
+    label:
+      "Andrew Carnegie, “Wealth,” North American Review (June 1889), Swarthmore College",
+    url: "https://www.swarthmore.edu/SocSci/rbannis1/AIH19th/Carnegie.html",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "riis-1890",
+    label:
+      "Jacob A. Riis, How the Other Half Lives (1890), Project Gutenberg eBook #45502",
+    url: "https://www.gutenberg.org/ebooks/45502",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "addams-1910",
+    label:
+      "Jane Addams, Twenty Years at Hull-House (1910), Project Gutenberg eBook #1325",
+    url: "https://www.gutenberg.org/ebooks/1325",
+    note: "Used for the work of Hull House in Topic 6.9.",
+  },
+  {
+    id: "sumner-1883",
+    label:
+      "William Graham Sumner, What Social Classes Owe to Each Other (1883), Project Gutenberg eBook #18603",
+    url: "https://www.gutenberg.org/ebooks/18603",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "bellamy-1888",
+    label:
+      "Edward Bellamy, Looking Backward, 2000 to 1887 (1888), Project Gutenberg eBook #624",
+    url: "https://www.gutenberg.org/ebooks/624",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "george-1879",
+    label: "Henry George, Progress and Poverty (1879), Project Gutenberg eBook #55308",
+    url: "https://www.gutenberg.org/ebooks/55308",
+    note: "Used for George’s question about poverty and progress in Topic 6.11.",
+  },
+  {
+    id: "cleveland-1887",
+    label:
+      "Grover Cleveland, Veto Message (February 16, 1887), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/veto-message-237",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "omaha-1892",
+    label: "Populist Party Platform of 1892, The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/populist-party-platform-1892",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "plunkitt-1905",
+    label:
+      "William L. Riordon, Plunkitt of Tammany Hall (1905), Project Gutenberg eBook #2810",
+    url: "https://www.gutenberg.org/ebooks/2810",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
 ];
