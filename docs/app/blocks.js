@@ -45,14 +45,34 @@ export function renderSource(block, renderText = esc, assets = {}) {
       .map((paragraph) =>
         paragraph.replace(/(?: \.){3,}/g, (dots) => dots.replaceAll(" ", "\u00a0")),
       )
-      .map((paragraph) => `<p>${renderText(paragraph)}</p>`)
+      .map((paragraph) => `<p>${speakerFirst(paragraph, block.kind, renderText)}</p>`)
       .join("")}</blockquote>`;
   return `<figure class="source-excerpt source-excerpt--${esc(block.sourceType || "primary")}${medium === "text" ? "" : ` source-excerpt--${esc(medium)}`}">
-    <figcaption><span class="source-kind">${esc(kind)}</span><span class="source-attribution">${esc(block.attribution)}</span></figcaption>
+    <figcaption><span class="source-kind">${esc(kind)}</span>${attribution(block.attribution)}</figcaption>
     ${body}
     ${block.citation ? `<p class="source-citation">${esc(block.citation)}</p>` : ""}
     ${block.note ? `<p class="source-note">${esc(block.note)}</p>` : ""}
   </figure>`;
+}
+
+// "Henrik Ibsen, A Doll's House, 1879. Nora has told him..." names the source and then
+// sets the scene. Only the first part is bold.
+function attribution(text) {
+  const [, source, scene] =
+    /^(.*?\b\d{3,4}(?:s|\)| CE| BCE)?[.])\s+(\S.*)$/s.exec(text || "") || [];
+  return `<span class="source-attribution">${esc(source || text)}${
+    scene ? ` <span class="source-scene">${esc(scene)}</span>` : ""
+  }</span>`;
+}
+
+// In a play written in prose, each speech starts with the speaker's name and a period.
+function speakerFirst(paragraph, kind, renderText) {
+  const name = /^(?:Play|Comedy)\b/.test(kind || "")
+    ? /^([A-Z][a-z]+(?: [A-Z][a-z]+)?)(?= \([^)]*\)\.|\.)/.exec(paragraph)?.[1]
+    : "";
+  return name
+    ? `<b class="speaker">${esc(name)}</b>${renderText(paragraph.slice(name.length))}`
+    : renderText(paragraph);
 }
 
 // A poem keeps its lines. Every fifth line is numbered, as on the AP exam, and a line

@@ -68,7 +68,11 @@
 main {
   min-height: 70vh;
 }
-main:focus {
+/* A link to a section moves focus there for screen readers. Nothing on it can be
+   pressed, so a ring around the whole section would only be noise. */
+main:focus,
+[data-reading-section][tabindex="-1"]:focus,
+[data-reading-block][tabindex="-1"]:focus {
   outline: none;
 }
 .breadcrumbs {
