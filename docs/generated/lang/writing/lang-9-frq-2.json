@@ -1,0 +1,282 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-9",
+    "courseId": "lang",
+    "number": 9,
+    "title": "Arguments in Conversation",
+    "period": "Skills 3.C and 4.C",
+    "status": "ready",
+    "description": "Give a point away, answer it, or prove it wrong, and let the other side speak well enough that your answer means something.",
+    "quizzes": [
+      {
+        "id": "lang-9-practice",
+        "courseId": "lang",
+        "unitId": "lang-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-9-1-quiz",
+        "title": "Concede, Rebut, Refute topic quiz"
+      },
+      {
+        "id": "lang-9-2-quiz",
+        "title": "Letting the Other Side Speak topic quiz"
+      }
+    ],
+    "topicCount": 2,
+    "firstTopic": {
+      "id": "lang-9-1",
+      "courseId": "lang",
+      "unitId": "lang-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Concede, Rebut, Refute",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Darwin says that his own idea sounds absurd. It is one of the most confident things in the book."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-9-frq-1",
+        "title": "“But I fancy I hear someone say”",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-9-frq-2",
+        "title": "Changing a mind",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lang-9-frq-2",
+    "version": 1,
+    "courseId": "lang",
+    "unitId": "lang-9",
+    "exerciseType": "frq",
+    "promptTitle": "Argument, 6 points",
+    "instructions": "Allow about 40 minutes. Read the prompt twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Language free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Answer the prompt",
+        "text": "Your thesis has to take a position. Repeating the prompt earns nothing."
+      },
+      {
+        "label": "Use short quotations",
+        "text": "A few well-chosen words are better than a long sentence. Then explain them."
+      },
+      {
+        "label": "Say how, and say why",
+        "text": "Most of the points are for commentary: the sentences that link the evidence to your thesis."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Take a position that someone could dispute.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-9-1",
+            "sectionId": "name",
+            "label": "Three answers to “but”"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-9-2",
+            "sectionId": "fair",
+            "label": "Fight a real opponent"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a thesis that takes a position on how far argument can change minds. “Some people change their minds, and others do not” does not earn it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence about people who did or did not change their minds."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence supports your view of people who did or did not change their minds."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by asking what a person loses by admitting that he was wrong."
+      }
+    ],
+    "modelResponse": "(a) Argument does change minds, but almost never while the arguing is going on: it leaves something behind, and the mind changes later, by itself, when nobody is there to see it give in.\n\n(b) My uncle and my father have argued about the same dam for sixteen years. I have watched it at every Thanksgiving of my life. My uncle wants it taken down for the sake of the fish, and my father says that the town would flood. Nobody has ever said, “You know, that is a good point.” If you had come for one dinner, you would have gone home certain that arguments are useless, and that pie is the only thing that works.\n\nBut I have been to all of them, and so I have seen something that a guest would miss. When I was seven, my father said that the fish did not matter. When I was twelve, he said that there were other ways to help the fish. Last year, he said that if they built the new wall upstream, then he might think about it. He would be furious if you told him that he had changed his mind. What he has done is to move the furniture while nobody was looking. My uncle did this to him, one November at a time, and has never been told.\n\nIt makes sense that it should happen this way. To change your mind in front of a person who has been trying to change it is to lose, and people would rather be wrong than lose. This is why the people who say that argument never works are half right. They are looking at the wrong moment. They watch the face across the table, and the face says no. A good reason does not go off like a firework. It is more like a stone in a shoe. You can walk quite a long way on it, telling everyone that you feel nothing.\n\nThe strongest objection is not that people are stubborn. It is that they have good reason not to listen, because so much of what is called argument is only an attack. This is true, and it tells us something about which arguments leave a stone behind. In 1852, a listener might have come out of Frederick Douglass’s speech on the Fourth of July feeling angry and unpersuaded. But Douglass had not called him a monster. He had asked him, in effect, what there was left to discuss, and had pointed to the laws of Virginia. An insult can be thrown back, and then you are rid of it. A question goes home with you. I think that this is the real difference between arguing with people and arguing at them.\n\nThere are, of course, places where minds change in public. Juries do it in an afternoon, and scientists do it in print. But we have had to build special rooms for this, with rules, and turns to speak, and a promise that nobody will be laughed at for thinking again. It takes all of that to get twelve people to do in a day what my father has nearly done in sixteen years. So I would tell anyone who has lost an argument at dinner not to be too sure of it. Make your point, make it fairly, and pass the pie. You may have won. It will just be some time before anybody mentions it.",
+    "alternateModel": "You could argue that people are changed by experience far more than by argument. A person who meets a refugee may drop a view that a hundred essays had not touched. You would then need to say what argument is still good for, perhaps for helping us to understand what an experience meant.",
+    "commonErrors": [
+      "Listing famous speeches and saying that they changed the world. Show one mind, and show what moved it.",
+      "Answering only yes or no. The prompt asks how far.",
+      "Treating people who do not change as stupid. Ask what they have to lose.",
+      "Writing an essay on persuasion that never answers the other side."
+    ],
+    "title": "Changing a mind",
+    "headline": "Take a position on whether arguments really change people.",
+    "prompt": "People often say that nobody has ever been argued out of an opinion. Others point to juries, elections, and scientific discoveries as proof that people do change their minds when they hear good reasons. Write an essay that argues your position on the extent to which argument can change people’s minds. Use evidence from your reading, your experience, or your observations."
+  }
+}

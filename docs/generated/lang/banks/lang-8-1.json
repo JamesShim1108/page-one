@@ -1,0 +1,640 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-8",
+    "courseId": "lang",
+    "number": 8,
+    "title": "Style for an Audience",
+    "period": "Skills 1.B, 2.B, 7.A, 7.B, 8.A, and 8.B",
+    "status": "ready",
+    "description": "Borrow a comparison that your audience already owns, tell a mask from a face, and put every phrase beside the word it describes.",
+    "quizzes": [
+      {
+        "id": "lang-8-practice",
+        "courseId": "lang",
+        "unitId": "lang-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-8-1-quiz",
+        "title": "Comparisons Your Reader Can Use topic quiz"
+      },
+      {
+        "id": "lang-8-2-quiz",
+        "title": "Style and Irony topic quiz"
+      },
+      {
+        "id": "lang-8-3-quiz",
+        "title": "Modifiers and Asides topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-8-1",
+      "courseId": "lang",
+      "unitId": "lang-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Comparisons Your Reader Can Use",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "A good comparison starts in the reader’s own kitchen. A bad one starts in the writer’s."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-8-frq-1",
+        "title": "A very reasonable man",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-8-frq-2",
+        "title": "The speckled ax",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-8-1",
+    "courseId": "lang",
+    "unitId": "lang-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Comparisons Your Reader Can Use",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "A good comparison starts in the reader’s own kitchen. A bad one starts in the writer’s."
+  },
+  "framework": null,
+  "contentRevision": "2d23b94696d248c2",
+  "questions": [
+    {
+      "id": "lang-8-1-q01",
+      "topicId": "lang-8-1",
+      "concept": "shared",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "What must be true for a comparison to help an argument?",
+      "choices": [
+        "It must be one that no writer has ever used before.",
+        "The audience must know the thing that is used for the comparison.",
+        "It must use the word “like” or the word “as” somewhere.",
+        "It must be longer than the idea that it explains."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A comparison carries the reader from something known to something new. If the first thing is not known, nobody can get on board.",
+      "choiceExplanations": [
+        "Freshness helps but is not required.",
+        "A comparison carries the reader from something known to something new. If the first thing is not known, nobody can get on board.",
+        "Metaphors and stories use neither.",
+        "Many of the best are very short."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What would happen if you compared the moon with a fruit that your reader had never seen?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q02",
+      "topicId": "lang-8-1",
+      "concept": "shared",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "In Franklin’s story, what does the man want at the beginning?",
+      "choices": [
+        "a new job at the smith’s shop, turning the wheel",
+        "an ax with an edge that will never need to be ground again",
+        "his money back, because the ax has spots on it",
+        "an ax that is as bright all over as it is on the edge"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He “desired to have the whole of its surface as bright as the edge.” Then he finds out how much work this is.",
+      "choiceExplanations": [
+        "He turns the wheel only for his own ax.",
+        "The edge is already bright.",
+        "He never asks for this.",
+        "He “desired to have the whole of its surface as bright as the edge.” Then he finds out how much work this is."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the first sentence of the story.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-speckled-ax",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 8, skill 1.B: comparisons that an audience shares",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+          "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"but I think I like a speckled ax best.\"\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that \"a speckled ax was best\"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .",
+          "note": "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q03",
+      "topicId": "lang-8-1",
+      "concept": "sideways",
+      "difficulty": "easy",
+      "skill": "situation-reading",
+      "prompt": "What does the man really mean when he says, “I think I like a speckled ax best”?",
+      "choices": [
+        "He is tired of turning the wheel and wants to stop.",
+        "He wants to tease the smith about the poor quality of his work.",
+        "He has decided to give the ax to someone else as a present.",
+        "He has discovered that speckled axes cut better than bright ones."
+      ],
+      "correctAnswer": 0,
+      "explanation": "He has changed his taste to fit his energy. It is easier to say that we prefer something than to say that we gave up.",
+      "choiceExplanations": [
+        "He has changed his taste to fit his energy. It is easier to say that we prefer something than to say that we gave up.",
+        "The smith is willing to go on.",
+        "The story does not say so.",
+        "Nothing in the story shows this."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What was he doing just before he said it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-speckled-ax",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 8, skill 1.B: comparisons that an audience shares",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+          "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"but I think I like a speckled ax best.\"\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that \"a speckled ax was best\"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .",
+          "note": "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q04",
+      "topicId": "lang-8-1",
+      "concept": "sideways",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "What does the ax stand for in Franklin’s comparison?",
+      "choices": [
+        "the tools that a young printer needs in order to run his shop",
+        "the wealth that Franklin hoped to earn by working harder",
+        "a person’s character, which takes long work to polish",
+        "the dictionary meaning of the word “virtue”"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Franklin had been trying to cure his faults and was “almost ready to give up.” The bright ax is the character he wanted, and the grinding is the daily effort.",
+      "choiceExplanations": [
+        "The subject is habits and not tools.",
+        "He does not mention money here.",
+        "Franklin had been trying to cure his faults and was “almost ready to give up.” The bright ax is the character he wanted, and the grinding is the daily effort.",
+        "It stands for something in a person’s life."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What was Franklin himself trying to make bright?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-speckled-ax",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 8, skill 1.B: comparisons that an audience shares",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+          "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"but I think I like a speckled ax best.\"\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that \"a speckled ax was best\"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .",
+          "note": "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q05",
+      "topicId": "lang-8-1",
+      "concept": "sideways",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "Why might Franklin tell a story about someone else instead of simply saying, “People make excuses when they are tired”?",
+      "choices": [
+        "Because he was afraid that the reader would not believe that he had ever had any faults",
+        "Because he wanted to give the reader some practical advice on how to buy an ax",
+        "Because a story always proves a point more firmly than a statement does",
+        "Because readers can laugh at the man first and recognize themselves afterward"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A direct charge makes people defend themselves. A funny story gets past the guard at the gate.",
+      "choiceExplanations": [
+        "He has just admitted several.",
+        "The ax is not the point.",
+        "A story shows a point and does not prove it.",
+        "A direct charge makes people defend themselves. A funny story gets past the guard at the gate."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which would you argue with, the statement or the story?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-speckled-ax",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 8, skill 1.B: comparisons that an audience shares",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+          "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"but I think I like a speckled ax best.\"\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that \"a speckled ax was best\"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .",
+          "note": "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-8-1-q06",
+      "topicId": "lang-8-1",
+      "concept": "audience",
+      "difficulty": "medium",
+      "skill": "situation-reading",
+      "prompt": "Why is comparison C likely to fail with most audiences?",
+      "choices": [
+        "It is too short to explain anything properly.",
+        "It explains one unfamiliar thing by another.",
+        "It says something about soil that is not true.",
+        "It compares soil with something that is not soil."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A listener who does not know what soil needs is not likely to know what a mollisol is. The comparison has no familiar end to hold on to.",
+      "choiceExplanations": [
+        "B is just as short, and it works for cooks.",
+        "A listener who does not know what soil needs is not likely to know what a mollisol is. The comparison has no familiar end to hold on to.",
+        "Truth is not the main trouble here.",
+        "All comparisons do this."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which words in C would you have to look up?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-soil",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Speaker’s notes · Written by Page One",
+          "source": "CED Unit 8, skill 2.B: choose comparisons for an audience",
+          "ced_review": "pending",
+          "attribution": "A soil scientist tries out three ways to explain why bare fields are a problem.",
+          "text": "(A) “Soil is a savings account. Every harvest is a withdrawal, and somebody has to make a deposit.”\n\n(B) “Soil is a sourdough starter. Stop feeding it, and it dies.”\n\n(C) “Soil is a mollisol whose mycorrhizal network has been interrupted.”"
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q07",
+      "topicId": "lang-8-1",
+      "concept": "audience",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "The scientist will speak to a group of bakers. Which comparison should she choose, and why?",
+      "choices": [
+        "A, because bakers must also be good at keeping accounts",
+        "C, because it will show the bakers that she is an expert",
+        "B, because bakers feed a starter and know what happens if they forget",
+        "None, because bakers do not need to know about soil"
+      ],
+      "correctAnswer": 2,
+      "explanation": "She does not have to teach them about starters. She can borrow what they know and use it to explain fields.",
+      "choiceExplanations": [
+        "This may be true, but B is closer to their daily work.",
+        "They need to understand her, and not to admire her.",
+        "She does not have to teach them about starters. She can borrow what they know and use it to explain fields.",
+        "Their flour comes from it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which picture is already in the audience’s hands every morning?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-soil",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Speaker’s notes · Written by Page One",
+          "source": "CED Unit 8, skill 2.B: choose comparisons for an audience",
+          "ced_review": "pending",
+          "attribution": "A soil scientist tries out three ways to explain why bare fields are a problem.",
+          "text": "(A) “Soil is a savings account. Every harvest is a withdrawal, and somebody has to make a deposit.”\n\n(B) “Soil is a sourdough starter. Stop feeding it, and it dies.”\n\n(C) “Soil is a mollisol whose mycorrhizal network has been interrupted.”"
+        }
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-8-1-q08",
+      "topicId": "lang-8-1",
+      "concept": "audience",
+      "difficulty": "medium",
+      "skill": "situation-writing",
+      "prompt": "A nurse wants to persuade teenagers to sleep more. Which comparison shows the best understanding of her audience?",
+      "choices": [
+        "“You would not go to school with your phone at nine percent, so why go with your brain at nine percent?”",
+        "“Sleep is like oil in the engine of a 1968 truck that needs a new gasket.”",
+        "“Sleep is like a pension: what you put in now will pay you back at sixty-five.”",
+        "“Sleep is as important as all of the experts have always said that it is.”"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They know exactly how it feels to have nine percent left. The comparison uses a worry they already have.",
+      "choiceExplanations": [
+        "They know exactly how it feels to have nine percent left. The comparison uses a worry they already have.",
+        "Most of them have never repaired such an engine.",
+        "Few teenagers think about pensions.",
+        "This compares sleep with nothing."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which one describes something that they check ten times a day?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    },
+    {
+      "id": "lang-8-1-q09",
+      "topicId": "lang-8-1",
+      "concept": "sideways",
+      "difficulty": "hard",
+      "skill": "situation-reading",
+      "prompt": "Franklin writes that “something, that pretended to be reason, was every now and then suggesting to me” that he should not try so hard. How does this phrase extend the story of the ax?",
+      "choices": [
+        "It proves that he was wiser than the man who bought the ax and never felt tired.",
+        "It puts the man with the ax inside Franklin’s own head.",
+        "It changes the subject from axes to religion, so that the reader will be more serious.",
+        "It explains to the reader that reason should never be trusted when you make a decision."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The buyer’s excuse was spoken aloud. Franklin’s came to him quietly, dressed up as good sense. This is why it was dangerous.",
+      "choiceExplanations": [
+        "He says that he felt the same pull.",
+        "The buyer’s excuse was spoken aloud. Franklin’s came to him quietly, dressed up as good sense. This is why it was dangerous.",
+        "The subject is still the giving up of an effort.",
+        "He blames only what “pretended” to be reason."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Who is talking to Franklin here, and what does that voice want?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "franklin-autobiography-speckled-ax",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Autobiography",
+          "source": "CED Unit 8, skill 1.B: comparisons that an audience shares",
+          "ced_review": "pending",
+          "attribution": "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+          "citation": "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+          "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"but I think I like a speckled ax best.\"\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that \"a speckled ax was best\"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .",
+          "note": "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off."
+        }
+      ],
+      "skillLabel": "Rhetorical situation (reading)",
+      "skillCode": "1"
+    },
+    {
+      "id": "lang-8-1-q10",
+      "topicId": "lang-8-1",
+      "concept": "audience",
+      "difficulty": "hard",
+      "skill": "situation-writing",
+      "prompt": "A speaker tells a room of veterans that “running a small shop is just like being in combat.” What is the main risk of this comparison?",
+      "choices": [
+        "It may be too difficult for some of the people in the room to follow.",
+        "It gives away the ending of the speech too early, before the audience is ready for it.",
+        "It may persuade the veterans that they should all open small shops of their own.",
+        "The audience knows combat, and may think that the speaker does not know what he is saying."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A comparison is judged by the people who know the thing you borrowed. If it seems careless, they may stop trusting everything else.",
+      "choiceExplanations": [
+        "The idea is easy to follow.",
+        "It says nothing about the ending.",
+        "This is not a likely result.",
+        "A comparison is judged by the people who know the thing you borrowed. If it seems careless, they may stop trusting everything else."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How well does this audience know one side of the comparison?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Rhetorical situation (writing)",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-8-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-8",
+      "topicId": "lang-8-1",
+      "title": "Topic 8.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-8-1-q01",
+        "lang-8-1-q02",
+        "lang-8-1-q03"
+      ]
+    },
+    {
+      "id": "lang-8-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-8",
+      "topicId": "lang-8-1",
+      "title": "Comparisons Your Reader Can Use topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-8-1-q04",
+        "lang-8-1-q05",
+        "lang-8-1-q06",
+        "lang-8-1-q07",
+        "lang-8-1-q08",
+        "lang-8-1-q09",
+        "lang-8-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "shared": {
+      "id": "shared",
+      "title": "A story about an ax",
+      "section": "shared",
+      "topicId": "lang-8-1"
+    },
+    "sideways": {
+      "id": "sideways",
+      "title": "Coming in sideways",
+      "section": "sideways",
+      "topicId": "lang-8-1"
+    },
+    "audience": {
+      "id": "audience",
+      "title": "Which one for whom?",
+      "section": "audience",
+      "topicId": "lang-8-1"
+    }
+  },
+  "assets": {}
+}

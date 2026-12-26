@@ -1,0 +1,292 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-8",
+    "courseId": "lang",
+    "number": 8,
+    "title": "Style for an Audience",
+    "period": "Skills 1.B, 2.B, 7.A, 7.B, 8.A, and 8.B",
+    "status": "ready",
+    "description": "Borrow a comparison that your audience already owns, tell a mask from a face, and put every phrase beside the word it describes.",
+    "quizzes": [
+      {
+        "id": "lang-8-practice",
+        "courseId": "lang",
+        "unitId": "lang-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-8-1",
+            "questionIds": [
+              "lang-8-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-8-2",
+            "questionIds": [
+              "lang-8-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-8-3",
+            "questionIds": [
+              "lang-8-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-8-1-quiz",
+        "title": "Comparisons Your Reader Can Use topic quiz"
+      },
+      {
+        "id": "lang-8-2-quiz",
+        "title": "Style and Irony topic quiz"
+      },
+      {
+        "id": "lang-8-3-quiz",
+        "title": "Modifiers and Asides topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-8-1",
+      "courseId": "lang",
+      "unitId": "lang-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Comparisons Your Reader Can Use",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "A good comparison starts in the reader’s own kitchen. A bad one starts in the writer’s."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-8-frq-1",
+        "title": "A very reasonable man",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-8-frq-2",
+        "title": "The speckled ax",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lang-8-frq-2",
+    "version": 1,
+    "courseId": "lang",
+    "unitId": "lang-8",
+    "exerciseType": "frq",
+    "promptTitle": "Argument, 6 points",
+    "instructions": "Allow about 40 minutes. Read the prompt twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Language free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Answer the prompt",
+        "text": "Your thesis has to take a position. Repeating the prompt earns nothing."
+      },
+      {
+        "label": "Use short quotations",
+        "text": "A few well-chosen words are better than a long sentence. Then explain them."
+      },
+      {
+        "label": "Say how, and say why",
+        "text": "Most of the points are for commentary: the sentences that link the evidence to your thesis."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Take a position that someone could dispute.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-8-1",
+            "sectionId": "sideways",
+            "label": "Coming in sideways"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-8-1",
+            "sectionId": "audience",
+            "label": "Which one for whom?"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a thesis that takes a position on when it is wise to settle. “Sometimes you should settle, and sometimes you should not” does not earn it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence about settling for less than the best."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence supports your view of settling for less than the best."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by asking who has to live with the result."
+      }
+    ],
+    "modelResponse": "(a) It is wise to settle for good enough when we have chosen to, and never when we are only tired: the ax itself may be as speckled as we like, but the reason we give for it ought to be bright.\n\n(b) The man in Franklin’s story was right about the ax. An ax cuts with its edge. The rest of it can be as spotted as a trout, and the tree will still fall down. If he had said this to the smith at the start, he would have been the most sensible customer of the day. What makes him ridiculous is the timing. He finds out that he loves speckles at exactly the moment when his arms begin to hurt.\n\nSo the question is not how good the result has to be. It is when we decided. My mother is a nurse, and she sorts her work every night into what must be perfect and what must only be done. The dose of a medicine is checked, and then checked again by somebody else. The bed is made in the time that is left over, and there is often a wrinkle in it. She settled the matter years ago, when she was rested, and so at four in the morning she does not have to ask herself. If she decided each night according to how her feet felt, I would not want to be in one of those beds, however smooth.\n\nI learned the other way of doing it in a school play. I was in charge of a door. It was supposed to swing shut by itself in the second act, and it stuck. We worked on it for two afternoons, and on the third I heard myself say that a door that sticks was “actually more realistic.” Everybody agreed at once, which should have warned us. Nobody had thought so on Monday. On the night, the actor pulled, and the whole wall came with him. I have been suspicious ever since of any opinion that I form while I am holding a screwdriver.\n\nThere is a serious argument on the other side. Many people do not stop too soon. They stop too late, or cannot begin. A friend of mine has rewritten the first page of a story eleven times, and there is no second page. For her, “a speckled ax is best” would be excellent advice. But notice that she, too, has let a feeling make the decision for her. The man at the wheel obeyed his tiredness, and she obeys her fear. What would help both of them is the same thing: to say in advance what the ax is for. If it is for cutting, get the edge right and go home. If it is for hanging on a wall, keep turning.\n\nFranklin himself never did learn to put his papers away. He says so quite cheerfully. I used to think that this spoiled the story. Now I think that it is the point of it. He did not tell himself that a messy desk was better. He went on calling it a fault, and he got a great deal done with the fault still there. That is the honest way to own a speckled ax. You use it every day, and you do not pretend that you like the spots.",
+    "alternateModel": "You could defend high standards more firmly. In work that other people depend on, such as bridges, medicines, or the news, “good enough” tends to be decided by those who will not be standing under it when it falls.",
+    "commonErrors": [
+      "Retelling the story of the ax. The reader has just read it.",
+      "Writing about perfectionism in general. Choose one task and one moment of giving up.",
+      "Praising hard work for two pages. Say what the hard work is for.",
+      "Forgetting “the extent to which.” Draw the line somewhere, and defend it."
+    ],
+    "title": "The speckled ax",
+    "headline": "Take a position on when “good enough” is good enough.",
+    "prompt": "In his Autobiography, Benjamin Franklin tells of a man who wanted his ax ground until it was bright all over. When the work grew tiring, the man decided that he liked “a speckled ax best.” Write an essay that argues your position on the extent to which settling for “good enough” is wise. Use evidence from your reading, your experience, or your observations."
+  }
+}

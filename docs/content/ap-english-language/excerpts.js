@@ -666,4 +666,184 @@ export const excerpts = {
     text: "How could youths better learn to live than by at once trying the experiment of living? Methinks this would exercise their minds as much as mathematics. . . .\n\nWhich would have advanced the most at the end of a month—the boy who had made his own jackknife from the ore which he had dug and smelted, reading as much as would be necessary for this—or the boy who had attended the lectures on metallurgy at the Institute in the meanwhile, and had received a Rodgers' penknife from his father?",
     note: "“Methinks” means I think. “Metallurgy” is the science of metals. Rodgers was a famous maker of knives.",
   },
+  franklinConvention: {
+    id: "franklin-convention-close",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source: "CED Unit 7, skill 3.C: how claims are qualified",
+    ced_review: "pending",
+    attribution:
+      "Benjamin Franklin, speech at the end of the Constitutional Convention, September 17, 1787. Franklin was 81 years old. The delegates had argued all summer, and some were refusing to sign the new Constitution. He was too weak to give the speech, so James Wilson read it for him.",
+    citation:
+      "Benjamin Franklin, in James Madison, Notes of Debates in the Federal Convention of 1787 (September 17). The Avalon Project, Yale Law School.",
+    text: "Mr. President\n\nI confess that there are several parts of this constitution which I do not at present approve, but I am not sure I shall never approve them: For having lived long, I have experienced many instances of being obliged by better information, or fuller consideration, to change opinions even on important subjects, which I once thought right, but found to be otherwise. It is therefore that the older I grow, the more apt I am to doubt my own judgment, and to pay more respect to the judgment of others. Most men indeed as well as most sects in Religion, think themselves in possession of all truth, and that wherever others differ from them it is so far error. Steele a Protestant in a Dedication tells the Pope, that the only difference between our Churches in their opinions of the certainty of their doctrines is, the Church of Rome is infallible and the Church of England is never in the wrong. But though many private persons think almost as highly of their own infallibility as of that of their sect, few express it so naturally as a certain french lady, who in a dispute with her sister, said \"I don't know how it happens, Sister but I meet with no body but myself, that's always in the right . . .\"\n\nIn these sentiments, Sir, I agree to this Constitution with all its faults, if they are such; because I think a general Government necessary for us . . . From such an assembly can a perfect production be expected? It therefore astonishes me, Sir, to find this system approaching so near to perfection as it does; and I think it will astonish our enemies, who are waiting with confidence to hear that our councils are confounded . . .",
+    note: "“Infallible” means unable to be wrong. A “sect” is a religious group. “Confounded” means thrown into confusion. Franklin’s joke about the two churches is that both claim the same thing in different words.",
+  },
+  kennedyAsk: {
+    id: "kennedy-1961-ask",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source:
+      "CED Unit 7, skill 7.B: how writers arrange clauses to show relationships among ideas",
+    ced_review: "pending",
+    attribution:
+      "John F. Kennedy, inaugural address, January 20, 1961. The United States and the Soviet Union were rivals in the Cold War. Kennedy was 43, the youngest person ever elected president.",
+    citation:
+      "John F. Kennedy, Inaugural Address (January 20, 1961). The Avalon Project, Yale Law School.",
+    text: 'Now the trumpet summons us again—not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are—but a call to bear the burden of a long twilight struggle, year in and year out, "rejoicing in hope, patient in tribulation"—a struggle against the common enemies of man: tyranny, poverty, disease, and war itself. . . .\n\nIn the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger. I do not shrink from this responsibility—I welcome it. . . .\n\nAnd so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.\n\nMy fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.',
+    note: "“Embattled” means already in a fight. “Tribulation” is great trouble. The words in quotation marks come from the Bible (Romans 12:12).",
+  },
+  rooseveltArena: {
+    id: "roosevelt-arena-critic",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source: "CED Unit 7, skill 7.C: how punctuation contributes to an argument",
+    ced_review: "pending",
+    attribution:
+      "Theodore Roosevelt, “Citizenship in a Republic,” a speech in Paris, April 23, 1910. Roosevelt had left the presidency the year before. Many of his listeners were students and teachers at the Sorbonne.",
+    citation:
+      "Theodore Roosevelt, “Citizenship in a Republic” (April 23, 1910). The American Presidency Project, UC Santa Barbara.",
+    text: "It is not the critic who counts; not the man who points out how the strong man stumbles or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat.",
+    note: "An “arena” is a place for contests, such as the ring where gladiators fought. “Marred” means spoiled. “Valiantly” means bravely.",
+  },
+  draftAbsolute: {
+    id: "original-draft-absolute",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 7, skill 4.C: qualify a claim",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay on homework. The review of studies is made up for practice.",
+    text: "(1) Everyone knows that homework is useless. (2) No student has ever learned anything from it. (3) In a review of thirty studies, homework helped high school students a little and helped younger children hardly at all. (4) Therefore, every school must ban it.",
+  },
+  draftMarket: {
+    id: "original-draft-market",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 7, skill 8.C: use punctuation to communicate clearly",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay on a night market. It needs some repairs.",
+    text: "(1) The night market opens at six, and by seven you cannot move. (2) There are noodles, knives, paint, and one very old dog. (3) My aunt who has sold dumplings there since 1998 knows everybody’s order. (4) She also knows who has not paid. (5) The city wants to close it, it says that the street is needed for parking.",
+  },
+  franklinAx: {
+    id: "franklin-autobiography-speckled-ax",
+    type: "source",
+    sourceType: "primary",
+    kind: "Autobiography",
+    source: "CED Unit 8, skill 1.B: comparisons that an audience shares",
+    ced_review: "pending",
+    attribution:
+      "Benjamin Franklin, Autobiography. As a young printer, Franklin made a list of thirteen virtues and tried to master them one at a time. “Order” was the hardest. He is explaining how close he came to giving up.",
+    citation:
+      "Benjamin Franklin, The Autobiography of Benjamin Franklin. Project Gutenberg eBook #20203.",
+    text: 'This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn\'d, while the smith press\'d the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. "No," said the smith, "turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled." "Yes," says the man, "but I think I like a speckled ax best."\n\nAnd I believe this may have been the case with many, who, having . . . found the difficulty of obtaining good and breaking bad habits in other points of vice and virtue, have given up the struggle, and concluded that "a speckled ax was best"; for something, that pretended to be reason, was every now and then suggesting to me that such extream nicety as I exacted of myself might be a kind of foppery in morals, which, if it were known, would make me ridiculous . . .',
+    note: "“This article” is the virtue of order. “Vexed” means annoyed. “Speckled” means covered with small spots. “Extream nicety” is great care about details, and “foppery” is showing off.",
+  },
+  draftSoil: {
+    id: "original-draft-soil",
+    type: "source",
+    sourceType: "original",
+    kind: "Speaker’s notes · Written by Page One",
+    source: "CED Unit 8, skill 2.B: choose comparisons for an audience",
+    ced_review: "pending",
+    attribution:
+      "A soil scientist tries out three ways to explain why bare fields are a problem.",
+    text: "(A) “Soil is a savings account. Every harvest is a withdrawal, and somebody has to make a deposit.”\n\n(B) “Soil is a sourdough starter. Stop feeding it, and it dies.”\n\n(C) “Soil is a mollisol whose mycorrhizal network has been interrupted.”",
+  },
+  swiftProposal: {
+    id: "swift-modest-proposal",
+    type: "source",
+    sourceType: "primary",
+    kind: "Satire",
+    source:
+      "CED Unit 8, skill 7.A: irony, and how style can signal a complex perspective",
+    ced_review: "pending",
+    attribution:
+      "Jonathan Swift, “A Modest Proposal,” 1729. Swift was an Irish churchman and writer. Ireland was ruled by England, much of its land belonged to absent English landlords, and many people were starving. His speaker is an invented man who has a plan.",
+    citation: "Jonathan Swift, A Modest Proposal (1729). Project Gutenberg eBook #1080.",
+    text: "I shall now therefore humbly propose my own thoughts, which I hope will not be liable to the least objection.\n\nI have been assured by a very knowing American of my acquaintance in London, that a young healthy child well nursed, is, at a year old, a most delicious nourishing and wholesome food, whether stewed, roasted, baked, or boiled; and I make no doubt that it will equally serve in a fricasee, or a ragoust.\n\nI do therefore humbly offer it to publick consideration, that of the hundred and twenty thousand children, already computed, twenty thousand may be reserved for breed . . .\n\nI grant this food will be somewhat dear, and therefore very proper for landlords, who, as they have already devoured most of the parents, seem to have the best title to the children.",
+    note: "This is satire. Swift did not want anyone to do this. “Dear” means expensive. A “fricasee” and a “ragoust” are stews. “Title” means a legal right.",
+  },
+  twainGerman: {
+    id: "twain-german-sentence",
+    type: "source",
+    sourceType: "primary",
+    kind: "Humor",
+    source: "CED Unit 8, skill 7.B: modifiers and parenthetical elements",
+    ced_review: "pending",
+    attribution:
+      "Mark Twain, “The Awful German Language,” in A Tramp Abroad, 1880. Twain had studied German in Heidelberg. In many German sentences, part of the verb comes at the very end.",
+    citation: "Mark Twain, A Tramp Abroad (1880). Project Gutenberg eBook #119.",
+    text: "An average sentence, in a German newspaper, is a sublime and impressive curiosity; it occupies a quarter of a column; it contains all the ten parts of speech—not in regular order, but mixed; . . . it treats of fourteen or fifteen different subjects, each enclosed in a parenthesis of its own, with here and there extra parentheses, making pens within pens: finally, all the parentheses and reparentheses are massed together between a couple of king-parentheses, one of which is placed in the first line of the majestic sentence and the other in the middle of the last line of it—AFTER WHICH COMES THE VERB, and you find out for the first time what the man has been talking about; and after the verb—merely by way of ornament, as far as I can make out—the writer shovels in “HABEN SIND GEWESEN GEHABT HAVEN GEWORDEN SEIN,” or words to that effect, and the monument is finished.",
+    note: "“Sublime” means so grand that it fills you with awe. A “pen” is a small yard for animals. The words in capitals are German helping verbs, piled up as a joke.",
+  },
+  draftFerry: {
+    id: "original-draft-ferry",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 8, skill 8.B: place modifiers clearly",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay on an old ferry. It needs some repairs. The town is made up for practice.",
+    text: "(1) The old ferry, which my grandmother rode to work, closed in May. (2) Covered in rust, the captain said that it could no longer be trusted. (3) The city only runs one bus across the bridge. (4) It is usually late. (5) The ferry (it cost a quarter in 1975) was never late, or so my grandmother says.",
+  },
+  darwinEye: {
+    id: "origin-eye",
+    type: "source",
+    sourceType: "primary",
+    kind: "Science book",
+    source: "CED Unit 9, skill 3.C: concession and rebuttal",
+    ced_review: "pending",
+    attribution:
+      "Charles Darwin, On the Origin of Species, 1859. Darwin argued that living things had changed slowly over a very long time, through natural selection. Here he takes up what many readers would think the strongest objection to his theory: the human eye.",
+    citation:
+      "Charles Darwin, On the Origin of Species by Means of Natural Selection. Project Gutenberg eBook #1228.",
+    text: "To suppose that the eye, with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree. Yet reason tells me, that if numerous gradations from a perfect and complex eye to one very imperfect and simple, each grade being useful to its possessor, can be shown to exist; if further, the eye does vary ever so slightly, and the variations be inherited, which is certainly the case; and if any variation or modification in the organ be ever useful to an animal under changing conditions of life, then the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, can hardly be considered real.",
+    note: "“Inimitable contrivances” are clever arrangements that nobody could copy. “Aberration” is blurring by a lens. “Gradations” are small steps. “Insuperable” means impossible to get over.",
+  },
+  paineMilk: {
+    id: "common-sense-milk",
+    type: "source",
+    sourceType: "primary",
+    kind: "Pamphlet",
+    source: "CED Unit 9, skill 3.C: rebuttal",
+    ced_review: "pending",
+    attribution:
+      "Thomas Paine, Common Sense, January 1776. Fighting between Britain and the American colonies had begun, but many colonists still hoped to make peace and stay in the empire. Paine is answering them.",
+    citation: "Thomas Paine, Common Sense (1776). Project Gutenberg eBook #147.",
+    text: "I have heard it asserted by some, that as America hath flourished under her former connexion with Great-Britain, that the same connexion is necessary towards her future happiness, and will always have the same effect. Nothing can be more fallacious than this kind of argument. We may as well assert that because a child has thrived upon milk, that it is never to have meat, or that the first twenty years of our lives is to become a precedent for the next twenty. But even this is admitting more than is true, for I answer roundly, that America would have flourished as much, and probably much more, had no European power had any thing to do with her.",
+    note: "“Flourished” means done well. “Fallacious” means based on bad reasoning. A “precedent” is an example that sets a rule for later. “Roundly” means plainly.",
+  },
+  douglassAudience: {
+    id: "bondage-fourth-july-audience",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source: "CED Unit 9, skill 3.C: how writers engage opposing positions",
+    ced_review: "pending",
+    attribution:
+      "Frederick Douglass, speech in Rochester, New York, July 5, 1852, known as “What to the Slave Is the Fourth of July?” Douglass had escaped from slavery fourteen years before. Most of his listeners were white and were against slavery.",
+    citation:
+      "Frederick Douglass, My Bondage and My Freedom (1855), Appendix. Project Gutenberg eBook #202.",
+    text: "But I fancy I hear some one of my audience say, it is just in this circumstance that you and your brother abolitionists fail to make a favorable impression on the public mind. Would you argue more, and denounce less, would you persuade more and rebuke less, your cause would be much more likely to succeed. But, I submit, where all is plain there is nothing to be argued. What point in the anti-slavery creed would you have me argue? On what branch of the subject do the people of this country need light? Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it. The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave. There are seventy-two crimes in the state of Virginia, which, if committed by a black man (no matter how ignorant he be), subject him to the punishment of death; while only two of these same crimes will subject a white man to the like punishment. What is this but the acknowledgement that the slave is a moral, intellectual, and responsible being.",
+    note: "“Abolitionists” worked to end slavery. “Denounce” and “rebuke” mean condemn. A “creed” is a set of beliefs. “Enactment” is the passing of a law.",
+  },
+  draftBikeLane: {
+    id: "original-draft-bike-lane",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 9, skill 4.C: counterarguments and transitions",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s letter to a town council. The towns are made up for practice.",
+    text: "(1) Our town should turn one lane of Main Street into a bike lane. (2) Some shop owners say that fewer cars will mean fewer customers. (3) ____ (4) When Elm Falls took out a lane, sales fell for three months and then rose above where they had been. (5) A person on a bicycle also does not need a parking space.",
+  },
 };

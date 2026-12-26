@@ -1,0 +1,602 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-7",
+    "courseId": "lang",
+    "number": 7,
+    "title": "Complexity and Counterarguments",
+    "period": "Skills 1.A, 2.A, 3.C, 4.C, 7.B, 7.C, 8.B, and 8.C",
+    "status": "ready",
+    "description": "Say exactly as much as you can prove, put the weight of a sentence where you want it, and make every mark of punctuation do some work.",
+    "quizzes": [
+      {
+        "id": "lang-7-practice",
+        "courseId": "lang",
+        "unitId": "lang-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-7-1-quiz",
+        "title": "Say No More Than You Can Prove topic quiz"
+      },
+      {
+        "id": "lang-7-2-quiz",
+        "title": "What a Sentence Puts First topic quiz"
+      },
+      {
+        "id": "lang-7-3-quiz",
+        "title": "Punctuation with a Purpose topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-7-1",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Say No More Than You Can Prove",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Franklin asks a room full of angry men to sign a plan that he does not entirely like. His best tool is the word “perhaps.”"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-7-frq-1",
+        "title": "The man in the arena",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-7-frq-2",
+        "title": "The value of doubt",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-7-2",
+    "courseId": "lang",
+    "unitId": "lang-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "What a Sentence Puts First",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "“Ask not what your country can do for you.” Take the most famous sentence of 1961 apart, and see what holds it up."
+  },
+  "framework": null,
+  "contentRevision": "0af36c9ef8416cdd",
+  "questions": [
+    {
+      "id": "lang-7-2-q01",
+      "topicId": "lang-7-2",
+      "concept": "clauses",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "Which of these is an independent clause, one that could stand alone as a sentence?",
+      "choices": [
+        "“because the river had risen”",
+        "“the bridge was closed”",
+        "“although nobody had asked her”",
+        "“when the last train had gone”"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It has a subject and a verb, and nothing makes it lean on another clause.",
+      "choiceExplanations": [
+        "“Because” leaves us waiting.",
+        "It has a subject and a verb, and nothing makes it lean on another clause.",
+        "“Although” leaves us waiting.",
+        "“When” leaves us waiting."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Say each one aloud and stop. Which one feels finished?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q02",
+      "topicId": "lang-7-2",
+      "concept": "clauses",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "Two ideas are joined by “and” in one sentence, with a full clause on each side. What does this usually suggest?",
+      "choices": [
+        "That the first idea caused the second and should be read more slowly",
+        "That the writer could not decide which of them was true",
+        "That the second idea is less important than the first",
+        "That the two ideas carry about the same weight"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Coordination balances. Subordination ranks.",
+      "choiceExplanations": [
+        "“And” does not state a cause.",
+        "Both are stated as true.",
+        "This is what subordination does.",
+        "Coordination balances. Subordination ranks."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture the two clauses on a scale.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q03",
+      "topicId": "lang-7-2",
+      "concept": "weight",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "Which two groups does Kennedy address in the last two sentences of the passage?",
+      "choices": [
+        "“My fellow Americans” and “my fellow citizens of the world”",
+        "Friends of the country and enemies of the country",
+        "Soldiers who are serving abroad and families who are at home",
+        "People who voted for him and people who voted against him"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He begins with the country and widens to the world, and he uses the same sentence shape for both.",
+      "choiceExplanations": [
+        "He begins with the country and widens to the world, and he uses the same sentence shape for both.",
+        "He does not divide them in this way here.",
+        "These are not named here.",
+        "He speaks to all Americans."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look at the words just before each “ask not.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "kennedy-1961-ask",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.B: how writers arrange clauses to show relationships among ideas",
+          "ced_review": "pending",
+          "attribution": "John F. Kennedy, inaugural address, January 20, 1961. The United States and the Soviet Union were rivals in the Cold War. Kennedy was 43, the youngest person ever elected president.",
+          "citation": "John F. Kennedy, Inaugural Address (January 20, 1961). The Avalon Project, Yale Law School.",
+          "text": "Now the trumpet summons us again—not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are—but a call to bear the burden of a long twilight struggle, year in and year out, \"rejoicing in hope, patient in tribulation\"—a struggle against the common enemies of man: tyranny, poverty, disease, and war itself. . . .\n\nIn the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger. I do not shrink from this responsibility—I welcome it. . . .\n\nAnd so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.\n\nMy fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.",
+          "note": "“Embattled” means already in a fight. “Tribulation” is great trouble. The words in quotation marks come from the Bible (Romans 12:12)."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q04",
+      "topicId": "lang-7-2",
+      "concept": "weight",
+      "difficulty": "medium",
+      "skill": "style-reading",
+      "prompt": "“Ask not what your country can do for you—ask what you can do for your country.” What happens to the words in the second half?",
+      "choices": [
+        "They are replaced by longer words that mean the same thing.",
+        "They are put in alphabetical order.",
+        "“You” and “your country” change places.",
+        "They repeat the first half exactly, for emphasis."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The country, which was giving, is now receiving. The sentence turns around, and it asks the listener to do the same.",
+      "choiceExplanations": [
+        "The words are the same.",
+        "This is not the pattern.",
+        "The country, which was giving, is now receiving. The sentence turns around, and it asks the listener to do the same.",
+        "The order changes, and so does the meaning."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Who is the giver in each half?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "kennedy-1961-ask",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.B: how writers arrange clauses to show relationships among ideas",
+          "ced_review": "pending",
+          "attribution": "John F. Kennedy, inaugural address, January 20, 1961. The United States and the Soviet Union were rivals in the Cold War. Kennedy was 43, the youngest person ever elected president.",
+          "citation": "John F. Kennedy, Inaugural Address (January 20, 1961). The Avalon Project, Yale Law School.",
+          "text": "Now the trumpet summons us again—not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are—but a call to bear the burden of a long twilight struggle, year in and year out, \"rejoicing in hope, patient in tribulation\"—a struggle against the common enemies of man: tyranny, poverty, disease, and war itself. . . .\n\nIn the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger. I do not shrink from this responsibility—I welcome it. . . .\n\nAnd so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.\n\nMy fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.",
+          "note": "“Embattled” means already in a fight. “Tribulation” is great trouble. The words in quotation marks come from the Bible (Romans 12:12)."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q05",
+      "topicId": "lang-7-2",
+      "concept": "clauses",
+      "difficulty": "medium",
+      "skill": "style-reading",
+      "prompt": "Compare: (A) “Although the plan is costly, it will save lives.” (B) “Although the plan will save lives, it is costly.” How do they differ?",
+      "choices": [
+        "Only A is a complete sentence, since it ends with the word “lives.”",
+        "A gives a reason for the plan, and B gives a definition of it.",
+        "They do not differ, because they contain the same two facts.",
+        "A leaves us thinking of the lives, and B leaves us thinking of the cost."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The independent clause carries the main point. Whatever stands after “although” has been set aside.",
+      "choiceExplanations": [
+        "Both are complete.",
+        "Neither one defines it.",
+        "The facts are the same, and the emphasis is not.",
+        "The independent clause carries the main point. Whatever stands after “although” has been set aside."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which of the two writers will vote for the plan?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q06",
+      "topicId": "lang-7-2",
+      "concept": "weight",
+      "difficulty": "medium",
+      "skill": "style-reading",
+      "prompt": "“I do not shrink from this responsibility—I welcome it.” Why is this stronger than “I welcome this responsibility”?",
+      "choices": [
+        "It is longer, and longer sentences always sound more serious.",
+        "It lets us imagine a weaker man first, and then sets him aside.",
+        "It admits that he has often been afraid in the past.",
+        "It shows that he had not wanted to become president at all."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The first half raises the possibility of fear. The second half is short, and it answers at once.",
+      "choiceExplanations": [
+        "Length alone does not do this.",
+        "The first half raises the possibility of fear. The second half is short, and it answers at once.",
+        "He does not say so.",
+        "He says the opposite."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What picture does the word “shrink” put in your mind before he rejects it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "kennedy-1961-ask",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.B: how writers arrange clauses to show relationships among ideas",
+          "ced_review": "pending",
+          "attribution": "John F. Kennedy, inaugural address, January 20, 1961. The United States and the Soviet Union were rivals in the Cold War. Kennedy was 43, the youngest person ever elected president.",
+          "citation": "John F. Kennedy, Inaugural Address (January 20, 1961). The Avalon Project, Yale Law School.",
+          "text": "Now the trumpet summons us again—not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are—but a call to bear the burden of a long twilight struggle, year in and year out, \"rejoicing in hope, patient in tribulation\"—a struggle against the common enemies of man: tyranny, poverty, disease, and war itself. . . .\n\nIn the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger. I do not shrink from this responsibility—I welcome it. . . .\n\nAnd so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.\n\nMy fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.",
+          "note": "“Embattled” means already in a fight. “Tribulation” is great trouble. The words in quotation marks come from the Bible (Romans 12:12)."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q07",
+      "topicId": "lang-7-2",
+      "concept": "order",
+      "difficulty": "medium",
+      "skill": "style-writing",
+      "prompt": "You want readers to remember that the nurses were not paid. Which sentence puts the weight there?",
+      "choices": [
+        "The nurses, who were not paid, worked through the holiday and the storm.",
+        "Although the nurses were not paid, they worked through the holiday and the storm.",
+        "The nurses worked through the holiday and the storm, and they were not paid.",
+        "Working through the holiday, unpaid, and through the storm, the nurses went on."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The end of a sentence is the place that a reader remembers. A short final clause, standing by itself, makes the point ring.",
+      "choiceExplanations": [
+        "The fact is tucked into the middle.",
+        "The main clause is about the work.",
+        "The end of a sentence is the place that a reader remembers. A short final clause, standing by itself, makes the point ring.",
+        "One small word in the middle is easy to miss."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Read each one aloud. What is the last thing that you hear?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-2-q08",
+      "topicId": "lang-7-2",
+      "concept": "order",
+      "difficulty": "medium",
+      "skill": "style-writing",
+      "prompt": "Which sentence best shows that the first fact is the cause and the second is the more important one?",
+      "choices": [
+        "Because lead was found in the wells, the school was closed.",
+        "The school was closed, although lead was found in the wells.",
+        "Lead was found in the wells because the school was closed.",
+        "The wells were tested in May, and the school was closed."
+      ],
+      "correctAnswer": 0,
+      "explanation": "“Because” makes one clause serve the other. The main clause holds the event that matters most.",
+      "choiceExplanations": [
+        "“Because” makes one clause serve the other. The main clause holds the event that matters most.",
+        "“Although” suggests that the lead was a reason to keep it open.",
+        "The cause and the effect have changed places.",
+        "“And” does not show a cause."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the word that means “for this reason,” and look at what it is attached to.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-2-q09",
+      "topicId": "lang-7-2",
+      "concept": "weight",
+      "difficulty": "hard",
+      "skill": "style-reading",
+      "prompt": "Kennedy says “not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are.” What do the two clauses with “though” accomplish?",
+      "choices": [
+        "They take back the main idea, so that his listeners will prepare for war.",
+        "They admit the danger without letting it become the main point of the call.",
+        "They show that he has not made up his mind about whether there is any danger.",
+        "They fill out the sentence, so that it has the sound of an old song."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The dangers are real, so he names them. But he puts them in subordinate clauses, and the sentence moves on toward “tyranny, poverty, disease, and war itself.”",
+      "choiceExplanations": [
+        "The main idea still stands.",
+        "The dangers are real, so he names them. But he puts them in subordinate clauses, and the sentence moves on toward “tyranny, poverty, disease, and war itself.”",
+        "He says plainly that there is.",
+        "The sound matters, but the clauses also carry meaning."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What would his critics have said if he had left these clauses out?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "kennedy-1961-ask",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.B: how writers arrange clauses to show relationships among ideas",
+          "ced_review": "pending",
+          "attribution": "John F. Kennedy, inaugural address, January 20, 1961. The United States and the Soviet Union were rivals in the Cold War. Kennedy was 43, the youngest person ever elected president.",
+          "citation": "John F. Kennedy, Inaugural Address (January 20, 1961). The Avalon Project, Yale Law School.",
+          "text": "Now the trumpet summons us again—not as a call to bear arms, though arms we need; not as a call to battle, though embattled we are—but a call to bear the burden of a long twilight struggle, year in and year out, \"rejoicing in hope, patient in tribulation\"—a struggle against the common enemies of man: tyranny, poverty, disease, and war itself. . . .\n\nIn the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger. I do not shrink from this responsibility—I welcome it. . . .\n\nAnd so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.\n\nMy fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.",
+          "note": "“Embattled” means already in a fight. “Tribulation” is great trouble. The words in quotation marks come from the Bible (Romans 12:12)."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-2-q10",
+      "topicId": "lang-7-2",
+      "concept": "order",
+      "difficulty": "hard",
+      "skill": "style-writing",
+      "prompt": "A student’s draft has eight sentences in a row that begin with “The.” What is the best advice?",
+      "choices": [
+        "Begin every second sentence with a word such as “however,” so that they sound different.",
+        "Join all eight into one long sentence, since long sentences are more mature.",
+        "Change nothing, since each of the sentences is grammatically correct by itself.",
+        "Decide which ideas matter most, and make the others lean on them."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Variety for its own sake is only decoration. When you rank the ideas, the shapes of the sentences change by themselves.",
+      "choiceExplanations": [
+        "This would add false relationships.",
+        "Length is not the problem.",
+        "Correct sentences can still be dull and unclear.",
+        "Variety for its own sake is only decoration. When you rank the ideas, the shapes of the sentences change by themselves."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What do eight sentences of the same shape say about the importance of the ideas?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-7-2-quick",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "topicId": "lang-7-2",
+      "title": "Topic 7.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-7-2-q01",
+        "lang-7-2-q02",
+        "lang-7-2-q03"
+      ]
+    },
+    {
+      "id": "lang-7-2-quiz",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "topicId": "lang-7-2",
+      "title": "What a Sentence Puts First topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-7-2-q04",
+        "lang-7-2-q05",
+        "lang-7-2-q06",
+        "lang-7-2-q07",
+        "lang-7-2-q08",
+        "lang-7-2-q09",
+        "lang-7-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "clauses": {
+      "id": "clauses",
+      "title": "Balance or rank",
+      "section": "clauses",
+      "topicId": "lang-7-2"
+    },
+    "weight": {
+      "id": "weight",
+      "title": "Kennedy’s turns",
+      "section": "weight",
+      "topicId": "lang-7-2"
+    },
+    "order": {
+      "id": "order",
+      "title": "End on what matters",
+      "section": "order",
+      "topicId": "lang-7-2"
+    }
+  },
+  "assets": {}
+}

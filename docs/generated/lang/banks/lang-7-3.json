@@ -1,0 +1,636 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-7",
+    "courseId": "lang",
+    "number": 7,
+    "title": "Complexity and Counterarguments",
+    "period": "Skills 1.A, 2.A, 3.C, 4.C, 7.B, 7.C, 8.B, and 8.C",
+    "status": "ready",
+    "description": "Say exactly as much as you can prove, put the weight of a sentence where you want it, and make every mark of punctuation do some work.",
+    "quizzes": [
+      {
+        "id": "lang-7-practice",
+        "courseId": "lang",
+        "unitId": "lang-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q05"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-7-1",
+            "questionIds": [
+              "lang-7-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-7-2",
+            "questionIds": [
+              "lang-7-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-7-3",
+            "questionIds": [
+              "lang-7-3-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-7-1-quiz",
+        "title": "Say No More Than You Can Prove topic quiz"
+      },
+      {
+        "id": "lang-7-2-quiz",
+        "title": "What a Sentence Puts First topic quiz"
+      },
+      {
+        "id": "lang-7-3-quiz",
+        "title": "Punctuation with a Purpose topic quiz"
+      }
+    ],
+    "topicCount": 3,
+    "firstTopic": {
+      "id": "lang-7-1",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Say No More Than You Can Prove",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Franklin asks a room full of angry men to sign a plan that he does not entirely like. His best tool is the word “perhaps.”"
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-7-frq-1",
+        "title": "The man in the arena",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-7-frq-2",
+        "title": "The value of doubt",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-7-3",
+    "courseId": "lang",
+    "unitId": "lang-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Punctuation with a Purpose",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "A semicolon can keep a man fighting for a whole sentence. Read Roosevelt’s most famous paragraph for its small black marks."
+  },
+  "framework": null,
+  "contentRevision": "f7f5479e893fadb4",
+  "questions": [
+    {
+      "id": "lang-7-3-q01",
+      "topicId": "lang-7-3",
+      "concept": "marks",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "Which mark most strongly signals “Here it comes: an explanation, a list, or an example”?",
+      "choices": [
+        "a comma, which usually marks a short pause between parts",
+        "a colon, which makes the reader look forward",
+        "a question mark, which asks the reader for an answer",
+        "a semicolon, which joins two sentences of equal weight"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A colon is like an open hand. It promises that what follows will fill out what came before.",
+      "choiceExplanations": [
+        "A comma does not announce anything.",
+        "A colon is like an open hand. It promises that what follows will fill out what came before.",
+        "This ends a question.",
+        "This balances and does not announce."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one points?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-3-q02",
+      "topicId": "lang-7-3",
+      "concept": "marks",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "What do parentheses usually tell a reader about the words inside them?",
+      "choices": [
+        "That these words are the most important ones in the sentence",
+        "That the words were spoken aloud by somebody else",
+        "That the writer made a mistake and wishes to correct it",
+        "That they are extra, as if said in a lower voice"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A dash raises the voice, and parentheses lower it. Both interrupt.",
+      "choiceExplanations": [
+        "They do the opposite.",
+        "Quotation marks do this.",
+        "They are not used for corrections.",
+        "A dash raises the voice, and parentheses lower it. Both interrupt."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How would you read the words aloud?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-3-q03",
+      "topicId": "lang-7-3",
+      "concept": "build",
+      "difficulty": "easy",
+      "skill": "style-reading",
+      "prompt": "Which mark does Roosevelt use to separate the long clauses that begin with “who”?",
+      "choices": [
+        "the semicolon",
+        "the dash",
+        "the colon",
+        "parentheses"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each clause is long, and some have commas inside them. Semicolons keep the large parts clearly apart.",
+      "choiceExplanations": [
+        "Each clause is long, and some have commas inside them. Semicolons keep the large parts clearly apart.",
+        "He does not use one here.",
+        "He does not use one in the long sentence.",
+        "There are none here."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look at the mark just before each “who.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "roosevelt-arena-critic",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.C: how punctuation contributes to an argument",
+          "ced_review": "pending",
+          "attribution": "Theodore Roosevelt, “Citizenship in a Republic,” a speech in Paris, April 23, 1910. Roosevelt had left the presidency the year before. Many of his listeners were students and teachers at the Sorbonne.",
+          "citation": "Theodore Roosevelt, “Citizenship in a Republic” (April 23, 1910). The American Presidency Project, UC Santa Barbara.",
+          "text": "It is not the critic who counts; not the man who points out how the strong man stumbles or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat.",
+          "note": "An “arena” is a place for contests, such as the ring where gladiators fought. “Marred” means spoiled. “Valiantly” means bravely."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-3-q04",
+      "topicId": "lang-7-3",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "style-reading",
+      "prompt": "What is the effect of putting so many “who” clauses into one sentence, divided by semicolons?",
+      "choices": [
+        "It shows that Roosevelt could not find the end of his thought.",
+        "It gives a separate definition of each kind of critic.",
+        "The struggle seems to go on and on, as it does for the man in the arena.",
+        "It makes the critic seem more important than the man who acts."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The reader has to keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
+      "choiceExplanations": [
+        "The sentence is carefully built.",
+        "The clauses describe the man in the arena.",
+        "The reader has to keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
+        "The critic gets very little space."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How do you feel by the time you reach the end of the sentence?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "roosevelt-arena-critic",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.C: how punctuation contributes to an argument",
+          "ced_review": "pending",
+          "attribution": "Theodore Roosevelt, “Citizenship in a Republic,” a speech in Paris, April 23, 1910. Roosevelt had left the presidency the year before. Many of his listeners were students and teachers at the Sorbonne.",
+          "citation": "Theodore Roosevelt, “Citizenship in a Republic” (April 23, 1910). The American Presidency Project, UC Santa Barbara.",
+          "text": "It is not the critic who counts; not the man who points out how the strong man stumbles or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat.",
+          "note": "An “arena” is a place for contests, such as the ring where gladiators fought. “Marred” means spoiled. “Valiantly” means bravely."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-3-q05",
+      "topicId": "lang-7-3",
+      "concept": "fix",
+      "difficulty": "medium",
+      "skill": "style-writing",
+      "prompt": "Sentence 5 joins two complete sentences with only a comma. Which revision repairs it?",
+      "choices": [
+        "The city wants to close it, and, it says that the street is needed for parking.",
+        "The city wants to close it it says that the street is needed for parking.",
+        "The city, wants to close it, it says that the street is needed for parking.",
+        "The city wants to close it; it says that the street is needed for parking."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A semicolon can join two complete sentences that belong together. A comma alone cannot.",
+      "choiceExplanations": [
+        "The second comma does not belong there.",
+        "Now nothing separates the two sentences.",
+        "This adds a mistake and leaves the first one.",
+        "A semicolon can join two complete sentences that belong together. A comma alone cannot."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the place where the first full sentence ends.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-market",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 7, skill 8.C: use punctuation to communicate clearly",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph from a student’s essay on a night market. It needs some repairs.",
+          "text": "(1) The night market opens at six, and by seven you cannot move. (2) There are noodles, knives, paint, and one very old dog. (3) My aunt who has sold dumplings there since 1998 knows everybody’s order. (4) She also knows who has not paid. (5) The city wants to close it, it says that the street is needed for parking."
+        }
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-3-q06",
+      "topicId": "lang-7-3",
+      "concept": "fix",
+      "difficulty": "medium",
+      "skill": "style-writing",
+      "prompt": "Where does sentence 3 need commas?",
+      "choices": [
+        "after “aunt” and after “there”",
+        "after “aunt” and after “1998”",
+        "after “who” and after “everybody’s”",
+        "after “knows,” and nowhere else in the sentence"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Who has sold dumplings there since 1998” is extra information about one particular aunt. A pair of commas lifts it out.",
+      "choiceExplanations": [
+        "The second comma would cut the clause in two.",
+        "“Who has sold dumplings there since 1998” is extra information about one particular aunt. A pair of commas lifts it out.",
+        "These would split words that belong together.",
+        "This would separate the verb from its object."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which group of words could you take out and still have a sentence?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-market",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 7, skill 8.C: use punctuation to communicate clearly",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph from a student’s essay on a night market. It needs some repairs.",
+          "text": "(1) The night market opens at six, and by seven you cannot move. (2) There are noodles, knives, paint, and one very old dog. (3) My aunt who has sold dumplings there since 1998 knows everybody’s order. (4) She also knows who has not paid. (5) The city wants to close it, it says that the street is needed for parking."
+        }
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-3-q07",
+      "topicId": "lang-7-3",
+      "concept": "marks",
+      "difficulty": "medium",
+      "skill": "style-writing",
+      "prompt": "The writer wants the dog in sentence 2 to come as a small surprise. Which revision does this best?",
+      "choices": [
+        "There are noodles, knives, paint (and one very old dog).",
+        "There are: noodles, knives, paint, and one very old dog.",
+        "There are noodles, knives, paint—and one very old dog.",
+        "There is one very old dog, and there are noodles, knives, and paint."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A dash makes the reader stop for a moment, and then the dog walks in.",
+      "choiceExplanations": [
+        "Parentheses lower the voice and hide the dog.",
+        "The colon is wrong here, and the dog is one of four.",
+        "A dash makes the reader stop for a moment, and then the dog walks in.",
+        "The surprise comes first and is wasted."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which mark makes you hold your breath?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-market",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 7, skill 8.C: use punctuation to communicate clearly",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph from a student’s essay on a night market. It needs some repairs.",
+          "text": "(1) The night market opens at six, and by seven you cannot move. (2) There are noodles, knives, paint, and one very old dog. (3) My aunt who has sold dumplings there since 1998 knows everybody’s order. (4) She also knows who has not paid. (5) The city wants to close it, it says that the street is needed for parking."
+        }
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-3-q08",
+      "topicId": "lang-7-3",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "style-reading",
+      "prompt": "“It is not the critic who counts; not the man who points out how the strong man stumbles.” What does the semicolon do here?",
+      "choices": [
+        "It adds a second blow while the first is still in the air.",
+        "It marks the end of a quotation from someone else.",
+        "It shows that the two parts disagree with each other.",
+        "It tells the reader that the second part is not important."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A period would let the critic rest. The semicolon keeps the sentence open, and the second “not” falls at once.",
+      "choiceExplanations": [
+        "A period would let the critic rest. The semicolon keeps the sentence open, and the second “not” falls at once.",
+        "He is speaking for himself.",
+        "The second part continues the first.",
+        "It carries the same weight."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Try it with a period. Which is more forceful?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "roosevelt-arena-critic",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Speech",
+          "source": "CED Unit 7, skill 7.C: how punctuation contributes to an argument",
+          "ced_review": "pending",
+          "attribution": "Theodore Roosevelt, “Citizenship in a Republic,” a speech in Paris, April 23, 1910. Roosevelt had left the presidency the year before. Many of his listeners were students and teachers at the Sorbonne.",
+          "citation": "Theodore Roosevelt, “Citizenship in a Republic” (April 23, 1910). The American Presidency Project, UC Santa Barbara.",
+          "text": "It is not the critic who counts; not the man who points out how the strong man stumbles or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat.",
+          "note": "An “arena” is a place for contests, such as the ring where gladiators fought. “Marred” means spoiled. “Valiantly” means bravely."
+        }
+      ],
+      "skillLabel": "Style (reading)",
+      "skillCode": "7"
+    },
+    {
+      "id": "lang-7-3-q09",
+      "topicId": "lang-7-3",
+      "concept": "marks",
+      "difficulty": "hard",
+      "skill": "style-writing",
+      "prompt": "Which sentence uses punctuation to suggest that the writer doubts what the company says?",
+      "choices": [
+        "The company says that its new schedule is flexible.",
+        "The company calls its new schedule “flexible.”",
+        "The company (which is new) says that its schedule is flexible.",
+        "The company says that its new schedule is flexible!"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Quotation marks around a single word can hold it at a distance, as if with tongs. Use this rarely, because it can sound like a sneer.",
+      "choiceExplanations": [
+        "This is a neutral report.",
+        "Quotation marks around a single word can hold it at a distance, as if with tongs. Use this rarely, because it can sound like a sneer.",
+        "This only adds a fact.",
+        "This sounds excited."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where do you hear a raised eyebrow?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    },
+    {
+      "id": "lang-7-3-q10",
+      "topicId": "lang-7-3",
+      "concept": "fix",
+      "difficulty": "hard",
+      "skill": "style-writing",
+      "prompt": "The writer wants to join sentences 3 and 4 so that the second fact sounds like a dry joke. Which is best?",
+      "choices": [
+        "My aunt knows everybody’s order, she also knows who has not paid.",
+        "Because my aunt knows everybody’s order, she also knows who has not paid.",
+        "My aunt knows everybody’s order and who has not paid and has sold dumplings there since 1998.",
+        "My aunt knows everybody’s order; she also knows who has not paid."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The semicolon sets the two facts side by side with a straight face, and the short second half lands.",
+      "choiceExplanations": [
+        "This is a comma splice.",
+        "One does not cause the other.",
+        "The joke is lost in the middle.",
+        "The semicolon sets the two facts side by side with a straight face, and the short second half lands."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In a joke, where should the last word fall?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "original-draft-market",
+          "type": "source",
+          "sourceType": "original",
+          "kind": "Student draft · Written by Page One",
+          "source": "CED Unit 7, skill 8.C: use punctuation to communicate clearly",
+          "ced_review": "pending",
+          "attribution": "A draft of a paragraph from a student’s essay on a night market. It needs some repairs.",
+          "text": "(1) The night market opens at six, and by seven you cannot move. (2) There are noodles, knives, paint, and one very old dog. (3) My aunt who has sold dumplings there since 1998 knows everybody’s order. (4) She also knows who has not paid. (5) The city wants to close it, it says that the street is needed for parking."
+        }
+      ],
+      "skillLabel": "Style (writing)",
+      "skillCode": "8"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-7-3-quick",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "topicId": "lang-7-3",
+      "title": "Topic 7.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-7-3-q01",
+        "lang-7-3-q02",
+        "lang-7-3-q03"
+      ]
+    },
+    {
+      "id": "lang-7-3-quiz",
+      "courseId": "lang",
+      "unitId": "lang-7",
+      "topicId": "lang-7-3",
+      "title": "Punctuation with a Purpose topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-7-3-q04",
+        "lang-7-3-q05",
+        "lang-7-3-q06",
+        "lang-7-3-q07",
+        "lang-7-3-q08",
+        "lang-7-3-q09",
+        "lang-7-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "marks": {
+      "id": "marks",
+      "title": "What each mark promises",
+      "section": "marks",
+      "topicId": "lang-7-3"
+    },
+    "build": {
+      "id": "build",
+      "title": "A sentence that will not sit down",
+      "section": "build",
+      "topicId": "lang-7-3"
+    },
+    "fix": {
+      "id": "fix",
+      "title": "Clear first, clever second",
+      "section": "fix",
+      "topicId": "lang-7-3"
+    }
+  },
+  "assets": {}
+}

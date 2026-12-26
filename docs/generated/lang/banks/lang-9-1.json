@@ -1,0 +1,620 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-9",
+    "courseId": "lang",
+    "number": 9,
+    "title": "Arguments in Conversation",
+    "period": "Skills 3.C and 4.C",
+    "status": "ready",
+    "description": "Give a point away, answer it, or prove it wrong, and let the other side speak well enough that your answer means something.",
+    "quizzes": [
+      {
+        "id": "lang-9-practice",
+        "courseId": "lang",
+        "unitId": "lang-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q05"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q05"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q09"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q09"
+            ]
+          },
+          {
+            "topicId": "lang-9-1",
+            "questionIds": [
+              "lang-9-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-9-2",
+            "questionIds": [
+              "lang-9-2-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-9-1-quiz",
+        "title": "Concede, Rebut, Refute topic quiz"
+      },
+      {
+        "id": "lang-9-2-quiz",
+        "title": "Letting the Other Side Speak topic quiz"
+      }
+    ],
+    "topicCount": 2,
+    "firstTopic": {
+      "id": "lang-9-1",
+      "courseId": "lang",
+      "unitId": "lang-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Concede, Rebut, Refute",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Darwin says that his own idea sounds absurd. It is one of the most confident things in the book."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-9-frq-1",
+        "title": "“But I fancy I hear someone say”",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-9-frq-2",
+        "title": "Changing a mind",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "lang-9-1",
+    "courseId": "lang",
+    "unitId": "lang-9",
+    "order": 1,
+    "code": "9.1",
+    "title": "Concede, Rebut, Refute",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Darwin says that his own idea sounds absurd. It is one of the most confident things in the book."
+  },
+  "framework": null,
+  "contentRevision": "0eb3ba44cb4e3195",
+  "questions": [
+    {
+      "id": "lang-9-1-q01",
+      "topicId": "lang-9-1",
+      "concept": "name",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "What does a writer do when she concedes a point?",
+      "choices": [
+        "She proves with evidence that the point is completely wrong.",
+        "She accepts that all or part of it is right.",
+        "She leaves the point out, so that no reader will think about it.",
+        "She says the point again in a way that makes it sound foolish."
+      ],
+      "correctAnswer": 1,
+      "explanation": "To concede is to give something up on purpose. Writers do it to be honest, and because it makes the rest of the argument easier to trust.",
+      "choiceExplanations": [
+        "This is to refute it.",
+        "To concede is to give something up on purpose. Writers do it to be honest, and because it makes the rest of the argument easier to trust.",
+        "This is to ignore it.",
+        "This is unfair to the other side."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of the word “concession.” What is being given away?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q02",
+      "topicId": "lang-9-1",
+      "concept": "name",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "Which argument does Paine report in his first sentence?",
+      "choices": [
+        "that America should have a king and a parliament of its own",
+        "that children should be given meat as well as milk",
+        "that Britain has always treated the colonies with great cruelty",
+        "that America did well under Britain and so must stay with Britain"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“I have heard it asserted by some” tells us that this is not his own view. He states it clearly before he attacks it.",
+      "choiceExplanations": [
+        "This is not the claim that he reports.",
+        "This is part of his own comparison.",
+        "Those he is answering say the opposite.",
+        "“I have heard it asserted by some” tells us that this is not his own view. He states it clearly before he attacks it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Whose opinion comes after “asserted by some”?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "common-sense-milk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Pamphlet",
+          "source": "CED Unit 9, skill 3.C: rebuttal",
+          "ced_review": "pending",
+          "attribution": "Thomas Paine, Common Sense, January 1776. Fighting between Britain and the American colonies had begun, but many colonists still hoped to make peace and stay in the empire. Paine is answering them.",
+          "citation": "Thomas Paine, Common Sense (1776). Project Gutenberg eBook #147.",
+          "text": "I have heard it asserted by some, that as America hath flourished under her former connexion with Great-Britain, that the same connexion is necessary towards her future happiness, and will always have the same effect. Nothing can be more fallacious than this kind of argument. We may as well assert that because a child has thrived upon milk, that it is never to have meat, or that the first twenty years of our lives is to become a precedent for the next twenty. But even this is admitting more than is true, for I answer roundly, that America would have flourished as much, and probably much more, had no European power had any thing to do with her.",
+          "note": "“Flourished” means done well. “Fallacious” means based on bad reasoning. A “precedent” is an example that sets a rule for later. “Roundly” means plainly."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q03",
+      "topicId": "lang-9-1",
+      "concept": "name",
+      "difficulty": "easy",
+      "skill": "claims-reading",
+      "prompt": "“The bridge would create jobs, as its supporters say. But the same money spent on repairs would create twice as many.” Which two moves does the writer make?",
+      "choices": [
+        "She concedes the claim and then rebuts it.",
+        "She changes her thesis and then gives up the argument.",
+        "She insults the supporters and then asks them for money.",
+        "She refutes the claim and then repeats it more strongly."
+      ],
+      "correctAnswer": 0,
+      "explanation": "She grants the jobs and then offers another way of looking at them.",
+      "choiceExplanations": [
+        "She grants the jobs and then offers another way of looking at them.",
+        "She does not give it up.",
+        "Nothing here is an insult.",
+        "She accepts the claim first."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What does each of the two sentences do to the supporters’ claim?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q04",
+      "topicId": "lang-9-1",
+      "concept": "credit",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Why does Darwin begin by saying that his own idea “seems, I freely confess, absurd in the highest possible degree”?",
+      "choices": [
+        "He has lost confidence in his theory and wants to warn the reader.",
+        "He thinks that the eye is too simple to be worth explaining.",
+        "He states the doubt that readers already have, so that they will trust him to answer it.",
+        "He is quoting another scientist whom he is about to make fun of."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A reader who has just thought, “But the eye!” finds that the author has thought so too. Now they can look at the problem together.",
+      "choiceExplanations": [
+        "He goes on to defend it.",
+        "He lists its “inimitable contrivances.”",
+        "A reader who has just thought, “But the eye!” finds that the author has thought so too. Now they can look at the problem together.",
+        "The confession is his own."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the reader thinking at this moment?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "origin-eye",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Science book",
+          "source": "CED Unit 9, skill 3.C: concession and rebuttal",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, On the Origin of Species, 1859. Darwin argued that living things had changed slowly over a very long time, through natural selection. Here he takes up what many readers would think the strongest objection to his theory: the human eye.",
+          "citation": "Charles Darwin, On the Origin of Species by Means of Natural Selection. Project Gutenberg eBook #1228.",
+          "text": "To suppose that the eye, with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree. Yet reason tells me, that if numerous gradations from a perfect and complex eye to one very imperfect and simple, each grade being useful to its possessor, can be shown to exist; if further, the eye does vary ever so slightly, and the variations be inherited, which is certainly the case; and if any variation or modification in the organ be ever useful to an animal under changing conditions of life, then the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, can hardly be considered real.",
+          "note": "“Inimitable contrivances” are clever arrangements that nobody could copy. “Aberration” is blurring by a lens. “Gradations” are small steps. “Insuperable” means impossible to get over."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q05",
+      "topicId": "lang-9-1",
+      "concept": "name",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "Which word marks the turn from the concession to the answer?",
+      "choices": [
+        "“To,” at the beginning of the first sentence",
+        "“seems,” in the middle of the first sentence",
+        "“if,” which comes several times in the second sentence",
+        "“Yet,” at the beginning of the second sentence"
+      ],
+      "correctAnswer": 3,
+      "explanation": "“Yet reason tells me.” The imagination says one thing, and reason says another.",
+      "choiceExplanations": [
+        "This opens the concession.",
+        "This hints at doubt but does not turn the argument.",
+        "This lists conditions after the turn has been made.",
+        "“Yet reason tells me.” The imagination says one thing, and reason says another."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Where does he stop confessing and begin to argue?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "origin-eye",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Science book",
+          "source": "CED Unit 9, skill 3.C: concession and rebuttal",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, On the Origin of Species, 1859. Darwin argued that living things had changed slowly over a very long time, through natural selection. Here he takes up what many readers would think the strongest objection to his theory: the human eye.",
+          "citation": "Charles Darwin, On the Origin of Species by Means of Natural Selection. Project Gutenberg eBook #1228.",
+          "text": "To suppose that the eye, with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree. Yet reason tells me, that if numerous gradations from a perfect and complex eye to one very imperfect and simple, each grade being useful to its possessor, can be shown to exist; if further, the eye does vary ever so slightly, and the variations be inherited, which is certainly the case; and if any variation or modification in the organ be ever useful to an animal under changing conditions of life, then the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, can hardly be considered real.",
+          "note": "“Inimitable contrivances” are clever arrangements that nobody could copy. “Aberration” is blurring by a lens. “Gradations” are small steps. “Insuperable” means impossible to get over."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q06",
+      "topicId": "lang-9-1",
+      "concept": "credit",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "How does Paine’s comparison with a child who has “thrived upon milk” answer the argument?",
+      "choices": [
+        "It proves that Britain gave the colonies food when they were young and hungry.",
+        "It shows that what helped at one stage may not be right for the next one.",
+        "It suggests that the colonists have been behaving like spoiled children.",
+        "It admits that America will always need the help of an older country."
+      ],
+      "correctAnswer": 1,
+      "explanation": "He grants, for the moment, that the milk was good. The mistake is to think that it must therefore be good forever.",
+      "choiceExplanations": [
+        "The milk is a comparison.",
+        "He grants, for the moment, that the milk was good. The mistake is to think that it must therefore be good forever.",
+        "He is not blaming the colonists.",
+        "He argues against this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What happens to every child who thrives on milk?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "common-sense-milk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Pamphlet",
+          "source": "CED Unit 9, skill 3.C: rebuttal",
+          "ced_review": "pending",
+          "attribution": "Thomas Paine, Common Sense, January 1776. Fighting between Britain and the American colonies had begun, but many colonists still hoped to make peace and stay in the empire. Paine is answering them.",
+          "citation": "Thomas Paine, Common Sense (1776). Project Gutenberg eBook #147.",
+          "text": "I have heard it asserted by some, that as America hath flourished under her former connexion with Great-Britain, that the same connexion is necessary towards her future happiness, and will always have the same effect. Nothing can be more fallacious than this kind of argument. We may as well assert that because a child has thrived upon milk, that it is never to have meat, or that the first twenty years of our lives is to become a precedent for the next twenty. But even this is admitting more than is true, for I answer roundly, that America would have flourished as much, and probably much more, had no European power had any thing to do with her.",
+          "note": "“Flourished” means done well. “Fallacious” means based on bad reasoning. A “precedent” is an example that sets a rule for later. “Roundly” means plainly."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q07",
+      "topicId": "lang-9-1",
+      "concept": "credit",
+      "difficulty": "medium",
+      "skill": "claims-reading",
+      "prompt": "After the comparison, Paine writes, “But even this is admitting more than is true.” What is he doing?",
+      "choices": [
+        "He is apologizing for having compared a country with a child.",
+        "He is agreeing at last with the people whom he has been arguing against.",
+        "He is taking back something that he had granted only for the sake of argument.",
+        "He is asking the reader to decide which of the two sides is right."
+      ],
+      "correctAnswer": 2,
+      "explanation": "First he shows that the argument fails even if its facts are right. Then he says that the facts are not right, either.",
+      "choiceExplanations": [
+        "He does not apologize.",
+        "He moves further away from them.",
+        "First he shows that the argument fails even if its facts are right. Then he says that the facts are not right, either.",
+        "He gives his own answer “roundly.”"
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What had he admitted a moment ago?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "common-sense-milk",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Pamphlet",
+          "source": "CED Unit 9, skill 3.C: rebuttal",
+          "ced_review": "pending",
+          "attribution": "Thomas Paine, Common Sense, January 1776. Fighting between Britain and the American colonies had begun, but many colonists still hoped to make peace and stay in the empire. Paine is answering them.",
+          "citation": "Thomas Paine, Common Sense (1776). Project Gutenberg eBook #147.",
+          "text": "I have heard it asserted by some, that as America hath flourished under her former connexion with Great-Britain, that the same connexion is necessary towards her future happiness, and will always have the same effect. Nothing can be more fallacious than this kind of argument. We may as well assert that because a child has thrived upon milk, that it is never to have meat, or that the first twenty years of our lives is to become a precedent for the next twenty. But even this is admitting more than is true, for I answer roundly, that America would have flourished as much, and probably much more, had no European power had any thing to do with her.",
+          "note": "“Flourished” means done well. “Fallacious” means based on bad reasoning. A “precedent” is an example that sets a rule for later. “Roundly” means plainly."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q08",
+      "topicId": "lang-9-1",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "claims-writing",
+      "prompt": "You argue for a later start to the school day. A critic says that it would make sports end after dark. This is true. What is the best response?",
+      "choices": [
+        "Grant it, and explain why sleep matters more or how lights could help.",
+        "Leave the point out, because it does not help your side of the question.",
+        "Change your thesis, because an argument with one weakness has already failed.",
+        "Say that it is not true, and hope that nobody will check when the sun sets."
+      ],
+      "correctAnswer": 0,
+      "explanation": "When a critic is right about a fact, concede the fact and argue about what it is worth.",
+      "choiceExplanations": [
+        "When a critic is right about a fact, concede the fact and argue about what it is worth.",
+        "Many readers will think of it themselves.",
+        "Most good positions have costs.",
+        "A false denial costs you the reader’s trust."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Can you win by denying something that everyone can see?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    },
+    {
+      "id": "lang-9-1-q09",
+      "topicId": "lang-9-1",
+      "concept": "credit",
+      "difficulty": "hard",
+      "skill": "claims-reading",
+      "prompt": "Darwin says that the difficulty is “insuperable by our imagination” but “can hardly be considered real.” What distinction is he making?",
+      "choices": [
+        "between scientists, who have imagination, and other people, who have none",
+        "between what is hard to picture and what is in fact impossible",
+        "between eyes, which are real, and theories, which exist only in books",
+        "between the past, which we can only imagine, and the present, which we can see"
+      ],
+      "correctAnswer": 1,
+      "explanation": "He concedes the feeling and rebuts the conclusion. We cannot picture it, he says, but this is a fact about us and not about the eye.",
+      "choiceExplanations": [
+        "He says “our imagination” and includes himself.",
+        "He concedes the feeling and rebuts the conclusion. We cannot picture it, he says, but this is a fact about us and not about the eye.",
+        "Both the eye and the theory are his subject.",
+        "This is not the contrast that he draws."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "If you cannot imagine something, does this show that it cannot happen?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "id": "origin-eye",
+          "type": "source",
+          "sourceType": "primary",
+          "kind": "Science book",
+          "source": "CED Unit 9, skill 3.C: concession and rebuttal",
+          "ced_review": "pending",
+          "attribution": "Charles Darwin, On the Origin of Species, 1859. Darwin argued that living things had changed slowly over a very long time, through natural selection. Here he takes up what many readers would think the strongest objection to his theory: the human eye.",
+          "citation": "Charles Darwin, On the Origin of Species by Means of Natural Selection. Project Gutenberg eBook #1228.",
+          "text": "To suppose that the eye, with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree. Yet reason tells me, that if numerous gradations from a perfect and complex eye to one very imperfect and simple, each grade being useful to its possessor, can be shown to exist; if further, the eye does vary ever so slightly, and the variations be inherited, which is certainly the case; and if any variation or modification in the organ be ever useful to an animal under changing conditions of life, then the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, can hardly be considered real.",
+          "note": "“Inimitable contrivances” are clever arrangements that nobody could copy. “Aberration” is blurring by a lens. “Gradations” are small steps. “Insuperable” means impossible to get over."
+        }
+      ],
+      "skillLabel": "Claims and evidence (reading)",
+      "skillCode": "3"
+    },
+    {
+      "id": "lang-9-1-q10",
+      "topicId": "lang-9-1",
+      "concept": "choose",
+      "difficulty": "hard",
+      "skill": "claims-writing",
+      "prompt": "Which paragraph answers this objection best? “Free buses would cost the city too much.”",
+      "choices": [
+        "“Some say that free buses would cost too much. However, they are wrong, and buses are very good for the environment.”",
+        "“Only people who hate the poor would say that free buses cost too much, and nobody should listen to them.”",
+        "“It is true that free buses would cost too much, and it is hard to know what the city should do about it.”",
+        "“Free buses would cost two million dollars a year. The city now spends three million on parking that they would replace.”"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It accepts the cost, names it, and then puts it beside a larger one. The reader can check both.",
+      "choiceExplanations": [
+        "It changes the subject and does not answer.",
+        "This attacks the critics and not their claim.",
+        "This gives the argument away.",
+        "It accepts the cost, names it, and then puts it beside a larger one. The reader can check both."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one makes the critic’s own subject, money, work for the other side?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Claims and evidence (writing)",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lang-9-1-quick",
+      "courseId": "lang",
+      "unitId": "lang-9",
+      "topicId": "lang-9-1",
+      "title": "Topic 9.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "lang-9-1-q01",
+        "lang-9-1-q02",
+        "lang-9-1-q03"
+      ]
+    },
+    {
+      "id": "lang-9-1-quiz",
+      "courseId": "lang",
+      "unitId": "lang-9",
+      "topicId": "lang-9-1",
+      "title": "Concede, Rebut, Refute topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "lang-9-1-q04",
+        "lang-9-1-q05",
+        "lang-9-1-q06",
+        "lang-9-1-q07",
+        "lang-9-1-q08",
+        "lang-9-1-q09",
+        "lang-9-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "name": {
+      "id": "name",
+      "title": "Three answers to “but”",
+      "section": "name",
+      "topicId": "lang-9-1"
+    },
+    "credit": {
+      "id": "credit",
+      "title": "What giving in can win",
+      "section": "credit",
+      "topicId": "lang-9-1"
+    },
+    "choose": {
+      "id": "choose",
+      "title": "Choosing yours",
+      "section": "choose",
+      "topicId": "lang-9-1"
+    }
+  },
+  "assets": {}
+}
