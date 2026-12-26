@@ -60,6 +60,13 @@ const kit = courseKit({
     "7.10": "Speciation",
     7.11: "Variations in Populations",
     7.12: "Origins of Life on Earth",
+    8.1: "Responses to the Environment",
+    8.2: "Energy Flow Through Ecosystems",
+    8.3: "Population Ecology",
+    8.4: "Effect of Density on Populations",
+    8.5: "Community Ecology",
+    8.6: "Biodiversity",
+    8.7: "Disruptions in Ecosystems",
   },
   frqStyle: {
     exam: "AP Biology",

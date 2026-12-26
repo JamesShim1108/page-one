@@ -98,4 +98,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-biology-unit-7-cheat-sheet/",
     note: "Checked for coverage of the unit’s twelve topics and for exam tips.",
   },
+  {
+    id: "fiveable-8",
+    label: "Fiveable: AP Biology Unit 8 review",
+    url: "https://fiveable.me/ap-bio/unit-8",
+    note: "Checked for common mistakes, such as saying that energy cycles or that growth is fastest at K.",
+  },
+  {
+    id: "albert-8",
+    label: "Albert: AP Biology Unit 8 cheat sheet",
+    url: "https://www.albert.io/blog/ap-biology-unit-8-cheat-sheet/",
+    note: "Checked for coverage of the unit’s seven topics and for exam tips.",
+  },
 ];
