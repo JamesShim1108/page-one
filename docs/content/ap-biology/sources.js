@@ -74,4 +74,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
     note: "Checked for coverage of the unit’s five topics and for exam tips.",
   },
+  {
+    id: "fiveable-6",
+    label: "Fiveable: AP Biology Unit 6 review",
+    url: "https://fiveable.me/ap-bio/unit-6",
+    note: "Checked for common mistakes, such as reversing the default states of the lac and trp operons.",
+  },
+  {
+    id: "albert-6",
+    label: "Albert: AP Biology Unit 6 cheat sheet",
+    url: "https://www.albert.io/blog/ap-biology-unit-6-cheat-sheet/",
+    note: "Checked for coverage of the unit’s eight topics and for exam tips.",
+  },
 ];
