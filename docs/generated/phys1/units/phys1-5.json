@@ -18,20 +18,293 @@
     "number": 5,
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
-    "status": "soon",
-    "description": "",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    {
+      "id": "phys1-5-2",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 2,
+      "code": "5.2",
+      "title": "Connecting Linear and Rotational Motion",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "On a merry-go-round everyone has the same angular velocity. The people at the edge still move faster."
+    },
+    {
+      "id": "phys1-5-3",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 3,
+      "code": "5.3",
+      "title": "Torque",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings."
+    },
+    {
+      "id": "phys1-5-4",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 4,
+      "code": "5.4",
+      "title": "Rotational Inertia",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "A skater with her arms out is harder to spin than the same skater with her arms in. The mass is the same. Its place is not."
+    },
+    {
+      "id": "phys1-5-5",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 5,
+      "code": "5.5",
+      "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "For a ladder, a bridge, or a mobile to stay still, the torques have to cancel, not only the forces."
+    },
+    {
+      "id": "phys1-5-6",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 6,
+      "code": "5.6",
+      "title": "Newton’s Second Law in Rotational Form",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Net torque over rotational inertia gives angular acceleration. It is F = ma with new letters."
+    }
+  ]
 }

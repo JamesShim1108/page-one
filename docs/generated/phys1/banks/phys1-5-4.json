@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-4",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Rotational Inertia",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A skater with her arms out is harder to spin than the same skater with her arms in. The mass is the same. Its place is not."
+  },
+  "framework": null,
+  "contentRevision": "6809505d69eca1f0",
+  "questions": [
+    {
+      "id": "phys1-5-4-q01",
+      "topicId": "phys1-5-4",
+      "concept": "mass",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A 3 kg ball is fixed to a light rod, 2 m from the axis. What is its rotational inertia?",
+      "choices": [
+        "6 kg·m²",
+        "12 kg·m²",
+        "1.5 kg·m²",
+        "36 kg·m²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "I = mr² = 3(2²) = 12 kg·m².",
+      "choiceExplanations": [
+        "This multiplies by the distance only once.",
+        "I = mr² = 3(2²) = 12 kg·m².",
+        "This divides the mass by the distance.",
+        "This squares the mass as well."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which quantity is squared?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-4-q02",
+      "topicId": "phys1-5-4",
+      "concept": "mass",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Four small balls are fixed to a light rod that spins about its center. Which change increases the rotational inertia the most?",
+      "choices": [
+        "Move all the balls to half of their distance from the center.",
+        "Double the mass of every ball.",
+        "Make the rod spin twice as fast.",
+        "Move all the balls to twice their distance from the center."
+      ],
+      "correctAnswer": 3,
+      "explanation": "I = Σmr². Twice the distance makes it 4 times as large.",
+      "choiceExplanations": [
+        "This makes it one fourth as large.",
+        "This makes it 2 times as large.",
+        "The inertia does not depend on the speed.",
+        "I = Σmr². Twice the distance makes it 4 times as large."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare a factor of 2 in m with a factor of 2 in r.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-4-q03",
+      "topicId": "phys1-5-4",
+      "concept": "shapes",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A hoop and a solid disk have the same mass and radius. The same torque acts on each. Which one gains angular speed more quickly?",
+      "choices": [
+        "The disk, because more of its mass is close to the axis",
+        "Neither, because their masses are equal",
+        "Neither, because the torques are equal",
+        "The hoop, because its mass is at the edge"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The disk has the smaller rotational inertia, ½MR² compared with MR², so its angular acceleration is larger.",
+      "choiceExplanations": [
+        "The disk has the smaller rotational inertia, ½MR² compared with MR², so its angular acceleration is larger.",
+        "The way in which the mass is spread out matters.",
+        "The rotational inertias are different.",
+        "Mass at the edge makes it harder to spin, not easier."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which one has the smaller I?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-4-q04",
+      "topicId": "phys1-5-4",
+      "concept": "axis",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A rod has I_cm = 2 kg·m² about its center of mass. Its mass is 3 kg. What is its rotational inertia about a parallel axis that is 2 m away?",
+      "choices": [
+        "12 kg·m²",
+        "8 kg·m²",
+        "14 kg·m²",
+        "10 kg·m²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "I′ = I_cm + Md² = 2 + 3(2²) = 14 kg·m².",
+      "choiceExplanations": [
+        "This is only Md². Add the value about the center of mass.",
+        "Square the 2 m before you multiply by the mass.",
+        "I′ = I_cm + Md² = 2 + 3(2²) = 14 kg·m².",
+        "This subtracts I_cm. Moving the axis away always adds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which term do you have to add to Md²?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-4-q05",
+      "topicId": "phys1-5-4",
+      "concept": "mass",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Two 2 kg balls are at the ends of a light rod that is 3 m long. What is the rotational inertia about one end of the rod?",
+      "choices": [
+        "9 kg·m²",
+        "36 kg·m²",
+        "6 kg·m²",
+        "18 kg·m²"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The ball on the axis adds 0, and the other adds 2(3²) = 18 kg·m².",
+      "choiceExplanations": [
+        "This is the value about the center of the rod.",
+        "One of the balls is on the axis, so it adds nothing.",
+        "This leaves out the square on the distance.",
+        "The ball on the axis adds 0, and the other adds 2(3²) = 18 kg·m²."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How far is each ball from the axis?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-4-q06",
+      "topicId": "phys1-5-4",
+      "concept": "axis",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "About which of these parallel axes does a uniform meterstick have the smallest rotational inertia?",
+      "choices": [
+        "Through one of its ends",
+        "Through the 50 cm mark",
+        "It is the same for all of them.",
+        "Through the 25 cm mark"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Among parallel axes, the one through the center of mass has the smallest rotational inertia.",
+      "choiceExplanations": [
+        "The mass is farther away on average.",
+        "Among parallel axes, the one through the center of mass has the smallest rotational inertia.",
+        "The distance of the mass from the axis changes.",
+        "This is better than the end, but it is not the center of mass."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where is Md² equal to zero?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-4-q07",
+      "topicId": "phys1-5-4",
+      "concept": "shapes",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A skater spins with her arms out and then pulls them in. What happens to her mass and her rotational inertia?",
+      "choices": [
+        "Both get smaller.",
+        "Her mass gets smaller, and her rotational inertia stays the same.",
+        "Her mass stays the same, and her rotational inertia gets smaller.",
+        "Neither of them changes."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The same mass is now closer to the axis.",
+      "choiceExplanations": [
+        "Her mass does not change.",
+        "The opposite is true.",
+        "The same mass is now closer to the axis.",
+        "Her arms are closer to the axis, so r is smaller for them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which of the two depends on where the mass is?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-4-q08",
+      "topicId": "phys1-5-4",
+      "concept": "mass",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Three balls of 1 kg each sit at the points (1, 0), (0, 2), and (−2, 0), in meters. What is the rotational inertia about an axis through the origin, at a right angle to the page?",
+      "choices": [
+        "9 kg·m²",
+        "3 kg·m²",
+        "25 kg·m²",
+        "5 kg·m²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The distances are 1, 2, and 2 m. I = 1 + 4 + 4 = 9 kg·m².",
+      "choiceExplanations": [
+        "The distances are 1, 2, and 2 m. I = 1 + 4 + 4 = 9 kg·m².",
+        "This adds the masses only.",
+        "This squares the sum of the distances. Square each one first.",
+        "This adds the distances without squaring them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Square each distance, and then add.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-5-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-4",
+      "title": "Topic 5.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-5-4-q01",
+        "phys1-5-4-q02",
+        "phys1-5-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-5-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-4",
+      "title": "Rotational Inertia topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-5-4-q04",
+        "phys1-5-4-q05",
+        "phys1-5-4-q06",
+        "phys1-5-4-q07",
+        "phys1-5-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "mass": {
+      "id": "mass",
+      "title": "Far away counts more",
+      "section": "mass",
+      "topicId": "phys1-5-4"
+    },
+    "shapes": {
+      "id": "shapes",
+      "title": "Shapes with the same mass",
+      "section": "shapes",
+      "topicId": "phys1-5-4"
+    },
+    "axis": {
+      "id": "axis",
+      "title": "Move the axis",
+      "section": "axis",
+      "topicId": "phys1-5-4"
+    }
+  },
+  "assets": {}
+}

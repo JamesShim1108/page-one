@@ -1,0 +1,417 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-1",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Defining Simple Harmonic Motion (SHM)",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+  },
+  "framework": null,
+  "contentRevision": "d16d6b3e0a49d8e9",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-7-1",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Defining Simple Harmonic Motion (SHM)",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-7-1-simple-harmonic-motion",
+        "topicId": "phys1-7-1",
+        "term": "Simple harmonic motion",
+        "definition": "Back-and-forth motion in which the restoring force is proportional to the displacement from equilibrium."
+      },
+      {
+        "id": "phys1-7-1-restoring-force",
+        "topicId": "phys1-7-1",
+        "term": "Restoring force",
+        "definition": "A force that points back toward the equilibrium position."
+      },
+      {
+        "id": "phys1-7-1-equilibrium-position",
+        "topicId": "phys1-7-1",
+        "term": "Equilibrium position",
+        "definition": "The position at which the net force on an object is zero."
+      }
+    ],
+    "sections": [
+      {
+        "id": "restoring",
+        "title": "Always back toward the middle",
+        "conceptTitle": "Always back toward the middle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A motion that repeats in equal times is periodic. Simple harmonic motion, or SHM, is a special kind of periodic motion. It needs two things."
+          },
+          {
+            "type": "paragraph",
+            "text": "First, there is an equilibrium position, where the net force is zero. Second, whenever the object is away from it, a restoring force pushes it back, and this force is proportional to the displacement: F = −kx. The minus sign says “back.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "So ma = −kx, and a = −(k/m)x. Far from the middle, the acceleration is large. In the middle, it is zero."
+          },
+          {
+            "type": "graph",
+            "caption": "Restoring force of a spring",
+            "alt": "A straight line through the origin that slopes down from left to right: force against displacement. At x = −0.2 m the force is +20 N, and at x = 0.2 m it is −20 N.",
+            "window": {
+              "x": [
+                -0.27,
+                0.27
+              ],
+              "y": [
+                -27,
+                27
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 0.1,
+              "y": 10
+            },
+            "axisLabels": {
+              "x": "x (m)",
+              "y": "F (N)"
+            },
+            "functions": [
+              {
+                "expr": "-100x",
+                "domain": [
+                  -0.25,
+                  0.25
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  -0.2,
+                  20
+                ],
+                "label": "pushes right",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  0.2,
+                  -20
+                ],
+                "label": "pulls left",
+                "position": "sw"
+              },
+              {
+                "at": [
+                  0,
+                  0
+                ]
+              }
+            ],
+            "interactive": false
+          }
+        ],
+        "takeaway": "F = −kx: proportional, and pointing back."
+      },
+      {
+        "id": "which",
+        "title": "What counts as SHM?",
+        "conceptTitle": "What counts as SHM?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A mass on an ideal spring moves in SHM. A pendulum does too, as long as its swings are small. Gravity gives it a restoring torque that is close to proportional to the angle, up to about 15°."
+          },
+          {
+            "type": "paragraph",
+            "text": "A bouncing ball is periodic, or nearly so, but it is not in SHM. In the air, the force on it is constant and does not depend on its position."
+          },
+          {
+            "type": "sort",
+            "title": "SHM or not?",
+            "prompt": "Ignore friction and air resistance.",
+            "bins": [
+              "SHM",
+              "Not SHM"
+            ],
+            "items": [
+              {
+                "text": "A block on a spring slides back and forth on a smooth table.",
+                "bin": 0,
+                "why": "The spring force is −kx."
+              },
+              {
+                "text": "A ball bounces up and down on a hard floor.",
+                "bin": 1,
+                "why": "The force is constant in the air."
+              },
+              {
+                "text": "A pendulum swings through 5° on each side.",
+                "bin": 0,
+                "why": "The angle is small, so the restoring torque is proportional to it."
+              },
+              {
+                "text": "A car drives around a circular track again and again.",
+                "bin": 1,
+                "why": "It is periodic, but there is no equilibrium position."
+              },
+              {
+                "text": "A mass bobs up and down on a vertical spring.",
+                "bin": 0,
+                "why": "Gravity only moves the equilibrium position. The net force is still proportional to the displacement from it."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A vertical spring",
+            "text": "Hang a mass on a spring, and it settles at a new equilibrium, where kΔx = mg. Measure the displacement from this point, and gravity drops out of the problem."
+          }
+        ],
+        "takeaway": "Look for a force proportional to displacement."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "Zero velocity or zero force?",
+        "body": "A block on a spring moves back and forth.",
+        "transferQuestion": "Where is its velocity zero, and where is the net force on it zero?",
+        "feedback": "The velocity is zero at the two ends, where it turns around. The net force is zero in the middle, where it moves fastest."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert7"
+    ],
+    "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle.",
+    "minutes": 6,
+    "learningGoals": [
+      "7.1.A Describe simple harmonic motion."
+    ],
+    "bigIdea": "Simple harmonic motion happens when the restoring force is proportional to the displacement and points the other way.",
+    "context": "You met the spring force in Unit 2 and spring energy in Unit 3. Now watch what a spring does over time."
+  },
+  "bankPath": "phys1/banks/phys1-7-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert7",
+      "label": "Albert: AP Physics 1 Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a larger amplitude changes the period."
+    }
+  ],
+  "assets": {}
+}

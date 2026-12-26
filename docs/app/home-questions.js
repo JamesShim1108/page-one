@@ -28,6 +28,19 @@ export const HOME_QUESTIONS = [
     ],
   },
   {
+    from: "AP Physics 1",
+    path: "/course/phys1",
+    more: "Open AP Physics 1",
+    text: "One ball is dropped, and another is thrown sideways from the same height at the same moment. Which one lands first?",
+    options: ["The dropped ball", "The thrown ball", "They land together"],
+    correct: 2,
+    notes: [
+      "Its path is shorter, but the thrown ball moves faster along its own path.",
+      "Its extra speed is sideways, and that does not change how it falls.",
+      "Right. Gravity changes only the vertical motion, and that part is the same for both.",
+    ],
+  },
+  {
     from: "AP Statistics",
     path: "/course/stats",
     more: "Open AP Statistics",

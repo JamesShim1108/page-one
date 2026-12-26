@@ -1,0 +1,487 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-6",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 6,
+    "code": "5.6",
+    "title": "Newton’s Second Law in Rotational Form",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Net torque over rotational inertia gives angular acceleration. It is F = ma with new letters."
+  },
+  "framework": null,
+  "contentRevision": "13cfe6aadcd50ffc",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-5-6",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 6,
+    "code": "5.6",
+    "title": "Newton’s Second Law in Rotational Form",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-5-6-newton-s-second-law-for-rotation",
+        "topicId": "phys1-5-6",
+        "term": "Newton’s second law for rotation",
+        "definition": "The angular acceleration of a rigid system equals the net torque on it divided by its rotational inertia."
+      }
+    ],
+    "sections": [
+      {
+        "id": "law",
+        "title": "The rotational second law",
+        "conceptTitle": "The rotational second law",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The angular acceleration of a rigid system is the net torque divided by its rotational inertia: α = τ_net/I. Twice the torque gives twice the angular acceleration. Twice the inertia gives half of it."
+          },
+          {
+            "type": "paragraph",
+            "text": "A disk of mass 4 kg and radius 0.5 m has I = ½(4)(0.25) = 0.5 kg·m². Pull a string that is wrapped around its rim with 6 N. The torque is 0.5(6) = 3 N·m, and α = 3/0.5 = 6 rad/s²."
+          },
+          {
+            "type": "table",
+            "caption": "One law, two forms",
+            "columns": [
+              "Along a line",
+              "Rotation"
+            ],
+            "rows": [
+              [
+                "Net force F_net",
+                "Net torque τ_net"
+              ],
+              [
+                "Mass m",
+                "Rotational inertia I"
+              ],
+              [
+                "Acceleration a",
+                "Angular acceleration α"
+              ],
+              [
+                "a = F_net/m",
+                "α = τ_net/I"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which change makes α larger?",
+            "prompt": "A string pulls on the rim of a disk.",
+            "bins": [
+              "α grows",
+              "α falls"
+            ],
+            "items": [
+              {
+                "text": "Pull twice as hard.",
+                "bin": 0,
+                "why": "Twice the torque."
+              },
+              {
+                "text": "Glue heavy putty to the rim.",
+                "bin": 1,
+                "why": "The rotational inertia grows."
+              },
+              {
+                "text": "Move the string to a smaller drum on the same disk.",
+                "bin": 1,
+                "why": "The lever arm is shorter, so the torque is smaller."
+              },
+              {
+                "text": "Drill holes near the rim.",
+                "bin": 0,
+                "why": "Less mass far from the axis means less inertia."
+              }
+            ]
+          }
+        ],
+        "takeaway": "α = τ_net/I."
+      },
+      {
+        "id": "pulley",
+        "title": "A pulley with mass",
+        "conceptTitle": "A pulley with mass",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In Unit 2 pulleys had no mass, and the tension was the same on both sides. A real pulley needs a net torque to start turning, so the tensions on its two sides are different."
+          },
+          {
+            "type": "paragraph",
+            "text": "A bucket of mass m hangs from a string that is wrapped around a disk of mass M and radius R. For the bucket: mg − F_T = ma. For the disk: F_T R = ½MR²α. The string does not slip, so a = Rα. The disk equation becomes F_T = ½Ma. Put it into the first one: a = mg/(m + ½M)."
+          },
+          {
+            "type": "graph",
+            "caption": "How a heavy pulley slows the bucket",
+            "alt": "A curve of the bucket’s acceleration against the mass of the disk, for a 2 kg bucket. It starts at 10 meters per second squared when the disk has no mass and falls as the disk gets heavier: about 5 at 4 kg.",
+            "window": {
+              "x": [
+                0,
+                13
+              ],
+              "y": [
+                0,
+                12
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 2,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "M (kg)",
+              "y": "a (m/s²)"
+            },
+            "functions": [
+              {
+                "expr": "20/(2 + x/2)",
+                "domain": [
+                  0,
+                  13
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  10
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "at": [
+                  12,
+                  2.5
+                ]
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "callout",
+            "title": "The tension is not mg",
+            "text": "If F_T were equal to mg, the bucket would not speed up. While it falls faster and faster, the tension is less than mg."
+          },
+          {
+            "type": "order",
+            "title": "Solve a problem with a real pulley",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Draw the forces on the hanging object and on the pulley",
+              "Write ΣF = ma for the hanging object",
+              "Write Στ = Iα for the pulley",
+              "Link the two with a = Rα",
+              "Solve for the acceleration, and then for the tension"
+            ],
+            "why": "Two objects give two equations. The condition of no slipping gives the third."
+          }
+        ],
+        "takeaway": "Different tensions turn a real pulley."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Classic puzzle",
+        "title": "The falling rod",
+        "body": "A rod is held level by a hinge at one end and is let go. A coin lies on the free end.",
+        "transferQuestion": "Which one falls faster at the first moment, the end of the rod or the coin?",
+        "feedback": "The end of the rod. τ = Mg(L/2) and I = ⅓ML² give α = 3g/(2L), so the end has the acceleration 1.5g. The coin has only g and is left behind."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert5"
+    ],
+    "summary": "Net torque over rotational inertia gives angular acceleration. It is F = ma with new letters.",
+    "minutes": 9,
+    "learningGoals": [
+      "5.6.A Describe the conditions under which a system’s angular velocity changes."
+    ],
+    "bigIdea": "α = τ_net/I.",
+    "context": "You can add torques, and you know rotational inertia. Put them together."
+  },
+  "bankPath": "phys1/banks/phys1-5-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert5",
+      "label": "Albert: AP Physics 1 Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians."
+    }
+  ],
+  "assets": {}
+}

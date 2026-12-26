@@ -1,0 +1,526 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-3",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Torque",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings."
+  },
+  "framework": null,
+  "contentRevision": "84027443c7cf2f54",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-5-3",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Torque",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-5-3-torque",
+        "topicId": "phys1-5-3",
+        "term": "Torque",
+        "definition": "The turning effect of a force about an axis: τ = rF sin θ, in N·m."
+      },
+      {
+        "id": "phys1-5-3-lever-arm",
+        "topicId": "phys1-5-3",
+        "term": "Lever arm",
+        "definition": "The shortest distance from the axis to the line along which a force acts."
+      },
+      {
+        "id": "phys1-5-3-force-diagram",
+        "topicId": "phys1-5-3",
+        "term": "Force diagram",
+        "definition": "A drawing of an extended object that shows each force at the point where it acts."
+      }
+    ],
+    "sections": [
+      {
+        "id": "define",
+        "title": "Force, distance, and angle",
+        "conceptTitle": "Force, distance, and angle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Torque is the turning effect of a force: τ = rF sin θ. Here r is the distance from the axis to the point where the force acts, and θ is the angle between the force and the line from the axis to that point. The unit is N·m."
+          },
+          {
+            "type": "paragraph",
+            "text": "Only the part of the force at a right angle to this line turns the object. Push straight toward the hinge of a door, and you get no torque at all."
+          },
+          {
+            "type": "graph",
+            "caption": "Push on a wrench",
+            "alt": "A wrench 0.3 m long lies along a line from a bolt on the left to its end on the right. An arrow for a force of 50 N starts at the end. A slider changes the angle of the force from 10 to 90 degrees.",
+            "window": {
+              "x": [
+                -0.06,
+                0.62
+              ],
+              "y": [
+                -0.1,
+                0.3
+              ]
+            },
+            "height": 290,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  0.3,
+                  0
+                ],
+                "color": 4,
+                "label": "r = 0.3 m",
+                "labelAt": 0.13,
+                "labelPosition": "s"
+              },
+              {
+                "from": [
+                  0.3,
+                  0
+                ],
+                "to": [
+                  "0.3 + 0.22*cos(d*pi/180)",
+                  "0.22*sin(d*pi/180)"
+                ],
+                "arrow": true
+              },
+              {
+                "from": [
+                  0.3,
+                  0
+                ],
+                "to": [
+                  0.58,
+                  0
+                ],
+                "dashed": true,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "label": "axis",
+                "position": "n"
+              },
+              {
+                "at": [
+                  0.3,
+                  0
+                ]
+              },
+              {
+                "mark": false,
+                "at": [
+                  "0.3 + 0.22*cos(d*pi/180)",
+                  "0.22*sin(d*pi/180)"
+                ],
+                "label": "50 N",
+                "position": "ne"
+              }
+            ],
+            "sliders": [
+              {
+                "name": "d",
+                "min": 10,
+                "max": 90,
+                "step": 10,
+                "value": 90,
+                "label": "Angle of the force (°)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At 90°, τ = 0.3(50) = 15 N·m. At 30°, only half of the force counts, and τ = 7.5 N·m."
+          }
+        ],
+        "takeaway": "τ = rF sin θ."
+      },
+      {
+        "id": "lever",
+        "title": "The lever arm",
+        "conceptTitle": "The lever arm",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "There is a second way to see it. Extend the force into a long line. The shortest distance from the axis to this line is the lever arm. Torque is the force times the lever arm. A force whose line passes through the axis has a lever arm of zero."
+          },
+          {
+            "type": "paragraph",
+            "text": "Both ways give the same number, because the lever arm is r sin θ. Use the one that is easier to see in the picture."
+          },
+          {
+            "type": "callout",
+            "title": "Measure from the axis",
+            "text": "Measure r from the axis of rotation, not from the end of the beam or from the center of mass. If you choose another axis, every torque changes."
+          },
+          {
+            "type": "sort",
+            "title": "Which way does it turn?",
+            "prompt": "A seesaw pivots at its center. Decide what each force tends to do.",
+            "bins": [
+              "Counterclockwise",
+              "Clockwise",
+              "No torque"
+            ],
+            "items": [
+              {
+                "text": "A child sits on the left end.",
+                "bin": 0,
+                "why": "A downward force on the left turns the seesaw counterclockwise."
+              },
+              {
+                "text": "A child sits on the right end.",
+                "bin": 1,
+                "why": "A downward force on the right turns it clockwise."
+              },
+              {
+                "text": "The pivot pushes up at the center.",
+                "bin": 2,
+                "why": "The force acts at the axis, so r = 0."
+              },
+              {
+                "text": "You push up on the right end.",
+                "bin": 0,
+                "why": "An upward force on the right has the same turning direction as a downward one on the left."
+              },
+              {
+                "text": "The weight of a uniform board acts at the center.",
+                "bin": 2,
+                "why": "The weight acts at the axis."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Torque = force × lever arm."
+      },
+      {
+        "id": "diagram",
+        "title": "Force diagrams",
+        "conceptTitle": "Force diagrams",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For rotation, a dot is not enough, because it matters where a force acts. Draw the object itself, mark the axis, and start each arrow at the point where the force acts. This is called a force diagram."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gravity acts at the center of mass. For a uniform beam, that is the middle. Do not leave it out. The weight of the beam is the torque that is forgotten most often."
+          }
+        ],
+        "takeaway": "Show where each force acts."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "A stuck bolt",
+        "body": "You cannot loosen a bolt with a 20 cm wrench, although you push as hard as you can.",
+        "transferQuestion": "What helps, without pushing harder?",
+        "feedback": "A longer wrench, and a push at a right angle to it. With 40 cm in place of 20 cm, the same force gives twice the torque."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert5"
+    ],
+    "summary": "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings.",
+    "minutes": 8,
+    "learningGoals": [
+      "5.3.A Identify the torques on a rigid system.",
+      "5.3.B Describe the torques on a rigid system."
+    ],
+    "bigIdea": "A torque depends on how hard you push, how far from the axis, and at what angle.",
+    "context": "Forces change motion along a line. Torques change rotation."
+  },
+  "bankPath": "phys1/banks/phys1-5-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert5",
+      "label": "Albert: AP Physics 1 Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians."
+    }
+  ],
+  "assets": {}
+}

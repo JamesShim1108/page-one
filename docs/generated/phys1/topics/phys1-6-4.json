@@ -1,0 +1,484 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-4",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 4,
+    "code": "6.4",
+    "title": "Conservation of Angular Momentum",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Pull your arms in on a spinning chair, and you speed up. Nobody pushed you."
+  },
+  "framework": null,
+  "contentRevision": "1105c1e59e09be80",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-6-4",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 4,
+    "code": "6.4",
+    "title": "Conservation of Angular Momentum",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-6-4-conservation-of-angular-momentum",
+        "topicId": "phys1-6-4",
+        "term": "Conservation of angular momentum",
+        "definition": "The total angular momentum of a system stays constant if the net external torque on it is zero."
+      }
+    ],
+    "sections": [
+      {
+        "id": "shape",
+        "title": "Change the shape",
+        "conceptTitle": "Change the shape",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A skater spins with her arms out. She pulls them in. Her rotational inertia falls, and no outside torque acts on her, so Iω cannot change. ω has to grow: I₁ω₁ = I₂ω₂."
+          },
+          {
+            "type": "graph",
+            "caption": "Arms in, spin up",
+            "alt": "A curve of angular velocity against rotational inertia. The product of the two is 8 at every point: 2 rad/s at 4 kg·m², 4 rad/s at 2, and 8 rad/s at 1. A slider moves a point along the curve.",
+            "window": {
+              "x": [
+                0,
+                5
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "I (kg·m²)",
+              "y": "ω (rad/s)"
+            },
+            "functions": [
+              {
+                "expr": "8/x",
+                "domain": [
+                  0.95,
+                  4.8
+                ]
+              }
+            ],
+            "regions": [
+              {
+                "expr": "8/q",
+                "base": "0",
+                "from": 0,
+                "to": "q"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "q",
+                  "8/q"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "q",
+                "min": 1,
+                "max": 4,
+                "step": 0.25,
+                "value": 4,
+                "label": "Rotational inertia (kg·m²)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The area of the shaded rectangle is L = Iω. It is 8 kg·m²/s for every position of the slider."
+          },
+          {
+            "type": "callout",
+            "title": "The kinetic energy is not the same",
+            "text": "K_rot = ½Iω² = L²/(2I). When I falls to half, K_rot doubles. The skater’s muscles do work as she pulls her arms in, and that is where the energy comes from."
+          }
+        ],
+        "takeaway": "Smaller I, larger ω, same L."
+      },
+      {
+        "id": "collide",
+        "title": "Rotational collisions",
+        "conceptTitle": "Rotational collisions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Drop a disk at rest onto a turning disk. Friction between them brings them to one angular velocity. The friction torques are internal, so I₁ω₁ = (I₁ + I₂)ω. Kinetic energy is lost, as in every collision in which things stick."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 25 kg child stands at rest at the edge of a merry-go-round that turns freely, with I = 100 kg·m² and ω = 3 rad/s, and steps on 2 m from the center. L = 300. Now I = 100 + 25(4) = 200 kg·m², so ω = 1.5 rad/s."
+          },
+          {
+            "type": "order",
+            "title": "Solve a problem with angular momentum",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Choose the system and the axis",
+              "Check that the net external torque about this axis is zero",
+              "Write L before as a sum over all parts",
+              "Write L after with the new rotational inertia",
+              "Set the two equal, and solve for ω"
+            ],
+            "why": "The axis matters. A force of the axle may act on the system, but it has no torque about the axle."
+          }
+        ],
+        "takeaway": "Σ L before = Σ L after."
+      },
+      {
+        "id": "system",
+        "title": "Which system?",
+        "conceptTitle": "Which system?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Two parts of a system give each other equal and opposite angular impulses, so the total does not change. The angular momentum of a system changes only if an outside torque acts."
+          },
+          {
+            "type": "sort",
+            "title": "Is the angular momentum of the system constant?",
+            "prompt": "Look for a net external torque.",
+            "bins": [
+              "Constant",
+              "Changes"
+            ],
+            "items": [
+              {
+                "text": "A diver tucks in the air. System: the diver.",
+                "bin": 0,
+                "why": "Gravity acts at the center of mass and has no torque about it."
+              },
+              {
+                "text": "Two disks rub until they turn together. System: both disks.",
+                "bin": 0,
+                "why": "The friction torques are internal."
+              },
+              {
+                "text": "Two disks rub until they turn together. System: the lower disk.",
+                "bin": 1,
+                "why": "The upper disk exerts a torque from outside."
+              },
+              {
+                "text": "A wheel slows because of friction at its axle. System: the wheel.",
+                "bin": 1,
+                "why": "The axle exerts a torque from outside."
+              },
+              {
+                "text": "A person on a turning platform walks toward its center. System: the person and the platform.",
+                "bin": 0,
+                "why": "The forces between them are internal."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Only an outside torque changes L."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Real world",
+        "title": "A star shrinks",
+        "body": "At the end of its life, a large star’s core can collapse from thousands of kilometers to about 10 km.",
+        "transferQuestion": "Why do such collapsed stars spin many times each second?",
+        "feedback": "The rotational inertia depends on the square of the radius, so it falls by a huge factor. With the same angular momentum, ω grows by that factor."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert6"
+    ],
+    "summary": "Pull your arms in on a spinning chair, and you speed up. Nobody pushed you.",
+    "minutes": 9,
+    "learningGoals": [
+      "6.4.A Use the conservation of angular momentum to describe a system.",
+      "6.4.B Explain how the choice of a system decides whether its angular momentum changes."
+    ],
+    "bigIdea": "If the net external torque on a system is zero, its angular momentum stays the same, even if its shape changes.",
+    "context": "No net force means constant momentum. No net torque means constant angular momentum."
+  },
+  "bankPath": "phys1/banks/phys1-6-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert6",
+      "label": "Albert: AP Physics 1 Unit 6 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-6-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a heavier object rolls down a ramp faster."
+    }
+  ],
+  "assets": {}
+}

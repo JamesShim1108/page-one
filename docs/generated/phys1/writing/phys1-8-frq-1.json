@@ -1,0 +1,359 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-8-frq-1",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "exerciseType": "frq",
+    "promptTitle": "Qualitative and quantitative translation, 8 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (8 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) A small stone is placed in the boat, and the boat still floats. What happens to the buoyant force on the boat? Explain in words, with reference to the forces on the boat.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-8-3",
+            "sectionId": "float",
+            "label": "Float, sink, or hang"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) What happens to the depth d? Explain without an equation.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-8-3",
+            "sectionId": "source",
+            "label": "Where the force comes from"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Derive an expression for d in terms of M, ρ, and A for the empty boat. Begin with a fundamental principle.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-8-3",
+            "sectionId": "float",
+            "label": "Float, sink, or hang"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Is your expression consistent with your answer to (a) (ii)? Explain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-8-3",
+            "sectionId": "float",
+            "label": "Float, sink, or hang"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) The boat with the stone is moved to a tub of salt water, which is denser. Does it float higher, lower, or at the same level? Use your expression.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-8-3",
+            "sectionId": "float",
+            "label": "Float, sink, or hang"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Grows",
+        "points": 1,
+        "guidance": "Earn the point for saying that the buoyant force grows."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Balance",
+        "points": 1,
+        "guidance": "Earn the point for saying that the boat is again at rest, so the buoyant force has to balance a larger weight."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Deeper, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that d grows, because the boat has to push aside more water to get a larger buoyant force."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Balance",
+        "points": 1,
+        "guidance": "Earn the point for writing ΣF = 0, or F_B = Mg."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Buoyant force",
+        "points": 1,
+        "guidance": "Earn the point for F_B = ρ(Ad)g."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for d = M/(ρA)."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Consistent",
+        "points": 1,
+        "guidance": "Earn the point for pointing out that d is proportional to the mass, so more mass means a greater depth."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Higher, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that it floats higher because ρ is in the bottom of the fraction, so d is smaller."
+      }
+    ],
+    "modelResponse": "(a) (i) The buoyant force grows. The boat with the stone is heavier. It is at rest again, so the buoyant force has to be as large as the new, larger weight.\n\n(a) (ii) d grows. The buoyant force is the weight of the water that is pushed aside, so the boat has to push aside more water. It sinks until it does.\n\n(b) (i) The boat is at rest, so F_B = Mg. The water that is pushed aside has the volume Ad, so ρ(Ad)g = Mg, and d = M/(ρA).\n\n(c) (i) Yes. d is proportional to the total mass. When the stone is added, the mass grows, and d grows.\n\n(d) (i) It floats higher. ρ is in the denominator of d = M/(ρA), so a larger density gives a smaller depth.",
+    "alternateModel": "In (b), you may use pressure: the water pushes up on the bottom with the gauge pressure ρgd on the area A, and this balances Mg.",
+    "commonErrors": [
+      "Using the density of the boat in the buoyant force.",
+      "Saying that the buoyant force falls in salt water because less of the boat is under the surface. It still equals the weight.",
+      "Using the full height of the boat in place of d."
+    ],
+    "title": "A toy boat in the tub",
+    "headline": "Explain why a boat sinks deeper, and then show how much.",
+    "prompt": "A toy boat has flat, vertical sides. Its bottom is a rectangle with the area A. The boat has the mass M and floats at rest in water with the density ρ. The depth of its bottom below the surface is d."
+  }
+}

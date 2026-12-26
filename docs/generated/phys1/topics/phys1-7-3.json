@@ -1,0 +1,503 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-3",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Representing and Analyzing SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest."
+  },
+  "framework": null,
+  "contentRevision": "b5fdf4d9ad572019",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-7-3",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Representing and Analyzing SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-7-3-amplitude",
+        "topicId": "phys1-7-3",
+        "term": "Amplitude",
+        "definition": "The largest displacement from the equilibrium position."
+      }
+    ],
+    "sections": [
+      {
+        "id": "position",
+        "title": "The position curve",
+        "conceptTitle": "The position curve",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In SHM, the position follows a cosine or a sine: x = A cos(2πft) or x = A sin(2πft). A is the amplitude, the largest displacement from equilibrium."
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the cosine if the object is let go from its farthest point at t = 0. Use the sine if it passes through equilibrium in the positive direction at t = 0."
+          },
+          {
+            "type": "graph",
+            "caption": "Position in SHM",
+            "alt": "A cosine curve of position against time. One slider sets the amplitude from 1 to 5 cm, and another sets the period from 1 to 4 s.",
+            "window": {
+              "x": [
+                0,
+                8.4
+              ],
+              "y": [
+                -6,
+                6
+              ]
+            },
+            "height": 300,
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "t (s)",
+              "y": "x (cm)"
+            },
+            "functions": [
+              {
+                "expr": "a*cos(2*pi*x/p)",
+                "domain": [
+                  0,
+                  8.4
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "a",
+                "min": 1,
+                "max": 5,
+                "step": 0.5,
+                "value": 4,
+                "label": "Amplitude (cm)"
+              },
+              {
+                "name": "p",
+                "min": 1,
+                "max": 4,
+                "step": 0.5,
+                "value": 2,
+                "label": "Period (s)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Change the amplitude, and the peaks grow taller, but they stay at the same times. Change the period, and the curve stretches sideways."
+          },
+          {
+            "type": "callout",
+            "title": "Put your calculator in radians",
+            "text": "The 2πft in the equation is an angle in radians. In degree mode, every answer will be wrong."
+          }
+        ],
+        "takeaway": "x = A cos(2πft) from the farthest point."
+      },
+      {
+        "id": "three",
+        "title": "Position, velocity, and acceleration",
+        "conceptTitle": "Position, velocity, and acceleration",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The velocity is the slope of the position graph. At the ends the graph is flat, so v = 0. In the middle the graph is steepest, so the speed is greatest. The acceleration is a = −(k/m)x: largest at the ends, zero in the middle, and always toward the middle."
+          },
+          {
+            "type": "graph",
+            "caption": "One cycle, three curves",
+            "alt": "Three curves for one period of 4 s, each scaled to the same height. Position x is a cosine: it starts at its highest value. Velocity v starts at zero, goes down to its lowest value at 1 s, and is zero at 2 s. Acceleration a is the mirror image of x: it starts at its lowest value.",
+            "window": {
+              "x": [
+                0,
+                4.6
+              ],
+              "y": [
+                -1.35,
+                1.35
+              ]
+            },
+            "height": 300,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "tickLabels": false,
+            "axisLabels": {
+              "x": "t",
+              "y": "scaled"
+            },
+            "functions": [
+              {
+                "expr": "cos(pi*x/2)",
+                "domain": [
+                  0,
+                  4
+                ],
+                "label": "x",
+                "labelAt": 0.2,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "-sin(pi*x/2)",
+                "domain": [
+                  0,
+                  4
+                ],
+                "color": 2,
+                "label": "v",
+                "labelAt": 3.2,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "-cos(pi*x/2)",
+                "domain": [
+                  0,
+                  4
+                ],
+                "color": 3,
+                "dashed": true,
+                "label": "a",
+                "labelAt": 2,
+                "labelPosition": "n"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "table",
+            "caption": "Three places in the motion",
+            "columns": [
+              "Position",
+              "Speed",
+              "Size of force and acceleration"
+            ],
+            "rows": [
+              [
+                "Farthest right, x = +A",
+                "Zero",
+                "Largest, to the left"
+              ],
+              [
+                "Middle, x = 0",
+                "Largest",
+                "Zero"
+              ],
+              [
+                "Farthest left, x = −A",
+                "Zero",
+                "Largest, to the right"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Stopped does not mean no force",
+            "text": "At the ends the object stops for an instant, and the force on it is as large as it ever gets. It is the same idea as the ball at the top of a throw."
+          }
+        ],
+        "takeaway": "Ends: v = 0, a largest. Middle: v largest, a = 0."
+      },
+      {
+        "id": "read",
+        "title": "Read a graph",
+        "conceptTitle": "Read a graph",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To find the period, measure from one peak to the next. To find the amplitude, measure from the middle to a peak, not from the lowest point to the highest."
+          },
+          {
+            "type": "sort",
+            "title": "Where is it?",
+            "prompt": "A block starts at x = +A at t = 0 and has the period T.",
+            "bins": [
+              "At x = +A",
+              "At x = 0",
+              "At x = −A"
+            ],
+            "items": [
+              {
+                "text": "At t = T/2",
+                "bin": 2,
+                "why": "Half a cycle takes it to the other end."
+              },
+              {
+                "text": "At t = T/4",
+                "bin": 1,
+                "why": "A quarter of a cycle takes it to the middle."
+              },
+              {
+                "text": "At t = T",
+                "bin": 0,
+                "why": "It is back at the start."
+              },
+              {
+                "text": "At t = 3T/4",
+                "bin": 1,
+                "why": "It passes the middle again, now in the positive direction."
+              },
+              {
+                "text": "At t = 5T/2",
+                "bin": 2,
+                "why": "Two full cycles and one half."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In one full cycle, the object travels a distance of 4A. Its displacement is zero."
+          }
+        ],
+        "takeaway": "One cycle covers a distance of 4A."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Same idea, new place",
+        "title": "A circle seen from the side",
+        "body": "A point moves around a circle at a constant speed. A light shines from the side, and its shadow falls on a wall.",
+        "transferQuestion": "What kind of motion does the shadow have?",
+        "feedback": "Simple harmonic motion. The x-value of the point is A cos(2πft). That is why the period of a spring contains 2π."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert7"
+    ],
+    "summary": "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest.",
+    "minutes": 10,
+    "learningGoals": [
+      "7.3.A Describe the displacement, velocity, and acceleration of an object in SHM."
+    ],
+    "bigIdea": "x is a sine or cosine curve. v is its slope. a always has the opposite sign of x.",
+    "context": "You know how long a cycle takes. Now look at what happens inside it."
+  },
+  "bankPath": "phys1/banks/phys1-7-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert7",
+      "label": "Albert: AP Physics 1 Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a larger amplitude changes the period."
+    }
+  ],
+  "assets": {}
+}

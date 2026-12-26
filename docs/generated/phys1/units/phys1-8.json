@@ -18,20 +18,215 @@
     "number": 8,
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
-    "status": "soon",
-    "description": "",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    {
+      "id": "phys1-8-2",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 2,
+      "code": "8.2",
+      "title": "Pressure",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter."
+    },
+    {
+      "id": "phys1-8-3",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 3,
+      "code": "8.3",
+      "title": "Fluids and Newton’s Laws",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "A steel ship floats, and a steel nail sinks. The difference is how much water each one pushes aside."
+    },
+    {
+      "id": "phys1-8-4",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 4,
+      "code": "8.4",
+      "title": "Fluids and Conservation Laws",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Put your thumb over the end of a hose, and the water shoots out. Two conservation laws explain it."
+    }
+  ]
 }

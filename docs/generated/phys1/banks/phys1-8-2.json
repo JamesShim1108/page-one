@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-2",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 2,
+    "code": "8.2",
+    "title": "Pressure",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter."
+  },
+  "framework": null,
+  "contentRevision": "21e50eada252cbf1",
+  "questions": [
+    {
+      "id": "phys1-8-2-q01",
+      "topicId": "phys1-8-2",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A box with a weight of 200 N stands on a side with an area of 0.50 m². What pressure does it exert on the floor?",
+      "choices": [
+        "100 Pa",
+        "400 Pa",
+        "4,000 Pa",
+        "200 Pa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P = F/A = 200/0.50 = 400 Pa.",
+      "choiceExplanations": [
+        "This multiplies the weight by the area.",
+        "P = F/A = 200/0.50 = 400 Pa.",
+        "This multiplies by 10 as well. The weight is given already.",
+        "This would be right for an area of 1 m²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the force by the area.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-2-q02",
+      "topicId": "phys1-8-2",
+      "concept": "depth",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the gauge pressure at a depth of 5 m in fresh water?",
+      "choices": [
+        "5,000 Pa",
+        "150,000 Pa",
+        "500 Pa",
+        "50,000 Pa"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ρgh = 1,000(10)(5) = 50,000 Pa.",
+      "choiceExplanations": [
+        "This is ρh. Multiply by g as well.",
+        "This is the absolute pressure, which includes the air.",
+        "Check the zeros: 1,000 × 10 × 5.",
+        "ρgh = 1,000(10)(5) = 50,000 Pa."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Gauge pressure leaves out the pressure of the air.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-2-q03",
+      "topicId": "phys1-8-2",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A narrow vase and a wide bowl are both filled with water to a depth of 20 cm. How do the pressures at the bottom compare?",
+      "choices": [
+        "It is the same, because the depth is the same.",
+        "It is greater in the vase, because its walls are close together.",
+        "It is zero in both, because the water is at rest.",
+        "It is greater in the bowl, because the bowl holds more water."
+      ],
+      "correctAnswer": 0,
+      "explanation": "P = P₀ + ρgh does not contain the width of the container.",
+      "choiceExplanations": [
+        "P = P₀ + ρgh does not contain the width of the container.",
+        "The walls do not change the pressure at a given depth.",
+        "Water at rest still pushes.",
+        "The additional water rests on a larger area."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantities appear in ρgh?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-2-q04",
+      "topicId": "phys1-8-2",
+      "concept": "depth",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A diver swims down in a lake until the absolute pressure is three times the pressure of the air, 1.0 × 10⁵ Pa. How deep is the diver?",
+      "choices": [
+        "30 m",
+        "10 m",
+        "20 m",
+        "2 m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ρgh = 3.0 × 10⁵ − 1.0 × 10⁵ = 2.0 × 10⁵ Pa, so h = 20 m.",
+      "choiceExplanations": [
+        "The air already gives one of the three. The water adds only two.",
+        "There the absolute pressure is twice that of the air.",
+        "ρgh = 3.0 × 10⁵ − 1.0 × 10⁵ = 2.0 × 10⁵ Pa, so h = 20 m.",
+        "This divides by 100,000 in place of ρg = 10,000."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How much of the pressure comes from the water?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-2-q05",
+      "topicId": "phys1-8-2",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Why does a sharp knife cut better than a dull one with the same push?",
+      "choices": [
+        "The sharp edge makes the force larger.",
+        "The sharp edge has more mass behind it.",
+        "The sharp edge lowers the pressure.",
+        "The sharp edge has less area, so the pressure is greater."
+      ],
+      "correctAnswer": 3,
+      "explanation": "P = F/A. The same force on a smaller area gives a larger pressure.",
+      "choiceExplanations": [
+        "The push is the same.",
+        "The mass does not matter here.",
+        "A smaller area makes the pressure larger.",
+        "P = F/A. The same force on a smaller area gives a larger pressure."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What changes when the edge is sharpened?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-2-q06",
+      "topicId": "phys1-8-2",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which statement about pressure in a fluid at rest is correct?",
+      "choices": [
+        "It is a vector that always points down.",
+        "It is a scalar that grows with depth.",
+        "It is a scalar that is the same at every depth.",
+        "It is a vector that points away from the walls."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The force on a small surface points into the surface, whichever way it faces. Pressure itself has only a size.",
+      "choiceExplanations": [
+        "Pressure is a scalar. The fluid pushes on every surface that it touches.",
+        "The force on a small surface points into the surface, whichever way it faces. Pressure itself has only a size.",
+        "It is a scalar, but it grows with depth.",
+        "The force on a wall has a direction, but the pressure does not."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Two questions: does it have a direction, and does it depend on depth?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-2-q07",
+      "topicId": "phys1-8-2",
+      "concept": "depth",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A dam holds back a lake. Why is the dam built thicker at the bottom?",
+      "choices": [
+        "The water at the bottom is much denser.",
+        "The bottom of the dam has a smaller area.",
+        "The pressure of the water is greater at the bottom.",
+        "The water at the bottom moves faster."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The pressure grows with depth, so the force on each square meter is greatest at the bottom.",
+      "choiceExplanations": [
+        "Water hardly compresses.",
+        "The area is not the reason.",
+        "The pressure grows with depth, so the force on each square meter is greatest at the bottom.",
+        "The water is nearly at rest."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How does ρgh change along the wall?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-2-q08",
+      "topicId": "phys1-8-2",
+      "concept": "depth",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A layer of oil 0.50 m thick (ρ = 800 kg/m³) floats on 1.0 m of water in an open tank. What is the gauge pressure at the bottom?",
+      "choices": [
+        "14,000 Pa",
+        "15,000 Pa",
+        "12,000 Pa",
+        "10,000 Pa"
+      ],
+      "correctAnswer": 0,
+      "explanation": "800(10)(0.50) + 1,000(10)(1.0) = 4,000 + 10,000 = 14,000 Pa.",
+      "choiceExplanations": [
+        "800(10)(0.50) + 1,000(10)(1.0) = 4,000 + 10,000 = 14,000 Pa.",
+        "This uses the density of water for both layers.",
+        "This uses the density of oil for both layers.",
+        "This leaves out the oil."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Add the pressure of each layer.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-8-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-2",
+      "title": "Topic 8.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-8-2-q01",
+        "phys1-8-2-q02",
+        "phys1-8-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-8-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-2",
+      "title": "Pressure topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-8-2-q04",
+        "phys1-8-2-q05",
+        "phys1-8-2-q06",
+        "phys1-8-2-q07",
+        "phys1-8-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "define": {
+      "id": "define",
+      "title": "Force spread over an area",
+      "section": "define",
+      "topicId": "phys1-8-2"
+    },
+    "depth": {
+      "id": "depth",
+      "title": "Deeper means more",
+      "section": "depth",
+      "topicId": "phys1-8-2"
+    },
+    "shape": {
+      "id": "shape",
+      "title": "The shape does not matter",
+      "section": "shape",
+      "topicId": "phys1-8-2"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,412 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-1",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Internal Structure and Density",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+  },
+  "framework": null,
+  "contentRevision": "ed1833d5f510a541",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-8-1",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Internal Structure and Density",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-8-1-fluid",
+        "topicId": "phys1-8-1",
+        "term": "Fluid",
+        "definition": "A substance with no fixed shape: a liquid or a gas."
+      },
+      {
+        "id": "phys1-8-1-density",
+        "topicId": "phys1-8-1",
+        "term": "Density",
+        "definition": "Mass divided by volume, in kg/m³."
+      },
+      {
+        "id": "phys1-8-1-ideal-fluid",
+        "topicId": "phys1-8-1",
+        "term": "Ideal fluid",
+        "definition": "A model of a fluid that cannot be compressed and has no viscosity."
+      },
+      {
+        "id": "phys1-8-1-viscosity",
+        "topicId": "phys1-8-1",
+        "term": "Viscosity",
+        "definition": "The internal friction of a fluid as it flows."
+      }
+    ],
+    "sections": [
+      {
+        "id": "fluids",
+        "title": "What makes a fluid?",
+        "conceptTitle": "What makes a fluid?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a solid, the atoms are held in place by their neighbors. In a liquid, they stay close together but can slide past each other. In a gas, they are far apart and hardly touch. These different interactions explain why solids keep their shape and why liquids and gases do not."
+          },
+          {
+            "type": "paragraph",
+            "text": "A fluid is a substance with no fixed shape. Liquids and gases are both fluids."
+          },
+          {
+            "type": "sort",
+            "title": "Solid, liquid, or gas?",
+            "prompt": "Match the description of the particles.",
+            "bins": [
+              "Solid",
+              "Liquid",
+              "Gas"
+            ],
+            "items": [
+              {
+                "text": "Close together and held in fixed places",
+                "bin": 0,
+                "why": "The material keeps its shape."
+              },
+              {
+                "text": "Close together, but free to slide past each other",
+                "bin": 1,
+                "why": "The volume stays the same, and the shape does not."
+              },
+              {
+                "text": "Far apart, with almost no pull on each other",
+                "bin": 2,
+                "why": "The material fills any container."
+              },
+              {
+                "text": "Hard to squeeze, and takes the shape of its glass",
+                "bin": 1,
+                "why": "It is a fluid with a nearly fixed volume."
+              },
+              {
+                "text": "Easy to squeeze into a smaller space",
+                "bin": 2,
+                "why": "There is a lot of empty space between the particles."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Fluids flow. Liquids and gases are fluids."
+      },
+      {
+        "id": "density",
+        "title": "Density",
+        "conceptTitle": "Density",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Density is mass divided by volume: ρ = m/V, in kg/m³. The symbol is the Greek letter rho. Water has a density of 1,000 kg/m³, so one cubic meter of water has a mass of a metric ton."
+          },
+          {
+            "type": "table",
+            "caption": "Some densities (rounded)",
+            "columns": [
+              "Substance",
+              "Density (kg/m³)"
+            ],
+            "rows": [
+              [
+                "Air",
+                "1.2"
+              ],
+              [
+                "Ice",
+                "920"
+              ],
+              [
+                "Water",
+                "1,000"
+              ],
+              [
+                "Sea water",
+                "1,025"
+              ],
+              [
+                "Aluminum",
+                "2,700"
+              ],
+              [
+                "Iron",
+                "7,900"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Cut a block of iron in half. Each half has half the mass and half the volume, so its density is the same. Density belongs to the material, not to the piece."
+          },
+          {
+            "type": "callout",
+            "title": "Watch the units",
+            "text": "1 g/cm³ = 1,000 kg/m³. One liter is 0.001 m³."
+          }
+        ],
+        "takeaway": "ρ = m/V."
+      },
+      {
+        "id": "ideal",
+        "title": "The ideal fluid",
+        "conceptTitle": "The ideal fluid",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Real fluids are complicated, so this course uses a model. An ideal fluid cannot be compressed, so its density is the same everywhere. It also has no viscosity, which means no internal friction as it flows. Water comes close to this. Honey does not."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unless a question says otherwise, treat every fluid as ideal, and think of every pipe as completely full."
+          }
+        ],
+        "takeaway": "Ideal: same density everywhere, no friction."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "How heavy is the air in a room?",
+        "body": "A classroom is 10 m long, 8 m wide, and 3 m high.",
+        "transferQuestion": "What is the mass of the air in it?",
+        "feedback": "V = 240 m³, and m = 1.2(240) = 290 kg. That is more than most motorcycles."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert8"
+    ],
+    "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them.",
+    "minutes": 5,
+    "learningGoals": [
+      "8.1.A Describe the properties of a fluid."
+    ],
+    "bigIdea": "For a fluid, density does the job that mass does for a block.",
+    "context": "You have used forces and energy on blocks and wheels. The same laws hold for water and air."
+  },
+  "bankPath": "phys1/banks/phys1-8-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert8",
+      "label": "Albert: AP Physics 1 Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as using the object’s density in place of the fluid’s density for the buoyant force."
+    }
+  ],
+  "assets": {}
+}

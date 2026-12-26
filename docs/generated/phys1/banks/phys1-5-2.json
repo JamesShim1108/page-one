@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-2",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Connecting Linear and Rotational Motion",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "On a merry-go-round everyone has the same angular velocity. The people at the edge still move faster."
+  },
+  "framework": null,
+  "contentRevision": "a66b771ebec22609",
+  "questions": [
+    {
+      "id": "phys1-5-2-q01",
+      "topicId": "phys1-5-2",
+      "concept": "link",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A point on a wheel is 0.40 m from the axis. The wheel turns at 10 rad/s. What is the speed of the point?",
+      "choices": [
+        "25 m/s",
+        "4.0 m/s",
+        "40 m/s",
+        "10 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "v = rω = 0.40(10) = 4.0 m/s.",
+      "choiceExplanations": [
+        "This divides the angular velocity by the radius.",
+        "v = rω = 0.40(10) = 4.0 m/s.",
+        "This is rω², the centripetal acceleration in m/s².",
+        "This is the number for the angular velocity. Multiply by the radius."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply by the radius once.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-2-q02",
+      "topicId": "phys1-5-2",
+      "concept": "link",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Lena sits 1 m from the center of a merry-go-round, and Max sits 3 m from it. How do their motions compare?",
+      "choices": [
+        "Max has 3 times the angular velocity and the same speed.",
+        "Max has 3 times the angular velocity and 3 times the speed.",
+        "Both have the same angular velocity and the same speed.",
+        "Both have the same angular velocity, and Max has 3 times the speed."
+      ],
+      "correctAnswer": 3,
+      "explanation": "All points share ω, and v = rω grows with the distance.",
+      "choiceExplanations": [
+        "The platform is rigid, so the angular velocity is the same for both.",
+        "The speed is right. The angular velocity is shared.",
+        "Max moves around a longer circle in the same time.",
+        "All points share ω, and v = rω grows with the distance."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Do they finish a turn at the same time? Who goes farther?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-2-q03",
+      "topicId": "phys1-5-2",
+      "concept": "contact",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A gear with a radius of 6 cm turns at 5 rad/s and drives a gear with a radius of 2 cm. How fast does the small gear turn?",
+      "choices": [
+        "15 rad/s",
+        "1.7 rad/s",
+        "45 rad/s",
+        "5 rad/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The speeds of the rims are equal: 6(5) = 2ω, so ω = 15 rad/s.",
+      "choiceExplanations": [
+        "The speeds of the rims are equal: 6(5) = 2ω, so ω = 15 rad/s.",
+        "The smaller gear has to turn faster, not slower.",
+        "The ratio of the radii is not squared.",
+        "The rims have the same speed, not the same angular velocity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What is the same for both gears where they touch?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-2-q04",
+      "topicId": "phys1-5-2",
+      "concept": "link",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A drill bit with a radius of 5 mm turns at 1,200 revolutions per minute. What is the speed of a point on its edge?",
+      "choices": [
+        "6.0 m/s",
+        "0.10 m/s",
+        "0.63 m/s",
+        "38 m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
+      "choiceExplanations": [
+        "This multiplies by 1,200 without changing the units.",
+        "This leaves out the 2π.",
+        "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
+        "This leaves out the change from minutes to seconds."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Change revolutions per minute into radians per second.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-2-q05",
+      "topicId": "phys1-5-2",
+      "concept": "contact",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A wheel turns at a constant angular velocity. Which acceleration does a point on its rim have?",
+      "choices": [
+        "None, because the angular velocity is constant",
+        "A tangential acceleration only",
+        "Both a tangential and a centripetal acceleration",
+        "A centripetal acceleration only"
+      ],
+      "correctAnswer": 3,
+      "explanation": "a_T = rα = 0, and a_c = rω² is not zero while the wheel turns.",
+      "choiceExplanations": [
+        "The direction of the point’s velocity changes all the time.",
+        "That needs a changing angular velocity.",
+        "With α = 0, the tangential part is zero.",
+        "a_T = rα = 0, and a_c = rω² is not zero while the wheel turns."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which of the two needs an angular acceleration?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-2-q06",
+      "topicId": "phys1-5-2",
+      "concept": "contact",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A string unwinds from a drum with a radius of 0.10 m without slipping. The end of the string has an acceleration of 3 m/s². What is the angular acceleration of the drum?",
+      "choices": [
+        "0.30 rad/s²",
+        "30 rad/s²",
+        "300 rad/s²",
+        "3 rad/s²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "a = rα, so α = 3/0.10 = 30 rad/s².",
+      "choiceExplanations": [
+        "This multiplies by the radius. Divide by it.",
+        "a = rα, so α = 3/0.10 = 30 rad/s².",
+        "The radius is not squared.",
+        "This would be right for a radius of 1 m."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Solve a = rα for α.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-2-q07",
+      "topicId": "phys1-5-2",
+      "concept": "link",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity stays constant. What happens to the bug’s speed around the center?",
+      "choices": [
+        "It stays the same, because ω is constant.",
+        "It falls, because the bug’s circle gets larger.",
+        "It grows, because the bug is farther from the axis.",
+        "It becomes zero at the edge."
+      ],
+      "correctAnswer": 2,
+      "explanation": "v = rω, and r grows.",
+      "choiceExplanations": [
+        "The speed also depends on r.",
+        "A larger circle in the same time means a larger speed.",
+        "v = rω, and r grows.",
+        "The speed is greatest at the edge."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantity in v = rω changes?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-2-q08",
+      "topicId": "phys1-5-2",
+      "concept": "link",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel with a radius of 0.5 m starts from rest with α = 2 rad/s². After 2 s, what are the tangential and the centripetal accelerations of a point on the rim?",
+      "choices": [
+        "a_T = 1 m/s² and a_c = 8 m/s²",
+        "a_T = 2 m/s² and a_c = 8 m/s²",
+        "a_T = 4 m/s² and a_c = 1 m/s²",
+        "a_T = 1 m/s² and a_c = 2 m/s²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "a_T = rα = 1 m/s². ω = 4 rad/s, and a_c = rω² = 0.5(16) = 8 m/s².",
+      "choiceExplanations": [
+        "a_T = rα = 1 m/s². ω = 4 rad/s, and a_c = rω² = 0.5(16) = 8 m/s².",
+        "This gives α in place of rα.",
+        "ω after 2 s is 4 rad/s. It is not an acceleration.",
+        "The tangential part is right. The centripetal part is rω², with ω squared."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find ω at 2 s first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-5-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-2",
+      "title": "Topic 5.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-5-2-q01",
+        "phys1-5-2-q02",
+        "phys1-5-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-5-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-2",
+      "title": "Connecting Linear and Rotational Motion topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-5-2-q04",
+        "phys1-5-2-q05",
+        "phys1-5-2-q06",
+        "phys1-5-2-q07",
+        "phys1-5-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "link": {
+      "id": "link",
+      "title": "Multiply by the radius",
+      "section": "link",
+      "topicId": "phys1-5-2"
+    },
+    "contact": {
+      "id": "contact",
+      "title": "Belts, strings, and wheels",
+      "section": "contact",
+      "topicId": "phys1-5-2"
+    }
+  },
+  "assets": {}
+}

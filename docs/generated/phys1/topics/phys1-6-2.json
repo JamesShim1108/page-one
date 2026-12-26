@@ -1,0 +1,435 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-2",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 2,
+    "code": "6.2",
+    "title": "Torque and Work",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A force does work over a distance. A torque does work over an angle."
+  },
+  "framework": null,
+  "contentRevision": "dba3809f52b3c8e7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-6-2",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 2,
+    "code": "6.2",
+    "title": "Torque and Work",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-6-2-work-done-by-a-torque",
+        "topicId": "phys1-6-2",
+        "term": "Work done by a torque",
+        "definition": "The torque multiplied by the angle, in radians, through which the system turns."
+      }
+    ],
+    "sections": [
+      {
+        "id": "work",
+        "title": "Work over an angle",
+        "conceptTitle": "Work over an angle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When a constant torque turns a system through an angle, its work is W = τΔθ, with the angle in radians. The work is positive if the torque points the way the system turns, and negative if it points against the turning."
+          },
+          {
+            "type": "paragraph",
+            "text": "You turn a crank with 5 N·m through 4 full turns: Δθ = 4(2π) = 25 rad, so W = 5(25) = 126 J."
+          },
+          {
+            "type": "paragraph",
+            "text": "The net work equals the change in rotational kinetic energy. If this crank starts a flywheel with I = 1 kg·m² from rest, and friction can be ignored, then ½ω² = 126, and ω = 16 rad/s."
+          },
+          {
+            "type": "callout",
+            "title": "Radians, not turns",
+            "text": "With 4 in place of 25, the answer would be about six times too small."
+          }
+        ],
+        "takeaway": "W = τΔθ, in radians."
+      },
+      {
+        "id": "graph",
+        "title": "When the torque changes",
+        "conceptTitle": "When the torque changes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the torque is not constant, the work is the area under a graph of torque against angle."
+          },
+          {
+            "type": "graph",
+            "caption": "Starting a flywheel",
+            "alt": "A graph of torque against angle. The torque is 8 N·m from 0 to 10 rad and then falls in a straight line to 0 at 20 rad. The area is shaded.",
+            "window": {
+              "x": [
+                0,
+                24
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "height": 270,
+            "ticks": {
+              "x": 5,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "θ (rad)",
+              "y": "τ (N·m)"
+            },
+            "functions": [
+              {
+                "expr": "8",
+                "domain": [
+                  0,
+                  10
+                ]
+              },
+              {
+                "expr": "16 - 0.8*x",
+                "domain": [
+                  10,
+                  20
+                ]
+              }
+            ],
+            "regions": [
+              {
+                "expr": "8",
+                "base": "0",
+                "from": 0,
+                "to": 10
+              },
+              {
+                "expr": "16 - 0.8*x",
+                "base": "0",
+                "from": 10,
+                "to": 20
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The rectangle is 80 J, and the triangle is ½(10)(8) = 40 J. The flywheel gains 120 J."
+          },
+          {
+            "type": "order",
+            "title": "Find a final angular velocity with energy",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Find the angle in radians",
+              "Find the work of each torque, with its sign",
+              "Add them to get the net work",
+              "Set the net work equal to ½Iω² − ½Iω₀²",
+              "Solve for ω"
+            ],
+            "why": "This is the work–energy theorem of Unit 3 with new letters. No time is needed."
+          }
+        ],
+        "takeaway": "Work is the area under torque–angle."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Same idea, new place",
+        "title": "Translate the formulas",
+        "body": "You know W = FΔx, P = Fv, and K = ½mv².",
+        "transferQuestion": "What are the three formulas for rotation?",
+        "feedback": "W = τΔθ, P = τω, and K = ½Iω². Force becomes torque, distance becomes angle, and mass becomes rotational inertia."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert6"
+    ],
+    "summary": "A force does work over a distance. A torque does work over an angle.",
+    "minutes": 5,
+    "learningGoals": [
+      "6.2.A Describe the work done on a rigid system by a torque or a set of torques."
+    ],
+    "bigIdea": "W = τΔθ. The net work changes the rotational kinetic energy.",
+    "context": "A spinning wheel has energy. A torque put it there."
+  },
+  "bankPath": "phys1/banks/phys1-6-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert6",
+      "label": "Albert: AP Physics 1 Unit 6 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-6-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a heavier object rolls down a ramp faster."
+    }
+  ],
+  "assets": {}
+}

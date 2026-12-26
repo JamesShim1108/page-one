@@ -1,0 +1,600 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-2",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 2,
+    "code": "6.2",
+    "title": "Torque and Work",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A force does work over a distance. A torque does work over an angle."
+  },
+  "framework": null,
+  "contentRevision": "dba3809f52b3c8e7",
+  "questions": [
+    {
+      "id": "phys1-6-2-q01",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A torque of 8 N·m turns a wheel through 5 rad. How much work does it do?",
+      "choices": [
+        "1.6 J",
+        "40 J",
+        "13 J",
+        "251 J"
+      ],
+      "correctAnswer": 1,
+      "explanation": "W = τΔθ = 8(5) = 40 J.",
+      "choiceExplanations": [
+        "This divides the torque by the angle.",
+        "W = τΔθ = 8(5) = 40 J.",
+        "Work is a product, not a sum.",
+        "The angle is already in radians. Do not multiply by 2π."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply the torque by the angle in radians.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-2-q02",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A motor exerts a torque of 10 N·m on a drum for 3 full turns. How much work does it do?",
+      "choices": [
+        "30 J",
+        "94 J",
+        "3.3 J",
+        "190 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Δθ = 3(2π) = 18.8 rad, and W = 10(18.8) = 188 J, or about 190 J.",
+      "choiceExplanations": [
+        "This uses turns in place of radians.",
+        "One turn is 2π radians, not π.",
+        "This divides the torque by the number of turns.",
+        "Δθ = 3(2π) = 18.8 rad, and W = 10(18.8) = 188 J, or about 190 J."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Change the turns into radians.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-2-q03",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "The brake pads of a bicycle exert a torque against the turning of a wheel. What is true of the work of this torque on the wheel?",
+      "choices": [
+        "It is negative, and it lowers the wheel’s kinetic energy.",
+        "It is zero, because the pads do not move with the wheel.",
+        "It is zero, because friction is not conservative.",
+        "It is positive, because the wheel is still turning."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The torque and the angular displacement have opposite directions, so W < 0.",
+      "choiceExplanations": [
+        "The torque and the angular displacement have opposite directions, so W < 0.",
+        "The wheel turns through an angle while the torque acts.",
+        "Nonconservative forces and torques can do work.",
+        "The torque points against the turning."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Does the wheel gain energy or lose it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-2-q04",
+      "topicId": "phys1-6-2",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much work does the torque do from 0 to 9 rad?",
+      "choices": [
+        "108 J",
+        "60 J",
+        "84 J",
+        "54 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "½(4)(12) + 5(12) = 24 + 60 = 84 J.",
+      "choiceExplanations": [
+        "This uses 12 N·m for the whole turn.",
+        "This leaves out the first 4 rad.",
+        "½(4)(12) + 5(12) = 24 + 60 = 84 J.",
+        "This is a triangle over the whole 9 rad."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Split the area into a triangle and a rectangle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Torque on a wheel",
+          "alt": "A graph of torque against angle. The torque rises in a straight line from 0 to 12 N·m at 4 rad and then stays at 12 N·m until 9 rad.",
+          "window": {
+            "x": [
+              0,
+              10
+            ],
+            "y": [
+              0,
+              15
+            ]
+          },
+          "height": 270,
+          "ticks": {
+            "x": 1,
+            "y": 3
+          },
+          "axisLabels": {
+            "x": "θ (rad)",
+            "y": "τ (N·m)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                4,
+                12
+              ]
+            },
+            {
+              "from": [
+                4,
+                12
+              ],
+              "to": [
+                9,
+                12
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                4,
+                12
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-2-q05",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A net torque of 6 N·m acts on a wheel (I = 3 kg·m²) that starts from rest. What is its angular velocity after it turns through 9 rad?",
+      "choices": [
+        "18 rad/s",
+        "54 rad/s",
+        "4.2 rad/s",
+        "6.0 rad/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "W = 54 J = ½(3)ω², so ω² = 36, and ω = 6.0 rad/s.",
+      "choiceExplanations": [
+        "This is the work divided by I. Remember the ½ and the square.",
+        "This is the work in joules.",
+        "This leaves out the ½ in ½Iω².",
+        "W = 54 J = ½(3)ω², so ω² = 36, and ω = 6.0 rad/s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Set the work equal to ½Iω².",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-2-q06",
+      "topicId": "phys1-6-2",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which area gives the work done by a torque?",
+      "choices": [
+        "The area under a graph of torque against time",
+        "The area under a graph of torque against angle",
+        "The area under a graph of angular momentum against time",
+        "The area under a graph of angular velocity against time"
+      ],
+      "correctAnswer": 1,
+      "explanation": "W = τΔθ, so the axes must be torque and angle.",
+      "choiceExplanations": [
+        "That area is the change in angular momentum.",
+        "W = τΔθ, so the axes must be torque and angle.",
+        "This area has no use here. Work is torque times angle.",
+        "That area is the angle turned."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which two quantities multiply to give work?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-2-q07",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "The same net torque acts on two wheels at rest, and each turns through the same angle. Wheel P has twice the rotational inertia of wheel Q. How do they compare at the end?",
+      "choices": [
+        "P has more kinetic energy, because its inertia is larger.",
+        "They have the same angular velocity.",
+        "They have the same kinetic energy, and Q turns faster.",
+        "Q has more kinetic energy, because it turns faster."
+      ],
+      "correctAnswer": 2,
+      "explanation": "W = τΔθ is equal for both, so ½Iω² is equal. The smaller I needs the larger ω.",
+      "choiceExplanations": [
+        "The work is the same for both, so the kinetic energies are equal.",
+        "With the same energy, the larger inertia turns more slowly.",
+        "W = τΔθ is equal for both, so ½Iω² is equal. The smaller I needs the larger ω.",
+        "It turns faster, but its inertia is smaller."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the work done on each wheel first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-2-q08",
+      "topicId": "phys1-6-2",
+      "concept": "work",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A string is pulled with 20 N and unwinds 3 m from the rim of a wheel (I = 0.30 kg·m²) that starts from rest. There is no friction. What is the angular velocity of the wheel at the end?",
+      "choices": [
+        "20 rad/s",
+        "14 rad/s",
+        "It cannot be found without the radius.",
+        "200 rad/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The pull does 20(3) = 60 J of work. ½(0.30)ω² = 60, so ω² = 400, and ω = 20 rad/s.",
+      "choiceExplanations": [
+        "The pull does 20(3) = 60 J of work. ½(0.30)ω² = 60, so ω² = 400, and ω = 20 rad/s.",
+        "This leaves out the ½ in ½Iω².",
+        "The work of the pull is Fd, and that is enough.",
+        "This leaves out the ½ and the root."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How much work does the hand do on the string?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-2",
+      "title": "Topic 6.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-2-q01",
+        "phys1-6-2-q02",
+        "phys1-6-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-2",
+      "title": "Torque and Work topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-2-q04",
+        "phys1-6-2-q05",
+        "phys1-6-2-q06",
+        "phys1-6-2-q07",
+        "phys1-6-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "work": {
+      "id": "work",
+      "title": "Work over an angle",
+      "section": "work",
+      "topicId": "phys1-6-2"
+    },
+    "graph": {
+      "id": "graph",
+      "title": "When the torque changes",
+      "section": "graph",
+      "topicId": "phys1-6-2"
+    }
+  },
+  "assets": {}
+}

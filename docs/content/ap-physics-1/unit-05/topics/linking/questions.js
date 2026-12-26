@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.2", [
+  question(
+    "link",
+    2,
+    "easy",
+    "A point on a wheel is 0.40 m from the axis. The wheel turns at 10 rad/s. What is the speed of the point?",
+    [
+      ["25 m/s", "This divides the angular velocity by the radius."],
+      ["4.0 m/s", null],
+      ["40 m/s", "This is rω², the centripetal acceleration in m/s²."],
+      ["10 m/s", "This is the number for the angular velocity. Multiply by the radius."],
+    ],
+    "A",
+    "v = rω = 0.40(10) = 4.0 m/s.",
+    "Multiply by the radius once.",
+  ),
+  question(
+    "link",
+    3,
+    "easy",
+    "Lena sits 1 m from the center of a merry-go-round, and Max sits 3 m from it. How do their motions compare?",
+    [
+      [
+        "Max has 3 times the angular velocity and the same speed.",
+        "The platform is rigid, so the angular velocity is the same for both.",
+      ],
+      [
+        "Max has 3 times the angular velocity and 3 times the speed.",
+        "The speed is right. The angular velocity is shared.",
+      ],
+      [
+        "Both have the same angular velocity and the same speed.",
+        "Max moves around a longer circle in the same time.",
+      ],
+      ["Both have the same angular velocity, and Max has 3 times the speed.", null],
+    ],
+    "B",
+    "All points share ω, and v = rω grows with the distance.",
+    "Do they finish a turn at the same time? Who goes farther?",
+  ),
+  question(
+    "contact",
+    2,
+    "medium",
+    "A gear with a radius of 6 cm turns at 5 rad/s and drives a gear with a radius of 2 cm. How fast does the small gear turn?",
+    [
+      ["15 rad/s", null],
+      ["1.7 rad/s", "The smaller gear has to turn faster, not slower."],
+      ["45 rad/s", "The ratio of the radii is not squared."],
+      ["5 rad/s", "The rims have the same speed, not the same angular velocity."],
+    ],
+    "D",
+    "The speeds of the rims are equal: 6(5) = 2ω, so ω = 15 rad/s.",
+    "What is the same for both gears where they touch?",
+  ),
+  question(
+    "link",
+    2,
+    "medium",
+    "A drill bit with a radius of 5 mm turns at 1,200 revolutions per minute. What is the speed of a point on its edge?",
+    [
+      ["6.0 m/s", "This multiplies by 1,200 without changing the units."],
+      ["0.10 m/s", "This leaves out the 2π."],
+      ["0.63 m/s", null],
+      ["38 m/s", "This leaves out the change from minutes to seconds."],
+    ],
+    "D",
+    "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
+    "Change revolutions per minute into radians per second.",
+  ),
+  question(
+    "contact",
+    3,
+    "medium",
+    "A wheel turns at a constant angular velocity. Which acceleration does a point on its rim have?",
+    [
+      [
+        "None, because the angular velocity is constant",
+        "The direction of the point’s velocity changes all the time.",
+      ],
+      ["A tangential acceleration only", "That needs a changing angular velocity."],
+      [
+        "Both a tangential and a centripetal acceleration",
+        "With α = 0, the tangential part is zero.",
+      ],
+      ["A centripetal acceleration only", null],
+    ],
+    "A",
+    "a_T = rα = 0, and a_c = rω² is not zero while the wheel turns.",
+    "Which of the two needs an angular acceleration?",
+  ),
+  question(
+    "contact",
+    2,
+    "medium",
+    "A string unwinds from a drum with a radius of 0.10 m without slipping. The end of the string has an acceleration of 3 m/s². What is the angular acceleration of the drum?",
+    [
+      ["0.30 rad/s²", "This multiplies by the radius. Divide by it."],
+      ["30 rad/s²", null],
+      ["300 rad/s²", "The radius is not squared."],
+      ["3 rad/s²", "This would be right for a radius of 1 m."],
+    ],
+    "D",
+    "a = rα, so α = 3/0.10 = 30 rad/s².",
+    "Solve a = rα for α.",
+  ),
+  question(
+    "link",
+    3,
+    "medium",
+    "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity stays constant. What happens to the bug’s speed around the center?",
+    [
+      ["It stays the same, because ω is constant.", "The speed also depends on r."],
+      [
+        "It falls, because the bug’s circle gets larger.",
+        "A larger circle in the same time means a larger speed.",
+      ],
+      ["It grows, because the bug is farther from the axis.", null],
+      ["It becomes zero at the edge.", "The speed is greatest at the edge."],
+    ],
+    "D",
+    "v = rω, and r grows.",
+    "Which quantity in v = rω changes?",
+  ),
+  question(
+    "link",
+    2,
+    "hard",
+    "A wheel with a radius of 0.5 m starts from rest with α = 2 rad/s². After 2 s, what are the tangential and the centripetal accelerations of a point on the rim?",
+    [
+      ["a_T = 1 m/s² and a_c = 8 m/s²", null],
+      ["a_T = 2 m/s² and a_c = 8 m/s²", "This gives α in place of rα."],
+      [
+        "a_T = 4 m/s² and a_c = 1 m/s²",
+        "ω after 2 s is 4 rad/s. It is not an acceleration.",
+      ],
+      [
+        "a_T = 1 m/s² and a_c = 2 m/s²",
+        "The tangential part is right. The centripetal part is rω², with ω squared.",
+      ],
+    ],
+    "D",
+    "a_T = rα = 1 m/s². ω = 4 rad/s, and a_c = rω² = 0.5(16) = 8 m/s².",
+    "Find ω at 2 s first.",
+  ),
+]);

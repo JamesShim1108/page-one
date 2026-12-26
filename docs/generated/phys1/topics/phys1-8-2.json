@@ -1,0 +1,433 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-2",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 2,
+    "code": "8.2",
+    "title": "Pressure",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter."
+  },
+  "framework": null,
+  "contentRevision": "21e50eada252cbf1",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-8-2",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 2,
+    "code": "8.2",
+    "title": "Pressure",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-8-2-pressure",
+        "topicId": "phys1-8-2",
+        "term": "Pressure",
+        "definition": "Force at a right angle to a surface, divided by the area. It is a scalar, measured in pascals."
+      },
+      {
+        "id": "phys1-8-2-gauge-pressure",
+        "topicId": "phys1-8-2",
+        "term": "Gauge pressure",
+        "definition": "The pressure above a reference pressure, such as that of the air. For a column of fluid it is ρgh."
+      },
+      {
+        "id": "phys1-8-2-absolute-pressure",
+        "topicId": "phys1-8-2",
+        "term": "Absolute pressure",
+        "definition": "The reference pressure plus the gauge pressure."
+      }
+    ],
+    "sections": [
+      {
+        "id": "define",
+        "title": "Force spread over an area",
+        "conceptTitle": "Force spread over an area",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pressure is the force at a right angle to a surface, divided by the area: P = F/A. The unit is the pascal (Pa), and 1 Pa = 1 N/m². Pressure is a scalar. It has no direction."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 600 N person on two shoes with a total area of 0.03 m² gives a pressure of 20,000 Pa. On snowshoes with an area of 0.3 m², it is 2,000 Pa. The force is the same, and the snow holds."
+          },
+          {
+            "type": "paragraph",
+            "text": "The pressure of a fluid comes from its particles. They hit every surface they touch, billions of times each second, and the pushes add up to a steady force."
+          }
+        ],
+        "takeaway": "P = F/A."
+      },
+      {
+        "id": "depth",
+        "title": "Deeper means more",
+        "conceptTitle": "Deeper means more",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A fluid at rest has to hold up the fluid above it. A column with the height h and the area A has the weight ρ(Ah)g. Divide by A, and you get the pressure that the column adds: ρgh. This is the gauge pressure."
+          },
+          {
+            "type": "paragraph",
+            "text": "On top of the water there is air, which pushes as well. The absolute pressure is the sum: P = P₀ + ρgh. At sea level, P₀ is about 100,000 Pa (1.0 × 10⁵ Pa)."
+          },
+          {
+            "type": "graph",
+            "caption": "Pressure under water",
+            "alt": "A straight line of absolute pressure against depth in water. It starts at 100 kilopascals at the surface and rises by 100 for every 10 m. A slider changes the density of the liquid from 800 to 1,600 kg/m³.",
+            "window": {
+              "x": [
+                0,
+                32
+              ],
+              "y": [
+                0,
+                640
+              ]
+            },
+            "height": 300,
+            "ticks": {
+              "x": 5,
+              "y": 100
+            },
+            "axisLabels": {
+              "x": "depth (m)",
+              "y": "P (kPa)"
+            },
+            "functions": [
+              {
+                "expr": "100 + d*x/100",
+                "domain": [
+                  0,
+                  32
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  100
+                ]
+              },
+              {
+                "at": [
+                  20,
+                  "100 + d/5"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "d",
+                "min": 800,
+                "max": 1600,
+                "step": 100,
+                "value": 1000,
+                "label": "Density (kg/m³)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In water, every 10 m adds about one more atmosphere. The slope of the line is ρg."
+          },
+          {
+            "type": "callout",
+            "title": "Measure from the top",
+            "text": "The depth h goes down from the surface of the fluid. It is not the height above the bottom."
+          }
+        ],
+        "takeaway": "P = P₀ + ρgh."
+      },
+      {
+        "id": "shape",
+        "title": "The shape does not matter",
+        "conceptTitle": "The shape does not matter",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A thin tube and a wide lake have the same pressure at the same depth. A dam has to be just as strong for a narrow, deep lake as for a wide one."
+          },
+          {
+            "type": "sort",
+            "title": "Compare the pressures",
+            "prompt": "Each container holds water that is open to the air. Compare the pressure at the first point with that at the second.",
+            "bins": [
+              "Greater",
+              "Equal",
+              "Smaller"
+            ],
+            "items": [
+              {
+                "text": "2 m deep in a bathtub-sized tank, or 2 m deep in a lake",
+                "bin": 1,
+                "why": "The depth and the density are the same."
+              },
+              {
+                "text": "At the bottom of a 3 m pool, or 1 m below its surface",
+                "bin": 0,
+                "why": "The bottom is deeper."
+              },
+              {
+                "text": "1 m deep in fresh water, or 1 m deep in sea water",
+                "bin": 2,
+                "why": "Sea water is denser."
+              },
+              {
+                "text": "Two points at the same depth in one glass",
+                "bin": 1,
+                "why": "In a fluid at rest, the same depth means the same pressure."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The volume of an ideal fluid does not change under pressure. At the bottom of the sea, water has almost the same density as at the top."
+          }
+        ],
+        "takeaway": "Same fluid, same depth, same pressure."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "How a straw works",
+        "body": "You suck on a straw, and the drink rises.",
+        "transferQuestion": "What pushes the drink up?",
+        "feedback": "The air outside. You lower the pressure in the straw, and the greater pressure of the air on the drink pushes it up. Even with a perfect vacuum, water would rise only about 10 m."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert8"
+    ],
+    "summary": "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter.",
+    "minutes": 9,
+    "learningGoals": [
+      "8.2.A Describe the pressure that a force exerts on a surface.",
+      "8.2.B Describe the pressure that a fluid exerts."
+    ],
+    "bigIdea": "In a fluid at rest, pressure depends on depth and density, not on the shape of the container.",
+    "context": "A fluid has no edges to push on, so it is easier to speak of force per area."
+  },
+  "bankPath": "phys1/banks/phys1-8-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert8",
+      "label": "Albert: AP Physics 1 Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as using the object’s density in place of the fluid’s density for the buoyant force."
+    }
+  ],
+  "assets": {}
+}

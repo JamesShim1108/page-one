@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-3",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Torque",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings."
+  },
+  "framework": null,
+  "contentRevision": "84027443c7cf2f54",
+  "questions": [
+    {
+      "id": "phys1-5-3-q01",
+      "topicId": "phys1-5-3",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "You push on a door at a right angle with 20 N, 0.80 m from the hinges. What is the torque?",
+      "choices": [
+        "25 N·m",
+        "16 N·m",
+        "21 N·m",
+        "0 N·m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "τ = rF sin 90° = 0.80(20) = 16 N·m.",
+      "choiceExplanations": [
+        "This divides the force by the distance.",
+        "τ = rF sin 90° = 0.80(20) = 16 N·m.",
+        "This adds the force and the distance.",
+        "That would be right for a push straight toward the hinges."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply the force by the distance from the axis.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-3-q02",
+      "topicId": "phys1-5-3",
+      "concept": "define",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which push on a door gives the largest torque about the hinges? All pushes have the same size.",
+      "choices": [
+        "At the middle of the door, at a right angle to it",
+        "At the handle, straight toward the hinges",
+        "At the hinges, at a right angle to the door",
+        "At the handle, at a right angle to the door"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The torque is largest when both r and sin θ are as large as possible.",
+      "choiceExplanations": [
+        "The distance from the hinges is only half as large.",
+        "The line of this force passes through the axis, so there is no torque.",
+        "At the axis, r = 0.",
+        "The torque is largest when both r and sin θ are as large as possible."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the distance and the angle in each case.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-3-q03",
+      "topicId": "phys1-5-3",
+      "concept": "define",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 50 N force acts at the end of a 0.40 m wrench, at 30° to the wrench. What is the torque?",
+      "choices": [
+        "10 N·m",
+        "17 N·m",
+        "12 N·m",
+        "20 N·m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "τ = rF sin θ = 0.40(50)(0.50) = 10 N·m.",
+      "choiceExplanations": [
+        "τ = rF sin θ = 0.40(50)(0.50) = 10 N·m.",
+        "This uses the cosine, which gives the part along the wrench.",
+        "This multiplies by tan 30°.",
+        "This is for a force at a right angle."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Only the part of the force across the wrench turns it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-3-q04",
+      "topicId": "phys1-5-3",
+      "concept": "lever",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "What is the lever arm of a force?",
+      "choices": [
+        "The distance from the axis to the center of mass",
+        "The length of the whole object",
+        "The shortest distance from the axis to the force’s line",
+        "The distance from one end of the object to the force"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The lever arm is measured at a right angle to the line along which the force acts. It equals r sin θ.",
+      "choiceExplanations": [
+        "This distance matters for the weight only.",
+        "A force can act anywhere on the object.",
+        "The lever arm is measured at a right angle to the line along which the force acts. It equals r sin θ.",
+        "Measure from the axis, not from an end."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of the word “shortest.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-3-q05",
+      "topicId": "phys1-5-3",
+      "concept": "lever",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A seesaw pivots at its center. A 300 N child sits 2.0 m to the left of the pivot, and a 400 N child sits 1.2 m to the right. What is the net torque about the pivot?",
+      "choices": [
+        "1,080 N·m, clockwise",
+        "120 N·m, clockwise",
+        "100 N·m, clockwise",
+        "120 N·m, counterclockwise"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Left: 300(2.0) = 600 N·m counterclockwise. Right: 400(1.2) = 480 N·m clockwise. The net is 120 N·m counterclockwise.",
+      "choiceExplanations": [
+        "The two torques turn in opposite directions, so subtract them.",
+        "The size is right. Compare 600 with 480 to find the direction.",
+        "This subtracts the weights. Multiply by the distances first.",
+        "Left: 300(2.0) = 600 N·m counterclockwise. Right: 400(1.2) = 480 N·m clockwise. The net is 120 N·m counterclockwise."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find each torque with its direction, and then combine them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-3-q06",
+      "topicId": "phys1-5-3",
+      "concept": "diagram",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Why is a dot not enough to show the forces on a beam that may rotate?",
+      "choices": [
+        "The beam has more mass than a dot.",
+        "The torque depends on where each force acts.",
+        "Gravity does not act on a beam.",
+        "Forces on a beam are not vectors."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The same force gives a different torque at a different place, so the drawing has to show the place.",
+      "choiceExplanations": [
+        "A dot can stand for any mass.",
+        "The same force gives a different torque at a different place, so the drawing has to show the place.",
+        "It does, at the center of mass.",
+        "Every force is a vector."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which part of τ = rF sin θ cannot be seen with a dot?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-3-q07",
+      "topicId": "phys1-5-3",
+      "concept": "diagram",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A uniform beam is hinged to a wall at its left end. Where does its weight act on the force diagram, and what does it do about the hinge?",
+      "choices": [
+        "At the hinge, and it gives no torque",
+        "At the right end, and it gives a clockwise torque",
+        "At its middle, and it gives a clockwise torque",
+        "At its middle, and it gives no torque"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The center of mass of a uniform beam is its middle. A downward force to the right of the axis turns the beam clockwise.",
+      "choiceExplanations": [
+        "The weight acts at the center of mass, which is not at the hinge.",
+        "The direction is right, but the mass is not all at the end.",
+        "The center of mass of a uniform beam is its middle. A downward force to the right of the axis turns the beam clockwise.",
+        "The middle is half a length away from the hinge."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where is the center of mass?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-3-q08",
+      "topicId": "phys1-5-3",
+      "concept": "lever",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 m rod is hinged at its left end. A 30 N force acts at its right end, straight up. A 40 N force acts at its middle, straight down. The rod is level, and its weight can be ignored. What is the net torque about the hinge?",
+      "choices": [
+        "20 N·m counterclockwise",
+        "100 N·m counterclockwise",
+        "20 N·m clockwise",
+        "10 N·m clockwise"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Up at the end: 2(30) = 60 N·m counterclockwise. Down at the middle: 1(40) = 40 N·m clockwise. The net is 20 N·m counterclockwise.",
+      "choiceExplanations": [
+        "Up at the end: 2(30) = 60 N·m counterclockwise. Down at the middle: 1(40) = 40 N·m clockwise. The net is 20 N·m counterclockwise.",
+        "The two torques have opposite directions.",
+        "Check which of the two torques is larger.",
+        "This subtracts the forces and leaves out the distances."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The smaller force has the longer arm.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-5-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-3",
+      "title": "Topic 5.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-5-3-q01",
+        "phys1-5-3-q02",
+        "phys1-5-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-5-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-3",
+      "title": "Torque topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-5-3-q04",
+        "phys1-5-3-q05",
+        "phys1-5-3-q06",
+        "phys1-5-3-q07",
+        "phys1-5-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "define": {
+      "id": "define",
+      "title": "Force, distance, and angle",
+      "section": "define",
+      "topicId": "phys1-5-3"
+    },
+    "lever": {
+      "id": "lever",
+      "title": "The lever arm",
+      "section": "lever",
+      "topicId": "phys1-5-3"
+    },
+    "diagram": {
+      "id": "diagram",
+      "title": "Force diagrams",
+      "section": "diagram",
+      "topicId": "phys1-5-3"
+    }
+  },
+  "assets": {}
+}

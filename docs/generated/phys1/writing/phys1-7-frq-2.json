@@ -1,0 +1,411 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-7-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "exerciseType": "frq",
+    "promptTitle": "Experimental design and analysis, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Data for part (c)",
+        "columns": [
+          "Length L (m)",
+          "Period T (s)",
+          "T² (s²)"
+        ],
+        "rows": [
+          [
+            "0.20",
+            "0.90",
+            "0.81"
+          ],
+          [
+            "0.40",
+            "1.26",
+            "1.59"
+          ],
+          [
+            "0.60",
+            "1.55",
+            "2.40"
+          ],
+          [
+            "0.80",
+            "1.79",
+            "3.20"
+          ],
+          [
+            "1.00",
+            "2.00",
+            "4.00"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a procedure to collect the data. Name what is changed, what is measured, and what is kept the same.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-7-2",
+            "sectionId": "pendulum",
+            "label": "A simple pendulum"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Describe how to measure the period with little uncertainty.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-7-2",
+            "sectionId": "definitions",
+            "label": "Period and frequency"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Which quantities should the students graph to get a straight line? How is the slope related to g?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-7-2",
+            "sectionId": "pendulum",
+            "label": "A simple pendulum"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Plot your quantities, draw a line of best fit, and find g from its slope.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-7-2",
+            "sectionId": "pendulum",
+            "label": "A simple pendulum"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) One group measured each length only to the top of the bob, not to its center. Does this change the slope of their graph? Explain.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-7-2",
+            "sectionId": "pendulum",
+            "label": "A simple pendulum"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Change and measure",
+        "points": 1,
+        "guidance": "Earn the point for using several lengths and measuring the period for each."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Keep the same",
+        "points": 1,
+        "guidance": "Earn the point for keeping the angle small in every trial."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Many swings",
+        "points": 1,
+        "guidance": "Earn the point for timing many full swings, such as 10 or 20, and dividing by the number."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Axes",
+        "points": 1,
+        "guidance": "Earn the point for T² against L, or an equal choice."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for slope = 4π²/g."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Graph",
+        "points": 1,
+        "guidance": "Earn the point for labeled axes with units, an even scale, and correct points with a straight line."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for a slope of about 4.0 s²/m."
+      },
+      {
+        "id": "c1-p3",
+        "field": "c1",
+        "label": "(c) (i) Value",
+        "points": 1,
+        "guidance": "Earn the point for g = 4π²/slope, or about 9.9 m/s²."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) No change",
+        "points": 1,
+        "guidance": "Earn the point for saying that the slope stays the same."
+      },
+      {
+        "id": "d1-p2",
+        "field": "d1",
+        "label": "(d) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that every length is too short by the same amount, so the line only shifts sideways."
+      }
+    ],
+    "modelResponse": "(a) (i) Hang the bob from a string, and measure the length L from the pivot to the center of the bob. Pull it aside by a small angle, less than 15°, and let it go. Time the swings with the stopwatch. Repeat for at least five lengths.\n\n(a) (ii) Time 20 full swings, and divide by 20. The error in starting and stopping the stopwatch is then shared by 20 swings.\n\n(b) (i) T² = (4π²/g)L. A graph of T² against L is a straight line with the slope 4π²/g.\n\n(c) (i) The points lie close to a straight line through the origin with the slope 4.0 s²/m. So g = 4π²/4.0 = 9.9 m/s².\n\n(d) (i) The slope does not change. Every length is too short by the same amount, the radius of the bob, so the whole line shifts to the left and stays parallel to itself. It no longer passes through the origin.",
+    "alternateModel": "You may graph T against √L. Then the slope is 2π/√g.",
+    "commonErrors": [
+      "Graphing T against L and forcing a straight line through a curve.",
+      "Counting half a swing as a full cycle.",
+      "Using large angles, for which T = 2π√(L/g) is not exact."
+    ],
+    "title": "Finding g with a pendulum",
+    "headline": "Choose a graph that turns a curve into a line.",
+    "prompt": "Students want to measure the gravitational field strength g with a simple pendulum. They have string, a small metal bob, a meterstick, a protractor, and a stopwatch."
+  }
+}

@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("8.4", [
+  question(
+    "continuity",
+    2,
+    "easy",
+    "Water flows at 3 m/s through a pipe with an area of 6 cm². The pipe narrows to 2 cm². How fast does the water flow there?",
+    [
+      ["1 m/s", "The water is faster where the pipe is narrower."],
+      ["9 m/s", null],
+      ["27 m/s", "The ratio of the areas is not squared."],
+      ["3 m/s", "The volume each second is the same, not the speed."],
+    ],
+    "A",
+    "A₁v₁ = A₂v₂: 6(3) = 2v₂, so v₂ = 9 m/s.",
+    "The product of area and speed stays the same.",
+  ),
+  question(
+    "continuity",
+    2,
+    "medium",
+    "A round pipe narrows to half of its radius. By what factor does the speed of the water grow?",
+    [
+      ["2", "The area depends on the square of the radius."],
+      ["8", "The radius is squared, not cubed."],
+      ["1/4", "This is the factor for the area. The speed changes the other way."],
+      ["4", null],
+    ],
+    "B",
+    "Half the radius means one fourth of the area, so the water is 4 times as fast.",
+    "What happens to πr²?",
+  ),
+  question(
+    "bernoulli",
+    3,
+    "medium",
+    "Water flows through a level pipe that becomes narrower. How do the speed and the pressure in the narrow part compare with those in the wide part?",
+    [
+      ["The speed is greater, and the pressure is lower.", null],
+      [
+        "The speed is smaller, and the pressure is greater.",
+        "The water has to be faster in the narrow part.",
+      ],
+      [
+        "The speed is greater, and the pressure is the same.",
+        "Something has to speed the water up: a difference in pressure.",
+      ],
+      [
+        "The speed is greater, and the pressure is greater.",
+        "At the same height, a greater speed goes with a lower pressure.",
+      ],
+    ],
+    "D",
+    "Continuity gives the greater speed. Bernoulli’s equation then gives the lower pressure.",
+    "Which way does the net force on the water point as it enters the narrow part?",
+  ),
+  question(
+    "torricelli",
+    2,
+    "easy",
+    "A large open tank has a small hole 1.8 m below the surface of the water. How fast does the water leave the hole?",
+    [
+      ["36 m/s", "This is the square of the speed."],
+      ["4.2 m/s", "This leaves out the 2 in √(2gh)."],
+      ["6.0 m/s", null],
+      ["18 m/s", "This is gh."],
+    ],
+    "A",
+    "v = √(2gh) = √(2 · 10 · 1.8) = 6.0 m/s.",
+    "It is the same speed as after a fall of 1.8 m.",
+  ),
+  question(
+    "bernoulli",
+    3,
+    "medium",
+    "Which conservation law does Bernoulli’s equation express?",
+    [
+      ["The conservation of mass", "That is the continuity equation."],
+      [
+        "The conservation of momentum",
+        "The equation compares energies for each cubic meter.",
+      ],
+      ["The conservation of angular momentum", "Nothing rotates here."],
+      ["The conservation of energy", null],
+    ],
+    "C",
+    "ρgy and ½ρv² are energies for each cubic meter, and the pressure stands for the work.",
+    "Look at the terms ρgy and ½ρv². What do they remind you of?",
+  ),
+  question(
+    "bernoulli",
+    2,
+    "medium",
+    "Water flows in a level pipe. In the wide part its speed is 1 m/s, and the pressure is 50,000 Pa. In the narrow part its speed is 5 m/s. What is the pressure there?",
+    [
+      ["62,000 Pa", "The pressure is lower where the water is faster."],
+      ["38,000 Pa", null],
+      ["25,000 Pa", "This leaves out the ½ in ½ρv²."],
+      [
+        "48,000 Pa",
+        "This uses the difference of the speeds without squares. Compare v² for each part.",
+      ],
+    ],
+    "A",
+    "P₂ = 50,000 + ½(1,000)(1² − 5²) = 50,000 − 12,000 = 38,000 Pa.",
+    "The heights cancel. Compare ½ρv² in the two parts.",
+  ),
+  question(
+    "torricelli",
+    3,
+    "medium",
+    "A tank has two small holes, one near the top and one near the bottom. From which one does the water come out faster, and why?",
+    [
+      [
+        "From the upper one, because the water falls farther after it leaves",
+        "The question is about the speed at the hole.",
+      ],
+      [
+        "From both at the same speed, because the tank is one container",
+        "The pressure is different at the two depths.",
+      ],
+      [
+        "From the lower one, because the pressure of the water is greater at that depth",
+        null,
+      ],
+      [
+        "From the upper one, because less water is above it",
+        "Less water above means less pressure.",
+      ],
+    ],
+    "B",
+    "v = √(2gh), where h is the depth below the surface.",
+    "Which hole has more water above it?",
+  ),
+  question(
+    "bernoulli",
+    2,
+    "hard",
+    "Water flows from a wide pipe up through a pipe of the same width to a floor that is 4 m higher. The pressure at the bottom is 200,000 Pa. What is the pressure at the top?",
+    [
+      ["160,000 Pa", null],
+      ["200,000 Pa", "The speed is the same, but the height is not."],
+      ["196,000 Pa", "This subtracts ρh. The term is ρgh."],
+      ["240,000 Pa", "The pressure is lower at the top."],
+    ],
+    "D",
+    "The speeds are equal, so P₂ = 200,000 − 1,000(10)(4) = 160,000 Pa.",
+    "Which terms of Bernoulli’s equation are equal at both ends?",
+  ),
+]);

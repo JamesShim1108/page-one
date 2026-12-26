@@ -18,20 +18,215 @@
     "number": 7,
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
-    "status": "soon",
-    "description": "",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    {
+      "id": "phys1-7-2",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 2,
+      "code": "7.2",
+      "title": "Frequency and Period of SHM",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Pull a pendulum twice as far to the side, and it still takes the same time to swing."
+    },
+    {
+      "id": "phys1-7-3",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 3,
+      "code": "7.3",
+      "title": "Representing and Analyzing SHM",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest."
+    },
+    {
+      "id": "phys1-7-4",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 4,
+      "code": "7.4",
+      "title": "Energy of Simple Harmonic Oscillators",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Energy sloshes between the spring and the motion, and the total never moves."
+    }
+  ]
 }

@@ -1,0 +1,519 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-1",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Defining Simple Harmonic Motion (SHM)",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+  },
+  "framework": null,
+  "contentRevision": "d16d6b3e0a49d8e9",
+  "questions": [
+    {
+      "id": "phys1-7-1-q01",
+      "topicId": "phys1-7-1",
+      "concept": "restoring",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "What makes a motion simple harmonic?",
+      "choices": [
+        "The object moves at a constant speed between two points.",
+        "The restoring force is proportional to the displacement.",
+        "The object repeats its motion in equal times.",
+        "The force on the object is constant and points to the middle."
+      ],
+      "correctAnswer": 1,
+      "explanation": "F = −kx: twice as far from equilibrium means twice the force back.",
+      "choiceExplanations": [
+        "In SHM the speed changes all the time.",
+        "F = −kx: twice as far from equilibrium means twice the force back.",
+        "This is true of all periodic motion. SHM needs more.",
+        "The force has to grow with the displacement."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What does Hooke’s law say?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q02",
+      "topicId": "phys1-7-1",
+      "concept": "restoring",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg block on a spring with k = 50 N/m is 0.20 m to the right of equilibrium. What is its acceleration?",
+      "choices": [
+        "5 m/s² to the right",
+        "10 m/s² to the left",
+        "25 m/s² to the left",
+        "5 m/s² to the left"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F = kx = 10 N to the left, and a = 10/2 = 5 m/s² to the left.",
+      "choiceExplanations": [
+        "The size is right, but the force points back to equilibrium.",
+        "This is the force in newtons. Divide it by the mass.",
+        "This leaves out the displacement.",
+        "F = kx = 10 N to the left, and a = 10/2 = 5 m/s² to the left."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the force first. Which way does a stretched spring pull?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-1-q03",
+      "topicId": "phys1-7-1",
+      "concept": "which",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which motion is very close to simple harmonic motion?",
+      "choices": [
+        "A pendulum that swings through a small angle",
+        "A child who runs back and forth between two trees",
+        "The tip of a clock’s second hand",
+        "A ball that bounces on a floor"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For small angles, the restoring torque is nearly proportional to the angle.",
+      "choiceExplanations": [
+        "For small angles, the restoring torque is nearly proportional to the angle.",
+        "No restoring force is proportional to the displacement.",
+        "It moves around a circle.",
+        "In the air the force is constant."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which one has an equilibrium and a force that grows with distance from it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q04",
+      "topicId": "phys1-7-1",
+      "concept": "restoring",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Where is the net force on a block in SHM the greatest?",
+      "choices": [
+        "At equilibrium, where it moves fastest",
+        "Halfway between equilibrium and an end",
+        "At the ends, where its displacement is greatest",
+        "It is the same at every point."
+      ],
+      "correctAnswer": 2,
+      "explanation": "F = −kx has its largest size where x is largest.",
+      "choiceExplanations": [
+        "At equilibrium the net force is zero.",
+        "The force keeps growing until the end.",
+        "F = −kx has its largest size where x is largest.",
+        "The force is proportional to the displacement."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which position makes kx as large as possible?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q05",
+      "topicId": "phys1-7-1",
+      "concept": "which",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A block hangs at rest from a vertical spring. It is pulled down a little and let go. Around which position does it oscillate?",
+      "choices": [
+        "The position where the spring is relaxed",
+        "The lowest position that it reaches",
+        "The floor below the block",
+        "The position where it first hung at rest"
+      ],
+      "correctAnswer": 3,
+      "explanation": "There the spring force balances gravity, so the net force is zero. This is the equilibrium position.",
+      "choiceExplanations": [
+        "There gravity still pulls down, so the net force is not zero.",
+        "This is one end of the motion.",
+        "The floor does not act on the block.",
+        "There the spring force balances gravity, so the net force is zero. This is the equilibrium position."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where is the net force zero?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q06",
+      "topicId": "phys1-7-1",
+      "concept": "restoring",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "In F = −kx, what does the minus sign mean?",
+      "choices": [
+        "The force is always smaller than zero.",
+        "The force is opposite to the displacement.",
+        "The spring loses energy as it moves.",
+        "The force slows the object down all the time."
+      ],
+      "correctAnswer": 1,
+      "explanation": "If x is to the right, the force is to the left, and the other way around.",
+      "choiceExplanations": [
+        "For a negative x, the force is positive.",
+        "If x is to the right, the force is to the left, and the other way around.",
+        "An ideal spring does not lose energy.",
+        "On the way to the middle, the force speeds it up."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the directions of F and x on both sides.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q07",
+      "topicId": "phys1-7-1",
+      "concept": "which",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A pendulum is pulled aside to 80° and let go. Why is its motion not simple harmonic?",
+      "choices": [
+        "It does not repeat its motion.",
+        "It has no equilibrium position.",
+        "Its restoring torque is not proportional to such a large angle.",
+        "Its mass is too large for its cord."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The torque is proportional to sin θ. Only for small angles is sin θ close to θ.",
+      "choiceExplanations": [
+        "Without friction it does repeat.",
+        "Its lowest point is the equilibrium.",
+        "The torque is proportional to sin θ. Only for small angles is sin θ close to θ.",
+        "The mass does not matter."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When is sin θ about equal to θ?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-1-q08",
+      "topicId": "phys1-7-1",
+      "concept": "restoring",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Do the data fit simple harmonic motion? If so, what is the constant k?",
+      "choices": [
+        "Yes, with k = 60 N/m",
+        "Yes, with k = 0.60 N/m",
+        "Yes, with k = −60 N/m",
+        "No, because the force changes its sign"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F is proportional to x and points the other way. k = 6.0/0.10 = 60 N/m.",
+      "choiceExplanations": [
+        "F is proportional to x and points the other way. k = 6.0/0.10 = 60 N/m.",
+        "Divide the force by the displacement. Do not multiply.",
+        "The slope is −60 N/m, but the constant k is positive.",
+        "The sign has to change, since the force points back to the middle."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is F/x the same for every row?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Net force on a cart at different positions",
+          "columns": [
+            "x (m)",
+            "F (N)"
+          ],
+          "rows": [
+            [
+              "−0.10",
+              "+6.0"
+            ],
+            [
+              "−0.05",
+              "+3.0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0.05",
+              "−3.0"
+            ],
+            [
+              "0.10",
+              "−6.0"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-7-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-1",
+      "title": "Topic 7.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-7-1-q01",
+        "phys1-7-1-q02",
+        "phys1-7-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-7-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-1",
+      "title": "Defining Simple Harmonic Motion (SHM) topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-7-1-q04",
+        "phys1-7-1-q05",
+        "phys1-7-1-q06",
+        "phys1-7-1-q07",
+        "phys1-7-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "restoring": {
+      "id": "restoring",
+      "title": "Always back toward the middle",
+      "section": "restoring",
+      "topicId": "phys1-7-1"
+    },
+    "which": {
+      "id": "which",
+      "title": "What counts as SHM?",
+      "section": "which",
+      "topicId": "phys1-7-1"
+    }
+  },
+  "assets": {}
+}

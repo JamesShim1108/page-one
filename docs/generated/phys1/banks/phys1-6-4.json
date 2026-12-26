@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-4",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 4,
+    "code": "6.4",
+    "title": "Conservation of Angular Momentum",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Pull your arms in on a spinning chair, and you speed up. Nobody pushed you."
+  },
+  "framework": null,
+  "contentRevision": "1105c1e59e09be80",
+  "questions": [
+    {
+      "id": "phys1-6-4-q01",
+      "topicId": "phys1-6-4",
+      "concept": "shape",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A skater turns at 2 rad/s with I = 6 kg·m². She pulls in her arms, and I falls to 2 kg·m². What is her new angular velocity?",
+      "choices": [
+        "0.67 rad/s",
+        "6 rad/s",
+        "18 rad/s",
+        "2 rad/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "6(2) = 2ω, so ω = 6 rad/s.",
+      "choiceExplanations": [
+        "A smaller I means a larger ω, not a smaller one.",
+        "6(2) = 2ω, so ω = 6 rad/s.",
+        "The ratio of 3 is not squared.",
+        "The angular momentum is the same, not the angular velocity."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Iω stays the same.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-4-q02",
+      "topicId": "phys1-6-4",
+      "concept": "shape",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A skater pulls in her arms and spins faster. What happens to her rotational kinetic energy?",
+      "choices": [
+        "It stays the same, because her angular momentum is conserved.",
+        "It falls, because her rotational inertia falls.",
+        "It stays the same, because no torque acts on her.",
+        "It grows, because her muscles do work as she pulls her arms in."
+      ],
+      "correctAnswer": 3,
+      "explanation": "K = L²/(2I). With the same L and a smaller I, K is larger. The energy comes from her muscles.",
+      "choiceExplanations": [
+        "The two are different quantities. K = L²/(2I).",
+        "ω grows, and it is squared.",
+        "No torque means constant L, not constant K.",
+        "K = L²/(2I). With the same L and a smaller I, K is larger. The energy comes from her muscles."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write K in terms of L and I.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-4-q03",
+      "topicId": "phys1-6-4",
+      "concept": "collide",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A disk with I = 3 kg·m² turns freely at 8 rad/s. A second disk with I = 1 kg·m², at rest, is dropped onto it. They soon turn together. What is their angular velocity?",
+      "choices": [
+        "6 rad/s",
+        "4 rad/s",
+        "2 rad/s",
+        "8 rad/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3(8) = (3 + 1)ω, so ω = 6 rad/s.",
+      "choiceExplanations": [
+        "3(8) = (3 + 1)ω, so ω = 6 rad/s.",
+        "This is the average of 8 and 0. The inertias are different.",
+        "Check the ratio: the total is 4, and the first disk has 3 of it.",
+        "The same angular momentum is now shared by more inertia."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Set Iω before equal to Iω after.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-4-q04",
+      "topicId": "phys1-6-4",
+      "concept": "system",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A child walks from the edge of a freely turning platform toward its center. The system is the child and the platform. What happens to the angular momentum of the system?",
+      "choices": [
+        "It grows, because the platform turns faster.",
+        "It falls, because the child is closer to the center.",
+        "It stays the same, because no outside torque acts.",
+        "It grows, because the child does work."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The forces between the child and the platform are internal. The total L is constant.",
+      "choiceExplanations": [
+        "The platform does turn faster, but I gets smaller.",
+        "The child’s share falls, and the platform’s share grows.",
+        "The forces between the child and the platform are internal. The total L is constant.",
+        "The work changes the kinetic energy."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Is there a torque from outside the system?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-4-q05",
+      "topicId": "phys1-6-4",
+      "concept": "collide",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A lump of clay flies toward a rod that can turn freely about a fixed pivot at its top. The clay hits the lower end and sticks. Which quantity of the clay and the rod is conserved in the collision?",
+      "choices": [
+        "Their total momentum",
+        "Their total kinetic energy",
+        "Both their momentum and their kinetic energy",
+        "Their angular momentum about the pivot"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The force of the pivot acts at the axis, so it has no torque about it. The angular momentum about the pivot is conserved.",
+      "choiceExplanations": [
+        "The pivot exerts a force on the rod during the collision.",
+        "The clay sticks, so kinetic energy is lost.",
+        "Neither one is constant here.",
+        "The force of the pivot acts at the axis, so it has no torque about it. The angular momentum about the pivot is conserved."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which quantity is not changed by a force at the pivot?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-4-q06",
+      "topicId": "phys1-6-4",
+      "concept": "system",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "On which object does a net external torque act about its axis?",
+      "choices": [
+        "A diver who tucks in the air, about her center of mass",
+        "A merry-go-round that a parent pushes at its edge",
+        "A skater who pulls in her arms on smooth ice",
+        "A planet that spins alone in empty space"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parent is outside the system and pushes at a distance from the axis.",
+      "choiceExplanations": [
+        "Gravity acts at the center of mass, so it has no torque about it.",
+        "The parent is outside the system and pushes at a distance from the axis.",
+        "The forces of her arms are internal.",
+        "Nothing acts on it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for a push from outside, away from the axis.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-4-q07",
+      "topicId": "phys1-6-4",
+      "concept": "collide",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A merry-go-round with I = 200 kg·m² turns freely at 3 rad/s. A 50 kg person drops straight down onto it, 2 m from the center, and sticks. What is the new angular velocity?",
+      "choices": [
+        "1.0 rad/s",
+        "2.0 rad/s",
+        "1.5 rad/s",
+        "2.4 rad/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+      "choiceExplanations": [
+        "This multiplies the person’s inertia by 2. For a small object, I = mr².",
+        "This uses mr, without the square on r.",
+        "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+        "This adds the mass to the inertia."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How much inertia does the person add?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-4-q08",
+      "topicId": "phys1-6-4",
+      "concept": "shape",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A small puck slides on smooth ice in a circle of radius 0.60 m at 2.0 m/s, held by a string that runs through a hole in the center. The string is slowly pulled until the radius is 0.40 m. How fast is the puck now?",
+      "choices": [
+        "3.0 m/s",
+        "2.0 m/s",
+        "4.5 m/s",
+        "1.3 m/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The string has no torque about the hole, so mrv is constant: 0.60(2.0) = 0.40v, and v = 3.0 m/s.",
+      "choiceExplanations": [
+        "The string has no torque about the hole, so mrv is constant: 0.60(2.0) = 0.40v, and v = 3.0 m/s.",
+        "The string pulls partly along the motion while the radius shrinks.",
+        "This squares the ratio of the radii. That would be right for ω, not for v.",
+        "Pulling the puck inward does work on it, so it speeds up."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantity does a pull toward the center leave unchanged?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-4",
+      "title": "Topic 6.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-4-q01",
+        "phys1-6-4-q02",
+        "phys1-6-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-4",
+      "title": "Conservation of Angular Momentum topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-4-q04",
+        "phys1-6-4-q05",
+        "phys1-6-4-q06",
+        "phys1-6-4-q07",
+        "phys1-6-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "shape": {
+      "id": "shape",
+      "title": "Change the shape",
+      "section": "shape",
+      "topicId": "phys1-6-4"
+    },
+    "collide": {
+      "id": "collide",
+      "title": "Rotational collisions",
+      "section": "collide",
+      "topicId": "phys1-6-4"
+    },
+    "system": {
+      "id": "system",
+      "title": "Which system?",
+      "section": "system",
+      "topicId": "phys1-6-4"
+    }
+  },
+  "assets": {}
+}

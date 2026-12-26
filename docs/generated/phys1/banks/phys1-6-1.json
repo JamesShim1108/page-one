@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-1",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 1,
+    "code": "6.1",
+    "title": "Rotational Kinetic Energy",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+  },
+  "framework": null,
+  "contentRevision": "392676fd6611f0b8",
+  "questions": [
+    {
+      "id": "phys1-6-1-q01",
+      "topicId": "phys1-6-1",
+      "concept": "formula",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel with a rotational inertia of 4 kg·m² turns at 5 rad/s. What is its rotational kinetic energy?",
+      "choices": [
+        "20 J",
+        "50 J",
+        "10 J",
+        "100 J"
+      ],
+      "correctAnswer": 1,
+      "explanation": "K_rot = ½(4)(25) = 50 J.",
+      "choiceExplanations": [
+        "This is Iω, the number for the angular momentum.",
+        "K_rot = ½(4)(25) = 50 J.",
+        "This is half of Iω. Square the angular velocity.",
+        "Take half of Iω²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square ω before you multiply.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-1-q02",
+      "topicId": "phys1-6-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A flywheel’s angular velocity triples. By what factor does its rotational kinetic energy grow?",
+      "choices": [
+        "3",
+        "6",
+        "27",
+        "9"
+      ],
+      "correctAnswer": 3,
+      "explanation": "K_rot is proportional to ω², and 3² = 9.",
+      "choiceExplanations": [
+        "The angular velocity is squared.",
+        "This doubles 3. Square it.",
+        "This cubes the factor.",
+        "K_rot is proportional to ω², and 3² = 9."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The pattern is the same as for ½mv².",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-1-q03",
+      "topicId": "phys1-6-1",
+      "concept": "total",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A wheel turns on a fixed axle. Its center of mass is at rest. Does the wheel have kinetic energy?",
+      "choices": [
+        "Yes, because its parts move around the axle",
+        "No, because its potential energy does not change",
+        "Only if its angular velocity is increasing",
+        "No, because its center of mass does not move"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each part has a speed rω, so each part has kinetic energy. The sum is ½Iω².",
+      "choiceExplanations": [
+        "Each part has a speed rω, so each part has kinetic energy. The sum is ½Iω².",
+        "Kinetic energy does not depend on that.",
+        "A constant spin has energy as well.",
+        "The other points of the wheel do move."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Does every part of the wheel stay in place?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-1-q04",
+      "topicId": "phys1-6-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two wheels have the same mass, radius, and angular velocity. Wheel A is a hoop, and wheel B is a solid disk. Which one has more kinetic energy?",
+      "choices": [
+        "Wheel B, because its mass is spread out more evenly",
+        "Neither, because their masses and radii are equal",
+        "Wheel A, because its rotational inertia is larger",
+        "Neither, because their angular velocities are equal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For the hoop I = MR², and for the disk I = ½MR². With the same ω, the hoop has twice the energy.",
+      "choiceExplanations": [
+        "Spreading the mass toward the center lowers I.",
+        "The way in which the mass is spread out matters.",
+        "For the hoop I = MR², and for the disk I = ½MR². With the same ω, the hoop has twice the energy.",
+        "K_rot also depends on I."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which one has the larger I?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-1-q05",
+      "topicId": "phys1-6-1",
+      "concept": "total",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg disk moves at 3 m/s and spins at 10 rad/s. Its rotational inertia about its center is 0.04 kg·m². What is its total kinetic energy?",
+      "choices": [
+        "9 J",
+        "2 J",
+        "7 J",
+        "11 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "½(2)(9) + ½(0.04)(100) = 9 + 2 = 11 J.",
+      "choiceExplanations": [
+        "This leaves out the spin.",
+        "This leaves out the motion of the center of mass.",
+        "The two parts add. They do not cancel.",
+        "½(2)(9) + ½(0.04)(100) = 9 + 2 = 11 J."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the two parts, and add them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-1-q06",
+      "topicId": "phys1-6-1",
+      "concept": "total",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bucket on a string falls and turns a pulley that has mass. The mechanical energy is conserved. Compared with a massless pulley, how fast is the bucket after it falls the same distance?",
+      "choices": [
+        "Just as fast, because the bucket loses the same potential energy",
+        "Slower, because part of the energy goes into the spin",
+        "Just as fast, because the masses do not matter in free fall",
+        "Faster, because the pulley adds its energy to the bucket"
+      ],
+      "correctAnswer": 1,
+      "explanation": "mgh = ½mv² + ½Iω². The second term leaves less for the bucket.",
+      "choiceExplanations": [
+        "The same energy now has to be shared with the pulley.",
+        "mgh = ½mv² + ½Iω². The second term leaves less for the bucket.",
+        "The bucket is not in free fall.",
+        "The pulley receives energy. It does not give any."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which objects gain kinetic energy?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-1-q07",
+      "topicId": "phys1-6-1",
+      "concept": "formula",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel has 200 J of rotational kinetic energy at 20 rad/s. What is its rotational inertia?",
+      "choices": [
+        "0.50 kg·m²",
+        "20 kg·m²",
+        "1.0 kg·m²",
+        "10 kg·m²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "I = 2K/ω² = 400/400 = 1.0 kg·m².",
+      "choiceExplanations": [
+        "This leaves out the factor of 2.",
+        "This leaves out the square on the angular velocity.",
+        "I = 2K/ω² = 400/400 = 1.0 kg·m².",
+        "This divides the energy by the angular velocity."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Solve K = ½Iω² for I.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-1-q08",
+      "topicId": "phys1-6-1",
+      "concept": "total",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 1 kg bucket hangs from a string around a pulley with I = 0.02 kg·m² and R = 0.10 m. The bucket is let go and falls 1.5 m. How fast is it then?",
+      "choices": [
+        "3.2 m/s",
+        "2.2 m/s",
+        "10 m/s",
+        "5.5 m/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "mgh = ½mv² + ½I(v/R)². 15 = ½v²(1 + 2), so v² = 10, and v = 3.2 m/s.",
+      "choiceExplanations": [
+        "mgh = ½mv² + ½I(v/R)². 15 = ½v²(1 + 2), so v² = 10, and v = 3.2 m/s.",
+        "Check I/R²: 0.02/0.01 = 2 kg.",
+        "The energy equation gives v² = 10, not v = 10.",
+        "This leaves out the energy of the pulley."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write ω as v/R in the energy of the pulley.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-1",
+      "title": "Topic 6.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-1-q01",
+        "phys1-6-1-q02",
+        "phys1-6-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-1",
+      "title": "Rotational Kinetic Energy topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-1-q04",
+        "phys1-6-1-q05",
+        "phys1-6-1-q06",
+        "phys1-6-1-q07",
+        "phys1-6-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "formula": {
+      "id": "formula",
+      "title": "Energy of rotation",
+      "section": "formula",
+      "topicId": "phys1-6-1"
+    },
+    "total": {
+      "id": "total",
+      "title": "Moving and spinning",
+      "section": "total",
+      "topicId": "phys1-6-1"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,467 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-5-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "exerciseType": "frq",
+    "promptTitle": "Experimental design and analysis, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Data for part (c)",
+        "columns": [
+          "Tension (N)",
+          "Torque (N·m)",
+          "Angular acceleration (rad/s²)"
+        ],
+        "rows": [
+          [
+            "0.50",
+            "0.050",
+            "2.6"
+          ],
+          [
+            "1.0",
+            "0.10",
+            "4.9"
+          ],
+          [
+            "1.5",
+            "0.15",
+            "7.6"
+          ],
+          [
+            "2.0",
+            "0.20",
+            "10.1"
+          ],
+          [
+            "2.5",
+            "0.25",
+            "12.4"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find I. Say how you get the angular acceleration of the wheel.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-2",
+            "sectionId": "contact",
+            "label": "Belts, strings, and wheels"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Give one step that reduces the uncertainty of the result.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "equations",
+            "label": "Three equations for constant acceleration"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) The students graph the torque (vertical axis) against the angular acceleration (horizontal axis). What does the slope of the line represent? Explain.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-6",
+            "sectionId": "law",
+            "label": "The rotational second law"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Plot the data and draw a line of best fit. Find I from your line.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-6",
+            "sectionId": "law",
+            "label": "The rotational second law"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) A student says that the torque can be found without the sensor, as τ = mgR. Is this torque larger than, smaller than, or equal to the true torque on the wheel? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-6",
+            "sectionId": "pulley",
+            "label": "A pulley with mass"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Vary the mass",
+        "points": 1,
+        "guidance": "Earn the point for using several different hanging masses and recording the tension for each."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Angular acceleration",
+        "points": 1,
+        "guidance": "Earn the point for measuring the distance and the time of the fall, finding a = 2d/t², and dividing by R, or another method that works."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Uncertainty",
+        "points": 1,
+        "guidance": "Earn the point for a sensible step, such as several trials for each mass, or a longer fall."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for the rotational inertia I."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for using τ = Iα."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Graph",
+        "points": 1,
+        "guidance": "Earn the point for labeled axes with units, an even scale, and correct points."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Line",
+        "points": 1,
+        "guidance": "Earn the point for a straight line that follows the points."
+      },
+      {
+        "id": "c1-p3",
+        "field": "c1",
+        "label": "(c) (i) Value",
+        "points": 1,
+        "guidance": "Earn the point for a slope of about 0.020 kg·m²."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Too large",
+        "points": 1,
+        "guidance": "Earn the point for saying that mgR is larger than the true torque."
+      },
+      {
+        "id": "d1-p2",
+        "field": "d1",
+        "label": "(d) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the hanging mass accelerates down, so the tension is less than mg."
+      }
+    ],
+    "modelResponse": "(a) (i) Hang a mass and record the tension while it falls. Use the video to measure the time t for a fall of distance d from rest. Then a = 2d/t², and α = a/R. Repeat with at least five masses.\n\n(a) (ii) Do three trials for each mass, and average the times.\n\n(b) (i) τ_net = Iα, so a graph of τ against α is a straight line through the origin, and its slope is I.\n\n(c) (i) The points lie close to a line through the origin. From (0, 0) and (12.5, 0.25), the slope is 0.25 ÷ 12.5 = 0.020 kg·m².\n\n(d) (i) It is larger than the true torque. The hanging mass speeds up as it falls, so the tension in the string is less than mg. The torque on the wheel is F_T R, not mgR.",
+    "alternateModel": "In (c), any two points that are far apart on the line of best fit will do. A slope from 0.019 to 0.021 kg·m² is fine.",
+    "commonErrors": [
+      "Using mg for the tension.",
+      "Forgetting to divide the acceleration of the mass by R.",
+      "Using a single data point in place of the slope."
+    ],
+    "title": "The inertia of a wheel",
+    "headline": "Use a falling mass to measure rotational inertia.",
+    "prompt": "A wheel of radius R = 0.10 m can turn with almost no friction. A string is wrapped around its rim, and a hanging mass m pulls on the string. When the mass is let go, it falls and turns the wheel. Students want to find the rotational inertia I of the wheel. A sensor shows the tension in the string, and a video shows the motion."
+  }
+}

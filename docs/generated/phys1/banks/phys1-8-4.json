@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-4",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 4,
+    "code": "8.4",
+    "title": "Fluids and Conservation Laws",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Put your thumb over the end of a hose, and the water shoots out. Two conservation laws explain it."
+  },
+  "framework": null,
+  "contentRevision": "c70490be05fb42ea",
+  "questions": [
+    {
+      "id": "phys1-8-4-q01",
+      "topicId": "phys1-8-4",
+      "concept": "continuity",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "Water flows at 3 m/s through a pipe with an area of 6 cm². The pipe narrows to 2 cm². How fast does the water flow there?",
+      "choices": [
+        "1 m/s",
+        "9 m/s",
+        "27 m/s",
+        "3 m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A₁v₁ = A₂v₂: 6(3) = 2v₂, so v₂ = 9 m/s.",
+      "choiceExplanations": [
+        "The water is faster where the pipe is narrower.",
+        "A₁v₁ = A₂v₂: 6(3) = 2v₂, so v₂ = 9 m/s.",
+        "The ratio of the areas is not squared.",
+        "The volume each second is the same, not the speed."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The product of area and speed stays the same.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-4-q02",
+      "topicId": "phys1-8-4",
+      "concept": "continuity",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A round pipe narrows to half of its radius. By what factor does the speed of the water grow?",
+      "choices": [
+        "2",
+        "8",
+        "1/4",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Half the radius means one fourth of the area, so the water is 4 times as fast.",
+      "choiceExplanations": [
+        "The area depends on the square of the radius.",
+        "The radius is squared, not cubed.",
+        "This is the factor for the area. The speed changes the other way.",
+        "Half the radius means one fourth of the area, so the water is 4 times as fast."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What happens to πr²?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-4-q03",
+      "topicId": "phys1-8-4",
+      "concept": "bernoulli",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Water flows through a level pipe that becomes narrower. How do the speed and the pressure in the narrow part compare with those in the wide part?",
+      "choices": [
+        "The speed is greater, and the pressure is lower.",
+        "The speed is smaller, and the pressure is greater.",
+        "The speed is greater, and the pressure is the same.",
+        "The speed is greater, and the pressure is greater."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Continuity gives the greater speed. Bernoulli’s equation then gives the lower pressure.",
+      "choiceExplanations": [
+        "Continuity gives the greater speed. Bernoulli’s equation then gives the lower pressure.",
+        "The water has to be faster in the narrow part.",
+        "Something has to speed the water up: a difference in pressure.",
+        "At the same height, a greater speed goes with a lower pressure."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which way does the net force on the water point as it enters the narrow part?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-4-q04",
+      "topicId": "phys1-8-4",
+      "concept": "torricelli",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A large open tank has a small hole 1.8 m below the surface of the water. How fast does the water leave the hole?",
+      "choices": [
+        "36 m/s",
+        "4.2 m/s",
+        "6.0 m/s",
+        "18 m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "v = √(2gh) = √(2 · 10 · 1.8) = 6.0 m/s.",
+      "choiceExplanations": [
+        "This is the square of the speed.",
+        "This leaves out the 2 in √(2gh).",
+        "v = √(2gh) = √(2 · 10 · 1.8) = 6.0 m/s.",
+        "This is gh."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It is the same speed as after a fall of 1.8 m.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-4-q05",
+      "topicId": "phys1-8-4",
+      "concept": "bernoulli",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which conservation law does Bernoulli’s equation express?",
+      "choices": [
+        "The conservation of mass",
+        "The conservation of momentum",
+        "The conservation of angular momentum",
+        "The conservation of energy"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ρgy and ½ρv² are energies for each cubic meter, and the pressure stands for the work.",
+      "choiceExplanations": [
+        "That is the continuity equation.",
+        "The equation compares energies for each cubic meter.",
+        "Nothing rotates here.",
+        "ρgy and ½ρv² are energies for each cubic meter, and the pressure stands for the work."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the terms ρgy and ½ρv². What do they remind you of?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-4-q06",
+      "topicId": "phys1-8-4",
+      "concept": "bernoulli",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Water flows in a level pipe. In the wide part its speed is 1 m/s, and the pressure is 50,000 Pa. In the narrow part its speed is 5 m/s. What is the pressure there?",
+      "choices": [
+        "62,000 Pa",
+        "38,000 Pa",
+        "25,000 Pa",
+        "48,000 Pa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "P₂ = 50,000 + ½(1,000)(1² − 5²) = 50,000 − 12,000 = 38,000 Pa.",
+      "choiceExplanations": [
+        "The pressure is lower where the water is faster.",
+        "P₂ = 50,000 + ½(1,000)(1² − 5²) = 50,000 − 12,000 = 38,000 Pa.",
+        "This leaves out the ½ in ½ρv².",
+        "This uses the difference of the speeds without squares. Compare v² for each part."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The heights cancel. Compare ½ρv² in the two parts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-4-q07",
+      "topicId": "phys1-8-4",
+      "concept": "torricelli",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A tank has two small holes, one near the top and one near the bottom. From which one does the water come out faster, and why?",
+      "choices": [
+        "From the upper one, because the water falls farther after it leaves",
+        "From both at the same speed, because the tank is one container",
+        "From the lower one, because the pressure of the water is greater at that depth",
+        "From the upper one, because less water is above it"
+      ],
+      "correctAnswer": 2,
+      "explanation": "v = √(2gh), where h is the depth below the surface.",
+      "choiceExplanations": [
+        "The question is about the speed at the hole.",
+        "The pressure is different at the two depths.",
+        "v = √(2gh), where h is the depth below the surface.",
+        "Less water above means less pressure."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which hole has more water above it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-4-q08",
+      "topicId": "phys1-8-4",
+      "concept": "bernoulli",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Water flows from a wide pipe up through a pipe of the same width to a floor that is 4 m higher. The pressure at the bottom is 200,000 Pa. What is the pressure at the top?",
+      "choices": [
+        "160,000 Pa",
+        "200,000 Pa",
+        "196,000 Pa",
+        "240,000 Pa"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The speeds are equal, so P₂ = 200,000 − 1,000(10)(4) = 160,000 Pa.",
+      "choiceExplanations": [
+        "The speeds are equal, so P₂ = 200,000 − 1,000(10)(4) = 160,000 Pa.",
+        "The speed is the same, but the height is not.",
+        "This subtracts ρh. The term is ρgh.",
+        "The pressure is lower at the top."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which terms of Bernoulli’s equation are equal at both ends?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-8-4-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-4",
+      "title": "Topic 8.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-8-4-q01",
+        "phys1-8-4-q02",
+        "phys1-8-4-q03"
+      ]
+    },
+    {
+      "id": "phys1-8-4-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-4",
+      "title": "Fluids and Conservation Laws topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-8-4-q04",
+        "phys1-8-4-q05",
+        "phys1-8-4-q06",
+        "phys1-8-4-q07",
+        "phys1-8-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "continuity": {
+      "id": "continuity",
+      "title": "What goes in comes out",
+      "section": "continuity",
+      "topicId": "phys1-8-4"
+    },
+    "bernoulli": {
+      "id": "bernoulli",
+      "title": "Energy in a flow",
+      "section": "bernoulli",
+      "topicId": "phys1-8-4"
+    },
+    "torricelli": {
+      "id": "torricelli",
+      "title": "Water from a hole",
+      "section": "torricelli",
+      "topicId": "phys1-8-4"
+    }
+  },
+  "assets": {}
+}

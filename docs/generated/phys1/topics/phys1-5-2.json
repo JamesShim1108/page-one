@@ -1,0 +1,522 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-2",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Connecting Linear and Rotational Motion",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "On a merry-go-round everyone has the same angular velocity. The people at the edge still move faster."
+  },
+  "framework": null,
+  "contentRevision": "a66b771ebec22609",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-5-2",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Connecting Linear and Rotational Motion",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-5-2-tangential-speed",
+        "topicId": "phys1-5-2",
+        "term": "Tangential speed",
+        "definition": "The speed of a point along its circular path, equal to its distance from the axis times the angular velocity."
+      },
+      {
+        "id": "phys1-5-2-without-slipping",
+        "topicId": "phys1-5-2",
+        "term": "Without slipping",
+        "definition": "A condition in which two surfaces in contact move at the same speed where they touch."
+      }
+    ],
+    "sections": [
+      {
+        "id": "link",
+        "title": "Multiply by the radius",
+        "conceptTitle": "Multiply by the radius",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A point at a distance r from the axis moves along an arc of length Δs = rΔθ. So its speed is v = rω, and its tangential acceleration is a_T = rα."
+          },
+          {
+            "type": "paragraph",
+            "text": "All points of a rigid system share the same ω and the same α. Their speeds are different. A point twice as far from the axis moves twice as fast."
+          },
+          {
+            "type": "graph",
+            "caption": "Two riders on a merry-go-round",
+            "alt": "Two circles around one center, with radii of 1.5 m and 3 m. Two riders sit on the same line from the center. The velocity arrow of the outer rider is twice as long. A slider turns the platform.",
+            "window": {
+              "x": [
+                -6.2,
+                6.2
+              ],
+              "y": [
+                -4.4,
+                4.7
+              ]
+            },
+            "height": 330,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "parametric": [
+              {
+                "x": "3cos(t)",
+                "y": "3sin(t)",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 4
+              },
+              {
+                "x": "1.5cos(t)",
+                "y": "1.5sin(t)",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ],
+                "to": [
+                  "3*cos(d*pi/180) - 2.4*sin(d*pi/180)",
+                  "3*sin(d*pi/180) + 2.4*cos(d*pi/180)"
+                ],
+                "arrow": true,
+                "color": 1
+              },
+              {
+                "from": [
+                  "1.5*cos(d*pi/180)",
+                  "1.5*sin(d*pi/180)"
+                ],
+                "to": [
+                  "1.5*cos(d*pi/180) - 1.2*sin(d*pi/180)",
+                  "1.5*sin(d*pi/180) + 1.2*cos(d*pi/180)"
+                ],
+                "arrow": true,
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "at": [
+                  "3*cos(d*pi/180)",
+                  "3*sin(d*pi/180)"
+                ]
+              },
+              {
+                "at": [
+                  "1.5*cos(d*pi/180)",
+                  "1.5*sin(d*pi/180)"
+                ],
+                "color": 2
+              }
+            ],
+            "sliders": [
+              {
+                "name": "d",
+                "min": 0,
+                "max": 360,
+                "step": 15,
+                "value": 30,
+                "label": "Turn of the platform (°)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Radians only",
+            "text": "The equation v = rω works only if the angle is in radians. Turn revolutions into radians first: multiply by 2π."
+          },
+          {
+            "type": "sort",
+            "title": "The same or different?",
+            "prompt": "Two ants sit on a spinning disk, one near the center and one at the edge. The disk speeds up.",
+            "bins": [
+              "The same for both ants",
+              "Larger for the ant at the edge"
+            ],
+            "items": [
+              {
+                "text": "Angular velocity",
+                "bin": 0,
+                "why": "The disk is rigid, so every point turns through the same angle in the same time."
+              },
+              {
+                "text": "Speed",
+                "bin": 1,
+                "why": "v = rω."
+              },
+              {
+                "text": "Angular acceleration",
+                "bin": 0,
+                "why": "Both share it."
+              },
+              {
+                "text": "Tangential acceleration",
+                "bin": 1,
+                "why": "a_T = rα."
+              },
+              {
+                "text": "Distance traveled in one turn",
+                "bin": 1,
+                "why": "It is 2πr."
+              },
+              {
+                "text": "Time for one turn",
+                "bin": 0,
+                "why": "Both get back to the start together."
+              }
+            ]
+          }
+        ],
+        "takeaway": "v = rω and a_T = rα."
+      },
+      {
+        "id": "contact",
+        "title": "Belts, strings, and wheels",
+        "conceptTitle": "Belts, strings, and wheels",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When a string unwinds from a drum without slipping, the string moves exactly as fast as the rim: v = rω. The same holds for a bicycle chain on a gear and for a wheel that rolls without slipping."
+          },
+          {
+            "type": "paragraph",
+            "text": "Two gears that touch have the same speed at their rims. So the smaller one has to turn faster: r₁ω₁ = r₂ω₂. A gear with half the radius turns twice as fast."
+          },
+          {
+            "type": "paragraph",
+            "text": "Do not mix up the two accelerations of a point on the rim. The tangential one, rα, exists only while the spin changes. The centripetal one, v²/r = rω², exists whenever the wheel turns."
+          }
+        ],
+        "takeaway": "No slipping means equal speeds at the contact."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "Bicycle gears",
+        "body": "The chain runs from a large front gear to a small rear gear.",
+        "transferQuestion": "The front gear has a radius of 10 cm and turns once a second. The rear gear has a radius of 4 cm. How fast does the rear wheel turn?",
+        "feedback": "2.5 turns each second. The chain gives both rims the same speed, so 10 × 1 = 4 × 2.5."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert5"
+    ],
+    "summary": "On a merry-go-round everyone has the same angular velocity. The people at the edge still move faster.",
+    "minutes": 6,
+    "learningGoals": [
+      "5.2.A Relate the linear motion of a point on a rotating system to the system’s rotation."
+    ],
+    "bigIdea": "Multiply an angular quantity by the distance from the axis, and you get the linear one.",
+    "context": "You have two languages, one for lines and one for turns. The radius translates between them."
+  },
+  "bankPath": "phys1/banks/phys1-5-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert5",
+      "label": "Albert: AP Physics 1 Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians."
+    }
+  ],
+  "assets": {}
+}

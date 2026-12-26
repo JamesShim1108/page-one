@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-1",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Internal Structure and Density",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+  },
+  "framework": null,
+  "contentRevision": "ed1833d5f510a541",
+  "questions": [
+    {
+      "id": "phys1-8-1-q01",
+      "topicId": "phys1-8-1",
+      "concept": "density",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A metal block has a mass of 5.4 kg and a volume of 0.0020 m³. What is its density?",
+      "choices": [
+        "0.011 kg/m³",
+        "2,700 kg/m³",
+        "270 kg/m³",
+        "370 kg/m³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ρ = m/V = 5.4/0.0020 = 2,700 kg/m³, which fits aluminum.",
+      "choiceExplanations": [
+        "This multiplies the mass by the volume.",
+        "ρ = m/V = 5.4/0.0020 = 2,700 kg/m³, which fits aluminum.",
+        "Check the decimal point: 5.4 ÷ 0.0020.",
+        "This divides the wrong way and misplaces the decimal point."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide the mass by the volume.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-1-q02",
+      "topicId": "phys1-8-1",
+      "concept": "density",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "You pour half of the water out of a bottle. What happens to the density of the water that is left?",
+      "choices": [
+        "It falls to half.",
+        "It doubles.",
+        "It depends on the shape of the bottle.",
+        "It stays the same."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Half of the mass in half of the volume gives the same ratio.",
+      "choiceExplanations": [
+        "The volume falls to half as well.",
+        "Both the mass and the volume get smaller by the same factor.",
+        "Density is mass per volume, whatever the shape.",
+        "Half of the mass in half of the volume gives the same ratio."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What happens to m, and what happens to V?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-1-q03",
+      "topicId": "phys1-8-1",
+      "concept": "fluids",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Why does a liquid take the shape of its container, while a solid does not?",
+      "choices": [
+        "The particles of a liquid can slide past each other.",
+        "The particles of a liquid do not attract each other.",
+        "The particles of a liquid are softer than those of a solid.",
+        "The particles of a liquid are much farther apart than those of a solid."
+      ],
+      "correctAnswer": 0,
+      "explanation": "In a solid, the interactions hold each particle in place. In a liquid, neighbors can change places.",
+      "choiceExplanations": [
+        "In a solid, the interactions hold each particle in place. In a liquid, neighbors can change places.",
+        "They do. That is why a liquid holds together.",
+        "The particles are the same kind of atoms and molecules.",
+        "In both, the particles are close together. A gas is different."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What can the particles of a liquid do that those of a solid cannot?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-1-q04",
+      "topicId": "phys1-8-1",
+      "concept": "ideal",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Which statement describes an ideal fluid?",
+      "choices": [
+        "It can be compressed, and it flows without friction.",
+        "It cannot be compressed, and it is very sticky.",
+        "It cannot be compressed, and it flows without internal friction.",
+        "It has no mass, and it takes the shape of its container."
+      ],
+      "correctAnswer": 2,
+      "explanation": "These are the two parts of the model: constant density and no viscosity.",
+      "choiceExplanations": [
+        "The second part is right. An ideal fluid cannot be compressed.",
+        "Stickiness is viscosity. An ideal fluid has none.",
+        "These are the two parts of the model: constant density and no viscosity.",
+        "It has mass and a density."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Name the two simplifications.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-1-q05",
+      "topicId": "phys1-8-1",
+      "concept": "density",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the mass of the water in a tank that is 2 m long, 1 m wide, and 0.5 m deep?",
+      "choices": [
+        "1 kg",
+        "500 kg",
+        "3,500 kg",
+        "1,000 kg"
+      ],
+      "correctAnswer": 3,
+      "explanation": "V = 1 m³, and m = ρV = 1,000(1) = 1,000 kg.",
+      "choiceExplanations": [
+        "This is the volume in cubic meters. Multiply by the density.",
+        "Check the volume: 2 × 1 × 0.5.",
+        "This adds the three lengths. Multiply them.",
+        "V = 1 m³, and m = ρV = 1,000(1) = 1,000 kg."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the volume first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-1-q06",
+      "topicId": "phys1-8-1",
+      "concept": "fluids",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Which list contains only fluids?",
+      "choices": [
+        "Water, ice, and steam",
+        "Oxygen, water, and olive oil",
+        "Milk, honey, and glass",
+        "Oil, sand, and air"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Liquids and gases are fluids.",
+      "choiceExplanations": [
+        "Ice is a solid.",
+        "Liquids and gases are fluids.",
+        "Glass at room temperature keeps its shape.",
+        "Sand flows a little like a fluid, but each grain is a solid."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a solid in each list.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-1-q07",
+      "topicId": "phys1-8-1",
+      "concept": "density",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the density of liquid B?",
+      "choices": [
+        "1,200 kg/m³",
+        "2.0 kg/m³",
+        "800 kg/m³",
+        "1,000 kg/m³"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The slope is the density: 40/0.050 = 800 kg/m³.",
+      "choiceExplanations": [
+        "This is the density of liquid A.",
+        "This multiplies the mass by the volume.",
+        "The slope is the density: 40/0.050 = 800 kg/m³.",
+        "This is the density of water, which is not on the graph."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does the slope of this graph mean?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Mass and volume of two liquids",
+          "alt": "A graph of mass against volume with two straight lines from the origin. Line A reaches 60 kg at 0.050 m³. Line B reaches 40 kg at 0.050 m³.",
+          "window": {
+            "x": [
+              0,
+              0.066
+            ],
+            "y": [
+              0,
+              80
+            ]
+          },
+          "height": 280,
+          "ticks": {
+            "x": 0.01,
+            "y": 20
+          },
+          "axisLabels": {
+            "x": "V (m³)",
+            "y": "m (kg)"
+          },
+          "functions": [
+            {
+              "expr": "1200x",
+              "domain": [
+                0,
+                0.06
+              ],
+              "label": "A",
+              "labelAt": 0.045,
+              "labelPosition": "nw"
+            },
+            {
+              "expr": "800x",
+              "domain": [
+                0,
+                0.06
+              ],
+              "color": 2,
+              "label": "B",
+              "labelAt": 0.045,
+              "labelPosition": "se"
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-1-q08",
+      "topicId": "phys1-8-1",
+      "concept": "density",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "You mix 1 liter of a liquid with a density of 800 kg/m³ with 3 liters of a liquid with a density of 1,000 kg/m³. The volumes add. What is the density of the mixture?",
+      "choices": [
+        "950 kg/m³",
+        "1,800 kg/m³",
+        "850 kg/m³",
+        "900 kg/m³"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The masses are 0.8 kg and 3.0 kg. The total is 3.8 kg in 0.004 m³, or 950 kg/m³.",
+      "choiceExplanations": [
+        "The masses are 0.8 kg and 3.0 kg. The total is 3.8 kg in 0.004 m³, or 950 kg/m³.",
+        "This adds the densities.",
+        "This gives the lighter liquid the larger share.",
+        "This is the plain average. There is more of the denser liquid."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the total mass and the total volume.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-8-1-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-1",
+      "title": "Topic 8.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-8-1-q01",
+        "phys1-8-1-q02",
+        "phys1-8-1-q03"
+      ]
+    },
+    {
+      "id": "phys1-8-1-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-1",
+      "title": "Internal Structure and Density topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-8-1-q04",
+        "phys1-8-1-q05",
+        "phys1-8-1-q06",
+        "phys1-8-1-q07",
+        "phys1-8-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "fluids": {
+      "id": "fluids",
+      "title": "What makes a fluid?",
+      "section": "fluids",
+      "topicId": "phys1-8-1"
+    },
+    "density": {
+      "id": "density",
+      "title": "Density",
+      "section": "density",
+      "topicId": "phys1-8-1"
+    },
+    "ideal": {
+      "id": "ideal",
+      "title": "The ideal fluid",
+      "section": "ideal",
+      "topicId": "phys1-8-1"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-6",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Motion of Orbiting Satellites",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Two quantities stay the same along an orbit. They explain why a comet races past the Sun and crawls far away from it."
+  },
+  "framework": null,
+  "contentRevision": "af554f5fed627696",
+  "questions": [
+    {
+      "id": "phys1-6-6-q01",
+      "topicId": "phys1-6-6",
+      "concept": "circle",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A satellite moves in a circular orbit. Which of these quantities changes as it moves around the planet?",
+      "choices": [
+        "Its kinetic energy",
+        "The direction of its velocity",
+        "Its angular momentum about the planet",
+        "The potential energy of the satellite and the planet"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The speed and the distance stay the same. The velocity keeps turning toward the planet.",
+      "choiceExplanations": [
+        "The speed is constant in a circular orbit.",
+        "The speed and the distance stay the same. The velocity keeps turning toward the planet.",
+        "Gravity has no torque about the planet.",
+        "The distance is constant."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one is not just a number?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-6-q02",
+      "topicId": "phys1-6-6",
+      "concept": "ellipse",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A comet moves toward the Sun along its elliptical orbit. What happens to its kinetic energy and to the potential energy of the comet and the Sun?",
+      "choices": [
+        "Both grow as the comet comes closer.",
+        "The kinetic energy falls, and the potential energy grows.",
+        "Neither changes, because the orbit is closed.",
+        "The kinetic energy grows, and the potential energy falls."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The distance shrinks, so U becomes more negative. The total stays constant, so K grows.",
+      "choiceExplanations": [
+        "The total has to stay the same.",
+        "This happens on the way out.",
+        "That is true only for a circular orbit.",
+        "The distance shrinks, so U becomes more negative. The total stays constant, so K grows."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Does the comet speed up or slow down as it falls toward the Sun?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-6-q03",
+      "topicId": "phys1-6-6",
+      "concept": "ellipse",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "At its closest point, a satellite is 8,000 km from Earth’s center and moves at 9 km/s. At its farthest point it is 24,000 km from the center. How fast is it there?",
+      "choices": [
+        "3 km/s",
+        "9 km/s",
+        "1 km/s",
+        "27 km/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r₁v₁ = r₂v₂, so v₂ = 9(8,000/24,000) = 3 km/s.",
+      "choiceExplanations": [
+        "r₁v₁ = r₂v₂, so v₂ = 9(8,000/24,000) = 3 km/s.",
+        "Only a circular orbit has the same speed everywhere.",
+        "The ratio of the distances is not squared.",
+        "The satellite is slower when it is farther away."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The angular momentum is the same at both points.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-6-q04",
+      "topicId": "phys1-6-6",
+      "concept": "ellipse",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Why is the angular momentum of a satellite about its planet constant, even in an elliptical orbit?",
+      "choices": [
+        "Its speed is the same at every point.",
+        "Its distance from the planet does not change.",
+        "Gravity points at the planet, so it has no torque about it.",
+        "No force acts on it once it is in orbit."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The force lies along the line to the planet, so sin θ = 0, and the torque is zero.",
+      "choiceExplanations": [
+        "The speed changes along an ellipse.",
+        "The distance changes along an ellipse.",
+        "The force lies along the line to the planet, so sin θ = 0, and the torque is zero.",
+        "Gravity acts all the time."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would it take to change the angular momentum?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-6-q05",
+      "topicId": "phys1-6-6",
+      "concept": "escape",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "What is the total mechanical energy of a planet and an object that moves away at exactly the escape velocity?",
+      "choices": [
+        "It is negative, because gravity attracts the object.",
+        "It is positive, because the object is moving.",
+        "It grows as the object moves away.",
+        "It is zero, with U = 0 at an infinite distance."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The object just reaches an infinite distance with zero speed. There K = 0 and U = 0.",
+      "choiceExplanations": [
+        "A negative total means that the object is bound and comes back.",
+        "Then it would still have some speed at an infinite distance.",
+        "Only gravity acts, so the total stays the same.",
+        "The object just reaches an infinite distance with zero speed. There K = 0 and U = 0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What are K and U at the end of the trip?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-6-q06",
+      "topicId": "phys1-6-6",
+      "concept": "escape",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Planet X has the same radius as Earth and 4 times its mass. How does the escape velocity from its surface compare with Earth’s?",
+      "choices": [
+        "4 times as large",
+        "2 times as large",
+        "The same",
+        "16 times as large"
+      ],
+      "correctAnswer": 1,
+      "explanation": "v_esc = √(2GM/r). With 4M, the root gives a factor of 2.",
+      "choiceExplanations": [
+        "The mass is under a square root.",
+        "v_esc = √(2GM/r). With 4M, the root gives a factor of 2.",
+        "The escape velocity depends on the mass of the planet.",
+        "The mass is under a square root, not squared."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How does v_esc depend on M?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-6-q07",
+      "topicId": "phys1-6-6",
+      "concept": "circle",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A satellite moves from a low circular orbit to a higher one. How do its speed and the total energy of the system change?",
+      "choices": [
+        "Its speed grows, and the total energy grows.",
+        "Its speed falls, and the total energy falls.",
+        "Its speed falls, and the total energy grows.",
+        "Its speed and the total energy stay the same."
+      ],
+      "correctAnswer": 2,
+      "explanation": "v = √(GM/r) gets smaller, and E = −GMm/(2r) becomes less negative. The engines have to add energy.",
+      "choiceExplanations": [
+        "Higher orbits are slower: v = √(GM/r).",
+        "E = −GMm/(2r) comes closer to zero, so it grows.",
+        "v = √(GM/r) gets smaller, and E = −GMm/(2r) becomes less negative. The engines have to add energy.",
+        "Both depend on r."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at v and E as functions of r.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-6-q08",
+      "topicId": "phys1-6-6",
+      "concept": "circle",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "For a satellite in a circular orbit, U = −8 × 10⁹ J. What are its kinetic energy and the total energy?",
+      "choices": [
+        "K = 4 × 10⁹ J and E = −4 × 10⁹ J",
+        "K = 4 × 10⁹ J and E = 4 × 10⁹ J",
+        "K = −4 × 10⁹ J and E = −12 × 10⁹ J",
+        "K = 8 × 10⁹ J and E = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In a circular orbit K = GMm/(2r), which is half the size of U. So E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
+      "choiceExplanations": [
+        "In a circular orbit K = GMm/(2r), which is half the size of U. So E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
+        "The first part is right. Add U with its sign.",
+        "Kinetic energy is never negative.",
+        "This is the case of escape, not of a circular orbit."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use GMm/r² = mv²/r to compare K with U.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-6-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-6",
+      "title": "Topic 6.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-6-q01",
+        "phys1-6-6-q02",
+        "phys1-6-6-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-6-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-6",
+      "title": "Motion of Orbiting Satellites topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-6-q04",
+        "phys1-6-6-q05",
+        "phys1-6-6-q06",
+        "phys1-6-6-q07",
+        "phys1-6-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "circle": {
+      "id": "circle",
+      "title": "Circular orbits",
+      "section": "circle",
+      "topicId": "phys1-6-6"
+    },
+    "ellipse": {
+      "id": "ellipse",
+      "title": "Elliptical orbits",
+      "section": "ellipse",
+      "topicId": "phys1-6-6"
+    },
+    "escape": {
+      "id": "escape",
+      "title": "Escape velocity",
+      "section": "escape",
+      "topicId": "phys1-6-6"
+    }
+  },
+  "assets": {}
+}

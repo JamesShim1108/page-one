@@ -1,0 +1,517 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-1",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Rotational Kinematics",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+  },
+  "framework": null,
+  "contentRevision": "f0cdc87e6580bada",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-5-1",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Rotational Kinematics",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-5-1-rigid-system",
+        "topicId": "phys1-5-1",
+        "term": "Rigid system",
+        "definition": "A system that keeps its shape while it moves or turns."
+      },
+      {
+        "id": "phys1-5-1-radian",
+        "topicId": "phys1-5-1",
+        "term": "Radian",
+        "definition": "The unit of angle for which arc length equals radius times angle. A full turn is 2π radians."
+      },
+      {
+        "id": "phys1-5-1-angular-velocity",
+        "topicId": "phys1-5-1",
+        "term": "Angular velocity",
+        "definition": "The rate at which an angle changes, in rad/s."
+      },
+      {
+        "id": "phys1-5-1-angular-acceleration",
+        "topicId": "phys1-5-1",
+        "term": "Angular acceleration",
+        "definition": "The rate at which angular velocity changes, in rad/s²."
+      }
+    ],
+    "sections": [
+      {
+        "id": "quantities",
+        "title": "Angle, angular velocity, angular acceleration",
+        "conceptTitle": "Angle, angular velocity, angular acceleration",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A rigid system keeps its shape as it turns, like a wheel or a door. To say how far it has turned, use the angle Δθ, in radians. One full turn is 2π radians, or about 6.28."
+          },
+          {
+            "type": "paragraph",
+            "text": "Angular velocity is how fast the angle changes: ω = Δθ/Δt, in rad/s. Angular acceleration is how fast the angular velocity changes: α = Δω/Δt, in rad/s²."
+          },
+          {
+            "type": "paragraph",
+            "text": "There are two directions, clockwise and counterclockwise. Choose one as positive, just as you did on a line."
+          },
+          {
+            "type": "table",
+            "caption": "The same ideas twice",
+            "columns": [
+              "Motion along a line",
+              "Rotation"
+            ],
+            "rows": [
+              [
+                "x (m)",
+                "θ (rad)"
+              ],
+              [
+                "v (m/s)",
+                "ω (rad/s)"
+              ],
+              [
+                "a (m/s²)",
+                "α (rad/s²)"
+              ],
+              [
+                "v = v₀ + at",
+                "ω = ω₀ + αt"
+              ],
+              [
+                "x = x₀ + v₀t + ½at²",
+                "θ = θ₀ + ω₀t + ½αt²"
+              ],
+              [
+                "v² = v₀² + 2aΔx",
+                "ω² = ω₀² + 2αΔθ"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A record player turns 33⅓ times a minute. In radians that is 33.3(2π)/60 = 3.5 rad/s."
+          },
+          {
+            "type": "callout",
+            "title": "When a wheel is just a point",
+            "text": "If the spin does not matter to the question, you may still treat the object as a point. For a car on a highway, that is usually fine. For a wheel that rolls down a ramp, it is not."
+          }
+        ],
+        "takeaway": "θ, ω, and α follow the rules of x, v, and a."
+      },
+      {
+        "id": "solve",
+        "title": "Solve it like Unit 1",
+        "conceptTitle": "Solve it like Unit 1",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A fan turns at 20 rad/s. It is switched off and slows to a stop in 8 s, at a constant rate. α = (0 − 20)/8 = −2.5 rad/s². It turns through ½(20 + 0)(8) = 80 rad, or about 13 turns."
+          },
+          {
+            "type": "paragraph",
+            "text": "The graphs work the same way too. The slope of θ against t is ω, the slope of ω against t is α, and the area under ω against t is the angle turned."
+          },
+          {
+            "type": "graph",
+            "caption": "Angular velocity of a wheel",
+            "alt": "A straight line of angular velocity against time that starts at 12 rad/s. A slider sets the angular acceleration from −4 to 2 rad/s². The area from 0 to 5 s is shaded.",
+            "window": {
+              "x": [
+                0,
+                5.8
+              ],
+              "y": [
+                -10,
+                24
+              ]
+            },
+            "height": 300,
+            "ticks": {
+              "x": 1,
+              "y": 4
+            },
+            "axisLabels": {
+              "x": "t (s)",
+              "y": "ω (rad/s)"
+            },
+            "functions": [
+              {
+                "expr": "12 + a*x",
+                "domain": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "regions": [
+              {
+                "expr": "12 + a*x",
+                "base": "0",
+                "from": 0,
+                "to": 5
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  5,
+                  "12 + 5*a"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "a",
+                "min": -4,
+                "max": 2,
+                "step": 0.5,
+                "value": -2,
+                "label": "Angular acceleration (rad/s²)"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At −4 rad/s², the line crosses zero at t = 3 s. The wheel stops there and then turns the other way."
+          },
+          {
+            "type": "sort",
+            "title": "Spinning up or slowing down?",
+            "prompt": "Counterclockwise is positive.",
+            "bins": [
+              "Spins faster",
+              "Spins slower"
+            ],
+            "items": [
+              {
+                "text": "ω = +5 rad/s, α = +1 rad/s²",
+                "bin": 0,
+                "why": "The signs match."
+              },
+              {
+                "text": "ω = +5 rad/s, α = −1 rad/s²",
+                "bin": 1,
+                "why": "The signs are opposite."
+              },
+              {
+                "text": "ω = −5 rad/s, α = −1 rad/s²",
+                "bin": 0,
+                "why": "The signs match. The wheel turns clockwise, faster and faster."
+              },
+              {
+                "text": "ω = −5 rad/s, α = +1 rad/s²",
+                "bin": 1,
+                "why": "The signs are opposite."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same equations, same graphs, new letters."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Try it",
+        "title": "Clock hands",
+        "body": "The second hand of a clock makes one turn each minute.",
+        "transferQuestion": "What is its angular velocity? And its angular acceleration, if it moves smoothly?",
+        "feedback": "2π/60 = 0.105 rad/s, clockwise. Its angular acceleration is zero, because the angular velocity does not change."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert5"
+    ],
+    "summary": "Everything you know about motion works again for spinning, with angles in place of meters.",
+    "minutes": 7,
+    "learningGoals": [
+      "5.1.A Describe the rotation of a system over time with angular displacement, velocity, and acceleration."
+    ],
+    "bigIdea": "Trade x for θ, v for ω, and a for α, and the equations of Unit 1 still work.",
+    "context": "So far every object was a point. A wheel is not, because its spin matters."
+  },
+  "bankPath": "phys1/banks/phys1-5-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert5",
+      "label": "Albert: AP Physics 1 Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians."
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,443 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-6-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "exerciseType": "frq",
+    "promptTitle": "Translation between representations, 12 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (12 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) The system is the disk and Earth. Describe an energy bar chart with bars for U_g, K_trans, and K_rot at the top and at the bottom.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-6-5",
+            "sectionId": "race",
+            "label": "The race down the ramp"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Derive an expression for the speed v of the center of the disk at the bottom in terms of g and h. Begin with a fundamental principle.",
+        "required": true,
+        "rows": 10,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-6-5",
+            "sectionId": "race",
+            "label": "The race down the ramp"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) The hill is a straight ramp. Describe a graph of the angular velocity of the disk against time while it rolls down, and say what its slope is.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-1",
+            "sectionId": "solve",
+            "label": "Solve it like Unit 1"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) A hoop with the same mass and radius rolls down the same hill. Is its bar for K_rot at the bottom higher than, lower than, or equal to that of the disk?",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-6-5",
+            "sectionId": "race",
+            "label": "The race down the ramp"
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "label": "Part (d) (ii)",
+        "prompt": "(d) (ii) Justify your answer to (d) (i), and say what it means for the speed of the hoop.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-6-5",
+            "sectionId": "race",
+            "label": "The race down the ramp"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Top",
+        "points": 1,
+        "guidance": "Earn the point for only a bar for U_g at the top."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Bottom",
+        "points": 1,
+        "guidance": "Earn the point for bars for both kinds of kinetic energy and none for U_g."
+      },
+      {
+        "id": "a1-p3",
+        "field": "a1",
+        "label": "(a) (i) Sizes",
+        "points": 1,
+        "guidance": "Earn the point for at the bottom, a bar for K_trans that is twice as high as the bar for K_rot, with the same total as at the top."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Principle",
+        "points": 1,
+        "guidance": "Earn the point for stating that the mechanical energy is conserved."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Both energies",
+        "points": 1,
+        "guidance": "Earn the point for Mgh = ½Mv² + ½Iω²."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Link",
+        "points": 1,
+        "guidance": "Earn the point for ω = v/R."
+      },
+      {
+        "id": "b1-p4",
+        "field": "b1",
+        "label": "(b) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for v = √(4gh/3)."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Straight line",
+        "points": 1,
+        "guidance": "Earn the point for a straight line that starts at the origin."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for the angular acceleration."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Higher",
+        "points": 1,
+        "guidance": "Earn the point for saying that it is higher."
+      },
+      {
+        "id": "d2-p1",
+        "field": "d2",
+        "label": "(d) (ii) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the hoop has a larger rotational inertia for the same mass and radius, so a larger share of the energy goes into the spin."
+      },
+      {
+        "id": "d2-p2",
+        "field": "d2",
+        "label": "(d) (ii) Speed",
+        "points": 1,
+        "guidance": "Earn the point for saying that less energy is left for K_trans, so the hoop is slower."
+      }
+    ],
+    "modelResponse": "(a) (i) At the top there is only U_g = Mgh. At the bottom U_g is zero. K_trans is (2/3)Mgh, and K_rot is (1/3)Mgh. The total is the same.\n\n(b) (i) The mechanical energy is conserved: Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². So v = √(4gh/3).\n\n(c) (i) The graph is a straight line that starts at the origin. The forces are constant, so the angular acceleration is constant, and it is the slope.\n\n(d) (i) It is higher.\n\n(d) (ii) All of the hoop’s mass is at the edge, so its rotational inertia is larger, and one half of its energy goes into the spin, compared with one third for the disk. Less is left for the motion of the center, so the hoop is slower at the bottom.",
+    "alternateModel": "In (b), you may use forces: a = (2/3)g sin θ on a ramp with the angle θ, and then v² = 2a(h/sin θ).",
+    "commonErrors": [
+      "Leaving out the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
+      "Saying that friction takes energy from the disk. The contact point does not slide.",
+      "Saying that the heavier object wins."
+    ],
+    "title": "A disk rolls down a hill",
+    "headline": "Connect energy bars, equations, and graphs for an object that rolls.",
+    "prompt": "A solid disk of mass M and radius R (I = ½MR²) starts from rest at the top of a hill of height h and rolls without slipping to the bottom."
+  }
+}

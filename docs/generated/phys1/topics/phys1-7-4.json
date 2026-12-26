@@ -1,0 +1,429 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-4",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 4,
+    "code": "7.4",
+    "title": "Energy of Simple Harmonic Oscillators",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Energy sloshes between the spring and the motion, and the total never moves."
+  },
+  "framework": null,
+  "contentRevision": "1b2b04106e0c6d5a",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-7-4",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 4,
+    "code": "7.4",
+    "title": "Energy of Simple Harmonic Oscillators",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-7-4-total-energy-of-an-oscillator",
+        "topicId": "phys1-7-4",
+        "term": "Total energy of an oscillator",
+        "definition": "The constant sum of kinetic and potential energy. For a mass on a spring it equals ½kA²."
+      }
+    ],
+    "sections": [
+      {
+        "id": "trade",
+        "title": "Energy goes back and forth",
+        "conceptTitle": "Energy goes back and forth",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Without friction, the total mechanical energy of an oscillator is constant: E = K + U. At the ends the object stops, so K = 0 and U has its largest value. In the middle U has its smallest value, and K has its largest."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a spring, U = ½kx². At the end x = A, so the total is E = ½kA²."
+          },
+          {
+            "type": "graph",
+            "caption": "Energy and position",
+            "alt": "For a spring with k = 200 N/m and an amplitude of 0.2 m. A parabola U opens up from 0 at the middle to 4 J at both ends. A parabola K opens down from 4 J in the middle to 0 at both ends. A dashed line at 4 J is the total. A slider moves two points along the curves.",
+            "window": {
+              "x": [
+                -0.24,
+                0.24
+              ],
+              "y": [
+                0,
+                5
+              ]
+            },
+            "height": 310,
+            "ticks": {
+              "x": 0.1,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "x (m)",
+              "y": "energy (J)"
+            },
+            "functions": [
+              {
+                "expr": "100x^2",
+                "domain": [
+                  -0.2,
+                  0.2
+                ],
+                "label": "U",
+                "labelAt": 0.19,
+                "labelPosition": "e"
+              },
+              {
+                "expr": "4 - 100x^2",
+                "domain": [
+                  -0.2,
+                  0.2
+                ],
+                "color": 2,
+                "label": "K",
+                "labelAt": -0.06,
+                "labelPosition": "nw"
+              },
+              {
+                "expr": "4",
+                "domain": [
+                  -0.2,
+                  0.2
+                ],
+                "dashed": true,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "s",
+                  "100*s^2"
+                ]
+              },
+              {
+                "at": [
+                  "s",
+                  "4 - 100*s^2"
+                ],
+                "color": 2
+              }
+            ],
+            "sliders": [
+              {
+                "name": "s",
+                "min": -0.2,
+                "max": 0.2,
+                "step": 0.02,
+                "value": 0.1,
+                "label": "Position (m)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Halfway out is not half the energy",
+            "text": "At x = A/2, U = ½k(A/2)² = E/4. Three quarters of the energy is still kinetic. K and U are equal at x = 0.71A."
+          }
+        ],
+        "takeaway": "E = ½kA²."
+      },
+      {
+        "id": "speed",
+        "title": "Find the greatest speed",
+        "conceptTitle": "Find the greatest speed",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In the middle all the energy is kinetic: ½mv_max² = ½kA², so v_max = A√(k/m). Twice the amplitude gives twice the greatest speed and four times the energy. The period stays the same: the object goes twice as far, twice as fast."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 0.50 kg block on a spring with k = 200 N/m is let go 0.10 m from equilibrium. E = ½(200)(0.01) = 1.0 J, and v_max = 0.10√400 = 2.0 m/s."
+          },
+          {
+            "type": "sort",
+            "title": "The amplitude doubles",
+            "prompt": "Same block, same spring. What happens to each quantity?",
+            "bins": [
+              "The same",
+              "2 times",
+              "4 times"
+            ],
+            "items": [
+              {
+                "text": "The period",
+                "bin": 0,
+                "why": "It does not depend on the amplitude."
+              },
+              {
+                "text": "The total energy",
+                "bin": 2,
+                "why": "E = ½kA²."
+              },
+              {
+                "text": "The greatest speed",
+                "bin": 1,
+                "why": "v_max = A√(k/m)."
+              },
+              {
+                "text": "The greatest force",
+                "bin": 1,
+                "why": "F_max = kA."
+              },
+              {
+                "text": "The frequency",
+                "bin": 0,
+                "why": "f = 1/T."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For a pendulum the pattern is the same, with gravitational potential energy. From a height h above its lowest point, the bob passes the bottom at v = √(2gh)."
+          }
+        ],
+        "takeaway": "v_max = A√(k/m)."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Combine two topics",
+        "title": "Clay on the block",
+        "body": "A block on a spring passes through equilibrium. At that moment a lump of clay with the same mass falls straight down onto it and sticks.",
+        "transferQuestion": "What happens to the energy and the amplitude?",
+        "feedback": "Momentum: the speed falls to half. The kinetic energy ½(2m)(v/2)² is half of what it was. E = ½kA², so the amplitude becomes A/√2, or about 0.71A."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert7"
+    ],
+    "summary": "Energy sloshes between the spring and the motion, and the total never moves.",
+    "minutes": 7,
+    "learningGoals": [
+      "7.4.A Describe the mechanical energy of a system in SHM."
+    ],
+    "bigIdea": "E = ½kA². At the ends it is all potential, and in the middle it is all kinetic.",
+    "context": "Unit 3 taught you energy conservation. An oscillator is a perfect place to use it."
+  },
+  "bankPath": "phys1/banks/phys1-7-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert7",
+      "label": "Albert: AP Physics 1 Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a larger amplitude changes the period."
+    }
+  ],
+  "assets": {}
+}

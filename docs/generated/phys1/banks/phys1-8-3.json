@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-8",
+    "courseId": "phys1",
+    "number": 8,
+    "title": "Fluids",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "quizzes": [
+      {
+        "id": "phys1-8-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-8-1",
+            "questionIds": [
+              "phys1-8-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-2",
+            "questionIds": [
+              "phys1-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-3",
+            "questionIds": [
+              "phys1-8-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-8-4",
+            "questionIds": [
+              "phys1-8-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-8-1-quiz",
+        "title": "Internal Structure and Density topic quiz"
+      },
+      {
+        "id": "phys1-8-2-quiz",
+        "title": "Pressure topic quiz"
+      },
+      {
+        "id": "phys1-8-3-quiz",
+        "title": "Fluids and Newton’s Laws topic quiz"
+      },
+      {
+        "id": "phys1-8-4-quiz",
+        "title": "Fluids and Conservation Laws topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-8-1",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Internal Structure and Density",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-8-frq-1",
+        "title": "A toy boat in the tub",
+        "partCount": 5,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-8-frq-2",
+        "title": "A fountain from a tank",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-8-3",
+    "courseId": "phys1",
+    "unitId": "phys1-8",
+    "order": 3,
+    "code": "8.3",
+    "title": "Fluids and Newton’s Laws",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "A steel ship floats, and a steel nail sinks. The difference is how much water each one pushes aside."
+  },
+  "framework": null,
+  "contentRevision": "5907c605284d1694",
+  "questions": [
+    {
+      "id": "phys1-8-3-q01",
+      "topicId": "phys1-8-3",
+      "concept": "source",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A block with a volume of 0.0030 m³ is held completely under water. What is the buoyant force on it?",
+      "choices": [
+        "3.0 N",
+        "30 N",
+        "It cannot be found without the mass of the block.",
+        "300 N"
+      ],
+      "correctAnswer": 1,
+      "explanation": "F_B = ρ_fluid Vg = 1,000(0.0030)(10) = 30 N.",
+      "choiceExplanations": [
+        "This is the mass of the water, 3.0 kg. Find its weight.",
+        "F_B = ρ_fluid Vg = 1,000(0.0030)(10) = 30 N.",
+        "The buoyant force depends on the fluid and the volume.",
+        "Check the zeros: 1,000 × 0.0030 × 10."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the weight of the water that the block pushes aside?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-3-q02",
+      "topicId": "phys1-8-3",
+      "concept": "float",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A log with a weight of 500 N floats at rest in a lake. How large is the buoyant force on it?",
+      "choices": [
+        "More than 500 N, because it floats",
+        "Less than 500 N, because part of it is above the water",
+        "It depends on the volume of the log.",
+        "Exactly 500 N, because it is at rest"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The net force on the log is zero, so the buoyant force balances its weight.",
+      "choiceExplanations": [
+        "Then the log would speed up out of the water.",
+        "Then the log would sink deeper.",
+        "For a floating object at rest, the balance of forces is enough.",
+        "The net force on the log is zero, so the buoyant force balances its weight."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does “at rest” say about the forces?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-3-q03",
+      "topicId": "phys1-8-3",
+      "concept": "source",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Why does a fluid push up on an object that is under its surface?",
+      "choices": [
+        "The pressure is greater at the bottom of the object than at its top.",
+        "Gravity pulls the object up in a fluid.",
+        "The fluid at the top of the object is denser.",
+        "The fluid is lighter than the object."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The bottom is deeper, so the push up on it is greater than the push down on the top.",
+      "choiceExplanations": [
+        "The bottom is deeper, so the push up on it is greater than the push down on the top.",
+        "Gravity always pulls down.",
+        "An ideal fluid has the same density everywhere.",
+        "A fluid pushes up on heavy objects as well."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How does pressure change with depth?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-3-q04",
+      "topicId": "phys1-8-3",
+      "concept": "float",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A plastic block has a density of 600 kg/m³. It floats in water. What part of its volume is above the surface?",
+      "choices": [
+        "60%",
+        "6%",
+        "40%",
+        "None, because it floats just under the surface"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The part under water is 600/1,000 = 60%, so 40% is above.",
+      "choiceExplanations": [
+        "This is the part under the surface.",
+        "Compare 600 with 1,000, not with 10,000.",
+        "The part under water is 600/1,000 = 60%, so 40% is above.",
+        "That would need the density of water."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the part under the surface first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-3-q05",
+      "topicId": "phys1-8-3",
+      "concept": "apparent",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A stone weighs 50 N in air. A spring scale shows 30 N when the stone hangs completely under water. What is the volume of the stone?",
+      "choices": [
+        "0.0030 m³",
+        "0.0050 m³",
+        "0.020 m³",
+        "0.0020 m³"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F_B = 50 − 30 = 20 N, and V = 20/(1,000 · 10) = 0.0020 m³.",
+      "choiceExplanations": [
+        "This uses the reading in water as the buoyant force.",
+        "This uses the weight in air.",
+        "Divide the buoyant force by ρg = 10,000 N/m³.",
+        "F_B = 50 − 30 = 20 N, and V = 20/(1,000 · 10) = 0.0020 m³."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How much does the water help to hold the stone?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-3-q06",
+      "topicId": "phys1-8-3",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A lead ball and an aluminum ball have the same volume. Both lie on the bottom of a pool, completely under water. Which one has the larger buoyant force on it?",
+      "choices": [
+        "The lead ball, because it is heavier",
+        "Neither, because they push aside the same amount of water",
+        "Neither, because balls that sink have no buoyant force",
+        "The aluminum ball, because it is less dense"
+      ],
+      "correctAnswer": 1,
+      "explanation": "F_B = ρ_fluid Vg. The fluid and the volume are the same.",
+      "choiceExplanations": [
+        "The buoyant force does not depend on the weight of the ball.",
+        "F_B = ρ_fluid Vg. The fluid and the volume are the same.",
+        "The water pushes up on them. It is just not enough to lift them.",
+        "Use the density of the fluid, not that of the ball."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which density belongs in the formula?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-3-q07",
+      "topicId": "phys1-8-3",
+      "concept": "float",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ship sails from a river of fresh water into the salty sea. What happens?",
+      "choices": [
+        "The ship sinks a little deeper, because sea water is denser.",
+        "The buoyant force on the ship grows, and the ship rises.",
+        "The ship rises a little, and the buoyant force stays the same.",
+        "Nothing changes, because the weight of the ship is the same."
+      ],
+      "correctAnswer": 2,
+      "explanation": "F_B = mg in both cases. With a larger ρ_fluid, a smaller volume gives the same force.",
+      "choiceExplanations": [
+        "In a denser fluid, less volume is needed.",
+        "It does rise a little, but it still floats, so the buoyant force still equals its weight.",
+        "F_B = mg in both cases. With a larger ρ_fluid, a smaller volume gives the same force.",
+        "The buoyant force is the same, but the volume under water is not."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which quantity has to stay the same for a floating ship?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-8-3-q08",
+      "topicId": "phys1-8-3",
+      "concept": "apparent",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A ball with a volume of 0.0010 m³ and a mass of 0.60 kg is held under water by a string that is tied to the bottom. What is the tension in the string?",
+      "choices": [
+        "4 N",
+        "10 N",
+        "16 N",
+        "6 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F_B = 1,000(0.0010)(10) = 10 N up. The weight, 6 N, and the tension point down: F_T = 10 − 6 = 4 N.",
+      "choiceExplanations": [
+        "F_B = 1,000(0.0010)(10) = 10 N up. The weight, 6 N, and the tension point down: F_T = 10 − 6 = 4 N.",
+        "This is the buoyant force. The weight helps the string.",
+        "This adds the two forces. They point in opposite directions.",
+        "This is the weight of the ball."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Draw the three forces on the ball.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-8-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-3",
+      "title": "Topic 8.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-8-3-q01",
+        "phys1-8-3-q02",
+        "phys1-8-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-8-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-8",
+      "topicId": "phys1-8-3",
+      "title": "Fluids and Newton’s Laws topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-8-3-q04",
+        "phys1-8-3-q05",
+        "phys1-8-3-q06",
+        "phys1-8-3-q07",
+        "phys1-8-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "source": {
+      "id": "source",
+      "title": "Where the force comes from",
+      "section": "source",
+      "topicId": "phys1-8-3"
+    },
+    "float": {
+      "id": "float",
+      "title": "Float, sink, or hang",
+      "section": "float",
+      "topicId": "phys1-8-3"
+    },
+    "apparent": {
+      "id": "apparent",
+      "title": "Lighter under water",
+      "section": "apparent",
+      "topicId": "phys1-8-3"
+    }
+  },
+  "assets": {}
+}

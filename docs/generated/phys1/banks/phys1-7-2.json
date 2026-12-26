@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-2",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Frequency and Period of SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Pull a pendulum twice as far to the side, and it still takes the same time to swing."
+  },
+  "framework": null,
+  "contentRevision": "a960eb762de8c5c8",
+  "questions": [
+    {
+      "id": "phys1-7-2-q01",
+      "topicId": "phys1-7-2",
+      "concept": "definitions",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A buoy bobs up and down 12 times in 1 minute. What is its period?",
+      "choices": [
+        "0.20 s",
+        "5.0 s",
+        "720 s",
+        "12 s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "T = 60 s ÷ 12 = 5.0 s.",
+      "choiceExplanations": [
+        "This is the frequency, 12/60 = 0.20 Hz.",
+        "T = 60 s ÷ 12 = 5.0 s.",
+        "This multiplies the time by the number of cycles.",
+        "This is the number of cycles."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many seconds does one cycle take?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-2-q02",
+      "topicId": "phys1-7-2",
+      "concept": "spring",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "The mass on a spring becomes 4 times as large. What happens to the period?",
+      "choices": [
+        "It becomes 4 times as long.",
+        "It becomes half as long.",
+        "It becomes 16 times as long.",
+        "It becomes 2 times as long."
+      ],
+      "correctAnswer": 3,
+      "explanation": "T = 2π√(m/k), and √4 = 2.",
+      "choiceExplanations": [
+        "The mass is under a square root.",
+        "A larger mass makes the period longer.",
+        "The mass is under a square root, not squared.",
+        "T = 2π√(m/k), and √4 = 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Take the square root of the factor.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-2-q03",
+      "topicId": "phys1-7-2",
+      "concept": "pendulum",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A pendulum’s bob is replaced with one that has 3 times the mass. The length stays the same. What happens to the period?",
+      "choices": [
+        "It stays the same.",
+        "It becomes √3 times as long.",
+        "It becomes shorter, because gravity pulls harder.",
+        "It becomes 3 times as long."
+      ],
+      "correctAnswer": 0,
+      "explanation": "T = 2π√(L/g). The mass cancels.",
+      "choiceExplanations": [
+        "T = 2π√(L/g). The mass cancels.",
+        "That would fit a mass on a spring.",
+        "The pull is 3 times as large, but so is the inertia.",
+        "The mass is not in the equation."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which quantities are in the equation for a pendulum?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-2-q04",
+      "topicId": "phys1-7-2",
+      "concept": "spring",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 2.0 kg block on a spring has a period of 0.50 s. What is the spring constant? (π² ≈ 10)",
+      "choices": [
+        "80 N/m",
+        "25 N/m",
+        "320 N/m",
+        "160 N/m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "k = 4π²m/T² = 4(10)(2.0)/0.25 = 320 N/m.",
+      "choiceExplanations": [
+        "This leaves out the square on the period.",
+        "This leaves out the 4 and more. Solve T² = 4π²m/k for k.",
+        "k = 4π²m/T² = 4(10)(2.0)/0.25 = 320 N/m.",
+        "This divides by T once and by ½ once."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square both sides of T = 2π√(m/k).",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-2-q05",
+      "topicId": "phys1-7-2",
+      "concept": "pendulum",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Pendulum A is 0.25 m long, and pendulum B is 1.0 m long. How do their periods compare?",
+      "choices": [
+        "B’s period is 4 times A’s.",
+        "B’s period is half of A’s.",
+        "The periods are equal.",
+        "B’s period is 2 times A’s."
+      ],
+      "correctAnswer": 3,
+      "explanation": "B is 4 times as long, and √4 = 2.",
+      "choiceExplanations": [
+        "The length is under a square root.",
+        "The longer pendulum is slower.",
+        "They would be equal only for equal lengths.",
+        "B is 4 times as long, and √4 = 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the square roots of the lengths.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-2-q06",
+      "topicId": "phys1-7-2",
+      "concept": "pendulum",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "You take a pendulum clock and a clock that uses a mass on a spring to the Moon, where g is smaller. What happens?",
+      "choices": [
+        "Both run slow.",
+        "Only the pendulum clock runs slow, because its period depends on g.",
+        "Only the clock with the spring runs slow, because springs weaken.",
+        "Both keep correct time."
+      ],
+      "correctAnswer": 1,
+      "explanation": "T = 2π√(L/g) grows when g is smaller. T = 2π√(m/k) does not contain g.",
+      "choiceExplanations": [
+        "The period of the spring does not contain g.",
+        "T = 2π√(L/g) grows when g is smaller. T = 2π√(m/k) does not contain g.",
+        "It is the other way around.",
+        "The period of the pendulum contains g."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which formula has g in it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-2-q07",
+      "topicId": "phys1-7-2",
+      "concept": "pendulum",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Students measure the period T of a pendulum for several lengths L. Which graph is a straight line whose slope gives them g?",
+      "choices": [
+        "T against L, with the slope 2π/g",
+        "T against L², with the slope 4π²/g",
+        "T² against L, with the slope 4π²/g",
+        "1/T against L, with the slope g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "T² = (4π²/g)L is a straight line through the origin.",
+      "choiceExplanations": [
+        "T grows with the square root of L, so this graph is a curve.",
+        "The length has to stay as it is. Square the period.",
+        "T² = (4π²/g)L is a straight line through the origin.",
+        "This graph is a curve."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Square both sides of T = 2π√(L/g).",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-2-q08",
+      "topicId": "phys1-7-2",
+      "concept": "spring",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A mass stretches a vertical spring by 0.10 m when it hangs at rest. Then it is set in motion. What is its period?",
+      "choices": [
+        "0.63 s",
+        "0.10 s",
+        "1.0 s",
+        "It cannot be found without the mass."
+      ],
+      "correctAnswer": 0,
+      "explanation": "m/k = Δx/g = 0.010 s², so T = 2π√0.010 = 0.63 s.",
+      "choiceExplanations": [
+        "m/k = Δx/g = 0.010 s², so T = 2π√0.010 = 0.63 s.",
+        "This is √(Δx/g). Multiply by 2π.",
+        "Check the root: √(0.10/10) = 0.10.",
+        "At rest kΔx = mg, so m/k = Δx/g."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use the balance at rest to find m/k.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-7-2-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-2",
+      "title": "Topic 7.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-7-2-q01",
+        "phys1-7-2-q02",
+        "phys1-7-2-q03"
+      ]
+    },
+    {
+      "id": "phys1-7-2-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-2",
+      "title": "Frequency and Period of SHM topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-7-2-q04",
+        "phys1-7-2-q05",
+        "phys1-7-2-q06",
+        "phys1-7-2-q07",
+        "phys1-7-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "definitions": {
+      "id": "definitions",
+      "title": "Period and frequency",
+      "section": "definitions",
+      "topicId": "phys1-7-2"
+    },
+    "spring": {
+      "id": "spring",
+      "title": "A mass on a spring",
+      "section": "spring",
+      "topicId": "phys1-7-2"
+    },
+    "pendulum": {
+      "id": "pendulum",
+      "title": "A simple pendulum",
+      "section": "pendulum",
+      "topicId": "phys1-7-2"
+    }
+  },
+  "assets": {}
+}

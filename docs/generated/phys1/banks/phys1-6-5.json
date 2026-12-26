@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-5",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 5,
+    "code": "6.5",
+    "title": "Rolling",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Race a hoop and a ball down a ramp. The ball wins every time, whatever they weigh."
+  },
+  "framework": null,
+  "contentRevision": "67d0e20d144ec86c",
+  "questions": [
+    {
+      "id": "phys1-6-5-q01",
+      "topicId": "phys1-6-5",
+      "concept": "link",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel with a radius of 0.30 m rolls without slipping. Its center moves at 6 m/s. What is its angular velocity?",
+      "choices": [
+        "1.8 rad/s",
+        "20 rad/s",
+        "40 rad/s",
+        "6 rad/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "v_cm = Rω, so ω = 6/0.30 = 20 rad/s.",
+      "choiceExplanations": [
+        "This multiplies by the radius. Divide by it.",
+        "v_cm = Rω, so ω = 6/0.30 = 20 rad/s.",
+        "This doubles the speed. The top of the wheel moves at 12 m/s, but v_cm = Rω uses the center.",
+        "This would be right for a radius of 1 m."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Solve v_cm = Rω for ω.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-5-q02",
+      "topicId": "phys1-6-5",
+      "concept": "race",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A hoop and a solid disk with the same mass and radius roll from rest down the same ramp without slipping. Which one reaches the bottom first?",
+      "choices": [
+        "The hoop, because its mass is at the edge",
+        "Neither, because they have the same mass",
+        "Neither, because they lose the same potential energy",
+        "The disk, because less of its energy goes into the spin"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The disk has the smaller I for its mass and radius, so more of its energy goes into moving.",
+      "choiceExplanations": [
+        "Mass at the edge puts more energy into the spin and less into the motion.",
+        "The mass cancels. The shape does not.",
+        "They share it in different ways.",
+        "The disk has the smaller I for its mass and radius, so more of its energy goes into moving."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the shares of the spin.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-5-q03",
+      "topicId": "phys1-6-5",
+      "concept": "race",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A solid steel ball and a solid wooden ball of a different size roll from rest down the same ramp without slipping. How do their speeds at the bottom compare?",
+      "choices": [
+        "They are equal, because the shapes are the same.",
+        "The larger ball is faster, because it covers more ground in each turn.",
+        "The smaller ball is faster, because it spins faster.",
+        "The steel ball is faster, because it is heavier."
+      ],
+      "correctAnswer": 0,
+      "explanation": "v = √(2gh/(1 + c)), with c = ⅖ for every solid ball.",
+      "choiceExplanations": [
+        "v = √(2gh/(1 + c)), with c = ⅖ for every solid ball.",
+        "The radius cancels as well.",
+        "It does spin faster, but v_cm is the same.",
+        "The mass cancels in the energy equation."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantities are left after you cancel M and R?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-5-q04",
+      "topicId": "phys1-6-5",
+      "concept": "link",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball rolls down a rough ramp without slipping. How much mechanical energy does friction take from it, in the ideal case?",
+      "choices": [
+        "All of the energy of the spin",
+        "An amount equal to the friction times the length of the ramp",
+        "None, because the contact point does not slide",
+        "Half of the potential energy"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The friction is static and acts at a point that is at rest for an instant, so no energy is dissipated.",
+      "choiceExplanations": [
+        "Friction gives the torque for the spin. It does not take the energy away.",
+        "That holds for sliding. Here the contact point is at rest.",
+        "The friction is static and acts at a point that is at rest for an instant, so no energy is dissipated.",
+        "The energy is shared between moving and spinning, and nothing is lost."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Does the point of contact slide on the ramp?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-5-q05",
+      "topicId": "phys1-6-5",
+      "concept": "slip",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bowling ball slides onto a lane without spinning. Before it begins to roll without slipping, what does friction do?",
+      "choices": [
+        "It makes both its speed and its spin smaller.",
+        "It makes its speed grow and its spin smaller.",
+        "It has no effect until the ball rolls.",
+        "It makes its speed smaller and its spin faster."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Kinetic friction points backward. It slows the center and has a torque that spins the ball up, until v_cm = Rω.",
+      "choiceExplanations": [
+        "The torque of friction makes the spin grow.",
+        "Friction points against the sliding, so the ball slows down.",
+        "Kinetic friction acts as long as the ball slips.",
+        "Kinetic friction points backward. It slows the center and has a torque that spins the ball up, until v_cm = Rω."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of the force and the torque one at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-5-q06",
+      "topicId": "phys1-6-5",
+      "concept": "race",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A solid disk (I = ½MR²) rolls without slipping. What fraction of its kinetic energy is rotational?",
+      "choices": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². So the share is ¼/(¾) = 1/3.",
+      "choiceExplanations": [
+        "This is the factor in I. Compare ¼Mv² with the total.",
+        "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². So the share is ¼/(¾) = 1/3.",
+        "This is the share of the moving part.",
+        "The rotational part is ¼Mv², but the total is ¾Mv²."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write both parts in terms of Mv².",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-5-q07",
+      "topicId": "phys1-6-5",
+      "concept": "race",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A hoop (I = MR²) rolls from rest down a hill that is 2.5 m high, without slipping. How fast is it at the bottom?",
+      "choices": [
+        "7.1 m/s",
+        "5.8 m/s",
+        "5.0 m/s",
+        "3.5 m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For a hoop, both parts are ½Mv². So gh = v² = 25, and v = 5.0 m/s.",
+      "choiceExplanations": [
+        "This leaves out the spin: √(2gh).",
+        "This is the result for a solid disk.",
+        "For a hoop, both parts are ½Mv². So gh = v² = 25, and v = 5.0 m/s.",
+        "Check the energy: Mgh = ½Mv² + ½Mv² = Mv²."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write ½Iω² in terms of M and v.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-5-q08",
+      "topicId": "phys1-6-5",
+      "concept": "slip",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A car’s wheels spin on ice, and the car hardly moves. How do Rω and v_cm compare for a wheel, and what kind of friction acts?",
+      "choices": [
+        "Rω > v_cm, and the friction is kinetic.",
+        "Rω < v_cm, and the friction is kinetic.",
+        "Rω > v_cm, and the friction is static.",
+        "Rω = v_cm, and the friction is static."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The rim moves faster than the car, so the tire slides backward on the ice.",
+      "choiceExplanations": [
+        "The rim moves faster than the car, so the tire slides backward on the ice.",
+        "That fits a locked wheel in a skid.",
+        "The surfaces slide against each other.",
+        "That is true for rolling without slipping."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Does the rubber slide on the ice?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-5-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-5",
+      "title": "Topic 6.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-5-q01",
+        "phys1-6-5-q02",
+        "phys1-6-5-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-5-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-5",
+      "title": "Rolling topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-5-q04",
+        "phys1-6-5-q05",
+        "phys1-6-5-q06",
+        "phys1-6-5-q07",
+        "phys1-6-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "link": {
+      "id": "link",
+      "title": "Rolling without slipping",
+      "section": "link",
+      "topicId": "phys1-6-5"
+    },
+    "race": {
+      "id": "race",
+      "title": "The race down the ramp",
+      "section": "race",
+      "topicId": "phys1-6-5"
+    },
+    "slip": {
+      "id": "slip",
+      "title": "When it slips",
+      "section": "slip",
+      "topicId": "phys1-6-5"
+    }
+  },
+  "assets": {}
+}

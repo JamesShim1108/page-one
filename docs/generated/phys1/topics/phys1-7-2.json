@@ -1,0 +1,427 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-2",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Frequency and Period of SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Pull a pendulum twice as far to the side, and it still takes the same time to swing."
+  },
+  "framework": null,
+  "contentRevision": "a960eb762de8c5c8",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-7-2",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 2,
+    "code": "7.2",
+    "title": "Frequency and Period of SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-7-2-hertz",
+        "topicId": "phys1-7-2",
+        "term": "Hertz",
+        "definition": "The unit of frequency, equal to one cycle per second."
+      },
+      {
+        "id": "phys1-7-2-simple-pendulum",
+        "topicId": "phys1-7-2",
+        "term": "Simple pendulum",
+        "definition": "A small mass on a light cord that swings through small angles."
+      }
+    ],
+    "sections": [
+      {
+        "id": "definitions",
+        "title": "Period and frequency",
+        "conceptTitle": "Period and frequency",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The period T is the time for one full cycle: out, back, out the other side, and back again. The frequency f is the number of cycles each second, in hertz (Hz). They are inverses: f = 1/T."
+          },
+          {
+            "type": "paragraph",
+            "text": "A pendulum that makes 20 full swings in 30 s has T = 1.5 s and f = 0.67 Hz."
+          }
+        ],
+        "takeaway": "f = 1/T."
+      },
+      {
+        "id": "spring",
+        "title": "A mass on a spring",
+        "conceptTitle": "A mass on a spring",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "T = 2π√(m/k). A larger mass moves more sluggishly, so the period is longer. A stiffer spring pulls back harder, so the period is shorter."
+          },
+          {
+            "type": "paragraph",
+            "text": "A 0.50 kg block on a spring with k = 200 N/m has T = 2π√(0.0025) = 2π(0.050) = 0.31 s."
+          },
+          {
+            "type": "graph",
+            "caption": "Mass and period",
+            "alt": "A graph of the period against the mass for a spring with k = 200 N/m. The curve starts at the origin and flattens out. Marked points: 0.44 s at 1 kg and 0.89 s at 4 kg.",
+            "window": {
+              "x": [
+                0,
+                5
+              ],
+              "y": [
+                0,
+                1.1
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 1,
+              "y": 0.2
+            },
+            "axisLabels": {
+              "x": "m (kg)",
+              "y": "T (s)"
+            },
+            "functions": [
+              {
+                "expr": "2*pi*sqrt(x/200)",
+                "domain": [
+                  0,
+                  5
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  0.444
+                ],
+                "label": "0.44 s",
+                "position": "se"
+              },
+              {
+                "at": [
+                  4,
+                  0.889
+                ],
+                "label": "0.89 s",
+                "position": "se"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Four times the mass gives only twice the period, because of the square root."
+          }
+        ],
+        "takeaway": "T = 2π√(m/k)."
+      },
+      {
+        "id": "pendulum",
+        "title": "A simple pendulum",
+        "conceptTitle": "A simple pendulum",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "T = 2π√(L/g), for small swings. Only the length and the gravitational field matter. The mass of the bob cancels, as it does in free fall."
+          },
+          {
+            "type": "paragraph",
+            "text": "A pendulum with a length of 1.0 m has T = 2π√(1.0/10) = 2.0 s. On the Moon, where g is about one sixth as large, the same pendulum takes about 2.4 times as long."
+          },
+          {
+            "type": "sort",
+            "title": "What happens to the period?",
+            "prompt": "Each change is made to one oscillator, and nothing else changes.",
+            "bins": [
+              "Longer",
+              "Shorter",
+              "The same"
+            ],
+            "items": [
+              {
+                "text": "A heavier block is put on the spring.",
+                "bin": 0,
+                "why": "T = 2π√(m/k)."
+              },
+              {
+                "text": "The spring is replaced with a stiffer one.",
+                "bin": 1,
+                "why": "k is in the bottom of the fraction."
+              },
+              {
+                "text": "The block is pulled twice as far before it is let go.",
+                "bin": 2,
+                "why": "The amplitude does not matter."
+              },
+              {
+                "text": "The bob of a pendulum is replaced with a heavier one.",
+                "bin": 2,
+                "why": "The mass is not in T = 2π√(L/g)."
+              },
+              {
+                "text": "The cord of a pendulum is made longer.",
+                "bin": 0,
+                "why": "L is on the top of the fraction."
+              },
+              {
+                "text": "The mass and spring are taken to the Moon.",
+                "bin": 2,
+                "why": "g is not in the formula for a spring."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "For a straight line, square it",
+            "text": "A graph of T against L is a curve. T² = (4π²/g)L is a straight line, so plot T² against L. The slope is 4π²/g. For a spring, plot T² against m, and the slope is 4π²/k."
+          }
+        ],
+        "takeaway": "T = 2π√(L/g). No mass, no amplitude."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "A slow grandfather clock",
+        "body": "A clock with a pendulum runs slow: it loses a minute each day.",
+        "transferQuestion": "Should you raise or lower the bob?",
+        "feedback": "Raise it. A shorter pendulum has a shorter period, so the clock ticks faster."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert7"
+    ],
+    "summary": "Pull a pendulum twice as far to the side, and it still takes the same time to swing.",
+    "minutes": 7,
+    "learningGoals": [
+      "7.2.A Describe the frequency and period of an object in SHM."
+    ],
+    "bigIdea": "A spring’s period depends on m and k. A pendulum’s depends on L and g. The amplitude does not matter for either one.",
+    "context": "You know when SHM happens. Next: how long does one cycle take?"
+  },
+  "bankPath": "phys1/banks/phys1-7-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert7",
+      "label": "Albert: AP Physics 1 Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a larger amplitude changes the period."
+    }
+  ],
+  "assets": {}
+}

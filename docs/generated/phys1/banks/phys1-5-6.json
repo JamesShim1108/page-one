@@ -1,0 +1,543 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-6",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 6,
+    "code": "5.6",
+    "title": "Newton’s Second Law in Rotational Form",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Net torque over rotational inertia gives angular acceleration. It is F = ma with new letters."
+  },
+  "framework": null,
+  "contentRevision": "13cfe6aadcd50ffc",
+  "questions": [
+    {
+      "id": "phys1-5-6-q01",
+      "topicId": "phys1-5-6",
+      "concept": "law",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A net torque of 12 N·m acts on a wheel with a rotational inertia of 3 kg·m². What is its angular acceleration?",
+      "choices": [
+        "36 rad/s²",
+        "4 rad/s²",
+        "9 rad/s²",
+        "0.25 rad/s²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "α = τ_net/I = 12/3 = 4 rad/s².",
+      "choiceExplanations": [
+        "This multiplies the two.",
+        "α = τ_net/I = 12/3 = 4 rad/s².",
+        "This subtracts the inertia from the torque.",
+        "This is the inertia divided by the torque."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It has the same form as a = F_net/m.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-6-q02",
+      "topicId": "phys1-5-6",
+      "concept": "law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A solid disk (I = ½MR²) has a mass of 6 kg and a radius of 0.20 m. A string pulls on its rim with 3 N. What is the angular acceleration?",
+      "choices": [
+        "2.5 rad/s²",
+        "25 rad/s²",
+        "0.60 rad/s²",
+        "5.0 rad/s²"
+      ],
+      "correctAnswer": 3,
+      "explanation": "τ = 0.20(3) = 0.60 N·m. I = ½(6)(0.04) = 0.12 kg·m². α = 0.60/0.12 = 5.0 rad/s².",
+      "choiceExplanations": [
+        "This uses MR² for the inertia. That is a hoop.",
+        "This uses the force as the torque. Multiply it by the radius.",
+        "This is the torque.",
+        "τ = 0.20(3) = 0.60 N·m. I = ½(6)(0.04) = 0.12 kg·m². α = 0.60/0.12 = 5.0 rad/s²."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the torque and the inertia first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-6-q03",
+      "topicId": "phys1-5-6",
+      "concept": "pulley",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bucket falls and turns a heavy pulley as its string unwinds. How does the tension compare with the weight of the bucket while the bucket speeds up?",
+      "choices": [
+        "It is smaller than the weight, but not zero.",
+        "It is larger than the weight.",
+        "It is zero, because the bucket falls freely.",
+        "It is equal to the weight."
+      ],
+      "correctAnswer": 0,
+      "explanation": "mg − F_T = ma with a > 0, so F_T < mg. The pulley needs a torque, so F_T is not zero.",
+      "choiceExplanations": [
+        "mg − F_T = ma with a > 0, so F_T < mg. The pulley needs a torque, so F_T is not zero.",
+        "Then the bucket would slow down.",
+        "The string pulls on the bucket and turns the pulley.",
+        "Then the net force on the bucket would be zero."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which force has to win if the bucket speeds up?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-6-q04",
+      "topicId": "phys1-5-6",
+      "concept": "pulley",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Two blocks hang on opposite sides of a pulley that has mass. The heavier one moves down and speeds up. Why are the tensions on the two sides different?",
+      "choices": [
+        "A string always has a larger tension near a heavier block.",
+        "The string stretches more on one side.",
+        "The pulley needs a net torque to speed up, and equal tensions would cancel.",
+        "The heavier block falls faster than the lighter one rises."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The net torque is the difference of the tensions times the radius. If they were equal, the pulley could not speed up.",
+      "choiceExplanations": [
+        "With a massless pulley, the tensions would be equal.",
+        "The string is ideal and does not stretch.",
+        "The net torque is the difference of the tensions times the radius. If they were equal, the pulley could not speed up.",
+        "The string connects them, so their speeds are equal."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would α be if the two tensions were equal?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-6-q05",
+      "topicId": "phys1-5-6",
+      "concept": "law",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "A student hangs a mass from a string that is wrapped around a wheel. She wants a larger angular acceleration. Which change helps?",
+      "choices": [
+        "Add clay to the rim of the wheel.",
+        "Hang a smaller mass from the string.",
+        "Wrap the string around a thinner axle of the same wheel.",
+        "Hang a larger mass from the string."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A larger pull gives a larger torque on the same wheel.",
+      "choiceExplanations": [
+        "This makes the inertia larger.",
+        "This makes the torque smaller.",
+        "This makes the lever arm shorter.",
+        "A larger pull gives a larger torque on the same wheel."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Do you need more torque, or more inertia?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-6-q06",
+      "topicId": "phys1-5-6",
+      "concept": "law",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the size of the torque of friction?",
+      "choices": [
+        "10 N·m",
+        "1.0 N·m",
+        "100 N·m",
+        "4.0 N·m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "α = 20/10 = 2.0 rad/s², and τ = Iα = 0.50(2.0) = 1.0 N·m.",
+      "choiceExplanations": [
+        "This multiplies I by ω and forgets the time.",
+        "α = 20/10 = 2.0 rad/s², and τ = Iα = 0.50(2.0) = 1.0 N·m.",
+        "This multiplies by the time. Divide by it.",
+        "This divides the angular acceleration by the inertia."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the angular acceleration from the motion.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-5-6-q07",
+      "topicId": "phys1-5-6",
+      "concept": "law",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "Student A pushes at the edge of a playground merry-go-round, and student B pushes with the same force halfway to the center. Both push at a right angle to the radius, one at a time. How do the angular accelerations compare?",
+      "choices": [
+        "They are equal, because the forces are equal.",
+        "B’s push gives twice the angular acceleration.",
+        "A’s push gives twice the angular acceleration.",
+        "A’s push gives 4 times the angular acceleration."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The inertia is the same. A’s lever arm is twice as long, so the torque and α are twice as large.",
+      "choiceExplanations": [
+        "The lever arms are different.",
+        "B’s lever arm is shorter, so the torque is smaller.",
+        "The inertia is the same. A’s lever arm is twice as long, so the torque and α are twice as large.",
+        "The merry-go-round is the same, so only the lever arm changes, by a factor of 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare the torques.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-5-6-q08",
+      "topicId": "phys1-5-6",
+      "concept": "pulley",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is let go?",
+      "choices": [
+        "5.0 m/s²",
+        "3.3 m/s²",
+        "6.7 m/s²",
+        "10 m/s²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "a = mg/(m + ½M) = 20/(2 + 2) = 5.0 m/s².",
+      "choiceExplanations": [
+        "a = mg/(m + ½M) = 20/(2 + 2) = 5.0 m/s².",
+        "This uses the full mass of the disk. For a disk, half of the mass counts.",
+        "This uses one fourth of the mass of the disk.",
+        "This is free fall. The bucket also has to turn the disk."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Write one equation for the bucket and one for the disk, and link them with a = Rα.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-5-6-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-6",
+      "title": "Topic 5.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-5-6-q01",
+        "phys1-5-6-q02",
+        "phys1-5-6-q03"
+      ]
+    },
+    {
+      "id": "phys1-5-6-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "topicId": "phys1-5-6",
+      "title": "Newton’s Second Law in Rotational Form topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-5-6-q04",
+        "phys1-5-6-q05",
+        "phys1-5-6-q06",
+        "phys1-5-6-q07",
+        "phys1-5-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "law": {
+      "id": "law",
+      "title": "The rotational second law",
+      "section": "law",
+      "topicId": "phys1-5-6"
+    },
+    "pulley": {
+      "id": "pulley",
+      "title": "A pulley with mass",
+      "section": "pulley",
+      "topicId": "phys1-5-6"
+    }
+  },
+  "assets": {}
+}

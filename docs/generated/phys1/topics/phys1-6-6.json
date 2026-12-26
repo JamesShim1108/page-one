@@ -1,0 +1,532 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-6",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Motion of Orbiting Satellites",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Two quantities stay the same along an orbit. They explain why a comet races past the Sun and crawls far away from it."
+  },
+  "framework": null,
+  "contentRevision": "af554f5fed627696",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-6-6",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Motion of Orbiting Satellites",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-6-6-escape-velocity",
+        "topicId": "phys1-6-6",
+        "term": "Escape velocity",
+        "definition": "The least speed at which an object can move away from a planet or star and never fall back, if only gravity acts."
+      },
+      {
+        "id": "phys1-6-6-elliptical-orbit",
+        "topicId": "phys1-6-6",
+        "term": "Elliptical orbit",
+        "definition": "An oval orbit with the central object at one focus."
+      }
+    ],
+    "sections": [
+      {
+        "id": "circle",
+        "title": "Circular orbits",
+        "conceptTitle": "Circular orbits",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If a satellite has much less mass than the planet, the planet hardly moves, and only the satellite’s motion matters. In a circular orbit the distance r and the speed v are constant. So the kinetic energy, the potential energy, the total energy, and the angular momentum are all constant."
+          },
+          {
+            "type": "paragraph",
+            "text": "From GMm/r² = mv²/r you get K = GMm/(2r). The potential energy is U = −GMm/r. The total is E = −GMm/(2r). It is negative, which means that the satellite is bound to the planet."
+          }
+        ],
+        "takeaway": "In a circle, everything is constant."
+      },
+      {
+        "id": "ellipse",
+        "title": "Elliptical orbits",
+        "conceptTitle": "Elliptical orbits",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Most orbits are ellipses. The satellite comes closer and moves away again. Gravity always points at the planet, so it has no torque about the planet, and L is constant. No outside force does work on the pair, so E is constant."
+          },
+          {
+            "type": "graph",
+            "caption": "An elliptical orbit",
+            "alt": "An ellipse with a planet at one focus, on the right side of the center. The nearest point is on the right, and the farthest point is on the left. The velocity arrow at the nearest point is three times as long as the one at the farthest point.",
+            "window": {
+              "x": [
+                -7.5,
+                8
+              ],
+              "y": [
+                -4.6,
+                5.4
+              ]
+            },
+            "height": 280,
+            "axes": false,
+            "tickLabels": false,
+            "grid": false,
+            "parametric": [
+              {
+                "x": "4cos(t)",
+                "y": "3.46sin(t)",
+                "domain": [
+                  0,
+                  "2pi"
+                ],
+                "color": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  4,
+                  0
+                ],
+                "to": [
+                  4,
+                  3.9
+                ],
+                "arrow": true
+              },
+              {
+                "from": [
+                  -4,
+                  0
+                ],
+                "to": [
+                  -4,
+                  -1.3
+                ],
+                "arrow": true,
+                "color": 2
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "label": "planet",
+                "position": "s"
+              },
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "label": "near: fast",
+                "position": "se"
+              },
+              {
+                "at": [
+                  -4,
+                  0
+                ],
+                "label": "far: slow",
+                "position": "nw"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "At the near point and the far point, the velocity is at a right angle to the line to the planet. So L = mrv there, and r₁v₁ = r₂v₂. Three times as far means one third of the speed."
+          },
+          {
+            "type": "table",
+            "caption": "From the far point to the near point",
+            "columns": [
+              "Quantity",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "Distance r",
+                "Gets smaller"
+              ],
+              [
+                "Potential energy U",
+                "Gets smaller (more negative)"
+              ],
+              [
+                "Kinetic energy K",
+                "Gets larger"
+              ],
+              [
+                "Total energy E",
+                "Stays the same"
+              ],
+              [
+                "Angular momentum L",
+                "Stays the same"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Constant or changing?",
+            "prompt": "A comet moves around the Sun in a long ellipse.",
+            "bins": [
+              "Constant",
+              "Changing"
+            ],
+            "items": [
+              {
+                "text": "Its speed",
+                "bin": 1,
+                "why": "It is fastest when it is closest to the Sun."
+              },
+              {
+                "text": "Its angular momentum about the Sun",
+                "bin": 0,
+                "why": "Gravity has no torque about the Sun."
+              },
+              {
+                "text": "The potential energy of the comet and the Sun",
+                "bin": 1,
+                "why": "The distance changes."
+              },
+              {
+                "text": "The total mechanical energy",
+                "bin": 0,
+                "why": "Only gravity acts, and it is a conservative force."
+              },
+              {
+                "text": "The gravitational force on it",
+                "bin": 1,
+                "why": "It depends on the distance."
+              }
+            ]
+          }
+        ],
+        "takeaway": "In an ellipse, E and L are constant."
+      },
+      {
+        "id": "escape",
+        "title": "Escape velocity",
+        "conceptTitle": "Escape velocity",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Throw a rock hard enough, and it never comes back. The least speed for this is the escape velocity. At that speed the total energy is exactly zero: ½mv² − GMm/r = 0, so v_esc = √(2GM/r)."
+          },
+          {
+            "type": "paragraph",
+            "text": "The mass of the rock cancels. A rock at exactly this speed slows down all the way, and its speed comes closer and closer to zero as the distance grows without limit. From Earth’s surface, v_esc is about 11 km/s."
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare it with the speed of a circular orbit at the same distance, √(GM/r). The escape velocity is √2 times as large."
+          }
+        ],
+        "takeaway": "Escape: total energy = 0."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Combine two topics",
+        "title": "Sweeping areas",
+        "body": "The constant L of an orbit is another form of a law that Kepler found: a planet’s line to the Sun sweeps equal areas in equal times.",
+        "transferQuestion": "In which part of its orbit does a planet move fastest?",
+        "feedback": "Where it is closest to the Sun. The line is short there, so it has to turn faster to sweep the same area. The exam does not ask for this law by name, but the reasoning with L is the same."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert6"
+    ],
+    "summary": "Two quantities stay the same along an orbit. They explain why a comet races past the Sun and crawls far away from it.",
+    "minutes": 9,
+    "learningGoals": [
+      "6.6.A Describe the motion of two objects that interact only through gravity."
+    ],
+    "bigIdea": "In any orbit, the total mechanical energy and the angular momentum are constant.",
+    "context": "You met circular orbits in Topic 2.9. Now conservation laws take over, and orbits can be stretched."
+  },
+  "bankPath": "phys1/banks/phys1-6-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert6",
+      "label": "Albert: AP Physics 1 Unit 6 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-6-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as thinking that a heavier object rolls down a ramp faster."
+    }
+  ],
+  "assets": {}
+}

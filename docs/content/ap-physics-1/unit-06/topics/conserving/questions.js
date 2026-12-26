@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("6.4", [
+  question(
+    "shape",
+    2,
+    "easy",
+    "A skater turns at 2 rad/s with I = 6 kg·m². She pulls in her arms, and I falls to 2 kg·m². What is her new angular velocity?",
+    [
+      ["0.67 rad/s", "A smaller I means a larger ω, not a smaller one."],
+      ["6 rad/s", null],
+      ["18 rad/s", "The ratio of 3 is not squared."],
+      ["2 rad/s", "The angular momentum is the same, not the angular velocity."],
+    ],
+    "A",
+    "6(2) = 2ω, so ω = 6 rad/s.",
+    "Iω stays the same.",
+  ),
+  question(
+    "shape",
+    3,
+    "medium",
+    "A skater pulls in her arms and spins faster. What happens to her rotational kinetic energy?",
+    [
+      [
+        "It stays the same, because her angular momentum is conserved.",
+        "The two are different quantities. K = L²/(2I).",
+      ],
+      ["It falls, because her rotational inertia falls.", "ω grows, and it is squared."],
+      [
+        "It stays the same, because no torque acts on her.",
+        "No torque means constant L, not constant K.",
+      ],
+      ["It grows, because her muscles do work as she pulls her arms in.", null],
+    ],
+    "A",
+    "K = L²/(2I). With the same L and a smaller I, K is larger. The energy comes from her muscles.",
+    "Write K in terms of L and I.",
+  ),
+  question(
+    "collide",
+    2,
+    "medium",
+    "A disk with I = 3 kg·m² turns freely at 8 rad/s. A second disk with I = 1 kg·m², at rest, is dropped onto it. They soon turn together. What is their angular velocity?",
+    [
+      ["6 rad/s", null],
+      ["4 rad/s", "This is the average of 8 and 0. The inertias are different."],
+      ["2 rad/s", "Check the ratio: the total is 4, and the first disk has 3 of it."],
+      ["8 rad/s", "The same angular momentum is now shared by more inertia."],
+    ],
+    "B",
+    "3(8) = (3 + 1)ω, so ω = 6 rad/s.",
+    "Set Iω before equal to Iω after.",
+  ),
+  question(
+    "system",
+    3,
+    "medium",
+    "A child walks from the edge of a freely turning platform toward its center. The system is the child and the platform. What happens to the angular momentum of the system?",
+    [
+      [
+        "It grows, because the platform turns faster.",
+        "The platform does turn faster, but I gets smaller.",
+      ],
+      [
+        "It falls, because the child is closer to the center.",
+        "The child’s share falls, and the platform’s share grows.",
+      ],
+      ["It stays the same, because no outside torque acts.", null],
+      ["It grows, because the child does work.", "The work changes the kinetic energy."],
+    ],
+    "D",
+    "The forces between the child and the platform are internal. The total L is constant.",
+    "Is there a torque from outside the system?",
+  ),
+  question(
+    "collide",
+    3,
+    "medium",
+    "A lump of clay flies toward a rod that can turn freely about a fixed pivot at its top. The clay hits the lower end and sticks. Which quantity of the clay and the rod is conserved in the collision?",
+    [
+      [
+        "Their total momentum",
+        "The pivot exerts a force on the rod during the collision.",
+      ],
+      ["Their total kinetic energy", "The clay sticks, so kinetic energy is lost."],
+      ["Both their momentum and their kinetic energy", "Neither one is constant here."],
+      ["Their angular momentum about the pivot", null],
+    ],
+    "A",
+    "The force of the pivot acts at the axis, so it has no torque about it. The angular momentum about the pivot is conserved.",
+    "Which quantity is not changed by a force at the pivot?",
+  ),
+  question(
+    "system",
+    3,
+    "easy",
+    "On which object does a net external torque act about its axis?",
+    [
+      [
+        "A diver who tucks in the air, about her center of mass",
+        "Gravity acts at the center of mass, so it has no torque about it.",
+      ],
+      ["A merry-go-round that a parent pushes at its edge", null],
+      [
+        "A skater who pulls in her arms on smooth ice",
+        "The forces of her arms are internal.",
+      ],
+      ["A planet that spins alone in empty space", "Nothing acts on it."],
+    ],
+    "D",
+    "The parent is outside the system and pushes at a distance from the axis.",
+    "Look for a push from outside, away from the axis.",
+  ),
+  question(
+    "collide",
+    2,
+    "medium",
+    "A merry-go-round with I = 200 kg·m² turns freely at 3 rad/s. A 50 kg person drops straight down onto it, 2 m from the center, and sticks. What is the new angular velocity?",
+    [
+      [
+        "1.0 rad/s",
+        "This multiplies the person’s inertia by 2. For a small object, I = mr².",
+      ],
+      ["2.0 rad/s", "This uses mr, without the square on r."],
+      ["1.5 rad/s", null],
+      ["2.4 rad/s", "This adds the mass to the inertia."],
+    ],
+    "A",
+    "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+    "How much inertia does the person add?",
+  ),
+  question(
+    "shape",
+    2,
+    "hard",
+    "A small puck slides on smooth ice in a circle of radius 0.60 m at 2.0 m/s, held by a string that runs through a hole in the center. The string is slowly pulled until the radius is 0.40 m. How fast is the puck now?",
+    [
+      ["3.0 m/s", null],
+      ["2.0 m/s", "The string pulls partly along the motion while the radius shrinks."],
+      [
+        "4.5 m/s",
+        "This squares the ratio of the radii. That would be right for ω, not for v.",
+      ],
+      ["1.3 m/s", "Pulling the puck inward does work on it, so it speeds up."],
+    ],
+    "D",
+    "The string has no torque about the hole, so mrv is constant: 0.60(2.0) = 0.40v, and v = 3.0 m/s.",
+    "Which quantity does a pull toward the center leave unchanged?",
+  ),
+]);

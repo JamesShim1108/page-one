@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.4", [
+  question(
+    "mass",
+    2,
+    "easy",
+    "A 3 kg ball is fixed to a light rod, 2 m from the axis. What is its rotational inertia?",
+    [
+      ["6 kg·m²", "This multiplies by the distance only once."],
+      ["12 kg·m²", null],
+      ["1.5 kg·m²", "This divides the mass by the distance."],
+      ["36 kg·m²", "This squares the mass as well."],
+    ],
+    "A",
+    "I = mr² = 3(2²) = 12 kg·m².",
+    "Which quantity is squared?",
+  ),
+  question(
+    "mass",
+    3,
+    "easy",
+    "Four small balls are fixed to a light rod that spins about its center. Which change increases the rotational inertia the most?",
+    [
+      [
+        "Move all the balls to half of their distance from the center.",
+        "This makes it one fourth as large.",
+      ],
+      ["Double the mass of every ball.", "This makes it 2 times as large."],
+      ["Make the rod spin twice as fast.", "The inertia does not depend on the speed."],
+      ["Move all the balls to twice their distance from the center.", null],
+    ],
+    "C",
+    "I = Σmr². Twice the distance makes it 4 times as large.",
+    "Compare a factor of 2 in m with a factor of 2 in r.",
+  ),
+  question(
+    "shapes",
+    3,
+    "medium",
+    "A hoop and a solid disk have the same mass and radius. The same torque acts on each. Which one gains angular speed more quickly?",
+    [
+      ["The disk, because more of its mass is close to the axis", null],
+      [
+        "Neither, because their masses are equal",
+        "The way in which the mass is spread out matters.",
+      ],
+      [
+        "Neither, because the torques are equal",
+        "The rotational inertias are different.",
+      ],
+      [
+        "The hoop, because its mass is at the edge",
+        "Mass at the edge makes it harder to spin, not easier.",
+      ],
+    ],
+    "D",
+    "The disk has the smaller rotational inertia, ½MR² compared with MR², so its angular acceleration is larger.",
+    "Which one has the smaller I?",
+  ),
+  question(
+    "axis",
+    2,
+    "medium",
+    "A rod has I_cm = 2 kg·m² about its center of mass. Its mass is 3 kg. What is its rotational inertia about a parallel axis that is 2 m away?",
+    [
+      ["12 kg·m²", "This is only Md². Add the value about the center of mass."],
+      ["8 kg·m²", "Square the 2 m before you multiply by the mass."],
+      ["14 kg·m²", null],
+      ["10 kg·m²", "This subtracts I_cm. Moving the axis away always adds."],
+    ],
+    "B",
+    "I′ = I_cm + Md² = 2 + 3(2²) = 14 kg·m².",
+    "Which term do you have to add to Md²?",
+  ),
+  question(
+    "mass",
+    2,
+    "medium",
+    "Two 2 kg balls are at the ends of a light rod that is 3 m long. What is the rotational inertia about one end of the rod?",
+    [
+      ["9 kg·m²", "This is the value about the center of the rod."],
+      ["36 kg·m²", "One of the balls is on the axis, so it adds nothing."],
+      ["6 kg·m²", "This leaves out the square on the distance."],
+      ["18 kg·m²", null],
+    ],
+    "C",
+    "The ball on the axis adds 0, and the other adds 2(3²) = 18 kg·m².",
+    "How far is each ball from the axis?",
+  ),
+  question(
+    "axis",
+    3,
+    "medium",
+    "About which of these parallel axes does a uniform meterstick have the smallest rotational inertia?",
+    [
+      ["Through one of its ends", "The mass is farther away on average."],
+      ["Through the 50 cm mark", null],
+      [
+        "It is the same for all of them.",
+        "The distance of the mass from the axis changes.",
+      ],
+      [
+        "Through the 25 cm mark",
+        "This is better than the end, but it is not the center of mass.",
+      ],
+    ],
+    "A",
+    "Among parallel axes, the one through the center of mass has the smallest rotational inertia.",
+    "Where is Md² equal to zero?",
+  ),
+  question(
+    "shapes",
+    3,
+    "medium",
+    "A skater spins with her arms out and then pulls them in. What happens to her mass and her rotational inertia?",
+    [
+      ["Both get smaller.", "Her mass does not change."],
+      [
+        "Her mass gets smaller, and her rotational inertia stays the same.",
+        "The opposite is true.",
+      ],
+      ["Her mass stays the same, and her rotational inertia gets smaller.", null],
+      [
+        "Neither of them changes.",
+        "Her arms are closer to the axis, so r is smaller for them.",
+      ],
+    ],
+    "B",
+    "The same mass is now closer to the axis.",
+    "Which of the two depends on where the mass is?",
+  ),
+  question(
+    "mass",
+    2,
+    "hard",
+    "Three balls of 1 kg each sit at the points (1, 0), (0, 2), and (−2, 0), in meters. What is the rotational inertia about an axis through the origin, at a right angle to the page?",
+    [
+      ["9 kg·m²", null],
+      ["3 kg·m²", "This adds the masses only."],
+      ["25 kg·m²", "This squares the sum of the distances. Square each one first."],
+      ["5 kg·m²", "This adds the distances without squaring them."],
+    ],
+    "D",
+    "The distances are 1, 2, and 2 m. I = 1 + 4 + 4 = 9 kg·m².",
+    "Square each distance, and then add.",
+  ),
+]);

@@ -1,0 +1,496 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-5-4",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Rotational Inertia",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A skater with her arms out is harder to spin than the same skater with her arms in. The mass is the same. Its place is not."
+  },
+  "framework": null,
+  "contentRevision": "6809505d69eca1f0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "phys1-5-4",
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Rotational Inertia",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the physics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "phys1-5-4-rotational-inertia",
+        "topicId": "phys1-5-4",
+        "term": "Rotational inertia",
+        "definition": "A measure of how much a system resists a change in its rotation. It depends on the mass and on its distance from the axis."
+      },
+      {
+        "id": "phys1-5-4-parallel-axis-theorem",
+        "topicId": "phys1-5-4",
+        "term": "Parallel axis theorem",
+        "definition": "The rotational inertia about any axis equals that about a parallel axis through the center of mass plus Md²."
+      }
+    ],
+    "sections": [
+      {
+        "id": "mass",
+        "title": "Far away counts more",
+        "conceptTitle": "Far away counts more",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Rotational inertia, I, says how hard it is to change an object’s spin. For a small object of mass m at a distance r from the axis, I = mr². The distance is squared, so twice as far means four times the inertia. For several objects, add: I = Σmr²."
+          },
+          {
+            "type": "paragraph",
+            "text": "Two 1 kg balls sit at the ends of a light rod that is 2 m long. About the center, I = 1(1²) + 1(1²) = 2 kg·m². About one end, I = 1(0) + 1(2²) = 4 kg·m². The same object has a different inertia for a different axis."
+          },
+          {
+            "type": "graph",
+            "caption": "Slide the two masses outward",
+            "alt": "A graph of rotational inertia against the distance of two 1 kg masses from the axis. The curve is a parabola that starts at zero. A slider moves the masses from 0.2 m to 2 m.",
+            "window": {
+              "x": [
+                0,
+                2.3
+              ],
+              "y": [
+                0,
+                9
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 0.5,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "r (m)",
+              "y": "I (kg·m²)"
+            },
+            "functions": [
+              {
+                "expr": "2x^2",
+                "domain": [
+                  0,
+                  2.1
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  "r",
+                  "2*r^2"
+                ]
+              }
+            ],
+            "sliders": [
+              {
+                "name": "r",
+                "min": 0.2,
+                "max": 2,
+                "step": 0.1,
+                "value": 1,
+                "label": "Distance from the axis (m)"
+              }
+            ]
+          }
+        ],
+        "takeaway": "I = Σmr²."
+      },
+      {
+        "id": "shapes",
+        "title": "Shapes with the same mass",
+        "conceptTitle": "Shapes with the same mass",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For solid objects the exam gives you the formula. You need to know the reason behind it: more mass near the edge means more inertia."
+          },
+          {
+            "type": "table",
+            "caption": "Mass M, radius R, about the center",
+            "columns": [
+              "Shape",
+              "I",
+              "Where the mass is"
+            ],
+            "rows": [
+              [
+                "Hoop",
+                "MR²",
+                "All at the edge"
+              ],
+              [
+                "Hollow ball",
+                "⅔MR²",
+                "At the surface"
+              ],
+              [
+                "Solid disk or cylinder",
+                "½MR²",
+                "Spread out"
+              ],
+              [
+                "Solid ball",
+                "⅖MR²",
+                "Mostly close to the axis"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which one is harder to spin?",
+            "prompt": "Both objects have the same mass. Choose the one with the larger rotational inertia.",
+            "bins": [
+              "The first",
+              "The second",
+              "Equal"
+            ],
+            "items": [
+              {
+                "text": "A hoop or a disk of the same radius, about the center",
+                "bin": 0,
+                "why": "All of the hoop’s mass is at the edge."
+              },
+              {
+                "text": "A pencil, about its long axis or about its middle like a propeller",
+                "bin": 1,
+                "why": "In the second case most of the mass is far from the axis."
+              },
+              {
+                "text": "A door, about its hinges or about a vertical line through its middle",
+                "bin": 0,
+                "why": "The mass is farther from the hinges on average."
+              },
+              {
+                "text": "A small solid ball or a large solid ball, about the center",
+                "bin": 1,
+                "why": "The radius is larger, so the mass is farther out."
+              },
+              {
+                "text": "A red wheel or a blue wheel of the same design",
+                "bin": 2,
+                "why": "Color does not matter."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Mass at the edge is harder to spin."
+      },
+      {
+        "id": "axis",
+        "title": "Move the axis",
+        "conceptTitle": "Move the axis",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Among parallel axes, the one through the center of mass has the smallest rotational inertia. If you move the axis by a distance d, the parallel axis theorem gives the new value: I′ = I_cm + Md²."
+          },
+          {
+            "type": "paragraph",
+            "text": "A uniform rod of mass M and length L has I_cm = (1/12)ML² about its middle. About one end, d = L/2, so I′ = (1/12)ML² + ¼ML² = ⅓ML²."
+          }
+        ],
+        "takeaway": "I′ = I_cm + Md²."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Everyday physics",
+        "title": "The tightrope walker’s pole",
+        "body": "A tightrope walker carries a long pole that bends down at the ends.",
+        "transferQuestion": "Why does the pole help?",
+        "feedback": "Its mass is far from the axis, the rope, so it adds a lot of rotational inertia. The walker tips more slowly and has time to correct."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "ced",
+      "albert5"
+    ],
+    "summary": "A skater with her arms out is harder to spin than the same skater with her arms in. The mass is the same. Its place is not.",
+    "minutes": 7,
+    "learningGoals": [
+      "5.4.A Describe the rotational inertia of a rigid system about an axis.",
+      "5.4.B Describe the rotational inertia about an axis that does not pass through the center of mass."
+    ],
+    "bigIdea": "Rotational inertia depends on how much mass there is and, even more, on how far it is from the axis.",
+    "context": "Mass says how hard it is to change motion along a line. For rotation you need something else."
+  },
+  "bankPath": "phys1/banks/phys1-5-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "ced",
+      "label": "College Board: AP Physics 1 Course and Exam Description (effective fall 2024)",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-physics-1-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "albert5",
+      "label": "Albert: AP Physics 1 Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-physics-1-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as forgetting the weight of a beam or using degrees in place of radians."
+    }
+  ],
+  "assets": {}
+}

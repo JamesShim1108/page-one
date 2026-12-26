@@ -1,0 +1,601 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-7",
+    "courseId": "phys1",
+    "number": 7,
+    "title": "Oscillations",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "quizzes": [
+      {
+        "id": "phys1-7-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-7-1",
+            "questionIds": [
+              "phys1-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-2",
+            "questionIds": [
+              "phys1-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-3",
+            "questionIds": [
+              "phys1-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-7-4",
+            "questionIds": [
+              "phys1-7-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-7-1-quiz",
+        "title": "Defining Simple Harmonic Motion (SHM) topic quiz"
+      },
+      {
+        "id": "phys1-7-2-quiz",
+        "title": "Frequency and Period of SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-3-quiz",
+        "title": "Representing and Analyzing SHM topic quiz"
+      },
+      {
+        "id": "phys1-7-4-quiz",
+        "title": "Energy of Simple Harmonic Oscillators topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-7-1",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-7-frq-1",
+        "title": "Graphs of a block on a spring",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-7-frq-2",
+        "title": "Finding g with a pendulum",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-7-3",
+    "courseId": "phys1",
+    "unitId": "phys1-7",
+    "order": 3,
+    "code": "7.3",
+    "title": "Representing and Analyzing SHM",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest."
+  },
+  "framework": null,
+  "contentRevision": "b5fdf4d9ad572019",
+  "questions": [
+    {
+      "id": "phys1-7-3-q01",
+      "topicId": "phys1-7-3",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What are the amplitude and the period of the motion?",
+      "choices": [
+        "12 cm and 2 s",
+        "6 cm and 2 s",
+        "12 cm and 1 s",
+        "6 cm and 1 s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The peaks are at 6 cm, and they are 2 s apart.",
+      "choiceExplanations": [
+        "The amplitude is measured from the middle to a peak.",
+        "The peaks are at 6 cm, and they are 2 s apart.",
+        "Both are measured in the wrong way.",
+        "Half a cycle takes 1 s. Measure from peak to peak."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Measure from the middle to a peak, and from one peak to the next.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Position of a block on a spring",
+          "alt": "A cosine curve of position against time. It starts at 6 cm, crosses zero at 0.5 s, reaches −6 cm at 1 s, crosses zero at 1.5 s, and is back at 6 cm at 2 s. It continues to 4 s.",
+          "window": {
+            "x": [
+              0,
+              4.3
+            ],
+            "y": [
+              -8,
+              8
+            ]
+          },
+          "height": 290,
+          "ticks": {
+            "x": 0.5,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "x (cm)"
+          },
+          "functions": [
+            {
+              "expr": "6*cos(pi*x)",
+              "domain": [
+                0,
+                4
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-3-q02",
+      "topicId": "phys1-7-3",
+      "concept": "three",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "At which time is the block moving fastest in the positive direction?",
+      "choices": [
+        "At 0.5 s",
+        "At 1.0 s",
+        "At 2.0 s",
+        "At 1.5 s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The velocity is the slope. At 1.5 s the graph crosses zero with its steepest upward slope.",
+      "choiceExplanations": [
+        "The block is in the middle, but the graph slopes down, so the velocity is negative.",
+        "The graph is flat there, so the velocity is zero.",
+        "The block is at an end, so it stops for an instant.",
+        "The velocity is the slope. At 1.5 s the graph crosses zero with its steepest upward slope."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for the steepest upward slope.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Position of a block on a spring",
+          "alt": "A cosine curve of position against time. It starts at 6 cm, crosses zero at 0.5 s, reaches −6 cm at 1 s, crosses zero at 1.5 s, and is back at 6 cm at 2 s. It continues to 4 s.",
+          "window": {
+            "x": [
+              0,
+              4.3
+            ],
+            "y": [
+              -8,
+              8
+            ]
+          },
+          "height": 290,
+          "ticks": {
+            "x": 0.5,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "x (cm)"
+          },
+          "functions": [
+            {
+              "expr": "6*cos(pi*x)",
+              "domain": [
+                0,
+                4
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-3-q03",
+      "topicId": "phys1-7-3",
+      "concept": "three",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "At t = 1.0 s, what are the velocity and the acceleration of the block?",
+      "choices": [
+        "The velocity is zero, and the acceleration points in the positive direction.",
+        "The velocity is zero, and the acceleration points in the negative direction.",
+        "The velocity is greatest, and the acceleration is zero.",
+        "Both are zero."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The block is at its lowest value of x. It stops there, and the restoring force points toward the middle.",
+      "choiceExplanations": [
+        "The block is at its lowest value of x. It stops there, and the restoring force points toward the middle.",
+        "The block is at −6 cm, so the force points in the positive direction.",
+        "This describes the middle, not an end.",
+        "The velocity is zero, but the force is as large as it can be."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Where is the block, and which way is the middle?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Position of a block on a spring",
+          "alt": "A cosine curve of position against time. It starts at 6 cm, crosses zero at 0.5 s, reaches −6 cm at 1 s, crosses zero at 1.5 s, and is back at 6 cm at 2 s. It continues to 4 s.",
+          "window": {
+            "x": [
+              0,
+              4.3
+            ],
+            "y": [
+              -8,
+              8
+            ]
+          },
+          "height": 290,
+          "ticks": {
+            "x": 0.5,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "x (cm)"
+          },
+          "functions": [
+            {
+              "expr": "6*cos(pi*x)",
+              "domain": [
+                0,
+                4
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-3-q04",
+      "topicId": "phys1-7-3",
+      "concept": "position",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A block is let go from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
+      "choices": [
+        "x = 5 sin(4πt)",
+        "x = 5 cos(2t)",
+        "x = 5 cos(4πt)",
+        "x = 10 cos(4πt)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x = A cos(2πft), with A = 5 and 2πf = 4π.",
+      "choiceExplanations": [
+        "The sine starts at zero. This block starts at its farthest point.",
+        "This leaves out the 2π.",
+        "x = A cos(2πft), with A = 5 and 2πf = 4π.",
+        "The amplitude is 5 cm, not the full width."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Does the motion start at the middle or at an end?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-3-q05",
+      "topicId": "phys1-7-3",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "An object in SHM has an amplitude of 3 cm. What distance does it travel in one full cycle?",
+      "choices": [
+        "6 cm",
+        "0 cm",
+        "3 cm",
+        "12 cm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It moves 3 cm four times: to the middle, to the other end, to the middle, and back.",
+      "choiceExplanations": [
+        "This is the distance from one end to the other.",
+        "This is its displacement, not the distance.",
+        "This takes only a quarter of a cycle.",
+        "It moves 3 cm four times: to the middle, to the other end, to the middle, and back."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Follow the object, and add up each part.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-3-q06",
+      "topicId": "phys1-7-3",
+      "concept": "three",
+      "difficulty": "easy",
+      "skill": "questioning-and-argument",
+      "prompt": "Where does an object in SHM have its greatest speed?",
+      "choices": [
+        "At the ends of its motion",
+        "At the equilibrium position",
+        "Everywhere, because its speed is constant",
+        "Halfway between the middle and an end"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The object speeds up all the way to the middle and slows down after it.",
+      "choiceExplanations": [
+        "There it stops for an instant.",
+        "The object speeds up all the way to the middle and slows down after it.",
+        "The speed changes all the time.",
+        "It still speeds up on the way to the middle."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where does the force stop speeding it up?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-3-q07",
+      "topicId": "phys1-7-3",
+      "concept": "position",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "The amplitude of a block on a spring is doubled. What does the graph of position against time look like now?",
+      "choices": [
+        "The peaks are twice as high and twice as far apart.",
+        "The peaks have the same height and are twice as far apart.",
+        "The peaks are twice as high, and just as far apart.",
+        "The peaks are twice as high and half as far apart."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The amplitude changes the height. The period is still 2π√(m/k).",
+      "choiceExplanations": [
+        "The period does not depend on the amplitude.",
+        "The peaks show the amplitude, so they are higher.",
+        "The amplitude changes the height. The period is still 2π√(m/k).",
+        "The distance between the peaks is the period, which stays the same."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which feature of the graph shows the period?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-7-3-q08",
+      "topicId": "phys1-7-3",
+      "concept": "three",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A block in SHM has x = A cos(2πft) with A = 0.10 m and f = 0.50 Hz. At which time does it first reach x = −0.050 m?",
+      "choices": [
+        "0.67 s",
+        "0.50 s",
+        "1.0 s",
+        "0.33 s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "cos(πt) = −0.50 first at πt = 2π/3, so t = 0.67 s.",
+      "choiceExplanations": [
+        "cos(πt) = −0.50 first at πt = 2π/3, so t = 0.67 s.",
+        "There x is zero.",
+        "There x is −0.10 m.",
+        "There x is +0.050 m."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which angle has a cosine of −0.50?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-7-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-3",
+      "title": "Topic 7.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-7-3-q01",
+        "phys1-7-3-q02",
+        "phys1-7-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-7-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-7",
+      "topicId": "phys1-7-3",
+      "title": "Representing and Analyzing SHM topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-7-3-q04",
+        "phys1-7-3-q05",
+        "phys1-7-3-q06",
+        "phys1-7-3-q07",
+        "phys1-7-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "position": {
+      "id": "position",
+      "title": "The position curve",
+      "section": "position",
+      "topicId": "phys1-7-3"
+    },
+    "three": {
+      "id": "three",
+      "title": "Position, velocity, and acceleration",
+      "section": "three",
+      "topicId": "phys1-7-3"
+    },
+    "read": {
+      "id": "read",
+      "title": "Read a graph",
+      "section": "read",
+      "topicId": "phys1-7-3"
+    }
+  },
+  "assets": {}
+}

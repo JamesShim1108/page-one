@@ -247,7 +247,11 @@ export function parseMath(text, { flat = false } = {}) {
 // Short statements such as "y ≥ 10" and "f(2) = 5" stay on one line.
 const SHORT =
   /(?<![/+−·×-] ?)\b([a-z]|[a-zA-Z]\([^\s()]{1,3}\)) ([=<>≤≥]) (−?[\d.,/]*\d)(?!\d|[(²³a-z]| ?[+−/·×])/g;
-export const keepShortMath = (text) => String(text).replace(SHORT, "$1\u00a0$2\u00a0$3");
+// A number stays on the line of its unit: 1.8 m, 25 m/s, 400 N.
+const MEASURE =
+  /(\d) (?=(?:m|cm|mm|km|s|kg|g|mg|N|J|kJ|W|Pa|kPa|Hz|rad|L|mL|mol|K|atm|kg·m²)(?:\/[a-z³²]+)?[²³]?(?![\p{L}\d]))/gu;
+export const keepShortMath = (text) =>
+  String(text).replace(SHORT, "$1\u00a0$2\u00a0$3").replace(MEASURE, "$1\u00a0");
 
 export const hasMath = (text) =>
   /[\p{L}\p{N})] ?\/ ?[\p{L}\p{N}(√∛]|\^\(|log_\w|[A-Za-zα-ωΑ-Ω]_[A-Za-z]|[√∛]/u.test(

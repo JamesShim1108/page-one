@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("6.1", [
+  question(
+    "formula",
+    2,
+    "easy",
+    "A wheel with a rotational inertia of 4 kg·m² turns at 5 rad/s. What is its rotational kinetic energy?",
+    [
+      ["20 J", "This is Iω, the number for the angular momentum."],
+      ["50 J", null],
+      ["10 J", "This is half of Iω. Square the angular velocity."],
+      ["100 J", "Take half of Iω²."],
+    ],
+    "A",
+    "K_rot = ½(4)(25) = 50 J.",
+    "Square ω before you multiply.",
+  ),
+  question(
+    "formula",
+    2,
+    "medium",
+    "A flywheel’s angular velocity triples. By what factor does its rotational kinetic energy grow?",
+    [
+      ["3", "The angular velocity is squared."],
+      ["6", "This doubles 3. Square it."],
+      ["27", "This cubes the factor."],
+      ["9", null],
+    ],
+    "B",
+    "K_rot is proportional to ω², and 3² = 9.",
+    "The pattern is the same as for ½mv².",
+  ),
+  question(
+    "total",
+    3,
+    "easy",
+    "A wheel turns on a fixed axle. Its center of mass is at rest. Does the wheel have kinetic energy?",
+    [
+      ["Yes, because its parts move around the axle", null],
+      [
+        "No, because its potential energy does not change",
+        "Kinetic energy does not depend on that.",
+      ],
+      [
+        "Only if its angular velocity is increasing",
+        "A constant spin has energy as well.",
+      ],
+      [
+        "No, because its center of mass does not move",
+        "The other points of the wheel do move.",
+      ],
+    ],
+    "D",
+    "Each part has a speed rω, so each part has kinetic energy. The sum is ½Iω².",
+    "Does every part of the wheel stay in place?",
+  ),
+  question(
+    "formula",
+    3,
+    "medium",
+    "Two wheels have the same mass, radius, and angular velocity. Wheel A is a hoop, and wheel B is a solid disk. Which one has more kinetic energy?",
+    [
+      [
+        "Wheel B, because its mass is spread out more evenly",
+        "Spreading the mass toward the center lowers I.",
+      ],
+      [
+        "Neither, because their masses and radii are equal",
+        "The way in which the mass is spread out matters.",
+      ],
+      ["Wheel A, because its rotational inertia is larger", null],
+      ["Neither, because their angular velocities are equal", "K_rot also depends on I."],
+    ],
+    "D",
+    "For the hoop I = MR², and for the disk I = ½MR². With the same ω, the hoop has twice the energy.",
+    "Which one has the larger I?",
+  ),
+  question(
+    "total",
+    2,
+    "medium",
+    "A 2 kg disk moves at 3 m/s and spins at 10 rad/s. Its rotational inertia about its center is 0.04 kg·m². What is its total kinetic energy?",
+    [
+      ["9 J", "This leaves out the spin."],
+      ["2 J", "This leaves out the motion of the center of mass."],
+      ["7 J", "The two parts add. They do not cancel."],
+      ["11 J", null],
+    ],
+    "A",
+    "½(2)(9) + ½(0.04)(100) = 9 + 2 = 11 J.",
+    "Find the two parts, and add them.",
+  ),
+  question(
+    "total",
+    3,
+    "medium",
+    "A bucket on a string falls and turns a pulley that has mass. The mechanical energy is conserved. Compared with a massless pulley, how fast is the bucket after it falls the same distance?",
+    [
+      [
+        "Just as fast, because the bucket loses the same potential energy",
+        "The same energy now has to be shared with the pulley.",
+      ],
+      ["Slower, because part of the energy goes into the spin", null],
+      [
+        "Just as fast, because the masses do not matter in free fall",
+        "The bucket is not in free fall.",
+      ],
+      [
+        "Faster, because the pulley adds its energy to the bucket",
+        "The pulley receives energy. It does not give any.",
+      ],
+    ],
+    "D",
+    "mgh = ½mv² + ½Iω². The second term leaves less for the bucket.",
+    "Which objects gain kinetic energy?",
+  ),
+  question(
+    "formula",
+    2,
+    "medium",
+    "A wheel has 200 J of rotational kinetic energy at 20 rad/s. What is its rotational inertia?",
+    [
+      ["0.50 kg·m²", "This leaves out the factor of 2."],
+      ["20 kg·m²", "This leaves out the square on the angular velocity."],
+      ["1.0 kg·m²", null],
+      ["10 kg·m²", "This divides the energy by the angular velocity."],
+    ],
+    "D",
+    "I = 2K/ω² = 400/400 = 1.0 kg·m².",
+    "Solve K = ½Iω² for I.",
+  ),
+  question(
+    "total",
+    2,
+    "hard",
+    "A 1 kg bucket hangs from a string around a pulley with I = 0.02 kg·m² and R = 0.10 m. The bucket is let go and falls 1.5 m. How fast is it then?",
+    [
+      ["3.2 m/s", null],
+      ["2.2 m/s", "Check I/R²: 0.02/0.01 = 2 kg."],
+      ["10 m/s", "The energy equation gives v² = 10, not v = 10."],
+      ["5.5 m/s", "This leaves out the energy of the pulley."],
+    ],
+    "D",
+    "mgh = ½mv² + ½I(v/R)². 15 = ½v²(1 + 2), so v² = 10, and v = 3.2 m/s.",
+    "Write ω as v/R in the energy of the pulley.",
+  ),
+]);

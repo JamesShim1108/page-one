@@ -1,0 +1,600 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-6",
+    "courseId": "phys1",
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "period": "AP Exam weighting 5–8%",
+    "status": "ready",
+    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "quizzes": [
+      {
+        "id": "phys1-6-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-6-1",
+            "questionIds": [
+              "phys1-6-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-2",
+            "questionIds": [
+              "phys1-6-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-3",
+            "questionIds": [
+              "phys1-6-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-4",
+            "questionIds": [
+              "phys1-6-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-5",
+            "questionIds": [
+              "phys1-6-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-6-6",
+            "questionIds": [
+              "phys1-6-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-6-1-quiz",
+        "title": "Rotational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-6-2-quiz",
+        "title": "Torque and Work topic quiz"
+      },
+      {
+        "id": "phys1-6-3-quiz",
+        "title": "Angular Momentum and Angular Impulse topic quiz"
+      },
+      {
+        "id": "phys1-6-4-quiz",
+        "title": "Conservation of Angular Momentum topic quiz"
+      },
+      {
+        "id": "phys1-6-5-quiz",
+        "title": "Rolling topic quiz"
+      },
+      {
+        "id": "phys1-6-6-quiz",
+        "title": "Motion of Orbiting Satellites topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-6-1",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-6-frq-1",
+        "title": "A child steps onto a platform",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-6-frq-2",
+        "title": "A disk rolls down a hill",
+        "partCount": 5,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "phys1-6-3",
+    "courseId": "phys1",
+    "unitId": "phys1-6",
+    "order": 3,
+    "code": "6.3",
+    "title": "Angular Momentum and Angular Impulse",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "How much spin does it have, and how long do you have to twist to change it?"
+  },
+  "framework": null,
+  "contentRevision": "508cbdf4be0cb396",
+  "questions": [
+    {
+      "id": "phys1-6-3-q01",
+      "topicId": "phys1-6-3",
+      "concept": "spin",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the angular momentum of a wheel with I = 0.5 kg·m² that turns at 12 rad/s?",
+      "choices": [
+        "36 kg·m²/s",
+        "6 kg·m²/s",
+        "72 kg·m²/s",
+        "24 kg·m²/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L = Iω = 0.5(12) = 6 kg·m²/s.",
+      "choiceExplanations": [
+        "This is ½Iω², the kinetic energy in joules.",
+        "L = Iω = 0.5(12) = 6 kg·m²/s.",
+        "This squares the angular velocity.",
+        "This divides the angular velocity by the inertia."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It has the same form as p = mv.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-3-q02",
+      "topicId": "phys1-6-3",
+      "concept": "spin",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg ball moves at 6 m/s in a straight line. The line passes 3 m from point P at its closest. What is the size of the ball’s angular momentum about P?",
+      "choices": [
+        "0, because the ball moves in a straight line",
+        "12 kg·m²/s",
+        "108 kg·m²/s",
+        "36 kg·m²/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "L = (r sin θ)mv = 3(2)(6) = 36 kg·m²/s.",
+      "choiceExplanations": [
+        "It is zero only if the line passes through P.",
+        "This is the momentum mv. Multiply by the distance.",
+        "This squares a factor. L = rmv sin θ has no squares.",
+        "L = (r sin θ)mv = 3(2)(6) = 36 kg·m²/s."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use the shortest distance from P to the line.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-3-q03",
+      "topicId": "phys1-6-3",
+      "concept": "impulse",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A torque of 4 N·m acts on a wheel for 10 s. How much does its angular momentum change?",
+      "choices": [
+        "40 kg·m²/s",
+        "2.5 kg·m²/s",
+        "14 kg·m²/s",
+        "0.4 kg·m²/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ΔL = τΔt = 4(10) = 40 kg·m²/s.",
+      "choiceExplanations": [
+        "ΔL = τΔt = 4(10) = 40 kg·m²/s.",
+        "This divides the time by the torque.",
+        "This adds the two numbers.",
+        "This divides the torque by the time."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Torque multiplied by time is angular impulse.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-3-q04",
+      "topicId": "phys1-6-3",
+      "concept": "impulse",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "What does the slope of a graph of angular momentum against time tell you?",
+      "choices": [
+        "The rotational inertia",
+        "The angular velocity",
+        "The net external torque",
+        "The work done on the system"
+      ],
+      "correctAnswer": 2,
+      "explanation": "τ_net = ΔL/Δt.",
+      "choiceExplanations": [
+        "That would be the slope of L against ω.",
+        "That would be the slope of θ against t.",
+        "τ_net = ΔL/Δt.",
+        "Work comes from torque and angle."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantity makes L change with time?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-3-q05",
+      "topicId": "phys1-6-3",
+      "concept": "spin",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A bird flies in a straight line at a constant velocity past a tree. What happens to its angular momentum about the tree as it flies by?",
+      "choices": [
+        "It grows as the bird comes closer and then falls.",
+        "It falls as the bird comes closer and then grows.",
+        "It is zero, because the bird does not turn.",
+        "It stays the same, although the bird’s distance changes."
+      ],
+      "correctAnswer": 3,
+      "explanation": "L = mv(r sin θ), and r sin θ is the fixed distance from the tree to the line of flight. No torque acts.",
+      "choiceExplanations": [
+        "The distance r changes, but so does the angle. The product r sin θ does not.",
+        "The shortest distance to the line of flight does not change.",
+        "The line of flight does not pass through the tree.",
+        "L = mv(r sin θ), and r sin θ is the fixed distance from the tree to the line of flight. No torque acts."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which distance in the picture stays fixed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
+    },
+    {
+      "id": "phys1-6-3-q06",
+      "topicId": "phys1-6-3",
+      "concept": "impulse",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A wheel with I = 2 kg·m² turns at 15 rad/s. A brake stops it in 5 s. What is the size of the average torque of the brake?",
+      "choices": [
+        "30 N·m",
+        "6 N·m",
+        "3 N·m",
+        "150 N·m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ΔL = 2(15) = 30 kg·m²/s, and 30/5 = 6 N·m.",
+      "choiceExplanations": [
+        "This is the change in angular momentum. Divide by the time.",
+        "ΔL = 2(15) = 30 kg·m²/s, and 30/5 = 6 N·m.",
+        "This is the angular acceleration in rad/s².",
+        "This multiplies by the time."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find ΔL first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-3-q07",
+      "topicId": "phys1-6-3",
+      "concept": "impulse",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "The turntable starts from rest, and I = 3 kg·m². What is its angular velocity at t = 6 s?",
+      "choices": [
+        "18 rad/s",
+        "12 rad/s",
+        "6 rad/s",
+        "2 rad/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The area is ½(6)(6) = 18 N·m·s, and 18/3 = 6 rad/s.",
+      "choiceExplanations": [
+        "This is the angular impulse. Divide it by I.",
+        "This uses the full 6 N·m for all 6 s.",
+        "The area is ½(6)(6) = 18 N·m·s, and 18/3 = 6 rad/s.",
+        "This divides the largest torque by I. That is an angular acceleration."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the area under the graph.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "Net torque on a turntable",
+          "alt": "A graph of net torque against time. The torque rises from 0 to 6 N·m at 2 s and falls back to 0 at 6 s.",
+          "window": {
+            "x": [
+              0,
+              7
+            ],
+            "y": [
+              0,
+              8
+            ]
+          },
+          "height": 260,
+          "ticks": {
+            "x": 1,
+            "y": 2
+          },
+          "axisLabels": {
+            "x": "t (s)",
+            "y": "τ_net (N·m)"
+          },
+          "segments": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                2,
+                6
+              ]
+            },
+            {
+              "from": [
+                2,
+                6
+              ],
+              "to": [
+                6,
+                0
+              ]
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                2,
+                6
+              ]
+            }
+          ],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-6-3-q08",
+      "topicId": "phys1-6-3",
+      "concept": "spin",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "A 0.2 kg clay ball flies at 10 m/s toward a door that is at rest. It moves at a right angle to the door and hits it 0.5 m from the hinges. What is the ball’s angular momentum about the hinges just before it hits?",
+      "choices": [
+        "1 kg·m²/s",
+        "2 kg·m²/s",
+        "4 kg·m²/s",
+        "0, because the ball does not rotate"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L = rmv = 0.5(0.2)(10) = 1 kg·m²/s.",
+      "choiceExplanations": [
+        "L = rmv = 0.5(0.2)(10) = 1 kg·m²/s.",
+        "This is the momentum mv. Multiply by the distance.",
+        "This divides by the distance.",
+        "A ball that moves past a point has angular momentum about it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use L = rmv sin θ with an angle of 90°.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "phys1-6-3-quick",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-3",
+      "title": "Topic 6.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "phys1-6-3-q01",
+        "phys1-6-3-q02",
+        "phys1-6-3-q03"
+      ]
+    },
+    {
+      "id": "phys1-6-3-quiz",
+      "courseId": "phys1",
+      "unitId": "phys1-6",
+      "topicId": "phys1-6-3",
+      "title": "Angular Momentum and Angular Impulse topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "phys1-6-3-q04",
+        "phys1-6-3-q05",
+        "phys1-6-3-q06",
+        "phys1-6-3-q07",
+        "phys1-6-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "spin": {
+      "id": "spin",
+      "title": "Angular momentum",
+      "section": "spin",
+      "topicId": "phys1-6-3"
+    },
+    "impulse": {
+      "id": "impulse",
+      "title": "Angular impulse",
+      "section": "impulse",
+      "topicId": "phys1-6-3"
+    }
+  },
+  "assets": {}
+}

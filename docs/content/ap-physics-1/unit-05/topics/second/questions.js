@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.6", [
+  question(
+    "law",
+    2,
+    "easy",
+    "A net torque of 12 N·m acts on a wheel with a rotational inertia of 3 kg·m². What is its angular acceleration?",
+    [
+      ["36 rad/s²", "This multiplies the two."],
+      ["4 rad/s²", null],
+      ["9 rad/s²", "This subtracts the inertia from the torque."],
+      ["0.25 rad/s²", "This is the inertia divided by the torque."],
+    ],
+    "A",
+    "α = τ_net/I = 12/3 = 4 rad/s².",
+    "It has the same form as a = F_net/m.",
+  ),
+  question(
+    "law",
+    2,
+    "medium",
+    "A solid disk (I = ½MR²) has a mass of 6 kg and a radius of 0.20 m. A string pulls on its rim with 3 N. What is the angular acceleration?",
+    [
+      ["2.5 rad/s²", "This uses MR² for the inertia. That is a hoop."],
+      ["25 rad/s²", "This uses the force as the torque. Multiply it by the radius."],
+      ["0.60 rad/s²", "This is the torque."],
+      ["5.0 rad/s²", null],
+    ],
+    "B",
+    "τ = 0.20(3) = 0.60 N·m. I = ½(6)(0.04) = 0.12 kg·m². α = 0.60/0.12 = 5.0 rad/s².",
+    "Find the torque and the inertia first.",
+  ),
+  question(
+    "pulley",
+    3,
+    "medium",
+    "A bucket falls and turns a heavy pulley as its string unwinds. How does the tension compare with the weight of the bucket while the bucket speeds up?",
+    [
+      ["It is smaller than the weight, but not zero.", null],
+      ["It is larger than the weight.", "Then the bucket would slow down."],
+      [
+        "It is zero, because the bucket falls freely.",
+        "The string pulls on the bucket and turns the pulley.",
+      ],
+      ["It is equal to the weight.", "Then the net force on the bucket would be zero."],
+    ],
+    "D",
+    "mg − F_T = ma with a > 0, so F_T < mg. The pulley needs a torque, so F_T is not zero.",
+    "Which force has to win if the bucket speeds up?",
+  ),
+  question(
+    "pulley",
+    3,
+    "medium",
+    "Two blocks hang on opposite sides of a pulley that has mass. The heavier one moves down and speeds up. Why are the tensions on the two sides different?",
+    [
+      [
+        "A string always has a larger tension near a heavier block.",
+        "With a massless pulley, the tensions would be equal.",
+      ],
+      [
+        "The string stretches more on one side.",
+        "The string is ideal and does not stretch.",
+      ],
+      [
+        "The pulley needs a net torque to speed up, and equal tensions would cancel.",
+        null,
+      ],
+      [
+        "The heavier block falls faster than the lighter one rises.",
+        "The string connects them, so their speeds are equal.",
+      ],
+    ],
+    "D",
+    "The net torque is the difference of the tensions times the radius. If they were equal, the pulley could not speed up.",
+    "What would α be if the two tensions were equal?",
+  ),
+  question(
+    "law",
+    3,
+    "easy",
+    "A student hangs a mass from a string that is wrapped around a wheel. She wants a larger angular acceleration. Which change helps?",
+    [
+      ["Add clay to the rim of the wheel.", "This makes the inertia larger."],
+      ["Hang a smaller mass from the string.", "This makes the torque smaller."],
+      [
+        "Wrap the string around a thinner axle of the same wheel.",
+        "This makes the lever arm shorter.",
+      ],
+      ["Hang a larger mass from the string.", null],
+    ],
+    "B",
+    "A larger pull gives a larger torque on the same wheel.",
+    "Do you need more torque, or more inertia?",
+  ),
+  question(
+    "law",
+    2,
+    "medium",
+    "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the size of the torque of friction?",
+    [
+      ["10 N·m", "This multiplies I by ω and forgets the time."],
+      ["1.0 N·m", null],
+      ["100 N·m", "This multiplies by the time. Divide by it."],
+      ["4.0 N·m", "This divides the angular acceleration by the inertia."],
+    ],
+    "A",
+    "α = 20/10 = 2.0 rad/s², and τ = Iα = 0.50(2.0) = 1.0 N·m.",
+    "Find the angular acceleration from the motion.",
+  ),
+  question(
+    "law",
+    3,
+    "medium",
+    "Student A pushes at the edge of a playground merry-go-round, and student B pushes with the same force halfway to the center. Both push at a right angle to the radius, one at a time. How do the angular accelerations compare?",
+    [
+      ["They are equal, because the forces are equal.", "The lever arms are different."],
+      [
+        "B’s push gives twice the angular acceleration.",
+        "B’s lever arm is shorter, so the torque is smaller.",
+      ],
+      ["A’s push gives twice the angular acceleration.", null],
+      [
+        "A’s push gives 4 times the angular acceleration.",
+        "The merry-go-round is the same, so only the lever arm changes, by a factor of 2.",
+      ],
+    ],
+    "B",
+    "The inertia is the same. A’s lever arm is twice as long, so the torque and α are twice as large.",
+    "Compare the torques.",
+  ),
+  question(
+    "pulley",
+    2,
+    "hard",
+    "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is let go?",
+    [
+      ["5.0 m/s²", null],
+      [
+        "3.3 m/s²",
+        "This uses the full mass of the disk. For a disk, half of the mass counts.",
+      ],
+      ["6.7 m/s²", "This uses one fourth of the mass of the disk."],
+      ["10 m/s²", "This is free fall. The bucket also has to turn the disk."],
+    ],
+    "D",
+    "a = mg/(m + ½M) = 20/(2 + 2) = 5.0 m/s².",
+    "Write one equation for the bucket and one for the disk, and link them with a = Rα.",
+  ),
+]);
