@@ -103,7 +103,7 @@ function skillTotalsView(attempts, courseId) {
     })
     .join(
       "",
-    )}</tbody></table></div><p class="muted">${weakest ? `Lowest so far with at least four answers: <strong>${esc(weakest.label)}</strong>. ` : ""}Repeated questions count each time they are answered, so treat this as a practice record, not a score prediction.</p></section>`;
+    )}</tbody></table></div><p class="muted">${weakest ? `Lowest so far with at least four answers: <strong>${esc(weakest.label)}</strong>. ` : ""}A question counts each time that you answer it.</p></section>`;
 }
 
 export function historyPage({ courses = [], attempts = [], courseId = "", quizId = "" }) {
@@ -135,10 +135,14 @@ export function historyPage({ courses = [], attempts = [], courseId = "", quizId
         new Date(left.attempt.completedAt || left.attempt.startedAt || 0),
     );
   return `<div class="history-page"><div class="history-inner">
-    ${breadcrumbs([["Courses", "/courses"], [course?.shortTitle || "History", course ? `/course/${course.id}` : ""], ["History"]])}
-    <header class="history-heading"><p class="eyebrow">LOCAL STUDY RECORDS</p><h1>Attempt history</h1><p>See what you did in this browser. These records are personal study notes, not official grades or a secure exam record.</p></header>
+    ${breadcrumbs(course ? [["Courses", "/courses"], [course.shortTitle, `/course/${course.id}`], ["History"]] : [["Home", "/"], ["History"]])}
+    <header class="history-heading"><h1>Your quizzes</h1><p>Every quiz that you have started in this browser.</p></header>
     <nav class="history-filters" aria-label="History course filter"><span>Course:</span>${link("/history", "All courses", !courseId ? "active" : "text-link")}${courses
-      .filter((item) => item.status === "ready")
+      .filter(
+        (item) =>
+          item.id === courseId ||
+          attempts.some((attempt) => attempt.courseId === item.id),
+      )
       .map((item) =>
         link(
           `/history?course=${encodeURIComponent(item.id)}`,
@@ -148,7 +152,7 @@ export function historyPage({ courses = [], attempts = [], courseId = "", quizId
       )
       .join("")}</nav>
     ${skillTotalsView(filtered, courseId)}
-    <p class="history-limit-note">Different question sets are shown separately and are not compared automatically.</p>
+    <p class="history-limit-note">Each quiz has its own entry.</p>
     ${
       rows.length
         ? `<div class="history-list" role="list">${rows
@@ -176,7 +180,7 @@ export function historyPage({ courses = [], attempts = [], courseId = "", quizId
               return `<article class="history-item" role="listitem"><div class="history-item-heading"><div><p class="eyebrow">${esc(provenanceLabel(attempt, index, groupSize))}</p><h2>${esc(attempt.activityTitle || attempt.quizTitle || quiz)}</h2></div><span class="pill">${esc(attemptState(attempt))}</span></div><p class="history-meta">${esc(mode)} · ${attempt.selectionKind === "review" ? "Review session" : "Full selected set"} · ${dateLabel(attempt.completedAt || attempt.startedAt)}</p><p class="history-result">${esc(resultLabel(attempt) || `${questionCount} questions · ${answered} selected`)}</p>${link(href, `${action} →`, "btn secondary")}</article>`;
             })
             .join("")}</div>`
-        : `<div class="empty-state"><h2>No saved attempts here yet.</h2><p>Finish or pause a quiz and its local record will appear in this history.</p>${link(course ? `/course/${course.id}` : "/courses", course ? "Return to course" : "Browse courses", "btn")}</div>`
+        : `<div class="empty-state"><h2>No attempts yet</h2><p>Finish or pause a quiz and its local record will appear in this history.</p>${link(course ? `/course/${course.id}` : "/courses", course ? "Return to course" : "Browse courses", "btn")}</div>`
     }
   </div></div>`;
 }

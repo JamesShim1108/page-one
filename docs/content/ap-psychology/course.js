@@ -7,7 +7,7 @@ export const course = {
   title: "AP Psychology",
   shortTitle: "AP Psychology",
   description:
-    "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. All five units are ready.",
+    "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
   status: "ready",
   period: "Behavior and mental processes",
   subject: "Science",

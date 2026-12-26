@@ -9,7 +9,6 @@ import {
   unitPage,
   mcqPage,
 } from "./views/catalog.js";
-import { startCarousel, toggleCarousel } from "./carousel.js";
 import { createAttemptStore } from "./quiz/store.js";
 import { createLocalAdapter } from "./storage/adapter.js";
 import {
@@ -78,8 +77,7 @@ let currentPage = () => "",
   currentBackup = null,
   currentOffline = null,
   currentExam = null;
-let stopCarousel = () => {},
-  currentRoute = parseRoute(location.hash),
+let currentRoute = parseRoute(location.hash),
   routeGeneration = 0;
 let pendingQuizStart = null;
 let settingsResetScope = null;
@@ -182,10 +180,8 @@ async function markAvailability(records) {
 
 function repaint() {
   currentWriting?.flush();
-  stopCarousel();
   stopPageEnhancements();
   main.innerHTML = currentPage();
-  stopCarousel = startCarousel();
   stopPageEnhancements = enhancePage();
   refreshMathKeys();
 }
@@ -280,6 +276,13 @@ async function selectPage(route, data, generation) {
     );
   }
   enhancements.push(() => shareController.enhance());
+  // On a phone the section list starts closed, so that the lesson title comes first.
+  enhancements.push(() => {
+    if (matchMedia("(max-width: 700px)").matches)
+      main
+        .querySelector(".lesson-nav > .reading-nav-disclosure")
+        ?.removeAttribute("open");
+  });
   if (enhancements.length)
     selected.enhance = () => {
       const cleanups = enhancements.map((enhance) => enhance()).filter(Boolean);
@@ -664,7 +667,6 @@ async function render(focus = false) {
   if (activePack) void announceOfflinePack(activePack);
   currentWriting?.flush();
   currentWriting?.destroy();
-  stopCarousel();
   stopPageEnhancements();
   stopPageEnhancements = () => {};
   enhancePage = () => () => {};
@@ -782,7 +784,6 @@ async function render(focus = false) {
         "print",
       ].includes(route.type);
       for (const [id, active] of [
-        ["nav-home", route.type === "home"],
         ["nav-courses", courseRoute],
         [
           "nav-test-prep",
@@ -1063,10 +1064,6 @@ document.addEventListener("click", (event) => {
   }
   const control = event.target.closest("[data-action]");
   if (!control) return;
-  if (control.dataset.action === "toggle-preview") {
-    toggleCarousel(control);
-    return;
-  }
   if (control.dataset.action === "retry-load") {
     render(true);
     return;

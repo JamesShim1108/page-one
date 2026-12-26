@@ -7,7 +7,7 @@ export const course = {
   title: "AP Chemistry",
   shortTitle: "AP Chemistry",
   description:
-    "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+    "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
   status: "ready",
   period: "Matter, particles, and energy",
   subject: "Science",

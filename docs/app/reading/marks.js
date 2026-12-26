@@ -360,10 +360,10 @@ export function reviewPage({ records, courses, courseId = "", returnToken = "" }
     (course) => course.status === "ready" && course.readyTopicCount > 0,
   );
   return `<div class="container reading-review-page">${breadcrumbs([["Home", "/"], ["My review"]])}
-    <header class="page-intro"><p class="eyebrow">PRIVATE TO THIS BROWSER</p><h1>My review</h1><p>Passages you chose to revisit.</p>
+    <header class="page-intro"><h1>My review</h1><p>Lesson passages that you marked, saved in this browser.</p>
       <label class="reading-review-filter">Course<select data-reading-review-course><option value="">All available courses</option>${readyCourses.map((course) => `<option value="${esc(course.id)}"${course.id === courseId ? " selected" : ""}>${esc(course.title)}</option>`).join("")}</select></label>
     </header>
-    ${visible.length ? `<div class="reading-review-list">${visible.map((record) => reviewRow(record, saveNavigationContext("reading-review", { courseId: record.payload.courseId, focusedRecordId: record.recordId, scroll: globalThis.scrollY || 0 }))).join("")}</div>` : `<section class="empty-state"><h2>Nothing marked for review yet.</h2><p>Choose Review this beside a lesson passage when you want a return point.</p>${link(courseId ? `/course/${courseId}` : "/courses", "Browse lessons", "btn")}</section>`}
+    ${visible.length ? `<div class="reading-review-list">${visible.map((record) => reviewRow(record, saveNavigationContext("reading-review", { courseId: record.payload.courseId, focusedRecordId: record.recordId, scroll: globalThis.scrollY || 0 }))).join("")}</div>` : `<section class="empty-state"><h2>Nothing marked yet</h2><p>In a lesson, choose “Review this” beside any passage, and it will show up here.</p>${link(courseId ? `/course/${courseId}` : "/courses", "Browse lessons", "btn")}</section>`}
   </div>`;
 }
 

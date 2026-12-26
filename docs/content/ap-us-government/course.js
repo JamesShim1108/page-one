@@ -8,7 +8,7 @@ export const course = {
   title: "AP U.S. Government and Politics",
   shortTitle: "AP U.S. Government",
   description:
-    "See how the Constitution divides power, and why people still argue about where the lines are. Units 1 to 4 are ready, and the last unit is on the way.",
+    "See how the Constitution divides power, and why people still argue about where the lines are.",
   status: "ready",
   period: "Power, rights, and participation",
   subject: "Social sciences",

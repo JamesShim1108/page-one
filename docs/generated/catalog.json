@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "767796f57a1aad47",
+  "revision": "7aa426e52f03dc3d",
   "courses": [
     {
       "schemaVersion": 1,
@@ -15,6 +15,18 @@
       "previewDescription": "Explore how states rose, belief systems spread, trade networks connected regions, and revolutions reshaped societies from c. 1200 to the present.",
       "examCount": 3,
       "readyTopicCount": 71,
+      "questionCount": 1084,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
       "previewTopics": [
         {
           "id": "world-1-1",
@@ -78,6 +90,8 @@
       "order": 2,
       "emptyShell": true,
       "readyTopicCount": 0,
+      "questionCount": 0,
+      "unitStates": [],
       "previewTopics": [],
       "firstTopic": null,
       "indexPath": "algebra2/index.json",
@@ -96,6 +110,13 @@
       "order": 3,
       "previewDescription": "Study how outputs change with inputs, then use polynomial, rational, exponential, logarithmic, and trigonometric functions to describe patterns and build models.",
       "readyTopicCount": 44,
+      "questionCount": 440,
+      "unitStates": [
+        1,
+        1,
+        1,
+        0
+      ],
       "previewTopics": [
         {
           "id": "precalculus-1-1",
@@ -159,6 +180,18 @@
       "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
       "sourceReview": "ced_review",
       "readyTopicCount": 54,
+      "questionCount": 568,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "apush-1-1",
@@ -214,13 +247,24 @@
       "id": "calcab",
       "title": "AP Calculus AB",
       "shortTitle": "AP Calculus AB",
-      "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule. Units 1 to 6 are ready, and two more units are on the way.",
+      "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
       "status": "ready",
       "period": "Limits, derivatives, and integrals",
       "subject": "Math",
       "order": 5,
       "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",
       "readyTopicCount": 62,
+      "questionCount": 496,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "calcab-1-1",
@@ -274,15 +318,29 @@
     {
       "schemaVersion": 1,
       "id": "calcbc",
+      "includes": "calcab",
       "title": "AP Calculus BC",
       "shortTitle": "AP Calculus BC",
-      "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 6 are ready, and four more units are on the way.",
+      "description": "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
       "status": "ready",
       "period": "Limits, derivatives, integrals, and series",
       "subject": "Math",
       "order": 6,
       "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",
       "readyTopicCount": 65,
+      "questionCount": 522,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "calcbc-1-1",
@@ -338,13 +396,21 @@
       "id": "psych",
       "title": "AP Psychology",
       "shortTitle": "AP Psychology",
-      "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence. All five units are ready.",
+      "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
       "status": "ready",
       "period": "Behavior and mental processes",
       "subject": "Science",
       "order": 7,
       "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
       "readyTopicCount": 35,
+      "questionCount": 356,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
       "previewTopics": [
         {
           "id": "psych-1-1",
@@ -400,13 +466,25 @@
       "id": "chem",
       "title": "AP Chemistry",
       "shortTitle": "AP Chemistry",
-      "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend. Units 1 to 4 are ready, and five more units are on the way.",
+      "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
       "status": "ready",
       "period": "Matter, particles, and energy",
       "subject": "Science",
       "order": 8,
       "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what.",
       "readyTopicCount": 37,
+      "questionCount": 296,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "chem-1-1",
@@ -462,13 +540,25 @@
       "id": "apes",
       "title": "AP Environmental Science",
       "shortTitle": "AP Environmental Science",
-      "description": "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 4 are ready, and five more units are on the way.",
+      "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
       "status": "ready",
       "period": "Ecosystems, resources, and people",
       "subject": "Science",
       "order": 9,
       "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
       "readyTopicCount": 36,
+      "questionCount": 288,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "apes-1-1",
@@ -524,13 +614,24 @@
       "id": "bio",
       "title": "AP Biology",
       "shortTitle": "AP Biology",
-      "description": "See how the shape of a molecule decides what a cell can do. Units 1 to 4 are ready, and four more units are on the way.",
+      "description": "See how the shape of a molecule decides what a cell can do.",
       "status": "ready",
       "period": "Molecules, cells, and living systems",
       "subject": "Science",
       "order": 10,
       "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
       "readyTopicCount": 28,
+      "questionCount": 224,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "bio-1-1",
@@ -586,13 +687,21 @@
       "id": "gov",
       "title": "AP U.S. Government and Politics",
       "shortTitle": "AP U.S. Government",
-      "description": "See how the Constitution divides power, and why people still argue about where the lines are. Units 1 to 4 are ready, and the last unit is on the way.",
+      "description": "See how the Constitution divides power, and why people still argue about where the lines are.",
       "status": "ready",
       "period": "Power, rights, and participation",
       "subject": "Social sciences",
       "order": 11,
       "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for.",
       "readyTopicCount": 47,
+      "questionCount": 376,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
       "previewTopics": [
         {
           "id": "gov-1-1",
@@ -648,13 +757,21 @@
       "id": "stats",
       "title": "AP Statistics",
       "shortTitle": "AP Statistics",
-      "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam. Units 1 to 3 are ready.",
+      "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
       "status": "ready",
       "period": "Data, chance, and inference",
       "subject": "Math",
       "order": 12,
       "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show.",
       "readyTopicCount": 40,
+      "questionCount": 320,
+      "unitStates": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "stats-1-1",
@@ -710,13 +827,23 @@
       "id": "hug",
       "title": "AP Human Geography",
       "shortTitle": "AP Human Geography",
-      "description": "Ask why things are where they are: people, cities, farms, borders, and ideas. Units 1 to 3 are ready, and four more units are on the way.",
+      "description": "Ask why things are where they are: people, cities, farms, borders, and ideas.",
       "status": "ready",
       "period": "People, places, and patterns",
       "subject": "Social sciences",
       "order": 13,
       "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”",
       "readyTopicCount": 27,
+      "questionCount": 216,
+      "unitStates": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "hug-1-1",
@@ -772,7 +899,7 @@
       "id": "lang",
       "title": "AP English Language and Composition",
       "shortTitle": "AP English Language",
-      "description": "Read real arguments, see how they work on an audience, and write your own. Units 1 to 4 are ready, and five more units are on the way.",
+      "description": "Read real arguments, see how they work on an audience, and write your own.",
       "status": "ready",
       "period": "Reading and writing arguments",
       "subject": "English",
@@ -780,6 +907,18 @@
       "order": 14,
       "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does.",
       "readyTopicCount": 14,
+      "questionCount": 140,
+      "unitStates": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "lang-1-1",
@@ -835,7 +974,7 @@
       "id": "lit",
       "title": "AP English Literature and Composition",
       "shortTitle": "AP English Literature",
-      "description": "Read stories, poems, and plays closely, and say what their details do. Units 1 to 3 are ready, and six more units are on the way.",
+      "description": "Read stories, poems, and plays closely, and say what their details do.",
       "status": "ready",
       "period": "Fiction, poetry, and drama",
       "subject": "English",
@@ -843,6 +982,18 @@
       "order": 15,
       "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
       "readyTopicCount": 16,
+      "questionCount": 144,
+      "unitStates": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "previewTopics": [
         {
           "id": "lit-1-1",

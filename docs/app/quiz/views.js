@@ -281,20 +281,20 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
     return resultsPage(data, attempt, engine, { routes });
   if (attempt?.status === "abandoned")
     return `<div class="quiz-page">${pageCrumbs(data, "Paused attempt")}<div class="empty-state quiz-paused">
-      <p class="eyebrow">${esc(label)} · ${attempt.feedbackMode === "test" ? "Test" : "Practice"}</p><h1>This attempt is paused.</h1>
-      <p>Your selected answers and question order are still saved in this browser. Continue this attempt or start a separate one.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}
+      <p class="eyebrow">${esc(label)} · ${attempt.feedbackMode === "test" ? "Test" : "Practice"}</p><h1>Quiz paused</h1>
+      <p>Your answers are saved in this browser. You can go on or start again.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}
       <div class="actions"><button type="button" class="btn" data-action="continue" data-quiz="${esc(quiz.id)}">Continue attempt ${arrow}</button>${quizButton("Start new attempt", "start-practice", quiz.id, { secondary: true })}</div>
       ${link(routeFor(routes, "history", `/history?course=${encodeURIComponent(attempt.courseId || quiz.courseId || "")}&quiz=${encodeURIComponent(quiz.id)}`, attempt.courseId || quiz.courseId || "", quiz.id), "Other attempts", "text-link")}
     </div></div>`;
   if (!attempt)
     return `<div class="quiz-page">${pageCrumbs(data, "Quiz")}<div class="empty-state">
-    <p class="eyebrow">${esc(label)}</p><h1>Ready when you are.</h1>
+    <h1>${esc(quiz.title || label)}</h1>
     <p>${quiz.questionIds.length} questions, one at a time. Choose when you want feedback.</p>
     <div class="quiz-mode-grid" aria-label="Choose quiz mode">
       <div class="quiz-mode-card"><h2>Practice</h2><p>See why after each answer.</p>${quizButton(`Start Practice ${arrow}`, "start-practice", quiz.id)}</div>
       <div class="quiz-mode-card"><h2>Test</h2><p>Change your answers until you finish, and then see your results.</p>${quizButton(`Start Test ${arrow}`, "start-test", quiz.id, { secondary: true })}</div>
     </div>
-    ${quiz.quizType === "unit" ? "<p>This review reuses selected topic-quiz questions.</p>" : ""}
+    ${quiz.quizType === "unit" ? "<p>These questions also appear in the topic quizzes.</p>" : ""}
     <details class="lesson-tools quiz-tools"><summary>Print or share</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}</details>
   </div></div>`;
   const storageNote =
@@ -457,9 +457,9 @@ function reviewPlanView(data, attempt, engine, plan, returnPath) {
     ? `<button type="button" class="btn" data-action="start-review" data-quiz="${esc(data.quiz.id)}" data-question-ids="${esc(plan.questionIds.join(","))}">Practice these questions ${arrow}</button>`
     : "";
   if (!sections && !questions)
-    return `<section class="review-plan"><h2>Choose your next step</h2><p>No unanswered, incorrect, uncertain, or flagged questions were recorded in this attempt.</p></section>`;
-  return `<section class="review-plan" aria-labelledby="review-plan-title"><p class="eyebrow">A SMALL NEXT STEP</p><h2 id="review-plan-title">Review a few things, then stop.</h2>
-    <p>This plan uses only existing lesson sections and questions from this attempt.</p>
+    return `<section class="review-plan"><h2>What to review</h2><p>You answered every question correctly and flagged none.</p></section>`;
+  return `<section class="review-plan" aria-labelledby="review-plan-title"><h2 id="review-plan-title">What to review</h2>
+    <p>These come from the questions that you missed, skipped, or marked.</p>
     ${sections ? `<h3>Reading</h3><ul>${sections}</ul>` : ""}
     ${questions ? `<h3>Practice</h3><ul>${questions}</ul>${start}` : ""}
   </section>`;
@@ -527,14 +527,14 @@ export function resultsPage(
   return `<div class="results-wrap">${pageCrumbs(data, "Results")}
     <header class="result-head"><p class="eyebrow">${attempt.selectionKind === "review" ? "Targeted practice" : esc(label)} · ${attempt.feedbackMode === "test" ? "Test" : "Practice"} results</p>
       <div class="result-score" aria-label="${result.correct} out of ${result.total} correct">${result.correct}<span> / ${result.total}</span></div>
-      <p>${result.percent}% correct · ${result.answered} answered · ${result.total - result.answered} unanswered</p><p class="result-meta">Attempt date: ${esc(resultDate(attempt.completedAt || attempt.startedAt))} · Content revision: ${esc(attempt.contentRevision || "unknown")}</p><h1>Here is what this attempt shows.</h1>
-      <p>Use the counts and saved explanations to choose one small review step. This is a record of this attempt, not an official grade.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "This opens the quiz, without your answers." })}${reportButton({ type: "results", courseId: data.course?.id || attempt.courseId || quiz.courseId || "", topicId: topic?.id || "", itemId: quiz.id, title: quiz.title, revision: attempt.contentRevision || data.contentRevision || "", path: sharePath })}
+      <p>${result.percent}% correct · ${result.answered} answered · ${result.total - result.answered} unanswered</p><p class="result-meta">Attempt date: ${esc(resultDate(attempt.completedAt || attempt.startedAt))} · Content revision: ${esc(attempt.contentRevision || "unknown")}</p><h1>Results</h1>
+      <p>Read the explanations below for the ones that you missed.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "This opens the quiz, without your answers." })}${reportButton({ type: "results", courseId: data.course?.id || attempt.courseId || quiz.courseId || "", topicId: topic?.id || "", itemId: quiz.id, title: quiz.title, revision: attempt.contentRevision || data.contentRevision || "", path: sharePath })}
     </header>
     ${attempt.selectionKind === "review" ? '<p class="result-explainer">These results cover only targeted practice. Untested areas are not assessed here.</p>' : ""}
     <section class="result-facts" aria-label="Attempt facts"><div><strong>${result.correct}</strong><span>Correct</span></div><div><strong>${result.incorrect}</strong><span>Incorrect</span></div><div><strong>${result.total - result.answered}</strong><span>Unanswered</span></div><div><strong>${Object.values(attempt.flags || {}).filter(Boolean).length}</strong><span>Flagged</span></div><div><strong>${Object.values(attempt.confidence || {}).filter(Boolean).length}</strong><span>Uncertain</span></div></section>
     ${skillBreakdownView(result)}
     <section class="result-filters" aria-labelledby="result-filter-title"><div class="section-heading"><h2 id="result-filter-title">Review answers</h2><span>${reviewIds.length} shown of ${attempt.ids.length}</span></div><nav aria-label="Filter review answers">${filterLinks(data, attempt, activeFilters, topicFilter, routes)}</nav>${activeFilters.length ? `${link(clearPath, "Clear filters", "text-link")}` : ""}</section>
-    ${reviewIds.length ? `<section class="review-list">${reviewIds.map((id) => resultQuestionView(data, attempt, engine, id, attempt.ids.indexOf(id), currentResultPath, sharePath)).join("")}</section>` : `<div class="empty-state result-empty-state"><h2>No questions match these filters.</h2><p>Choose another filter or clear the current one.</p>${link(clearPath, "Show all answers", "btn secondary")}</div>`}
+    ${reviewIds.length ? `<section class="review-list">${reviewIds.map((id) => resultQuestionView(data, attempt, engine, id, attempt.ids.indexOf(id), currentResultPath, sharePath)).join("")}</section>` : `<div class="empty-state result-empty-state"><h2>No questions match</h2><p>Choose another filter or clear the current one.</p>${link(clearPath, "Show all answers", "btn secondary")}</div>`}
     ${reviewPlanView(data, attempt, engine, plan, currentResultPath)}
     <div class="actions">${link(reviewPath, `Review connections ${arrow}`, "btn")}
       ${quizButton("Start new attempt", "start-practice", quiz.id, { secondary: true })}

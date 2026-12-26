@@ -51,18 +51,6 @@
   }
 }
 
-/* Home page cards below the first screen rise as they scroll into view. Where
-   scroll-driven animation is unsupported they simply stay visible. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    html[data-route="home"] :is(.course-group, .how-section .step-grid > *) {
-      animation: enter-rise linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 45%;
-    }
-  }
-}
-
 /* Timed tests keep their exact environment: no entrance effects. */
 html:is([data-route="exam"], [data-route="test-practice"]) main[data-enter],
 html:is([data-route="exam"], [data-route="test-practice"]) main[data-enter] * {

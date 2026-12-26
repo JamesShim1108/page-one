@@ -85,3 +85,10 @@
     flex-direction: column;
   }
 }
+
+.settings-card :is(select, input) {
+  max-width: 100%;
+}
+.settings-card :is(label, fieldset) {
+  min-width: 0;
+}

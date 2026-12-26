@@ -1268,6 +1268,12 @@ export async function compileContent(root = projectRoot) {
       ...course,
       ...(examSummaries.length ? { examCount: examSummaries.length } : {}),
       readyTopicCount: readyTopics.length,
+      questionCount: [...topics.values()].reduce(
+        (sum, record) => sum + (record.bank?.questions.length || 0),
+        0,
+      ),
+      // One entry per unit, in order: 1 when it has lessons, 0 when it does not yet.
+      unitStates: units.map((record) => Number(record.info.topicCount > 0)),
       previewTopics: readyTopics.slice(0, 3),
       firstTopic: readyTopics[0] || null,
       indexPath: `${course.id}/index.json`,

@@ -69,7 +69,7 @@ export function partsView(lesson, states) {
   return lesson.parts
     .map(
       (part, index) =>
-        `<section class="tp-lesson-part" id="part-${index + 1}" aria-labelledby="part-${index + 1}-title"><p class="tp-part-number" aria-hidden="true">${index + 1}</p><h2 id="part-${index + 1}-title" tabindex="-1">${esc(part.title)}</h2>
+        `<section class="tp-lesson-part" id="part-${index + 1}" aria-labelledby="part-${index + 1}-title"><h2 id="part-${index + 1}-title" tabindex="-1">${esc(part.title.replace(/\.$/, ""))}</h2>
         ${part.blocks.map(blockView).join("\n")}
         ${checkView(part.check, index, states[index])}</section>`,
     )

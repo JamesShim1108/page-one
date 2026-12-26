@@ -50,7 +50,6 @@ html[data-glass="on"] {
 html[data-glass="on"]
   :is(
     .site-header .header-inner,
-    .preview-pause,
     .question-actions,
     .flashcard-dock,
     .terms-tabs,
@@ -73,7 +72,6 @@ html[data-glass="on"] :where(.site-header .header-inner, .flashcard-dock, .terms
 html[data-glass="on"]
   :is(
     .site-header .header-inner,
-    .preview-pause,
     .question-actions,
     .flashcard-dock,
     .terms-tabs
@@ -223,29 +221,6 @@ html[data-glass="on"] .nav-indicator {
   }
 }
 
-/* ---- Home carousel: the pause button floats over the cards ---- */
-html[data-glass="on"] .preview-pause {
-  position: relative;
-  top: 72px;
-  z-index: 3;
-  width: 44px;
-  height: 44px;
-  flex-basis: 44px;
-  background: var(--glass-sheen), rgba(243, 248, 244, 0.12);
-  -webkit-backdrop-filter: blur(2px) saturate(1.4);
-  backdrop-filter: blur(2px) saturate(1.4);
-  transition:
-    transform 0.18s cubic-bezier(0.3, 1.4, 0.5, 1),
-    background 0.18s;
-}
-html[data-glass="on"] .preview-pause:hover {
-  background: var(--glass-sheen), rgba(243, 248, 244, 0.35);
-  transform: scale(1.08);
-}
-html[data-glass="on"] .preview-pause:active {
-  transform: scale(0.94);
-}
-
 /* ---- Quiz: Previous / Check bar stays in reach while you scroll ---- */
 html[data-glass="on"] .question-actions {
   position: sticky;
@@ -356,9 +331,6 @@ html[data-glass="on"] .exam-bar {
     --glass-sheen: none;
     --glass-rim: none;
   }
-  html[data-glass="on"] .preview-pause {
-    background: var(--glass-solid);
-  }
 }
 @media (prefers-reduced-transparency: reduce) {
   html[data-glass="on"] {
@@ -371,11 +343,6 @@ html[data-glass="on"] .exam-bar {
     --glass-edge: var(--line);
     --glass-highlight: none;
     --glass-rim: none;
-  }
-  html[data-glass="on"] .preview-pause {
-    background: var(--glass-solid);
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
   }
 }
 @media (prefers-contrast: more) {
@@ -390,16 +357,6 @@ html[data-glass="on"] .exam-bar {
     --glass-highlight: none;
     --glass-divider: var(--green);
     --glass-rim: none;
-  }
-  html[data-glass="on"] .preview-pause {
-    background: var(--glass-solid);
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  html[data-glass="on"] .preview-pause {
-    transition: none;
   }
 }
 @media print {

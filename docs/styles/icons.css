@@ -47,56 +47,6 @@
   height: 1.1em;
   stroke-width: 1.5;
 }
-.access-note {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.5rem;
-}
-.access-note > span {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-}
-.access-note .icon {
-  width: 1.1em;
-  height: 1.1em;
-}
-.step-index {
-  display: flex;
-  align-items: center;
-  height: 34px;
-}
-.step-index .icon {
-  width: 30px;
-  height: 30px;
-  stroke-width: 1.5;
-  color: var(--green);
-}
-.flow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  color: var(--green);
-}
-.flow .icon {
-  width: 1.45em;
-  height: 1.45em;
-}
-.flow .arrow-icon {
-  width: 1em;
-  height: 1em;
-  color: var(--muted);
-}
-.mode-head {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.4rem;
-}
-.mode-head .eyebrow {
-  margin: 0;
-}
 .mode-icon {
   width: 40px;
   height: 40px;
@@ -107,12 +57,9 @@
   color: var(--green);
   stroke-width: 1.5;
 }
-.study-mode:first-child .mode-icon {
-  border-color: #6f9587;
-  background: transparent;
-  color: var(--soft);
-}
-.study-mode__entry .icon {
-  width: 1.35em;
-  height: 1.35em;
+
+/* A button or a link already says where it goes. The arrow stays only where it shows a
+   direction, such as the next question. */
+:is(.btn, .text-link) .arrow-icon {
+  display: none;
 }

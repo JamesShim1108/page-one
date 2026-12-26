@@ -450,7 +450,7 @@ test("result review planning ranks factual reasons and keeps the original attemp
   assert.match(html, /Your answer:/);
   assert.match(html, /Correct answer:/);
   assert.match(html, /No answer selected\./);
-  assert.match(html, /A SMALL NEXT STEP/);
+  assert.match(html, /What to review/);
   assert.doesNotMatch(html, /mastered|Strong areas|Needs practice/);
 });
 

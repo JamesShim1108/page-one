@@ -40,8 +40,8 @@ All paths start at the repository root. The current course folder is `docs/conte
 | Paragraphs, tables, and figures                   | `docs/app/blocks.js`                                                                              |
 | Graph drawing and expressions                     | `docs/app/graph/`, guide in `handbook/graphs.md`                                                  |
 | Calculator, math engine, and math keys            | `docs/app/calculator/`, `docs/app/math/`, `docs/app/mathkeys/`, guide in `handbook/math-tools.md` |
-| Animation timing and direction                    | `docs/app/carousel.js`                                                                            |
-| Animation sizes, fading, transitions              | `docs/styles/carousel.css`                                                                        |
+| Course cover art and its caption                  | `docs/app/covers.js`                                                                              |
+| Sample questions on the home page                 | `docs/app/home-questions.js`                                                                      |
 | Shared colors and fonts                           | `docs/styles/tokens.css`                                                                          |
 | Reading background and spacing                    | `docs/styles/lesson.css`                                                                          |
 | Other visual components                           | `docs/styles/`, one file per area                                                                 |

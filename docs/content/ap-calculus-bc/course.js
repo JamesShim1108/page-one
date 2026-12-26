@@ -4,10 +4,11 @@
 export const course = {
   schemaVersion: 1,
   id: "calcbc",
+  includes: "calcab",
   title: "AP Calculus BC",
   shortTitle: "AP Calculus BC",
   description:
-    "Everything in Calculus AB, plus parametric and polar functions and infinite series. Units 1 to 6 are ready, and four more units are on the way.",
+    "Everything in Calculus AB, plus parametric and polar functions and infinite series.",
   status: "ready",
   period: "Limits, derivatives, integrals, and series",
   subject: "Math",

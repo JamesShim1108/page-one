@@ -169,8 +169,8 @@ function typedReview(quiz, store) {
     : `<div class="typed-rubric"><h3>Rubric</h3>${quiz.rubric.map((criterion) => rubricRow(criterion, store)).join("")}</div>
     <details class="model-answer"><summary>Show the annotated model</summary>${paragraphs(quiz.modelResponse)}${quiz.modelNotes?.length ? `<h3>Why this model earns its points</h3><ul class="model-notes">${quiz.modelNotes.map((note) => `<li><strong>${esc(note.label)}.</strong> ${esc(note.text)}</li>`).join("")}</ul>` : ""}<h3>Another defensible route</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</details>`;
   return `<section class="writing-review" id="writing-review" tabindex="-1" aria-labelledby="writing-review-title">
-    <p class="eyebrow">REVIEW / SELF-ASSESSMENT</p><h2 id="writing-review-title">Compare, then revise.</h2>
-    <p>${byPart ? "Score each part before you open its model answer." : "Use the rubric as a checklist."} This is practice feedback, not an automatic grade or a College Board score.</p>
+    <h2 id="writing-review-title">Score your response</h2>
+    <p>${byPart ? "Score each part before you open its model answer." : "Use the rubric as a checklist."} You are the grader here, so be strict.</p>
     <p id="writing-score" class="note" role="status">${scoreMessage(store, quiz)}</p>
     ${rubric}
     ${reviewLinks(fields.flatMap((field) => field.review || []))}
@@ -181,7 +181,7 @@ function typedReview(quiz, store) {
 
 function legacyReview(quiz, store) {
   return `<section class="writing-review" id="writing-review" tabindex="-1" aria-labelledby="writing-review-title">
-    <p class="eyebrow">REVIEW / APE</p><h2 id="writing-review-title">Compare, then revise.</h2>
+    <h2 id="writing-review-title">Score your response</h2>
     <p>Each part is worth one self-assessed point. Look for a direct answer, accurate evidence, and a clear explanation. Other defensible answers can work.</p>
     <p id="writing-score" class="note" role="status">${scoreMessage(store, quiz)}</p>
     ${quiz.parts.map((part) => reviewPart(part, store.draft)).join("")}
@@ -289,10 +289,10 @@ function exportPanel(quiz, store) {
 function blockedWritingPage(data) {
   const { quiz, unit } = data;
   return `<div class="container writing-page">${breadcrumbs(contextCrumbs(data, "Writing practice"))}
-    <header class="writing-head"><p class="eyebrow">UNIT ${unit.number} / DOCUMENT-BASED QUESTION</p>
+    <header class="writing-head"><p class="eyebrow">Unit ${unit.number}, document-based question</p>
       <h1>${esc(quiz.headline)}</h1><p class="writing-meta">Unavailable pending source verification</p>${sharePanel({ path: `/writing/${quiz.id}`, title: quiz.promptTitle || quiz.headline, label: "Share this prompt without a response or draft." })}${link(`/print?course=${encodeURIComponent(quiz.courseId)}&kind=writing&writing=${encodeURIComponent(quiz.id)}`, "Print preview", "text-link")}</header>
     <section class="writing-paper blocked-writing" aria-labelledby="blocked-writing-title">
-      <h2 id="blocked-writing-title">This document packet is not released yet.</h2>
+      <h2 id="blocked-writing-title">These documents are not ready yet</h2>
       <p>The seven documents are withheld until each author, date, edition or translation, locator, and reuse-rights record is independently verified. No unverified quotation is presented as evidence.</p>
       ${quiz.unresolvedSources?.length ? `<h3>Open source checks</h3><ul>${quiz.unresolvedSources.map((source) => `<li>${esc(source)}</li>`).join("")}</ul>` : ""}
       <p class="muted">The prompt and rubric remain in the authoring audit. Return to the Unit ${unit.number} hub for the available SAQ, LEQ, and skill practice.</p>
@@ -312,7 +312,7 @@ export function writingPage(data, store) {
       : legacyReview(quiz, store)
     : "";
   return `<div class="container writing-page">${breadcrumbs(contextCrumbs(data, "Writing practice"))}
-    <header class="writing-head"><p class="eyebrow">UNIT ${unit.number} / ${typeLabel(quiz)}</p>
+    <header class="writing-head"><p class="eyebrow">Unit ${unit.number}</p>
       <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz).toLowerCase()} · ${fields.length} ${quiz.exerciseType === "frq" ? "part" : "response field"}${fields.length === 1 ? "" : "s"} · untimed</p>
     </header>
     <div class="writing-layout"><div class="writing-paper">
@@ -323,7 +323,7 @@ export function writingPage(data, store) {
       <form class="writing-form">${fields.map((field) => responseField(field, store.draft, framework, isMathCourse(quiz.courseId))).join("")}
         ${conflictNotice(store)}
         <div class="writing-save-row"><p id="writing-save" class="muted" role="status" aria-live="polite">${saveMessage(store)}</p>${saveActions(store)}</div>
-        ${store.draft.reviewed ? '<p class="note">Responses are ready for review below. Choose Revise responses to edit them.</p>' : `<button class="btn" type="submit">Review my response${fields.length === 1 ? "" : "s"}</button><p class="writing-review-note">Reveals self-check criteria and model reasoning. No automatic grading.</p>`}
+        ${store.draft.reviewed ? '<p class="note">Your responses are below, next to the rubric. Choose Revise responses to change them.</p>' : `<button class="btn" type="submit">Review my response${fields.length === 1 ? "" : "s"}</button><p class="writing-review-note">Shows the rubric and a model answer.</p>`}
       </form>${review}${writingHistory(store)}${exportPanel(quiz, store)}
       <details class="lesson-tools writing-tools"><summary>Print or share</summary>${sharePanel({ path: `/writing/${quiz.id}`, title: quiz.promptTitle || quiz.headline, label: "Share this prompt without a response or draft." })}${link(`/print?course=${encodeURIComponent(quiz.courseId)}&kind=writing&writing=${encodeURIComponent(quiz.id)}`, "Print preview", "text-link")}</details>
     </div><aside class="writing-sidebar">${quiz.sidebar ? `<div class="side-note"><h2>${esc(quiz.sidebar.title)}</h2>${quiz.sidebar.paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</div>` : ""}${frameworkGuide(framework)}<p class="writing-disclosure">${esc(quiz.note)}</p></aside></div>

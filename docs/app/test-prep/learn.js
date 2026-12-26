@@ -71,7 +71,7 @@ export function learnPage({ test, lessons, progress }) {
     .join("");
   return `<div class="container tp-page tp-learn">
     ${breadcrumbs([["Home", "/"], ["PSAT / SAT", "/test-prep"], [test.title, `/test-prep/${test.id}`], ["Learn"]])}
-    <div class="page-intro"><p class="eyebrow">${esc(test.title)}</p><h1>Learn every skill.</h1>
+    <div class="page-intro"><p class="eyebrow">${esc(test.title)}</p><h1>Lessons</h1>
       <p>One short lesson for each of the ${skills.length} skills on the test. Each one has a few ideas to read, a check after each idea, and a quiz that tells you right away how you did.</p></div>
     <section class="tp-learn-next" aria-labelledby="learn-next"><div>
       <p class="eyebrow">${next ? (done || lessonStatus(lessons, next).state === "started" ? "Continue" : "Start here") : "All done"}</p>

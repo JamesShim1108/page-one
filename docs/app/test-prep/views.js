@@ -36,16 +36,10 @@ function sectionLine(section) {
   return `${section.questions} questions · ${section.minutes} min · ${section.modules} modules`;
 }
 
-function itemStatus(count) {
-  return count > 0
-    ? badge("ready", `${count} practice ${count === 1 ? "item" : "items"}`)
-    : badge("soon", "Items in preparation");
-}
-
 function scaleNote(test) {
   return test.scale.family === "psat89"
-    ? "PSAT 8/9 has its own scale. Page One never shows a PSAT 8/9 estimate as equal to a PSAT 10, PSAT/NMSQT, or SAT score."
-    : "Page One reports practice estimates on this scale only.";
+    ? "PSAT 8/9 has its own scale, so do not compare a PSAT 8/9 score with a PSAT 10, PSAT/NMSQT, or SAT score."
+    : "Scores on this site are estimates.";
 }
 
 function sourcesList(index, ids) {
@@ -77,14 +71,10 @@ function notice(index, ids, extra = "") {
 function testCard(test) {
   const scale = scaleLabel(test);
   const titleId = `tp-${esc(test.id)}-title`;
-  return `<article class="tp-test-card" aria-labelledby="${titleId}">
-    <p class="eyebrow">${esc(test.audience)}</p>
-    <h2 id="${titleId}">${esc(test.title)}</h2>
-    <p class="tp-test-description">${esc(test.description)}</p>
-    <p class="tp-test-scale"><strong>${esc(scale.total)}</strong> score scale</p>
-    <div class="tp-card-actions">${link(`/test-prep/${test.id}`, `Practice ${arrow}`, "btn")}${link(`/test-learn/${test.id}`, "Learn", "text-link")}${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, "Full test", "text-link") : ""}</div>
-    <p class="tp-test-count">${test.itemCount} practice questions</p>
-  </article>`;
+  return `<li><a class="tp-test-row" href="#/test-prep/${esc(test.id)}" aria-labelledby="${titleId}">
+    <strong id="${titleId}">${esc(test.title)}</strong>
+    <span class="tp-test-row-text">${esc(test.description)}</span>
+    <span class="tp-test-row-facts">${esc(test.audience)}.<br> Scored ${esc(scale.total)}.<br> ${test.itemCount} questions.</span></a></li>`;
 }
 
 // The four tests share one format, so it is drawn once. Blocks are as wide as their time.
@@ -129,9 +119,9 @@ function testDay(tests) {
 export function testPrepIndexPage({ testPrep }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
-    <div class="page-intro"><p class="eyebrow">PSAT / SAT prep</p><h1>Choose your test.</h1>
-      <p>Lessons for every skill, random problems, mixed sets, timed modules, and full tests, with a reason for every answer choice.</p></div>
-    <div class="tp-test-grid">${testPrep.tests.map(testCard).join("")}</div>
+    <div class="page-intro"><h1>PSAT and SAT</h1>
+      <p>Pick the test that you are taking. Each has lessons, random problems, practice sets, and a full test.</p></div>
+    <ul class="tp-test-rows">${testPrep.tests.map(testCard).join("")}</ul>
     ${testDay(testPrep.tests)}
     ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
   </div>`;
@@ -156,17 +146,17 @@ function sectionActions(test, section) {
   const module = section.moduleReady
     ? link(
         practicePath(test, `section=${section.id}&mode=module`),
-        `Timed module · ${section.moduleSize} questions, ${section.moduleMinutes} min ${arrow}`,
+        `Timed module: ${section.moduleSize} questions, ${section.moduleMinutes} minutes`,
         "btn secondary",
       )
     : `<span class="btn disabled" aria-disabled="true">Timed module · needs more items</span>`;
-  return `<div class="actions tp-section-actions">${link(practicePath(test, `mode=smart&section=${section.id}`), `Mixed set of 10 ${arrow}`, "btn")}${module}${link(practicePath(test, `section=${section.id}`), `All ${section.itemCount} questions`, "text-link")}</div>`;
+  return `<div class="actions tp-section-actions">${link(practicePath(test, `mode=smart&section=${section.id}`), "Mixed set of 10", "btn secondary")}${module}${link(practicePath(test, `section=${section.id}`), `All ${section.itemCount} questions`, "text-link")}</div>`;
 }
 
 function sectionBlock(test, section, progress) {
   return `<section class="tp-section" aria-labelledby="tp-section-${esc(section.id)}">
     <div class="section-heading"><div><h2 id="tp-section-${esc(section.id)}">${esc(section.title)}</h2>
-      <p class="muted">${esc(sectionLine(section))}</p></div>${itemStatus(section.itemCount)}</div>
+      <p class="muted">${esc(sectionLine(section))}</p></div></div>
     ${sectionActions(test, section)}
     ${quickDrillCard(test, section)}
     <div class="tp-domain-grid">${section.domains
@@ -196,21 +186,10 @@ const QUICK_DRILLS = {
 function quickDrillCard(test, section) {
   if (!QUICK_DRILLS[section.id] || !section.itemCount) return "";
   const [route, title, text] = QUICK_DRILLS[section.id];
-  return `<a class="tp-gym-card" href="#/${route}/${esc(test.id)}"><span><strong>${esc(title)}</strong> ${esc(text)}</span>${arrow}</a>`;
+  return `<a class="tp-gym-card" href="#/${route}/${esc(test.id)}"><strong>${esc(title)}</strong> ${esc(text)}</a>`;
 }
 
 const fullReady = (test) => test.sections.every((section) => section.fullReady);
-
-function fullTestCard(test) {
-  if (!fullReady(test)) return "";
-  const questions = test.sections.reduce((sum, section) => sum + section.questions, 0);
-  const minutes = test.sections.reduce((sum, section) => sum + section.minutes, 0);
-  return `<section class="tp-full-card" aria-labelledby="tp-full-card-title">
-    <div><p class="eyebrow">Full-length practice test</p><h2 id="tp-full-card-title">Take the whole test, start to finish</h2>
-    <p>${questions} original questions in two adaptive sections, ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes plus a 10-minute break, with a practice estimate at the end. Progress is saved in this browser.</p></div>
-    ${link(`/test-practice/${test.id}?mode=full`, `Start practice test ${arrow}`, "btn")}
-  </section>`;
-}
 
 function weekChart(activity) {
   const most = Math.max(10, ...activity.map((day) => day.count));
@@ -237,16 +216,12 @@ function todayCard(test, items, progress, now) {
       ? `${due} ${due === 1 ? "question is" : "questions are"} due for review. Your set mixes them with skills you are still building.`
       : "Nothing is due yet, so this set works on your newest and weakest skills.";
   return `<section class="tp-today" aria-labelledby="tp-today-title">
-    <div class="tp-today-main"><p class="eyebrow">${started ? "Today" : "New here?"}</p>
-      <h2 id="tp-today-title">${started ? "Your next set is ready" : "Find out where you stand"}</h2>
+      <h2 id="tp-today-title">${started ? "Today’s set" : "Start here"}</h2>
       <p>${esc(lead)}</p>
-      <div class="actions">${link(practicePath(test, "mode=smart"), `Start 10 questions ${arrow}`, "btn")}${link(practicePath(test, "mode=smart&size=5"), "Only 5", "btn secondary")}${missed ? link(practicePath(test, "mode=missed"), `Redo ${missed} missed`, "btn secondary") : ""}</div>
-    </div>
-    <div class="tp-today-side">
+      <div class="actions">${link(practicePath(test, "mode=smart"), "Start 10 questions", "btn")}${link(practicePath(test, "mode=smart&size=5"), "Only 5", "btn secondary")}${missed ? link(practicePath(test, "mode=missed"), `Redo ${missed} missed`, "btn secondary") : ""}</div>
       ${started ? weekChart(activity) : ""}
-      <label class="tp-date">Test date <input type="date" data-tp-test-date value="${esc(progress.testDate)}"></label>
-      <p class="muted" data-tp-date-note>${days === null ? "Add your date and reviews will be spaced to fit." : days === 0 ? "Today is the day. Good luck!" : `${days} ${days === 1 ? "day" : "days"} to go. Reviews are spaced to fit.`}</p>
-    </div>
+      <div class="tp-date-row"><label class="tp-date">Test date <input type="date" data-tp-test-date value="${esc(progress.testDate)}"></label>
+      <p class="muted" data-tp-date-note>${days === null ? "Reviews are spaced to end before it." : days === 0 ? "Today is the day. Good luck!" : `${days} ${days === 1 ? "day" : "days"} to go.`}</p></div>
   </section>`;
 }
 
@@ -258,10 +233,32 @@ function waysIn(test, lessons) {
   const done = skills.filter(
     (skill) => lessonStatus(lessons, skill).state === "done",
   ).length;
-  return `<div class="tp-ways">
-    <a class="tp-way" href="#/test-learn/${esc(test.id)}">${icon("book")}<span><strong>Learn</strong><span>${done ? `${done} of ${skills.length} lessons finished. Pick up where you stopped.` : `${skills.length} short lessons, one for every skill, with checks and a quiz in each.`}</span></span>${arrow}</a>
-    <a class="tp-way" href="#${esc(practicePath(test, "mode=random"))}">${icon("shuffle")}<span><strong>Random problem</strong><span>Tap an answer and see right away if it is correct, and why. Then get another one.</span></span>${arrow}</a>
-  </div>`;
+  const full = fullReady(test);
+  const minutes = test.sections.reduce((sum, section) => sum + section.minutes, 0);
+  const rows = [
+    [
+      `/test-learn/${test.id}`,
+      "Lessons",
+      done
+        ? `${done} of ${skills.length} finished`
+        : `${skills.length} short ones, one for each skill`,
+    ],
+    [
+      practicePath(test, "mode=random"),
+      "Random problem",
+      "Answer one, see why, and get another",
+    ],
+    ...(full
+      ? [
+          [
+            practicePath(test, "mode=full"),
+            "Full practice test",
+            `${Math.floor(minutes / 60)} hours ${minutes % 60} minutes, with a break and a score estimate`,
+          ],
+        ]
+      : []),
+  ];
+  return `<ul class="link-rows tp-ways">${rows.map(([path, title, text]) => `<li><a href="#${esc(path)}"><strong>${title}</strong><span>${text}</span></a></li>`).join("")}</ul>`;
 }
 
 // What the student's own misses and times show. It appears once there is enough to say.
@@ -309,16 +306,14 @@ export function testPrepTestPage({
   const scale = scaleLabel(test);
   const others = testPrep.tests.filter((item) => item.id !== test.id);
   return `<div class="container tp-page">${crumbs(test.title)}
-    <div class="page-intro tp-test-intro"><p class="eyebrow">${esc(test.audience)}</p><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
-      <p class="tp-scale" role="note"><strong>${esc(scale.total)}</strong> total, ${esc(scale.section)} per section. <span class="muted">${esc(scaleNote(test))}</span></p></div>
-    ${todayCard(test, items, progress, now)}
-    ${waysIn(test, lessons)}
+    <div class="page-intro tp-test-intro"><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
+      <p class="tp-scale" role="note">${esc(test.audience)}. Scored ${esc(scale.total)}, or ${esc(scale.section)} for each section. ${esc(scaleNote(test))}</p></div>
+    <div class="tp-top">${todayCard(test, items, progress, now)}${waysIn(test, lessons)}</div>
     ${patternsCard(test, progress)}
     ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
-    ${fullTestCard(test)}
     ${howItWorks()}
     ${transferPanel(transfer)}
-    <nav class="tp-other-tests" aria-label="Other tests"><p class="eyebrow">Other tests</p>${others.map((item) => link(`/test-prep/${item.id}`, esc(item.title), "text-link")).join("")}</nav>
+    <nav class="tp-other-tests" aria-label="Other tests"><span>Other tests:</span>${others.map((item) => link(`/test-prep/${item.id}`, esc(item.title), "text-link")).join("")}</nav>
     ${notice(testPrep, test.sourceIds)}
   </div>`;
 }

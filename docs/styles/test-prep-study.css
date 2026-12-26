@@ -11,132 +11,6 @@
   background: none;
   font-size: 0.9rem;
 }
-
-/* Today */
-.tp-today {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(15rem, 1fr);
-  gap: 2rem;
-  margin-bottom: 3rem;
-  padding: 1.9rem 2rem;
-  border-radius: var(--radius-md);
-  background: var(--green);
-  color: #f2f6f1;
-}
-.tp-today h2 {
-  margin: 0.25rem 0 0.6rem;
-  color: inherit;
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
-}
-.tp-today p {
-  max-width: 48ch;
-  margin: 0;
-  color: #d5e4dc;
-}
-.tp-today .eyebrow {
-  color: #cfe3d8;
-}
-.tp-today .actions {
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  margin-top: 1.4rem;
-}
-.tp-today .btn {
-  background: #f2f6f1;
-  color: #173e34;
-  border-color: #f2f6f1;
-}
-.tp-today .btn.secondary {
-  background: transparent;
-  color: #f2f6f1;
-  border-color: rgba(242, 246, 241, 0.55);
-}
-.tp-today-side {
-  display: grid;
-  align-content: space-between;
-  gap: 0.8rem;
-  padding-left: 2rem;
-  border-left: 1px solid rgba(242, 246, 241, 0.25);
-  font-size: 0.85rem;
-}
-.tp-today-side p {
-  font-size: 0.82rem;
-}
-.tp-week {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 0.4rem;
-  height: 5.5rem;
-}
-.tp-week-day {
-  display: grid;
-  grid-template-rows: 1fr auto;
-  align-items: end;
-  justify-items: center;
-  gap: 0.35rem;
-}
-.tp-week-day i {
-  display: block;
-  width: 100%;
-  max-width: 1.6rem;
-  border-radius: 4px 4px 2px 2px;
-  background: rgba(242, 246, 241, 0.25);
-}
-.tp-week-day i.is-on {
-  background: #f0c777;
-}
-.tp-week-day b {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #cfe3d8;
-}
-.tp-date {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  font-weight: 600;
-}
-.tp-date input {
-  min-height: 40px;
-  padding: 0.3rem 0.6rem;
-  border: 1px solid rgba(242, 246, 241, 0.55);
-  border-radius: 8px;
-  background: rgba(242, 246, 241, 0.1);
-  color: inherit;
-  color-scheme: dark;
-  font: inherit;
-}
-
-/* Skill map */
-.tp-skill-tiles {
-  display: grid;
-  gap: 0.15rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.tp-skill-tile {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 48px;
-  margin: 0 -0.6rem;
-  padding: 0.45rem 0.6rem;
-  border-radius: 8px;
-  color: var(--ink);
-  font-size: 0.93rem;
-  text-decoration: none;
-  transition: background var(--dur-hover) ease;
-}
-.tp-skill-tile:hover {
-  background: var(--soft);
-}
-.tp-skill-tile:hover .tp-skill-name {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
 .tp-skill-name {
   overflow-wrap: anywhere;
 }
@@ -719,23 +593,7 @@ body:has(.tp-item[data-tp-section="rw"][data-tp-mode]) .calc-launcher {
     grid-template-columns: minmax(0, 1fr);
   }
 }
-@media (max-width: 760px) {
-  .tp-today {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.4rem;
-    padding: 1.4rem 1.25rem;
-  }
-  .tp-today-side {
-    padding: 1.2rem 0 0;
-    border-top: 1px solid rgba(242, 246, 241, 0.25);
-    border-left: 0;
-  }
-}
 @media (max-width: 480px) {
-  .tp-today .btn {
-    flex: 1 1 100%;
-    justify-content: center;
-  }
   .tp-lab-head {
     flex-direction: column;
   }
@@ -820,28 +678,6 @@ body:has(.tp-item[data-tp-section="rw"][data-tp-mode]) .calc-launcher {
 
 .tp-results > .actions {
   margin-top: 1.5rem;
-}
-
-/* Word gym */
-.tp-gym-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 1rem;
-  padding: 0.9rem 1.2rem;
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--amber);
-  border-radius: var(--radius-xs);
-  background: var(--white);
-  color: var(--ink);
-  text-decoration: none;
-}
-.tp-gym-card:hover {
-  border-color: var(--green);
-}
-.tp-gym-card strong {
-  margin-right: 0.4rem;
 }
 .tp-word-card {
   max-width: 46rem;
@@ -1008,43 +844,6 @@ button.tp-word-choice {
   .tp-kind-choices {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-
-/* ---------- Two ways in: learn a skill, or take any problem ---------- */
-.tp-ways {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin: -1.5rem 0 3rem;
-}
-.tp-way {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  gap: 1rem;
-  align-items: center;
-  padding: 1.2rem 1.35rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  background: var(--white);
-  color: var(--ink);
-  text-decoration: none;
-}
-.tp-way:hover {
-  border-color: var(--green);
-}
-.tp-way svg {
-  width: 1.5rem;
-  height: 1.5rem;
-  color: var(--green);
-}
-.tp-way strong {
-  display: block;
-  font: 600 1.15rem/1.3 var(--serif);
-}
-.tp-way strong + span {
-  color: var(--muted);
-  font-size: 0.88rem;
-  line-height: 1.5;
 }
 
 /* ---------- Random problems ---------- */
@@ -1404,13 +1203,9 @@ button.tp-word-choice {
 }
 
 @media (max-width: 760px) {
-  .tp-ways,
   .tp-learn-units,
   .tp-pair {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .tp-ways {
-    margin-top: -1.75rem;
   }
   .tp-learn-next {
     padding: 1.4rem 1.25rem;
@@ -1440,4 +1235,225 @@ button.tp-word-choice {
   .tp-check-card {
     padding: 1.1rem 1.05rem;
   }
+}
+
+/* ---------- PSAT and SAT pages ---------- */
+.tp-test-rows {
+  margin: 0 0 3.5rem;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+  list-style: none;
+}
+.tp-test-row {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr) 13rem;
+  gap: 0.4rem 2rem;
+  align-items: baseline;
+  padding: 1.35rem 0.25rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tp-test-row strong {
+  font: 600 1.55rem/1.2 var(--serif);
+  letter-spacing: -0.01em;
+}
+.tp-test-row:hover strong,
+.tp-skill-tile:hover .tp-skill-name,
+.tp-gym-card:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.tp-test-row-text {
+  max-width: 36em;
+}
+.tp-test-row-facts {
+  color: var(--muted);
+  font-size: var(--text-lg);
+}
+.tp-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 1.5rem clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+  margin-bottom: 3.5rem;
+}
+.tp-today {
+  padding: 1.7rem 1.8rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sheet);
+}
+.tp-today h2 {
+  font-size: 1.7rem;
+}
+.tp-today p {
+  max-width: 34em;
+  margin: 0.6rem 0 0;
+}
+.tp-today .actions {
+  margin: 1.2rem 0 1.4rem;
+}
+.tp-date-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.tp-date-row p {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+.tp-date {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  font-weight: 600;
+}
+.tp-date input {
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.tp-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.4rem;
+  height: 5.5rem;
+  max-width: 20rem;
+  margin-bottom: 1.2rem;
+}
+.tp-week-day {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: end;
+  justify-items: center;
+  gap: 0.35rem;
+}
+.tp-week-day i {
+  display: block;
+  width: 100%;
+  max-width: 1.6rem;
+  border-radius: 3px 3px 0 0;
+  background: var(--soft);
+}
+.tp-week-day i.is-on {
+  background: var(--gold);
+}
+.tp-week-day b {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.tp-ways a {
+  grid-template-columns: minmax(0, 1fr);
+}
+.tp-domain-grid {
+  gap: 2rem clamp(1.5rem, 4vw, 3rem);
+}
+.tp-domain {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.tp-domain-head {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--ink);
+}
+.tp-domain h3 {
+  margin: 0;
+  font: 600 1.15rem/1.4 var(--serif);
+}
+.tp-skill-tiles {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tp-skill-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 52px;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 1rem;
+  text-decoration: none;
+}
+.tp-gym-card {
+  display: block;
+  margin: 0 0 1.6rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.tp-gym-card strong {
+  margin-right: 0.35rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.tp-notice {
+  padding: 1.5rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+.tp-other-tests {
+  margin-top: 1.5rem;
+}
+.tp-day-block {
+  background: #5a3355;
+}
+.tp-day-block[data-section="math"] {
+  background: #214a73;
+}
+.tp-learn-next {
+  border: 1px solid var(--line);
+  background: var(--sheet);
+}
+.tp-lesson-reading {
+  border: 0;
+  border-radius: 8px;
+}
+@media (max-width: 900px) {
+  .tp-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tp-test-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tp-test-row-facts br {
+    display: none;
+  }
+  .tp-test-row-facts {
+    word-spacing: 0.05em;
+  }
+}
+@media (max-width: 700px) {
+  .tp-today {
+    padding: 1.2rem 1.15rem 1rem;
+  }
+  .tp-today .btn {
+    flex: 1 1 auto;
+  }
+  .tp-top {
+    margin-bottom: 2.5rem;
+  }
+}
+/* A skill with no answers yet shows three empty steps. The words stay for screen readers. */
+.tp-skill-tile .tp-level[data-level="new"] .tp-level-text,
+.tp-lesson-row .tp-level[data-level="new"] .tp-level-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
 }

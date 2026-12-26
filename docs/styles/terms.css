@@ -3,8 +3,29 @@
   padding: 1.2rem 0 1.5rem;
 }
 .study-heading h1 {
-  font-size: clamp(1.8rem, 4vw, 3rem);
+  max-width: 20em;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
   overflow-wrap: anywhere;
+}
+.unit-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin: 0 0 0.5rem;
+  font: 600 1.2rem/1.4 var(--serif);
+  color: var(--green);
+}
+.unit-kicker span {
+  font: 400 1rem/1.68 var(--sans);
+  color: var(--muted);
+}
+.study-mode {
+  background: var(--sheet);
+}
+.hub-waiting {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: var(--text-lg);
 }
 .study-heading p:last-child {
   margin: 0.8rem 0 0;
@@ -70,19 +91,19 @@
 }
 /* Lift on hover (pointer devices only) and give under a press. */
 @media (hover: hover) {
-  .study-mode:not(.study-mode--soon):hover,
+  .study-mode:hover,
   .term-set-card:hover {
     transform: translateY(-2px);
     box-shadow: var(--lift-shadow);
   }
 }
-.study-mode:not(.study-mode--soon):active,
+.study-mode:active,
 .term-set-card:active {
   transform: scale(0.985);
   transition-duration: var(--dur-press);
 }
 /* Soft highlight under the pointer. app/polish/spotlight.js sets --spot-x and --spot-y. */
-.study-mode:not(.study-mode--soon)::before,
+.study-mode::before,
 .term-set-card::before {
   content: "";
   position: absolute;
@@ -97,49 +118,15 @@
   );
   transition: opacity var(--dur-base) var(--ease-settle);
 }
-.study-mode:not(.study-mode--soon):hover::before,
+.study-mode:hover::before,
 .term-set-card:hover::before {
   opacity: 1;
 }
-.study-mode:first-child::before {
-  background: radial-gradient(
-    220px circle at var(--spot-x, 50%) var(--spot-y, 0%),
-    rgba(255, 255, 255, 0.16),
-    transparent 70%
-  );
-}
-.study-mode:first-child {
-  background: var(--green);
-  color: white;
-}
-.study-mode:first-child h2,
-.study-mode:first-child p,
-.study-mode:first-child .eyebrow {
-  color: inherit;
-}
-.study-mode__entry {
-  margin-top: auto;
-  font-size: var(--text-md);
-  font-weight: 650;
-  display: flex;
-  justify-content: space-between;
-}
-.study-mode--soon,
-.study-mode--soon:first-child {
-  background: var(--paper);
-  color: var(--muted);
-  border-style: dashed;
-}
-.study-mode--soon h2 {
-  color: var(--muted);
-}
-.study-mode--soon:hover {
-  border-color: var(--line);
-}
 .hub-description {
-  color: var(--muted);
-  margin: 1.5rem 0 2.5rem;
-  max-width: 65ch;
+  color: var(--ink);
+  margin: 0.9rem 0 0;
+  max-width: 42em;
+  font-size: 1.12rem;
 }
 .hub-section {
   scroll-margin-top: 6rem;
@@ -579,10 +566,6 @@
   }
   .study-mode h2 {
     font-size: 1.2rem;
-  }
-  .study-mode .eyebrow {
-    font-size: 0.6rem;
-    letter-spacing: 0.05em;
   }
   .study-mode p {
     font-size: var(--text-sm);

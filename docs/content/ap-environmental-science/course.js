@@ -7,7 +7,7 @@ export const course = {
   title: "AP Environmental Science",
   shortTitle: "AP Environmental Science",
   description:
-    "Follow energy, water, and nutrients through living systems, and weigh what people change. Units 1 to 4 are ready, and five more units are on the way.",
+    "Follow energy, water, and nutrients through living systems, and weigh what people change.",
   status: "ready",
   period: "Ecosystems, resources, and people",
   subject: "Science",

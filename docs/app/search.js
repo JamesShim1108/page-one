@@ -73,10 +73,10 @@ export function searchPage({
     ? `<div class="search-index-warning" role="status"><p>Some available course results could not load.</p><button type="button" class="btn secondary" data-action="retry-load">Retry search index</button></div>`
     : "";
   const returnNotice = updated
-    ? '<p class="search-return-notice" role="status">Search results updated for this content version.</p>'
+    ? '<p class="search-return-notice" role="status">The lessons have been updated since your last search.</p>'
     : "";
   return `<div class="container search-page">${breadcrumbs([["Home", "/"], ["Search"]])}
-    <header class="page-intro"><p class="eyebrow">FIND A READING PLACE</p><h1>Search</h1><p>Search available lessons, section headings, and selected reading passages. Assessments and private work are not searched.</p>
+    <header class="page-intro"><h1>Search</h1><p>Find a lesson or a passage. Quiz questions and your own work are not included.</p>
       <form class="search-form" data-search-form><label for="search-query">Search lessons and reading</label><div class="search-form-row"><input id="search-query" name="q" type="search" value="${esc(query)}" autocomplete="off" enterkeyhint="search" placeholder="Try 2.3, a title, or a phrase" /><button type="submit" class="btn">Search</button></div><label class="search-course-filter" for="search-course">Course<select id="search-course" name="course" data-search-course><option value="">All available courses</option>${readyCourses.map((course) => `<option value="${esc(course.id)}"${course.id === courseId ? " selected" : ""}>${esc(course.title)}</option>`).join("")}${courses
         .filter((course) => course.status !== "ready" || course.readyTopicCount <= 0)
         .map(
@@ -86,7 +86,7 @@ export function searchPage({
         .join("")}</select></label></form>
     </header>
     ${failureText}${returnNotice}
-    ${query ? `<div class="search-results-heading"><p class="eyebrow">RESULTS</p><h2 id="search-results-title">${results.total} result${results.total === 1 ? "" : "s"}</h2><p class="muted" aria-live="polite">Showing ${Math.min(shown, results.total)} of ${results.total}.</p></div>${results.items.length ? `<div class="search-results" aria-labelledby="search-results-title">${results.items.map((record) => resultCard(record, query, courses)).join("")}</div>${results.hasMore ? '<button type="button" class="btn secondary search-more" data-search-more>Show more results</button>' : ""}` : `<section class="empty-state search-empty"><h2>No matching reading place</h2><p>Try a topic code, a shorter phrase, or clear the course filter. Search uses authored labels and passages rather than inferred synonyms.</p>${nearby ? `<p class="muted">Available topic codes include ${esc(nearby)}.</p>` : ""}<button type="button" class="text-button" data-search-clear>Clear search</button></section>`}` : `<section class="search-help"><h2>Search when you remember a phrase.</h2><p>Use a topic code, a lesson title, a section heading, or an existing term alias. A blank search does not open every paragraph.</p></section>`}
+    ${query ? `<div class="search-results-heading"><h2 id="search-results-title">${results.total} result${results.total === 1 ? "" : "s"}</h2><p class="muted" aria-live="polite">Showing ${Math.min(shown, results.total)} of ${results.total}.</p></div>${results.items.length ? `<div class="search-results" aria-labelledby="search-results-title">${results.items.map((record) => resultCard(record, query, courses)).join("")}</div>${results.hasMore ? '<button type="button" class="btn secondary search-more" data-search-more>Show more results</button>' : ""}` : `<section class="empty-state search-empty"><h2>Nothing found</h2><p>Try a topic code, a shorter phrase, or clear the course filter. Search looks for your exact words.</p>${nearby ? `<p class="muted">Available topic codes include ${esc(nearby)}.</p>` : ""}<button type="button" class="text-button" data-search-clear>Clear search</button></section>`}` : `<section class="search-help"><h2>Type a topic number, a title, or a phrase</h2><p>Use a topic code, a lesson title, a section heading, or an existing term alias. A blank search does not open every paragraph.</p></section>`}
   </div>`;
 }
 

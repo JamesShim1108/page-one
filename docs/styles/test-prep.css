@@ -3,45 +3,6 @@
 .tp-page {
   padding-bottom: 4rem;
 }
-.tp-test-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.9rem;
-}
-.tp-test-card {
-  display: flex;
-  flex-direction: column;
-  padding: 1.4rem;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--white);
-  min-width: 0;
-}
-.tp-test-card .eyebrow {
-  min-height: 2.8em;
-  margin: 0;
-}
-.tp-test-card h2 {
-  font-size: 1.6rem;
-  margin: 0.25rem 0 0.6rem;
-}
-.tp-test-description {
-  color: var(--muted);
-  margin: 0 0 1rem;
-}
-.tp-test-scale {
-  margin: auto 0 1rem;
-  font-size: 0.95rem;
-}
-.tp-test-card .tp-card-actions {
-  align-items: center;
-  gap: 1rem;
-}
-.tp-test-count {
-  margin: 0.9rem 0 0;
-  color: var(--muted);
-  font-size: 0.88rem;
-}
 .tp-day {
   margin-top: 3rem;
 }
@@ -613,31 +574,6 @@
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-.tp-full-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  margin: -1.25rem 0 2.5rem;
-  padding: 1.3rem 1.5rem;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--green);
-  background: var(--white);
-}
-.tp-full-card h2 {
-  font-size: 1.25rem;
-  margin: 0.2rem 0 0.4rem;
-}
-.tp-full-card p:not(.eyebrow) {
-  margin: 0;
-  color: var(--muted);
-}
-@media (max-width: 700px) {
-  .tp-full-card {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
 
 /* Full-length test */
 .tp-item .choice-row:not(:has(.elimination-control)) {
@@ -727,18 +663,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
-@media (max-width: 1000px) {
-  .tp-test-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 @media (max-width: 600px) {
-  .tp-test-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .tp-test-card .eyebrow {
-    min-height: 0;
-  }
   /* Time runs down the page. */
   .tp-day-line {
     flex-direction: column;
@@ -773,9 +698,6 @@
   }
   .tp-estimate-range {
     font-size: 1.8rem;
-  }
-  .tp-test-card {
-    padding: 1.15rem;
   }
   .tp-facts div {
     grid-template-columns: minmax(0, 1fr);

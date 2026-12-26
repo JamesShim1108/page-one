@@ -215,17 +215,17 @@ test("routes reach the selection page and each test page", async () => {
   assert.equal(await store.page("test-prep", "act"), null);
 });
 
-test("the selection page shows four cards, the scale note, and no affiliation", async () => {
+test("the selection page lists four tests, the scale note, and no affiliation", async () => {
   const index = await readGenerated("test-prep/index.json");
   const html = testPrepIndexPage({ testPrep: index });
   for (const id of ["psat89", "psat10", "psatnmsqt", "sat"])
     assert.ok(html.includes(`href="#/test-prep/${id}"`), id);
-  assert.equal(html.match(/class="tp-test-card"/g).length, 4);
+  assert.equal(html.match(/class="tp-test-row"/g).length, 4);
   assert.match(html, /240–1440/);
   assert.match(html, /400–1600/);
-  assert.match(html, /never shows a PSAT 8\/9 estimate as equal/);
+  assert.match(html, /do not compare a PSAT 8\/9 score with/);
   assert.match(html, /not affiliated with or endorsed by the College Board/);
-  assert.match(html, /\d+ practice questions/);
+  assert.match(html, /\d+ questions/);
   assert.equal(html.match(/tp-day-block/g).length, 5, "four modules and a break");
 
   const psat89 = testPrepTestPage({ testPrep: index, test: index.tests[0] });

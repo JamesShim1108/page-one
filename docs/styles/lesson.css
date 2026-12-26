@@ -361,3 +361,144 @@
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
+
+/* ---- Lesson page: the reading sheet ---- */
+.lesson-grid {
+  grid-template-columns: 200px minmax(0, 800px);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  justify-content: start;
+}
+.lesson-grid > article {
+  padding: clamp(20px, 4.4vw, 56px);
+  background: var(--sheet);
+}
+.lesson-head .unit-kicker {
+  margin-bottom: 0.4rem;
+}
+.lesson-head h1 {
+  margin: 0 0 0.8rem;
+}
+.lesson-head .lede {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.lesson-meta {
+  margin: 0.9rem 0 0.4rem;
+  padding: 0;
+  border: 0;
+}
+.lesson-grid .big-idea {
+  max-width: 30em;
+  margin: 1.8rem 0 1.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 400 1.5rem/1.45 var(--serif);
+}
+.lesson-goals {
+  margin: 0 0 2.2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.lesson-goals summary {
+  min-height: 44px;
+  padding: 0.6rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lesson-section h2 {
+  margin: 0;
+}
+.lesson-section > .reading-section-heading {
+  padding-top: 0.4rem;
+}
+.lesson-section h3 {
+  font: 600 1.45rem/1.3 var(--serif);
+  letter-spacing: -0.01em;
+}
+.reading-subsection-heading h3 {
+  margin-top: 2.2rem;
+}
+.lesson-section > .note {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  background: none;
+  font-size: 1.05rem !important;
+}
+.lesson-nav a:not(.btn),
+.lesson-nav a:not(.btn):hover {
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+}
+.lesson-nav a:not(.btn)[aria-current] {
+  color: var(--ink);
+  font-weight: 650;
+}
+.connection h3 {
+  font-size: 1.3rem;
+}
+@media (max-width: 950px) {
+  .lesson-grid {
+    grid-template-columns: 165px minmax(0, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .lesson-grid .big-idea {
+    font-size: 1.28rem;
+    margin: 1.2rem 0 0.8rem;
+  }
+  .lesson-section h3 {
+    font-size: 1.3rem;
+  }
+}
+
+.lesson-grid .reading-nav-links a[aria-current="location"] {
+  border: 0;
+  background: none;
+  color: var(--ink);
+}
+.spot-check-prompt,
+.lesson-section .spot-check-prompt {
+  font-weight: 500;
+}
+/* With a mouse, the section tools wait until the pointer is on the section. The title
+   above already names the lesson, so its first heading is kept for screen readers only. */
+@media (hover: hover) and (min-width: 701px) {
+  .reading-section-heading .reading-heading-actions {
+    opacity: 0;
+    transition: opacity var(--dur-hover) ease;
+  }
+  .reading-section-heading:hover .reading-heading-actions,
+  .reading-section-heading:focus-within .reading-heading-actions {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 700px) {
+  .lesson-head h1 {
+    font-size: clamp(1.6rem, 8.6vw, 2.5rem);
+  }
+  .lesson-head h1.has-long-word {
+    font-size: clamp(1.25rem, 6.6vw, 2.2rem);
+  }
+  .lesson-grid > .lesson-nav {
+    gap: 0 1.25rem;
+    align-items: center;
+    padding-bottom: 0.6rem;
+  }
+  .lesson-nav > .reading-nav-disclosure,
+  .lesson-nav > .reading-settings-disclosure {
+    flex: 0 1 auto;
+  }
+  .lesson-nav > .reading-nav-disclosure[open],
+  .lesson-nav > .reading-settings-disclosure[open] {
+    flex: 1 1 100%;
+  }
+  .lesson-nav > .btn {
+    order: 3;
+    margin-left: auto;
+  }
+}
