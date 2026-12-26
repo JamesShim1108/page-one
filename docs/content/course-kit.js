@@ -129,6 +129,8 @@ export function courseKit({ courseId, topics, skills, learn, frqStyle }) {
       choiceExplanations: entry.options.map(([, why]) => why ?? entry.explanation),
       nearMissIndex: "ABCD".indexOf(entry.nearMiss),
       distinguisher: entry.distinguisher,
+      // In these courses the note is a hint for the next try, so any miss shows it.
+      distinguisherIsHint: true,
       sourceIds: ["ced"],
       ...entry.extra,
     }));

@@ -264,6 +264,7 @@
       ],
       "nearMissIndex": 1,
       "distinguisher": "The endpoints are the part that is easiest to forget.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -293,6 +294,7 @@
       ],
       "nearMissIndex": 0,
       "distinguisher": "Include the endpoints, and give the value of f.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -344,6 +346,7 @@
       ],
       "nearMissIndex": 0,
       "distinguisher": "Check both endpoints. The right one gives the greatest value.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -373,6 +376,7 @@
       ],
       "nearMissIndex": 0,
       "distinguisher": "Leave out critical points that are not in the interval.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -402,6 +406,7 @@
       ],
       "nearMissIndex": 0,
       "distinguisher": "An endpoint is a candidate, but here the critical point gives a lesser value.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -431,6 +436,7 @@
       ],
       "nearMissIndex": 2,
       "distinguisher": "The Candidates Test compares f, the function itself, at the critical points and the endpoints.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -460,6 +466,7 @@
       ],
       "nearMissIndex": 1,
       "distinguisher": "The critical point is a minimum, so the maximum must be at one of the endpoints.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],
@@ -489,6 +496,7 @@
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find where f climbs back to the height f(0) = 1.",
+      "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
       ],

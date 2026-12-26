@@ -113,19 +113,24 @@ function navigatorView(attempt, engine) {
   </section>`;
 }
 
-// After a miss, say what is wrong with the choice the student made. If it was the
-// near miss, add the note that tells the two choices apart.
+// After a miss, say what is wrong with the choice the student made. A hint helps after
+// any miss. A note that compares two choices is shown only for the one it is about.
 export function missNotes(question, selected) {
   const why = question.choiceExplanations?.[selected];
+  const note = question.distinguisher || "";
+  const hint = question.distinguisherIsHint ? note : "";
   const apart =
-    selected === question.nearMissIndex && question.distinguisher
-      ? question.distinguisher
+    !hint && selected === question.nearMissIndex
+      ? note
           .replace(/^The .+? (choice|answer|option) is /, "Your choice is ")
           .replace(/^The near miss /, "Your choice ")
       : "";
+  const line = (label, text) =>
+    text ? `<p><strong>${label}</strong> ${esc(text)}</p>` : "";
   return [
-    why ? `<p><strong>Your choice:</strong> ${esc(why)}</p>` : "",
-    apart ? `<p><strong>Tell them apart:</strong> ${esc(apart)}</p>` : "",
+    line("Your choice:", why),
+    line("Tell them apart:", apart),
+    line("Next time:", hint),
   ].join("");
 }
 

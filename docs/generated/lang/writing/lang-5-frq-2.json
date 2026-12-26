@@ -1,0 +1,302 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-5",
+    "courseId": "lang",
+    "number": 5,
+    "title": "Coherence and Word Choice",
+    "period": "Skills 5.A, 5.B, 6.A, 6.B, 7.A, and 8.A",
+    "status": "ready",
+    "description": "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",
+    "quizzes": [
+      {
+        "id": "lang-5-practice",
+        "courseId": "lang",
+        "unitId": "lang-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-5-1-quiz",
+        "title": "Every Paragraph Has a Job topic quiz"
+      },
+      {
+        "id": "lang-5-2-quiz",
+        "title": "What Holds Writing Together topic quiz"
+      },
+      {
+        "id": "lang-5-3-quiz",
+        "title": "Signposts topic quiz"
+      },
+      {
+        "id": "lang-5-4-quiz",
+        "title": "The Exact Word topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-5-1",
+      "courseId": "lang",
+      "unitId": "lang-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Every Paragraph Has a Job",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How each paragraph earns its place: a claim, evidence, and the sentence that says what the evidence means."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-5-frq-1",
+        "title": "Both, neither, each",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-5-frq-2",
+        "title": "The lightning bug",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lang-5-frq-2",
+    "version": 1,
+    "courseId": "lang",
+    "unitId": "lang-5",
+    "exerciseType": "frq",
+    "promptTitle": "Argument, 6 points",
+    "instructions": "Allow about 40 minutes. Read the prompt twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Language free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Answer the prompt",
+        "text": "Your thesis has to take a position. Repeating the prompt earns nothing."
+      },
+      {
+        "label": "Use short quotations",
+        "text": "A few well-chosen words are better than a long sentence. Then explain them."
+      },
+      {
+        "label": "Say how, and say why",
+        "text": "Most of the points are for commentary: the sentences that link the evidence to your thesis."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Take a position that someone could dispute.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-5-4",
+            "sectionId": "connotation",
+            "label": "Meaning and feeling"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-5-4",
+            "sectionId": "exact",
+            "label": "Precise beats strong"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a thesis that takes a position on how much small differences in wording matter. “Words are very important” does not earn it, since nobody would dispute it."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence about wording in public life."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of the evidence supports your view of wording in public life."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example by asking when precision becomes an excuse for avoiding the real question."
+      }
+    ],
+    "modelResponse": "(a) The exact word matters most when somebody has a reason to choose the inexact one: in public life, a slightly wrong word is seldom an accident, and the person who corrects it is not being fussy but is taking back a decision that was made without us.\n\n(b) When the factory in my uncle’s town closed, the letter to the workers did not say that they had been fired. It said that their positions had been “impacted by a restructuring.” He read it to us at the kitchen table, and my aunt asked, “So do you go in on Monday?” It was a fair question. The letter had been written so that nobody in it did anything. There was no “we” who had decided and no “you” who had lost a job. There were only positions, and something that had impacted them, like weather. The almost right word was not a slip. Someone had been paid to find it.\n\nThis is why Twain’s joke is more serious than it looks. A lightning bug is pleasant and harmless. If you hear that one is coming, you do not go indoors. To call lightning a lightning bug is not merely to be a little wrong. It is to tell people that they need not act. My uncle’s town learned this again the next year, when a notice said that the water had shown “elevated levels” of lead. “Elevated” sounds almost healthy, like a heart rate after a run. Many families kept drinking it. The boil notices of my childhood had said DO NOT DRINK, in three words that a second grader could follow, and nobody ever asked what they meant.\n\nIt might be said that I am arguing for bluntness and that precision is something else. A chemist would defend “elevated.” It is the word her instruments support, and “poisoned” would have been false. I accept this. There is an honest vagueness, which marks the edge of what we know. But the honest kind always says where the edge is. “The level is four times the limit, and we do not yet know why” is as careful as any chemist could wish, and it gets the glass out of your hand. The test is not whether a word is mild. The test is whether it leaves the reader able to do something.\n\nMost wording does not matter this much. If I say that a film was “great” and mean only that it was good, the world goes on. The small difference grows large when three things come together: someone knows more than we do, someone gains if we stay calm, and we will not have the chance to ask. That describes a good deal of public life. In those places, the right word is a kind of warning light, and I would like it to be the color of lightning.",
+    "alternateModel": "You could argue the other side: that attention to words often takes the place of attention to things. People may spend months on what to call a problem and never fix it. The strongest version would admit that a name can also be the first step toward a remedy.",
+    "commonErrors": [
+      "Agreeing that words matter and giving examples of famous speeches. Show a case in which one word changed what happened.",
+      "Correcting other people’s grammar. The prompt is about meaning.",
+      "Explaining Twain’s comparison for a paragraph. The reader has already understood it.",
+      "Leaving out “the extent to which.” Say where the exact word matters less."
+    ],
+    "title": "The lightning bug",
+    "headline": "Take a position on how much the exact word matters.",
+    "prompt": "In a letter of 1888, Mark Twain wrote that the difference between the almost right word and the right word is “the difference between the lightning bug and the lightning.” Write an essay that argues your position on the extent to which small differences in wording matter in public life. Use evidence from your reading, your experience, or your observations."
+  }
+}

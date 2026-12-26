@@ -1,0 +1,316 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "lang-5",
+    "courseId": "lang",
+    "number": 5,
+    "title": "Coherence and Word Choice",
+    "period": "Skills 5.A, 5.B, 6.A, 6.B, 7.A, and 8.A",
+    "status": "ready",
+    "description": "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",
+    "quizzes": [
+      {
+        "id": "lang-5-practice",
+        "courseId": "lang",
+        "unitId": "lang-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "lang-5-1",
+            "questionIds": [
+              "lang-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-2",
+            "questionIds": [
+              "lang-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-3",
+            "questionIds": [
+              "lang-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "lang-5-4",
+            "questionIds": [
+              "lang-5-4-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "lang-5-1-quiz",
+        "title": "Every Paragraph Has a Job topic quiz"
+      },
+      {
+        "id": "lang-5-2-quiz",
+        "title": "What Holds Writing Together topic quiz"
+      },
+      {
+        "id": "lang-5-3-quiz",
+        "title": "Signposts topic quiz"
+      },
+      {
+        "id": "lang-5-4-quiz",
+        "title": "The Exact Word topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "lang-5-1",
+      "courseId": "lang",
+      "unitId": "lang-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Every Paragraph Has a Job",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How each paragraph earns its place: a claim, evidence, and the sentence that says what the evidence means."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "lang-5-frq-1",
+        "title": "Both, neither, each",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "lang-5-frq-2",
+        "title": "The lightning bug",
+        "partCount": 2,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "lang-5-frq-1",
+    "version": 1,
+    "courseId": "lang",
+    "unitId": "lang-5",
+    "exerciseType": "frq",
+    "promptTitle": "Rhetorical analysis, 6 points",
+    "instructions": "Allow about 40 minutes. Read the prompt twice, plan for five minutes, and then write. Your thesis goes in the first box and the rest of your essay in the second.",
+    "note": "Original practice question in the AP English Language free-response format (6 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "id": "lincoln-second-inaugural-war",
+        "type": "source",
+        "sourceType": "primary",
+        "kind": "Speech",
+        "source": "CED Unit 5, skill 5.B: how organization creates unity and coherence",
+        "ced_review": "pending",
+        "attribution": "Abraham Lincoln, Second Inaugural Address, March 4, 1865. The Civil War was in its last weeks. Lincoln is looking back to 1861, when it began.",
+        "citation": "Abraham Lincoln, Second Inaugural Address (March 4, 1865). The Avalon Project, Yale Law School.",
+        "text": "Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish, and the war came. . . .\n\nNeither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with or even before the conflict itself should cease. Each looked for an easier triumph, and a result less fundamental and astounding. Both read the same Bible and pray to the same God, and each invokes His aid against the other.",
+        "note": "“Deprecated” means spoke against. “Magnitude” means size. The “cause of the conflict” is slavery."
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Answer the prompt",
+        "text": "Your thesis has to take a position. Repeating the prompt earns nothing."
+      },
+      {
+        "label": "Use short quotations",
+        "text": "A few well-chosen words are better than a long sentence. Then explain them."
+      },
+      {
+        "label": "Say how, and say why",
+        "text": "Most of the points are for commentary: the sentences that link the evidence to your thesis."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write your thesis. Name the choices, and say what they achieve.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-5-2",
+            "sectionId": "ties",
+            "label": "Small words that hold"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Write the rest of your essay. Use at least two paragraphs, each with evidence and commentary.",
+        "required": true,
+        "rows": 12,
+        "placeholder": "Make a point, show the words or facts, and say how they prove it.",
+        "review": [
+          {
+            "topicId": "lang-5-2",
+            "sectionId": "levels",
+            "label": "Three sizes of coherence"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Thesis",
+        "points": 1,
+        "guidance": "Earn the point for a thesis that you can defend about Lincoln’s choices and their purpose. “Lincoln uses repetition and parallelism” does not earn it, because it does not say why."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Evidence",
+        "points": 1,
+        "guidance": "Earn the point if you give specific evidence from the text, such as Lincoln’s own words."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Some commentary",
+        "points": 1,
+        "guidance": "Earn the point if you also explain how some of Lincoln’s words support your thesis."
+      },
+      {
+        "id": "b-p3",
+        "field": "b",
+        "label": "(b) A line of reasoning",
+        "points": 1,
+        "guidance": "Earn the point if every claim has specific evidence and your paragraphs build one line of reasoning."
+      },
+      {
+        "id": "b-p4",
+        "field": "b",
+        "label": "(b) Consistent commentary",
+        "points": 1,
+        "guidance": "Earn the point if you explain throughout how the evidence supports your reasoning, and how more than one choice serves Lincoln’s purpose."
+      },
+      {
+        "id": "b-p5",
+        "field": "b",
+        "label": "(b) Sophistication",
+        "points": 1,
+        "guidance": "Earn the point if the whole essay shows a deeper understanding, for example of how Lincoln can treat the two sides alike and still make clear which one began the war."
+      }
+    ],
+    "modelResponse": "(a) Lincoln builds sentences that the North and the South have to share, matching their hopes, their mistakes, and their prayers clause by clause, so that an audience ready to celebrate begins to see its enemy as a partner in the same disaster.\n\n(b) Lincoln begins with the word that his audience least expects, “both.” In March 1865, there was a winning side and a losing side, and everyone in the crowd knew which was which. But he does not say “we” and “they.” He says, “Both parties deprecated war.” The grammar puts the two armies into one subject before the sentence has gone four words. Whatever else he says about them, he will have to say it about people who are standing side by side.\n\nHe does not pretend that they were equally to blame. The next two clauses are twins: one side “would make war rather than let the nation survive,” and the other “would accept war rather than let it perish.” Because the clauses match, the ear catches the two places where they do not. To make is an act; to accept is a burden. A Northern listener hears that he was in the right, and he hears it without being invited to shout. Lincoln has moved the blame out of the names and into the verbs, where it can be true without being cruel. Then the sentence ends in four flat words, “and the war came.” After so much intention, nobody is acting any more. The war is simply there, larger than the people who made it and the people who accepted it.\n\nHaving given the two sides one beginning, he gives them one mistake. “Neither party expected” the size of the war. “Neither anticipated” that slavery might end. “Each looked for an easier triumph.” The repeated openings work like a list of charges, but the accused are always the same two, together. It is hard to gloat over an enemy who was wrong about exactly what you were wrong about.\n\nThe last step is the boldest. “Both read the same Bible and pray to the same God, and each invokes His aid against the other.” The first half of this sentence joins the two sides as closely as two peoples can be joined, and the second half shows them using what they share as a weapon. Lincoln does not say that this is foolish. He lets the sentence look foolish by itself. The listener who has been praying for victory now has to picture someone in Georgia who is praying, in the same words, for the opposite. From there it is only a short step to the mercy that Lincoln asks for at the end of the speech. He has not argued that the South deserves it. He has arranged his sentences so that there is no longer a separate South to refuse.",
+    "alternateModel": "You could follow the pronouns alone. “Both,” “one . . . the other,” “neither,” “each,” and “the other” tell the whole story of the passage: together, apart, together in error, and together in prayer against one another.",
+    "commonErrors": [
+      "Retelling the causes of the Civil War. The essay is about his words and not about the war.",
+      "Writing that Lincoln blames both sides equally. Look again at “make” and “accept.”",
+      "Naming parallelism with no effect. Say what the matching clauses let the audience hear.",
+      "Forgetting the date. The crowd expected a victory speech, and this is why his choices are surprising."
+    ],
+    "title": "Both, neither, each",
+    "headline": "Analyze how Lincoln keeps two enemies in one sentence.",
+    "prompt": "On March 4, 1865, Abraham Lincoln began his second term as president. The Civil War was almost won, and the crowd expected to hear about victory. Instead, he spoke for about seven minutes about what the two sides shared. Read the passage carefully. Write an essay that analyzes the rhetorical choices Lincoln makes to prepare his audience for peace with the South."
+  }
+}

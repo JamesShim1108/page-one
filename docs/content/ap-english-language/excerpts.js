@@ -432,4 +432,101 @@ export const excerpts = {
       "A draft of a paragraph by a student who wants a town to buy electric buses instead of diesel ones. The town and the numbers are made up for practice.",
     text: "(1) The town should replace its diesel buses with electric ones. (2) A diesel bus costs the town 90 cents a mile in fuel. (3) An electric bus is quiet. (4) A diesel bus fills the street outside the school with smoke. (5) An electric bus can be charged at night. (6) Clearly, electric buses are better.",
   },
+  addamsBoxes: {
+    id: "hull-house-boxes",
+    type: "source",
+    sourceType: "primary",
+    kind: "Memoir",
+    source: "CED Unit 5, skill 5.A: how a paragraph contributes to a line of reasoning",
+    ced_review: "pending",
+    attribution:
+      "Jane Addams, Twenty Years at Hull-House, 1910. Addams lived and worked at Hull-House, a settlement house in a crowded immigrant ward of Chicago. She is describing the large wooden garbage boxes that stood in the streets.",
+    citation:
+      "Jane Addams, Twenty Years at Hull-House with Autobiographical Notes (1910). Project Gutenberg eBook #1325.",
+    text: "The children of our neighborhood twenty years ago played their games in and around these huge garbage boxes. They were the first objects that the toddling child learned to climb; their bulk afforded a barricade and their contents provided missiles in all the battles of the older boys; and finally they became the seats upon which absorbed lovers held enchanted converse. We are obliged to remember that all children eat everything which they find and that odors have a curious and intimate power of entwining themselves into our tenderest memories, before even the residents of Hull-House can understand their own early enthusiasm for the removal of these boxes and the establishment of a better system of refuse collection.",
+    note: "“Converse” here means conversation. “Residents” are the people who lived and worked at Hull-House. “Refuse” is garbage.",
+  },
+  lincolnWar: {
+    id: "lincoln-second-inaugural-war",
+    type: "source",
+    sourceType: "primary",
+    kind: "Speech",
+    source: "CED Unit 5, skill 5.B: how organization creates unity and coherence",
+    ced_review: "pending",
+    attribution:
+      "Abraham Lincoln, Second Inaugural Address, March 4, 1865. The Civil War was in its last weeks. Lincoln is looking back to 1861, when it began.",
+    citation:
+      "Abraham Lincoln, Second Inaugural Address (March 4, 1865). The Avalon Project, Yale Law School.",
+    text: "Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish, and the war came. . . .\n\nNeither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with or even before the conflict itself should cease. Each looked for an easier triumph, and a result less fundamental and astounding. Both read the same Bible and pray to the same God, and each invokes His aid against the other.",
+    note: "“Deprecated” means spoke against. “Magnitude” means size. The “cause of the conflict” is slavery.",
+  },
+  muirOuzel: {
+    id: "muir-mountains-ouzel",
+    type: "source",
+    sourceType: "primary",
+    kind: "Book",
+    source: "CED Unit 5, skill 7.A: how word choice contributes to tone",
+    ced_review: "pending",
+    attribution:
+      "John Muir, The Mountains of California, 1894. Muir is describing the water ouzel, a small bird that lives beside waterfalls.",
+    citation:
+      "John Muir, The Mountains of California (1894). Project Gutenberg eBook #10012.",
+    text: "The waterfalls of the Sierra are frequented by only one bird,—the Ouzel or Water Thrush . . . He is a singularly joyous and lovable little fellow, about the size of a robin, clad in a plain waterproof suit of bluish gray, with a tinge of chocolate on the head and shoulders. In form he is about as smoothly plump and compact as a pebble that has been whirled in a pot-hole, the flowing contour of his body being interrupted only by his strong feet and bill, the crisp wing-tips, and the up-slanted wren-like tail. . . . No cañon is too cold for this little bird, none too lonely, provided it be rich in falling water. Find a fall, or cascade, or rushing rapid, anywhere upon a clear stream, and there you will surely find its complementary Ouzel, flitting about in the spray, diving in foaming eddies, whirling like a leaf among beaten foam-bells; ever vigorous and enthusiastic, yet self-contained, and neither seeking nor shunning your company.",
+    note: "“Clad” means dressed, and a “cañon” is a canyon. An “eddy” is a small whirlpool. “Shunning” means avoiding.",
+  },
+  draftRecess: {
+    id: "original-draft-recess",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 5, skill 6.A: commentary that supports a line of reasoning",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay on the school day. The school and the numbers are made up for practice.",
+    text: "(1) High schools should give students a real break in the middle of the day. (2) Last spring, Harlow High tried a twenty-minute break after third period, and late work in fourth period fell by a third. (3) Teachers there said that students came back ready to talk about something other than being tired. (4) A mind that has rested can hold a problem longer than a mind that has not. (5) School lunch also costs too much.",
+  },
+  draftLamp: {
+    id: "original-draft-lamp",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 5, skill 6.B: organize ideas to create coherence",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s letter to a town council. The town and the numbers are made up for practice.",
+    text: "(1) Half of the streetlights on Orchard Road have been dark since last winter. (2) A company has offered to put in new lamps that use a third of the electricity of the old ones. (3) It would save the town $9,000 a year. (4) My neighbor, Mrs. Ortiz, walks home from the late bus with a flashlight. (5) The council should accept the offer before the days grow short again.",
+  },
+  draftBees: {
+    id: "original-draft-bees",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 5, skill 5.B: how transitions show relationships among ideas",
+    ced_review: "pending",
+    attribution:
+      "A paragraph written for practice. The study that it describes is made up.",
+    text: "(1) Almost everyone has heard that bees are in trouble. (2) Most people blame one thing, the chemicals that farmers spray. (3) But sprays are only part of the story. (4) In a study of ninety orchards, bees did worst where nothing but fruit trees grew for miles, because the trees feed them for two weeks and then leave them with nothing. (5) If so, a strip of wildflowers beside each orchard may help as much as a ban on sprays.",
+  },
+  draftRepair: {
+    id: "original-draft-repair",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 5, skill 6.B: use transitions to guide the reader",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay. The survey is made up for practice.",
+    text: "(1) When the screen of a phone cracks, most people throw the phone away. (2) They do not want to: in one survey, seven out of ten said that they would rather have it fixed. (3) ____ only the company that made it can buy the parts. (4) A law that lets any shop buy parts would keep good phones out of the trash and money in people’s pockets.",
+  },
+  draftStorm: {
+    id: "original-draft-storm",
+    type: "source",
+    sourceType: "original",
+    kind: "Student draft · Written by Page One",
+    source: "CED Unit 5, skill 8.A: choose words that convey a tone",
+    ced_review: "pending",
+    attribution:
+      "A draft of a paragraph from a student’s essay on a storm. The town is made up for practice.",
+    text: "(1) The storm last March was very bad. (2) The crew from the electric company did a good job. (3) Neighbors carried soup from house to house. (4) Now the mayor has a scheme to put the power lines under the ground. (5) It would cost four million dollars.",
+  },
 };

@@ -276,6 +276,56 @@ export const EXCERPT_SOURCES = Object.freeze({
     label:
       "Project Gutenberg #2542 (Henrik Ibsen, A Doll’s House, in English translation)",
   },
+  "hull-house-": {
+    files: ["addams-hull-house.txt"],
+    label: "Project Gutenberg #1325 (Jane Addams, Twenty Years at Hull-House, 1910)",
+  },
+  "lincoln-second-inaugural-": {
+    files: ["lincoln-second-inaugural.txt"],
+    label: "The Avalon Project (Lincoln, Second Inaugural Address, 1865), as plain text",
+  },
+  "muir-mountains-": {
+    files: ["muir-mountains.txt"],
+    label: "Project Gutenberg #10012 (John Muir, The Mountains of California, 1894)",
+  },
+  "lincoln-hooker-": {
+    files: ["lincoln-writings-6.txt"],
+    label:
+      "Project Gutenberg #2658 (The Papers and Writings of Abraham Lincoln, Volume 6)",
+  },
+  "franklin-convention-": {
+    files: ["franklin-convention.txt"],
+    label: "The Avalon Project (Madison Debates, September 17, 1787), as plain text",
+  },
+  "kennedy-1961-": {
+    files: ["kennedy-1961.txt"],
+    label: "The Avalon Project (Kennedy, Inaugural Address, 1961), as plain text",
+  },
+  "roosevelt-arena-": {
+    files: ["roosevelt-arena.txt"],
+    label:
+      "The American Presidency Project (Theodore Roosevelt, April 23, 1910), as plain text",
+  },
+  "swift-": {
+    files: ["swift-proposal.txt"],
+    label: "Project Gutenberg #1080 (Jonathan Swift, A Modest Proposal, 1729)",
+  },
+  "johnson-letter-": {
+    files: ["boswell-johnson-1.txt"],
+    label: "Project Gutenberg #1564 (Boswell, Life of Johnson, volume 1)",
+  },
+  "twain-german-": {
+    files: ["twain-tramp.txt"],
+    label: "Project Gutenberg #119 (Mark Twain, A Tramp Abroad, 1880)",
+  },
+  "origin-": {
+    files: ["darwin-origin.txt"],
+    label: "Project Gutenberg #1228 (Charles Darwin, On the Origin of Species, 1859)",
+  },
+  "common-sense-": {
+    files: ["paine-common-sense-147.txt"],
+    label: "Project Gutenberg #147 (Thomas Paine, Common Sense, 1776)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

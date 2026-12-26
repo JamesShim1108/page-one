@@ -52,4 +52,10 @@ test("a miss explains the student's own choice, and a near miss gets one more no
   const other = missNotes(question, 1);
   assert.match(other, /Wrong place\./);
   assert.doesNotMatch(other, /Tell them apart/);
+  const hint = {
+    ...question,
+    distinguisher: "Check the date.",
+    distinguisherIsHint: true,
+  };
+  assert.match(missNotes(hint, 1), /Next time:.*Check the date\./);
 });

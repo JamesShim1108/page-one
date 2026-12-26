@@ -64,4 +64,34 @@ export const sources = [
     url: "https://www.albert.io/blog/methods-of-development-in-arguments-ap-english-language-review/",
     note: "Checked for how comparison, definition, and description serve an argument.",
   },
+  {
+    id: "fiveable-5",
+    label: "Fiveable: AP English Language Unit 5 review",
+    url: "https://fiveable.me/ap-lang/unit-5",
+    note: "Checked for coverage and for common mistakes.",
+  },
+  {
+    id: "fiveable-6",
+    label: "Fiveable: AP English Language Unit 6 review",
+    url: "https://fiveable.me/ap-lang/unit-6",
+    note: "Checked for coverage and for common mistakes.",
+  },
+  {
+    id: "fiveable-7",
+    label: "Fiveable: AP English Language Unit 7 review",
+    url: "https://fiveable.me/ap-lang/unit-7",
+    note: "Checked for coverage and for common mistakes.",
+  },
+  {
+    id: "fiveable-8",
+    label: "Fiveable: AP English Language Unit 8 review",
+    url: "https://fiveable.me/ap-lang/unit-8",
+    note: "Checked for coverage and for common mistakes.",
+  },
+  {
+    id: "fiveable-9",
+    label: "Fiveable: AP English Language Unit 9 review",
+    url: "https://fiveable.me/ap-lang/unit-9",
+    note: "Checked for coverage and for common mistakes.",
+  },
 ];

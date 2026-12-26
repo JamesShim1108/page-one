@@ -11,14 +11,14 @@
     "sourceReview": "ced_review",
     "order": 14,
     "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does.",
-    "readyTopicCount": 14,
-    "questionCount": 140,
+    "readyTopicCount": 18,
+    "questionCount": 180,
     "unitStates": [
       1,
       1,
       1,
       1,
-      0,
+      1,
       0,
       0,
       0,
@@ -714,19 +714,170 @@
       "number": 5,
       "title": "Coherence and Word Choice",
       "period": "Skills 5.A, 5.B, 6.A, 6.B, 7.A, and 8.A",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",
+      "quizzes": [
+        {
+          "id": "lang-5-practice",
+          "courseId": "lang",
+          "unitId": "lang-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q10"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "lang-5-1-quiz",
+          "title": "Every Paragraph Has a Job topic quiz"
+        },
+        {
+          "id": "lang-5-2-quiz",
+          "title": "What Holds Writing Together topic quiz"
+        },
+        {
+          "id": "lang-5-3-quiz",
+          "title": "Signposts topic quiz"
+        },
+        {
+          "id": "lang-5-4-quiz",
+          "title": "The Exact Word topic quiz"
+        }
+      ],
+      "topicCount": 4,
+      "firstTopic": {
+        "id": "lang-5-1",
+        "courseId": "lang",
+        "unitId": "lang-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Every Paragraph Has a Job",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "How each paragraph earns its place: a claim, evidence, and the sentence that says what the evidence means."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "lang-5-frq-1",
+          "title": "Both, neither, each",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-5-frq-2",
+          "title": "The lightning bug",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     },
     {
       "schemaVersion": 1,
