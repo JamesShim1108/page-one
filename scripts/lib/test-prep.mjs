@@ -810,6 +810,7 @@ export const STEM_FORMS = Object.freeze({
     /^Which quotation from .+ most effectively illustrates the claim\?$/,
     /^Which finding, if true, would most directly (support|weaken) .+\?$/,
     /^Which choice most effectively uses data from the (table|graph) to (complete the statement|illustrate the claim|support .+)\?$/,
+    /^Which choice best describes data (in|from) the (table|graph) that (support|weaken) .+\?$/,
   ],
   "rw-inferences": [/^Which choice most logically completes the text\?$/],
   "rw-boundaries": [

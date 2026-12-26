@@ -587,6 +587,29 @@ const grahame = source(
   289,
 );
 
+const darwinOrigin = source(
+  "Charles Darwin",
+  "On the Origin of Species",
+  1859,
+  "John Murray",
+  1228,
+);
+const whartonMirth = source(
+  "Edith Wharton",
+  "The House of Mirth",
+  1905,
+  "Charles Scribner’s Sons",
+  284,
+);
+const muirYosemite = source("John Muir", "The Yosemite", 1912, "The Century Co.", 7091);
+const douglassBondage = source(
+  "Frederick Douglass",
+  "My Bondage and My Freedom",
+  1855,
+  "Miller, Orton & Mulligan",
+  202,
+);
+
 export const passages = [
   {
     id: "tp-p-muir-hitched",
@@ -2755,5 +2778,141 @@ export const passages = [
     intro: "The following text is from John Muir’s 1901 book Our National Parks.",
     text: "The Sierra bear, brown or gray, the sequoia of the animals, tramps over all the park, though few travelers have the pleasure of seeing him. On he fares through the majestic forests and cañons, facing all sorts of weather, rejoicing in his strength, everywhere at home, harmonizing with the trees and rocks and shaggy chaparral. Happy fellow! his lines have fallen in pleasant places,—lily gardens in silver-fir forests, miles of bushes in endless variety and exuberance of bloom over hill-waves and valleys and along the banks of streams, cañons full of music and waterfalls, parks fair as Eden,—places in which one might expect to meet angels rather than bears.",
     source: muirParks,
+  },
+  {
+    id: "tp-p-darwin-garden",
+    intro:
+      "The following text is from Charles Darwin’s 1859 book On the Origin of Species. Darwin is discussing plants that people have grown for a long time.",
+    text: "The result of the various, quite unknown, or dimly seen laws of variation is infinitely complex and diversified. It is well worth while carefully to study the several treatises published on some of our old cultivated plants, as on the hyacinth, potato, even the dahlia, etc.; and it is really surprising to note the endless points in structure and constitution in which the varieties and sub-varieties differ slightly from each other. The whole organisation seems to have become plastic, and tends to depart in some small degree from that of the parental type.",
+    source: darwinOrigin,
+  },
+  {
+    id: "tp-p-darwin-lines",
+    intro:
+      "The following text is from Charles Darwin’s 1859 book On the Origin of Species. Darwin is discussing how naturalists divide living things into species.",
+    text: "Certainly no clear line of demarcation has as yet been drawn between species and sub-species—that is, the forms which in the opinion of some naturalists come very near to, but do not quite arrive at the rank of species; or, again, between sub-species and well-marked varieties, or between lesser varieties and individual differences. These differences blend into each other in an insensible series; and a series impresses the mind with the idea of an actual passage.",
+    source: darwinOrigin,
+  },
+  {
+    id: "tp-p-darwin-flyingfish",
+    intro:
+      "The following text is from Charles Darwin’s 1859 book On the Origin of Species.",
+    text: "Seeing that a few members of such water-breathing classes as the Crustacea and Mollusca are adapted to live on the land, and seeing that we have flying birds and mammals, flying insects of the most diversified types, and formerly had flying reptiles, it is conceivable that flying-fish, which now glide far through the air, slightly rising and turning by the aid of their fluttering fins, might have been modified into perfectly winged animals. If this had been effected, who would have ever imagined that in an early transitional state they had been inhabitants of the open ocean, and had used their incipient organs of flight exclusively, as far as we know, to escape being devoured by other fish?",
+    source: darwinOrigin,
+  },
+  {
+    id: "tp-p-darwin-eye",
+    intro:
+      "The following text is from Charles Darwin’s 1859 book On the Origin of Species. Darwin is discussing how complex organs could develop step by step.",
+    text: "He who will go thus far, if he find on finishing this treatise that large bodies of facts, otherwise inexplicable, can be explained by the theory of descent, ought not to hesitate to go further, and to admit that a structure even as perfect as the eye of an eagle might be formed by natural selection, although in this case he does not know any of the transitional grades. His reason ought to conquer his imagination; though I have felt the difficulty far too keenly to be surprised at any degree of hesitation in extending the principle of natural selection to such startling lengths.",
+    source: darwinOrigin,
+  },
+  {
+    id: "tp-p-darwin-remains",
+    intro:
+      "The following text is from Charles Darwin’s 1859 book On the Origin of Species. Darwin is discussing the islands of the Malay Archipelago.",
+    text: "But we have every reason to believe that the terrestrial productions of the archipelago would be preserved in an excessively imperfect manner in the formations which we suppose to be there accumulating. I suspect that not many of the strictly littoral animals, or of those which lived on naked submarine rocks, would be embedded; and those embedded in gravel or sand, would not endure to a distant epoch. Wherever sediment did not accumulate on the bed of the sea, or where it did not accumulate at a sufficient rate to protect organic bodies from decay, no remains could be preserved.",
+    source: darwinOrigin,
+  },
+  {
+    id: "tp-p-wharton-leisure",
+    intro:
+      "The following text is from Edith Wharton’s 1905 novel The House of Mirth. Lily Bart is on a walk in the country with her friend Selden.",
+    text: "The excursionists would be gone at least four hours; Lily and Selden had the whole afternoon before them, and the sense of leisure and safety gave the last touch of lightness to her spirit. With so much time to talk, and no definite object to be led up to, she could taste the rare joys of mental vagrancy.",
+    source: whartonMirth,
+  },
+  {
+    id: "tp-p-wharton-gryce",
+    intro:
+      "The following text is from Edith Wharton’s 1905 novel The House of Mirth. Percy Gryce owns a famous collection of old books and papers on American history, which are called Americana.",
+    text: "Mr. Gryce’s interest in Americana had not originated with himself: it was impossible to think of him as evolving any taste of his own. An uncle had left him a collection already noted among bibliophiles; the existence of the collection was the only fact that had ever shed glory on the name of Gryce, and the nephew took as much pride in his inheritance as though it had been his own work. Indeed, he gradually came to regard it as such, and to feel a sense of personal complacency when he chanced on any reference to the Gryce Americana. Anxious as he was to avoid personal notice, he took, in the printed mention of his name, a pleasure so exquisite and excessive that it seemed a compensation for his shrinking from publicity.",
+    source: whartonMirth,
+  },
+  {
+    id: "tp-p-wharton-train",
+    intro:
+      "The following text is from Edith Wharton’s 1905 novel The House of Mirth. Lily Bart is on a train to Bellomont, a country house, and is looking for someone she knows.",
+    text: "Her search was rewarded by the discovery of a very blond young man with a soft reddish beard, who, at the other end of the carriage, appeared to be dissembling himself behind an unfolded newspaper. Lily’s eye brightened, and a faint smile relaxed the drawn lines of her mouth. She had known that Mr. Percy Gryce was to be at Bellomont, but she had not counted on the luck of having him to herself in the train; and the fact banished all perturbing thoughts of Mr. Rosedale. Perhaps, after all, the day was to end more favourably than it had begun.",
+    source: whartonMirth,
+  },
+  {
+    id: "tp-p-wharton-spring",
+    intro: "The following text is from Edith Wharton’s 1905 novel The House of Mirth.",
+    text: "The New York winter had presented an interminable perspective of snow-burdened days, reaching toward a spring of raw sunshine and furious air, when the ugliness of things rasped the eye as the gritty wind ground into the skin. Selden, immersed in his work, had told himself that external conditions did not matter to a man in his state, and that cold and ugliness were a good tonic for relaxed sensibilities. When an urgent case summoned him abroad to confer with a client in Paris, he broke reluctantly with the routine of the office; and it was only now that, having despatched his business, and slipped away for a week in the south, he began to feel the renewed zest of spectatorship that is the solace of those who take an objective interest in life.",
+    source: whartonMirth,
+  },
+  {
+    id: "tp-p-wharton-boarding",
+    intro:
+      "The following text is from Edith Wharton’s 1905 novel The House of Mirth. Lily Bart, who grew up among rich people, now has little money and lives in a boarding house.",
+    text: "She lay late in bed, refusing the coffee and fried eggs which the friendly Irish servant thrust through her door, and hating the intimate domestic noises of the house and the cries and rumblings of the street. Her week of idleness had brought home to her with exaggerated force these small aggravations of the boarding-house world, and she yearned for that other luxurious world, whose machinery is so carefully concealed that one scene flows into another without perceptible agency.",
+    source: whartonMirth,
+  },
+  {
+    id: "tp-p-yosemite-cedar",
+    intro:
+      "The following text is from John Muir’s 1912 book The Yosemite. Muir is describing trees that grow on bare rock high in the mountains.",
+    text: "On the tops of the domes is found the sturdy, storm-enduring red cedar (Juniperus occidentalis). It never makes anything like a forest here, but stands out separate and independent in the wind, clinging by slight joints to the rock, with scarce a handful of soil in sight of it, seeming to depend chiefly on snow and air for nourishment, and yet it has maintained tough health on this diet for two thousand years or more. The largest hereabouts are from five to six feet in diameter and fifty feet in height.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-keith",
+    intro:
+      "The following text is from John Muir’s 1912 book The Yosemite. Muir is describing Hetch Hetchy, a valley to the north of Yosemite Valley.",
+    text: "One of my later visits to the Valley was made in the autumn of 1907 with the late William Keith, the artist. The leaf-colors were then ripe, and the great godlike rocks in repose seemed to glow with life. The artist, under their spell, wandered day after day along the river and through the groves and gardens, studying the wonderful scenery; and, after making about forty sketches, declared with enthusiasm that although its walls were less sublime in height, in picturesque beauty and charm Hetch Hetchy surpassed even Yosemite.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-dogwood",
+    intro:
+      "The following text is from John Muir’s 1912 book The Yosemite. An involucre is a ring of leaves around a flower.",
+    text: "Some of the involucres of the flowering dogwood measure six to eight inches in diameter, and the whole tree when in flower looks as if covered with snow. In the spring when the streams are in flood it is the whitest of trees. In Indian summer the leaves become bright crimson, making a still grander show than the flowers.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-streams",
+    intro: "The following text is from John Muir’s 1912 book The Yosemite.",
+    text: "The great annual spring thaw usually begins in May in the forest region, and in June and July on the high Sierra, varying somewhat both in time and fullness with the weather and the depth of the snow. Toward the end of summer the streams are at their lowest ebb, few even of the strongest singing much above a whisper they slip and ripple through gravel and boulder-beds from pool to pool in the hollows of their channels, and drop in pattering showers like rain, and slip down precipices and fall in sheets of embroidery, fold over fold. But, however low their singing, it is always ineffably fine in tone, in harmony with the restful time of the year.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-clouds",
+    intro: "The following text is from John Muir’s 1912 book The Yosemite.",
+    text: "It was one of those brooding, changeful days that come between Indian summer and winter, when the leaf colors have grown dim and the clouds come and go among the cliffs like living creatures looking for work: now hovering aloft, now caressing rugged rock-brows with great gentleness, or, wandering afar over the tops of the forests, touching the spires of fir and pine with their soft silken fringes as if trying to tell the glad news of the coming of snow.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-beds",
+    intro:
+      "The following text is from John Muir’s 1912 book The Yosemite. Muir is describing his friend Galen Clark, a guide with whom he camped in the mountains.",
+    text: "In cooking his mess of oatmeal porridge and making tea, his pot was always the first to boil, and I used to wonder why, with all his skill in scrambling through brush in the easiest way, and preparing his meals, he was so utterly careless about his beds. He would lie down anywhere on any ground, rough or smooth, without taking pains even to remove cobbles or sharp-angled rocks protruding through the grass or gravel, saying that his own bones were as hard as any stones and could do him no harm.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-lamon",
+    intro:
+      "The following text is from John Muir’s 1912 book The Yosemite. Muir is describing James Lamon, an early settler.",
+    text: "He first heard Yosemite spoken of as a very beautiful mountain valley and after making two excursions in the summers of 1857 and 1858 to see the wonderful place, he made up his mind to quit roving and make a permanent home in it. In April, 1859, he moved into it, located a garden opposite the Half Dome, set out a lot of apple, pear and peach trees, planted potatoes, etc., that he had packed in on a “contrary old mule,” and worked for his board in building a hotel which was afterwards purchased by Mr. Hutchings. His neighbors thought he was very foolish in attempting to raise crops in so high and cold a valley, and warned him that he could raise nothing and sell nothing, and would surely starve.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-yosemite-sequoia",
+    intro: "The following text is from John Muir’s 1912 book The Yosemite.",
+    text: "It is generally believed that the sequoia was once far more widely distributed over the Sierra; but after long and careful study I have come to the conclusion that it never was, at least since the close of the glacial period, because a diligent search along the margins of the groves, and in the gaps between fails to reveal a single trace of its previous existence beyond its present bounds. Notwithstanding, I feel confident that if every sequoia in the Range were to die today, numerous monuments of their existence would remain, of so imperishable a nature as to be available for the student more than ten thousand years hence.",
+    source: muirYosemite,
+  },
+  {
+    id: "tp-p-douglass-steamers",
+    intro:
+      "The following text is from Frederick Douglass’s 1855 autobiography My Bondage and My Freedom. Douglass, who was enslaved, is being sent by boat from Baltimore to a town on the coast of Maryland.",
+    text: "On my way from Baltimore to St. Michael’s, down the Chesapeake bay, our sloop—the “Amanda”—was passed by the steamers plying between that city and Philadelphia, and I watched the course of those steamers, and, while going to St. Michael’s, I formed a plan to escape from slavery; of which plan, and matters connected therewith the kind reader shall learn more hereafter.",
+    source: douglassBondage,
+  },
+  {
+    id: "tp-p-douglass-writing",
+    intro:
+      "The following text is from Frederick Douglass’s 1855 autobiography My Bondage and My Freedom. Douglass had escaped from slavery and was giving talks against it.",
+    text: "In a little less than four years, therefore, after becoming a public lecturer, I was induced to write out the leading facts connected with my experience in slavery, giving names of persons, places, and dates—thus putting it in the power of any who doubted, to ascertain the truth or falsehood of my story of being a fugitive slave.",
+    source: douglassBondage,
   },
 ];
