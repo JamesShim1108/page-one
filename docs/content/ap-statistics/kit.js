@@ -221,6 +221,28 @@ export function chances(caption, alt, { from = 0, values, unit, rise = 0.1 }) {
   };
 }
 
+// scatter(caption, alt, { points: [[x, y], ...], x: [from, to, step], y: [from, to, step],
+//   units: [x label, y label], line: [a, b] }): line draws ŷ = a + bx.
+export function scatter(caption, alt, { points, x, y, units, line }) {
+  const [left, right] = x;
+  const at = (value) => [value, line[0] + line[1] * value];
+  return {
+    type: "graph",
+    caption,
+    alt,
+    window: { x: [left, right], y: [y[0], y[1]] },
+    ticks: {
+      x: edges(left + x[2], right - x[2], x[2]),
+      y: edges(y[0] + y[2], y[1] - y[2], y[2]),
+    },
+    axisLabels: { x: units[0], y: units[1] },
+    points: points.map((point) => ({ at: point })),
+    ...(line ? { segments: [segment(at(left), at(right))] } : {}),
+    interactive: false,
+    height: 300,
+  };
+}
+
 export const graph = (caption, alt, x, y, drawing) => ({
   type: "graph",
   caption,

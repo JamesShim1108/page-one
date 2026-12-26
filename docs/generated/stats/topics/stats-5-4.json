@@ -1,0 +1,461 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-5-4",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Residuals",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Every point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all."
+  },
+  "framework": null,
+  "contentRevision": "1459731826ecd917",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-5-4",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Residuals",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-5-4-residual",
+        "topicId": "stats-5-4",
+        "term": "Residual",
+        "definition": "The observed value minus the predicted value."
+      },
+      {
+        "id": "stats-5-4-residual-plot",
+        "topicId": "stats-5-4",
+        "term": "Residual plot",
+        "definition": "A graph of the residuals against the explanatory variable or the predicted values."
+      },
+      {
+        "id": "stats-5-4-overestimate",
+        "topicId": "stats-5-4",
+        "term": "Overestimate",
+        "definition": "A prediction that is higher than the observed value, which gives a negative residual."
+      },
+      {
+        "id": "stats-5-4-underestimate",
+        "topicId": "stats-5-4",
+        "term": "Underestimate",
+        "definition": "A prediction that is lower than the observed value, which gives a positive residual."
+      }
+    ],
+    "sections": [
+      {
+        "id": "compute",
+        "title": "Observed minus predicted",
+        "conceptTitle": "Observed minus predicted",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A store spends $600 on ads (x = 6, in hundreds). The model, predicted sales = 12 + 3x, gives 12 + 3(6) = 30. The store really sold 28. The residual is 28 − 30 = −2."
+          },
+          {
+            "type": "image",
+            "assetId": "stats-residuals",
+            "alt": "A line that rises to the right with nine points near it. Points above the line are joined to it by green segments, labeled above the line: positive. Points below are joined by red segments, labeled below the line: negative.",
+            "caption": "Each residual is a vertical distance. Original drawing by Page One.",
+            "look": {
+              "ask": "Why are the distances measured straight up and down, and not at right angles to the line?",
+              "answer": "The line predicts y for a given x. The mistake is in y, so you measure it in the direction of y."
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Get the order right",
+            "text": "Observed first. A way to remember it is “AP”: actual minus predicted."
+          }
+        ],
+        "takeaway": "Actual − predicted."
+      },
+      {
+        "id": "sign",
+        "title": "What the sign says",
+        "conceptTitle": "What the sign says",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Too high or too low?",
+            "prompt": "Sort each fact by what the model did.",
+            "bins": [
+              "The model predicted too low",
+              "The model predicted too high"
+            ],
+            "items": [
+              {
+                "text": "The residual is 4.",
+                "bin": 0,
+                "why": "The observed value is higher than predicted."
+              },
+              {
+                "text": "The point lies below the line.",
+                "bin": 1,
+                "why": "The observed value is lower than predicted."
+              },
+              {
+                "text": "The model overestimated the price by $15,000.",
+                "bin": 1,
+                "why": "Overestimate means too high."
+              },
+              {
+                "text": "The dog weighs 4 pounds more than predicted.",
+                "bin": 0,
+                "why": "The prediction was 4 pounds short."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "In a sentence: “This beagle weighs 4 pounds more than the model predicts for a dog of its length.”"
+          }
+        ],
+        "takeaway": "Positive: above the line, and underestimated."
+      },
+      {
+        "id": "plot",
+        "title": "The residual plot",
+        "conceptTitle": "The residual plot",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take away the line and plot only the residuals, against x or against ŷ. If the line has done its job, nothing is left but scatter."
+          },
+          {
+            "type": "image",
+            "assetId": "stats-residual-plots",
+            "alt": "Two residual plots, each with a dashed line at 0. In plot A, the points are scattered above and below the line with no pattern. In plot B, the points form a U: above the line at both ends and below it in the middle.",
+            "caption": "Residual plots for two linear models. Original drawing by Page One.",
+            "look": {
+              "ask": "For plot B, where does the line predict too low?",
+              "answer": "At both ends, where the residuals are positive. In the middle, it predicts too high. This is what happens when you lay a line on a curve."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "What to write",
+            "columns": [
+              "You see",
+              "You say"
+            ],
+            "rows": [
+              [
+                "random scatter around 0",
+                "“The residual plot shows no pattern, so a linear model is appropriate.”"
+              ],
+              [
+                "a curve",
+                "“The residual plot shows a curved pattern, so a linear model is not the best choice.”"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Not r, but the residual plot",
+            "text": "If a question asks whether a line is appropriate, use the residual plot. A curved relationship can have r = 0.96."
+          }
+        ],
+        "takeaway": "No pattern is good news."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Work backward",
+        "body": "A model predicts that a used car will sell for $9,400. Its residual is −$700.",
+        "transferQuestion": "What did the car sell for, and was the model too high or too low?",
+        "feedback": "Observed = predicted + residual = 9,400 − 700 = $8,700. The model was $700 too high."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "albert-5"
+    ],
+    "summary": "Every point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all.",
+    "minutes": 7,
+    "learningGoals": [
+      "5.4.A Calculate the differences between observed and predicted values.",
+      "5.4.B Interpret the differences.",
+      "5.4.C Describe the form of association using residual plots."
+    ],
+    "bigIdea": "Residual = observed − predicted. If the residuals have a pattern, the line has missed something.",
+    "context": "The last topic made predictions. This one checks them."
+  },
+  "bankPath": "stats/banks/stats-5-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Statistics Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 5 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-residuals": {
+      "id": "stats-residuals",
+      "title": "Residuals as distances from a line",
+      "file": "content/ap-statistics/assets/residuals-1000.webp",
+      "width": 1000,
+      "height": 640,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/residuals-640.webp",
+          "width": 640,
+          "height": 410
+        }
+      ]
+    },
+    "stats-residual-plots": {
+      "id": "stats-residual-plots",
+      "title": "Two residual plots",
+      "file": "content/ap-statistics/assets/residual-plots-1000.webp",
+      "width": 1000,
+      "height": 1000,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/residual-plots-640.webp",
+          "width": 640,
+          "height": 640
+        }
+      ]
+    }
+  }
+}

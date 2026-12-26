@@ -1,0 +1,461 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-5-5",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Least-Squares Regression",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Many lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use."
+  },
+  "framework": null,
+  "contentRevision": "5fc7e7365c0e71da",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-5-5",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Least-Squares Regression",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-5-5-least-squares-regression-line",
+        "topicId": "stats-5-5",
+        "term": "Least-squares regression line",
+        "definition": "The line that makes the sum of the squared residuals as small as possible."
+      },
+      {
+        "id": "stats-5-5-slope",
+        "topicId": "stats-5-5",
+        "term": "Slope",
+        "definition": "The change in the predicted response for each increase of 1 in the explanatory variable."
+      },
+      {
+        "id": "stats-5-5-y-intercept",
+        "topicId": "stats-5-5",
+        "term": "y-intercept",
+        "definition": "The predicted response when the explanatory variable is 0."
+      },
+      {
+        "id": "stats-5-5-coefficient-of-determination",
+        "topicId": "stats-5-5",
+        "term": "Coefficient of determination",
+        "definition": "r², the proportion of the variation in the response that is explained by the linear relationship."
+      }
+    ],
+    "sections": [
+      {
+        "id": "line",
+        "title": "Which line?",
+        "conceptTitle": "Which line?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Find the residual for every point, square each one, and add them up. The least-squares regression line is the line for which this sum is as small as it can be."
+          },
+          {
+            "type": "paragraph",
+            "text": "Why square? If you only added the residuals, the positive ones and the negative ones would cancel. Squaring also makes a large miss count for much more than a small one."
+          },
+          {
+            "type": "paragraph",
+            "text": "The line always passes through (x̄, ȳ), the point of the two means. If x̄ = 10, ȳ = 50, and the slope is 3, then 50 = a + 3(10), so a = 20."
+          }
+        ],
+        "takeaway": "Smallest sum of squared residuals, through (x̄, ȳ)."
+      },
+      {
+        "id": "slope",
+        "title": "Slope and intercept in words",
+        "conceptTitle": "Slope and intercept in words",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A model for rent is: predicted rent = 400 + 1.8(square feet)."
+          },
+          {
+            "type": "table",
+            "caption": "Two sentences to learn",
+            "columns": [
+              "Coefficient",
+              "How to say it"
+            ],
+            "rows": [
+              [
+                "Slope, 1.8",
+                "“For each additional square foot, the predicted rent goes up by $1.80.”"
+              ],
+              [
+                "Intercept, 400",
+                "“The predicted rent for an apartment of 0 square feet is $400.”"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The intercept makes no sense here, because no one rents an apartment of 0 square feet. Say so if you are asked. It is only the place where the line starts."
+          },
+          {
+            "type": "sort",
+            "title": "Is the slope interpreted correctly?",
+            "prompt": "Predicted height = 2.5 + 0.6(days). Sort each sentence.",
+            "bins": [
+              "Correct",
+              "Not correct"
+            ],
+            "items": [
+              {
+                "text": "“For each additional day, the predicted height goes up by 0.6 centimeters.”",
+                "bin": 0,
+                "why": "It has “predicted,” both variables, and units."
+              },
+              {
+                "text": "“The plant grows 0.6 centimeters every day.”",
+                "bin": 1,
+                "why": "This claims too much. It leaves out “predicted.”"
+              },
+              {
+                "text": "“When the height goes up by 1, the days go up by 0.6.”",
+                "bin": 1,
+                "why": "This switches x and y."
+              },
+              {
+                "text": "“On day 0, the predicted height is 0.6 centimeters.”",
+                "bin": 1,
+                "why": "This is the intercept, and its value is 2.5."
+              }
+            ]
+          }
+        ],
+        "takeaway": "“For each additional … the predicted …”"
+      },
+      {
+        "id": "rsquared",
+        "title": "r²",
+        "conceptTitle": "r²",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "r² is the square of the correlation. It is the proportion of the variation in the response that is explained by the linear relationship with the explanatory variable."
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose that r² = 0.72 for a model that predicts the price of a car from its age. Prices vary a great deal from car to car. About 72% of this variation goes along with age in a linear way. The other 28% comes from other things, such as mileage, brand, and dents."
+          },
+          {
+            "type": "paragraph",
+            "text": "To write it: “72% of the variation in price is explained by the linear relationship with age.”"
+          }
+        ],
+        "takeaway": "Percent of the variation in y explained by the line."
+      },
+      {
+        "id": "output",
+        "title": "Read a printout",
+        "conceptTitle": "Read a printout",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Computer output: score and hours of study (made up for practice)",
+            "columns": [
+              "Predictor",
+              "Coefficient"
+            ],
+            "rows": [
+              [
+                "Constant",
+                "41.6"
+              ],
+              [
+                "Hours",
+                "3.2"
+              ],
+              [
+                "r²",
+                "0.81"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "“Constant” is the y-intercept. The number beside the name of the variable is the slope. So the line is: predicted score = 41.6 + 3.2(hours)."
+          },
+          {
+            "type": "order",
+            "title": "Find r from r²",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Read r² from the output: 0.81.",
+              "Take the square root: 0.9.",
+              "Look at the sign of the slope: 3.2 is positive.",
+              "Give r the same sign: r = 0.9."
+            ],
+            "why": "If the slope had been negative, r would be −0.9. Forgetting the sign is a common way to lose this point."
+          }
+        ],
+        "takeaway": "Constant: intercept. Variable name: slope."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Review",
+        "title": "The whole unit in one question",
+        "body": "Predicted weight of a bear, in pounds = −190 + 9(length in inches). r² = 0.88, the lengths go from 40 to 75 inches, and the residual plot shows no pattern.",
+        "transferQuestion": "Interpret the slope and r². Say whether the intercept makes sense and whether a line is appropriate.",
+        "feedback": "For each additional inch of length, the predicted weight goes up by 9 pounds. 88% of the variation in weight is explained by the linear relationship with length. The intercept, −190 pounds at 0 inches, makes no sense: no bear has a length of 0 or a negative weight, and 0 is far from the data. A line is appropriate, because the residual plot shows no pattern."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "albert-5"
+    ],
+    "summary": "Many lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use.",
+    "minutes": 9,
+    "learningGoals": [
+      "5.5.A Calculate the coefficients for the least-squares regression line model.",
+      "5.5.B Interpret coefficients for the least-squares regression line model."
+    ],
+    "bigIdea": "Technology finds the line. You say what its slope, its intercept, and r² mean.",
+    "context": "This is the last topic of the course, and the exam uses it often: read a printout, and write sentences about it."
+  },
+  "bankPath": "stats/banks/stats-5-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Statistics Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 5 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

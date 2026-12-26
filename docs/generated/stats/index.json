@@ -10,14 +10,14 @@
     "subject": "Math",
     "order": 12,
     "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show.",
-    "readyTopicCount": 50,
-    "questionCount": 400,
+    "readyTopicCount": 55,
+    "questionCount": 440,
     "unitStates": [
       1,
       1,
       1,
       1,
-      0
+      1
     ],
     "previewTopics": [
       {
@@ -1081,19 +1081,198 @@
       "number": 5,
       "title": "Regression Analysis",
       "period": "AP Exam weighting 10–20%",
-      "status": "soon",
-      "quizzes": [],
+      "status": "ready",
+      "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+      "quizzes": [
+        {
+          "id": "stats-5-practice",
+          "courseId": "stats",
+          "unitId": "stats-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "stats-5-1",
+              "questionIds": [
+                "stats-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "stats-5-2",
+              "questionIds": [
+                "stats-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "stats-5-3",
+              "questionIds": [
+                "stats-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "stats-5-4",
+              "questionIds": [
+                "stats-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "stats-5-5",
+              "questionIds": [
+                "stats-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "stats-5-1",
+              "questionIds": [
+                "stats-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "stats-5-2",
+              "questionIds": [
+                "stats-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "stats-5-3",
+              "questionIds": [
+                "stats-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "stats-5-4",
+              "questionIds": [
+                "stats-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "stats-5-5",
+              "questionIds": [
+                "stats-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "stats-5-1",
+              "questionIds": [
+                "stats-5-1-q07"
+              ]
+            },
+            {
+              "topicId": "stats-5-2",
+              "questionIds": [
+                "stats-5-2-q07"
+              ]
+            },
+            {
+              "topicId": "stats-5-3",
+              "questionIds": [
+                "stats-5-3-q07"
+              ]
+            },
+            {
+              "topicId": "stats-5-4",
+              "questionIds": [
+                "stats-5-4-q07"
+              ]
+            },
+            {
+              "topicId": "stats-5-5",
+              "questionIds": [
+                "stats-5-5-q07"
+              ]
+            },
+            {
+              "topicId": "stats-5-1",
+              "questionIds": [
+                "stats-5-1-q08"
+              ]
+            },
+            {
+              "topicId": "stats-5-2",
+              "questionIds": [
+                "stats-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "stats-5-3",
+              "questionIds": [
+                "stats-5-3-q08"
+              ]
+            },
+            {
+              "topicId": "stats-5-4",
+              "questionIds": [
+                "stats-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "stats-5-5",
+              "questionIds": [
+                "stats-5-5-q08"
+              ]
+            }
+          ]
+        }
+      ],
       "mcq": {
         "unitQuizzes": [],
         "topicSets": []
       },
       "practiceTest": null,
       "termSets": [],
-      "topicQuizzes": [],
-      "topicCount": 0,
-      "firstTopic": null,
+      "topicQuizzes": [
+        {
+          "id": "stats-5-1-quiz",
+          "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+        },
+        {
+          "id": "stats-5-2-quiz",
+          "title": "Correlation topic quiz"
+        },
+        {
+          "id": "stats-5-3-quiz",
+          "title": "Linear Regression Models topic quiz"
+        },
+        {
+          "id": "stats-5-4-quiz",
+          "title": "Residuals topic quiz"
+        },
+        {
+          "id": "stats-5-5-quiz",
+          "title": "Least-Squares Regression topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "stats-5-1",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Graphical Representations Between Two Quantitative Variables",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+      },
       "hasGuide": false,
-      "writingQuizzes": []
+      "writingQuizzes": [
+        {
+          "id": "stats-5-frq-1",
+          "title": "Cold days, hot chocolate",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "stats-5-frq-2",
+          "title": "Does practice help?",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,190 @@
+import { bank as build, question, stimulus, scatter } from "../../../kit.js";
+
+const study = stimulus(
+  scatter(
+    "Hours of study and test scores for 17 students (made up for practice)",
+    "A scatterplot with hours of study on the horizontal axis from 0 to 11 and score on the vertical axis from 40 to 100. Sixteen points rise from about 52 at 1 hour to 95 at 10 hours, close to a line. One point, at 8 hours and 61, is far below the others.",
+    {
+      points: [
+        [1, 52],
+        [2, 55],
+        [2, 60],
+        [3, 62],
+        [3, 59],
+        [4, 66],
+        [4, 69],
+        [5, 70],
+        [5, 74],
+        [6, 76],
+        [6, 73],
+        [7, 80],
+        [7, 83],
+        [9, 89],
+        [9, 92],
+        [10, 95],
+        [8, 61],
+      ],
+      x: [0, 11, 1],
+      y: [40, 100, 10],
+      units: ["hours", "score"],
+    },
+  ),
+);
+
+export const bank = build("5.1", [
+  question(
+    "axes",
+    3,
+    "easy",
+    "A gardener wants to use the hours of sunlight to predict the height of a plant. How should the scatterplot be set up?",
+    [
+      [
+        "Height on the x-axis, because it is measured in centimeters",
+        "Units do not decide this.",
+      ],
+      ["Hours of sunlight on the x-axis, as the explanatory variable", null],
+      [
+        "Either way, because the axes do not matter",
+        "They matter when one variable is used to predict the other.",
+      ],
+      ["Two separate plots, one for each variable", "This would hide the relationship."],
+    ],
+    "A",
+    "The variable that explains or predicts goes on the x-axis. The response goes on the y-axis.",
+    "Which variable is used to predict the other?",
+  ),
+  question(
+    "features",
+    4,
+    "easy",
+    "As the price of a used car goes up, its age tends to go down. What is the direction of this association?",
+    [
+      ["Positive", "Here, one goes up as the other goes down."],
+      ["Linear", "This describes the form."],
+      ["Strong", "This describes how close the points are to the pattern."],
+      ["Negative", null],
+    ],
+    "C",
+    "In a negative association, larger values of one variable go with smaller values of the other.",
+    "Do the two variables move in the same direction?",
+  ),
+  question(
+    "features",
+    4,
+    "easy",
+    "What does the strength of an association describe?",
+    [
+      ["How closely the points follow the pattern", null],
+      [
+        "How many points there are on the whole graph",
+        "A small set of points can follow a pattern closely.",
+      ],
+      ["Whether the pattern goes up or down", "This is the direction."],
+      ["How steep the pattern is", "A steep pattern can be weak."],
+    ],
+    "B",
+    "The points can lie close to a line or a curve, or be widely spread around it.",
+    "Picture points in a tight band and points in a wide cloud.",
+  ),
+  question(
+    "reading",
+    4,
+    "medium",
+    "Which description fits the scatterplot?",
+    [
+      [
+        "Strong, negative, and linear, with no unusual points",
+        "The points go up from left to right.",
+      ],
+      [
+        "Weak and positive, with a clear curve and two clusters",
+        "The points lie close to a line.",
+      ],
+      ["Fairly strong, positive, and linear, with one unusual point", null],
+      ["There is no association between the two variables", "There is a clear pattern."],
+    ],
+    "A",
+    "More hours of study go with higher scores. The point at 8 hours is far below the pattern.",
+    "Go through direction, form, strength, and unusual features.",
+    study,
+  ),
+  question(
+    "reading",
+    4,
+    "medium",
+    "What is unusual about the student who studied for 8 hours?",
+    [
+      [
+        "The student studied less than anyone else",
+        "Several others studied for fewer hours.",
+      ],
+      ["The score is the highest in the group", "It is one of the lower ones."],
+      [
+        "The student has no score on the plot at all, only hours",
+        "The point is at 8 hours and 61.",
+      ],
+      ["The score is much lower than the pattern suggests", null],
+    ],
+    "C",
+    "The pattern suggests a score of about 86, and the point is at 61.",
+    "What score would you expect for 8 hours?",
+    study,
+  ),
+  question(
+    "describe",
+    4,
+    "medium",
+    "Which description of a scatterplot of house size and price would earn full credit?",
+    [
+      [
+        "“Price goes up when the size of the house goes up.”",
+        "This leaves out form, strength, and context.",
+      ],
+      ["“There is a strong, positive, linear association between size and price.”", null],
+      [
+        "“Bigger houses cost more because people want space.”",
+        "This explains and does not describe.",
+      ],
+      [
+        "“There is a strong, positive, linear correlation in this scatterplot.”",
+        "This has no context.",
+      ],
+    ],
+    "D",
+    "Give the direction, form, and strength, and name both variables. Mention unusual features if there are any.",
+    "Count the features, and look for the names of the variables.",
+  ),
+  question(
+    "axes",
+    3,
+    "hard",
+    "Which pair of variables could be shown in a scatterplot?",
+    [
+      ["Eye color and favorite food for 50 people", "Both are categorical."],
+      [
+        "Height for one group and arm span for another",
+        "Each point needs two values from the same person.",
+      ],
+      ["Height and arm span for 50 people", null],
+      ["The average height of 50 people", "This is only one number."],
+    ],
+    "A",
+    "A scatterplot needs two quantitative variables measured on the same individuals.",
+    "What two numbers would place one dot?",
+  ),
+  question(
+    "describe",
+    4,
+    "hard",
+    "A scatterplot of the age and height of people from 0 to 60 rises quickly and then levels off. How should its form be described?",
+    [
+      ["Nonlinear, since the pattern bends", null],
+      ["Negative, since it levels off", "Leveling off is not falling."],
+      ["There is no form, since it is not a line", "A curve is a form."],
+      ["Linear and positive, since it rises", "It does not rise at a steady rate."],
+    ],
+    "C",
+    "People grow quickly as children and then stop. A line would describe this badly.",
+    "Could one straight line follow the whole pattern?",
+  ),
+]);

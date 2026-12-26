@@ -1,0 +1,396 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-5-3",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Linear Regression Models",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Give the line an x, and it gives you a guess. Know when the guess is worth having."
+  },
+  "framework": null,
+  "contentRevision": "716a6d59babc7b6b",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-5-3",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Linear Regression Models",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-5-3-linear-regression-model",
+        "topicId": "stats-5-3",
+        "term": "Linear regression model",
+        "definition": "An equation, ŷ = a + bx, that predicts a response from an explanatory variable."
+      },
+      {
+        "id": "stats-5-3-predicted-value",
+        "topicId": "stats-5-3",
+        "term": "Predicted value",
+        "definition": "The value of the response that a model gives for an x, written ŷ."
+      },
+      {
+        "id": "stats-5-3-interpolation",
+        "topicId": "stats-5-3",
+        "term": "Interpolation",
+        "definition": "A prediction for an x inside the range of the data."
+      },
+      {
+        "id": "stats-5-3-extrapolation",
+        "topicId": "stats-5-3",
+        "term": "Extrapolation",
+        "definition": "A prediction for an x outside the range of the data."
+      }
+    ],
+    "sections": [
+      {
+        "id": "symbols",
+        "title": "The hat matters",
+        "conceptTitle": "The hat matters",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In ŷ = a + bx, a is the y-intercept, and b is the slope. The hat on ŷ means “predicted.” The real value is y, without a hat."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is better to use words. Write “predicted score = 41.6 + 3.2(hours),” and no one has to guess what x and y are."
+          }
+        ],
+        "takeaway": "ŷ is predicted. y is observed."
+      },
+      {
+        "id": "predict",
+        "title": "Make a prediction",
+        "conceptTitle": "Make a prediction",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A model for the price of a pizza is: predicted price = 2 + 0.9(diameter). For a 14-inch pizza, the prediction is 2 + 0.9(14) = $14.60."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is a prediction and not a promise. Some 14-inch pizzas cost $13, and some cost $17. The line gives a typical value for that x."
+          },
+          {
+            "type": "order",
+            "title": "From question to answer",
+            "prompt": "How much would the model charge for a 10-inch pizza? Put the steps in order.",
+            "steps": [
+              "Check that 10 is inside the range of the data.",
+              "Put 10 in for the diameter: 2 + 0.9(10).",
+              "Multiply, and then add: 2 + 9 = 11.",
+              "Answer in context: the predicted price is $11."
+            ],
+            "why": "The first step is the one that students skip."
+          }
+        ],
+        "takeaway": "Substitute, calculate, and name the units."
+      },
+      {
+        "id": "range",
+        "title": "Inside or outside?",
+        "conceptTitle": "Inside or outside?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A prediction for an x inside the range of the data is interpolation. A prediction for an x outside of it is extrapolation, and the farther out you go, the less you can trust it."
+          },
+          {
+            "type": "sort",
+            "title": "Interpolation or extrapolation?",
+            "prompt": "The model was made from children aged 2 to 10. Sort each prediction.",
+            "bins": [
+              "Interpolation",
+              "Extrapolation"
+            ],
+            "items": [
+              {
+                "text": "The height of a child of 6",
+                "bin": 0,
+                "why": "6 is between 2 and 10."
+              },
+              {
+                "text": "The height of an adult of 45",
+                "bin": 1,
+                "why": "People stop growing. The line does not."
+              },
+              {
+                "text": "The height of a child of 9 and a half",
+                "bin": 0,
+                "why": "It is just inside."
+              },
+              {
+                "text": "The height of a newborn baby",
+                "bin": 1,
+                "why": "0 is less than 2."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Do not trust a line where it has no data."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Explain the danger",
+        "body": "A model from data on days 1 to 30 predicts that a sunflower will be 21 feet tall on day 300.",
+        "transferQuestion": "Write two sentences that explain why this should not be trusted.",
+        "feedback": "“Day 300 is far outside the days that were used, 1 to 30, so this is extrapolation. The plant may stop growing or die long before then, and the linear pattern would not continue.” Name the range, and give a reason that fits the context."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "albert-5"
+    ],
+    "summary": "Give the line an x, and it gives you a guess. Know when the guess is worth having.",
+    "minutes": 6,
+    "learningGoals": [
+      "5.3.A Calculate a predicted response value using a linear regression model."
+    ],
+    "bigIdea": "ŷ = a + bx predicts a response. Trust it only for values of x like the ones that made it.",
+    "context": "If a scatterplot looks linear, a line can stand in for the whole cloud."
+  },
+  "bankPath": "stats/banks/stats-5-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Statistics Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 5 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -12,7 +12,7 @@ const writing = async (folder, unit) =>
 const UNITS = {
   bio: { folder: "ap-biology", topics: { 1: 7, 2: 10, 3: 5, 4: 6 } },
   gov: { folder: "ap-us-government", topics: { 1: 9, 2: 15, 3: 13, 4: 10, 5: 13 } },
-  stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15, 4: 10 } },
+  stats: { folder: "ap-statistics", topics: { 1: 13, 2: 12, 3: 15, 4: 10, 5: 5 } },
   hug: { folder: "ap-human-geography", topics: { 1: 7, 2: 12, 3: 8 } },
   lang: { folder: "ap-english-language", topics: { 1: 3, 2: 3, 3: 4, 4: 4 } },
   lit: { folder: "ap-english-literature", topics: { 1: 5, 2: 6, 3: 5 } },
@@ -120,6 +120,15 @@ const KEYS = {
   "stats-4-7-q04": Math.sqrt(144 / 36 + 225 / 45),
   "stats-4-10-q01": 6 / 2.4,
   "stats-4-10-q04": 5 / Math.sqrt(100 / 50 + 100 / 50),
+  "stats-5-3-q01": 2 + 0.9 * 14,
+  "stats-5-3-q05": 1.5 * (8 - 4),
+  "stats-5-3-q07": (78 - 30) / 4,
+  "stats-5-4-q01": 27 - 24,
+  "stats-5-4-q04": 28 - (12 + 3 * 6),
+  "stats-5-4-q08": 310000 + 15000,
+  "stats-5-5-q03": (-0.8) ** 2,
+  "stats-5-5-q07": Math.sqrt(0.81),
+  "stats-5-5-q08": 50 - 3 * 10,
 };
 
 // Keys that are rounded in the choices.
