@@ -8,7 +8,8 @@ export const unit = {
   courseId: "lang",
   number: 5,
   title: "Coherence and Word Choice",
-  period: "Skills 5.A, 5.B, 6.A, 6.B, 7.A, and 8.A",
+  // CED: Skills 5.A, 5.B, 6.A, 6.B, 7.A, and 8.A.
+  period: "Paragraphs, transitions, and exact words",
   status: "ready",
   description:
     "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",

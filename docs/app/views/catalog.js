@@ -317,6 +317,13 @@ export function unitPage(data, peekAttempt = () => null) {
       : `/unit/${unit.id}?section=practice`;
   const modes = [
     {
+      title: "Lessons",
+      icon: "book",
+      text: "Read and practice, one topic at a time.",
+      path: `/unit/${unit.id}?section=learn`,
+      available: unit.topicCount > 0,
+    },
+    {
       title: "Practice Test",
       icon: "clipboard",
       text: test
@@ -363,13 +370,6 @@ export function unitPage(data, peekAttempt = () => null) {
           : `/unit/${unit.id}?section=writing`,
       available: writing.length > 0,
     },
-    {
-      title: "Lessons",
-      icon: "book",
-      text: "Read and practice, one topic at a time.",
-      path: `/unit/${unit.id}?section=learn`,
-      available: unit.topicCount > 0,
-    },
     ...(unit.hasGuide
       ? [
           {
@@ -389,8 +389,8 @@ export function unitPage(data, peekAttempt = () => null) {
         ]
       : []),
   ];
+  // Show what a student can open now, and say nothing about the rest.
   const open = modes.filter((mode) => mode.available && !mode.pending);
-  const waiting = modes.filter((mode) => !mode.available || mode.pending);
   const [, low, high] = (unit.period || "").match(/(\d+)\s*[–-]\s*(\d+)\s*%/) || [];
   return `<div class="container unit-hub" data-cover="${coverKind(unit.courseId)}">${breadcrumbs(crumbs)}
     <header class="study-heading"><p class="unit-kicker">Unit ${unit.number}<span>${high ? `${low}–${high}% of the exam` : esc(unit.period)}</span></p>
@@ -407,7 +407,6 @@ export function unitPage(data, peekAttempt = () => null) {
             .join("")}</nav>`
         : ""
     }
-    ${waiting.length ? `<p class="hub-waiting">Not ready for this unit yet: ${waiting.map((mode) => (mode.pending ? `<a href="#${esc(mode.path)}">${mode.title}</a>` : mode.title)).join(", ")}.</p>` : ""}
     <section id="learn" class="hub-section" aria-labelledby="learn-title">
     <div class="section-heading"><h2 id="learn-title">Topics</h2>${topics.length ? link(`/print?course=${encodeURIComponent(unit.courseId)}&kind=unit&unit=${encodeURIComponent(unit.id)}`, "Print topics", "text-link") : ""}</div>
       <div class="topic-list">${topics

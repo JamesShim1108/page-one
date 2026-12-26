@@ -8,7 +8,8 @@ export const unit = {
   courseId: "lang",
   number: 4,
   title: "Introductions, Conclusions, and Methods",
-  period: "Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C",
+  // CED: Skills 1.A, 2.A, 3.B, 4.B, 5.C, and 6.C.
+  period: "Openings, endings, and comparisons",
   status: "ready",
   description:
     "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",

@@ -8,7 +8,8 @@ export const unit = {
   courseId: "lang",
   number: 8,
   title: "Style for an Audience",
-  period: "Skills 1.B, 2.B, 7.A, 7.B, 8.A, and 8.B",
+  // CED: Skills 1.B, 2.B, 7.A, 7.B, 8.A, and 8.B.
+  period: "Shared comparisons, irony, and asides",
   status: "ready",
   description:
     "Borrow a comparison that your audience already owns, tell a mask from a face, and put every phrase beside the word it describes.",

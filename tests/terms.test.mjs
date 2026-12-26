@@ -250,18 +250,14 @@ test("all unit hubs put modes first and never make unavailable practice clickabl
     const unit = data(`world/units/world-${number}.json`);
     const html = unitPage(unit);
     assert.ok(html.indexOf('aria-label="Unit study modes"') < html.indexOf('id="learn"'));
-    // Each mode is either a card that opens or is named as not ready. None is left out.
-    const [, waiting = ""] = html.match(/Not ready for this unit yet: (.*?)<\/p>/) || [];
-    for (const title of [
-      "Practice Test",
-      "Practice Quiz",
-      "Terms",
-      "Writing Practice",
-      "Lessons",
-    ])
-      assert.notEqual(html.includes(`<h2>${title}</h2>`), waiting.includes(title), title);
-    assert.ok(html.includes(`href="#/terms/world-${number}"`));
-    if (!unit.unit.practiceTest) assert.ok(waiting.includes("Practice Test"));
+    // A mode that has nothing in it yet is left out, so no card leads to an empty page.
+    assert.equal(
+      html.includes("<h2>Practice Test</h2>"),
+      Boolean(unit.unit.practiceTest),
+    );
+    assert.equal(html.includes("<h2>Terms</h2>"), unit.unit.termSets.length > 0);
+    assert.equal(html.includes("<h2>Lessons</h2>"), unit.unit.topicCount > 0);
+    assert.doesNotMatch(html, /Not ready for this unit yet/);
     if (unit.unit.practiceTest)
       assert.ok(html.includes(`href="#/quiz/${unit.unit.practiceTest.id}"`));
     assert.equal(unit.unit.termSets.length, number <= 2 ? 2 : 0);

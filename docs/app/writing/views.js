@@ -315,7 +315,7 @@ export function writingPage(data, store) {
     : "";
   return `<div class="container writing-page">${breadcrumbs(contextCrumbs(data, "Writing practice"))}
     <header class="writing-head"><p class="eyebrow">Unit ${unit.number}</p>
-      <h1>${esc(quiz.headline)}</h1><p class="writing-meta">${typeLabel(quiz)}${fields.length > 1 ? ` · ${fields.length} parts` : ""} · No timer</p>
+      ${quiz.exerciseType === "frq" ? `<h1>${esc(quiz.title)}</h1><p class="lede">${esc(quiz.headline)}</p>` : `<h1>${esc(quiz.headline)}</h1>`}<p class="writing-meta">${typeLabel(quiz)}${fields.length > 1 ? ` · ${fields.length} parts` : ""} · No timer</p>
     </header>
     <div class="writing-layout"><div class="writing-paper">
       ${promptContext(quiz, "writing-context--wide")}

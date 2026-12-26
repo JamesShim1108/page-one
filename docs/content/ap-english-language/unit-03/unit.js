@@ -8,7 +8,8 @@ export const unit = {
   courseId: "lang",
   number: 3,
   title: "Evidence and a Line of Reasoning",
-  period: "Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C",
+  // CED: Skills 3.A, 4.A, 5.A, 5.C, 6.A, and 6.C.
+  period: "Reasons that build on one another",
   status: "ready",
   description:
     "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",

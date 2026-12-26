@@ -8,7 +8,8 @@ export const unit = {
   courseId: "lang",
   number: 1,
   title: "The Rhetorical Situation and Claims",
-  period: "Skills 1.A, 3.A, and 4.A",
+  // CED: Skills 1.A, 3.A, and 4.A.
+  period: "Who is speaking, to whom, and why",
   status: "ready",
   description:
     "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
