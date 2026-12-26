@@ -51,7 +51,7 @@ function skillBreakdownView(result) {
     .map((skill) => {
       const percent = Math.round((skill.correct / Math.max(skill.total, 1)) * 100);
       const reasoning = Object.values(skill.reasoning || {})
-        .map((item) => `${esc(item.label)} ${item.correct}/${item.total}`)
+        .map((item) => `${esc(item.label)} ${item.correct} of ${item.total}`)
         .join(" · ");
       const status =
         skill.total < 2

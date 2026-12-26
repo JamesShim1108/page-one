@@ -194,8 +194,8 @@ async function selectPage(route, data, generation) {
       : {
           html: () =>
             emptyPage(
-              "Let’s get you back on track.",
-              "We couldn’t find that page. Pick a course to continue.",
+              "We can’t find that page.",
+              "The link may be old. Pick a course to continue.",
             ),
           title: "Page not found",
           description: "Choose a course to continue studying.",

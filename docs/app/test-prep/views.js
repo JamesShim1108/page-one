@@ -1,6 +1,7 @@
 // PSAT/SAT prep HTML: the test-selection page, one page per test, and the item
 // renderer shared by every future practice mode. Views return strings and
 // escape all authored text.
+import { keepShortMath } from "../math/typeset.js";
 import { curlQuotes, dashes } from "../typography.js";
 import { escapeHtml as esc, link, arrow, badge, breadcrumbs } from "../ui.js";
 import { CHOICE_IDS, GRID_IN, NOT_AFFILIATED, scaleLabel } from "./engine.js";
@@ -654,13 +655,6 @@ function shapesSvg(figure) {
     .join("");
   return `<svg class="tp-figure-svg tp-figure-shapes" viewBox="0 0 ${fmt(width)} ${fmt(height)}" role="img" aria-label="${esc(figure.alt)}">${polygons}${segments}${circles}${marks}${points}${labels}</svg>`;
 }
-
-// Short statements such as "y ≥ 10" and "f(2) = 5" stay on one line.
-export const keepShortMath = (text) =>
-  String(text).replace(
-    /(?<![/+−·×-] ?)\b([a-z]|[a-zA-Z]\([^\s()]{1,3}\)) ([=<>≤≥]) (−?[\d.,/]*\d)(?!\d|[(²³a-z]| ?[+−/·×])/g,
-    "$1\u00a0$2\u00a0$3",
-  );
 
 export function figureView(figure) {
   if (!figure) return "";

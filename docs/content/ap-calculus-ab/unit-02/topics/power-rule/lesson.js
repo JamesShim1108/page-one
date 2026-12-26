@@ -67,7 +67,7 @@ export const lesson = build("2.5", {
       [
         table(
           "Rewrite, differentiate, rewrite back",
-          ["f(x)", "As a power", "f′(x) by the rule", "Without negative exponents"],
+          ["f(x)", "As a power", "f′(x)", "Rewritten"],
           [
             ["1/x³", "x⁻³", "−3x⁻⁴", "−3/x⁴"],
             ["√x", "x^(1/2)", "(1/2)x^(−1/2)", "1/(2√x)"],

@@ -185,10 +185,11 @@ function tableScrolls(columns, rows) {
   const lines = [columns, ...rows].map((line) =>
     columns.map((_, index) => String(line[index] ?? "")),
   );
+  // Stacked fractions and raised exponents are narrower than their plain text.
+  const width = (word) =>
+    /[/^]/.test(word) ? word.replace(/[()^]/g, "").length * 0.7 : word.length;
   const longestWord = (index) =>
-    Math.max(
-      ...lines.flatMap((line) => line[index].split(/[\s–-]+/).map((word) => word.length)),
-    );
+    Math.max(...lines.flatMap((line) => line[index].split(/[\s–-]+/).map(width)));
   const narrowest = columns.reduce(
     (sum, _, index) => sum + longestWord(index) + PADDING,
     0,

@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
+import { keepShortMath } from "../docs/app/math/typeset.js";
 import { parseRoute } from "../docs/app/router.js";
 import { createContentStore } from "../docs/app/content-store.js";
 import {
@@ -23,7 +24,6 @@ import {
 } from "../docs/app/test-prep/engine.js";
 import {
   itemView,
-  keepShortMath,
   testPrepIndexPage,
   testPrepTestPage,
 } from "../docs/app/test-prep/views.js";
