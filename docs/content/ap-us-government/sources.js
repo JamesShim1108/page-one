@@ -110,4 +110,47 @@ export const sources = [
     url: "https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/",
     note: "The poll results in the graphs and tables on trust in government.",
   },
+  {
+    id: "fiveable-5",
+    label: "Fiveable: AP U.S. Government Unit 5 review",
+    url: "https://fiveable.me/ap-gov/unit-5",
+    note: "Checked for the topics that students miss most.",
+  },
+  {
+    id: "albert-5",
+    label: "Albert: AP U.S. Government Unit 5 cheat sheet",
+    url: "https://www.albert.io/blog/ap-us-government-and-politics-unit-5-cheat-sheet/",
+    note: "Checked for common mistakes on elections and campaign finance.",
+  },
+  {
+    id: "princeton",
+    label: "The Princeton Review: Guide to the AP U.S. Government and Politics Exam",
+    url: "https://www.princetonreview.com/college-advice/ap-us-government-exam",
+    note: "Its topic list was compared with this course.",
+  },
+  {
+    id: "census-2024",
+    label: "U.S. Census Bureau: Voting and Registration in the Election of November 2024",
+    url: "https://www.census.gov/library/publications/2026/demo/p20-590.html",
+    note: "Voting rates by age and education, and the reasons that people gave for not voting.",
+  },
+  {
+    id: "turnout",
+    label: "Ballotpedia: Voter turnout in United States elections",
+    url: "https://ballotpedia.org/Voter_turnout_in_United_States_elections",
+    note: "National turnout from 2002 to 2024, from the U.S. Elections Project and the University of Florida Election Lab.",
+  },
+  {
+    id: "nrsc",
+    label: "Federal Election Commission: NRSC v. FEC (June 30, 2026)",
+    url: "https://www.fec.gov/updates/supreme-court-finds-limits-on-coordinated-party-expenditures-unconstitutional-in-nrsc-v-fec-609-us-____2026/",
+    note: "The ruling on spending by parties together with their candidates.",
+  },
+  {
+    id: "midterm-seats",
+    label:
+      "The American Presidency Project: Seats in Congress Gained or Lost by the President’s Party in Midterm Elections",
+    url: "https://www.presidency.ucsb.edu/statistics/data/seats-congress-gainedlost-the-presidents-party-mid-term-elections",
+    note: "House results from 1994 to 2022. The 2026 figure uses the results that NBC News reported in December 2026.",
+  },
 ];

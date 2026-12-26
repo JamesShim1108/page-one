@@ -18,19 +18,390 @@
     "number": 5,
     "title": "Political Participation",
     "period": "AP Exam weighting 20–27%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Who votes and why, how parties and interest groups work, and what money and media do to elections.",
+    "quizzes": [
+      {
+        "id": "gov-5-practice",
+        "courseId": "gov",
+        "unitId": "gov-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "gov-5-6",
+            "questionIds": [
+              "gov-5-6-q03"
+            ]
+          },
+          {
+            "topicId": "gov-5-1",
+            "questionIds": [
+              "gov-5-1-q02"
+            ]
+          },
+          {
+            "topicId": "gov-5-8",
+            "questionIds": [
+              "gov-5-8-q02"
+            ]
+          },
+          {
+            "topicId": "gov-5-2",
+            "questionIds": [
+              "gov-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-11",
+            "questionIds": [
+              "gov-5-11-q03"
+            ]
+          },
+          {
+            "topicId": "gov-5-5",
+            "questionIds": [
+              "gov-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-9",
+            "questionIds": [
+              "gov-5-9-q02"
+            ]
+          },
+          {
+            "topicId": "gov-5-3",
+            "questionIds": [
+              "gov-5-3-q05"
+            ]
+          },
+          {
+            "topicId": "gov-5-12",
+            "questionIds": [
+              "gov-5-12-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-4",
+            "questionIds": [
+              "gov-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-8",
+            "questionIds": [
+              "gov-5-8-q05"
+            ]
+          },
+          {
+            "topicId": "gov-5-6",
+            "questionIds": [
+              "gov-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "gov-5-7",
+            "questionIds": [
+              "gov-5-7-q05"
+            ]
+          },
+          {
+            "topicId": "gov-5-10",
+            "questionIds": [
+              "gov-5-10-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-13",
+            "questionIds": [
+              "gov-5-13-q03"
+            ]
+          },
+          {
+            "topicId": "gov-5-9",
+            "questionIds": [
+              "gov-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "gov-5-11",
+            "questionIds": [
+              "gov-5-11-q04"
+            ]
+          },
+          {
+            "topicId": "gov-5-1",
+            "questionIds": [
+              "gov-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "gov-5-2",
+            "questionIds": [
+              "gov-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "gov-5-5",
+            "questionIds": [
+              "gov-5-5-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "gov-5-1-quiz",
+        "title": "Voting Rights and Models of Voting Behavior topic quiz"
+      },
+      {
+        "id": "gov-5-2-quiz",
+        "title": "Voter Turnout topic quiz"
+      },
+      {
+        "id": "gov-5-3-quiz",
+        "title": "Political Parties topic quiz"
+      },
+      {
+        "id": "gov-5-4-quiz",
+        "title": "How and Why Political Parties Change and Adapt topic quiz"
+      },
+      {
+        "id": "gov-5-5-quiz",
+        "title": "Third-Party Politics topic quiz"
+      },
+      {
+        "id": "gov-5-6-quiz",
+        "title": "Interest Groups Influencing Policymaking topic quiz"
+      },
+      {
+        "id": "gov-5-7-quiz",
+        "title": "Groups Influencing Policy Outcomes topic quiz"
+      },
+      {
+        "id": "gov-5-8-quiz",
+        "title": "Electing a President topic quiz"
+      },
+      {
+        "id": "gov-5-9-quiz",
+        "title": "Congressional Elections topic quiz"
+      },
+      {
+        "id": "gov-5-10-quiz",
+        "title": "Modern Campaigns topic quiz"
+      },
+      {
+        "id": "gov-5-11-quiz",
+        "title": "Campaign Finance topic quiz"
+      },
+      {
+        "id": "gov-5-12-quiz",
+        "title": "The Media topic quiz"
+      },
+      {
+        "id": "gov-5-13-quiz",
+        "title": "Changing Media topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "gov-5-1",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Voting Rights and Models of Voting Behavior",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Who may vote, how that changed, and four ways that voters make up their minds."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "gov-5-frq-1",
+        "title": "Who shows up?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "gov-5-frq-2",
+        "title": "The bank and the ballot question",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "gov-5-frq-3",
+        "title": "Water in the valley",
+        "partCount": 3,
+        "points": 3,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "gov-5-frq-4",
+        "title": "Do interest groups help democracy?",
+        "partCount": 4,
+        "points": 6,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "gov-5-1",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Voting Rights and Models of Voting Behavior",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Who may vote, how that changed, and four ways that voters make up their minds."
+    },
+    {
+      "id": "gov-5-2",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 2,
+      "code": "5.2",
+      "title": "Voter Turnout",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Even in a big year, about one eligible person in three stays home. Here is who, and why."
+    },
+    {
+      "id": "gov-5-3",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 3,
+      "code": "5.3",
+      "title": "Political Parties",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Parties connect what voters want with what the government does. They are one of four links that do so."
+    },
+    {
+      "id": "gov-5-4",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 4,
+      "code": "5.4",
+      "title": "How and Why Political Parties Change and Adapt",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Party leaders once chose the candidates in private. Now candidates run on their own, and parties run to keep up."
+    },
+    {
+      "id": "gov-5-5",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 5,
+      "code": "5.5",
+      "title": "Third-Party Politics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "In 1992, almost one voter in five chose Ross Perot. He won no electoral votes. The reason is in the rules."
+    },
+    {
+      "id": "gov-5-6",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 6,
+      "code": "5.6",
+      "title": "Interest Groups Influencing Policymaking",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "How organized groups get a hearing in Washington, and why some are heard more than others."
+    },
+    {
+      "id": "gov-5-7",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 7,
+      "code": "5.7",
+      "title": "Groups Influencing Policy Outcomes",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Movements, single-issue groups, and agencies all push on policy. See how each one does it, and when it works."
+    },
+    {
+      "id": "gov-5-8",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 8,
+      "code": "5.8",
+      "title": "Electing a President",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "From a primary in winter to 270 electoral votes in November, and the argument over whether it should work this way."
+    },
+    {
+      "id": "gov-5-9",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 9,
+      "code": "5.9",
+      "title": "Congressional Elections",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Many Americans say that Congress does a bad job. Then they send the same people back."
+    },
+    {
+      "id": "gov-5-10",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 10,
+      "code": "5.10",
+      "title": "Modern Campaigns",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Consultants, data, years of fund-raising, and posts aimed at you: what campaigns have become."
+    },
+    {
+      "id": "gov-5-11",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 11,
+      "code": "5.11",
+      "title": "Campaign Finance",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Is spending money a form of speech? The Supreme Court’s answer shapes every campaign."
+    },
+    {
+      "id": "gov-5-12",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 12,
+      "code": "5.12",
+      "title": "The Media",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "The media seldom tell people what to think. They have a great deal to do with what people think about."
+    },
+    {
+      "id": "gov-5-13",
+      "courseId": "gov",
+      "unitId": "gov-5",
+      "order": 13,
+      "code": "5.13",
+      "title": "Changing Media",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Three networks once gave most Americans the same evening news. Now each person can build a private one."
+    }
+  ]
 }
