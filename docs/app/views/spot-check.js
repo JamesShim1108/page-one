@@ -50,7 +50,7 @@ export function spotCheckView(question) {
 }
 
 export function recallView(takeaway) {
-  return `<details class="recall"><summary>Pause. What was the main point? <span>Say it, then check.</span></summary><p class="note"><strong>Remember:</strong> ${takeaway}</p></details>`;
+  return `<details class="recall"><summary>Pause. What was the main point? <span>Say it, then check.</span></summary><p class="note">${takeaway}</p></details>`;
 }
 
 // One listener serves every lesson, because sections are redrawn with the page.

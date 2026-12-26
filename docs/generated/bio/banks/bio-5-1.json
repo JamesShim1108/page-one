@@ -1,0 +1,589 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-1",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Meiosis",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+  },
+  "framework": null,
+  "contentRevision": "7e425efc5e306675",
+  "questions": [
+    {
+      "id": "bio-5-1-q01",
+      "topicId": "bio-5-1",
+      "concept": "half",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A human body cell has 46 chromosomes. How many does a human egg cell have?",
+      "choices": [
+        "46",
+        "23",
+        "92",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Meiosis makes haploid cells, with one chromosome from each pair. When an egg and a sperm meet, 23 and 23 make 46 again.",
+      "choiceExplanations": [
+        "A fertilized egg would then have 92.",
+        "Meiosis makes haploid cells, with one chromosome from each pair. When an egg and a sperm meet, 23 and 23 make 46 again.",
+        "Meiosis lowers the number. It does not raise it.",
+        "The number is cut in half once, and not twice."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about what the number has to be after the egg is fertilized.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-1-q02",
+      "topicId": "bio-5-1",
+      "concept": "first",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What separates in anaphase I of meiosis?",
+      "choices": [
+        "The two strands of each DNA molecule",
+        "The nucleus and the cytoplasm",
+        "Sister chromatids",
+        "Homologous chromosomes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In anaphase I, the two members of each pair go to opposite ends. Each one still has two sister chromatids.",
+      "choiceExplanations": [
+        "DNA strands separate when DNA is copied, before meiosis begins.",
+        "The cytoplasm divides later, in cytokinesis.",
+        "These stay together until anaphase II.",
+        "In anaphase I, the two members of each pair go to opposite ends. Each one still has two sister chromatids."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The first division breaks up pairs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-1-q03",
+      "topicId": "bio-5-1",
+      "concept": "second",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which list gives the products of one complete round of meiosis in an animal cell?",
+      "choices": [
+        "Four haploid cells",
+        "Two haploid cells",
+        "Four diploid cells",
+        "Two diploid cells"
+      ],
+      "correctAnswer": 0,
+      "explanation": "One round of copying is followed by two divisions, so one diploid cell gives four cells, each with one set.",
+      "choiceExplanations": [
+        "One round of copying is followed by two divisions, so one diploid cell gives four cells, each with one set.",
+        "This is only the end of meiosis I.",
+        "The number of chromosomes is halved.",
+        "This describes mitosis."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the divisions, and then count the sets.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-1-q04",
+      "topicId": "bio-5-1",
+      "concept": "first",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "You look at a dividing cell through a microscope. Pairs of homologous chromosomes stand side by side across the middle. Which stage is it?",
+      "choices": [
+        "Metaphase II",
+        "Metaphase of mitosis",
+        "Metaphase I",
+        "Prophase II"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Only in metaphase I do homologous pairs line up together. In mitosis and in meiosis II, the chromosomes stand one behind another.",
+      "choiceExplanations": [
+        "In metaphase II, the chromosomes stand in single file.",
+        "Homologous chromosomes do not pair up in mitosis.",
+        "Only in metaphase I do homologous pairs line up together. In mitosis and in meiosis II, the chromosomes stand one behind another.",
+        "The pairs have already been separated by then."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Are they in pairs or in single file?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-5-1-q05",
+      "topicId": "bio-5-1",
+      "concept": "half",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A cell with 8 chromosomes (2n = 8) enters meiosis. How many chromosomes, and how many chromatids, are in each cell at the end of meiosis I?",
+      "choices": [
+        "8 chromosomes and 16 chromatids",
+        "4 chromosomes and 4 chromatids",
+        "8 chromosomes and 8 chromatids",
+        "4 chromosomes, with 8 chromatids in all"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each cell gets one of each pair, which makes 4. Every chromosome still has two sister chromatids, which makes 8.",
+      "choiceExplanations": [
+        "These are the numbers before the first division.",
+        "The sister chromatids have not separated yet.",
+        "The first division sends only one of each pair to each cell.",
+        "Each cell gets one of each pair, which makes 4. Every chromosome still has two sister chromatids, which makes 8."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count centromeres for chromosomes. Then ask whether the chromatids have come apart.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-1-q06",
+      "topicId": "bio-5-1",
+      "concept": "compare",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which statement is true of both mitosis and meiosis II?",
+      "choices": [
+        "Homologous chromosomes pair up.",
+        "Sister chromatids are pulled apart.",
+        "The number of chromosome sets is halved.",
+        "The cells that divide are always diploid."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Meiosis II works much like mitosis. The chromosomes line up in single file, and their chromatids separate.",
+      "choiceExplanations": [
+        "This happens only in prophase I.",
+        "Meiosis II works much like mitosis. The chromosomes line up in single file, and their chromatids separate.",
+        "That takes place in meiosis I.",
+        "A cell that enters meiosis II is haploid."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The second division of meiosis looks a lot like mitosis. What do they share?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-1-q07",
+      "topicId": "bio-5-1",
+      "concept": "compare",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A student claims, “Meiosis II is what cuts the number of chromosomes in half.” Which response is best?",
+      "choices": [
+        "The student is right, because meiosis II makes four cells.",
+        "The student is right, because the chromatids separate in meiosis II.",
+        "The student is wrong, because the homologous pairs had already been separated in meiosis I.",
+        "The student is wrong, because the DNA is copied again before meiosis II."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A cell becomes haploid when homologous chromosomes go to different cells. This is finished by the end of meiosis I.",
+      "choiceExplanations": [
+        "The number of cells is not the number of chromosomes in each one.",
+        "Separating chromatids does not change the number of sets.",
+        "A cell becomes haploid when homologous chromosomes go to different cells. This is finished by the end of meiosis I.",
+        "The DNA is not copied between the two divisions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When does a cell stop having two of each kind?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-1-q08",
+      "topicId": "bio-5-1",
+      "concept": "second",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A drug stops the proteins at the centromere from breaking down, so that sister chromatids cannot come apart. A cell treated with it begins meiosis. What is the first step that will fail?",
+      "choices": [
+        "Anaphase II",
+        "Anaphase I",
+        "The pairing of homologous chromosomes",
+        "Copying the DNA before meiosis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Anaphase I separates homologous chromosomes and leaves the chromatids joined. The cell needs to break those centromere proteins only in anaphase II.",
+      "choiceExplanations": [
+        "Anaphase I separates homologous chromosomes and leaves the chromatids joined. The cell needs to break those centromere proteins only in anaphase II.",
+        "Sister chromatids stay together in anaphase I in any case.",
+        "This comes before any chromosomes are pulled apart.",
+        "The drug acts on the centromere and not on copying."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Go through the steps, and stop at the first one that needs chromatids to come apart.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-1-q09",
+      "topicId": "bio-5-1",
+      "concept": "half",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "In a certain insect, a body cell in G1 contains 6 units of DNA. How much DNA is in one of its sperm cells?",
+      "choices": [
+        "6 units",
+        "3 units",
+        "1.5 units",
+        "12 units"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The DNA doubles to 12 before meiosis. Two divisions then share it among four cells: 12 ÷ 4 = 3.",
+      "choiceExplanations": [
+        "This would be a full diploid amount.",
+        "The DNA doubles to 12 before meiosis. Two divisions then share it among four cells: 12 ÷ 4 = 3.",
+        "There are two divisions, but the DNA was doubled first.",
+        "A cell has this much only after it copies its DNA."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Double it once, and then halve it twice.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-1-q10",
+      "topicId": "bio-5-1",
+      "concept": "compare",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Skin cells of a plant were grown into a new plant by mitosis. Seeds from the same plant grew into other plants. Which prediction is best supported?",
+      "choices": [
+        "Both groups will be identical to the parent plant.",
+        "The plant grown from skin cells will have half the number of chromosomes.",
+        "The plants grown from seeds will have twice as many chromosomes.",
+        "The plants grown from seeds will differ more from the parent."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mitosis makes genetically identical cells, so the first plant is a copy. Meiosis and fertilization mix alleles, so the seedlings vary.",
+      "choiceExplanations": [
+        "Seeds come from egg and pollen cells, which are made by way of meiosis.",
+        "Mitosis keeps the number the same.",
+        "Fertilization brings back the usual number.",
+        "Mitosis makes genetically identical cells, so the first plant is a copy. Meiosis and fertilization mix alleles, so the seedlings vary."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which process makes copies, and which makes mixtures?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-5-1-quick",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-1",
+      "title": "Topic 5.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-5-1-q01",
+        "bio-5-1-q02",
+        "bio-5-1-q03"
+      ]
+    },
+    {
+      "id": "bio-5-1-quiz",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-1",
+      "title": "Meiosis topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-5-1-q04",
+        "bio-5-1-q05",
+        "bio-5-1-q06",
+        "bio-5-1-q07",
+        "bio-5-1-q08",
+        "bio-5-1-q09",
+        "bio-5-1-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "half": {
+      "id": "half",
+      "title": "Why the number has to be cut",
+      "section": "half",
+      "topicId": "bio-5-1"
+    },
+    "first": {
+      "id": "first",
+      "title": "Meiosis I: the pairs separate",
+      "section": "first",
+      "topicId": "bio-5-1"
+    },
+    "second": {
+      "id": "second",
+      "title": "Meiosis II: the copies separate",
+      "section": "second",
+      "topicId": "bio-5-1"
+    },
+    "compare": {
+      "id": "compare",
+      "title": "Side by side",
+      "section": "compare",
+      "topicId": "bio-5-1"
+    }
+  },
+  "assets": {}
+}

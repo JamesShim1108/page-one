@@ -1,0 +1,448 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-5",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Environmental Effects on Phenotype",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Same genes, different results. Your DNA is less like a blueprint and more like a set of instructions that begins, “If it is cold...”"
+  },
+  "framework": null,
+  "contentRevision": "40273f5555560744",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-5-5",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Environmental Effects on Phenotype",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-5-5-phenotypic-plasticity",
+        "topicId": "bio-5-5",
+        "term": "Phenotypic plasticity",
+        "definition": "The ability of one genotype to produce different phenotypes in different conditions."
+      },
+      {
+        "id": "bio-5-5-gene-expression",
+        "topicId": "bio-5-5",
+        "term": "Gene expression",
+        "definition": "The process by which the information in a gene is used to make a product."
+      }
+    ],
+    "sections": [
+      {
+        "id": "same",
+        "title": "One genotype, many phenotypes",
+        "conceptTitle": "One genotype, many phenotypes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Identical twins begin with the same DNA. By the age of fifty, they do not weigh the same, and their skin may not have the same number of wrinkles. The ability of one genotype to give different phenotypes is called phenotypic plasticity."
+          },
+          {
+            "type": "paragraph",
+            "text": "It works through gene expression. Light, food, temperature, and even the presence of other organisms can turn genes up or down, or change how well their proteins work."
+          },
+          {
+            "type": "callout",
+            "title": "This is not evolution",
+            "text": "A hare that turns white in winter has the same alleles that it had in summer. Evolution is a change in the alleles of a population over generations."
+          }
+        ],
+        "takeaway": "The DNA stays the same. Its expression changes."
+      },
+      {
+        "id": "cases",
+        "title": "Four cases worth knowing",
+        "conceptTitle": "Four cases worth knowing",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-fur-temperature",
+            "alt": "A number line of temperature from 25 to 38 degrees Celsius. Below 33 degrees, the enzyme works and the fur is black, as in the ears, nose, and feet. Above 33 degrees, no pigment is made and the fur is white, as on the back and belly.",
+            "caption": "An enzyme that works only when it is cool, in a Himalayan rabbit. Original drawing by Page One.",
+            "look": {
+              "ask": "Why is the rabbit black at the ears and white on its back?",
+              "answer": "Every cell has the same allele. The ears lose heat and stay below about 33 °C, so the enzyme works there. The back is too warm."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "Same genes, different results",
+            "columns": [
+              "Organism",
+              "What varies",
+              "What it changes"
+            ],
+            "rows": [
+              [
+                "Hydrangea",
+                "the pH of the soil",
+                "the color of the flowers"
+              ],
+              [
+                "Many turtles",
+                "the temperature of the nest",
+                "whether an egg becomes male or female"
+              ],
+              [
+                "Humans",
+                "sunlight",
+                "how much pigment the skin makes"
+              ],
+              [
+                "Arctic fox and snowshoe hare",
+                "the season",
+                "the color of the coat"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Genes or conditions?",
+            "prompt": "What explains the difference in each case?",
+            "bins": [
+              "Different alleles",
+              "Different conditions"
+            ],
+            "items": [
+              {
+                "text": "Two cuttings from one plant grow to different heights in sun and in shade.",
+                "bin": 1,
+                "why": "Cuttings share the same genotype."
+              },
+              {
+                "text": "Two pea plants in one pot have purple and white flowers.",
+                "bin": 0,
+                "why": "The conditions are the same, so look to the genes."
+              },
+              {
+                "text": "A person’s arm is darker than the skin under their watch.",
+                "bin": 1,
+                "why": "The cells are from one person."
+              },
+              {
+                "text": "A child of two brown-eyed parents has blue eyes.",
+                "bin": 0,
+                "why": "A recessive allele has come from each parent."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Name the condition, and then name what it does to a gene or a protein."
+      },
+      {
+        "id": "test",
+        "title": "How would you show it?",
+        "conceptTitle": "How would you show it?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep the genes the same, and change the conditions. In a famous series of experiments in California, researchers cut single yarrow plants into pieces and grew the pieces at different heights in the mountains. The same plant grew tall in one place and short in another."
+          },
+          {
+            "type": "order",
+            "title": "Plan the experiment",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Take many cuttings from one plant.",
+              "Divide them at random into groups.",
+              "Give each group one condition, and keep everything else the same.",
+              "Measure the trait in every plant.",
+              "Compare the means, with error bars."
+            ],
+            "why": "Because the genotype is the same in every group, a difference between the means must come from the conditions."
+          }
+        ],
+        "takeaway": "Hold the genes still, and move the world."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Real world",
+        "title": "Warmer sand",
+        "body": "On some beaches, nearly all of the sea turtles that hatch are now female. The eggs develop as females when the sand is warm.",
+        "transferQuestion": "Has the genetic makeup of the turtles changed? Why might scientists still worry?",
+        "feedback": "It has not. The same kinds of eggs are developing in warmer sand. They worry because a population needs males as well, and there may be too few of them to fertilize the eggs in the years to come."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "Same genes, different results. Your DNA is less like a blueprint and more like a set of instructions that begins, “If it is cold...”",
+    "minutes": 7,
+    "learningGoals": [
+      "5.5.A Explain how the same genotype can result in multiple phenotypes under different environmental conditions."
+    ],
+    "bigIdea": "Genes set out what is possible. The environment affects which of the possibilities you get.",
+    "context": "So far, a genotype has led straight to a phenotype. This short lesson adds the arrow that was missing."
+  },
+  "bankPath": "bio/banks/bio-5-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Biology Unit 5 review",
+      "url": "https://fiveable.me/ap-bio/unit-5",
+      "note": "Checked for common mistakes, such as treating a tan or a winter coat as evolution."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Biology Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-fur-temperature": {
+      "id": "bio-fur-temperature",
+      "title": "Temperature and fur color in a Himalayan rabbit",
+      "file": "content/ap-biology/assets/fur-temperature-1000.webp",
+      "width": 1000,
+      "height": 470,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/fur-temperature-640.webp",
+          "width": 640,
+          "height": 301
+        }
+      ]
+    }
+  }
+}

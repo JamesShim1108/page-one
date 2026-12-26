@@ -62,4 +62,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-biology-unit-4-cheat-sheet/",
     note: "Checked for coverage of the unit’s six topics and for exam tips.",
   },
+  {
+    id: "fiveable-5",
+    label: "Fiveable: AP Biology Unit 5 review",
+    url: "https://fiveable.me/ap-bio/unit-5",
+    note: "Checked for common mistakes, such as treating a tan or a winter coat as evolution.",
+  },
+  {
+    id: "albert-5",
+    label: "Albert: AP Biology Unit 5 cheat sheet",
+    url: "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
+    note: "Checked for coverage of the unit’s five topics and for exam tips.",
+  },
 ];

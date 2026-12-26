@@ -103,7 +103,7 @@ export function lessonPage(data, quizController) {
   const crumbs = contextCrumbs(data);
   crumbs[crumbs.length - 1] = [`Topic ${lesson.code}`];
   const sections = [
-    ["learn", "Lesson"],
+    ...lesson.sections.map((section) => [section.id, section.title.replace(/\.$/, "")]),
     ...(lesson.readingGuide ? [["reading-guide", "Reading guide"]] : []),
     ...(hasTerms ? [["terms", "Key terms"]] : []),
     ["connections", "Connections"],
@@ -115,9 +115,9 @@ export function lessonPage(data, quizController) {
   return `<div class="container reading-surface" data-reading-route="${esc(route)}" data-reading-revision="${esc(data.contentRevision || "")}">${breadcrumbs(crumbs)}<div class="lesson-grid">
     <aside class="lesson-nav" aria-label="Lesson sections">
       <details class="reading-nav-disclosure" open><summary>On this page</summary><div class="reading-nav-links">${sections.map(([id, label]) => navLink(id, label)).join("")}</div></details>${entry()}
+      ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions, untimed</p>` : ""}
       <details class="reading-settings-disclosure"><summary>Reading settings</summary>${readingSettingsPanel(data.readingPreferences, { compact: true })}</details>
       <p id="reading-position-status" class="muted" role="status" aria-live="polite"></p>
-      ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions, untimed</p>` : ""}
     </aside>
     <article><header class="lesson-head"><p class="unit-kicker">Topic ${esc(lesson.code)}<span>${esc(unit.title)}</span></p>
       <h1${/\S{15}/.test(lesson.title) ? ' class="has-long-word"' : ""}>${esc(lesson.title.replace(/War (?=I+\b)/g, "War\u00a0"))}</h1>${/^Unit \d+$/.test(lesson.period || "") ? "" : `<p class="date-line">${esc(lesson.period)}</p>`}<p class="lede">${esc(lesson.summary)}</p>

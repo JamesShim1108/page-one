@@ -103,7 +103,7 @@ function renderQuestion(question, index, { key = false, responseSpace = false } 
   const stimulusBlocks = (question.stimulusBlocks || [])
     .map((block) => {
       if (block.type === "callout")
-        return `<aside class="note"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
+        return `<aside class="note note--aside"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
       if (block.type === "list") {
         const tag = block.ordered ? "ol" : "ul";
         return `<${tag}>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</${tag}>`;
@@ -206,7 +206,7 @@ function printGivenBlock(block) {
   if (block.type === "paragraph") return `<p>${esc(block.text)}</p>`;
   if (block.type === "graph") return renderGraph(block);
   if (block.type === "callout")
-    return `<aside class="note"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
+    return `<aside class="note note--aside"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
   if (block.type === "list")
     return `<ul>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
   if (block.type === "table")

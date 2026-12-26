@@ -35,6 +35,11 @@ const kit = courseKit({
     4.4: "Feedback",
     4.5: "Cell Cycle",
     4.6: "Regulation of Cell Cycle",
+    5.1: "Meiosis",
+    5.2: "Meiosis and Genetic Diversity",
+    5.3: "Mendelian Genetics",
+    5.4: "Non-Mendelian Genetics",
+    5.5: "Environmental Effects on Phenotype",
   },
   frqStyle: {
     exam: "AP Biology",

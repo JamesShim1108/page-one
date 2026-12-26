@@ -1,0 +1,653 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-4",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Non-Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Pink flowers, blood type AB, color blindness, and genes that refuse to separate. Mendel’s ratios fail in ways that tell you something."
+  },
+  "framework": null,
+  "contentRevision": "895ae89f9fa7b4a0",
+  "questions": [
+    {
+      "id": "bio-5-4-q01",
+      "topicId": "bio-5-4",
+      "concept": "blend",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A red snapdragon is crossed with a white one, and all of the offspring are pink. What is this pattern called?",
+      "choices": [
+        "Codominance",
+        "Incomplete dominance",
+        "Sex linkage",
+        "Complete dominance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Neither allele hides the other, and the heterozygote falls between the two.",
+      "choiceExplanations": [
+        "Both colors would show fully, for example in patches.",
+        "Neither allele hides the other, and the heterozygote falls between the two.",
+        "Nothing here depends on sex.",
+        "The offspring would all be red or all be white."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is it a blend, or do both show at once?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-4-q02",
+      "topicId": "bio-5-4",
+      "concept": "blend",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A person with blood type AB has both A and B markers on their red blood cells. What does this show?",
+      "choices": [
+        "Incomplete dominance",
+        "Pleiotropy",
+        "Linkage",
+        "Codominance"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both alleles are expressed fully in the same person.",
+      "choiceExplanations": [
+        "The markers are not blended into something in between.",
+        "This is one gene with many different effects.",
+        "This is about two genes on one chromosome.",
+        "Both alleles are expressed fully in the same person."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Can you find each allele’s product by itself?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-4-q03",
+      "topicId": "bio-5-4",
+      "concept": "mother",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A trait is coded by a gene in mitochondrial DNA. A father has the trait, and the mother does not. Which of their children will have it?",
+      "choices": [
+        "None of them",
+        "Half of them",
+        "Only the sons",
+        "All of them"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nearly all of a child’s mitochondria come from the egg. The father’s are not passed on.",
+      "choiceExplanations": [
+        "Nearly all of a child’s mitochondria come from the egg. The father’s are not passed on.",
+        "These genes do not follow Mendel’s rules.",
+        "Mitochondria do not come with the Y chromosome.",
+        "This would be true if the mother had it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which gamete brings the mitochondria?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-4-q04",
+      "topicId": "bio-5-4",
+      "concept": "xlinked",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Red-green color blindness is X-linked and recessive. A woman who is a carrier has children with a man who has normal color vision. What is the chance that a son is color-blind?",
+      "choices": [
+        "1/4",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A son gets his only X from his mother. Half of her eggs carry the allele.",
+      "choiceExplanations": [
+        "This is the chance that any child is a color-blind son. The question is about sons only.",
+        "He gets his X from his mother, who is a carrier.",
+        "A son gets his only X from his mother. Half of her eggs carry the allele.",
+        "She has one normal allele as well."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where does a son’s X chromosome come from?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-4-q05",
+      "topicId": "bio-5-4",
+      "concept": "xlinked",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why are X-linked recessive traits more common in males (XY) than in females (XX)?",
+      "choices": [
+        "Males receive the allele from both parents.",
+        "The allele becomes dominant in males.",
+        "The Y chromosome carries an extra copy of the allele.",
+        "Males have no second X to hide the allele."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With only one X, a single recessive allele is enough to show. A female needs two.",
+      "choiceExplanations": [
+        "A male gets an X only from his mother.",
+        "The allele has not changed. There is only one of it.",
+        "The Y does not carry most of the genes that are on the X.",
+        "With only one X, a single recessive allele is enough to show. A female needs two."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What would have to be on the other X to hide it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-4-q06",
+      "topicId": "bio-5-4",
+      "concept": "linked",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What is the map distance between the two genes?",
+      "choices": [
+        "82 map units",
+        "18 map units",
+        "9 map units",
+        "41 map units"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The recombinants are the two small groups: 90 + 90 = 180 of 1,000, or 18%. One percent is one map unit.",
+      "choiceExplanations": [
+        "This is the share of parental types.",
+        "The recombinants are the two small groups: 90 + 90 = 180 of 1,000, or 18%. One percent is one map unit.",
+        "Add both recombinant groups.",
+        "This is only one of the parental groups."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the two rare groups, add them, and divide by the total.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Offspring of a fly that is heterozygous for both genes and a black fly with short wings (data made up for practice)",
+          "columns": [
+            "Offspring",
+            "Number"
+          ],
+          "rows": [
+            [
+              "Gray, long wings",
+              "410"
+            ],
+            [
+              "Black, short wings",
+              "410"
+            ],
+            [
+              "Gray, short wings",
+              "90"
+            ],
+            [
+              "Black, long wings",
+              "90"
+            ],
+            [
+              "Total",
+              "1,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-4-q07",
+      "topicId": "bio-5-4",
+      "concept": "linked",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which result would you expect if the two genes were on different chromosomes?",
+      "choices": [
+        "Two groups of about 500",
+        "A ratio of 9:3:3:1",
+        "Four groups of about 250",
+        "All 1,000 gray, with long wings"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With independent assortment, the heterozygous parent makes four kinds of gametes in equal numbers.",
+      "choiceExplanations": [
+        "This would mean complete linkage.",
+        "This comes from crossing two heterozygotes. Here, one parent is a homozygous recessive.",
+        "With independent assortment, the heterozygous parent makes four kinds of gametes in equal numbers.",
+        "The recessive parent could not give this if the other is heterozygous."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "This is a test cross of two genes. What are the four gametes, and how often would each be made?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Offspring of a fly that is heterozygous for both genes and a black fly with short wings (data made up for practice)",
+          "columns": [
+            "Offspring",
+            "Number"
+          ],
+          "rows": [
+            [
+              "Gray, long wings",
+              "410"
+            ],
+            [
+              "Black, short wings",
+              "410"
+            ],
+            [
+              "Gray, short wings",
+              "90"
+            ],
+            [
+              "Black, long wings",
+              "90"
+            ],
+            [
+              "Total",
+              "1,000"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
+    },
+    {
+      "id": "bio-5-4-q08",
+      "topicId": "bio-5-4",
+      "concept": "mother",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Mice with one mutant allele of a gene have pale fur, small bodies, and a weak immune system. The three traits always appear together. What is the best explanation?",
+      "choices": [
+        "One gene affects several traits.",
+        "The traits are inherited through mitochondria.",
+        "The environment causes all three traits.",
+        "Three linked genes are close together."
+      ],
+      "correctAnswer": 0,
+      "explanation": "This is pleiotropy. Since all three effects come from one gene, they cannot be separated by crossing over.",
+      "choiceExplanations": [
+        "This is pleiotropy. Since all three effects come from one gene, they cannot be separated by crossing over.",
+        "Nothing here says that only mothers pass them on.",
+        "They follow the allele.",
+        "This is possible, but the question says that one gene has changed."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How many genes have changed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-4-q09",
+      "topicId": "bio-5-4",
+      "concept": "linked",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "Genes A and B are 5 map units apart, B and C are 12 apart, and A and C are 17 apart. In what order are the genes?",
+      "choices": [
+        "B, A, C",
+        "A, B, C",
+        "A, C, B",
+        "They are on three different chromosomes."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The largest distance is between the genes on the outside. 5 + 12 = 17, so B is in the middle.",
+      "choiceExplanations": [
+        "A and C would then be 7 apart.",
+        "The largest distance is between the genes on the outside. 5 + 12 = 17, so B is in the middle.",
+        "A and B would then be farther apart than A and C.",
+        "They would then assort independently, and not at 5, 12, and 17."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which two are farthest apart? The other one is between them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-4-q10",
+      "topicId": "bio-5-4",
+      "concept": "xlinked",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "In fruit flies, red eyes are dominant to white. A white-eyed female is crossed with a red-eyed male. All of the daughters have red eyes, and all of the sons have white eyes. Which conclusion is best supported?",
+      "choices": [
+        "The gene is on an autosome.",
+        "The gene is on the Y chromosome.",
+        "The gene is in the mitochondria.",
+        "The gene is on the X chromosome."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A son gets his only X from his white-eyed mother. A daughter also gets an X with the red allele from her father.",
+      "choiceExplanations": [
+        "Sons and daughters would then have the same results.",
+        "Daughters show the trait too, and they have no Y.",
+        "All of the young would then be like the mother.",
+        "A son gets his only X from his white-eyed mother. A daughter also gets an X with the red allele from her father."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow the X chromosomes from each parent to each child.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-5-4-quick",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-4",
+      "title": "Topic 5.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-5-4-q01",
+        "bio-5-4-q02",
+        "bio-5-4-q03"
+      ]
+    },
+    {
+      "id": "bio-5-4-quiz",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-4",
+      "title": "Non-Mendelian Genetics topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-5-4-q04",
+        "bio-5-4-q05",
+        "bio-5-4-q06",
+        "bio-5-4-q07",
+        "bio-5-4-q08",
+        "bio-5-4-q09",
+        "bio-5-4-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "blend": {
+      "id": "blend",
+      "title": "When neither allele wins",
+      "section": "blend",
+      "topicId": "bio-5-4"
+    },
+    "linked": {
+      "id": "linked",
+      "title": "Genes that travel together",
+      "section": "linked",
+      "topicId": "bio-5-4"
+    },
+    "xlinked": {
+      "id": "xlinked",
+      "title": "Genes on the X",
+      "section": "xlinked",
+      "topicId": "bio-5-4"
+    },
+    "mother": {
+      "id": "mother",
+      "title": "One gene, many effects, and genes outside the nucleus",
+      "section": "mother",
+      "topicId": "bio-5-4"
+    }
+  },
+  "assets": {}
+}

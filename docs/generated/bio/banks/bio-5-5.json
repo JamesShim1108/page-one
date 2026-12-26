@@ -1,0 +1,667 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-5",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 5,
+    "code": "5.5",
+    "title": "Environmental Effects on Phenotype",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Same genes, different results. Your DNA is less like a blueprint and more like a set of instructions that begins, “If it is cold...”"
+  },
+  "framework": null,
+  "contentRevision": "40273f5555560744",
+  "questions": [
+    {
+      "id": "bio-5-5-q01",
+      "topicId": "bio-5-5",
+      "concept": "same",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is phenotypic plasticity?",
+      "choices": [
+        "A change in the DNA of a population over time",
+        "The ability of one genotype to give different phenotypes",
+        "The hiding of one allele by another",
+        "The ability of a gene to move from one chromosome to another"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The genes stay the same, and the conditions change what they lead to.",
+      "choiceExplanations": [
+        "This is evolution.",
+        "The genes stay the same, and the conditions change what they lead to.",
+        "This is dominance.",
+        "The gene stays where it is."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "“Plastic” here means that it can be shaped.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-5-q02",
+      "topicId": "bio-5-5",
+      "concept": "cases",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Two hydrangeas are cut from the same plant, so they have the same genes. One has blue flowers, and the other has pink. What most likely explains the difference?",
+      "choices": [
+        "One of them has more chromosomes.",
+        "Crossing over took place in one of them.",
+        "One is dominant, and the other is recessive.",
+        "They grow in soils of different pH."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The acidity of the soil affects how much aluminum the plant takes up, and this changes the color.",
+      "choiceExplanations": [
+        "Both come from one plant and are genetically the same.",
+        "Cuttings grow by mitosis.",
+        "Alleles are dominant or recessive, and these plants have the same ones.",
+        "The acidity of the soil affects how much aluminum the plant takes up, and this changes the color."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "If the genes are the same, look outside the plant.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-5-q03",
+      "topicId": "bio-5-5",
+      "concept": "cases",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In many turtles, eggs kept in warm sand become females, and eggs kept in cooler sand become males. What decides the sex of these turtles?",
+      "choices": [
+        "The temperature of the nest",
+        "The number of eggs in the nest",
+        "The mitochondria in the egg",
+        "The Y chromosome of the father"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An egg with the same genes could go either way. The conditions decide.",
+      "choiceExplanations": [
+        "An egg with the same genes could go either way. The conditions decide.",
+        "Nothing here says that the number matters.",
+        "These do not differ between warm and cool nests.",
+        "This is how it works in humans."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What was different for the two sets of eggs?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-5-q04",
+      "topicId": "bio-5-5",
+      "concept": "cases",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A Himalayan rabbit is white with black ears and feet. The enzyme that makes its black pigment works only below about 33 °C. A patch of fur on its back is shaved, and an ice pack is kept there while the fur grows back. Predict the color of the new fur.",
+      "choices": [
+        "White, because the genes have not changed",
+        "White, because the cold destroys the enzyme",
+        "Black, because the enzyme works at the lower temperature",
+        "Black, because the ice causes a mutation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rabbit’s back is usually too warm for the enzyme. When it is cooled, the cells there can make pigment, as they do in the ears.",
+      "choiceExplanations": [
+        "The genes are the same, but the enzyme can now work there.",
+        "It is heat that stops this enzyme from working.",
+        "The rabbit’s back is usually too warm for the enzyme. When it is cooled, the cells there can make pigment, as they do in the ears.",
+        "Nothing has changed the DNA."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Why are the ears black? Now do the same to the back.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-5-q05",
+      "topicId": "bio-5-5",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "questions-and-methods",
+      "prompt": "In this experiment, why did the researchers use cuttings from a single plant at all three heights?",
+      "choices": [
+        "To make sure that the plants grew quickly",
+        "To give each group a different genotype",
+        "To include as many alleles as possible",
+        "To keep the genes the same in every group"
+      ],
+      "correctAnswer": 3,
+      "explanation": "If the genes are the same, any difference in height must come from the conditions.",
+      "choiceExplanations": [
+        "Speed of growth is not the reason.",
+        "Cuttings of one plant have the same genotype.",
+        "One plant has at most two alleles of each gene.",
+        "If the genes are the same, any difference in height must come from the conditions."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What do the researchers want to rule out?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean height of cuttings from one yarrow plant, grown at three heights above sea level (data made up for practice)",
+          "columns": [
+            "Height above sea level",
+            "Mean height (cm)",
+            "±2 SE"
+          ],
+          "rows": [
+            [
+              "30 m",
+              "50",
+              "5"
+            ],
+            [
+              "1,400 m",
+              "24",
+              "4"
+            ],
+            [
+              "3,000 m",
+              "32",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-5-5-q06",
+      "topicId": "bio-5-5",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement do the data support?",
+      "choices": [
+        "Plants grown at 3,000 m have different genes from the others.",
+        "The same genotype gives different heights in different places.",
+        "Every plant grows best at 1,400 m.",
+        "Height is decided by genes alone."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The means run from 24 cm to 50 cm, and the genotype did not change.",
+      "choiceExplanations": [
+        "All of the plants are cuttings from one.",
+        "The means run from 24 cm to 50 cm, and the genotype did not change.",
+        "Only this one was tested, and it was shortest there.",
+        "The same genes gave three different heights."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What was the same, and what changed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean height of cuttings from one yarrow plant, grown at three heights above sea level (data made up for practice)",
+          "columns": [
+            "Height above sea level",
+            "Mean height (cm)",
+            "±2 SE"
+          ],
+          "rows": [
+            [
+              "30 m",
+              "50",
+              "5"
+            ],
+            [
+              "1,400 m",
+              "24",
+              "4"
+            ],
+            [
+              "3,000 m",
+              "32",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-5-q07",
+      "topicId": "bio-5-5",
+      "concept": "test",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which two means are likely to differ, judging by the error bars (±2 SE)?",
+      "choices": [
+        "30 m and 3,000 m only",
+        "None, because all of the plants are related",
+        "30 m and 1,400 m",
+        "1,400 m and 3,000 m are the only two"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At 30 m the range is 45 to 55, and at 1,400 m it is 20 to 28. They do not overlap.",
+      "choiceExplanations": [
+        "1,400 m is also clearly different from 30 m.",
+        "Being related does not keep the means from differing.",
+        "At 30 m the range is 45 to 55, and at 1,400 m it is 20 to 28. They do not overlap.",
+        "Their ranges are 20 to 28 and 27 to 37, so they overlap."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Work out each range, and look for a pair that does not overlap.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Mean height of cuttings from one yarrow plant, grown at three heights above sea level (data made up for practice)",
+          "columns": [
+            "Height above sea level",
+            "Mean height (cm)",
+            "±2 SE"
+          ],
+          "rows": [
+            [
+              "30 m",
+              "50",
+              "5"
+            ],
+            [
+              "1,400 m",
+              "24",
+              "4"
+            ],
+            [
+              "3,000 m",
+              "32",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-5-q08",
+      "topicId": "bio-5-5",
+      "concept": "same",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A family moves from a cloudy city to a sunny one, and everyone’s skin becomes darker. Their next child is born in the new city. Which prediction is best supported?",
+      "choices": [
+        "The child will inherit the ability to tan and not the tan.",
+        "The parents’ eggs and sperm now carry new alleles for dark skin.",
+        "The child’s skin will not respond to sunlight.",
+        "The child will be born darker because the parents are now darker."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The parents’ change is in expression. What they pass on is the genotype, with its range of possible results.",
+      "choiceExplanations": [
+        "The parents’ change is in expression. What they pass on is the genotype, with its range of possible results.",
+        "Sunlight changes the amount of pigment in the skin and does not write new alleles.",
+        "The child inherits the same ability to respond.",
+        "A tan does not change the alleles in eggs and sperm."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is in an egg or a sperm cell?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-5-q09",
+      "topicId": "bio-5-5",
+      "concept": "same",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A student writes, “A population of hares evolved this week, because they all turned white when it snowed.” What is wrong with this?",
+      "choices": [
+        "Hares cannot change color.",
+        "The frequencies of the alleles did not change.",
+        "Evolution happens only in a single animal.",
+        "White fur is not a phenotype."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The same hares, with the same genes, grew a different coat. Evolution is a change in the genes of a population over generations.",
+      "choiceExplanations": [
+        "Some kinds do, with the season.",
+        "The same hares, with the same genes, grew a different coat. Evolution is a change in the genes of a population over generations.",
+        "It happens in populations and not in individuals.",
+        "The color of fur can be seen, so it is one."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What has to change for evolution to take place?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-5-q10",
+      "topicId": "bio-5-5",
+      "concept": "test",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "A researcher thinks that the food a tadpole eats affects the size of its jaws. Which design tests this best?",
+      "choices": [
+        "Compare tadpoles from two ponds that have different food.",
+        "Feed one tadpole meat and measure its jaws.",
+        "Feed all of the tadpoles the same food at two temperatures.",
+        "Split the tadpoles of one mother between two diets."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Using one family keeps the genes similar, and only the food differs between the groups.",
+      "choiceExplanations": [
+        "The ponds may differ in many other ways, and so may the genes.",
+        "There is nothing to compare it with.",
+        "This tests temperature.",
+        "Using one family keeps the genes similar, and only the food differs between the groups."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Change one thing, and keep the genes as alike as you can.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-5-5-quick",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-5",
+      "title": "Topic 5.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-5-5-q01",
+        "bio-5-5-q02",
+        "bio-5-5-q03"
+      ]
+    },
+    {
+      "id": "bio-5-5-quiz",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-5",
+      "title": "Environmental Effects on Phenotype topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-5-5-q04",
+        "bio-5-5-q05",
+        "bio-5-5-q06",
+        "bio-5-5-q07",
+        "bio-5-5-q08",
+        "bio-5-5-q09",
+        "bio-5-5-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "same": {
+      "id": "same",
+      "title": "One genotype, many phenotypes",
+      "section": "same",
+      "topicId": "bio-5-5"
+    },
+    "cases": {
+      "id": "cases",
+      "title": "Four cases worth knowing",
+      "section": "cases",
+      "topicId": "bio-5-5"
+    },
+    "test": {
+      "id": "test",
+      "title": "How would you show it?",
+      "section": "test",
+      "topicId": "bio-5-5"
+    }
+  },
+  "assets": {}
+}

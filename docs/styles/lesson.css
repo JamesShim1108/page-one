@@ -8,8 +8,10 @@
 }
 .lesson-nav {
   position: sticky;
-  top: 115px;
+  top: 100px;
   align-self: start;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
 }
 .lesson-nav .eyebrow {
   margin: 0 0 1rem;
@@ -37,7 +39,7 @@
 .lesson-nav .nav-note {
   font-size: var(--text-sm);
   color: var(--muted);
-  margin-top: 0.8rem;
+  margin: 0.5rem 0 1rem;
 }
 .lesson-head h1 {
   margin: 0.75rem 0 1rem;
@@ -181,6 +183,7 @@
   }
   .lesson-nav {
     position: static;
+    max-height: none;
     display: flex;
     flex-wrap: wrap;
     width: 100%;
@@ -500,5 +503,29 @@
   .lesson-nav > .btn {
     order: 3;
     margin-left: auto;
+  }
+}
+
+/* "On this page" lists the parts of the lesson by name. */
+.lesson-grid .reading-nav-links a {
+  display: block;
+  min-height: 0;
+  padding: 0.42rem 0.6rem 0.42rem 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.lesson-grid .reading-nav-links a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+@media (max-width: 700px) {
+  .lesson-grid .reading-nav-links {
+    display: block;
+  }
+  .lesson-grid .reading-nav-links a {
+    padding: 0.7rem 0;
   }
 }

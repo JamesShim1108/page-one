@@ -163,7 +163,7 @@ export function renderBlocks(
           html = `<p>${renderText(block.text)}</p>`;
           break;
         case "callout":
-          html = `<aside class="note"><strong>${esc(block.title)}</strong> ${renderText(block.text)}</aside>`;
+          html = `<aside class="note note--aside"><strong>${esc(block.title)}</strong> ${renderText(block.text)}</aside>`;
           break;
         case "list": {
           const tag = block.ordered ? "ol" : "ul";
