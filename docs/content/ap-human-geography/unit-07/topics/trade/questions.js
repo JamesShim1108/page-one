@@ -1,0 +1,143 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const steel = stimulus(
+  table(
+    "One country before and after a tariff on foreign steel (made up for practice)",
+    ["Measure", "Before", "After"],
+    [
+      ["Price of a ton of steel", "$700", "$880"],
+      ["Jobs in steel mills", "80,000", "86,000"],
+      ["Jobs in car factories", "400,000", "388,000"],
+    ],
+  ),
+);
+
+export const bank = build("7.6", [
+  question(
+    "why",
+    1,
+    "easy",
+    "What is a comparative advantage?",
+    [
+      [
+        "The ability to make every good better than others",
+        "This is not needed for trade.",
+      ],
+      ["The ability to make a good at a lower opportunity cost than others", null],
+      ["A tax that protects local companies", "This is a tariff."],
+      ["A large army that protects trade routes", "This is military power."],
+    ],
+    "A",
+    "A country gains by specializing in what it gives up the least to make, and by trading for the rest.",
+    "What does the country give up in order to make the good?",
+  ),
+  question(
+    "rules",
+    1,
+    "easy",
+    "What is a tariff?",
+    [
+      ["A limit on how many people may enter a country", "This is about migration."],
+      ["A loan from an international bank", "This is lending."],
+      ["A law that sets the lowest wage", "This is a minimum wage."],
+      ["A tax on goods that come from another country", null],
+    ],
+    "C",
+    "It makes imports more expensive, which helps local producers and raises prices for buyers.",
+    "Who pays more when the goods cross the border?",
+  ),
+  question(
+    "groups",
+    1,
+    "easy",
+    "Which group of countries tries to influence the world price of oil?",
+    [
+      ["OPEC", null],
+      ["The European Union", "Its members mostly import oil."],
+      ["The World Trade Organization", "This sets rules for trade in general."],
+      ["Mercosur", "This is a trade group in South America."],
+    ],
+    "B",
+    "Its members, such as Saudi Arabia and Iraq, agree on how much oil to produce.",
+    "What might the P stand for?",
+  ),
+  question(
+    "why",
+    2,
+    "medium",
+    "Japan has little iron ore and many factories. Australia has much iron ore and fewer factories. What does their trade show?",
+    [
+      ["Neocolonialism", "Neither one controls the other."],
+      ["Agglomeration", "This is the grouping of companies in one place."],
+      ["Complementarity", null],
+      ["Import substitution", "This is making goods at home in place of imports."],
+    ],
+    "A",
+    "Each has what the other needs.",
+    "Think of two pieces of a puzzle.",
+  ),
+  question(
+    "rules",
+    2,
+    "medium",
+    "Which policy would a neoliberal government be most likely to support?",
+    [
+      ["Higher tariffs on all foreign goods", "It would want lower ones."],
+      ["Government ownership of the largest companies", "It would sell them."],
+      ["A ban on foreign investment", "It would welcome investment."],
+      ["A free trade agreement with its neighbors", null],
+    ],
+    "C",
+    "Neoliberal policies favor open markets, private business, and less government control.",
+    "Which policy leaves the most to the market?",
+  ),
+  question(
+    "crises",
+    1,
+    "medium",
+    "A country cannot pay its debts and borrows from the International Monetary Fund. What does it often have to do in return?",
+    [
+      ["Join a military alliance", "The IMF is not about defense."],
+      ["Cut government spending and open its markets", null],
+      ["Change its official language", "This is not a condition either."],
+      ["Give up part of its territory", "This is not a condition of a loan."],
+    ],
+    "D",
+    "These conditions, often called structural adjustment, may help the budget, but they can also reduce money for schools and health.",
+    "What would a lender want to see before it lends?",
+  ),
+  question(
+    "crises",
+    5,
+    "hard",
+    "In 2008, banks in the United States lost large sums on home loans. Soon, workers in China’s export factories lost their jobs. What does this show?",
+    [
+      ["China had made the loans to home buyers", "U.S. lenders made most of them."],
+      ["Factories in China sold only to other Chinese cities", "They sold to the world."],
+      ["Economies at a distance have become interdependent", null],
+      ["Financial crises stay inside one country", "This one spread widely."],
+    ],
+    "A",
+    "Americans bought less, so factories that made goods for them had fewer orders.",
+    "What did the workers make, and who used to buy it?",
+  ),
+  question(
+    "rules",
+    3,
+    "hard",
+    "Who gains and who loses from the tariff in the table?",
+    [
+      ["Steel makers gain, and car makers lose", null],
+      ["Steel makers and car makers both lose", "One of them hired more people."],
+      [
+        "Car makers gain, and steel makers lose",
+        "This is the reverse of what the table shows.",
+      ],
+      ["Steel makers and car makers both gain", "Steel costs car makers more."],
+    ],
+    "C",
+    "Local steel sells better when foreign steel is taxed. Car makers have to pay more for it, and their jobs fell by more.",
+    "Read the last two rows. Which number rises?",
+    steel,
+  ),
+]);

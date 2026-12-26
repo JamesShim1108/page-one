@@ -69,7 +69,7 @@ export const lesson = build("6.5", {
         image(
           "latin-city",
           "A circle with three rings. In the center are the central business district and a market. A wide strip called the spine leads up to a mall. The inner ring has good homes, the middle ring is mixed, and the outer ring has squatter areas. One wedge is industry, and another is a disamenity zone.",
-          "A simple version of the Latin American city model. Original drawing by Page One, after Griffin and Ford.",
+          "A simple version of the Latin American city model, after Griffin and Ford. Original drawing by Page One.",
           [
             "Where do the richest and the poorest people live, compared with the Burgess model?",
             "In Latin America, the richest live near the center and along the spine, and the poorest at the edge. In the Burgess model, incomes rise as you move outward.",

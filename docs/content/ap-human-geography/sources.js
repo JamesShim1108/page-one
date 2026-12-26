@@ -86,4 +86,16 @@ export const sources = [
     url: "https://www.albert.io/blog/ap-human-geography-unit-6-cheat-sheet/",
     note: "Checked for coverage of the unit’s eleven topics and for exam tips.",
   },
+  {
+    id: "fiveable-7",
+    label: "Fiveable: AP Human Geography Unit 7 review",
+    url: "https://fiveable.me/ap-hug/unit-7",
+    note: "Checked for common mistakes, such as confusing GDP per capita with the HDI.",
+  },
+  {
+    id: "albert-7",
+    label: "Albert: AP Human Geography Unit 7 cheat sheet",
+    url: "https://www.albert.io/blog/ap-human-geography-unit-7-cheat-sheet/",
+    note: "Checked for coverage of the unit’s eight topics and for exam tips.",
+  },
 ];
