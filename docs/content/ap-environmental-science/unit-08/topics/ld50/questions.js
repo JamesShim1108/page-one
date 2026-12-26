@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const poisons = stimulus(
+  table(
+    "Four substances tested in rats (made up for practice)",
+    ["Substance", "LD₅₀ (mg/kg)"],
+    [
+      ["A", "3"],
+      ["B", "45"],
+      ["C", "900"],
+      ["D", "12,000"],
+    ],
+  ),
+);
+
+export const bank = build("8.12", [
+  question(
+    "meaning",
+    1,
+    "easy",
+    "What does LD₅₀ mean?",
+    [
+      [
+        "The dose that harms no one in the test group",
+        "At the LD₅₀, half of the group dies.",
+      ],
+      ["The dose that kills half of a population", null],
+      [
+        "The dose that is given each day for 50 days",
+        "The number is a percent and not a time.",
+      ],
+      ["The dose that kills an animal of 50 kg", "The number does not refer to mass."],
+    ],
+    "C",
+    "LD stands for lethal dose.",
+    "What does “lethal” mean?",
+  ),
+  question(
+    "meaning",
+    1,
+    "easy",
+    "In which unit is an LD₅₀ usually given?",
+    [
+      ["Liters per minute", "This is a rate of flow."],
+      ["Degrees Celsius", "This is temperature."],
+      ["Percent per year", "This is a rate of change."],
+      ["Milligrams per kilogram", null],
+    ],
+    "A",
+    "It is the mass of the substance for each kilogram of body mass.",
+    "It must take the size of the animal into account.",
+  ),
+  question(
+    "meaning",
+    5,
+    "medium",
+    "Which substance is the most toxic?",
+    [
+      ["A", null],
+      ["B", "Its LD₅₀ is 15 times that of A, so it is weaker."],
+      ["C", "It takes 900 mg/kg to kill half of the rats."],
+      ["D", "It has the highest LD₅₀ and is the least toxic."],
+    ],
+    "B",
+    "Only 3 mg/kg kills half of the rats. The smaller the number, the stronger the poison.",
+    "Which one kills with the smallest dose?",
+    poisons,
+  ),
+  question(
+    "math",
+    6,
+    "medium",
+    "What dose of substance B would be the LD₅₀ for a rat of 0.4 kg?",
+    [
+      ["112.5 mg", "This divides by the mass. Multiply."],
+      ["45 mg", "This is the dose for 1 kg."],
+      ["18 mg", null],
+      ["180 mg", "Check the decimal point."],
+    ],
+    "A",
+    "45 mg/kg × 0.4 kg = 18 mg.",
+    "Multiply the LD₅₀ by the mass.",
+    poisons,
+  ),
+  question(
+    "math",
+    6,
+    "medium",
+    "A pesticide has an LD₅₀ of 60 mg/kg. A 25 kg dog eats 900 mg. How does this compare with the LD₅₀ for the dog?",
+    [
+      ["It is higher than the LD₅₀.", "The LD₅₀ dose for this dog is 1,500 mg."],
+      ["It is equal to the LD₅₀.", "60 × 25 = 1,500 mg, not 900."],
+      [
+        "It is so low that it can do no harm.",
+        "Some animals are harmed or die at doses below the LD₅₀.",
+      ],
+      ["It is lower, but it may still do harm.", null],
+    ],
+    "B",
+    "60 × 25 = 1,500 mg. At 900 mg, fewer than half of such dogs would be expected to die, but it is an emergency.",
+    "Find the LD₅₀ dose for a dog of 25 kg.",
+  ),
+  question(
+    "meaning",
+    1,
+    "medium",
+    "Why is LD₅₀ given per kilogram of body mass?",
+    [
+      ["Heavy animals never die from any kind of poison.", "They can, at a higher dose."],
+      ["Larger animals can stand larger doses.", null],
+      ["Poison is sold by the kilogram.", "This is not the reason either."],
+      [
+        "Rats are always weighed in kilograms.",
+        "The unit of the scale does not matter here.",
+      ],
+    ],
+    "A",
+    "Dividing by mass lets scientists compare animals of different sizes.",
+    "Would the same pill affect a mouse and a horse in the same way?",
+  ),
+  question(
+    "meaning",
+    1,
+    "medium",
+    "Why might the LD₅₀ for rats not apply to people?",
+    [
+      ["People do not breathe the same air as rats.", "This is not the reason."],
+      ["Rats cannot be poisoned at all.", "They can."],
+      ["Species react in different ways.", null],
+      ["People weigh less than rats do.", "They weigh far more."],
+    ],
+    "A",
+    "A substance that is mild for one species can be deadly for another. Chocolate harms dogs far more than people.",
+    "Do all species react alike?",
+  ),
+  question(
+    "math",
+    6,
+    "hard",
+    "Substance C is spilled in a pond where ducks of 1.2 kg drink. Suppose that ducks react as rats do. How much would each duck have to swallow to reach the LD₅₀?",
+    [
+      ["1,080 mg", null],
+      ["750 mg", "This divides 900 by 1.2."],
+      ["900 mg", "This is the dose for 1 kg."],
+      ["108 mg", "Check the multiplication."],
+    ],
+    "B",
+    "900 mg/kg × 1.2 kg = 1,080 mg.",
+    "Multiply, and let the kilograms cancel.",
+    poisons,
+  ),
+]);

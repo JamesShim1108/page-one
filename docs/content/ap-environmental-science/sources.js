@@ -194,4 +194,35 @@ export const sources = [
     url: "https://images.nasa.gov/details/GSFC_20171208_Archive_e001269",
     note: "The satellite image in Topic 7.1.",
   },
+  {
+    id: "fiveable-8",
+    label: "Fiveable: AP Environmental Science Unit 8 review",
+    url: "https://fiveable.me/ap-enviro/unit-8",
+    note: "Checked for common mistakes and for the topics that students miss most, such as sewage treatment.",
+  },
+  {
+    id: "albert-8",
+    label: "Albert: AP Environmental Science Unit 8 cheat sheet",
+    url: "https://www.albert.io/blog/ap-environmental-science-unit-8-cheat-sheet/",
+    note: "Checked for coverage of the unit’s 15 topics and for common mistakes.",
+  },
+  {
+    id: "woodwell",
+    label:
+      "Woodwell, Wurster, and Isaacson: DDT residues in an East Coast estuary (Science, 1967)",
+    url: "https://doi.org/10.1126/science.156.3776.821",
+    note: "Values for DDT in Topic 8.8. The value for water and the food chain follow a summary by the University of Waikato.",
+  },
+  {
+    id: "nasa-oil",
+    label: "NASA: Gulf of Mexico oil slick (MISR)",
+    url: "https://images.nasa.gov/details/PIA13099",
+    note: "The satellite image in Topic 8.2.",
+  },
+  {
+    id: "nasa-bloom",
+    label: "NASA: Plankton bloom in Lake Ontario (Expedition 36)",
+    url: "https://images.nasa.gov/details/iss036e035635",
+    note: "The photograph in Topic 8.5.",
+  },
 ];
