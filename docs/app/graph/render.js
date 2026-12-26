@@ -378,6 +378,7 @@ export function sumShapes({ f, from, to, count, source }) {
 }
 
 const LABEL_OFFSETS = {
+  c: [0, 4, "middle"],
   n: [0, -10, "middle"],
   s: [0, 18, "middle"],
   e: [9, 4, "start"],

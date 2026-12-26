@@ -9,7 +9,7 @@ const fail = (location, message) => {
 const isNum = (value) => typeof value === "number" && Number.isFinite(value);
 const isPair = (value) =>
   Array.isArray(value) && value.length === 2 && value.every(isNum);
-const POSITIONS = new Set(["n", "s", "e", "w", "ne", "nw", "se", "sw"]);
+const POSITIONS = new Set(["c", "n", "s", "e", "w", "ne", "nw", "se", "sw"]);
 const ALLOWED = new Set([
   "type",
   "id",

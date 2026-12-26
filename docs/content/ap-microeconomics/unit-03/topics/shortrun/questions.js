@@ -1,0 +1,156 @@
+import { bank as build, question, stimulus, table, firm } from "../../../kit.js";
+
+const shop = stimulus(
+  table(
+    "Daily costs of a candle maker (invented numbers)",
+    ["Candles", "Total cost"],
+    [
+      ["0", "$30"],
+      ["1", "$42"],
+      ["2", "$50"],
+      ["3", "$60"],
+      ["4", "$76"],
+      ["5", "$100"],
+    ],
+  ),
+);
+const curves = stimulus(
+  firm(
+    "Cost curves of a firm",
+    "Curve X falls and then rises steeply. It crosses the lowest point of curve Z and then the lowest point of curve Y. Curve Y is above curve Z.",
+    { show: ["MC", "ATC", "AVC"] },
+  ),
+);
+
+export const bank = build("3.2", [
+  question(
+    "kinds",
+    1,
+    "easy",
+    "Which of these is a fixed cost for a bakery in the short run?",
+    [
+      ["The flour in each loaf", "More loaves need more flour."],
+      ["The monthly rent for the shop", null],
+      ["The paper bags for the loaves", "Each loaf needs a bag."],
+      ["The hourly pay of extra bakers", "More loaves need more hours."],
+    ],
+    "D",
+    "The rent is the same if the bakery makes a thousand loaves or none.",
+    "Which one would be due even if the shop were closed?",
+  ),
+  question(
+    "kinds",
+    2,
+    "easy",
+    "What is the candle maker’s fixed cost?",
+    [
+      ["$0", "The total cost is not zero at zero output."],
+      ["$12", "This is the marginal cost of the first candle."],
+      ["$42", "This is the total cost of one candle."],
+      ["$30", null],
+    ],
+    "A",
+    "At zero output, the only cost is the fixed cost.",
+    "Look at the row with no candles.",
+    shop,
+  ),
+  question(
+    "kinds",
+    2,
+    "medium",
+    "What is the marginal cost of the fourth candle?",
+    [
+      ["$16", null],
+      ["$24", "This is the marginal cost of the fifth."],
+      ["$76", "This is the total cost of 4 candles."],
+      ["$19", "This is the average total cost of 4 candles."],
+    ],
+    "C",
+    "76 − 60 = $16.",
+    "Subtract the row above.",
+    shop,
+  ),
+  question(
+    "kinds",
+    2,
+    "medium",
+    "What is the average variable cost of 5 candles?",
+    [
+      ["$20", "This is the average total cost."],
+      ["$24", "This is the marginal cost of the fifth candle."],
+      ["$14", null],
+      ["$70", "This is the variable cost. Divide it by 5."],
+    ],
+    "A",
+    "The variable cost is 100 − 30 = $70, and 70 ÷ 5 = 14.",
+    "Take the fixed cost away before you divide.",
+    shop,
+  ),
+  question(
+    "curves",
+    4,
+    "medium",
+    "Where does the marginal cost curve cross the average total cost curve?",
+    [
+      [
+        "At the lowest point of marginal cost",
+        "There, marginal cost is far below the average.",
+      ],
+      ["At the point where profit is largest", "This depends on the price."],
+      ["At zero output", "Average total cost is not even defined there."],
+      ["At the lowest point of average total cost", null],
+    ],
+    "B",
+    "Below the average, marginal cost pulls it down. Above the average, it pulls it up.",
+    "When does an average stop falling?",
+    curves,
+  ),
+  question(
+    "shift",
+    3,
+    "medium",
+    "A firm’s yearly insurance bill doubles. The bill does not depend on output. What happens to its cost curves?",
+    [
+      ["MC, AVC, and ATC all shift up.", "The next unit costs what it did before."],
+      ["Only ATC and AFC shift up.", null],
+      ["Only MC shifts up.", "A fixed cost is not in MC at all."],
+      [
+        "MC and ATC shift up, and AVC does not change.",
+        "MC does not depend on fixed costs.",
+      ],
+    ],
+    "A",
+    "Fixed costs are a part of the average total cost and of no variable or marginal cost.",
+    "Does the insurance bill grow with one more unit?",
+  ),
+  question(
+    "curves",
+    1,
+    "medium",
+    "Why does a firm’s marginal cost curve slope upward in the short run after some point?",
+    [
+      ["The price of each input rises with time.", "Input prices can stay the same."],
+      ["The fixed cost grows with output.", "Fixed costs do not change."],
+      ["The marginal product of its variable inputs falls.", null],
+      ["Buyers pay less for each additional unit.", "This is about demand."],
+    ],
+    "D",
+    "If each worker adds less output for the same wage, one more unit costs more.",
+    "Remember the crowded kitchen.",
+  ),
+  question(
+    "curves",
+    2,
+    "hard",
+    "At an output of 20 units, a firm’s ATC is $15, and its AVC is $11. What is its average fixed cost at 40 units?",
+    [
+      ["$2", null],
+      ["$8", "The fixed cost is spread over more units, so it does not double."],
+      ["$80", "This is the total fixed cost."],
+      ["$4", "This is the average fixed cost at 20 units."],
+    ],
+    "B",
+    "The fixed cost is (15 − 11) × 20 = $80, and 80 ÷ 40 = $2.",
+    "Find the total fixed cost first. It is the same at 40 units.",
+  ),
+]);

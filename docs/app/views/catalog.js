@@ -35,6 +35,7 @@ const BY_ENROLLMENT = [
   "apes",
   "macro",
   "phys1",
+  "micro",
   "chem",
   "calcbc",
 ];

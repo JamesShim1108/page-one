@@ -1,0 +1,52 @@
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
+
+export const unit = {
+  schemaVersion: 1,
+  id: "micro-2",
+  courseId: "micro",
+  number: 2,
+  title: "Supply and Demand",
+  period: "AP Exam weighting 20–25%",
+  status: "ready",
+  description:
+    "See how a price is made, how strongly people react to it, and what happens when a government steps in.",
+  quizzes: [
+    {
+      id: "micro-2-practice",
+      courseId: "micro",
+      unitId: "micro-2",
+      title: "Unit 2 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("2.1", [4]),
+        mix("2.2", [4]),
+        mix("2.3", [4]),
+        mix("2.4", [4]),
+        mix("2.5", [4]),
+        mix("2.6", [4]),
+        mix("2.7", [4]),
+        mix("2.8", [4]),
+        mix("2.9", [4]),
+        mix("2.1", [6]),
+        mix("2.2", [6]),
+        mix("2.3", [6]),
+        mix("2.4", [6]),
+        mix("2.5", [6]),
+        mix("2.6", [6]),
+        mix("2.7", [6]),
+        mix("2.8", [6]),
+        mix("2.9", [6]),
+        mix("2.1", [7]),
+        mix("2.2", [7]),
+        mix("2.3", [7]),
+        mix("2.4", [7]),
+        mix("2.5", [7]),
+        mix("2.6", [7]),
+        mix("2.7", [7]),
+        mix("2.8", [7]),
+        mix("2.9", [7]),
+      ],
+    },
+  ],
+};

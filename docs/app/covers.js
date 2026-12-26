@@ -337,6 +337,35 @@ function markets() {
   );
 }
 
+// Average cost for seven sizes of factory, and the long-run curve that touches each of
+// them once: the best that a firm can do when it may choose its size.
+function costCurves() {
+  const longRun = (x) => 262 - ((x - 120) / 120) ** 2 * 96;
+  const factory = (size) => (x) => longRun(x) - ((x - size) / 26) ** 2 * 24;
+  const curve = (f, from, to) => path(range(from, to, 40).map((x) => [x, f(x)]));
+  const sizes = range(24, 216, 6);
+  return (
+    sizes
+      .map((size) => {
+        const reach = [size - 60, size + 60].map((x) => Math.min(236, Math.max(4, x)));
+        const visible = range(reach[0], reach[1], 120).filter(
+          (x) => factory(size)(x) > 104,
+        );
+        return line(
+          curve(factory(size), visible[0], visible.at(-1)),
+          1.2,
+          'opacity=".75"',
+        );
+      })
+      .join("") +
+    accent(
+      curve((x) => longRun(x) + 1.5, 4, 236),
+      3,
+    ) +
+    sizes.map((size) => dot(size, longRun(size) + 1.5, 4, "var(--cover-accent)")).join("")
+  );
+}
+
 // A sentence diagram of "We hold these truths."
 function sentence() {
   const word = (x, y, text, turn = 0) =>
@@ -404,6 +433,7 @@ const COVERS = {
   gov: ["society", chamber, "The 435 voting seats of the House of Representatives"],
   hug: ["society", centralPlaces, "Market areas in central place theory"],
   macro: ["society", markets, "Supply and demand: every crossing is an equilibrium"],
+  micro: ["society", costCurves, "Average cost for seven sizes of factory"],
   lang: ["english", sentence, "“We hold these truths,” diagrammed"],
   lit: ["english", sonnet, "The beat of a sonnet: 14 lines of five iambs"],
 };

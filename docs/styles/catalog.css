@@ -594,6 +594,8 @@ h3) {
   }
   .course-head h1 {
     align-self: center;
+    /* The longest word, “Microeconomics,” has to fit beside the cover. */
+    font-size: clamp(1.15rem, calc((100vw - 10.3rem) / 8.4), 2.1rem);
     overflow-wrap: anywhere;
   }
   .course-head > div > :not(h1) {

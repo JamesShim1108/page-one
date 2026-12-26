@@ -66,7 +66,7 @@ Then run `npm run build`. The build stops with a clear message if an expression 
 - `expr` is the only required field. Use `variable: "t"` when the expression is written in t.
 - `domain` limits the curve, which is how piecewise-defined functions are drawn: one entry per piece.
 - `endpoints` puts a closed or open circle at each end of the domain. Use `null` for no marker.
-- `label` names the curve on the graph. It is placed near `labelAt` (an x-value), or near the right end of the visible part if `labelAt` is left out. `labelPosition` is one of `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw`.
+- `label` names the curve on the graph. It is placed near `labelAt` (an x-value), or near the right end of the visible part if `labelAt` is left out. `labelPosition` is one of `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw`. A point that has `mark: false` can also use `c`, which centers its label on the place.
 - `color` is 1 (green, the default), 2 (amber), 3 (red), or 4 (teal). Use `dashed: true` as well when two curves must be told apart in print or by color-blind readers.
 
 Curves are split automatically at vertical asymptotes and wherever the expression is undefined, so `1/(x − 2)` draws as two branches. A hole is undefined at one input, so mark it with an open point: `points: [{ at: [2, 4], open: true }]`.
