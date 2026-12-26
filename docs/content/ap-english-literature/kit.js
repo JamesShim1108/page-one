@@ -40,6 +40,11 @@ const kit = courseKit({
     6.3: "What the Narrator Leaves Out",
     6.4: "More Than an Object",
     6.5: "Room for Complexity",
+    7.1: "The Moment of Seeing",
+    7.2: "The Group as a Character",
+    7.3: "Place and Pace",
+    7.4: "Two Accounts",
+    7.5: "What Keeps Coming Back",
   },
   frqStyle: {
     exam: "AP English Literature",

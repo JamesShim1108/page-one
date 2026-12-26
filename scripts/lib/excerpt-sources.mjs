@@ -390,6 +390,18 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["fitzgerald-gatsby.txt"],
     label: "Project Gutenberg #64317 (Fitzgerald, The Great Gatsby)",
   },
+  "hawthorne-veil-": {
+    files: ["hawthorne-twice-told.txt"],
+    label: "Project Gutenberg #13707 (Hawthorne, Twice-Told Tales)",
+  },
+  "crane-boat-": {
+    files: ["crane-open-boat.txt"],
+    label: "Project Gutenberg #45524 (Crane, The Open Boat and Other Stories)",
+  },
+  "gilman-wallpaper-": {
+    files: ["gilman-wallpaper.txt"],
+    label: "Project Gutenberg #1952 (Gilman, The Yellow Wallpaper)",
+  },
   "walden-": {
     files: ["thoreau-walden.txt"],
     label:

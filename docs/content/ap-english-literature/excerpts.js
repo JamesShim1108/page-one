@@ -769,4 +769,86 @@ export const excerpts = {
     text: "“If it wasn’t for the mist we could see your home across the bay,” said Gatsby. “You always have a green light that burns all night at the end of your dock.”\n\nDaisy put her arm through his abruptly, but he seemed absorbed in what he had just said. Possibly it had occurred to him that the colossal significance of that light had now vanished forever. Compared to the great distance that had separated him from Daisy it had seemed very near to her, almost touching her. It had seemed as close as a star to the moon. Now it was again a green light on a dock. His count of enchanted objects had diminished by one.",
     note: "“Abruptly” means suddenly. “Colossal” means huge. “Diminished” means grown smaller.",
   },
+  arabyEnd: {
+    id: "joyce-araby-end",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "James Joyce, the end of “Araby,” 1914. The narrator is remembering a time when he was a boy. He was in love with a friend’s sister and promised to bring her something from a bazaar called Araby. He has arrived late.",
+    citation: "James Joyce, Dubliners (1914). Project Gutenberg eBook #2814.",
+    text: "Observing me the young lady came over and asked me did I wish to buy anything. The tone of her voice was not encouraging; she seemed to have spoken to me out of a sense of duty. I looked humbly at the great jars that stood like eastern guards at either side of the dark entrance to the stall and murmured:\n\n“No, thank you.”\n\nThe young lady changed the position of one of the vases and went back to the two young men. They began to talk of the same subject. Once or twice the young lady glanced at me over her shoulder.\n\nI lingered before her stall, though I knew my stay was useless, to make my interest in her wares seem the more real. Then I turned away slowly and walked down the middle of the bazaar. I allowed the two pennies to fall against the sixpence in my pocket. I heard a voice call from one end of the gallery that the light was out. The upper part of the hall was now completely dark.\n\nGazing up into the darkness I saw myself as a creature driven and derided by vanity; and my eyes burned with anguish and anger.",
+    note: "A “bazaar” is a market or fair. Just before this, the young lady was joking with two men: “O, I never said such a thing!” “O, but you did!” “Derided” means laughed at. “Vanity” is too much pride in oneself. “Anguish” is great pain.",
+  },
+  veilPorch: {
+    id: "hawthorne-veil-porch",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "Nathaniel Hawthorne, from the opening of “The Minister’s Black Veil,” 1836. It is Sunday morning in a village in New England, long ago.",
+    citation:
+      "Nathaniel Hawthorne, “The Minister’s Black Veil” (1836), in Twice-Told Tales. Project Gutenberg eBook #13707.",
+    text: "“But what has good Parson Hooper got upon his face?” cried the sexton, in astonishment.\n\nAll within hearing immediately turned about and beheld the semblance of Mr. Hooper pacing slowly his meditative way toward the meeting-house. With one accord they started, expressing more wonder than if some strange minister were coming to dust the cushions of Mr. Hooper’s pulpit.\n\n“Are you sure it is our parson?” inquired Goodman Gray of the sexton.\n\n“Of a certainty it is good Mr. Hooper,” replied the sexton. . . .\n\nThe cause of so much amazement may appear sufficiently slight. Mr. Hooper, a gentlemanly person of about thirty, though still a bachelor, was dressed with due clerical neatness . . . There was but one thing remarkable in his appearance. Swathed about his forehead and hanging down over his face, so low as to be shaken by his breath, Mr. Hooper had on a black veil. On a nearer view it seemed to consist of two folds of crape . . . With this gloomy shade before him good Mr. Hooper walked onward at a slow and quiet pace, stooping somewhat and looking on the ground, as is customary with abstracted men, yet nodding kindly to those of his parishioners who still waited on the meeting-house steps. But so wonder-struck were they that his greeting hardly met with a return.\n\n“I can’t really feel as if good Mr. Hooper’s face was behind that piece of crape,” said the sexton.\n\n“I don’t like it,” muttered an old woman as she hobbled into the meeting-house. “He has changed himself into something awful only by hiding his face.”\n\n“Our parson has gone mad!” cried Goodman Gray, following him across the threshold.",
+    note: "A “parson” is a minister, and a “sexton” takes care of the church and rings the bell. “Semblance” means appearance. “Crape” is a thin cloth worn at funerals. “Abstracted” means lost in thought. “Goodman” was a title like “Mr.”",
+  },
+  boatOpening: {
+    id: "crane-boat-opening",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "Stephen Crane, the opening of “The Open Boat,” 1897. Four men, a cook, an oiler from the engine room, a newspaper correspondent, and a captain, are in a small boat after their ship has sunk.",
+    citation:
+      "Stephen Crane, The Open Boat and Other Stories (London, 1898). Project Gutenberg eBook #45524.",
+    text: "None of them knew the colour of the sky. Their eyes glanced level, and were fastened upon the waves that swept toward them. These waves were of the hue of slate, save for the tops, which were of foaming white, and all of the men knew the colours of the sea. The horizon narrowed and widened, and dipped and rose, and at all times its edge was jagged with waves that seemed thrust up in points like rocks.\n\nMany a man ought to have a bath-tub larger than the boat which here rode upon the sea. These waves were most wrongfully and barbarously abrupt and tall, and each froth-top was a problem in small boat navigation.\n\nThe cook squatted in the bottom and looked with both eyes at the six inches of gunwale which separated him from the ocean. . . .\n\nA singular disadvantage of the sea lies in the fact that after successfully surmounting one wave you discover that there is another behind it just as important and just as nervously anxious to do something effective in the way of swamping boats.",
+    note: "“Slate” is a dark gray stone. The “gunwale,” said “gunnel,” is the top edge of the side of a boat. “Surmounting” means getting over. “Swamping” means filling with water.",
+  },
+  boatTower: {
+    id: "crane-boat-tower",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "Stephen Crane, from near the end of “The Open Boat,” 1897. After a night at sea, the four men can see the shore. They are about to try to get through the breaking waves to the beach.",
+    citation:
+      "Stephen Crane, The Open Boat and Other Stories (London, 1898). Project Gutenberg eBook #45524.",
+    text: "The correspondent wondered if none ever ascended the tall wind-tower, and if then they never looked seaward. This tower was a giant, standing with its back to the plight of the ants. It represented in a degree, to the correspondent, the serenity of nature amid the struggles of the individual—nature in the wind, and nature in the vision of men. She did not seem cruel to him then, nor beneficent, nor treacherous, nor wise. But she was indifferent, flatly indifferent.",
+    note: "A “wind-tower” is a windmill. “Plight” means a bad situation. “Serenity” is calm. “Beneficent” means kind and helpful. “Indifferent” means not caring one way or the other.",
+  },
+  wallpaperJohn: {
+    id: "gilman-wallpaper-john",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "Charlotte Perkins Gilman, from the opening of “The Yellow Wallpaper,” 1892. The narrator and her husband, John, have rented an old house for the summer. She is keeping a secret journal.",
+    citation:
+      "Charlotte Perkins Gilman, The Yellow Wallpaper (1892). Project Gutenberg eBook #1952.",
+    text: "John laughs at me, of course, but one expects that in marriage.\n\nJohn is practical in the extreme. He has no patience with faith, an intense horror of superstition, and he scoffs openly at any talk of things not to be felt and seen and put down in figures.\n\nJohn is a physician, and perhaps—(I would not say it to a living soul, of course, but this is dead paper and a great relief to my mind)—perhaps that is one reason I do not get well faster.\n\nYou see, he does not believe I am sick!\n\nAnd what can one do?\n\nIf a physician of high standing, and one’s own husband, assures friends and relatives that there is really nothing the matter with one but temporary nervous depression—a slight hysterical tendency—what is one to do?\n\nMy brother is also a physician, and also of high standing, and he says the same thing.\n\nSo I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely forbidden to “work” until I am well again.\n\nPersonally, I disagree with their ideas.\n\nPersonally, I believe that congenial work, with excitement and change, would do me good.\n\nBut what is one to do? . . .\n\nHe is very careful and loving, and hardly lets me stir without special direction.",
+    note: "“Scoffs” means makes fun of. “Phosphates” and “tonics” were common medicines of the time. “Hysterical” was a word that doctors then used, unfairly, for many illnesses of women. “Congenial” means pleasant and well suited to someone.",
+  },
+  deadSnow: {
+    id: "joyce-dead-snow",
+    type: "source",
+    sourceType: "primary",
+    kind: "Short story",
+    source: "CED Unit 7: Short Fiction III",
+    ced_review: "pending",
+    attribution:
+      "James Joyce, the end of “The Dead,” 1914. Gabriel Conroy is lying awake in a hotel in Dublin beside his sleeping wife. She has just told him about Michael Furey, a boy who loved her and who died young.",
+    citation: "James Joyce, Dubliners (1914). Project Gutenberg eBook #2814.",
+    text: "A few light taps upon the pane made him turn to the window. It had begun to snow again. He watched sleepily the flakes, silver and dark, falling obliquely against the lamplight. The time had come for him to set out on his journey westward. Yes, the newspapers were right: snow was general all over Ireland. It was falling on every part of the dark central plain, on the treeless hills, falling softly upon the Bog of Allen and, farther westward, softly falling into the dark mutinous Shannon waves. It was falling, too, upon every part of the lonely churchyard on the hill where Michael Furey lay buried. It lay thickly drifted on the crooked crosses and headstones, on the spears of the little gate, on the barren thorns. His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.",
+    note: "“Obliquely” means at a slant. The “Shannon” is the longest river in Ireland. “Mutinous” means rebellious. “Swooned” means fainted.",
+  },
 };
