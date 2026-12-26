@@ -529,3 +529,40 @@
     padding: 0.7rem 0;
   }
 }
+
+/* On a phone the page itself is the paper: the lesson runs from edge to edge. */
+@media (max-width: 700px) {
+  .lesson-grid > article {
+    width: auto;
+    margin-inline: calc(50% - 50vw);
+    padding: 1.6rem 1.35rem 2.5rem;
+    border-inline: 0;
+    border-radius: 0;
+  }
+  .lesson-grid > .lesson-nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 0 0.75rem;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  .lesson-grid > .lesson-nav > .reading-settings-disclosure,
+  .lesson-grid > .lesson-nav > #reading-position-status {
+    grid-column: 1 / -1;
+  }
+  .lesson-grid > .lesson-nav > .reading-nav-disclosure {
+    order: 0;
+  }
+  .lesson-grid > .lesson-nav > .btn {
+    order: 1;
+    margin: 0;
+  }
+  .lesson-grid > .lesson-nav > .reading-settings-disclosure {
+    order: 2;
+  }
+  .lesson-grid > .lesson-nav > #reading-position-status {
+    order: 3;
+    margin: 0;
+  }
+}

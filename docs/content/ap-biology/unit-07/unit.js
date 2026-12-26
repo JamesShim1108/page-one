@@ -1,4 +1,5 @@
-// Title and weighting follow the CED. Topics are added as they are written.
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
 
 export const unit = {
   schemaVersion: 1,
@@ -7,5 +8,54 @@ export const unit = {
   number: 7,
   title: "Natural Selection",
   period: "AP Exam weighting 13–20%",
-  status: "soon",
+  status: "ready",
+  description:
+    "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+  quizzes: [
+    {
+      id: "bio-7-practice",
+      courseId: "bio",
+      unitId: "bio-7",
+      title: "Unit 7 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("7.1", [4]),
+        mix("7.2", [4]),
+        mix("7.3", [4]),
+        mix("7.4", [4]),
+        mix("7.5", [4]),
+        mix("7.6", [4]),
+        mix("7.7", [4]),
+        mix("7.8", [4]),
+        mix("7.9", [4]),
+        mix("7.10", [4]),
+        mix("7.11", [4]),
+        mix("7.12", [4]),
+        mix("7.1", [6]),
+        mix("7.2", [6]),
+        mix("7.3", [6]),
+        mix("7.4", [6]),
+        mix("7.5", [6]),
+        mix("7.6", [6]),
+        mix("7.7", [6]),
+        mix("7.8", [6]),
+        mix("7.9", [6]),
+        mix("7.10", [6]),
+        mix("7.11", [6]),
+        mix("7.12", [6]),
+        mix("7.1", [9]),
+        mix("7.2", [9]),
+        mix("7.3", [9]),
+        mix("7.4", [9]),
+        mix("7.5", [9]),
+        mix("7.6", [9]),
+        mix("7.7", [9]),
+        mix("7.8", [9]),
+        mix("7.9", [9]),
+        mix("7.10", [9]),
+        mix("7.11", [9]),
+        mix("7.12", [9]),
+      ],
+    },
+  ],
 };

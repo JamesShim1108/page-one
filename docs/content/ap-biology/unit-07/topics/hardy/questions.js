@@ -1,0 +1,193 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const moths = stimulus(
+  table(
+    "Genotypes in a population of 1,000 moths (data made up for practice)",
+    ["Genotype", "Number"],
+    [
+      ["AA", "360"],
+      ["Aa", "480"],
+      ["aa", "160"],
+      ["Total", "1,000"],
+    ],
+  ),
+);
+
+export const bank = build("7.5", [
+  question(
+    "equation",
+    1,
+    "easy",
+    "In the Hardy–Weinberg equation, what does q² stand for?",
+    [
+      ["The frequency of the recessive allele", "This is q."],
+      ["The frequency of homozygous recessive individuals", null],
+      ["The frequency of heterozygotes", "This is 2pq."],
+      [
+        "The number of individuals with the recessive trait",
+        "It is a frequency, from 0 to 1, and not a count.",
+      ],
+    ],
+    "A",
+    "q is the chance of getting the recessive allele from one parent, so q × q is the chance of getting it from both.",
+    "Squared means twice: once from each parent.",
+  ),
+  question(
+    "equation",
+    5,
+    "easy",
+    "The frequency of the dominant allele is 0.7. What is the frequency of the recessive allele?",
+    [
+      ["0.49", "This is p²."],
+      ["0.7", "The two do not have to be equal."],
+      ["0.09", "This is q². Find q first."],
+      ["0.3", null],
+    ],
+    "B",
+    "p + q = 1, so q = 1 − 0.7 = 0.3.",
+    "There are only two alleles, and their frequencies add up to 1.",
+  ),
+  question(
+    "conditions",
+    1,
+    "easy",
+    "Which condition is needed for Hardy–Weinberg equilibrium?",
+    [
+      ["Random mating", null],
+      [
+        "Migration from other populations",
+        "This brings in alleles and changes the frequencies.",
+      ],
+      ["Strong natural selection", "This changes the frequencies."],
+      ["A small population", "Drift is strong in a small population."],
+    ],
+    "C",
+    "The five conditions are a large population, no migration, no new mutations, random mating, and no selection.",
+    "Each condition rules out something that could change the allele frequencies.",
+  ),
+  question(
+    "equation",
+    5,
+    "medium",
+    "In a population in equilibrium, 16% of the individuals show a recessive trait. What is the frequency of the recessive allele?",
+    [
+      ["0.16", "This is q². Take the square root."],
+      ["0.84", "This is the share that shows the dominant trait."],
+      ["0.4", null],
+      ["0.6", "This is the frequency of the dominant allele."],
+    ],
+    "A",
+    "q² = 0.16, so q = 0.4.",
+    "The individuals that show the trait are q². What is q?",
+  ),
+  question(
+    "equation",
+    5,
+    "medium",
+    "In the same kind of population, with q = 0.4, what share of individuals are heterozygous?",
+    [
+      ["0.24", "This is pq. There are two ways to be heterozygous."],
+      ["0.36", "This is p²."],
+      ["0.40", "This is q itself."],
+      ["0.48", null],
+    ],
+    "C",
+    "p = 0.6, so 2pq = 2 × 0.6 × 0.4 = 0.48.",
+    "Find p first, and do not forget the 2.",
+  ),
+  question(
+    "conditions",
+    1,
+    "medium",
+    "The conditions for equilibrium are never fully met in nature. Why is the equation still useful?",
+    [
+      [
+        "It proves that evolution does not happen.",
+        "It does the reverse. It shows when it does.",
+      ],
+      ["It shows what to expect if nothing is changing.", null],
+      [
+        "It works only for populations in a laboratory.",
+        "It can be used as a comparison for any population.",
+      ],
+      [
+        "It tells us which allele is better for survival.",
+        "It does not say which allele is better.",
+      ],
+    ],
+    "D",
+    "It is a null hypothesis. If the real numbers are different, something is acting on the population.",
+    "You need to know what “no evolution” looks like before you can see evolution.",
+  ),
+  question(
+    "test",
+    5,
+    "medium",
+    "What is the frequency of allele A in this population?",
+    [
+      ["0.36", "This is the frequency of the genotype AA."],
+      ["0.40", "This is the frequency of a."],
+      ["0.60", null],
+      ["0.48", "This is the frequency of Aa."],
+    ],
+    "A",
+    "There are 1,000 moths and 2,000 alleles. (2 × 360 + 480) ÷ 2,000 = 1,200 ÷ 2,000 = 0.60.",
+    "Each AA moth has two copies of A, and each Aa moth has one.",
+    moths,
+  ),
+  question(
+    "test",
+    5,
+    "hard",
+    "Is this population in Hardy–Weinberg equilibrium for this gene?",
+    [
+      ["Yes, because the counts match p², 2pq, and q²", null],
+      ["No, because the two alleles are not equally common", "They do not have to be."],
+      [
+        "There is no way to tell without knowing which allele is dominant.",
+        "All three genotypes were counted.",
+      ],
+      [
+        "No, because there are more heterozygotes than homozygotes of either kind",
+        "This is expected when p is near 0.5.",
+      ],
+    ],
+    "B",
+    "With p = 0.6 and q = 0.4, you expect 360, 480, and 160 out of 1,000. These are the numbers in the table.",
+    "Use the allele frequencies to work out the numbers that you would expect.",
+    moths,
+  ),
+  question(
+    "equation",
+    5,
+    "hard",
+    "A disease caused by a recessive allele affects 1 in 2,500 newborns in a population. If the population is in equilibrium, about how many people are carriers?",
+    [
+      ["1 in 2,500", "This is q², the people who have the disease."],
+      ["1 in 25", null],
+      ["1 in 50", "This is q, the frequency of the allele."],
+      ["1 in 100", "Use 2pq, with p close to 1."],
+    ],
+    "A",
+    "q² = 1/2,500, so q = 1/50 = 0.02. Then 2pq = 2 × 0.98 × 0.02 = 0.039, or about 1 in 25.",
+    "Find q. Since p is almost 1, 2pq is almost 2q.",
+  ),
+  question(
+    "test",
+    6,
+    "hard",
+    "In a flower population, q was 0.50 in 1980 and 0.30 in 2020. The population is large, and no pollen comes in from outside. What is the most likely cause?",
+    [
+      ["Genetic drift", "Drift is weak in a large population."],
+      ["Gene flow", "No pollen comes in from outside."],
+      [
+        "Equilibrium",
+        "The frequency has changed, so the population is not in equilibrium.",
+      ],
+      ["Natural selection against the recessive trait", null],
+    ],
+    "A",
+    "The change is large, and the other likely causes have been ruled out.",
+    "Go down the list of five conditions, and cross out the ones that are met.",
+  ),
+]);

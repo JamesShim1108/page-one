@@ -260,15 +260,18 @@ function imageSources(asset) {
 export function renderImage(block, asset) {
   if (!asset) throw new Error(`Missing image: ${block.assetId}`);
   const { src, srcset } = imageSources(asset);
+  // A caption that already says who drew the picture needs no second credit.
+  const credit = /by Page One\.$/.test(block.caption)
+    ? ""
+    : `
+      <small><a href="${esc(asset.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.creator)}</a>
+      / ${asset.licenseUrl ? `<a href="${esc(asset.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.license)}</a>` : esc(asset.license)}</small>`;
   return `<figure class="lesson-figure">
     <a class="lesson-figure__enlarge" href="${esc(src)}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: ${esc(asset.title)}" title="Open full-size image">
       <img src="${esc(src)}" srcset="${esc(srcset)}" sizes="(max-width: 700px) calc(100vw - 88px), 650px"
         width="${asset.width}" height="${asset.height}" alt="${esc(block.alt)}" loading="lazy" decoding="async">
     </a>
-    <figcaption>${esc(block.caption)}
-      <small><a href="${esc(asset.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.creator)}</a>
-      / ${asset.licenseUrl ? `<a href="${esc(asset.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(asset.license)}</a>` : esc(asset.license)}</small>
-    </figcaption>
+    <figcaption>${esc(block.caption)}${credit}</figcaption>
     ${block.look ? `<details class="look-closer"><summary><span>Look closer</span>${esc(block.look.ask)}</summary><p>${esc(block.look.answer)}</p></details>` : ""}
   </figure>`;
 }
