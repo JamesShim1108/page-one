@@ -1,0 +1,825 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "micro",
+    "title": "AP Microeconomics",
+    "shortTitle": "AP Microeconomics",
+    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "status": "ready",
+    "period": "Choices, firms, and markets",
+    "subject": "Social sciences",
+    "order": 18,
+    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "micro-5",
+    "courseId": "micro",
+    "number": 5,
+    "title": "Factor Markets",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "Turn the market around: firms buy, people sell, and a wage is a price.",
+    "quizzes": [
+      {
+        "id": "micro-5-practice",
+        "courseId": "micro",
+        "unitId": "micro-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "micro-5-1-quiz",
+        "title": "Introduction to Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-2-quiz",
+        "title": "Changes in Factor Demand and Factor Supply topic quiz"
+      },
+      {
+        "id": "micro-5-3-quiz",
+        "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-4-quiz",
+        "title": "Monopsonistic Markets topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "micro-5-1",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Introduction to Factor Markets",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Now you are the seller. What you sell is your time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "micro-5-frq-1",
+        "title": "Hiring at the chair factory",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "micro-5-frq-2",
+        "title": "One resort on the island",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "micro-5-4",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Monopsonistic Markets",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "One mine, one town, and one payday. What happens to the wage when there is only one employer?"
+  },
+  "framework": null,
+  "contentRevision": "df02735026214832",
+  "questions": [
+    {
+      "id": "micro-5-4-q01",
+      "topicId": "micro-5-4",
+      "concept": "raise",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What is a monopsony?",
+      "choices": [
+        "A market with one seller",
+        "A market with one buyer",
+        "A market in which the wage is fixed by law",
+        "A market with a few large firms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In a labor market, it is a single employer.",
+      "choiceExplanations": [
+        "This is a monopoly.",
+        "In a labor market, it is a single employer.",
+        "This is a minimum wage.",
+        "This is an oligopoly."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Mono” means one. Which side is it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-4-q02",
+      "topicId": "micro-5-4",
+      "concept": "raise",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Why is marginal factor cost higher than the wage in a monopsony?",
+      "choices": [
+        "The firm has to pay taxes on each worker.",
+        "The firm must train each new worker.",
+        "Each new worker makes less than the one before.",
+        "The firm must raise the pay of all its workers to hire one more."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cost of one more is the new wage plus the raises for the others.",
+      "choiceExplanations": [
+        "Taxes are not the reason here.",
+        "Training is not needed for this result.",
+        "This is about MRP.",
+        "The cost of one more is the new wage plus the raises for the others."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What do the first three miners get when the fourth is hired?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-4-q03",
+      "topicId": "micro-5-4",
+      "concept": "raise",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "What is the marginal factor cost of the third worker?",
+      "choices": [
+        "$12",
+        "$30",
+        "$1",
+        "$10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3 × 10 − 2 × 9 = 30 − 18 = $12.",
+      "choiceExplanations": [
+        "3 × 10 − 2 × 9 = 30 − 18 = $12.",
+        "This is the total cost of three workers.",
+        "This is the change in the wage.",
+        "This is the wage. The first two get a raise as well."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the total labor cost for two and for three workers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The only mill in a town (invented numbers)",
+          "columns": [
+            "Workers",
+            "Hourly wage",
+            "MRP"
+          ],
+          "rows": [
+            [
+              "1",
+              "$8",
+              "$30"
+            ],
+            [
+              "2",
+              "$9",
+              "$26"
+            ],
+            [
+              "3",
+              "$10",
+              "$20"
+            ],
+            [
+              "4",
+              "$11",
+              "$14"
+            ],
+            [
+              "5",
+              "$12",
+              "$9"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-4-q04",
+      "topicId": "micro-5-4",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "How many workers does the mill hire, and what does it pay?",
+      "choices": [
+        "3 workers at $10",
+        "4 workers at $14",
+        "4 workers at $11",
+        "5 workers at $12"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The fourth worker’s MFC is 44 − 30 = $14, equal to the MRP, and the wage for four is $11.",
+      "choiceExplanations": [
+        "The fourth adds $14 and costs $14.",
+        "This is the MRP. The mill pays less.",
+        "The fourth worker’s MFC is 44 − 30 = $14, equal to the MRP, and the wage for four is $11.",
+        "The fifth adds $9 and costs $16."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find MFC for each worker, and stop where it equals MRP. Then look at the wage column.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The only mill in a town (invented numbers)",
+          "columns": [
+            "Workers",
+            "Hourly wage",
+            "MRP"
+          ],
+          "rows": [
+            [
+              "1",
+              "$8",
+              "$30"
+            ],
+            [
+              "2",
+              "$9",
+              "$26"
+            ],
+            [
+              "3",
+              "$10",
+              "$20"
+            ],
+            [
+              "4",
+              "$11",
+              "$14"
+            ],
+            [
+              "5",
+              "$12",
+              "$9"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-4-q05",
+      "topicId": "micro-5-4",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "graphing-and-visuals",
+      "prompt": "How many workers does this employer hire, and at what wage?",
+      "choices": [
+        "8 workers at $18",
+        "12 workers at $14",
+        "10 workers at $12",
+        "8 workers at $10"
+      ],
+      "correctAnswer": 3,
+      "explanation": "MRP meets MFC at 8 workers, and the supply curve shows that 8 people will work for $10.",
+      "choiceExplanations": [
+        "This wage is on the MFC curve. Workers accept less.",
+        "This is the competitive result.",
+        "This point is on supply, but MFC and MRP do not meet there.",
+        "MRP meets MFC at 8 workers, and the supply curve shows that 8 people will work for $10."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which curve gives the number, and which gives the wage?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A labor market with one employer (invented numbers)",
+          "alt": "MRP falls from $26. Labor supply rises from $2, and MFC rises from $2 twice as fast. MFC meets MRP at 8 workers and $18. Supply is $10 at 8 workers. MRP and supply cross at 12 workers and $14.",
+          "window": {
+            "x": [
+              0,
+              18
+            ],
+            "y": [
+              0,
+              28
+            ]
+          },
+          "ticks": {
+            "x": 2,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "Workers",
+            "y": "Wage ($)"
+          },
+          "height": 320,
+          "functions": [
+            {
+              "expr": "26 - 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "MRP",
+              "labelAt": 16.56,
+              "labelPosition": "e"
+            },
+            {
+              "expr": "2 + 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "S",
+              "labelAt": 16.56,
+              "labelPosition": "e",
+              "color": 2
+            },
+            {
+              "expr": "2 + 2*x",
+              "domain": [
+                0,
+                12.4
+              ],
+              "label": "MFC",
+              "labelAt": 12.4,
+              "labelPosition": "w",
+              "color": 3
+            }
+          ],
+          "regions": [],
+          "points": [],
+          "segments": [],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Graphing and visuals",
+      "skillCode": "4"
+    },
+    {
+      "id": "micro-5-4-q06",
+      "topicId": "micro-5-4",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "What is the deadweight loss in this market?",
+      "choices": [
+        "$32",
+        "$16",
+        "$4",
+        "$8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "½ × (12 − 8) × (18 − 10) = 16.",
+      "choiceExplanations": [
+        "The area is a triangle, so take half.",
+        "½ × (12 − 8) × (18 − 10) = 16.",
+        "This is the number of workers who are missing.",
+        "This is the distance between $18 and $10."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the triangle between MRP and supply from 8 to 12 workers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A labor market with one employer (invented numbers)",
+          "alt": "MRP falls from $26. Labor supply rises from $2, and MFC rises from $2 twice as fast. MFC meets MRP at 8 workers and $18. Supply is $10 at 8 workers. MRP and supply cross at 12 workers and $14.",
+          "window": {
+            "x": [
+              0,
+              18
+            ],
+            "y": [
+              0,
+              28
+            ]
+          },
+          "ticks": {
+            "x": 2,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "Workers",
+            "y": "Wage ($)"
+          },
+          "height": 320,
+          "functions": [
+            {
+              "expr": "26 - 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "MRP",
+              "labelAt": 16.56,
+              "labelPosition": "e"
+            },
+            {
+              "expr": "2 + 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "S",
+              "labelAt": 16.56,
+              "labelPosition": "e",
+              "color": 2
+            },
+            {
+              "expr": "2 + 2*x",
+              "domain": [
+                0,
+                12.4
+              ],
+              "label": "MFC",
+              "labelAt": 12.4,
+              "labelPosition": "w",
+              "color": 3
+            }
+          ],
+          "regions": [],
+          "points": [],
+          "segments": [],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-4-q07",
+      "topicId": "micro-5-4",
+      "concept": "floor",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The government sets a minimum wage of $14. What happens?",
+      "choices": [
+        "The wage rises, and fewer than 8 people have jobs.",
+        "Nothing, because the minimum is below $18.",
+        "The wage rises, and 12 people have jobs.",
+        "The wage rises, and 8 people have jobs."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At $14, the employer hires until MRP is $14, and that is at 12 workers.",
+      "choiceExplanations": [
+        "This would happen in a competitive market or with a much higher minimum.",
+        "The employer pays $10 now.",
+        "At $14, the employer hires until MRP is $14, and that is at 12 workers.",
+        "MFC is now flat at $14, so more hiring pays."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "With a legal wage, what does one more worker cost the employer?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A labor market with one employer (invented numbers)",
+          "alt": "MRP falls from $26. Labor supply rises from $2, and MFC rises from $2 twice as fast. MFC meets MRP at 8 workers and $18. Supply is $10 at 8 workers. MRP and supply cross at 12 workers and $14.",
+          "window": {
+            "x": [
+              0,
+              18
+            ],
+            "y": [
+              0,
+              28
+            ]
+          },
+          "ticks": {
+            "x": 2,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "Workers",
+            "y": "Wage ($)"
+          },
+          "height": 320,
+          "functions": [
+            {
+              "expr": "26 - 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "MRP",
+              "labelAt": 16.56,
+              "labelPosition": "e"
+            },
+            {
+              "expr": "2 + 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "S",
+              "labelAt": 16.56,
+              "labelPosition": "e",
+              "color": 2
+            },
+            {
+              "expr": "2 + 2*x",
+              "domain": [
+                0,
+                12.4
+              ],
+              "label": "MFC",
+              "labelAt": 12.4,
+              "labelPosition": "w",
+              "color": 3
+            }
+          ],
+          "regions": [],
+          "points": [],
+          "segments": [],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-4-q08",
+      "topicId": "micro-5-4",
+      "concept": "floor",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "What is the highest minimum wage at which this employer still hires at least 8 workers?",
+      "choices": [
+        "$18",
+        "$14",
+        "$26",
+        "$10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It hires until MRP equals the minimum wage, and MRP is $18 at 8 workers.",
+      "choiceExplanations": [
+        "It hires until MRP equals the minimum wage, and MRP is $18 at 8 workers.",
+        "At this wage, it hires 12.",
+        "At this wage, MRP is too low for even one worker.",
+        "It hires 8 at this wage without any law."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "At what wage is the eighth worker just worth hiring?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "A labor market with one employer (invented numbers)",
+          "alt": "MRP falls from $26. Labor supply rises from $2, and MFC rises from $2 twice as fast. MFC meets MRP at 8 workers and $18. Supply is $10 at 8 workers. MRP and supply cross at 12 workers and $14.",
+          "window": {
+            "x": [
+              0,
+              18
+            ],
+            "y": [
+              0,
+              28
+            ]
+          },
+          "ticks": {
+            "x": 2,
+            "y": 4
+          },
+          "axisLabels": {
+            "x": "Workers",
+            "y": "Wage ($)"
+          },
+          "height": 320,
+          "functions": [
+            {
+              "expr": "26 - 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "MRP",
+              "labelAt": 16.56,
+              "labelPosition": "e"
+            },
+            {
+              "expr": "2 + 1*x",
+              "domain": [
+                0,
+                16.56
+              ],
+              "label": "S",
+              "labelAt": 16.56,
+              "labelPosition": "e",
+              "color": 2
+            },
+            {
+              "expr": "2 + 2*x",
+              "domain": [
+                0,
+                12.4
+              ],
+              "label": "MFC",
+              "labelAt": 12.4,
+              "labelPosition": "w",
+              "color": 3
+            }
+          ],
+          "regions": [],
+          "points": [],
+          "segments": [],
+          "interactive": false
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "micro-5-4-quick",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-4",
+      "title": "Topic 5.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "micro-5-4-q01",
+        "micro-5-4-q02",
+        "micro-5-4-q03"
+      ]
+    },
+    {
+      "id": "micro-5-4-quiz",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-4",
+      "title": "Monopsonistic Markets topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "micro-5-4-q04",
+        "micro-5-4-q05",
+        "micro-5-4-q06",
+        "micro-5-4-q07",
+        "micro-5-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "raise": {
+      "id": "raise",
+      "title": "The hidden cost of one more",
+      "section": "raise",
+      "topicId": "micro-5-4"
+    },
+    "graph": {
+      "id": "graph",
+      "title": "Two readings, two curves",
+      "section": "graph",
+      "topicId": "micro-5-4"
+    },
+    "floor": {
+      "id": "floor",
+      "title": "A surprise about minimum wages",
+      "section": "floor",
+      "topicId": "micro-5-4"
+    }
+  },
+  "assets": {}
+}

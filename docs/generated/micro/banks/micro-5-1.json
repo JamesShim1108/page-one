@@ -1,0 +1,565 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "micro",
+    "title": "AP Microeconomics",
+    "shortTitle": "AP Microeconomics",
+    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "status": "ready",
+    "period": "Choices, firms, and markets",
+    "subject": "Social sciences",
+    "order": 18,
+    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "micro-5",
+    "courseId": "micro",
+    "number": 5,
+    "title": "Factor Markets",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "Turn the market around: firms buy, people sell, and a wage is a price.",
+    "quizzes": [
+      {
+        "id": "micro-5-practice",
+        "courseId": "micro",
+        "unitId": "micro-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "micro-5-1-quiz",
+        "title": "Introduction to Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-2-quiz",
+        "title": "Changes in Factor Demand and Factor Supply topic quiz"
+      },
+      {
+        "id": "micro-5-3-quiz",
+        "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-4-quiz",
+        "title": "Monopsonistic Markets topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "micro-5-1",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Introduction to Factor Markets",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Now you are the seller. What you sell is your time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "micro-5-frq-1",
+        "title": "Hiring at the chair factory",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "micro-5-frq-2",
+        "title": "One resort on the island",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "micro-5-1",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Introduction to Factor Markets",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Now you are the seller. What you sell is your time."
+  },
+  "framework": null,
+  "contentRevision": "28abc2f207984a9e",
+  "questions": [
+    {
+      "id": "micro-5-1-q01",
+      "topicId": "micro-5-1",
+      "concept": "flip",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Why does a carmaker’s demand for steel fall when people buy fewer cars?",
+      "choices": [
+        "Steel is an inferior good.",
+        "Demand for steel is derived from demand for cars.",
+        "Cars and steel are substitutes.",
+        "Steel becomes more expensive to make."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A factor is wanted for the product that it helps to make.",
+      "choiceExplanations": [
+        "Incomes are not mentioned.",
+        "A factor is wanted for the product that it helps to make.",
+        "Nobody buys steel in place of a car.",
+        "Fewer cars do not raise the cost of steel."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Why does the carmaker want steel at all?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-1-q02",
+      "topicId": "micro-5-1",
+      "concept": "flip",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "In the market for labor, who is on the supply side?",
+      "choices": [
+        "Firms that hire workers",
+        "The government, which sets the wage",
+        "Customers who buy the product",
+        "People who offer their time"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Households sell labor, and firms buy it.",
+      "choiceExplanations": [
+        "They are on the demand side.",
+        "The market sets the wage in most jobs.",
+        "They are in another market.",
+        "Households sell labor, and firms buy it."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Who has labor to sell?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-1-q03",
+      "topicId": "micro-5-1",
+      "concept": "mrp",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "What is the marginal revenue product of the third worker?",
+      "choices": [
+        "$180",
+        "$240",
+        "$6",
+        "$600"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The third worker adds 20 − 14 = 6 repairs, and 6 × 30 = $180.",
+      "choiceExplanations": [
+        "The third worker adds 20 − 14 = 6 repairs, and 6 × 30 = $180.",
+        "This is for the second worker.",
+        "This is the marginal product. Turn it into dollars.",
+        "This is the total revenue with three workers."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Marginal product first, and then dollars.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A bike repair shop that charges $30 for each repair (invented numbers)",
+          "columns": [
+            "Workers",
+            "Repairs a day"
+          ],
+          "rows": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "6"
+            ],
+            [
+              "2",
+              "14"
+            ],
+            [
+              "3",
+              "20"
+            ],
+            [
+              "4",
+              "24"
+            ],
+            [
+              "5",
+              "26"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-1-q04",
+      "topicId": "micro-5-1",
+      "concept": "mrp",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Why does the marginal revenue product of labor fall as a competitive firm hires more people?",
+      "choices": [
+        "The price of the product falls as the firm sells more.",
+        "The wage rises as the firm hires more.",
+        "The marginal product of labor falls.",
+        "New workers always have less skill."
+      ],
+      "correctAnswer": 2,
+      "explanation": "With fixed inputs, each additional worker adds less output.",
+      "choiceExplanations": [
+        "A competitive firm can sell any amount at one price.",
+        "The wage is not a part of MRP.",
+        "With fixed inputs, each additional worker adds less output.",
+        "MRP falls even if all workers are equal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "MRP = MP × P. Which one changes?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-1-q05",
+      "topicId": "micro-5-1",
+      "concept": "mrc",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "A firm hires any number of drivers at $150 a day. What is the marginal resource cost of the tenth driver?",
+      "choices": [
+        "$15",
+        "$1,500",
+        "It depends on how much the driver delivers.",
+        "$150"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each additional driver adds one wage to the firm’s cost.",
+      "choiceExplanations": [
+        "Do not divide by 10.",
+        "This is the total cost of ten drivers.",
+        "This matters for MRP and not for the cost.",
+        "Each additional driver adds one wage to the firm’s cost."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How much does total cost rise?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-1-q06",
+      "topicId": "micro-5-1",
+      "concept": "mrp",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "A firm with market power sells 100 units at $8. With one more worker, it makes 110 units and must cut the price to $7.50. What is this worker’s marginal revenue product?",
+      "choices": [
+        "$75",
+        "$25",
+        "$825",
+        "$80"
+      ],
+      "correctAnswer": 1,
+      "explanation": "110 × 7.50 − 100 × 8 = 825 − 800 = $25.",
+      "choiceExplanations": [
+        "This is 10 × $7.50, but the other 100 units now sell for less.",
+        "110 × 7.50 − 100 × 8 = 825 − 800 = $25.",
+        "This is the new total revenue.",
+        "This uses the old price for the new units."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare total revenue before and after.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-1-q07",
+      "topicId": "micro-5-1",
+      "concept": "flip",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The demand for houses falls sharply. What is the first effect in the market for carpenters?",
+      "choices": [
+        "The supply of carpenters shifts right.",
+        "The supply of carpenters shifts left.",
+        "The demand for carpenters shifts left.",
+        "The demand for carpenters shifts right."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The product that carpenters make is worth less, so their MRP falls.",
+      "choiceExplanations": [
+        "No new carpenters have appeared.",
+        "Some may leave later, but this is not the first effect.",
+        "The product that carpenters make is worth less, so their MRP falls.",
+        "Fewer houses are built."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Who wants carpenters, and why?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-1-q08",
+      "topicId": "micro-5-1",
+      "concept": "mrc",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "Each worker costs the shop $150 a day. A sixth worker would raise the number of repairs from 26 to 27. A manager says, “A sixth worker still adds revenue, so we should hire one.” What is wrong?",
+      "choices": [
+        "The worker adds less revenue than he or she costs.",
+        "The marginal product of a sixth worker is negative.",
+        "The shop should compare revenue with its fixed cost.",
+        "A sixth worker would lower total revenue."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The marginal revenue product is 1 × 30 = $30, and the marginal resource cost is $150.",
+      "choiceExplanations": [
+        "The marginal revenue product is 1 × 30 = $30, and the marginal resource cost is $150.",
+        "It is 1 repair.",
+        "Fixed costs do not change with one more worker.",
+        "It would rise by $30."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Is adding revenue enough?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A bike repair shop that charges $30 for each repair (invented numbers)",
+          "columns": [
+            "Workers",
+            "Repairs a day"
+          ],
+          "rows": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "6"
+            ],
+            [
+              "2",
+              "14"
+            ],
+            [
+              "3",
+              "20"
+            ],
+            [
+              "4",
+              "24"
+            ],
+            [
+              "5",
+              "26"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "micro-5-1-quick",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-1",
+      "title": "Topic 5.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "micro-5-1-q01",
+        "micro-5-1-q02",
+        "micro-5-1-q03"
+      ]
+    },
+    {
+      "id": "micro-5-1-quiz",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-1",
+      "title": "Introduction to Factor Markets topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "micro-5-1-q04",
+        "micro-5-1-q05",
+        "micro-5-1-q06",
+        "micro-5-1-q07",
+        "micro-5-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "flip": {
+      "id": "flip",
+      "title": "The market turned around",
+      "section": "flip",
+      "topicId": "micro-5-1"
+    },
+    "mrp": {
+      "id": "mrp",
+      "title": "What is one more worker worth?",
+      "section": "mrp",
+      "topicId": "micro-5-1"
+    },
+    "mrc": {
+      "id": "mrc",
+      "title": "And what does the worker cost?",
+      "section": "mrc",
+      "topicId": "micro-5-1"
+    }
+  },
+  "assets": {}
+}

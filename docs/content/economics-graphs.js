@@ -322,12 +322,25 @@ const AREAS = { CS: 1, PS: 2, Tax: 4, Cost: 4, DWL: 3 };
  *     slider expression. They are the equilibrium unless given.
  *   shade: names from "CS", "PS", "Tax" (between the two prices), and "DWL"
  *   flat: [[label, price, look], ...] horizontal lines, such as a world price
+ *   names: other names for the two curves, such as { S: "MC" }
  *   more: any graph fields. Lists are added to the ones drawn here.
  */
 export function market(
   caption,
   alt,
-  { demand, supply, window, ticks, q, buyers, sellers, shade = [], flat = [], more = {} },
+  {
+    demand,
+    supply,
+    window,
+    ticks,
+    q,
+    buyers,
+    sellers,
+    shade = [],
+    flat = [],
+    names: called = {},
+    more = {},
+  },
 ) {
   const [a, b] = demand;
   const [c, d] = supply;
@@ -350,7 +363,10 @@ export function market(
       CS: [third, (a - b * third + paid) / 2],
       PS: [third, (c + d * third + received) / 2],
       Tax: [quantity * 0.74, received + (paid - received) * 0.28],
-      DWL: [quantity + (equilibrium - quantity) * 0.36, price],
+      DWL: [
+        quantity + (equilibrium - quantity) / 3,
+        (a - b * quantity + c + d * quantity + price) / 3,
+      ],
     };
     for (const name of shade)
       names.push({
@@ -361,19 +377,21 @@ export function market(
       });
   }
   const reach = window[0] * 0.92;
+  // A demand line that ends near the axis is named higher up, clear of “Quantity.”
+  const low = a - b * reach < 0.14 * window[1];
   const lists = {
     functions: [
       {
         expr: D,
         domain: [0, short(Math.min(reach, a / b))],
-        label: "D",
-        labelAt: short(Math.min(reach, (a - 0.04 * window[1]) / b)),
-        labelPosition: "e",
+        label: called.D || "D",
+        labelAt: short(low ? (a - 0.17 * window[1]) / b : reach),
+        labelPosition: low ? "ne" : "e",
       },
       {
         expr: S,
         domain: [Math.max(0, short(-c / d)), short(Math.min(reach, (window[1] - c) / d))],
-        label: "S",
+        label: called.S || "S",
         labelAt: short(Math.min(reach, (window[1] * 0.97 - c) / d)),
         labelPosition: "e",
         color: 2,

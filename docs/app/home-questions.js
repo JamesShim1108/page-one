@@ -84,6 +84,23 @@ export const HOME_QUESTIONS = [
     ],
   },
   {
+    from: "AP Microeconomics",
+    path: "/course/micro",
+    more: "Open AP Microeconomics",
+    text: "You paid $15 for a movie. After an hour, it is terrible. Should the $15 affect whether you stay?",
+    options: [
+      "Yes, or the money is wasted",
+      "No, the money is gone either way",
+      "Only if you paid it yourself",
+    ],
+    correct: 1,
+    notes: [
+      "The money is spent if you stay and spent if you leave. Staying does not bring it back.",
+      "Right. It is a sunk cost. Compare the next hour here with the next hour somewhere else.",
+      "Whoever paid, the choice now is only about the next hour.",
+    ],
+  },
+  {
     from: "SAT Math",
     path: "/test-prep/sat",
     more: "More SAT practice",

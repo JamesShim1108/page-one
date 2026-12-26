@@ -803,7 +803,7 @@ h3) {
   .unit-hub .writing-tool {
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  .unit-hub .writing-tool > :is(a, button) {
+  .unit-hub .writing-tool > :is(.btn, .muted) {
     grid-column: 2;
     grid-row: 1 / -1;
     align-self: center;

@@ -1,0 +1,682 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "micro",
+    "title": "AP Microeconomics",
+    "shortTitle": "AP Microeconomics",
+    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "status": "ready",
+    "period": "Choices, firms, and markets",
+    "subject": "Social sciences",
+    "order": 18,
+    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "micro-5",
+    "courseId": "micro",
+    "number": 5,
+    "title": "Factor Markets",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "Turn the market around: firms buy, people sell, and a wage is a price.",
+    "quizzes": [
+      {
+        "id": "micro-5-practice",
+        "courseId": "micro",
+        "unitId": "micro-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "micro-5-1-quiz",
+        "title": "Introduction to Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-2-quiz",
+        "title": "Changes in Factor Demand and Factor Supply topic quiz"
+      },
+      {
+        "id": "micro-5-3-quiz",
+        "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-4-quiz",
+        "title": "Monopsonistic Markets topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "micro-5-1",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Introduction to Factor Markets",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Now you are the seller. What you sell is your time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "micro-5-frq-1",
+        "title": "Hiring at the chair factory",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "micro-5-frq-2",
+        "title": "One resort on the island",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "micro-5-3",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Hire one more? Compare two numbers. Buy a machine or hire a person? Compare two fractions."
+  },
+  "framework": null,
+  "contentRevision": "4083fccafa5a4d50",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "micro-5-3",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the economics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "micro-5-3-wage-taker",
+        "topicId": "micro-5-3",
+        "term": "Wage taker",
+        "definition": "A firm that can hire any number of workers at the market wage."
+      },
+      {
+        "id": "micro-5-3-hiring-rule",
+        "topicId": "micro-5-3",
+        "term": "Hiring rule",
+        "definition": "Use more of a factor until its marginal revenue product equals its marginal resource cost."
+      },
+      {
+        "id": "micro-5-3-least-cost-rule",
+        "topicId": "micro-5-3",
+        "term": "Least-cost rule",
+        "definition": "Choose inputs so that marginal product divided by price is equal for all of them."
+      }
+    ],
+    "sections": [
+      {
+        "id": "rule",
+        "title": "MRP = MRC",
+        "conceptTitle": "MRP = MRC",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Paloma can hire any number of cooks at the market wage of $38 a day. The first four add $50, $70, $60, and $40. The fifth adds $20."
+          },
+          {
+            "type": "graph",
+            "caption": "How many cooks?",
+            "alt": "Bars of marginal revenue product drawn as points: 50, 70, 60, 40, and 20 dollars for the first five cooks. A slider moves a flat line for the wage.",
+            "window": {
+              "x": [
+                0,
+                6
+              ],
+              "y": [
+                0,
+                80
+              ]
+            },
+            "ticks": {
+              "x": 1,
+              "y": 10
+            },
+            "axisLabels": {
+              "x": "Cooks",
+              "y": "$ a day"
+            },
+            "sliders": [
+              {
+                "name": "w",
+                "label": "Wage ($)",
+                "min": 10,
+                "max": 65,
+                "step": 5,
+                "value": 40
+              }
+            ],
+            "functions": [
+              {
+                "expr": "w + 0x",
+                "domain": [
+                  0,
+                  5.8
+                ],
+                "label": "Wage = MRC",
+                "labelAt": 0.2,
+                "labelPosition": "ne",
+                "color": 2
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  2,
+                  70
+                ],
+                "to": [
+                  3,
+                  60
+                ]
+              },
+              {
+                "from": [
+                  3,
+                  60
+                ],
+                "to": [
+                  4,
+                  40
+                ]
+              },
+              {
+                "from": [
+                  4,
+                  40
+                ],
+                "to": [
+                  5,
+                  20
+                ],
+                "label": "MRP",
+                "labelAt": 4.6,
+                "labelPosition": "ne"
+              },
+              {
+                "from": [
+                  1,
+                  50
+                ],
+                "to": [
+                  2,
+                  70
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  50
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  70
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  60
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  40
+                ]
+              },
+              {
+                "at": [
+                  5,
+                  20
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "She hires four. The fourth adds $40 and costs $38. The fifth would add $20 and cost $38. If the wage rises to $45, she hires three. So the MRP curve is her demand curve for labor."
+          }
+        ],
+        "takeaway": "Hire while MRP is at least the wage."
+      },
+      {
+        "id": "taker",
+        "title": "One small employer",
+        "conceptTitle": "One small employer",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a perfectly competitive labor market, there are many employers and many workers with the same skill. The market sets the wage. A single firm can hire all that it wants at that wage and nobody below it. So its labor supply curve is flat."
+          },
+          {
+            "type": "graph",
+            "caption": "The market for cooks",
+            "alt": "Labor demand slopes down, and labor supply slopes up. They cross at the wage W and the number of workers Qm.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 5,
+                  "label": "Qm"
+                }
+              ],
+              "y": [
+                {
+                  "at": 5,
+                  "label": "W"
+                }
+              ]
+            },
+            "grid": false,
+            "axisLabels": {
+              "x": "Workers (thousands)",
+              "y": "Wage"
+            },
+            "height": 300,
+            "functions": [
+              {
+                "expr": "10 - x",
+                "domain": [
+                  1,
+                  8.3
+                ],
+                "label": "D",
+                "labelAt": 8.3,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "0 + x",
+                "domain": [
+                  0.8,
+                  8.8
+                ],
+                "label": "S",
+                "labelAt": 8.8,
+                "labelPosition": "n",
+                "color": 2
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  5,
+                  0
+                ],
+                "to": [
+                  5,
+                  5
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  0,
+                  5
+                ],
+                "to": [
+                  5,
+                  5
+                ],
+                "dashed": true,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  5,
+                  5
+                ],
+                "label": "",
+                "position": "e"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "graph",
+            "caption": "One firm",
+            "alt": "A flat supply line at the market wage W, equal to MRC. The firm’s MRP slopes down and crosses it at quantity Qf.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 4,
+                  "label": "Qf"
+                }
+              ],
+              "y": [
+                {
+                  "at": 5,
+                  "label": "W"
+                }
+              ]
+            },
+            "grid": false,
+            "axisLabels": {
+              "x": "Workers",
+              "y": "Wage"
+            },
+            "height": 300,
+            "functions": [
+              {
+                "expr": "9 - x",
+                "domain": [
+                  0.8,
+                  7.3
+                ],
+                "label": "MRP = D",
+                "labelAt": 7.3,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "5 + 0x",
+                "domain": [
+                  0,
+                  9
+                ],
+                "label": "S = MRC",
+                "labelAt": 9,
+                "labelPosition": "n",
+                "color": 2
+              }
+            ],
+            "segments": [
+              {
+                "from": [
+                  4,
+                  0
+                ],
+                "to": [
+                  4,
+                  5
+                ],
+                "dashed": true,
+                "color": 4
+              },
+              {
+                "from": [
+                  0,
+                  5
+                ],
+                "to": [
+                  4,
+                  5
+                ],
+                "dashed": true,
+                "color": 4
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "label": "",
+                "position": "e"
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "callout",
+            "title": "Two separate questions",
+            "text": "A firm can be a wage taker and still have market power in its product. The only power company in a town hires its receptionist in the same market as everyone else."
+          }
+        ],
+        "takeaway": "The market sets the wage. The firm takes it."
+      },
+      {
+        "id": "mix",
+        "title": "Workers or machines?",
+        "conceptTitle": "Workers or machines?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A laundry has $600 a day for workers at $120 and machines at $60. The last worker washes 48 loads a day, and the last machine washes 36. Is this the best mix?"
+          },
+          {
+            "type": "order",
+            "title": "Find the cheaper mix",
+            "prompt": "Compare output per dollar and not output.",
+            "steps": [
+              "Labor: 48 loads ÷ $120 = 0.4 loads per dollar.",
+              "Capital: 36 loads ÷ $60 = 0.6 loads per dollar.",
+              "The last dollar spent on machines washes more.",
+              "Use fewer workers and more machines.",
+              "Stop when both fractions are equal."
+            ],
+            "why": "As it adds machines, their marginal product falls. As it cuts workers, theirs rises."
+          },
+          {
+            "type": "table",
+            "caption": "Two rules for two inputs",
+            "columns": [
+              "Goal",
+              "Rule"
+            ],
+            "rows": [
+              [
+                "Lowest cost for a given output",
+                "MP of labor ÷ wage = MP of capital ÷ rental price"
+              ],
+              [
+                "Largest profit",
+                "MRP of labor ÷ wage = MRP of capital ÷ rental price = 1"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The first rule finds the cheapest way to make some quantity. The second one also finds the right quantity, since it says that each input is used until its MRP equals its price."
+          }
+        ],
+        "takeaway": "Equal output per dollar."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "The same shape as utility",
+        "body": "You have seen this rule before: marginal utility per dollar in Topic 1.6.",
+        "transferQuestion": "Labor: MP = 30, wage = $15. Capital: MP = 50, rental price = $20. What should a firm that wants the lowest cost do?",
+        "feedback": "Labor gives 2 units per dollar, and capital gives 2.5. The firm should use more capital and less labor."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "khan",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "Hire one more? Compare two numbers. Buy a machine or hire a person? Compare two fractions.",
+    "minutes": 11,
+    "learningGoals": [
+      "PRD-4.C Define a perfectly competitive factor market, and explain and calculate how many units of a factor a firm uses and in which combination."
+    ],
+    "bigIdea": "Hire until MRP equals the wage, and split the budget so that the last dollar on each input buys the same output.",
+    "context": "MR = MC told a firm how much to make. The same idea tells it how many people to hire."
+  },
+  "bankPath": "micro/banks/micro-5-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Microeconomics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-microeconomics-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, exam weights, and content that is not assessed."
+    },
+    {
+      "id": "khan",
+      "label": "Khan Academy: AP Microeconomics",
+      "url": "https://www.khanacademy.org/economics-finance-domain/ap-microeconomics",
+      "note": "Checked for the list and the order of its lessons. Its videos were not used."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Microeconomics Unit 5 review",
+      "url": "https://fiveable.me/ap-micro/unit-5",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as reading the wage off the marginal factor cost curve."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Microeconomics Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-microeconomics-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s topics and for common mistakes, such as reading the wage of a monopsony off its marginal cost curve."
+    }
+  ],
+  "assets": {}
+}

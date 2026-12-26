@@ -1,0 +1,588 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "micro",
+    "title": "AP Microeconomics",
+    "shortTitle": "AP Microeconomics",
+    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "status": "ready",
+    "period": "Choices, firms, and markets",
+    "subject": "Social sciences",
+    "order": 18,
+    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "micro-5",
+    "courseId": "micro",
+    "number": 5,
+    "title": "Factor Markets",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "Turn the market around: firms buy, people sell, and a wage is a price.",
+    "quizzes": [
+      {
+        "id": "micro-5-practice",
+        "courseId": "micro",
+        "unitId": "micro-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "micro-5-1-quiz",
+        "title": "Introduction to Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-2-quiz",
+        "title": "Changes in Factor Demand and Factor Supply topic quiz"
+      },
+      {
+        "id": "micro-5-3-quiz",
+        "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-4-quiz",
+        "title": "Monopsonistic Markets topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "micro-5-1",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Introduction to Factor Markets",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Now you are the seller. What you sell is your time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "micro-5-frq-1",
+        "title": "Hiring at the chair factory",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "micro-5-frq-2",
+        "title": "One resort on the island",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "micro-5-3",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Hire one more? Compare two numbers. Buy a machine or hire a person? Compare two fractions."
+  },
+  "framework": null,
+  "contentRevision": "4083fccafa5a4d50",
+  "questions": [
+    {
+      "id": "micro-5-3-q01",
+      "topicId": "micro-5-3",
+      "concept": "rule",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "How many workers should a firm hire to maximize its profit?",
+      "choices": [
+        "As many as it can pay with its revenue",
+        "Until marginal revenue product equals marginal resource cost",
+        "Until the average product is at its peak",
+        "Until the marginal product of labor is zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Up to there, each worker adds more to revenue than to cost.",
+      "choiceExplanations": [
+        "Some of them may cost more than they bring in.",
+        "Up to there, each worker adds more to revenue than to cost.",
+        "This ignores prices and wages.",
+        "The last ones would add nothing and still cost a wage."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "It is MR = MC for workers.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-3-q02",
+      "topicId": "micro-5-3",
+      "concept": "taker",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What does the labor supply curve look like to a small firm in a competitive labor market?",
+      "choices": [
+        "Vertical",
+        "Upward-sloping",
+        "Downward-sloping",
+        "Horizontal at the market wage"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The firm can hire as many people as it wants at that wage.",
+      "choiceExplanations": [
+        "This would mean a fixed number of workers.",
+        "This is the supply curve of the whole market.",
+        "This is a demand curve.",
+        "The firm can hire as many people as it wants at that wage."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Must a small firm raise its wage to hire one more?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-3-q03",
+      "topicId": "micro-5-3",
+      "concept": "rule",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "The wage is $110 a day. How many workers should the lawn service hire?",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The marginal revenue products are $180, $160, $140, $120, $100, and $80.",
+      "choiceExplanations": [
+        "The marginal revenue products are $180, $160, $140, $120, $100, and $80.",
+        "The fifth adds 5 × 20 = $100, less than the wage.",
+        "The sixth adds only $80.",
+        "The fourth adds 6 × 20 = $120, more than the wage."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the lawns that each worker adds, multiply by $20, and compare with $110.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A lawn service that is paid $20 for each lawn (invented numbers)",
+          "columns": [
+            "Workers",
+            "Lawns a day"
+          ],
+          "rows": [
+            [
+              "1",
+              "9"
+            ],
+            [
+              "2",
+              "17"
+            ],
+            [
+              "3",
+              "24"
+            ],
+            [
+              "4",
+              "30"
+            ],
+            [
+              "5",
+              "35"
+            ],
+            [
+              "6",
+              "39"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-3-q04",
+      "topicId": "micro-5-3",
+      "concept": "rule",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The wage is $110, and the price of a lawn rises to $25. How many workers are hired now?",
+      "choices": [
+        "4, because the wage is the same",
+        "6, because every worker is now worth more than the wage",
+        "5, because the fifth now adds $125",
+        "3, because fewer people want a mowed lawn"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The fifth adds 5 × 25 = $125, and the sixth adds $100.",
+      "choiceExplanations": [
+        "Each lawn is now worth more.",
+        "The sixth adds 4 × 25 = $100.",
+        "The fifth adds 5 × 25 = $125, and the sixth adds $100.",
+        "Do not guess. Use the new MRP."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Multiply each marginal product by $25.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A lawn service that is paid $20 for each lawn (invented numbers)",
+          "columns": [
+            "Workers",
+            "Lawns a day"
+          ],
+          "rows": [
+            [
+              "1",
+              "9"
+            ],
+            [
+              "2",
+              "17"
+            ],
+            [
+              "3",
+              "24"
+            ],
+            [
+              "4",
+              "30"
+            ],
+            [
+              "5",
+              "35"
+            ],
+            [
+              "6",
+              "39"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-3-q05",
+      "topicId": "micro-5-3",
+      "concept": "mix",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "What should the print shop do to make the same output at a lower cost?",
+      "choices": [
+        "Use more presses and less labor, because 120 is more than 80",
+        "Use more of both",
+        "Change nothing, because each input makes posters",
+        "Use more labor and fewer presses, because labor makes more per dollar"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Labor makes 80 ÷ 100 = 0.8 posters per dollar, and presses make 120 ÷ 200 = 0.6.",
+      "choiceExplanations": [
+        "A press also costs twice as much.",
+        "This would raise its output and its cost.",
+        "Compare posters per dollar.",
+        "Labor makes 80 ÷ 100 = 0.8 posters per dollar, and presses make 120 ÷ 200 = 0.6."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide each marginal product by its price.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The last unit of each input at a print shop (invented numbers)",
+          "columns": [
+            "Input",
+            "Marginal product (posters)",
+            "Price per day"
+          ],
+          "rows": [
+            [
+              "Labor",
+              "80",
+              "$100"
+            ],
+            [
+              "Presses",
+              "120",
+              "$200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-5-3-q06",
+      "topicId": "micro-5-3",
+      "concept": "taker",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The only cable company in a city hires janitors in a market with thousands of employers. Which statement is right?",
+      "choices": [
+        "It is a wage maker, because it is a monopoly.",
+        "It is a wage taker, although it is a monopoly.",
+        "Its MRP for janitors equals marginal product × price.",
+        "It hires janitors where MRP is above the wage."
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is large in the market for cable and small in the market for janitors.",
+      "choiceExplanations": [
+        "Its power is in another market.",
+        "It is large in the market for cable and small in the market for janitors.",
+        "A monopoly must use MR.",
+        "It goes on until they are equal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "In which market does it have power?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-3-q07",
+      "topicId": "micro-5-3",
+      "concept": "rule",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "A firm uses labor as its only variable input. The last worker adds $90 of revenue and costs $70. What should the firm do?",
+      "choices": [
+        "Hire fewer workers, because MRP falls with each one",
+        "Raise the wage to $90",
+        "Hire more workers, because MRP is above the wage",
+        "Keep the number that it has, because it earns $20 on the last one"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It goes on until the MRP has fallen to $70.",
+      "choiceExplanations": [
+        "Falling is fine as long as it is above the wage.",
+        "Nobody asks it to pay more than the market wage.",
+        "It goes on until the MRP has fallen to $70.",
+        "The next one may add to profit too."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare MRP with MRC.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-3-q08",
+      "topicId": "micro-5-3",
+      "concept": "mix",
+      "difficulty": "hard",
+      "skill": "interpretation",
+      "prompt": "A firm sells its product for $4 in a competitive market. The marginal product of labor is 5 with a wage of $20, and the marginal product of capital is 6 with a rental price of $30. What is true?",
+      "choices": [
+        "It should use less capital.",
+        "It maximizes its profit.",
+        "It should use more capital and less labor.",
+        "It minimizes its cost but does not maximize its profit."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The MRP of labor is 5 × 4 = $20, equal to the wage. The MRP of capital is 6 × 4 = $24, less than its price of $30.",
+      "choiceExplanations": [
+        "The MRP of labor is 5 × 4 = $20, equal to the wage. The MRP of capital is 6 × 4 = $24, less than its price of $30.",
+        "Check capital: 6 × 4 is less than 30.",
+        "Labor makes more per dollar here.",
+        "Compare 5 ÷ 20 with 6 ÷ 30."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the MRP of each input, and compare it with its price.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "micro-5-3-quick",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-3",
+      "title": "Topic 5.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "micro-5-3-q01",
+        "micro-5-3-q02",
+        "micro-5-3-q03"
+      ]
+    },
+    {
+      "id": "micro-5-3-quiz",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-3",
+      "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "micro-5-3-q04",
+        "micro-5-3-q05",
+        "micro-5-3-q06",
+        "micro-5-3-q07",
+        "micro-5-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "rule": {
+      "id": "rule",
+      "title": "MRP = MRC",
+      "section": "rule",
+      "topicId": "micro-5-3"
+    },
+    "taker": {
+      "id": "taker",
+      "title": "One small employer",
+      "section": "taker",
+      "topicId": "micro-5-3"
+    },
+    "mix": {
+      "id": "mix",
+      "title": "Workers or machines?",
+      "section": "mix",
+      "topicId": "micro-5-3"
+    }
+  },
+  "assets": {}
+}
