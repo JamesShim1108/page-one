@@ -1,0 +1,657 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-9",
+    "courseId": "chem",
+    "number": 9,
+    "title": "Thermodynamics and Electrochemistry",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+    "quizzes": [
+      {
+        "id": "chem-9-practice",
+        "courseId": "chem",
+        "unitId": "chem-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-9-1",
+            "questionIds": [
+              "chem-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-2",
+            "questionIds": [
+              "chem-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-3",
+            "questionIds": [
+              "chem-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-4",
+            "questionIds": [
+              "chem-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-5",
+            "questionIds": [
+              "chem-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-6",
+            "questionIds": [
+              "chem-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-7",
+            "questionIds": [
+              "chem-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-8",
+            "questionIds": [
+              "chem-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-9",
+            "questionIds": [
+              "chem-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-10",
+            "questionIds": [
+              "chem-9-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-11",
+            "questionIds": [
+              "chem-9-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-1",
+            "questionIds": [
+              "chem-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-2",
+            "questionIds": [
+              "chem-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-3",
+            "questionIds": [
+              "chem-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-4",
+            "questionIds": [
+              "chem-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-5",
+            "questionIds": [
+              "chem-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-6",
+            "questionIds": [
+              "chem-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-7",
+            "questionIds": [
+              "chem-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-8",
+            "questionIds": [
+              "chem-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-9",
+            "questionIds": [
+              "chem-9-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-10",
+            "questionIds": [
+              "chem-9-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-11",
+            "questionIds": [
+              "chem-9-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-9-1-quiz",
+        "title": "Introduction to Entropy topic quiz"
+      },
+      {
+        "id": "chem-9-2-quiz",
+        "title": "Absolute Entropy and Entropy Change topic quiz"
+      },
+      {
+        "id": "chem-9-3-quiz",
+        "title": "Gibbs Free Energy and Thermodynamic Favorability topic quiz"
+      },
+      {
+        "id": "chem-9-4-quiz",
+        "title": "Thermodynamic and Kinetic Control topic quiz"
+      },
+      {
+        "id": "chem-9-5-quiz",
+        "title": "Free Energy and Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-9-6-quiz",
+        "title": "Free Energy of Dissolution topic quiz"
+      },
+      {
+        "id": "chem-9-7-quiz",
+        "title": "Coupled Reactions topic quiz"
+      },
+      {
+        "id": "chem-9-8-quiz",
+        "title": "Galvanic (Voltaic) and Electrolytic Cells topic quiz"
+      },
+      {
+        "id": "chem-9-9-quiz",
+        "title": "Cell Potential and Free Energy topic quiz"
+      },
+      {
+        "id": "chem-9-10-quiz",
+        "title": "Cell Potential Under Nonstandard Conditions topic quiz"
+      },
+      {
+        "id": "chem-9-11-quiz",
+        "title": "Electrolysis and Faraday’s Law topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-9-1",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Introduction to Entropy",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-9-frq-1",
+        "title": "A copper and lead cell",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-9-frq-2",
+        "title": "When does the rock break down?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-9-8",
+    "courseId": "chem",
+    "unitId": "chem-9",
+    "order": 8,
+    "code": "9.8",
+    "title": "Galvanic (Voltaic) and Electrolytic Cells",
+    "period": "Unit 9",
+    "status": "ready",
+    "summary": "Let electrons go from one metal to another, but make them take the long way, through a wire. That is a battery."
+  },
+  "framework": null,
+  "contentRevision": "1ef52632e787f229",
+  "questions": [
+    {
+      "id": "chem-9-8-q01",
+      "topicId": "chem-9-8",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which electrode is the anode, and why?",
+      "choices": [
+        "Ag, because Ag⁺ gains electrons",
+        "Ni, because it is oxidized",
+        "Ni, because it gains electrons",
+        "Ag, because it gets heavier"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Oxidation happens at the anode.",
+      "choiceExplanations": [
+        "This is reduction, at the cathode.",
+        "Oxidation happens at the anode.",
+        "Ni loses electrons.",
+        "The cathode gets heavier."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which one loses electrons?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A galvanic cell",
+          "columns": [
+            "Half-cell",
+            "Half-reaction while it runs"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ni(s) → Ni²⁺(aq) + 2 e⁻"
+            ],
+            [
+              "2",
+              "Ag⁺(aq) + e⁻ → Ag(s)"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-9-8-q02",
+      "topicId": "chem-9-8",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which way do electrons flow?",
+      "choices": [
+        "From Ag to Ni through the wire",
+        "From Ni to Ag through the salt bridge",
+        "From Ag to Ni through the solution",
+        "From Ni to Ag through the wire"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They go from the anode to the cathode.",
+      "choiceExplanations": [
+        "They leave the anode.",
+        "Ions move in the salt bridge.",
+        "Electrons do not travel through the solution.",
+        "They go from the anode to the cathode."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where are electrons set free?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A galvanic cell",
+          "columns": [
+            "Half-cell",
+            "Half-reaction while it runs"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ni(s) → Ni²⁺(aq) + 2 e⁻"
+            ],
+            [
+              "2",
+              "Ag⁺(aq) + e⁻ → Ag(s)"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-9-8-q03",
+      "topicId": "chem-9-8",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What does the salt bridge do?",
+      "choices": [
+        "It lets ions move, so that no charge builds up.",
+        "It supplies the metal for the cathode.",
+        "It speeds up the reaction, as a catalyst does.",
+        "It carries electrons between the half-cells."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Without it, the current stops at once.",
+      "choiceExplanations": [
+        "Without it, the current stops at once.",
+        "The metal comes from ions in the solution.",
+        "It is not a catalyst.",
+        "Electrons go through the wire."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What would happen to the charge in each half-cell?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-9-8-q04",
+      "topicId": "chem-9-8",
+      "concept": "particles",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "What happens to the mass of each electrode as the cell runs?",
+      "choices": [
+        "Both become heavier.",
+        "Both become lighter.",
+        "Ni becomes lighter, and Ag becomes heavier.",
+        "Ni becomes heavier, and Ag becomes lighter."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ni atoms leave as Ni²⁺, and Ag⁺ ions become Ag atoms.",
+      "choiceExplanations": [
+        "Ni is used up.",
+        "Ag forms on one of them.",
+        "Ni atoms leave as Ni²⁺, and Ag⁺ ions become Ag atoms.",
+        "Ni is the reactant, and Ag is the product."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which metal is a product?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A galvanic cell",
+          "columns": [
+            "Half-cell",
+            "Half-reaction while it runs"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ni(s) → Ni²⁺(aq) + 2 e⁻"
+            ],
+            [
+              "2",
+              "Ag⁺(aq) + e⁻ → Ag(s)"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-9-8-q05",
+      "topicId": "chem-9-8",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "How is an electrolytic cell different from a galvanic cell?",
+      "choices": [
+        "Reduction happens at its anode.",
+        "It has no electrodes.",
+        "Its electrons move through the solution.",
+        "It needs a power supply."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A galvanic cell makes electricity from a favored one.",
+      "choiceExplanations": [
+        "Reduction is always at the cathode.",
+        "It has two.",
+        "They move through the wire in both.",
+        "A galvanic cell makes electricity from a favored one."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which one needs a power supply?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-9-8-q06",
+      "topicId": "chem-9-8",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Toward which half-cell do the negative ions (NO₃⁻) of the salt bridge move?",
+      "choices": [
+        "Toward half-cell 2, where Ag⁺ is used up",
+        "Toward half-cell 1, where Ni²⁺ forms",
+        "They do not move.",
+        "Toward both equally"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Extra positive charge at the anode is balanced by negative ions.",
+      "choiceExplanations": [
+        "Positive ions move there.",
+        "Extra positive charge at the anode is balanced by negative ions.",
+        "Then charge would build up.",
+        "The two kinds of ions go in opposite directions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which half-cell gains positive ions?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A galvanic cell",
+          "columns": [
+            "Half-cell",
+            "Half-reaction while it runs"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ni(s) → Ni²⁺(aq) + 2 e⁻"
+            ],
+            [
+              "2",
+              "Ag⁺(aq) + e⁻ → Ag(s)"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-9-8-q07",
+      "topicId": "chem-9-8",
+      "concept": "particles",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why does a cell with Fe³⁺ + e⁻ → Fe²⁺ need a platinum electrode?",
+      "choices": [
+        "Platinum is oxidized in the reaction.",
+        "Platinum supplies Fe³⁺.",
+        "Neither ion is a solid conductor.",
+        "Platinum is the salt bridge."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The electrode only conducts, and it does not react.",
+      "choiceExplanations": [
+        "It does not react.",
+        "The ions are in the solution.",
+        "The electrode only conducts, and it does not react.",
+        "It is a solid that conducts electrons."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What do you attach the wire to?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-9-8-q08",
+      "topicId": "chem-9-8",
+      "concept": "parts",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "The Ag electrode gains 2.16 g (107.9 g/mol). How much mass does the Ni electrode (58.7 g/mol) lose?",
+      "choices": [
+        "0.587 g",
+        "1.17 g",
+        "2.35 g",
+        "2.16 g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2.16/107.9 = 0.0200 mol Ag, so 0.0100 mol Ni, and 0.0100 × 58.7 = 0.587 g.",
+      "choiceExplanations": [
+        "2.16/107.9 = 0.0200 mol Ag, so 0.0100 mol Ni, and 0.0100 × 58.7 = 0.587 g.",
+        "Two Ag form for each Ni.",
+        "Divide the moles of Ag by 2. Do not multiply.",
+        "The moles have to be compared and not the masses."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many electrons does each metal need?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A galvanic cell",
+          "columns": [
+            "Half-cell",
+            "Half-reaction while it runs"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ni(s) → Ni²⁺(aq) + 2 e⁻"
+            ],
+            [
+              "2",
+              "Ag⁺(aq) + e⁻ → Ag(s)"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-9-8-quick",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "topicId": "chem-9-8",
+      "title": "Topic 9.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-9-8-q01",
+        "chem-9-8-q02",
+        "chem-9-8-q03"
+      ]
+    },
+    {
+      "id": "chem-9-8-quiz",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "topicId": "chem-9-8",
+      "title": "Galvanic (Voltaic) and Electrolytic Cells topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-9-8-q04",
+        "chem-9-8-q05",
+        "chem-9-8-q06",
+        "chem-9-8-q07",
+        "chem-9-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "parts": {
+      "id": "parts",
+      "title": "The parts of a galvanic cell",
+      "section": "parts",
+      "topicId": "chem-9-8"
+    },
+    "kinds": {
+      "id": "kinds",
+      "title": "Galvanic or electrolytic?",
+      "section": "kinds",
+      "topicId": "chem-9-8"
+    },
+    "particles": {
+      "id": "particles",
+      "title": "What you would see",
+      "section": "particles",
+      "topicId": "chem-9-8"
+    }
+  },
+  "assets": {}
+}

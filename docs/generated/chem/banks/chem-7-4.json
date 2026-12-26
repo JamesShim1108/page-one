@@ -1,0 +1,531 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-7",
+    "courseId": "chem",
+    "number": 7,
+    "title": "Equilibrium",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "quizzes": [
+      {
+        "id": "chem-7-practice",
+        "courseId": "chem",
+        "unitId": "chem-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-2",
+            "questionIds": [
+              "chem-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-4",
+            "questionIds": [
+              "chem-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-6",
+            "questionIds": [
+              "chem-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-8",
+            "questionIds": [
+              "chem-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-10",
+            "questionIds": [
+              "chem-7-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-12",
+            "questionIds": [
+              "chem-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-7-1-quiz",
+        "title": "Introduction to Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-2-quiz",
+        "title": "Direction of Reversible Reactions topic quiz"
+      },
+      {
+        "id": "chem-7-3-quiz",
+        "title": "Reaction Quotient and Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-4-quiz",
+        "title": "Calculating the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-5-quiz",
+        "title": "Magnitude of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-6-quiz",
+        "title": "Properties of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-7-quiz",
+        "title": "Calculating Equilibrium Concentrations topic quiz"
+      },
+      {
+        "id": "chem-7-8-quiz",
+        "title": "Representations of Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-9-quiz",
+        "title": "Introduction to Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-10-quiz",
+        "title": "Reaction Quotient and Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-11-quiz",
+        "title": "Introduction to Solubility Equilibria topic quiz"
+      },
+      {
+        "id": "chem-7-12-quiz",
+        "title": "Common-Ion Effect topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "chem-7-1",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Equilibrium",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-7-frq-1",
+        "title": "Brown gas, clear gas",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-7-frq-2",
+        "title": "How much silver?",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-7-4",
+    "courseId": "chem",
+    "unitId": "chem-7",
+    "order": 4,
+    "code": "7.4",
+    "title": "Calculating the Equilibrium Constant",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Measure what is in the flask at equilibrium, put it into the expression, and you have K."
+  },
+  "framework": null,
+  "contentRevision": "258c6401a5bf50e7",
+  "questions": [
+    {
+      "id": "chem-7-4-q01",
+      "topicId": "chem-7-4",
+      "concept": "direct",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "At equilibrium, A ⇌ B has [A] = 0.25 M and [B] = 0.75 M. What is K?",
+      "choices": [
+        "0.33",
+        "3.0",
+        "1.0",
+        "0.50"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0.75/0.25 = 3.0.",
+      "choiceExplanations": [
+        "Products go on top.",
+        "0.75/0.25 = 3.0.",
+        "This adds the two.",
+        "Divide. Do not subtract."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Products over reactants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-4-q02",
+      "topicId": "chem-7-4",
+      "concept": "direct",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "For 2 NO₂ ⇌ N₂O₄, the equilibrium pressures are 0.50 atm NO₂ and 1.7 atm N₂O₄. What is Kp?",
+      "choices": [
+        "3.4",
+        "0.15",
+        "0.85",
+        "6.8"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1.7/(0.50)² = 1.7/0.25 = 6.8.",
+      "choiceExplanations": [
+        "Square the pressure of NO₂.",
+        "The product, N₂O₄, goes on top.",
+        "Divide by 0.25. Do not multiply by 0.50.",
+        "1.7/(0.50)² = 1.7/0.25 = 6.8."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The coefficient of NO₂ is 2.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-4-q03",
+      "topicId": "chem-7-4",
+      "concept": "table",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A ⇌ 2 B starts with 0.80 M A and no B. At equilibrium, [B] = 0.60 M. What is [A] at equilibrium?",
+      "choices": [
+        "0.50 M",
+        "0.30 M",
+        "1.1 M",
+        "0.20 M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The change in A is −0.60/2 = −0.30, and 0.80 − 0.30 = 0.50 M.",
+      "choiceExplanations": [
+        "The change in A is −0.60/2 = −0.30, and 0.80 − 0.30 = 0.50 M.",
+        "This is the change and not what is left.",
+        "A is used up, so its concentration falls.",
+        "One A gives two B, so only 0.30 M of A is used up."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How much A makes 0.60 M of B?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-4-q04",
+      "topicId": "chem-7-4",
+      "concept": "table",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A ⇌ 2 B starts with 0.80 M A. At equilibrium, [A] = 0.50 M and [B] = 0.60 M. What is Kc?",
+      "choices": [
+        "1.2",
+        "0.45",
+        "0.72",
+        "1.4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(0.60)²/0.50 = 0.72.",
+      "choiceExplanations": [
+        "Square [B].",
+        "Use the equilibrium value of [A].",
+        "(0.60)²/0.50 = 0.72.",
+        "This is [A]/[B]², with the product on the bottom."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "[B]²/[A], with equilibrium values only.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-4-q05",
+      "topicId": "chem-7-4",
+      "concept": "table",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "Which row of an ICE table must follow the coefficients of the balanced equation?",
+      "choices": [
+        "The initial row",
+        "The equilibrium row",
+        "All three rows",
+        "The change row"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Substances are used up and made in mole ratios.",
+      "choiceExplanations": [
+        "You may start with any amounts.",
+        "It depends on the starting amounts.",
+        "Only the change is set by the reaction.",
+        "Substances are used up and made in mole ratios."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which row describes the reaction itself?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-7-4-q06",
+      "topicId": "chem-7-4",
+      "concept": "direct",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Two experiments on the same reaction at the same temperature start with different amounts. What is true at equilibrium?",
+      "choices": [
+        "The concentrations are equal.",
+        "K is the same in both of the experiments.",
+        "Both have equal amounts of everything.",
+        "K is larger in one of them."
+      ],
+      "correctAnswer": 1,
+      "explanation": "K depends only on the reaction and the temperature.",
+      "choiceExplanations": [
+        "They depend on the starting amounts.",
+        "K depends only on the reaction and the temperature.",
+        "This is not required.",
+        "K does not depend on amounts."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is constant about an equilibrium constant?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-4-q07",
+      "topicId": "chem-7-4",
+      "concept": "table",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "2 HI ⇌ H₂ + I₂ starts with 1.00 M HI. At equilibrium, [HI] = 0.80 M. What is Kc?",
+      "choices": [
+        "0.050",
+        "0.13",
+        "0.016",
+        "64"
+      ],
+      "correctAnswer": 2,
+      "explanation": "[H₂] = [I₂] = 0.10 M, so K = (0.10)(0.10)/(0.80)² = 0.016.",
+      "choiceExplanations": [
+        "The change in HI is 0.20, and only half as much H₂ forms.",
+        "Square 0.80, and multiply 0.10 by 0.10.",
+        "[H₂] = [I₂] = 0.10 M, so K = (0.10)(0.10)/(0.80)² = 0.016.",
+        "HI is the reactant, so it goes on the bottom."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Half of the change in HI goes to H₂.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-4-q08",
+      "topicId": "chem-7-4",
+      "concept": "table",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "PCl₅ ⇌ PCl₃ + Cl₂ starts with 2.0 atm of PCl₅. At equilibrium, the total pressure is 2.8 atm. What is Kp?",
+      "choices": [
+        "0.53",
+        "0.32",
+        "3.9",
+        "0.80"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2.0 − x + x + x = 2.8, so x = 0.8. Kp = (0.8)(0.8)/1.2 = 0.53.",
+      "choiceExplanations": [
+        "2.0 − x + x + x = 2.8, so x = 0.8. Kp = (0.8)(0.8)/1.2 = 0.53.",
+        "Use what is left of PCl₅, 1.2 atm.",
+        "The total pressure is not in the expression.",
+        "This is the pressure of PCl₃."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Write the total pressure in terms of x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-7-4-quick",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-4",
+      "title": "Topic 7.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-7-4-q01",
+        "chem-7-4-q02",
+        "chem-7-4-q03"
+      ]
+    },
+    {
+      "id": "chem-7-4-quiz",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-4",
+      "title": "Calculating the Equilibrium Constant topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-7-4-q04",
+        "chem-7-4-q05",
+        "chem-7-4-q06",
+        "chem-7-4-q07",
+        "chem-7-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "direct": {
+      "id": "direct",
+      "title": "When you know everything",
+      "section": "direct",
+      "topicId": "chem-7-4"
+    },
+    "table": {
+      "id": "table",
+      "title": "When you know only some of it",
+      "section": "table",
+      "topicId": "chem-7-4"
+    }
+  },
+  "assets": {}
+}

@@ -50,6 +50,8 @@ test("lines with two readings, units, and words keep their slash", () => {
     "4 / 10",
     "9.8 m/s²",
     "g/mol",
+    "198.7 J/(mol·K)",
+    "4.18 J/(g·°C)",
     "3/4/2026",
     "September 11, or 9/11",
     "Use a fraction such as 7/2.",

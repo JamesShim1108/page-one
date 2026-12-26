@@ -1,0 +1,531 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-7",
+    "courseId": "chem",
+    "number": 7,
+    "title": "Equilibrium",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "quizzes": [
+      {
+        "id": "chem-7-practice",
+        "courseId": "chem",
+        "unitId": "chem-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-2",
+            "questionIds": [
+              "chem-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-4",
+            "questionIds": [
+              "chem-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-6",
+            "questionIds": [
+              "chem-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-8",
+            "questionIds": [
+              "chem-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-10",
+            "questionIds": [
+              "chem-7-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-12",
+            "questionIds": [
+              "chem-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-7-1-quiz",
+        "title": "Introduction to Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-2-quiz",
+        "title": "Direction of Reversible Reactions topic quiz"
+      },
+      {
+        "id": "chem-7-3-quiz",
+        "title": "Reaction Quotient and Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-4-quiz",
+        "title": "Calculating the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-5-quiz",
+        "title": "Magnitude of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-6-quiz",
+        "title": "Properties of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-7-quiz",
+        "title": "Calculating Equilibrium Concentrations topic quiz"
+      },
+      {
+        "id": "chem-7-8-quiz",
+        "title": "Representations of Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-9-quiz",
+        "title": "Introduction to Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-10-quiz",
+        "title": "Reaction Quotient and Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-11-quiz",
+        "title": "Introduction to Solubility Equilibria topic quiz"
+      },
+      {
+        "id": "chem-7-12-quiz",
+        "title": "Common-Ion Effect topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "chem-7-1",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Equilibrium",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-7-frq-1",
+        "title": "Brown gas, clear gas",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-7-frq-2",
+        "title": "How much silver?",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-7-6",
+    "courseId": "chem",
+    "unitId": "chem-7",
+    "order": 6,
+    "code": "7.6",
+    "title": "Properties of the Equilibrium Constant",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Change the equation, and K changes with it, by three simple rules."
+  },
+  "framework": null,
+  "contentRevision": "bfb18a9a537ddd4c",
+  "questions": [
+    {
+      "id": "chem-7-6-q01",
+      "topicId": "chem-7-6",
+      "concept": "rules",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A + B ⇌ C has K = 25. What is K for C ⇌ A + B?",
+      "choices": [
+        "25",
+        "0.040",
+        "5.0",
+        "−25"
+      ],
+      "correctAnswer": 1,
+      "explanation": "1/25 = 0.040.",
+      "choiceExplanations": [
+        "Reversing a reaction turns the fraction over.",
+        "1/25 = 0.040.",
+        "This is the square root.",
+        "A constant K is never negative."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Products and reactants change places.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-6-q02",
+      "topicId": "chem-7-6",
+      "concept": "rules",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A ⇌ B has K = 3.0. What is K for 2 A ⇌ 2 B?",
+      "choices": [
+        "6.0",
+        "1.5",
+        "3.0",
+        "9.0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "3.0² = 9.0.",
+      "choiceExplanations": [
+        "Square K. Do not double it.",
+        "K gets larger here.",
+        "The equation has changed.",
+        "3.0² = 9.0."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Every exponent is doubled.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-6-q03",
+      "topicId": "chem-7-6",
+      "concept": "combine",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "(1) A ⇌ B, K₁ = 2.0; (2) B ⇌ C, K₂ = 6.0. What is K for A ⇌ C?",
+      "choices": [
+        "12",
+        "3.0",
+        "0.33",
+        "8.0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Adding equations multiplies their constants: 2.0 × 6.0 = 12.",
+      "choiceExplanations": [
+        "Adding equations multiplies their constants: 2.0 × 6.0 = 12.",
+        "Multiply. Do not divide.",
+        "Neither equation is reversed.",
+        "Multiply. Do not add."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The equations add. What do the constants do?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-6-q04",
+      "topicId": "chem-7-6",
+      "concept": "combine",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "(1) A ⇌ B, K₁ = 8.0; (2) C ⇌ B, K₂ = 2.0. What is K for A ⇌ C?",
+      "choices": [
+        "16",
+        "6.0",
+        "4.0",
+        "0.25"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reverse (2): K = 1/2.0. Then 8.0 × 0.50 = 4.0.",
+      "choiceExplanations": [
+        "Equation 2 has to be reversed.",
+        "Do not subtract constants.",
+        "Reverse (2): K = 1/2.0. Then 8.0 × 0.50 = 4.0.",
+        "Reverse equation 2 and not equation 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "C has to be on the right.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-6-q05",
+      "topicId": "chem-7-6",
+      "concept": "rules",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "A student doubles an equation and doubles its K. Which describes the mistake?",
+      "choices": [
+        "K should have been cut in half.",
+        "K should not have changed.",
+        "K should have been turned over.",
+        "K should have been squared."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The coefficients are exponents in the expression for K.",
+      "choiceExplanations": [
+        "This is not one of the rules.",
+        "It changes when the coefficients change.",
+        "This is for reversing.",
+        "The coefficients are exponents in the expression for K."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "ΔH is doubled. What about K?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-7-6-q06",
+      "topicId": "chem-7-6",
+      "concept": "rules",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "2 SO₂ + O₂ ⇌ 2 SO₃ has K = 400. What is K for SO₂ + ½ O₂ ⇌ SO₃?",
+      "choices": [
+        "200",
+        "20",
+        "0.0025",
+        "160,000"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiplying by ½ means raising K to the power ½: √400 = 20.",
+      "choiceExplanations": [
+        "Take the square root. Do not divide by 2.",
+        "Multiplying by ½ means raising K to the power ½: √400 = 20.",
+        "The equation is not reversed.",
+        "The coefficients are halved and not doubled."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does the power ½ mean?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-6-q07",
+      "topicId": "chem-7-6",
+      "concept": "combine",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Step 1 of a process has K₁ = 10⁻⁴, and step 2 has K₂ = 10⁹. What can you say about the overall process?",
+      "choices": [
+        "It favors reactants, because step 1 does.",
+        "Its K is about 10⁹, because step 2 is larger.",
+        "It favors products, because its K is about 10⁵.",
+        "It cannot happen, because step 1 has a small K."
+      ],
+      "correctAnswer": 2,
+      "explanation": "10⁻⁴ × 10⁹ = 10⁵.",
+      "choiceExplanations": [
+        "Look at the product of the two.",
+        "Multiply the constants.",
+        "10⁻⁴ × 10⁹ = 10⁵.",
+        "Step 2 pulls it forward."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add the exponents.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-6-q08",
+      "topicId": "chem-7-6",
+      "concept": "combine",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "(1) N₂ + O₂ ⇌ 2 NO, K₁ = 4 × 10⁻⁴; (2) N₂ + 2 O₂ ⇌ 2 NO₂, K₂ = 1 × 10⁻⁶, at a high temperature. What is K for NO + ½ O₂ ⇌ NO₂?",
+      "choices": [
+        "0.05",
+        "20",
+        "4 × 10⁻¹⁰",
+        "0.0025"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Reverse (1) and add (2): K = 10⁻⁶/(4 × 10⁻⁴) = 0.0025 for 2 NO + O₂ ⇌ 2 NO₂. Half of this equation: √0.0025 = 0.05.",
+      "choiceExplanations": [
+        "Reverse (1) and add (2): K = 10⁻⁶/(4 × 10⁻⁴) = 0.0025 for 2 NO + O₂ ⇌ 2 NO₂. Half of this equation: √0.0025 = 0.05.",
+        "The ratio is upside down.",
+        "Reverse equation 1 before you multiply.",
+        "This is for 2 NO + O₂ ⇌ 2 NO₂. Take the square root."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "First find K for the doubled equation.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-7-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-6",
+      "title": "Topic 7.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-7-6-q01",
+        "chem-7-6-q02",
+        "chem-7-6-q03"
+      ]
+    },
+    {
+      "id": "chem-7-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-6",
+      "title": "Properties of the Equilibrium Constant topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-7-6-q04",
+        "chem-7-6-q05",
+        "chem-7-6-q06",
+        "chem-7-6-q07",
+        "chem-7-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "rules": {
+      "id": "rules",
+      "title": "Three rules",
+      "section": "rules",
+      "topicId": "chem-7-6"
+    },
+    "combine": {
+      "id": "combine",
+      "title": "Build a new equation",
+      "section": "combine",
+      "topicId": "chem-7-6"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,605 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-8",
+    "courseId": "chem",
+    "number": 8,
+    "title": "Acids and Bases",
+    "period": "AP Exam weighting 11–15%",
+    "status": "ready",
+    "description": "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+    "quizzes": [
+      {
+        "id": "chem-8-practice",
+        "courseId": "chem",
+        "unitId": "chem-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-8-1-quiz",
+        "title": "Introduction to Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-2-quiz",
+        "title": "pH and pOH of Strong Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-3-quiz",
+        "title": "Weak Acid and Base Equilibria topic quiz"
+      },
+      {
+        "id": "chem-8-4-quiz",
+        "title": "Acid-Base Reactions and Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-5-quiz",
+        "title": "Acid-Base Titrations topic quiz"
+      },
+      {
+        "id": "chem-8-6-quiz",
+        "title": "Molecular Structure of Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-7-quiz",
+        "title": "pH and pKa topic quiz"
+      },
+      {
+        "id": "chem-8-8-quiz",
+        "title": "Properties of Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-9-quiz",
+        "title": "Henderson-Hasselbalch Equation topic quiz"
+      },
+      {
+        "id": "chem-8-10-quiz",
+        "title": "Buffer Capacity topic quiz"
+      },
+      {
+        "id": "chem-8-11-quiz",
+        "title": "pH and Solubility topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-8-1",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Introduction to Acids and Bases",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "The numbers are tiny, so chemists use a logarithm. That is all that pH is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-8-frq-1",
+        "title": "Aspirin in a flask",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-8-frq-2",
+        "title": "Same pH, different strength",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-8-3",
+    "courseId": "chem",
+    "unitId": "chem-8",
+    "order": 3,
+    "code": "8.3",
+    "title": "Weak Acid and Base Equilibria",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "In a bottle of vinegar, about 1 molecule in 200 has given up its proton. Ka tells you how many."
+  },
+  "framework": null,
+  "contentRevision": "d31b927770ed3041",
+  "questions": [
+    {
+      "id": "chem-8-3-q01",
+      "topicId": "chem-8-3",
+      "concept": "ka",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Which acid is the strongest, and how can you tell?",
+      "choices": [
+        "HClO, because its Ka is the smallest",
+        "HNO₂, because its Ka is the largest",
+        "All three are equal, because all are weak",
+        "C₆H₅COOH, because it has the most atoms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A larger Ka means more H₃O⁺ at the same concentration.",
+      "choiceExplanations": [
+        "A small Ka means that little ionizes.",
+        "A larger Ka means more H₃O⁺ at the same concentration.",
+        "Their Ka values differ.",
+        "Size does not decide this."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the constants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three weak acids",
+          "columns": [
+            "Acid",
+            "Ka"
+          ],
+          "rows": [
+            [
+              "HNO₂",
+              "4.0 × 10⁻⁴"
+            ],
+            [
+              "C₆H₅COOH",
+              "6.3 × 10⁻⁵"
+            ],
+            [
+              "HClO",
+              "3.0 × 10⁻⁸"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-8-3-q02",
+      "topicId": "chem-8-3",
+      "concept": "ka",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is pKa of an acid with Ka = 1.0 × 10⁻⁶?",
+      "choices": [
+        "8.00",
+        "−6.00",
+        "1.0",
+        "6.00"
+      ],
+      "correctAnswer": 3,
+      "explanation": "−log(1.0 × 10⁻⁶) = 6.00.",
+      "choiceExplanations": [
+        "This is the pKb of its conjugate base.",
+        "Change the sign.",
+        "Take the logarithm of the whole number.",
+        "−log(1.0 × 10⁻⁶) = 6.00."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It works like pH.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-8-3-q03",
+      "topicId": "chem-8-3",
+      "concept": "ka",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is [H₃O⁺] in 0.010 M HNO₂, by the usual approximation?",
+      "choices": [
+        "2.0 × 10⁻³ M",
+        "0.010 M",
+        "0.040 M",
+        "4.0 × 10⁻⁶ M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "√(4.0 × 10⁻⁴ × 0.010) = √(4.0 × 10⁻⁶) = 2.0 × 10⁻³ M. (An exact solution gives 1.8 × 10⁻³ M.)",
+      "choiceExplanations": [
+        "√(4.0 × 10⁻⁴ × 0.010) = √(4.0 × 10⁻⁶) = 2.0 × 10⁻³ M. (An exact solution gives 1.8 × 10⁻³ M.)",
+        "HNO₂ is a weak acid.",
+        "Multiply Ka by C. Do not divide.",
+        "Take the square root of Ka × C."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "x² = Ka × C.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Three weak acids",
+          "columns": [
+            "Acid",
+            "Ka"
+          ],
+          "rows": [
+            [
+              "HNO₂",
+              "4.0 × 10⁻⁴"
+            ],
+            [
+              "C₆H₅COOH",
+              "6.3 × 10⁻⁵"
+            ],
+            [
+              "HClO",
+              "3.0 × 10⁻⁸"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-8-3-q04",
+      "topicId": "chem-8-3",
+      "concept": "kb",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Kb of NH₃ is 1.8 × 10⁻⁵. What is Ka of NH₄⁺ at 25°C?",
+      "choices": [
+        "1.8 × 10⁻⁵",
+        "1.8 × 10⁹",
+        "5.6 × 10⁻¹⁰",
+        "1.8 × 10⁻¹⁹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1.0 × 10⁻¹⁴/1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰.",
+      "choiceExplanations": [
+        "These belong to two partners. Their product is Kw.",
+        "Divide Kw by Kb, and not the other way around.",
+        "1.0 × 10⁻¹⁴/1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰.",
+        "Divide. Do not multiply."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ka × Kb = Kw.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-8-3-q05",
+      "topicId": "chem-8-3",
+      "concept": "percent",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 0.50 M solution of a weak acid has [H₃O⁺] = 5.0 × 10⁻³ M. What is its percent ionization?",
+      "choices": [
+        "0.010%",
+        "0.25%",
+        "5.0%",
+        "1.0%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "5.0 × 10⁻³/0.50 × 100 = 1.0%.",
+      "choiceExplanations": [
+        "Multiply by 100.",
+        "Divide by 0.50. Do not multiply.",
+        "Divide by the starting concentration.",
+        "5.0 × 10⁻³/0.50 × 100 = 1.0%."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Part over whole, times 100.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-8-3-q06",
+      "topicId": "chem-8-3",
+      "concept": "percent",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A weak acid is diluted with water. What happens to its percent ionization and to [H₃O⁺]?",
+      "choices": [
+        "Both rise.",
+        "The percent rises, and [H₃O⁺] falls.",
+        "The percent falls, and [H₃O⁺] rises.",
+        "Both fall."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A larger share of fewer molecules ionizes.",
+      "choiceExplanations": [
+        "There is less acid in each liter.",
+        "A larger share of fewer molecules ionizes.",
+        "Both parts are turned around.",
+        "Dilution favors the side with more particles."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think of Le Châtelier for the percent, and of the volume for the concentration.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-8-3-q07",
+      "topicId": "chem-8-3",
+      "concept": "kb",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the pOH of 0.20 M solution of a weak base with Kb = 5.0 × 10⁻⁷?",
+      "choices": [
+        "10.50",
+        "6.30",
+        "3.50",
+        "7.00"
+      ],
+      "correctAnswer": 2,
+      "explanation": "[OH⁻] = √(5.0 × 10⁻⁷ × 0.20) = √(1.0 × 10⁻⁷) = 3.2 × 10⁻⁴ M, and pOH = 3.50.",
+      "choiceExplanations": [
+        "This is the pH.",
+        "This is pKb.",
+        "[OH⁻] = √(5.0 × 10⁻⁷ × 0.20) = √(1.0 × 10⁻⁷) = 3.2 × 10⁻⁴ M, and pOH = 3.50.",
+        "Take the square root of Kb × C."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "x is [OH⁻] here.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-8-3-q08",
+      "topicId": "chem-8-3",
+      "concept": "ka",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Beaker 1 holds 0.10 M HCl, and beaker 2 holds 0.10 M HF, with equal volumes. Which is true?",
+      "choices": [
+        "Beaker 1 has a lower pH, but both need the same amount of NaOH.",
+        "Beaker 2 needs less NaOH to neutralize it.",
+        "Beaker 1 has fewer ions.",
+        "Both have the same pH, because the concentrations are equal."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Strength decides the pH, and moles decide the amount of base.",
+      "choiceExplanations": [
+        "Strength decides the pH, and moles decide the amount of base.",
+        "Both hold the same number of moles of acid.",
+        "HCl ionizes completely.",
+        "HF ionizes only in part."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Separate “how much acid” from “how much has ionized.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-8-3-quick",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "topicId": "chem-8-3",
+      "title": "Topic 8.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-8-3-q01",
+        "chem-8-3-q02",
+        "chem-8-3-q03"
+      ]
+    },
+    {
+      "id": "chem-8-3-quiz",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "topicId": "chem-8-3",
+      "title": "Weak Acid and Base Equilibria topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-8-3-q04",
+        "chem-8-3-q05",
+        "chem-8-3-q06",
+        "chem-8-3-q07",
+        "chem-8-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "ka": {
+      "id": "ka",
+      "title": "Most of it stays whole",
+      "section": "ka",
+      "topicId": "chem-8-3"
+    },
+    "kb": {
+      "id": "kb",
+      "title": "Weak bases take a proton from water",
+      "section": "kb",
+      "topicId": "chem-8-3"
+    },
+    "percent": {
+      "id": "percent",
+      "title": "What percent has ionized?",
+      "section": "percent",
+      "topicId": "chem-8-3"
+    }
+  },
+  "assets": {}
+}

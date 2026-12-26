@@ -18,19 +18,356 @@
     "number": 9,
     "title": "Thermodynamics and Electrochemistry",
     "period": "AP Exam weighting 7–9%",
-    "status": "soon",
-    "quizzes": [],
+    "status": "ready",
+    "description": "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+    "quizzes": [
+      {
+        "id": "chem-9-practice",
+        "courseId": "chem",
+        "unitId": "chem-9",
+        "title": "Unit 9 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-9-1",
+            "questionIds": [
+              "chem-9-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-2",
+            "questionIds": [
+              "chem-9-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-3",
+            "questionIds": [
+              "chem-9-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-4",
+            "questionIds": [
+              "chem-9-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-5",
+            "questionIds": [
+              "chem-9-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-6",
+            "questionIds": [
+              "chem-9-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-7",
+            "questionIds": [
+              "chem-9-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-8",
+            "questionIds": [
+              "chem-9-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-9",
+            "questionIds": [
+              "chem-9-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-10",
+            "questionIds": [
+              "chem-9-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-11",
+            "questionIds": [
+              "chem-9-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-9-1",
+            "questionIds": [
+              "chem-9-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-2",
+            "questionIds": [
+              "chem-9-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-3",
+            "questionIds": [
+              "chem-9-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-4",
+            "questionIds": [
+              "chem-9-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-5",
+            "questionIds": [
+              "chem-9-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-6",
+            "questionIds": [
+              "chem-9-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-7",
+            "questionIds": [
+              "chem-9-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-8",
+            "questionIds": [
+              "chem-9-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-9",
+            "questionIds": [
+              "chem-9-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-10",
+            "questionIds": [
+              "chem-9-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-9-11",
+            "questionIds": [
+              "chem-9-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
     "mcq": {
       "unitQuizzes": [],
       "topicSets": []
     },
     "practiceTest": null,
     "termSets": [],
-    "topicQuizzes": [],
-    "topicCount": 0,
-    "firstTopic": null,
+    "topicQuizzes": [
+      {
+        "id": "chem-9-1-quiz",
+        "title": "Introduction to Entropy topic quiz"
+      },
+      {
+        "id": "chem-9-2-quiz",
+        "title": "Absolute Entropy and Entropy Change topic quiz"
+      },
+      {
+        "id": "chem-9-3-quiz",
+        "title": "Gibbs Free Energy and Thermodynamic Favorability topic quiz"
+      },
+      {
+        "id": "chem-9-4-quiz",
+        "title": "Thermodynamic and Kinetic Control topic quiz"
+      },
+      {
+        "id": "chem-9-5-quiz",
+        "title": "Free Energy and Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-9-6-quiz",
+        "title": "Free Energy of Dissolution topic quiz"
+      },
+      {
+        "id": "chem-9-7-quiz",
+        "title": "Coupled Reactions topic quiz"
+      },
+      {
+        "id": "chem-9-8-quiz",
+        "title": "Galvanic (Voltaic) and Electrolytic Cells topic quiz"
+      },
+      {
+        "id": "chem-9-9-quiz",
+        "title": "Cell Potential and Free Energy topic quiz"
+      },
+      {
+        "id": "chem-9-10-quiz",
+        "title": "Cell Potential Under Nonstandard Conditions topic quiz"
+      },
+      {
+        "id": "chem-9-11-quiz",
+        "title": "Electrolysis and Faraday’s Law topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-9-1",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Introduction to Entropy",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why."
+    },
     "hasGuide": false,
-    "writingQuizzes": []
+    "writingQuizzes": [
+      {
+        "id": "chem-9-frq-1",
+        "title": "A copper and lead cell",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-9-frq-2",
+        "title": "When does the rock break down?",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
   },
-  "topics": []
+  "topics": [
+    {
+      "id": "chem-9-1",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 1,
+      "code": "9.1",
+      "title": "Introduction to Entropy",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why."
+    },
+    {
+      "id": "chem-9-2",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 2,
+      "code": "9.2",
+      "title": "Absolute Entropy and Entropy Change",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Products minus reactants, once more. But this time, elements do not count as zero."
+    },
+    {
+      "id": "chem-9-3",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 3,
+      "code": "9.3",
+      "title": "Gibbs Free Energy and Thermodynamic Favorability",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Enthalpy pulls one way, and entropy may pull the other. Temperature decides who wins."
+    },
+    {
+      "id": "chem-9-4",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 4,
+      "code": "9.4",
+      "title": "Thermodynamic and Kinetic Control",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Your diamond is turning into graphite. Do not worry. It will take longer than the age of the Earth."
+    },
+    {
+      "id": "chem-9-5",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 5,
+      "code": "9.5",
+      "title": "Free Energy and Equilibrium",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "ΔG° and K are two ways to say the same thing."
+    },
+    {
+      "id": "chem-9-6",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 6,
+      "code": "9.6",
+      "title": "Free Energy of Dissolution",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Why does salt dissolve and chalk does not? Add up three small energy changes, and then count the freedom that is gained and lost."
+    },
+    {
+      "id": "chem-9-7",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 7,
+      "code": "9.7",
+      "title": "Coupled Reactions",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A reaction that will not go by itself can be carried along by one that will."
+    },
+    {
+      "id": "chem-9-8",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 8,
+      "code": "9.8",
+      "title": "Galvanic (Voltaic) and Electrolytic Cells",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Let electrons go from one metal to another, but make them take the long way, through a wire. That is a battery."
+    },
+    {
+      "id": "chem-9-9",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 9,
+      "code": "9.9",
+      "title": "Cell Potential and Free Energy",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A table of voltages tells you which metal gives electrons to which, and how hard it pushes them."
+    },
+    {
+      "id": "chem-9-10",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 10,
+      "code": "9.10",
+      "title": "Cell Potential Under Nonstandard Conditions",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "A battery dies when its reaction reaches equilibrium. On the way there, its voltage tells you how far it still has to go."
+    },
+    {
+      "id": "chem-9-11",
+      "courseId": "chem",
+      "unitId": "chem-9",
+      "order": 11,
+      "code": "9.11",
+      "title": "Electrolysis and Faraday’s Law",
+      "period": "Unit 9",
+      "status": "ready",
+      "summary": "Count the electrons, and you can weigh the metal."
+    }
+  ]
 }

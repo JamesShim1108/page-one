@@ -1,0 +1,620 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-8",
+    "courseId": "chem",
+    "number": 8,
+    "title": "Acids and Bases",
+    "period": "AP Exam weighting 11–15%",
+    "status": "ready",
+    "description": "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+    "quizzes": [
+      {
+        "id": "chem-8-practice",
+        "courseId": "chem",
+        "unitId": "chem-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-8-1-quiz",
+        "title": "Introduction to Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-2-quiz",
+        "title": "pH and pOH of Strong Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-3-quiz",
+        "title": "Weak Acid and Base Equilibria topic quiz"
+      },
+      {
+        "id": "chem-8-4-quiz",
+        "title": "Acid-Base Reactions and Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-5-quiz",
+        "title": "Acid-Base Titrations topic quiz"
+      },
+      {
+        "id": "chem-8-6-quiz",
+        "title": "Molecular Structure of Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-7-quiz",
+        "title": "pH and pKa topic quiz"
+      },
+      {
+        "id": "chem-8-8-quiz",
+        "title": "Properties of Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-9-quiz",
+        "title": "Henderson-Hasselbalch Equation topic quiz"
+      },
+      {
+        "id": "chem-8-10-quiz",
+        "title": "Buffer Capacity topic quiz"
+      },
+      {
+        "id": "chem-8-11-quiz",
+        "title": "pH and Solubility topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-8-1",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Introduction to Acids and Bases",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "The numbers are tiny, so chemists use a logarithm. That is all that pH is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-8-frq-1",
+        "title": "Aspirin in a flask",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-8-frq-2",
+        "title": "Same pH, different strength",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-8-5",
+    "courseId": "chem",
+    "unitId": "chem-8",
+    "order": 5,
+    "code": "8.5",
+    "title": "Acid-Base Titrations",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "A titration curve is a story with four scenes. Learn to read them, and you can find a concentration, a pKa, and even the number of protons."
+  },
+  "framework": null,
+  "contentRevision": "4fd36f90bff6d3b2",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "chem-8-5",
+    "courseId": "chem",
+    "unitId": "chem-8",
+    "order": 5,
+    "code": "8.5",
+    "title": "Acid-Base Titrations",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the chemistry.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "chem-8-5-titration-curve",
+        "topicId": "chem-8-5",
+        "term": "Titration curve",
+        "definition": "A graph of pH against the volume of titrant added."
+      },
+      {
+        "id": "chem-8-5-equivalence-point",
+        "topicId": "chem-8-5",
+        "term": "Equivalence point",
+        "definition": "The point at which the moles of titrant match the moles of the substance in the flask."
+      },
+      {
+        "id": "chem-8-5-half-equivalence-point",
+        "topicId": "chem-8-5",
+        "term": "Half-equivalence point",
+        "definition": "The point at which half of a weak acid or base has reacted, so pH = pKa."
+      },
+      {
+        "id": "chem-8-5-polyprotic-acid",
+        "topicId": "chem-8-5",
+        "term": "Polyprotic acid",
+        "definition": "An acid with more than one proton to give, such as H₂SO₃ or H₃PO₄."
+      }
+    ],
+    "sections": [
+      {
+        "id": "curve",
+        "title": "Four scenes on one curve",
+        "conceptTitle": "Four scenes on one curve",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Titration of a weak acid (pKa = 4.7) with a strong base",
+            "alt": "pH against volume of base added. The curve starts at 2.9, rises quickly at first, and then slowly through a flat part around 12.5 mL, where the pH is 4.7. It rises steeply at 25 mL, where the pH is 8.7, and levels off near 12.5.",
+            "window": {
+              "x": [
+                0,
+                42
+              ],
+              "y": [
+                0,
+                14
+              ]
+            },
+            "height": 330,
+            "ticks": {
+              "x": 5,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "mL of NaOH",
+              "y": "pH"
+            },
+            "interactive": false,
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    2.9
+                  ],
+                  [
+                    0.8,
+                    3.3
+                  ],
+                  [
+                    2.5,
+                    3.8
+                  ],
+                  [
+                    5,
+                    4.1
+                  ],
+                  [
+                    7.5,
+                    4.37
+                  ],
+                  [
+                    10,
+                    4.57
+                  ],
+                  [
+                    12.5,
+                    4.74
+                  ],
+                  [
+                    15,
+                    4.92
+                  ],
+                  [
+                    17.5,
+                    5.11
+                  ],
+                  [
+                    20,
+                    5.35
+                  ],
+                  [
+                    22.5,
+                    5.7
+                  ],
+                  [
+                    24,
+                    6.13
+                  ],
+                  [
+                    24.7,
+                    6.7
+                  ],
+                  [
+                    25,
+                    8.72
+                  ],
+                  [
+                    25.3,
+                    10.8
+                  ],
+                  [
+                    26,
+                    11.3
+                  ],
+                  [
+                    28,
+                    11.75
+                  ],
+                  [
+                    31,
+                    12.03
+                  ],
+                  [
+                    35,
+                    12.22
+                  ],
+                  [
+                    42,
+                    12.4
+                  ]
+                ]
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  12.5,
+                  4.74
+                ],
+                "label": "pH = pKa",
+                "position": "s"
+              },
+              {
+                "at": [
+                  25,
+                  8.72
+                ],
+                "label": "equivalence point",
+                "position": "w"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "The four scenes",
+            "columns": [
+              "Where",
+              "What is in the flask"
+            ],
+            "rows": [
+              [
+                "Start",
+                "only HA"
+              ],
+              [
+                "Flat part",
+                "HA and A⁻, a buffer"
+              ],
+              [
+                "Equivalence point",
+                "only A⁻"
+              ],
+              [
+                "After it",
+                "A⁻ and extra OH⁻"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which scene is it?",
+            "prompt": "The equivalence point is at 25 mL.",
+            "bins": [
+              "Only HA",
+              "HA and A⁻",
+              "Only A⁻",
+              "A⁻ and OH⁻"
+            ],
+            "items": [
+              {
+                "text": "0 mL added",
+                "bin": 0,
+                "why": "Nothing has reacted yet."
+              },
+              {
+                "text": "10 mL added",
+                "bin": 1,
+                "why": "Some of the acid has reacted."
+              },
+              {
+                "text": "25 mL added",
+                "bin": 2,
+                "why": "All of the acid has reacted, and no base is extra."
+              },
+              {
+                "text": "35 mL added",
+                "bin": 3,
+                "why": "10 mL of base is extra."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Acid, buffer, conjugate base, extra base."
+      },
+      {
+        "id": "points",
+        "title": "Two points to find",
+        "conceptTitle": "Two points to find",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At the equivalence point, moles of base added = moles of acid at the start. Use it to find an unknown concentration."
+          },
+          {
+            "type": "paragraph",
+            "text": "At half of that volume, half of the acid has turned into A⁻. So [HA] = [A⁻], and pH = pKa. You can read pKa straight from the graph."
+          },
+          {
+            "type": "order",
+            "title": "25.0 mL of a weak acid needs 20.0 mL of 0.150 M NaOH. At 10.0 mL, the pH was 4.20. Find the concentration and Ka",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Moles of base at the equivalence point: 0.0200 × 0.150 = 0.00300 mol.",
+              "The acid had the same number of moles: 0.00300 mol.",
+              "Concentration: 0.00300/0.0250 = 0.120 M.",
+              "10.0 mL is half of 20.0 mL, so pKa = 4.20.",
+              "Ka = 10^(−4.20) = 6.3 × 10⁻⁵."
+            ],
+            "why": "The half-equivalence point gives pKa without any other calculation."
+          }
+        ],
+        "takeaway": "Equal moles, and half of that."
+      },
+      {
+        "id": "shapes",
+        "title": "Compare the shapes",
+        "conceptTitle": "Compare the shapes",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "pH at the equivalence point",
+            "columns": [
+              "Titration",
+              "pH",
+              "Because…"
+            ],
+            "rows": [
+              [
+                "strong acid with strong base",
+                "7",
+                "only water and spectator ions are left"
+              ],
+              [
+                "weak acid with strong base",
+                "above 7",
+                "A⁻ is a weak base"
+              ],
+              [
+                "weak base with strong acid",
+                "below 7",
+                "HB⁺ is a weak acid"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "An acid with two protons, such as H₂SO₃, gives a curve with two steep parts. Count them, and you know the number of acidic protons. Each flat part shows one pKa."
+          },
+          {
+            "type": "callout",
+            "title": "Weak does not mean less base",
+            "text": "10 mL of 0.1 M HF and 10 mL of 0.1 M HCl need exactly the same amount of NaOH. The number of moles matters, and not the strength."
+          }
+        ],
+        "takeaway": "One steep part for each proton."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Start at the start",
+        "body": "Two curves have the same equivalence volume. One starts at pH 1 and the other at pH 3.",
+        "transferQuestion": "What can you say about the two acids?",
+        "feedback": "They have the same number of moles, because they need the same amount of base. The one that starts at pH 1 is strong, or at least stronger, because it makes more H₃O⁺ at the same concentration."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "A titration curve is a story with four scenes. Learn to read them, and you can find a concentration, a pKa, and even the number of protons.",
+    "minutes": 10,
+    "learningGoals": [
+      "8.5.A Explain results from the titration of a mono- or polyprotic acid or base solution, in relation to the properties of the solution and its components."
+    ],
+    "bigIdea": "Halfway to the equivalence point, pH = pKa. At the equivalence point, the moles are equal.",
+    "context": "In Topic 8.4, you mixed one amount. In a titration, you add a little at a time and draw a graph."
+  },
+  "bankPath": "chem/banks/chem-8-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Chemistry Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Chemistry Unit 8 overview",
+      "url": "https://fiveable.me/ap-chem/unit-8",
+      "note": "Checked for common mistakes, such as treating a weak acid as strong."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Chemistry Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-chemistry-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s eleven topics."
+    }
+  ],
+  "assets": {}
+}

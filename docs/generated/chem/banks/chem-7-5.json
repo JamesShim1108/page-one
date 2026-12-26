@@ -1,0 +1,531 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-7",
+    "courseId": "chem",
+    "number": 7,
+    "title": "Equilibrium",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "quizzes": [
+      {
+        "id": "chem-7-practice",
+        "courseId": "chem",
+        "unitId": "chem-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-2",
+            "questionIds": [
+              "chem-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-4",
+            "questionIds": [
+              "chem-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-6",
+            "questionIds": [
+              "chem-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-8",
+            "questionIds": [
+              "chem-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-10",
+            "questionIds": [
+              "chem-7-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-12",
+            "questionIds": [
+              "chem-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-7-1-quiz",
+        "title": "Introduction to Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-2-quiz",
+        "title": "Direction of Reversible Reactions topic quiz"
+      },
+      {
+        "id": "chem-7-3-quiz",
+        "title": "Reaction Quotient and Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-4-quiz",
+        "title": "Calculating the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-5-quiz",
+        "title": "Magnitude of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-6-quiz",
+        "title": "Properties of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-7-quiz",
+        "title": "Calculating Equilibrium Concentrations topic quiz"
+      },
+      {
+        "id": "chem-7-8-quiz",
+        "title": "Representations of Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-9-quiz",
+        "title": "Introduction to Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-10-quiz",
+        "title": "Reaction Quotient and Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-11-quiz",
+        "title": "Introduction to Solubility Equilibria topic quiz"
+      },
+      {
+        "id": "chem-7-12-quiz",
+        "title": "Common-Ion Effect topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "chem-7-1",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Equilibrium",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-7-frq-1",
+        "title": "Brown gas, clear gas",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-7-frq-2",
+        "title": "How much silver?",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-7-5",
+    "courseId": "chem",
+    "unitId": "chem-7",
+    "order": 5,
+    "code": "7.5",
+    "title": "Magnitude of the Equilibrium Constant",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Is K huge or tiny? You can see how a reaction ends without calculating anything."
+  },
+  "framework": null,
+  "contentRevision": "700b0244da0bcb4e",
+  "questions": [
+    {
+      "id": "chem-7-5-q01",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "A reaction has K = 2 × 10¹⁵. What is in the flask at equilibrium?",
+      "choices": [
+        "Almost only reactants",
+        "Almost only products",
+        "Nothing, because all is used up",
+        "Equal amounts of both"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Products are on top of the fraction, so a large K means a lot of product.",
+      "choiceExplanations": [
+        "Then K would be tiny.",
+        "Products are on top of the fraction, so a large K means a lot of product.",
+        "The products are there.",
+        "Then K would be near 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which side is on top?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-7-5-q02",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which value of K belongs to the reaction that goes the least far toward products?",
+      "choices": [
+        "5 × 10²",
+        "0.9",
+        "4 × 10⁻³",
+        "3 × 10⁻⁸"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The smallest K means the least product.",
+      "choiceExplanations": [
+        "This favors products.",
+        "This gives a mixture of both.",
+        "One of the others is even smaller.",
+        "The smallest K means the least product."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the smallest number.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-7-5-q03",
+      "topicId": "chem-7-5",
+      "concept": "not-speed",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A reaction has K = 10⁴⁰, but nothing seems to happen at 25°C. What is the best explanation?",
+      "choices": [
+        "Its activation energy is high, so it is very slow.",
+        "K must have been measured wrongly.",
+        "The reaction has no products.",
+        "The reaction is at equilibrium with mostly reactants."
+      ],
+      "correctAnswer": 0,
+      "explanation": "K tells how far, and kinetics tells how fast.",
+      "choiceExplanations": [
+        "K tells how far, and kinetics tells how fast.",
+        "K says nothing about speed.",
+        "K would have no meaning.",
+        "K shows that products are favored."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of hydrogen and oxygen without a spark.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-5-q04",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "For A ⇌ B, K = 0.010. If you start with 1.0 M A, about what is [B] at equilibrium?",
+      "choices": [
+        "0.99 M",
+        "0.50 M",
+        "0.0099 M",
+        "1.0 M"
+      ],
+      "correctAnswer": 2,
+      "explanation": "[B]/[A] = 0.010, so about 1% of A turns into B.",
+      "choiceExplanations": [
+        "K is small, so little B forms.",
+        "Then K would be 1.",
+        "[B]/[A] = 0.010, so about 1% of A turns into B.",
+        "Then all of A would have reacted."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "[B] is about one hundredth of [A].",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-5-q05",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Which statement about K = 1.0 for A ⇌ B is correct?",
+      "choices": [
+        "The reaction cannot happen.",
+        "The forward rate constant is zero.",
+        "The reaction goes to completion.",
+        "Equal amounts of A and B are present at equilibrium."
+      ],
+      "correctAnswer": 3,
+      "explanation": "[B]/[A] = 1.0.",
+      "choiceExplanations": [
+        "Half of A turns into B.",
+        "Then K would be 0.",
+        "Then K would be very large.",
+        "[B]/[A] = 1.0."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What ratio gives 1?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-7-5-q06",
+      "topicId": "chem-7-5",
+      "concept": "not-speed",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What does a catalyst do to K?",
+      "choices": [
+        "It makes K larger.",
+        "Nothing",
+        "It makes K equal to 1.",
+        "It makes K smaller."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Equilibrium is reached sooner, at the same place.",
+      "choiceExplanations": [
+        "It does not change the energies of reactants or products.",
+        "Equilibrium is reached sooner, at the same place.",
+        "K is set by the reaction and the temperature.",
+        "It speeds up both directions."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How far, or how fast?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-7-5-q07",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why may you treat the reaction of a strong acid with a strong base as going to completion?",
+      "choices": [
+        "It has no reverse reaction at all.",
+        "Its activation energy is zero.",
+        "Its K is very large.",
+        "Water is not part of the reaction."
+      ],
+      "correctAnswer": 2,
+      "explanation": "For H⁺ + OH⁻ ⇌ H₂O, K is about 10¹⁴.",
+      "choiceExplanations": [
+        "The reverse reaction exists, but it hardly happens.",
+        "This would be about speed.",
+        "For H⁺ + OH⁻ ⇌ H₂O, K is about 10¹⁴.",
+        "Water is the product."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What kind of K goes with “complete”?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-5-q08",
+      "topicId": "chem-7-5",
+      "concept": "read",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "For AB₂(aq) ⇌ A(aq) + 2 B(aq), K = 4.0 × 10⁻¹². Start with 1.0 M AB₂. About what is [B] at equilibrium?",
+      "choices": [
+        "2.0 × 10⁻⁴ M",
+        "2.0 × 10⁻⁶ M",
+        "4.0 × 10⁻¹² M",
+        "1.0 × 10⁻⁴ M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x(2x)²/1.0 = 4x³ = 4.0 × 10⁻¹², so x = 1.0 × 10⁻⁴, and [B] = 2x.",
+      "choiceExplanations": [
+        "x(2x)²/1.0 = 4x³ = 4.0 × 10⁻¹², so x = 1.0 × 10⁻⁴, and [B] = 2x.",
+        "K = 4x³ and not x².",
+        "K is not a concentration.",
+        "This is [A]. Multiply it by 2."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Let [A] = x and [B] = 2x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-7-5-quick",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-5",
+      "title": "Topic 7.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-7-5-q01",
+        "chem-7-5-q02",
+        "chem-7-5-q03"
+      ]
+    },
+    {
+      "id": "chem-7-5-quiz",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-5",
+      "title": "Magnitude of the Equilibrium Constant topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-7-5-q04",
+        "chem-7-5-q05",
+        "chem-7-5-q06",
+        "chem-7-5-q07",
+        "chem-7-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "read": {
+      "id": "read",
+      "title": "Read the size",
+      "section": "read",
+      "topicId": "chem-7-5"
+    },
+    "not-speed": {
+      "id": "not-speed",
+      "title": "What K does not tell you",
+      "section": "not-speed",
+      "topicId": "chem-7-5"
+    }
+  },
+  "assets": {}
+}

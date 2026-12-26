@@ -1,0 +1,683 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-8",
+    "courseId": "chem",
+    "number": 8,
+    "title": "Acids and Bases",
+    "period": "AP Exam weighting 11–15%",
+    "status": "ready",
+    "description": "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+    "quizzes": [
+      {
+        "id": "chem-8-practice",
+        "courseId": "chem",
+        "unitId": "chem-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-8-1",
+            "questionIds": [
+              "chem-8-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-2",
+            "questionIds": [
+              "chem-8-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-3",
+            "questionIds": [
+              "chem-8-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-4",
+            "questionIds": [
+              "chem-8-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-5",
+            "questionIds": [
+              "chem-8-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-6",
+            "questionIds": [
+              "chem-8-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-7",
+            "questionIds": [
+              "chem-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-8",
+            "questionIds": [
+              "chem-8-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-9",
+            "questionIds": [
+              "chem-8-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-10",
+            "questionIds": [
+              "chem-8-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-8-11",
+            "questionIds": [
+              "chem-8-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-8-1-quiz",
+        "title": "Introduction to Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-2-quiz",
+        "title": "pH and pOH of Strong Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-3-quiz",
+        "title": "Weak Acid and Base Equilibria topic quiz"
+      },
+      {
+        "id": "chem-8-4-quiz",
+        "title": "Acid-Base Reactions and Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-5-quiz",
+        "title": "Acid-Base Titrations topic quiz"
+      },
+      {
+        "id": "chem-8-6-quiz",
+        "title": "Molecular Structure of Acids and Bases topic quiz"
+      },
+      {
+        "id": "chem-8-7-quiz",
+        "title": "pH and pKa topic quiz"
+      },
+      {
+        "id": "chem-8-8-quiz",
+        "title": "Properties of Buffers topic quiz"
+      },
+      {
+        "id": "chem-8-9-quiz",
+        "title": "Henderson-Hasselbalch Equation topic quiz"
+      },
+      {
+        "id": "chem-8-10-quiz",
+        "title": "Buffer Capacity topic quiz"
+      },
+      {
+        "id": "chem-8-11-quiz",
+        "title": "pH and Solubility topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-8-1",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Introduction to Acids and Bases",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "The numbers are tiny, so chemists use a logarithm. That is all that pH is."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-8-frq-1",
+        "title": "Aspirin in a flask",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-8-frq-2",
+        "title": "Same pH, different strength",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-8-10",
+    "courseId": "chem",
+    "unitId": "chem-8",
+    "order": 10,
+    "code": "8.10",
+    "title": "Buffer Capacity",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Two buffers can have the same pH and yet very different strength. It depends on how much is in the tank."
+  },
+  "framework": null,
+  "contentRevision": "e0073cb826598e0d",
+  "questions": [
+    {
+      "id": "chem-8-10-q01",
+      "topicId": "chem-8-10",
+      "concept": "amount",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Which two buffers have the same pH?",
+      "choices": [
+        "3 and 4",
+        "1 and 2",
+        "1 and 4",
+        "2 and 3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both have a ratio of 1, so pH = pKa.",
+      "choiceExplanations": [
+        "Their ratios are 1/4 and 4.",
+        "Both have a ratio of 1, so pH = pKa.",
+        "Their ratios are 1 and 4.",
+        "Their ratios are 1 and 1/4."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the ratios.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four buffers made from the same weak acid, 1.0 L of each",
+          "columns": [
+            "Buffer",
+            "[HA] (M)",
+            "[A⁻] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10"
+            ],
+            [
+              "2",
+              "0.50",
+              "0.50"
+            ],
+            [
+              "3",
+              "0.80",
+              "0.20"
+            ],
+            [
+              "4",
+              "0.20",
+              "0.80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-8-10-q02",
+      "topicId": "chem-8-10",
+      "concept": "lopsided",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "Which buffer can react with the most added OH⁻?",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "OH⁻ reacts with HA, and buffer 3 has the most, 0.80 mol.",
+      "choiceExplanations": [
+        "It has only 0.10 mol of HA.",
+        "It has 0.50 mol of HA.",
+        "It has 0.20 mol of HA.",
+        "OH⁻ reacts with HA, and buffer 3 has the most, 0.80 mol."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which partner reacts with OH⁻?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four buffers made from the same weak acid, 1.0 L of each",
+          "columns": [
+            "Buffer",
+            "[HA] (M)",
+            "[A⁻] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10"
+            ],
+            [
+              "2",
+              "0.50",
+              "0.50"
+            ],
+            [
+              "3",
+              "0.80",
+              "0.20"
+            ],
+            [
+              "4",
+              "0.20",
+              "0.80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-8-10-q03",
+      "topicId": "chem-8-10",
+      "concept": "lopsided",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which buffer can react with the most added H₃O⁺?",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "H₃O⁺ reacts with A⁻, and buffer 4 has the most, 0.80 mol.",
+      "choiceExplanations": [
+        "H₃O⁺ reacts with A⁻, and buffer 4 has the most, 0.80 mol.",
+        "It has 0.50 mol of A⁻.",
+        "It has 0.20 mol of A⁻.",
+        "It has only 0.10 mol of A⁻."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which partner reacts with acid?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four buffers made from the same weak acid, 1.0 L of each",
+          "columns": [
+            "Buffer",
+            "[HA] (M)",
+            "[A⁻] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10"
+            ],
+            [
+              "2",
+              "0.50",
+              "0.50"
+            ],
+            [
+              "3",
+              "0.80",
+              "0.20"
+            ],
+            [
+              "4",
+              "0.20",
+              "0.80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-8-10-q04",
+      "topicId": "chem-8-10",
+      "concept": "amount",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Water is added to a buffer until its volume doubles. What happens?",
+      "choices": [
+        "The pH falls by 1, and the capacity stays the same.",
+        "The pH and the capacity of each liter both rise.",
+        "The pH stays the same, and each liter has less capacity.",
+        "The pH becomes 7."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ratio is the same, but both concentrations are halved.",
+      "choiceExplanations": [
+        "The ratio does not change.",
+        "Dilution does not add HA or A⁻.",
+        "The ratio is the same, but both concentrations are halved.",
+        "The buffer still sets the pH."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the ratio, and then at the amounts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-8-10-q05",
+      "topicId": "chem-8-10",
+      "concept": "amount",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "What does “buffer capacity” mean?",
+      "choices": [
+        "The volume of the container",
+        "The pH at which the buffer works",
+        "The speed at which the buffer can react",
+        "How much acid or base it can take"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It depends on the amounts of HA and A⁻.",
+      "choiceExplanations": [
+        "It is not about the size of the flask.",
+        "This is set by pKa and the ratio.",
+        "Proton transfer is always fast.",
+        "It depends on the amounts of HA and A⁻."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How much can it hold back?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-8-10-q06",
+      "topicId": "chem-8-10",
+      "concept": "amount",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "How can you make a buffer with the same pH as another one but with a larger capacity?",
+      "choices": [
+        "Add more HA only",
+        "Raise both by the same factor",
+        "Use an acid with a larger pKa value",
+        "Add water"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ratio stays the same, and there is more of both.",
+      "choiceExplanations": [
+        "This changes the ratio.",
+        "The ratio stays the same, and there is more of both.",
+        "This changes the pH.",
+        "This makes the capacity of each liter smaller."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep the ratio, and raise the amounts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-8-10-q07",
+      "topicId": "chem-8-10",
+      "concept": "lopsided",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Human blood has about 20 HCO₃⁻ for each H₂CO₃. Why is this useful?",
+      "choices": [
+        "It keeps the blood at pKa.",
+        "It lets the blood react with large amounts of added base.",
+        "The body makes a lot of acid, and HCO₃⁻ reacts with it.",
+        "It makes the blood neutral."
+      ],
+      "correctAnswer": 2,
+      "explanation": "More of the basic partner means more capacity for added acid.",
+      "choiceExplanations": [
+        "The pH is above pKa when there is more base.",
+        "H₂CO₃ reacts with base, and there is little of it.",
+        "More of the basic partner means more capacity for added acid.",
+        "Blood has a pH of 7.4."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which partner is present in the larger amount, and what does it react with?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-8-10-q08",
+      "topicId": "chem-8-10",
+      "concept": "lopsided",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "0.10 mol of NaOH is added to buffer 1. What is the main result?",
+      "choices": [
+        "The buffer is used up.",
+        "The solution becomes a better buffer.",
+        "The pH falls.",
+        "The pH hardly changes, as in any buffer."
+      ],
+      "correctAnswer": 0,
+      "explanation": "0.10 mol of OH⁻ reacts with all 0.10 mol of HA, so only A⁻ is left.",
+      "choiceExplanations": [
+        "0.10 mol of OH⁻ reacts with all 0.10 mol of HA, so only A⁻ is left.",
+        "One partner is gone.",
+        "Adding base cannot lower it.",
+        "All of the HA is used up."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How much HA is there?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four buffers made from the same weak acid, 1.0 L of each",
+          "columns": [
+            "Buffer",
+            "[HA] (M)",
+            "[A⁻] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10"
+            ],
+            [
+              "2",
+              "0.50",
+              "0.50"
+            ],
+            [
+              "3",
+              "0.80",
+              "0.20"
+            ],
+            [
+              "4",
+              "0.20",
+              "0.80"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-8-10-quick",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "topicId": "chem-8-10",
+      "title": "Topic 8.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-8-10-q01",
+        "chem-8-10-q02",
+        "chem-8-10-q03"
+      ]
+    },
+    {
+      "id": "chem-8-10-quiz",
+      "courseId": "chem",
+      "unitId": "chem-8",
+      "topicId": "chem-8-10",
+      "title": "Buffer Capacity topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-8-10-q04",
+        "chem-8-10-q05",
+        "chem-8-10-q06",
+        "chem-8-10-q07",
+        "chem-8-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "amount": {
+      "id": "amount",
+      "title": "Same pH, different capacity",
+      "section": "amount",
+      "topicId": "chem-8-10"
+    },
+    "lopsided": {
+      "id": "lopsided",
+      "title": "Ready for one side",
+      "section": "lopsided",
+      "topicId": "chem-8-10"
+    }
+  },
+  "assets": {}
+}

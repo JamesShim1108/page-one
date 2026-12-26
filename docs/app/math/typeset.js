@@ -157,6 +157,7 @@ function isFraction(top, bottom) {
   if (/^(?:9\/11|24\/7)$/.test(`${over}/${under}`)) return false;
   if (/^d²?[a-zA-Zθ]?$/u.test(over) && /^d[a-zA-Zθ]²?$/u.test(under)) return true;
   // Units such as m/s and g/mol, and pairs of letters such as A/B, keep their slash.
+  if (/^k?J$/.test(over) && /^\((?:mol|g)·/.test(under)) return false;
   const letters = (part) => /^[A-Za-z]+$/.test(part);
   return !(letters(over) && (letters(under) || UNIT.test(under)));
 }

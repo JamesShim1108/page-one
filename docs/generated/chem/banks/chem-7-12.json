@@ -1,0 +1,531 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-7",
+    "courseId": "chem",
+    "number": 7,
+    "title": "Equilibrium",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "quizzes": [
+      {
+        "id": "chem-7-practice",
+        "courseId": "chem",
+        "unitId": "chem-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-2",
+            "questionIds": [
+              "chem-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-4",
+            "questionIds": [
+              "chem-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-6",
+            "questionIds": [
+              "chem-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-8",
+            "questionIds": [
+              "chem-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-10",
+            "questionIds": [
+              "chem-7-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-12",
+            "questionIds": [
+              "chem-7-12-q06"
+            ]
+          },
+          {
+            "topicId": "chem-7-1",
+            "questionIds": [
+              "chem-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-3",
+            "questionIds": [
+              "chem-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-5",
+            "questionIds": [
+              "chem-7-5-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-7",
+            "questionIds": [
+              "chem-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-9",
+            "questionIds": [
+              "chem-7-9-q04"
+            ]
+          },
+          {
+            "topicId": "chem-7-11",
+            "questionIds": [
+              "chem-7-11-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-7-1-quiz",
+        "title": "Introduction to Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-2-quiz",
+        "title": "Direction of Reversible Reactions topic quiz"
+      },
+      {
+        "id": "chem-7-3-quiz",
+        "title": "Reaction Quotient and Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-4-quiz",
+        "title": "Calculating the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-5-quiz",
+        "title": "Magnitude of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-6-quiz",
+        "title": "Properties of the Equilibrium Constant topic quiz"
+      },
+      {
+        "id": "chem-7-7-quiz",
+        "title": "Calculating Equilibrium Concentrations topic quiz"
+      },
+      {
+        "id": "chem-7-8-quiz",
+        "title": "Representations of Equilibrium topic quiz"
+      },
+      {
+        "id": "chem-7-9-quiz",
+        "title": "Introduction to Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-10-quiz",
+        "title": "Reaction Quotient and Le Châtelier’s Principle topic quiz"
+      },
+      {
+        "id": "chem-7-11-quiz",
+        "title": "Introduction to Solubility Equilibria topic quiz"
+      },
+      {
+        "id": "chem-7-12-quiz",
+        "title": "Common-Ion Effect topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "chem-7-1",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Introduction to Equilibrium",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-7-frq-1",
+        "title": "Brown gas, clear gas",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-7-frq-2",
+        "title": "How much silver?",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-7-12",
+    "courseId": "chem",
+    "unitId": "chem-7",
+    "order": 12,
+    "code": "7.12",
+    "title": "Common-Ion Effect",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Salt dissolves less in salty water. Le Châtelier could have told you."
+  },
+  "framework": null,
+  "contentRevision": "6aa85c98cceac781",
+  "questions": [
+    {
+      "id": "chem-7-12-q01",
+      "topicId": "chem-7-12",
+      "concept": "idea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "In which solution is CaF₂ the least soluble?",
+      "choices": [
+        "Pure water",
+        "0.1 M NaF",
+        "0.1 M KCl",
+        "0.1 M NaNO₃"
+      ],
+      "correctAnswer": 1,
+      "explanation": "F⁻ is a common ion, and it pushes the equilibrium toward the solid.",
+      "choiceExplanations": [
+        "No ion is shared.",
+        "F⁻ is a common ion, and it pushes the equilibrium toward the solid.",
+        "It shares no ion with CaF₂.",
+        "It shares no ion with CaF₂."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for Ca²⁺ or F⁻.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-7-12-q02",
+      "topicId": "chem-7-12",
+      "concept": "idea",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "NaCl is added to a saturated solution of AgCl. What happens?",
+      "choices": [
+        "More AgCl dissolves.",
+        "Nothing, because NaCl is soluble",
+        "The Ksp of AgCl becomes smaller.",
+        "Some AgCl precipitates."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Adding Cl⁻ makes Q > Ksp.",
+      "choiceExplanations": [
+        "The common ion pushes the other way.",
+        "It brings Cl⁻ into the solution.",
+        "It is constant.",
+        "Adding Cl⁻ makes Q > Ksp."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What happens to Q when [Cl⁻] rises?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-7-12-q03",
+      "topicId": "chem-7-12",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the molar solubility of BaSO₄ in 0.10 M Na₂SO₄? (Ksp = 1.0 × 10⁻¹⁰)",
+      "choices": [
+        "1.0 × 10⁻⁹ M",
+        "1.0 × 10⁻¹¹ M",
+        "1.0 × 10⁻¹⁰ M",
+        "1.0 × 10⁻⁵ M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "s(0.10) = 1.0 × 10⁻¹⁰, so s = 1.0 × 10⁻⁹ M.",
+      "choiceExplanations": [
+        "s(0.10) = 1.0 × 10⁻¹⁰, so s = 1.0 × 10⁻⁹ M.",
+        "Divide by 0.10. Do not multiply.",
+        "Divide Ksp by the concentration of SO₄²⁻.",
+        "This is the value in pure water."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "[SO₄²⁻] is about 0.10 M.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-12-q04",
+      "topicId": "chem-7-12",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why may you use 0.10 M for [Cl⁻] when AgCl dissolves in 0.10 M NaCl?",
+      "choices": [
+        "AgCl does not make any Cl⁻.",
+        "NaCl is not very soluble.",
+        "The Cl⁻ from AgCl is far too little to matter.",
+        "Ag⁺ uses up all of the Cl⁻ from AgCl."
+      ],
+      "correctAnswer": 2,
+      "explanation": "0.10 + 0.0000000018 is still 0.10.",
+      "choiceExplanations": [
+        "It makes a tiny amount.",
+        "It dissolves completely.",
+        "0.10 + 0.0000000018 is still 0.10.",
+        "The ions are in solution together."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How large is s compared with 0.10?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-7-12-q05",
+      "topicId": "chem-7-12",
+      "concept": "idea",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "How do the Ksp and the solubility of PbI₂ change when KI is added to the solution?",
+      "choices": [
+        "Both become smaller.",
+        "Ksp becomes smaller, and the solubility stays the same.",
+        "Neither one changes.",
+        "Ksp stays the same, and the solubility becomes smaller."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The product of the ion concentrations is constant, so with more I⁻ there can be less Pb²⁺.",
+      "choiceExplanations": [
+        "Ksp depends only on temperature.",
+        "It is the other way around.",
+        "The common ion lowers the solubility.",
+        "The product of the ion concentrations is constant, so with more I⁻ there can be less Pb²⁺."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one is a constant?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-12-q06",
+      "topicId": "chem-7-12",
+      "concept": "calculate",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the molar solubility of PbI₂ in 0.10 M NaI? (Ksp = 1.0 × 10⁻⁸)",
+      "choices": [
+        "1.0 × 10⁻⁷ M",
+        "1.0 × 10⁻⁶ M",
+        "2.5 × 10⁻⁷ M",
+        "1.4 × 10⁻³ M"
+      ],
+      "correctAnswer": 1,
+      "explanation": "s(0.10)² = 1.0 × 10⁻⁸, so s = 1.0 × 10⁻⁶ M.",
+      "choiceExplanations": [
+        "Square [I⁻].",
+        "s(0.10)² = 1.0 × 10⁻⁸, so s = 1.0 × 10⁻⁶ M.",
+        "Do not double [I⁻]. Nearly all of it comes from NaI.",
+        "This is the value in pure water."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ksp = [Pb²⁺][I⁻]².",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-7-12-q07",
+      "topicId": "chem-7-12",
+      "concept": "idea",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Hard water contains Ca²⁺. Compared with pure water, how much CaCO₃ dissolves in it?",
+      "choices": [
+        "More, because there are more ions",
+        "The same amount, because Ksp is constant",
+        "Less, because Ca²⁺ is a common ion",
+        "None at all, because Q is zero"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Ca²⁺ in the water pushes CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻ to the left.",
+      "choiceExplanations": [
+        "Ca²⁺ is one of the ions of CaCO₃.",
+        "Ksp is constant, but the solubility is not.",
+        "The Ca²⁺ in the water pushes CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻ to the left.",
+        "Q is not zero, and a little still dissolves."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which ion do they share?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-7-12-q08",
+      "topicId": "chem-7-12",
+      "concept": "calculate",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "In a solution of NaCl, the molar solubility of AgCl is 3.6 × 10⁻⁹ M. Ksp is 1.8 × 10⁻¹⁰. What is the concentration of NaCl?",
+      "choices": [
+        "0.050 M",
+        "20 M",
+        "1.3 × 10⁻⁵ M",
+        "0.020 M"
+      ],
+      "correctAnswer": 0,
+      "explanation": "[Cl⁻] = Ksp/[Ag⁺] = 1.8 × 10⁻¹⁰/3.6 × 10⁻⁹ = 0.050 M.",
+      "choiceExplanations": [
+        "[Cl⁻] = Ksp/[Ag⁺] = 1.8 × 10⁻¹⁰/3.6 × 10⁻⁹ = 0.050 M.",
+        "Divide Ksp by the solubility, and not the other way around.",
+        "This is the solubility in pure water.",
+        "Check the powers of 10: 1.8 × 10⁻¹⁰ ÷ 3.6 × 10⁻⁹."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "[Ag⁺] is equal to the solubility.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-7-12-quick",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-12",
+      "title": "Topic 7.12 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-7-12-q01",
+        "chem-7-12-q02",
+        "chem-7-12-q03"
+      ]
+    },
+    {
+      "id": "chem-7-12-quiz",
+      "courseId": "chem",
+      "unitId": "chem-7",
+      "topicId": "chem-7-12",
+      "title": "Common-Ion Effect topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-7-12-q04",
+        "chem-7-12-q05",
+        "chem-7-12-q06",
+        "chem-7-12-q07",
+        "chem-7-12-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "idea": {
+      "id": "idea",
+      "title": "One of the ions is already there",
+      "section": "idea",
+      "topicId": "chem-7-12"
+    },
+    "calculate": {
+      "id": "calculate",
+      "title": "How much less?",
+      "section": "calculate",
+      "topicId": "chem-7-12"
+    }
+  },
+  "assets": {}
+}
