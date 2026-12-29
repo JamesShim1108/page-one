@@ -86,7 +86,7 @@ export async function createOfflineController({
       state.units = (choices?.units || []).filter((unit) => unit.status === "ready");
       state.selectedUnitId = state.units[0]?.id || "";
       state.statusMessage = state.units.length
-        ? "Choose Check included files to review this pack."
+        ? ""
         : "This course has no ready reading units to save.";
     } catch {
       if (generation !== selectionGeneration) return;
@@ -286,7 +286,7 @@ export async function createOfflineController({
       if (unit) {
         state.selectedUnitId = unit.value;
         state.plan = null;
-        state.statusMessage = "Choose Check included files to review this pack.";
+        state.statusMessage = "";
         repaint();
         return true;
       }

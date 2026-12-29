@@ -271,7 +271,7 @@ test("offline limits, cancellation, capability, and pack-specific routes are hon
     offlineRoute("/topic/world-1-1", "pack-ab12"),
     "?offlinePack=pack-ab12#/topic/world-1-1",
   );
-  assert.match(formatBytes(MAX_PACK_BYTES), /MiB/);
+  assert.match(formatBytes(MAX_PACK_BYTES), /^\d+ MB$/);
 });
 
 // A module that is missing from the pack stops the whole app from starting offline.

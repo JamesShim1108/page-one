@@ -2,26 +2,65 @@
   padding-bottom: 5rem;
 }
 
-.settings-card {
-  max-width: 58rem;
-  margin: 1.5rem 0;
-  padding: 1.5rem;
-  border: 1px solid var(--line);
-  background: var(--white);
+.settings-section {
+  max-width: 44rem;
+  margin: 0 0 3.25rem;
 }
 
-.settings-card h2 {
-  margin-bottom: 0.75rem;
+.settings-section > h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--ink);
+  font: 600 1.5rem/1.3 var(--serif);
 }
 
-.settings-card > .btn {
+.settings-section h3 {
+  margin: 0;
+  font: 600 1.05rem/1.4 var(--sans);
+}
+
+.settings-section > .btn {
   margin-top: 0.5rem;
+}
+
+.settings-fine {
+  color: var(--muted);
+  font-size: var(--text-md);
+}
+
+.settings-section [type="checkbox"] {
+  accent-color: var(--green);
+}
+
+/* Name on the left and choice on the right, one line for each setting. */
+.settings-section .reading-settings-controls {
+  gap: 0;
+  padding: 0;
+}
+
+.settings-section .reading-settings-help {
+  margin-bottom: 0.4rem;
+  font-size: var(--text-md);
+}
+
+.settings-section .reading-settings-controls label {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  gap: 1rem;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.settings-section .reading-settings-actions {
+  justify-items: start;
+  padding-top: 1rem;
 }
 
 .settings-actions {
   display: grid;
   gap: 0;
-  border-top: 1px solid var(--line);
 }
 
 .settings-action {
@@ -29,23 +68,18 @@
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  padding: 1.25rem 0;
+  padding: 0.95rem 0;
   border-bottom: 1px solid var(--line);
 }
 
-.settings-action h3 {
-  margin-bottom: 0.25rem;
-}
-
-.settings-action p,
-.settings-action small {
-  color: var(--muted);
-}
-
-.settings-action p,
-.settings-action small {
-  display: block;
+.settings-action p {
   margin: 0;
+  color: var(--muted);
+  font-size: var(--text-md);
+}
+
+.settings-action > :is(.btn, .muted) {
+  flex: none;
 }
 
 .settings-confirm {
@@ -79,16 +113,15 @@
   color: var(--green-hover);
 }
 
-@media (max-width: 600px) {
-  .settings-action {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
-
-.settings-card :is(select, input) {
+.settings-section :is(select, input) {
   max-width: 100%;
 }
-.settings-card :is(label, fieldset) {
+.settings-section :is(label, fieldset) {
   min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .settings-section .reading-settings-controls label {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
 }

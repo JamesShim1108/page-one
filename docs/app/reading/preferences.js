@@ -20,9 +20,9 @@ const choices = {
     ["roomier", "Roomier"],
   ],
   readingWidth: [
-    ["56", "Narrow · about 56 characters"],
-    ["68", "Standard · about 68 characters"],
-    ["80", "Wide · about 80 characters"],
+    ["56", "Narrow"],
+    ["68", "Standard"],
+    ["80", "Wide"],
   ],
   background: [
     ["graph", "Graph paper"],
@@ -83,9 +83,9 @@ export function readingSettingsPanel(
     ["lineSpacing", "Line spacing"],
     ["readingWidth", "Reading width"],
     ["background", "Background"],
-    ["definitionTrigger", "Definition interaction"],
+    ["definitionTrigger", "Show a word’s meaning"],
   ];
-  return `<div class="reading-settings-controls${compact ? " reading-settings-controls--compact" : ""}"><p class="reading-settings-help">These display choices stay in this browser and do not change saved work.</p>${controls
+  return `<div class="reading-settings-controls${compact ? " reading-settings-controls--compact" : ""}"><p class="reading-settings-help">These choices apply to every lesson. They do not change your saved work.</p>${controls
     .map(
       ([key, label]) =>
         `<label>${esc(label)}<select data-reading-preference="${key}" aria-label="${esc(label)}">${choices[key].map(([value, text]) => `<option value="${value}" ${normalized[key] === value ? "selected" : ""}>${esc(text)}</option>`).join("")}</select></label>`,
