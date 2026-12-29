@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "micro",
+    "title": "AP Microeconomics",
+    "shortTitle": "AP Microeconomics",
+    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "status": "ready",
+    "period": "Choices, firms, and markets",
+    "subject": "Social sciences",
+    "order": 18,
+    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "micro-5",
+    "courseId": "micro",
+    "number": 5,
+    "title": "Factor Markets",
+    "period": "AP Exam weighting 10–13%",
+    "status": "ready",
+    "description": "Turn the market around: firms buy, people sell, and a wage is a price.",
+    "quizzes": [
+      {
+        "id": "micro-5-practice",
+        "courseId": "micro",
+        "unitId": "micro-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "micro-5-1",
+            "questionIds": [
+              "micro-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-2",
+            "questionIds": [
+              "micro-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-3",
+            "questionIds": [
+              "micro-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "micro-5-4",
+            "questionIds": [
+              "micro-5-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "micro-5-1-quiz",
+        "title": "Introduction to Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-2-quiz",
+        "title": "Changes in Factor Demand and Factor Supply topic quiz"
+      },
+      {
+        "id": "micro-5-3-quiz",
+        "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets topic quiz"
+      },
+      {
+        "id": "micro-5-4-quiz",
+        "title": "Monopsonistic Markets topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "micro-5-1",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Introduction to Factor Markets",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Now you are the seller. What you sell is your time."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "micro-5-frq-1",
+        "title": "Hiring at the chair factory",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "micro-5-frq-2",
+        "title": "One resort on the island",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "micro-5-2",
+    "courseId": "micro",
+    "unitId": "micro-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Changes in Factor Demand and Factor Supply",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Why does a welder earn more this year? Look at what welders make, and at who else can weld."
+  },
+  "framework": null,
+  "contentRevision": "f729f78cc07c9fe8",
+  "questions": [
+    {
+      "id": "micro-5-2-q01",
+      "topicId": "micro-5-2",
+      "concept": "demand",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Which change shifts the demand for bakers to the right?",
+      "choices": [
+        "A rise in the wage of bakers",
+        "A rise in the price of bread",
+        "A rise in the number of trained bakers",
+        "A fall in the price of bread"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A higher price raises the marginal revenue product of each baker.",
+      "choiceExplanations": [
+        "This moves firms along the curve.",
+        "A higher price raises the marginal revenue product of each baker.",
+        "This shifts supply.",
+        "Each loaf is worth less, so demand falls."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which one makes a baker’s output worth more?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-2-q02",
+      "topicId": "micro-5-2",
+      "concept": "supply",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "Which change shifts the supply of electricians to the right?",
+      "choices": [
+        "A building boom",
+        "A rise in electricians’ wages",
+        "A better tool that doubles their output",
+        "A new training program"
+      ],
+      "correctAnswer": 3,
+      "explanation": "More people have the skill, so more offer to work at each wage.",
+      "choiceExplanations": [
+        "This raises demand.",
+        "This moves people along the supply curve.",
+        "This changes demand.",
+        "More people have the skill, so more offer to work at each wage."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which one adds people who can do the job?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-5-2-q03",
+      "topicId": "micro-5-2",
+      "concept": "both",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "A town’s largest factory closes. What happens in the market for workers in the town’s stores?",
+      "choices": [
+        "Supply shifts right, and wages fall.",
+        "Supply shifts left, and wages rise.",
+        "Nothing, because stores and factories are different.",
+        "Demand shifts right, and wages rise."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Former factory workers look for jobs in the stores.",
+      "choiceExplanations": [
+        "Former factory workers look for jobs in the stores.",
+        "People have fewer other choices.",
+        "Workers can move between them.",
+        "Stores do not need more people now."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Where do the factory workers go?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-2-q04",
+      "topicId": "micro-5-2",
+      "concept": "demand",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Self-checkout machines get much cheaper. They replace cashiers. What happens to the demand for cashiers?",
+      "choices": [
+        "It shifts right, because stores save money.",
+        "It does not shift, but fewer are hired at a higher wage.",
+        "It shifts left, because the machines are substitutes.",
+        "It shifts right, because the machines are complements."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A cheaper substitute makes stores want fewer cashiers at each wage.",
+      "choiceExplanations": [
+        "They save by using fewer cashiers.",
+        "The wage has not changed.",
+        "A cheaper substitute makes stores want fewer cashiers at each wage.",
+        "They do the same job as a cashier."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Do the machines work with cashiers or in place of them?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-2-q05",
+      "topicId": "micro-5-2",
+      "concept": "demand",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Delivery bikes get cheaper, and each rider needs a bike. What happens to the demand for riders?",
+      "choices": [
+        "It shifts left, because bikes replace riders.",
+        "It does not shift, because the wage is the same.",
+        "It shifts left, because companies spend more on bikes.",
+        "It shifts right, because bikes and riders are complements."
+      ],
+      "correctAnswer": 3,
+      "explanation": "More bikes in use need more people to ride them.",
+      "choiceExplanations": [
+        "A bike cannot deliver anything alone.",
+        "Another factor’s price can shift the curve.",
+        "Cheaper bikes free money for more deliveries.",
+        "More bikes in use need more people to ride them."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Are the two factors used together?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-2-q06",
+      "topicId": "micro-5-2",
+      "concept": "both",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The wage of software testers rises, and fewer of them have jobs. Which single change explains this?",
+      "choices": [
+        "An increase in demand",
+        "A decrease in supply",
+        "An increase in supply",
+        "A decrease in demand"
+      ],
+      "correctAnswer": 1,
+      "explanation": "With fewer testers available at each wage, the wage rises and employment falls.",
+      "choiceExplanations": [
+        "Then more would have jobs.",
+        "With fewer testers available at each wage, the wage rises and employment falls.",
+        "Then the wage would fall.",
+        "Then the wage would fall."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which shift moves the wage and the number of jobs in opposite directions?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-2-q07",
+      "topicId": "micro-5-2",
+      "concept": "supply",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "A company makes its warehouse much safer and quieter. The demand for its workers does not change. What happens to the wage that it needs to pay?",
+      "choices": [
+        "It rises, because safety costs money.",
+        "It rises, because workers are now more productive.",
+        "It falls, because more people are willing to work there.",
+        "It stays the same, because the work is the same."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Better conditions shift labor supply to the right.",
+      "choiceExplanations": [
+        "The question is what workers will accept.",
+        "Demand is said not to change.",
+        "Better conditions shift labor supply to the right.",
+        "The working conditions are different."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Would you accept a little less pay for a better place to work?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-5-2-q08",
+      "topicId": "micro-5-2",
+      "concept": "both",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "A new device makes roofers twice as productive. At the same time, many roofers retire. What happens to the wage and to the number of roofers with jobs?",
+      "choices": [
+        "The wage rises, and the number is indeterminate.",
+        "The number rises, and the wage is indeterminate.",
+        "The wage falls, and the number is indeterminate.",
+        "Both rise for certain."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Demand shifts right, and supply shifts left.",
+      "choiceExplanations": [
+        "Demand shifts right, and supply shifts left.",
+        "Look at which way each shift moves the wage.",
+        "Both shifts raise the wage.",
+        "The two shifts push employment in opposite directions."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Draw each shift alone, and see where they agree.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "micro-5-2-quick",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-2",
+      "title": "Topic 5.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "micro-5-2-q01",
+        "micro-5-2-q02",
+        "micro-5-2-q03"
+      ]
+    },
+    {
+      "id": "micro-5-2-quiz",
+      "courseId": "micro",
+      "unitId": "micro-5",
+      "topicId": "micro-5-2",
+      "title": "Changes in Factor Demand and Factor Supply topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "micro-5-2-q04",
+        "micro-5-2-q05",
+        "micro-5-2-q06",
+        "micro-5-2-q07",
+        "micro-5-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "demand": {
+      "id": "demand",
+      "title": "What shifts labor demand",
+      "section": "demand",
+      "topicId": "micro-5-2"
+    },
+    "supply": {
+      "id": "supply",
+      "title": "What shifts labor supply",
+      "section": "supply",
+      "topicId": "micro-5-2"
+    },
+    "both": {
+      "id": "both",
+      "title": "Read the result",
+      "section": "both",
+      "topicId": "micro-5-2"
+    }
+  },
+  "assets": {}
+}

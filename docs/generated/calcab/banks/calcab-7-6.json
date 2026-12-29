@@ -1,0 +1,535 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-6",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 6,
+    "code": "7.6",
+    "title": "Finding General Solutions Using Separation of Variables",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice."
+  },
+  "framework": null,
+  "contentRevision": "c7504bd2ec4f179c",
+  "questions": [
+    {
+      "id": "calcab-7-6-q01",
+      "topicId": "calcab-7-6",
+      "concept": "separate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the first step in solving dy/dx = x²y by separation of variables?",
+      "choices": [
+        "Integrate both sides with respect to x.",
+        "Write (1/y) dy = x² dx.",
+        "Put x = 0 into the equation.",
+        "Write y dy = x² dx."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Move every y to the side with dy and every x to the side with dx. Then integrate.",
+      "choiceExplanations": [
+        "The right side still contains y, which is an unknown function.",
+        "Move every y to the side with dy and every x to the side with dx. Then integrate.",
+        "You need an initial condition only after you integrate.",
+        "Dividing by y puts 1/y on the left."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Get the y’s with dy and the x’s with dx.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q02",
+      "topicId": "calcab-7-6",
+      "concept": "separate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Which equation cannot be solved by separation of variables?",
+      "choices": [
+        "dy/dx = xy",
+        "dy/dx = x/y²",
+        "dy/dx = e^(x + y)",
+        "dy/dx = x + y"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x + y cannot be written as a function of x times a function of y.",
+      "choiceExplanations": [
+        "This separates as (1/y) dy = x dx.",
+        "This separates as y² dy = x dx.",
+        "Since e^(x + y) = eˣeʸ, this separates.",
+        "x + y cannot be written as a function of x times a function of y."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Can you write the right side as (something with x) times (something with y)?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q03",
+      "topicId": "calcab-7-6",
+      "concept": "integrate",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the general solution to dy/dx = 2x/(3y²)?",
+      "choices": [
+        "y³ = x² + C",
+        "y³ = 2x² + C",
+        "3y² = x² + C",
+        "y = x² + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3y² dy = 2x dx. Integrating gives y³ = x² + C.",
+      "choiceExplanations": [
+        "3y² dy = 2x dx. Integrating gives y³ = x² + C.",
+        "The integral of 2x is x².",
+        "The integral of 3y² is y³.",
+        "Integrate 3y² on the left, and do not drop it."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate, and then integrate each side.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q04",
+      "topicId": "calcab-7-6",
+      "concept": "constant",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the general solution to dy/dx = 4y?",
+      "choices": [
+        "y = e^(4x) + C",
+        "y = 4eˣ + C",
+        "y = Ce^(4x)",
+        "y = 2y² + C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+      "choiceExplanations": [
+        "The constant is added right after you integrate, and it becomes a factor.",
+        "The 4 belongs in the exponent.",
+        "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+        "This integrates 4y with respect to y and still has y on both sides."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where does the constant go when you raise e to both sides?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q05",
+      "topicId": "calcab-7-6",
+      "concept": "integrate",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the general solution to dy/dx = y² cos x, for y ≠ 0?",
+      "choices": [
+        "y = sin x + C",
+        "y = −1/(cos x + C)",
+        "1/y = sin x + C",
+        "y = −1/(sin x + C)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C).",
+      "choiceExplanations": [
+        "This leaves out the y².",
+        "The integral of cos x is sin x.",
+        "The integral of y⁻² is −1/y.",
+        "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What is the integral of y⁻²? Watch the sign.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q06",
+      "topicId": "calcab-7-6",
+      "concept": "constant",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A student solves dy/dx = xy and writes: ln|y| = x²/2, so y = e^(x²/2) + C. What is the mistake?",
+      "choices": [
+        "The integral of x is not x²/2.",
+        "The constant should be added when you integrate.",
+        "The equation cannot be separated.",
+        "The integral of 1/y is not ln|y|."
+      ],
+      "correctAnswer": 1,
+      "explanation": "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). A constant that is added at the end is in the wrong place.",
+      "choiceExplanations": [
+        "It is.",
+        "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). A constant that is added at the end is in the wrong place.",
+        "It can: (1/y) dy = x dx.",
+        "It is."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "At which line does an antiderivative first appear?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-6-q07",
+      "topicId": "calcab-7-6",
+      "concept": "separate",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Which is the separated form of dy/dx = (y + 3)(2x − 1)?",
+      "choices": [
+        "(y + 3) dy = (2x − 1) dx",
+        "(1/y + 1/3) dy = (2x − 1) dx",
+        "(1/(y + 3)) dy = (2x − 1) dx",
+        "(1/(y + 3)) dy = (1/(2x − 1)) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Divide both sides by y + 3, and multiply both sides by dx.",
+      "choiceExplanations": [
+        "Divide by y + 3 to move it to the left.",
+        "1/(y + 3) is not 1/y + 1/3.",
+        "Divide both sides by y + 3, and multiply both sides by dx.",
+        "The factor with x is already on the correct side."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which factor has to move, and how do you move a factor?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-6-q08",
+      "topicId": "calcab-7-6",
+      "concept": "integrate",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is the general solution to dy/dx = (1 + y²)/x, for x > 0?",
+      "choices": [
+        "y = tan(ln x + C)",
+        "y = tan(ln x) + C",
+        "y = tan(1/x + C)",
+        "y = ln x + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+      "choiceExplanations": [
+        "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+        "The constant is added before you take the tangent.",
+        "The integral of 1/x is ln x.",
+        "This leaves out the 1 + y²."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which function has the derivative 1/(1 + y²)?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-7-6-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-6",
+      "title": "Topic 7.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-7-6-q01",
+        "calcab-7-6-q02",
+        "calcab-7-6-q03"
+      ]
+    },
+    {
+      "id": "calcab-7-6-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-6",
+      "title": "Finding General Solutions Using Separation of Variables topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-7-6-q04",
+        "calcab-7-6-q05",
+        "calcab-7-6-q06",
+        "calcab-7-6-q07",
+        "calcab-7-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "separate": {
+      "id": "separate",
+      "title": "First, sort them out",
+      "section": "separate",
+      "topicId": "calcab-7-6"
+    },
+    "integrate": {
+      "id": "integrate",
+      "title": "Then integrate each side",
+      "section": "integrate",
+      "topicId": "calcab-7-6"
+    },
+    "constant": {
+      "id": "constant",
+      "title": "Where the constant goes",
+      "section": "constant",
+      "topicId": "calcab-7-6"
+    }
+  },
+  "assets": {}
+}

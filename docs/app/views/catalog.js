@@ -7,52 +7,64 @@ import {
   contextCrumbs,
   quizEntry,
 } from "../ui.js";
-import { icon } from "../icons.js";
+import { cover, coverArt, coverCaption, coverKind } from "../covers.js";
+import { HOME_QUESTIONS } from "../home-questions.js";
 
-function courseCard(course, index) {
-  const available = course.status === "ready" && course.readyTopicCount > 0;
-  const hasCoursePage = available || course.emptyShell === true;
-  return `<article class="course-feature course-catalog-card" aria-labelledby="course-${esc(course.id)}-title">
-    <div class="catalog-number" aria-hidden="true"><strong>${String(index + 1).padStart(2, "0")}</strong></div>
-    <div class="catalog-description">
-      ${badge(available ? "ready" : "soon", available ? `${course.readyTopicCount} topics` : null)}
-      <h2 id="course-${esc(course.id)}-title">${esc(course.title)}</h2>
-      <p class="period">${esc(course.period)}</p><p class="feature-info">${esc(course.description)}</p>
-    </div>
-    <div class="catalog-entry">
-      ${available ? `<p class="eyebrow">${icon("book")}<span class="visually-hidden">Ready to study</span></p>` : ""}
-      ${course.previewTopics.length ? `<ul class="catalog-topics">${course.previewTopics.map((topic) => `<li>${esc(topic.title)}</li>`).join("")}</ul>` : `<p class="catalog-empty">No lessons added yet.</p>`}
-      ${hasCoursePage ? link(`/course/${course.id}`, available ? `Open course ${arrow}` : `View course ${arrow}`, "btn") : badge("soon")}
-    </div>
-  </article>`;
+const isReady = (course) => course.status === "ready" && course.readyTopicCount > 0;
+const number = (value) => value.toLocaleString("en-US");
+
+// A course is listed when it has lessons or when it is a named placeholder.
+const listed = (courses) =>
+  courses
+    .filter((course) => course.status === "ready" || course.emptyShell === true)
+    .toSorted((a, b) => Number(isReady(b)) - Number(isReady(a)));
+
+// The home shelf shows the most-taken courses first (AP exam totals, May 2026).
+const BY_ENROLLMENT = [
+  "lang",
+  "apush",
+  "world",
+  "lit",
+  "gov",
+  "psych",
+  "bio",
+  "precalculus",
+  "hug",
+  "calcab",
+  "stats",
+  "apes",
+  "macro",
+  "phys1",
+  "micro",
+  "chem",
+  "calcbc",
+];
+const enrollmentRank = (course) => {
+  const rank = BY_ENROLLMENT.indexOf(course.id);
+  return rank < 0 ? BY_ENROLLMENT.length : rank;
+};
+
+// What a course holds. A course that is still being written says how far it has come.
+function courseSize(course) {
+  const states = course.unitStates || [];
+  const ready = states.filter(Boolean).length;
+  return [
+    ready === states.length ? `${ready} units` : `${ready} of ${states.length} units`,
+    `${course.readyTopicCount} topics`,
+    course.questionCount ? `${number(course.questionCount)} questions` : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
 }
 
-function coursePreview(courses) {
-  const available = courses
-    .filter((course) => course.status === "ready" && course.readyTopicCount > 0)
-    .slice(0, 6);
-  if (!available.length) return "";
-  const cycle = Math.max(2, available.length);
-  const cards = Array.from({ length: cycle * 3 + 1 }, (_, index) => {
-    const course = available[index % available.length];
-    return `<div class="preview-card preview-course${index === cycle * 2 ? " is-active" : ""}">
-      <div class="preview-meta"><span class="preview-code">${esc(course.shortTitle)}</span><span class="preview-label">${icon("check", "pill-icon")}<span class="visually-hidden">Available now</span></span></div>
-      <h3>${esc(course.title)}</h3><p class="preview-period">${esc(course.period)}</p>
-      <p class="preview-description">${esc(course.previewDescription || course.description)}</p>
-      <div class="preview-foot">${icon("book")}<span>${course.readyTopicCount} topics</span></div>
-    </div>`;
-  }).join("");
-  return `<aside class="course-preview" aria-label="Available courses" data-cycle-length="${cycle}">
-    <div class="preview-toolbar"><span></span>
-      <button type="button" class="preview-pause" data-action="toggle-preview" aria-pressed="false" aria-controls="course-preview-track" aria-label="Pause animation" title="Pause animation">
-        <svg class="preview-icon preview-icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>
-        <svg class="preview-icon preview-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z"/></svg>
-      </button>
-    </div>
-    <p class="visually-hidden">Available courses: ${esc(available.map((course) => course.title).join(", "))}.</p>
-    <div class="preview-viewport" aria-hidden="true"><div class="preview-track" id="course-preview-track">${cards}</div></div>
-    <p class="preview-caption">${available.length === 1 ? `${esc(available[0].title)} is available now. More courses are coming.` : "Find your next course below."}</p>
-  </aside>`;
+function shelf(courses) {
+  return `<ul class="shelf">${listed(courses)
+    .toSorted((a, b) => enrollmentRank(a) - enrollmentRank(b))
+    .map(
+      (course) =>
+        `<li><a href="#/course/${esc(course.id)}">${cover(course, esc(course.title))}<span class="shelf-note">${isReady(course) ? `${course.readyTopicCount} topics` : "Coming soon"}</span></a></li>`,
+    )
+    .join("")}</ul>`;
 }
 
 function recentLabel(target) {
@@ -86,9 +98,68 @@ function recentWorkSection(work) {
   if (!resume && !items.length) return "";
   const alternatives = items.filter((item) => item.key !== resume?.key).slice(0, 3);
   return `<section class="recent-work" aria-labelledby="recent-work-title">
-    <div class="section-heading"><div><p class="eyebrow">${resume ? "YOUR SAVED PLACE" : "YOUR RECENT WORK"}</p><h2 id="recent-work-title">${resume ? "Continue where you left off" : "Recently opened"}</h2></div>${items.length ? '<button type="button" class="text-button" data-action="clear-recents">Clear recent</button>' : ""}</div>
+    <div class="section-heading"><h2 id="recent-work-title">${resume ? "Where you left off" : "Recently opened"}</h2>${items.length ? '<button type="button" class="text-button" data-action="clear-recents">Clear recent</button>' : ""}</div>
     ${resume ? `<article class="recent-work-resume"><div><p class="eyebrow">${recentLabel(resume)}</p><h3>${esc(resume.title)}</h3><p>${esc(resume.detail || "Saved work ready to continue")}</p></div>${link(recentRoute(resume), `Resume ${arrow}`, "btn")}</article>` : ""}
     ${alternatives.length ? `<div class="recent-work-grid" aria-label="Recent destinations">${alternatives.map(recentCard).join("")}</div>` : ""}
+  </section>`;
+}
+
+function questionCard(index) {
+  const question = HOME_QUESTIONS[index];
+  return `<p class="home-question-from">${esc(question.from)}</p>
+    <p class="home-question-text">${esc(question.text)}</p>
+    <ol>${question.options.map((option, position) => `<li><button type="button" data-home-option="${position}">${esc(option)}</button></li>`).join("")}</ol>
+    <p data-home-note aria-live="polite"></p>
+    <div class="home-question-foot"><button type="button" class="text-button" data-home-next>Try another</button>${link(question.path, esc(question.more), "text-link")}</div>`;
+}
+
+// The day picks the first question, so a returning student meets a new one.
+export function enhanceHome(root, today = Date.now()) {
+  const card = root.querySelector("[data-home-question]");
+  if (!card) return () => {};
+  let index = Math.floor(today / 86400000) % HOME_QUESTIONS.length;
+  const show = () => {
+    card.innerHTML = questionCard(index);
+  };
+  const onClick = (event) => {
+    if (event.target.closest("[data-home-next]")) {
+      index = (index + 1) % HOME_QUESTIONS.length;
+      show();
+      card.querySelector("[data-home-option]").focus();
+      return;
+    }
+    const button = event.target.closest("[data-home-option]");
+    if (!button) return;
+    const choice = Number(button.dataset.homeOption);
+    const question = HOME_QUESTIONS[index];
+    button.classList.add(choice === question.correct ? "is-right" : "is-wrong");
+    card.querySelector("[data-home-note]").textContent = question.notes[choice];
+  };
+  show();
+  card.addEventListener("click", onClick);
+  return () => card.removeEventListener("click", onClick);
+}
+
+const SAT_WAYS = [
+  [
+    "/test-practice/sat?mode=smart",
+    "Ten questions",
+    "A mix that leans toward the skills you miss",
+  ],
+  [
+    "/test-practice/sat?mode=random",
+    "Random problem",
+    "One at a time, checked as you go",
+  ],
+  ["/test-learn/sat", "Lessons", "One for each skill on the test"],
+  ["/test-prep", "Full practice tests", "PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT"],
+];
+
+function satSection() {
+  return `<section class="home-sat" aria-labelledby="home-sat-title">
+    <div><h2 id="home-sat-title">PSAT and SAT</h2>
+      <p>Original questions in the style of the digital test. When you miss one, it comes back a few days later.</p></div>
+    <ul class="link-rows">${SAT_WAYS.map(([path, title, text]) => `<li><a href="#${path}"><strong>${title}</strong><span>${text}</span></a></li>`).join("")}</ul>
   </section>`;
 }
 
@@ -110,58 +181,76 @@ export function homePage({ courses }, recent = null) {
           }
         : null;
   const resume = work?.resume;
+  // Calculus BC repeats the Calculus AB topics, so they are counted once.
+  const total = (field) =>
+    courses.reduce((sum, course) => {
+      const shared = courses.find((other) => other.id === course.includes);
+      return sum + (course[field] || 0) - (shared?.[field] || 0);
+    }, 0);
+  const topics = total("readyTopicCount");
+  const questions = total("questionCount");
   return `<div class="container">
     <section class="home-top" aria-labelledby="home-title">
-      <div class="home-copy"><p class="eyebrow">A little learning, every day</p>
-        <h1 id="home-title">Courses.<br><em>Your pace.</em></h1>
-        <p class="home-intro">Lessons, key terms, and practice in one place. Understand the concepts, test what you know, and find what to review next.</p>
-        <div class="actions">${resume ? link(resume.route, `Resume ${arrow}`, "btn") : link("/?section=courses", `Browse courses ${arrow}`, "btn")}
-          ${link("/session", `Build a short session ${arrow}`, "text-link")}
+      <div class="home-copy">
+        <h1 id="home-title">Free lessons and practice for AP exams and the SAT</h1>
+        <p class="home-intro">${topics ? `${number(topics)} AP topics and ${number(questions)} AP questions, plus` : "AP courses and"} a full PSAT and SAT section. Every wrong answer tells you why it is wrong. You do not need an account.</p>
+        <div class="actions">${resume ? link(recentRoute(resume), "Resume", "btn") : link("/?section=courses", "Pick a course", "btn")}
+          ${link("/test-prep", "Go to the SAT", "btn secondary")}
         </div>
-        <p class="free-note"><span>${icon("unlock")}Free access</span><span>${icon("person")}No account needed</span></p>
-      </div>${coursePreview(courses)}
+      </div>
+      <div class="home-question" data-home-question aria-label="Sample question">${questionCard(0)}</div>
     </section>
     ${recentWorkSection(work)}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
-      <div class="section-heading"><h2 id="courses-title">Find your next chapter</h2>${link("/courses", `View all courses ${arrow}`, "text-link")}</div>
-      <div class="course-catalog">${courses.map(courseCard).join("")}</div>
-      <p class="catalog-note">More courses to come.</p>
+      <div class="section-heading"><h2 id="courses-title">Courses</h2>${link("/courses", "See what each one covers", "text-link")}</div>
+      ${shelf(courses)}
     </section>
-    <section class="how-section"><div class="section-heading"><h2>A little learning. A clearer next step.</h2></div>
-      <div class="step-grid">${[
-        [
-          "Understand the idea",
-          "Short explanations, useful terms, and connections that make the facts stick.",
-        ],
-        [
-          "Put it into practice",
-          "One question at a time, with an explanation after every answer.",
-        ],
-        [
-          "Know what to revisit",
-          "See which concepts went well and which deserve another look.",
-        ],
-      ]
-        .map(
-          ([title, text], index) =>
-            `<div class="step"><div class="step-index"><span class="visually-hidden">Step ${index + 1}</span>${icon(["book", "pen", "refresh"][index])}</div><div><h3>${title}</h3><p>${text}</p></div></div>`,
-        )
-        .join("")}</div>
-    </section>
+    ${satSection()}
   </div>`;
 }
 
 export function courseListPage({ courses }) {
+  const groups = new Map();
+  for (const course of listed(courses)) {
+    const subject = course.subject || "More courses";
+    groups.set(subject, [...(groups.get(subject) || []), course]);
+  }
   return `<div class="container">${breadcrumbs([["Home", "/"], ["Courses"]])}
-    <div class="page-intro"><p class="eyebrow">Choose your starting point</p><h1>Your course. Your pace.</h1><p>Start with a topic, understand the connections, and test what you know.</p></div>
-    <div class="courses-list course-catalog">${courses.map(courseCard).join("")}</div>
+    <div class="page-intro"><h1>Courses</h1><p>Units follow the College Board’s course descriptions.</p></div>
+    <div class="course-index">${[...groups]
+      .map(
+        ([subject, list]) =>
+          `<section aria-label="${esc(subject)}"><h2>${esc(subject)}</h2><ul>${list
+            .map(
+              (course) => `<li><a href="#/course/${esc(course.id)}" class="course-line">
+        <span class="cover cover--small" data-cover="${coverKind(course.id)}">${coverArt(course.id)}</span>
+        <span class="course-line-text"><span class="course-line-name">${esc(course.title)}</span>
+        <span class="course-line-info">${esc(course.description)}</span>
+        <span class="course-line-units">${isReady(course) ? courseSize(course) : "Coming soon"}</span></span></a></li>`,
+            )
+            .join("")}</ul></section>`,
+      )
+      .join("")}</div>
   </div>`;
 }
 
-function unitStatus(unit, ready) {
-  if (ready) return badge("ready", `${unit.topicCount} topics`);
-  if (unit.termSets?.length) return badge("ready", "Terms", "cards");
-  return badge("soon");
+// "AP Exam weighting 10–15%" becomes a figure and a bar. History units keep their dates.
+function unitWeight(period = "") {
+  const [, low, high] = period.match(/(\d+)\s*[–-]\s*(\d+)\s*%/) || [];
+  if (!high) return `<span class="unit-when">${esc(period)}</span>`;
+  return `<span class="unit-when"><span class="weight" aria-hidden="true"><i style="--low:${low};--high:${high}"></i></span>${low}–${high}% of the exam</span>`;
+}
+
+function unitRow(unit) {
+  const ready = unit.status === "ready";
+  const state = ready
+    ? `${unit.topicCount} topics`
+    : unit.termSets?.length
+      ? "Terms only"
+      : "Coming soon";
+  return `<li><a href="#/unit/${esc(unit.id)}" class="unit-row ${ready ? "is-ready" : ""}">
+    <span class="unit-number">${unit.number}</span><span class="unit-name">${esc(unit.title)}</span>
+    ${unitWeight(unit.period)}<span class="unit-state">${state}</span></a></li>`;
 }
 
 // Mock exams appear only when a course has authored at least one.
@@ -174,13 +263,13 @@ function mockExamList(exams = []) {
       const minutes = exam.minutes % 60;
       const time =
         `${hours ? `${hours} h ` : ""}${minutes ? `${minutes} min` : ""}`.trim();
-      const body = `<div><h3>${esc(exam.title)}</h3><p>${esc(exam.description)}</p><p class="muted">${esc(time)} · ${exam.sectionCount} parts${ready ? ` · ${exam.questionCount} multiple-choice questions` : ""}</p></div><div class="status">${badge(ready ? "ready" : "soon", ready ? "Available now" : "In preparation")}${ready ? '<span class="big-arrow" aria-hidden="true">${arrow}</span>' : ""}</div>`;
+      const body = `<div><h3>${esc(exam.title)}</h3><p>${esc(exam.description)}</p><p class="muted">${esc(time)} · ${exam.sectionCount} parts${ready ? ` · ${exam.questionCount} multiple-choice questions` : ""}</p></div>${ready ? "" : '<span class="unit-state">In preparation</span>'}`;
       return ready
-        ? `<a href="#/exam/${esc(exam.id)}" class="unit-row is-ready exam-row">${body}</a>`
-        : `<div class="unit-row exam-row">${body}</div>`;
+        ? `<a href="#/exam/${esc(exam.id)}" class="set-row is-ready">${body}</a>`
+        : `<div class="set-row">${body}</div>`;
     })
     .join("");
-  return `<div class="section-heading"><h2>Full mock exams</h2></div><div class="unit-list">${rows}</div>`;
+  return `<h2 class="list-title">Full mock exams</h2><div class="set-list">${rows}</div>`;
 }
 
 const hasMcq = (unit) =>
@@ -195,9 +284,8 @@ function multipleChoiceRow(course, units) {
     (sum, unit) => sum + unit.mcq.unitQuizzes.length + unit.mcq.topicSets.length,
     0,
   );
-  return `<div class="section-heading"><h2>Multiple choice</h2></div><div class="unit-list"><a href="#/mcq/${esc(course.id)}" class="unit-row is-ready">
-    <span class="unit-number">MC</span><div><h3>Multiple-choice practice</h3><p>${count} four-choice sets by unit and by topic, each with a reason for every choice.</p></div>
-    <div class="status"><span class="big-arrow" aria-hidden="true">${icon("arrow")}</span></div></a></div>`;
+  return `<h2 class="list-title">Multiple choice</h2><div class="set-list"><a href="#/mcq/${esc(course.id)}" class="set-row is-ready">
+    <div><h3>Multiple-choice practice</h3><p>${count} four-choice sets by unit and by topic, each with a reason for every choice.</p></div></a></div>`;
 }
 
 export function coursePage({ course, units, exams = [] }) {
@@ -205,28 +293,32 @@ export function coursePage({ course, units, exams = [] }) {
   if (!units.length && course.emptyShell) {
     return `<div class="container">${breadcrumbs([["Courses", "/courses"], [course.shortTitle]])}
       <div class="page-intro"><p class="eyebrow">${esc(course.period)} · Coming soon</p><h1>${esc(course.title)}</h1><p>${esc(course.description)}</p></div>
-      <section class="empty-state course-empty-shell" aria-labelledby="course-empty-title"><p class="eyebrow">COMING SOON</p><h2 id="course-empty-title">No lessons or practice have been added yet.</h2><p>Lessons and practice will appear here when they are available.</p>${link("/courses", "Back to courses", "btn")}</section>
+      <section class="empty-state course-empty-shell" aria-labelledby="course-empty-title"><h2 id="course-empty-title">No lessons or practice have been added yet.</h2><p>Lessons and practice will appear here when they are available.</p>${link("/courses", "Back to courses", "btn")}</section>
     </div>`;
   }
+  const facts = [
+    `${course.readyTopicCount} topics`,
+    course.questionCount ? `${number(course.questionCount)} questions` : "",
+  ].filter(Boolean);
   return `<div class="container">${breadcrumbs([["Courses", "/courses"], [course.shortTitle]])}
-    <div class="page-intro"><p class="eyebrow">${esc(course.period)} · ${units.length} units</p><h1>${esc(course.title)}</h1><p>${esc(course.description)}</p></div>
-    <div class="course-layout"><div><div class="section-heading"><h2>Explore the units</h2></div>
-      <div class="unit-list">${units
-        .map((unit) => {
-          const ready = unit.status === "ready";
-          return `<a href="#/unit/${esc(unit.id)}" class="unit-row is-ready">
-          <span class="unit-number">${String(unit.number).padStart(2, "0")}</span><div><h3>${esc(unit.title)}</h3><p>${esc(unit.period)}</p></div>
-          <div class="status">${unitStatus(unit, ready)}<span class="big-arrow" aria-hidden="true">${icon("arrow")}</span></div>
-        </a>`;
-        })
-        .join("")}</div>
-      ${multipleChoiceRow(course, units)}
-      ${mockExamList(exams)}
-    </div><aside class="side-note"><p class="eyebrow">Start small</p><h3>One topic is enough for today.</h3>
-      ${firstTopic ? `<p>${esc(firstTopic.summary)}</p>${link(`/topic/${firstTopic.id}`, `Start Topic ${esc(firstTopic.code)} ${arrow}`, "btn")}` : "<p>Lessons are being prepared.</p>"}
-    </aside></div>
+    <header class="course-head">${cover(course, esc(course.shortTitle))}
+      <div><h1>${esc(course.title)}</h1><p class="course-head-text">${esc(course.description)}</p>
+      <p class="course-head-facts">${facts.join(", ")}</p>
+      ${firstTopic ? `<div class="actions">${link(`/topic/${firstTopic.id}`, `Start with ${esc(firstTopic.code)}, ${esc(firstTopic.title)}`, "btn")}</div>` : ""}
+      ${coverCaption(course.id) ? `<p class="cover-caption">On the cover: ${esc(coverCaption(course.id))}</p>` : ""}</div>
+    </header>
+    <h2 class="list-title">Units</h2>
+    <ol class="unit-list">${units.map((unit) => unitRow(unit)).join("")}</ol>
+    ${multipleChoiceRow(course, units)}
+    ${mockExamList(exams)}
   </div>`;
 }
+
+const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+const writingSize = (quiz) =>
+  quiz.exerciseType === "frq"
+    ? `${plural(quiz.partCount, "part")}, ${plural(quiz.points, "point")}`
+    : plural(quiz.partCount, "part");
 
 export function unitPage(data, peekAttempt = () => null) {
   const { unit, topics } = data;
@@ -241,8 +333,8 @@ export function unitPage(data, peekAttempt = () => null) {
     ["Skills", writing.filter((item) => item.exerciseType === "skill")],
     ["Free response", writing.filter((item) => item.exerciseType === "frq")],
   ].filter(([, items]) => items.length);
-  // The AP-format Practice Test has its own card; other unit quizzes stay under
-  // Practice Quiz with the topic quizzes.
+  // The AP-format Practice Test has its own link; other unit quizzes stay under
+  // Unit quiz with the topic quizzes.
   const test = unit.practiceTest || null,
     practiceQuizzes = quizzes.filter((quiz) => quiz.practiceTest !== true);
   const practice =
@@ -251,9 +343,7 @@ export function unitPage(data, peekAttempt = () => null) {
       : `/unit/${unit.id}?section=practice`;
   const modes = [
     {
-      title: "Practice Test",
-      number: "01",
-      icon: "clipboard",
+      title: "Practice test",
       text: test
         ? `${test.questionCount} multiple-choice questions in AP-style source sets.`
         : "An AP-style practice test will appear here.",
@@ -261,19 +351,15 @@ export function unitPage(data, peekAttempt = () => null) {
       available: Boolean(test),
     },
     {
-      title: "Practice Quiz",
-      number: "02",
-      icon: "target",
-      text: "Check your understanding and find what to review.",
+      title: "Unit quiz",
+      text: "Questions from every topic, with the reason after each one.",
       path: practice,
       available: Boolean(practiceQuizzes.length || unit.topicQuizzes?.length),
     },
     ...(hasMcq(unit)
       ? [
           {
-            title: "Multiple Choice",
-            number: "",
-            icon: "list",
+            title: "Multiple choice",
             text: `${unit.mcq.unitQuizzes.length + unit.mcq.topicSets.length} four-choice sets for this unit.`,
             path: `/mcq/${unit.id}`,
             available: true,
@@ -282,8 +368,6 @@ export function unitPage(data, peekAttempt = () => null) {
       : []),
     {
       title: "Terms",
-      number: "03",
-      icon: "cards",
       text: unit.termSets.length
         ? `${unit.termSets.length} class sets. Lists and flashcards.`
         : "Class term sets will appear here.",
@@ -292,88 +376,80 @@ export function unitPage(data, peekAttempt = () => null) {
       pending: !unit.termSets.length,
     },
     {
-      title: "Writing Practice",
-      number: "04",
-      icon: "pen",
-      text: "Practice a response and review your reasoning.",
+      title: "Writing practice",
+      text: "Write a response and score it with the rubric.",
       path:
         writing.length === 1
           ? `/writing/${writing[0].id}`
           : `/unit/${unit.id}?section=writing`,
       available: writing.length > 0,
     },
-    {
-      title: "Reading / Learn",
-      number: "05",
-      icon: "book",
-      text: "Explore the lessons, one topic at a time.",
-      path: `/unit/${unit.id}?section=learn`,
-      available: unit.topicCount > 0,
-    },
     ...(unit.hasGuide
       ? [
           {
-            title: "Study Guide",
-            number: "06",
-            icon: "list",
+            title: "Study guide",
             text: "Timelines, comparisons, and reading prompts.",
             path: `/guide/${unit.id}`,
             available: true,
           },
           {
-            title: "Maps & Connections",
-            number: "07",
-            icon: "map",
-            text: "Explore places, routes, seasonal planning, and evidence connections.",
+            title: "Maps and connections",
+            text: "Trade routes, places, and the evidence that links them.",
             path: `/guide/${unit.id}?section=networks`,
             available: true,
           },
         ]
       : []),
   ];
-  modes.forEach((mode, index) => {
-    mode.number = String(index + 1).padStart(2, "0");
-  });
-  return `<div class="container unit-hub">${breadcrumbs(crumbs)}
-    <header class="study-heading"><p class="eyebrow">Unit ${unit.number} · ${esc(unit.period)} · Study Hub</p>
-      <h1>${esc(unit.title)}</h1><p>What do you want to practice?</p>
-      <div class="actions">${link(`/print?course=${encodeURIComponent(unit.courseId)}&kind=unit&unit=${encodeURIComponent(unit.id)}`, "Print selected topics", "btn secondary")}</div>
+  // Show what a student can open now, and say nothing about the rest.
+  const open = modes.filter((mode) => mode.available && !mode.pending);
+  // Practice and writing are already on this page. When there is nothing else to open,
+  // they take the side column, and the list of links is only for phones.
+  const onPage = ["Practice test", "Unit quiz", "Writing practice"];
+  const simple = open.every((mode) => onPage.includes(mode.title));
+  const [, low, high] = (unit.period || "").match(/(\d+)\s*[–-]\s*(\d+)\s*%/) || [];
+  return `<div class="container unit-hub" data-cover="${coverKind(unit.courseId)}">${breadcrumbs(crumbs)}
+    <header class="study-heading"><p class="unit-kicker">Unit ${unit.number}<span>${high ? `${low}–${high}% of the exam` : esc(unit.period)}</span></p>
+      <h1>${esc(unit.title)}</h1>
+      ${unit.description ? `<p class="hub-description">${esc(unit.description)}</p>` : ""}
     </header>
-    <nav class="study-mode-grid" aria-label="Unit study modes">${modes
-      .map((mode) => {
-        const state = !mode.available
-          ? `${icon("clock")}<span class="visually-hidden">Coming soon</span>`
-          : mode.pending
-            ? `${icon("clock")}<span class="visually-hidden">No sets yet</span>`
-            : `<span class="visually-hidden">Open</span>${arrow}`;
-        const body = `<span class="mode-head">${icon(mode.icon, "mode-icon")}<span class="eyebrow">${mode.number}</span></span><h2>${mode.title}</h2><p>${mode.text}</p><span class="study-mode__entry">${state}</span>`;
-        return mode.available
-          ? `<a class="study-mode" href="#${esc(mode.path)}">${body}</a>`
-          : `<div class="study-mode study-mode--soon" aria-disabled="true">${body}</div>`;
-      })
-      .join("")}</nav>
-    ${unit.description ? `<p class="hub-description">${esc(unit.description)}</p>` : '<p class="hub-description">More study modes will become available as this unit is prepared.</p>'}
+    <div class="unit-columns${simple ? " unit-columns--simple" : ""}">
+    ${
+      open.length
+        ? `<nav class="unit-links" aria-label="Practice and study tools"><h2>In this unit</h2><ul>${open
+            .map(
+              (mode) =>
+                `<li><a href="#${esc(mode.path)}">${esc(mode.title)}</a><p>${mode.text}</p></li>`,
+            )
+            .join("")}</ul></nav>`
+        : ""
+    }
     <section id="learn" class="hub-section" aria-labelledby="learn-title">
-    <div class="course-layout"><div><div class="section-heading"><h2 id="learn-title">Choose a topic</h2><small class="muted flow" role="img" aria-label="Learn, review, then practice">${icon("book")}${arrow}${icon("refresh")}${arrow}${icon("target")}</small></div>
+    <div class="section-heading"><h2 id="learn-title">Topics</h2>${topics.length ? link(`/print?course=${encodeURIComponent(unit.courseId)}&kind=unit&unit=${encodeURIComponent(unit.id)}`, "Print topics", "text-link") : ""}</div>
       <div class="topic-list">${topics
         .map((topic) => {
           const ready = unit.status === "ready" && topic.status === "ready",
             tag = ready ? "a" : "div";
+          const when =
+            /^Unit \d+$/.test(topic.period || "") || topic.period === unit.period
+              ? ""
+              : topic.period;
           return `<${tag} ${ready ? `href="#/topic/${esc(topic.id)}"` : ""} class="topic-row ${ready ? "ready" : ""}">
-          <div><h3>${esc(topic.title)}, ${esc(topic.period)}</h3><p>${esc(topic.summary)}</p></div>
-          ${ready ? `<span class="big-arrow" aria-hidden="true">${icon("arrow")}</span>` : badge("soon")}
+          <span class="topic-code">${esc(topic.code)}</span><div><h3>${esc(topic.title)}${when ? `, ${esc(when)}` : ""}</h3><p>${esc(topic.summary)}</p></div>
+          ${ready ? "" : '<span class="unit-state">Coming soon</span>'}
         </${tag}>`;
         })
         .join("")}</div>
       ${topics.length ? "" : '<p class="study-empty">Lessons for this unit are being prepared.</p>'}
-      <div id="practice" class="unit-tools">
-        ${test ? `<div class="unit-tool"><p class="eyebrow">${icon("clipboard")}<span class="visually-hidden">Practice test</span></p><h3>${esc(test.title)}</h3><p>${test.questionCount} questions. Each set of two to four questions is based on one source, as on the AP exam. Timing is not enforced.</p>${quizEntry(test, peekAttempt(test.id), "Start practice test")}</div>` : ""}
-        ${practiceQuizzes.map((quiz) => `<div class="unit-tool"><p class="eyebrow">${icon("target")}<span class="visually-hidden">Practice</span></p><h3>${esc(quiz.title)}</h3><p>${quiz.selections.reduce((sum, selection) => sum + selection.questionIds.length, 0)} questions selected from the Unit ${unit.number} question banks.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start unit practice")}</div>`).join("")}
+      ${simple ? `</section><section class="unit-side" aria-label="Practice for this unit">` : ""}
+      <div id="practice" class="unit-tools">${test || practiceQuizzes.length || unit.topicQuizzes?.length ? '<h2 class="list-title">Practice</h2>' : ""}
+        ${test ? `<div class="unit-tool"><h3>${esc(test.title)}</h3><p>${test.questionCount} questions. Each set of two to four questions is based on one source, as on the AP exam. Timing is not enforced.</p>${quizEntry(test, peekAttempt(test.id), "Start practice test")}</div>` : ""}
+        ${practiceQuizzes.map((quiz) => `<div class="unit-tool"><h3>${esc(quiz.title)}</h3><p>${quiz.selections.reduce((sum, selection) => sum + selection.questionIds.length, 0)} questions from across the unit.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start unit practice")}</div>`).join("")}
         ${!practiceQuizzes.length ? (unit.topicQuizzes || []).map((quiz) => `<div class="unit-tool"><h3>${esc(quiz.title)}</h3>${quizEntry(quiz, peekAttempt(quiz.id))}</div>`).join("") : ""}
       </div>
-      <div id="writing" class="unit-tools writing-groups">${writingGroups.map(([group, items]) => `<section class="writing-group"><p class="eyebrow">${group}</p>${items.map((quiz) => `<div class="unit-tool writing-tool"><h3>${esc(quiz.title)}</h3><p>${quiz.exerciseType === "dbq" && quiz.availability === "blocked" ? "Blocked pending source verification." : `${quiz.partCount} response field${quiz.partCount === 1 ? "" : "s"}. Untimed practice with self-assessment.`}</p>${quiz.availability === "blocked" ? `<span class="muted">Unavailable until verified documents are added.</span>` : link(`/writing/${quiz.id}`, "Open writing practice", "btn")}</div>`).join("")}</section>`).join("")}</div>
-    </div><aside class="side-note"><p class="eyebrow">Make the connection</p><h3>Explain it in your own words.</h3><p>Compare ideas across topics and support your explanation with specific evidence.</p></aside></div>
+      <div id="writing" class="unit-tools writing-groups">${writing.length ? `<h2 class="list-title">${writing.every((item) => item.exerciseType === "frq") ? "Free response" : "Writing"}</h2>` : ""}${writingGroups.map(([group, items]) => `<section class="writing-group">${writingGroups.length > 1 ? `<h3 class="group-name">${group}</h3>` : ""}${items.map((quiz) => `<div class="unit-tool writing-tool"><h3>${esc(quiz.topic || quiz.title)}</h3><p>${quiz.exerciseType === "dbq" && quiz.availability === "blocked" ? "Blocked pending source verification." : writingSize(quiz)}</p>${quiz.availability === "blocked" ? `<span class="muted">Unavailable until verified documents are added.</span>` : link(`/writing/${quiz.id}`, "Open", "btn secondary")}</div>`).join("")}</section>`).join("")}</div>
     </section>
+    </div>
   </div>`;
 }
 

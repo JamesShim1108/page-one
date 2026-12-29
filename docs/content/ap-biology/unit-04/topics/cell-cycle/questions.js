@@ -1,0 +1,156 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const root = stimulus(
+  table(
+    "Cells counted in the tip of an onion root (data made up for practice)",
+    ["Stage", "Number of cells"],
+    [
+      ["Interphase", "180"],
+      ["Prophase", "10"],
+      ["Metaphase", "4"],
+      ["Anaphase", "2"],
+      ["Telophase", "4"],
+      ["Total", "200"],
+    ],
+  ),
+);
+
+export const bank = build("4.5", [
+  question(
+    "interphase",
+    1,
+    "easy",
+    "In which stage of the cell cycle is DNA copied?",
+    [
+      ["G1", "The cell grows here, before it copies its DNA."],
+      ["G2", "The DNA has already been copied by now."],
+      ["S", null],
+      ["Metaphase", "The chromosomes line up here."],
+    ],
+    "B",
+    "S stands for synthesis. Each chromosome becomes two sister chromatids.",
+    "Two of the stages have G in their names, for gaps on either side of the copying.",
+  ),
+  question(
+    "mitosis",
+    2,
+    "easy",
+    "In a cell, the chromosomes are lined up across the middle. Which phase is it in?",
+    [
+      ["Metaphase", null],
+      ["Anaphase", "The chromatids have separated by then."],
+      ["Prophase", "The chromosomes are not yet in line."],
+      ["Telophase", "There is a new nucleus at each end by then."],
+    ],
+    "B",
+    "In metaphase, spindle fibers from both ends hold the chromosomes at the center.",
+    "M for metaphase and M for middle.",
+  ),
+  question(
+    "mitosis",
+    1,
+    "easy",
+    "How does cytokinesis differ in plant cells and animal cells?",
+    [
+      ["Only animal cells divide their cytoplasm.", "Both do."],
+      [
+        "Plant cells pinch inward, and animal cells build a plate.",
+        "This has them the wrong way around.",
+      ],
+      [
+        "Plant cells divide before their DNA is copied.",
+        "Both kinds copy their DNA first.",
+      ],
+      ["Plant cells build a plate, and animal cells pinch inward.", null],
+    ],
+    "B",
+    "A plant cell has a stiff wall that cannot pinch, so a new wall grows between the two halves.",
+    "Ask which of the two has a cell wall.",
+  ),
+  question(
+    "counting",
+    1,
+    "medium",
+    "A cell in G1 has 12 chromosomes. How many chromosomes does it have in G2?",
+    [
+      ["6", "The number is not cut in half in this process."],
+      ["12", null],
+      ["24", "There are 24 chromatids, but each joined pair is one chromosome."],
+      ["48", "The DNA is copied only once."],
+    ],
+    "C",
+    "In S, each chromosome is copied into two chromatids that stay joined at one centromere. The number of chromosomes does not change.",
+    "Count centromeres and not chromatids.",
+  ),
+  question(
+    "interphase",
+    5,
+    "medium",
+    "The cell cycle in this root takes about 24 hours. About how long does a cell spend in mitosis, from prophase to telophase?",
+    [
+      ["20 hours", "This is the number of cells in mitosis."],
+      ["21.6 hours", "This is the time in interphase."],
+      ["12 hours", "Mitosis does not take half of the cycle here."],
+      ["2.4 hours", null],
+    ],
+    "B",
+    "20 of the 200 cells, or 10%, are in mitosis, so a cell spends about 10% of its time there: 0.10 × 24 = 2.4 hours.",
+    "Turn the number of cells into a fraction of the total first.",
+    root,
+  ),
+  question(
+    "mitosis",
+    5,
+    "medium",
+    "Which phase of mitosis is shortest in these cells?",
+    [
+      ["Prophase", "It has the most cells of the four, so it lasts the longest."],
+      ["Metaphase", "It has twice as many cells as the shortest one."],
+      ["Anaphase", null],
+      ["Interphase", "This is not a phase of mitosis."],
+    ],
+    "B",
+    "Only 2 of the 200 cells are in anaphase. A phase that passes quickly is seldom caught.",
+    "The fewer cells you find in a phase, the less time a cell spends in it.",
+    root,
+  ),
+  question(
+    "interphase",
+    1,
+    "medium",
+    "Most nerve cells in an adult never divide again. In which state are they?",
+    [
+      ["G0", null],
+      ["G1", "A cell in G1 is getting ready to copy its DNA."],
+      ["S", "They are not copying their DNA."],
+      ["Prophase", "They would be in the middle of dividing."],
+    ],
+    "B",
+    "They have left the cycle. They are alive and active, and they are not preparing to divide.",
+    "Ask whether the cell is waiting in line or has stepped out of it.",
+  ),
+  question(
+    "counting",
+    6,
+    "hard",
+    "A drug stops spindle fibers from forming. Cells are treated and then examined. What would you expect to see?",
+    [
+      [
+        "Cells with two complete nuclei and one cytoplasm",
+        "Two sets can form only after the spindle has separated the chromatids.",
+      ],
+      ["Cells with condensed chromosomes that have not separated", null],
+      [
+        "Cells with half of the usual number of chromosomes",
+        "Nothing has been pulled apart, so nothing has been lost.",
+      ],
+      [
+        "Cells that have not copied their DNA",
+        "Copying happens in S, before a spindle is needed.",
+      ],
+    ],
+    "A",
+    "The DNA is copied and the chromosomes condense as usual. Without a spindle, they cannot line up or be pulled apart, so the cells stop there.",
+    "Go through the steps in order, and stop at the first one that needs the spindle.",
+  ),
+]);

@@ -112,6 +112,18 @@ export const lesson = {
       lenses: ["C", "T"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-maqamat-library",
+          alt: "Seven bearded men in robes and turbans sit in discussion. One holds an open book. Behind them, shelves are stacked with books lying flat.",
+          caption:
+            "A library scene from a 1237 copy of al-Hariri’s Maqamat, a popular book of stories, illustrated by Yahya al-Wasiti.",
+          look: {
+            ask: "What does the scene suggest about how knowledge was shared?",
+            answer:
+              "The books fill the wall, but the men are talking. Written texts and group discussion worked together, and an artist could expect readers to recognize a library as a normal setting for a story.",
+          },
+        },
+        {
           type: "paragraph",
           text: "Earlier Abbasid rulers supported translation and scholarship in Baghdad. The House of Wisdom is associated with this earlier intellectual setting. Scholars worked with Greek philosophy, mathematical knowledge from India, and techniques such as papermaking that had spread from China. Translation made knowledge available to new readers; commentary could challenge or extend it.",
         },

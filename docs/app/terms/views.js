@@ -3,8 +3,8 @@ import { reportButton, sharePanel } from "../share/views.js";
 
 export function termsIndexPage({ course, unit }) {
   return `<div class="container terms-page">${breadcrumbs(contextCrumbs({ course, unit }, "Terms"))}
-    <header class="study-heading"><p class="eyebrow">Unit ${unit.number} · Terms</p><h1>Choose your term set.</h1>
-      <p>Review the full list or get straight to flashcards. Class definitions, kept exactly as provided.</p></header>
+    <header class="study-heading"><p class="eyebrow">Unit ${unit.number} · Terms</p><h1>Term sets</h1>
+      <p>Read the list or use the flashcards. The definitions are word for word from class.</p></header>
     ${sharePanel({ path: `/terms/${unit.id}`, title: `Unit ${unit.number} terms`, label: "Share these term sets without private classifications or notes." })}${link(`/print?course=${encodeURIComponent(course.id)}&kind=unit&unit=${encodeURIComponent(unit.id)}&terms=1&reading=0&practice=0`, "Print unit Terms", "text-link")}
     <div class="term-set-grid">${unit.termSets
       .map(
@@ -134,7 +134,7 @@ function referenceCardPage(data, engine, view, card) {
   const unresolved = view.notes?.unresolved?.find((item) => item.cardId === card.id);
   const back = view.returnPath || listPath(data, view, card.id);
   return `<section class="term-reference-card" aria-labelledby="term-reference-title">
-    <p class="eyebrow">REFERENCE CARD · ${statusLabel(cardStatus(engine, card))}</p><h2 id="term-reference-title">${esc(card.term)}</h2><p class="term-reference-definition">${esc(card.definition)}</p>
+    <p class="eyebrow">Reference card · ${statusLabel(cardStatus(engine, card))}</p><h2 id="term-reference-title">${esc(card.term)}</h2><p class="term-reference-definition">${esc(card.definition)}</p>
     ${unresolved ? `<div class="term-note-warning" role="note"><strong>Earlier personal note kept for review</strong><p>${esc(unresolved.note)}</p><span class="muted">This note belongs to an earlier version of the card.</span></div>` : ""}
     ${noteEditor(card, view)}${copyControls(card, note, view)}${reportButton({ type: "term", courseId: data.course.id, topicId: data.unit.id, itemId: card.id, title: card.term, revision: data.contentRevision || "", path: `/term-set/${data.set.id}?unit=${data.unit.id}`, label: "Report an issue with this term" })}
     <div class="actions">${link(back, "Return to term list", "btn secondary")}</div>

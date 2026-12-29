@@ -1,0 +1,151 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const metro = stimulus(
+  table(
+    "Three metropolitan areas, per person (made up for practice)",
+    [
+      "Area",
+      "People per square mile",
+      "Miles driven each day",
+      "Electricity used each day (kWh)",
+    ],
+    [
+      ["V", "1,900", "36", "38"],
+      ["W", "11,500", "8", "13"],
+      ["X", "5,200", "19", "24"],
+    ],
+  ),
+);
+
+export const bank = build("6.11", [
+  question(
+    "problems",
+    1,
+    "easy",
+    "What is a brownfield?",
+    [
+      ["A park where the grass has died", "The term is about industry."],
+      ["A former industrial site that may be polluted", null],
+      ["A field at the edge of a city where crops grow", "This is farmland."],
+      ["A new suburb that has no trees yet", "This is a new development."],
+    ],
+    "A",
+    "An old gas station or factory can leave chemicals in the soil. It can be cleaned and used again.",
+    "What was the land used for before?",
+  ),
+  question(
+    "problems",
+    1,
+    "easy",
+    "What does an ecological footprint measure?",
+    [
+      ["The number of people who walk to work", "The word is not used literally."],
+      [
+        "The area that is covered by the streets of the city",
+        "It is much more than this.",
+      ],
+      ["The size of the largest park in the city", "It is not about parks."],
+      ["The land and water that a population needs", null],
+    ],
+    "C",
+    "A city’s footprint is often hundreds of times larger than the city.",
+    "Where do its food and power come from, and where does its garbage go?",
+  ),
+  question(
+    "responses",
+    1,
+    "easy",
+    "What does an urban growth boundary do?",
+    [
+      ["It limits new building beyond a certain line", null],
+      [
+        "It divides a city into voting districts",
+        "This is an internal boundary of another kind.",
+      ],
+      ["It keeps tall buildings out of the center", "Other rules do this."],
+      ["It counts the people who enter a city each day", "This is a traffic study."],
+    ],
+    "B",
+    "Portland, Oregon, is the best-known U.S. example.",
+    "What does the word “boundary” suggest?",
+  ),
+  question(
+    "responses",
+    2,
+    "medium",
+    "What is one possible drawback of an urban growth boundary?",
+    [
+      ["It causes the city to spread out faster", "It is meant to slow sprawl."],
+      ["It takes land away from farmers", "It is meant to protect farmland."],
+      ["It may raise the price of homes inside it", null],
+      [
+        "It makes public transit harder to provide",
+        "Higher density usually helps transit.",
+      ],
+    ],
+    "A",
+    "When less land may be built on, each lot costs more.",
+    "What happens to the price when the supply is limited?",
+  ),
+  question(
+    "responses",
+    2,
+    "medium",
+    "Why do many urban problems need regional planning?",
+    [
+      ["Regions have more money than any country", "They do not."],
+      ["City governments are not allowed to make plans", "They make many."],
+      ["Rural people cause most of the problems in cities", "This is not true."],
+      ["Air, water, and traffic cross the borders of towns", null],
+    ],
+    "C",
+    "One town cannot clean a river if the towns upstream keep polluting it.",
+    "Do these problems stop at the city limits?",
+  ),
+  question(
+    "problems",
+    3,
+    "medium",
+    "Which metropolitan area in the table probably has the smallest ecological footprint per person?",
+    [
+      ["Area V", "People there drive the most and use the most power."],
+      ["Area W", null],
+      ["They are all equal", "The figures differ a great deal."],
+      ["Area X", "It is between the other two in every column."],
+    ],
+    "D",
+    "Its people live closer together, drive less, and use less electricity.",
+    "Look for the lowest use of energy and travel.",
+    metro,
+  ),
+  question(
+    "problems",
+    2,
+    "hard",
+    "How can sprawl make climate change worse?",
+    [
+      ["It puts more trees between the houses", "Trees take in carbon dioxide."],
+      ["It moves the city closer to the sea", "Cities do not move."],
+      ["It makes people drive farther and heat larger homes", null],
+      ["It lowers the number of cars that each family owns", "It usually raises it."],
+    ],
+    "A",
+    "Longer trips and larger homes burn more fuel, which adds carbon dioxide to the air.",
+    "How do people in spread-out areas get around?",
+  ),
+  question(
+    "responses",
+    5,
+    "hard",
+    "A city turns an old steel mill into a park with shops. Nearby rents then double. How should this project be judged?",
+    [
+      ["As an environmental success with a social cost", null],
+      ["As a success in every way", "Some people may have to move."],
+      ["It cannot be judged, since it has no effects", "It has several."],
+      ["As a failure, because the pollution was removed", "This part was a success."],
+    ],
+    "C",
+    "Many sustainability projects have trade-offs. State what was gained and who may lose.",
+    "Judge the land and the people separately.",
+  ),
+]);

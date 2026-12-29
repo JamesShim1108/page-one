@@ -1,0 +1,1521 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "lang",
+    "title": "AP English Language and Composition",
+    "shortTitle": "AP English Language",
+    "description": "Read real arguments, see how they work on an audience, and write your own.",
+    "status": "ready",
+    "period": "Reading and writing arguments",
+    "subject": "English",
+    "sourceReview": "ced_review",
+    "order": 14,
+    "previewDescription": "Learn to read a speech, a letter, or an essay the way that a writer does.",
+    "readyTopicCount": 29,
+    "questionCount": 290,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "lang-1-1",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "The Rhetorical Situation",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+      },
+      {
+        "id": "lang-1-2",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Claims and Evidence",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "A claim needs a defense. Learn to tell claims from facts, and to name what holds them up."
+      },
+      {
+        "id": "lang-1-3",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Writing a Paragraph with a Claim and Evidence",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Claim, evidence, reasoning. Build one good paragraph, and you can build an essay."
+      }
+    ],
+    "firstTopic": {
+      "id": "lang-1-1",
+      "courseId": "lang",
+      "unitId": "lang-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "The Rhetorical Situation",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+    },
+    "indexPath": "lang/index.json",
+    "routesPath": "lang/routes.json",
+    "customPracticePath": "lang/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "lang-1",
+      "courseId": "lang",
+      "number": 1,
+      "title": "The Rhetorical Situation and Claims",
+      "period": "Who is speaking, to whom, and why",
+      "status": "ready",
+      "description": "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
+      "quizzes": [
+        {
+          "id": "lang-1-practice",
+          "courseId": "lang",
+          "unitId": "lang-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-1-1",
+              "questionIds": [
+                "lang-1-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-1-3",
+              "questionIds": [
+                "lang-1-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-1-2",
+              "questionIds": [
+                "lang-1-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-1-1",
+              "questionIds": [
+                "lang-1-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-1-2",
+              "questionIds": [
+                "lang-1-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-1-3",
+              "questionIds": [
+                "lang-1-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-1-1",
+              "questionIds": [
+                "lang-1-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-1-2",
+              "questionIds": [
+                "lang-1-2-q09"
+              ]
+            },
+            {
+              "topicId": "lang-1-3",
+              "questionIds": [
+                "lang-1-3-q07"
+              ]
+            },
+            {
+              "topicId": "lang-1-1",
+              "questionIds": [
+                "lang-1-1-q09"
+              ]
+            },
+            {
+              "topicId": "lang-1-3",
+              "questionIds": [
+                "lang-1-3-q09"
+              ]
+            },
+            {
+              "topicId": "lang-1-2",
+              "questionIds": [
+                "lang-1-2-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-1-1-quiz",
+          "title": "The Rhetorical Situation topic quiz"
+        },
+        {
+          "id": "lang-1-2-quiz",
+          "title": "Claims and Evidence topic quiz"
+        },
+        {
+          "id": "lang-1-3-quiz",
+          "title": "Writing a Paragraph with a Claim and Evidence topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-1-1",
+        "courseId": "lang",
+        "unitId": "lang-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "The Rhetorical Situation",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Every text is written by someone, to someone, for a reason, at a moment. Find those first."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-1-frq-1",
+          "title": "Douglass explains why he will write",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-1-frq-2",
+          "title": "Is it better to be bored?",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-2",
+      "courseId": "lang",
+      "number": 2,
+      "title": "Knowing Your Audience and Writing a Thesis",
+      "period": "Readers, values, and a thesis",
+      "status": "ready",
+      "description": "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+      "quizzes": [
+        {
+          "id": "lang-2-practice",
+          "courseId": "lang",
+          "unitId": "lang-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-2-1",
+              "questionIds": [
+                "lang-2-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-2-3",
+              "questionIds": [
+                "lang-2-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-2-2",
+              "questionIds": [
+                "lang-2-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-2-1",
+              "questionIds": [
+                "lang-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "lang-2-3",
+              "questionIds": [
+                "lang-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "lang-2-2",
+              "questionIds": [
+                "lang-2-2-q07"
+              ]
+            },
+            {
+              "topicId": "lang-2-3",
+              "questionIds": [
+                "lang-2-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-2-1",
+              "questionIds": [
+                "lang-2-1-q09"
+              ]
+            },
+            {
+              "topicId": "lang-2-2",
+              "questionIds": [
+                "lang-2-2-q09"
+              ]
+            },
+            {
+              "topicId": "lang-2-3",
+              "questionIds": [
+                "lang-2-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-2-1",
+              "questionIds": [
+                "lang-2-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-2-3",
+              "questionIds": [
+                "lang-2-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-2-1-quiz",
+          "title": "Writing for What an Audience Believes topic quiz"
+        },
+        {
+          "id": "lang-2-2-quiz",
+          "title": "Choosing Evidence with a Purpose topic quiz"
+        },
+        {
+          "id": "lang-2-3-quiz",
+          "title": "The Thesis topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-2-1",
+        "courseId": "lang",
+        "unitId": "lang-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Writing for What an Audience Believes",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Find out what your readers already care about, and begin there."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-2-frq-1",
+          "title": "Washington reads the room",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-2-frq-2",
+          "title": "Should we ever be told what not to do?",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-3",
+      "courseId": "lang",
+      "number": 3,
+      "title": "Evidence and a Line of Reasoning",
+      "period": "Reasons that build on one another",
+      "status": "ready",
+      "description": "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+      "quizzes": [
+        {
+          "id": "lang-3-practice",
+          "courseId": "lang",
+          "unitId": "lang-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-3-1",
+              "questionIds": [
+                "lang-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-3-2",
+              "questionIds": [
+                "lang-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-3-3",
+              "questionIds": [
+                "lang-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-3-4",
+              "questionIds": [
+                "lang-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "lang-3-1",
+              "questionIds": [
+                "lang-3-1-q07"
+              ]
+            },
+            {
+              "topicId": "lang-3-2",
+              "questionIds": [
+                "lang-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "lang-3-3",
+              "questionIds": [
+                "lang-3-3-q07"
+              ]
+            },
+            {
+              "topicId": "lang-3-4",
+              "questionIds": [
+                "lang-3-4-q06"
+              ]
+            },
+            {
+              "topicId": "lang-3-2",
+              "questionIds": [
+                "lang-3-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-3-1",
+              "questionIds": [
+                "lang-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-3-4",
+              "questionIds": [
+                "lang-3-4-q08"
+              ]
+            },
+            {
+              "topicId": "lang-3-3",
+              "questionIds": [
+                "lang-3-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-3-4",
+              "questionIds": [
+                "lang-3-4-q09"
+              ]
+            },
+            {
+              "topicId": "lang-3-2",
+              "questionIds": [
+                "lang-3-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-3-3",
+              "questionIds": [
+                "lang-3-3-q09"
+              ]
+            },
+            {
+              "topicId": "lang-3-1",
+              "questionIds": [
+                "lang-3-1-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-3-1-quiz",
+          "title": "The Line of Reasoning topic quiz"
+        },
+        {
+          "id": "lang-3-2-quiz",
+          "title": "When Reasoning Breaks topic quiz"
+        },
+        {
+          "id": "lang-3-3-quiz",
+          "title": "Using and Crediting Sources topic quiz"
+        },
+        {
+          "id": "lang-3-4-quiz",
+          "title": "Cause and Effect, and Stories topic quiz"
+        }
+      ],
+      "topicCount": 4,
+      "firstTopic": {
+        "id": "lang-3-1",
+        "courseId": "lang",
+        "unitId": "lang-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "The Line of Reasoning",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "An argument is a path. Can your reader follow it from the first step to the last?"
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-3-frq-1",
+          "title": "How much should a park be used?",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-3-frq-2",
+          "title": "A scientist buys an apple",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-4",
+      "courseId": "lang",
+      "number": 4,
+      "title": "Introductions, Conclusions, and Methods",
+      "period": "Openings, endings, and comparisons",
+      "status": "ready",
+      "description": "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+      "quizzes": [
+        {
+          "id": "lang-4-practice",
+          "courseId": "lang",
+          "unitId": "lang-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-4-1",
+              "questionIds": [
+                "lang-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-4-3",
+              "questionIds": [
+                "lang-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-4-2",
+              "questionIds": [
+                "lang-4-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-4-4",
+              "questionIds": [
+                "lang-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "lang-4-1",
+              "questionIds": [
+                "lang-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-4-3",
+              "questionIds": [
+                "lang-4-3-q05"
+              ]
+            },
+            {
+              "topicId": "lang-4-4",
+              "questionIds": [
+                "lang-4-4-q06"
+              ]
+            },
+            {
+              "topicId": "lang-4-2",
+              "questionIds": [
+                "lang-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-4-1",
+              "questionIds": [
+                "lang-4-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-4-3",
+              "questionIds": [
+                "lang-4-3-q07"
+              ]
+            },
+            {
+              "topicId": "lang-4-4",
+              "questionIds": [
+                "lang-4-4-q05"
+              ]
+            },
+            {
+              "topicId": "lang-4-2",
+              "questionIds": [
+                "lang-4-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-4-1",
+              "questionIds": [
+                "lang-4-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-4-3",
+              "questionIds": [
+                "lang-4-3-q09"
+              ]
+            },
+            {
+              "topicId": "lang-4-4",
+              "questionIds": [
+                "lang-4-4-q09"
+              ]
+            },
+            {
+              "topicId": "lang-4-2",
+              "questionIds": [
+                "lang-4-2-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-4-1-quiz",
+          "title": "Beginnings and Endings topic quiz"
+        },
+        {
+          "id": "lang-4-2-quiz",
+          "title": "What a Thesis Promises topic quiz"
+        },
+        {
+          "id": "lang-4-3-quiz",
+          "title": "Comparison and Contrast topic quiz"
+        },
+        {
+          "id": "lang-4-4-quiz",
+          "title": "Definition and Description topic quiz"
+        }
+      ],
+      "topicCount": 4,
+      "firstTopic": {
+        "id": "lang-4-1",
+        "courseId": "lang",
+        "unitId": "lang-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Beginnings and Endings",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "How to open so that a reader goes on, and how to close so that the reader remembers."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-4-frq-1",
+          "title": "A piece of chalk",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-4-frq-2",
+          "title": "The price of a thing",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-5",
+      "courseId": "lang",
+      "number": 5,
+      "title": "Coherence and Word Choice",
+      "period": "Paragraphs, transitions, and exact words",
+      "status": "ready",
+      "description": "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",
+      "quizzes": [
+        {
+          "id": "lang-5-practice",
+          "courseId": "lang",
+          "unitId": "lang-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "lang-5-1",
+              "questionIds": [
+                "lang-5-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-2",
+              "questionIds": [
+                "lang-5-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-3",
+              "questionIds": [
+                "lang-5-3-q10"
+              ]
+            },
+            {
+              "topicId": "lang-5-4",
+              "questionIds": [
+                "lang-5-4-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-5-1-quiz",
+          "title": "Every Paragraph Has a Job topic quiz"
+        },
+        {
+          "id": "lang-5-2-quiz",
+          "title": "What Holds Writing Together topic quiz"
+        },
+        {
+          "id": "lang-5-3-quiz",
+          "title": "Signposts topic quiz"
+        },
+        {
+          "id": "lang-5-4-quiz",
+          "title": "The Exact Word topic quiz"
+        }
+      ],
+      "topicCount": 4,
+      "firstTopic": {
+        "id": "lang-5-1",
+        "courseId": "lang",
+        "unitId": "lang-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Every Paragraph Has a Job",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "How each paragraph earns its place: a claim, evidence, and the sentence that says what the evidence means."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-5-frq-1",
+          "title": "Both, neither, each",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-5-frq-2",
+          "title": "The lightning bug",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-6",
+      "courseId": "lang",
+      "number": 6,
+      "title": "Many Sources, One Position",
+      "period": "Synthesis and tone",
+      "status": "ready",
+      "description": "Weigh what your sources can and cannot see, let new evidence improve your thesis, and hear how Lincoln’s tone turns in a single letter.",
+      "quizzes": [
+        {
+          "id": "lang-6-practice",
+          "courseId": "lang",
+          "unitId": "lang-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q05"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-6-1",
+              "questionIds": [
+                "lang-6-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-6-2",
+              "questionIds": [
+                "lang-6-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-6-3",
+              "questionIds": [
+                "lang-6-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-6-1-quiz",
+          "title": "Position, Perspective, and Bias topic quiz"
+        },
+        {
+          "id": "lang-6-2-quiz",
+          "title": "Putting Sources to Work topic quiz"
+        },
+        {
+          "id": "lang-6-3-quiz",
+          "title": "Tone, and When It Turns topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-6-1",
+        "courseId": "lang",
+        "unitId": "lang-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Position, Perspective, and Bias",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "What someone thinks, where they are standing when they think it, and how much they leave out."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-6-frq-1",
+          "title": "What is school for?",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-6-frq-2",
+          "title": "Help that comes too late",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-7",
+      "courseId": "lang",
+      "number": 7,
+      "title": "Complexity and Counterarguments",
+      "period": "Careful claims and strong sentences",
+      "status": "ready",
+      "description": "Say exactly as much as you can prove, put the weight of a sentence where you want it, and make every mark of punctuation do some work.",
+      "quizzes": [
+        {
+          "id": "lang-7-practice",
+          "courseId": "lang",
+          "unitId": "lang-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-7-1",
+              "questionIds": [
+                "lang-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-7-2",
+              "questionIds": [
+                "lang-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-7-3",
+              "questionIds": [
+                "lang-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-7-1",
+              "questionIds": [
+                "lang-7-1-q05"
+              ]
+            },
+            {
+              "topicId": "lang-7-2",
+              "questionIds": [
+                "lang-7-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-7-3",
+              "questionIds": [
+                "lang-7-3-q05"
+              ]
+            },
+            {
+              "topicId": "lang-7-1",
+              "questionIds": [
+                "lang-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-7-2",
+              "questionIds": [
+                "lang-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-7-3",
+              "questionIds": [
+                "lang-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-7-1",
+              "questionIds": [
+                "lang-7-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-7-2",
+              "questionIds": [
+                "lang-7-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-7-3",
+              "questionIds": [
+                "lang-7-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-7-1",
+              "questionIds": [
+                "lang-7-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-7-2",
+              "questionIds": [
+                "lang-7-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-7-3",
+              "questionIds": [
+                "lang-7-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-7-1-quiz",
+          "title": "Say No More Than You Can Prove topic quiz"
+        },
+        {
+          "id": "lang-7-2-quiz",
+          "title": "What a Sentence Puts First topic quiz"
+        },
+        {
+          "id": "lang-7-3-quiz",
+          "title": "Punctuation with a Purpose topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-7-1",
+        "courseId": "lang",
+        "unitId": "lang-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Say No More Than You Can Prove",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "Franklin asks a room full of angry men to sign a plan that he does not entirely like. His best tool is the word “perhaps.”"
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-7-frq-1",
+          "title": "The man in the arena",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-7-frq-2",
+          "title": "The value of doubt",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-8",
+      "courseId": "lang",
+      "number": 8,
+      "title": "Style for an Audience",
+      "period": "Shared comparisons, irony, and asides",
+      "status": "ready",
+      "description": "Borrow a comparison that your audience already owns, tell a mask from a face, and put every phrase beside the word it describes.",
+      "quizzes": [
+        {
+          "id": "lang-8-practice",
+          "courseId": "lang",
+          "unitId": "lang-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-8-1",
+              "questionIds": [
+                "lang-8-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-8-2",
+              "questionIds": [
+                "lang-8-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-8-3",
+              "questionIds": [
+                "lang-8-3-q04"
+              ]
+            },
+            {
+              "topicId": "lang-8-1",
+              "questionIds": [
+                "lang-8-1-q05"
+              ]
+            },
+            {
+              "topicId": "lang-8-2",
+              "questionIds": [
+                "lang-8-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-8-3",
+              "questionIds": [
+                "lang-8-3-q05"
+              ]
+            },
+            {
+              "topicId": "lang-8-1",
+              "questionIds": [
+                "lang-8-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-8-2",
+              "questionIds": [
+                "lang-8-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-8-3",
+              "questionIds": [
+                "lang-8-3-q06"
+              ]
+            },
+            {
+              "topicId": "lang-8-1",
+              "questionIds": [
+                "lang-8-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-8-2",
+              "questionIds": [
+                "lang-8-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-8-3",
+              "questionIds": [
+                "lang-8-3-q08"
+              ]
+            },
+            {
+              "topicId": "lang-8-1",
+              "questionIds": [
+                "lang-8-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-8-2",
+              "questionIds": [
+                "lang-8-2-q10"
+              ]
+            },
+            {
+              "topicId": "lang-8-3",
+              "questionIds": [
+                "lang-8-3-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-8-1-quiz",
+          "title": "Comparisons Your Reader Can Use topic quiz"
+        },
+        {
+          "id": "lang-8-2-quiz",
+          "title": "Style and Irony topic quiz"
+        },
+        {
+          "id": "lang-8-3-quiz",
+          "title": "Modifiers and Asides topic quiz"
+        }
+      ],
+      "topicCount": 3,
+      "firstTopic": {
+        "id": "lang-8-1",
+        "courseId": "lang",
+        "unitId": "lang-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Comparisons Your Reader Can Use",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "A good comparison starts in the reader’s own kitchen. A bad one starts in the writer’s."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-8-frq-1",
+          "title": "A very reasonable man",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-8-frq-2",
+          "title": "The speckled ax",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lang-9",
+      "courseId": "lang",
+      "number": 9,
+      "title": "Arguments in Conversation",
+      "period": "Concession and rebuttal",
+      "status": "ready",
+      "description": "Give a point away, answer it, or prove it wrong, and let the other side speak well enough that your answer means something.",
+      "quizzes": [
+        {
+          "id": "lang-9-practice",
+          "courseId": "lang",
+          "unitId": "lang-9",
+          "title": "Unit 9 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q04"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q04"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q05"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q05"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q06"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q06"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q07"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q07"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q08"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q08"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q09"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q09"
+              ]
+            },
+            {
+              "topicId": "lang-9-1",
+              "questionIds": [
+                "lang-9-1-q10"
+              ]
+            },
+            {
+              "topicId": "lang-9-2",
+              "questionIds": [
+                "lang-9-2-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "lang-9-1-quiz",
+          "title": "Concede, Rebut, Refute topic quiz"
+        },
+        {
+          "id": "lang-9-2-quiz",
+          "title": "Letting the Other Side Speak topic quiz"
+        }
+      ],
+      "topicCount": 2,
+      "firstTopic": {
+        "id": "lang-9-1",
+        "courseId": "lang",
+        "unitId": "lang-9",
+        "order": 1,
+        "code": "9.1",
+        "title": "Concede, Rebut, Refute",
+        "period": "Unit 9",
+        "status": "ready",
+        "summary": "Darwin says that his own idea sounds absurd. It is one of the most confident things in the book."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "lang-9-frq-1",
+          "title": "“But I fancy I hear someone say”",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "lang-9-frq-2",
+          "title": "Changing a mind",
+          "partCount": 2,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

@@ -3,12 +3,12 @@ import { parseRoute, createRouteLoader } from "./router.js";
 import { pageTitle, emptyPage, link } from "./ui.js";
 import {
   homePage,
+  enhanceHome,
   courseListPage,
   coursePage,
   unitPage,
   mcqPage,
 } from "./views/catalog.js";
-import { startCarousel, toggleCarousel } from "./carousel.js";
 import { createAttemptStore } from "./quiz/store.js";
 import { createLocalAdapter } from "./storage/adapter.js";
 import {
@@ -25,7 +25,11 @@ import { createPrintController } from "./print/controller.js";
 import { createBackupController } from "./backup/controller.js";
 import { createOfflineController } from "./offline/controller.js";
 import { startPolish } from "./polish/index.js";
+import { installMaps } from "./map.js";
+import { installActivities } from "./activities.js";
+import { installSpotChecks } from "./views/spot-check.js";
 import { installGraphInteractions } from "./graph/interact.js";
+import { installNotation } from "./math/notation.js";
 import { installMathKeys, refreshMathKeys } from "./mathkeys/keys.js";
 import {
   installCalculator,
@@ -73,8 +77,7 @@ let currentPage = () => "",
   currentBackup = null,
   currentOffline = null,
   currentExam = null;
-let stopCarousel = () => {},
-  currentRoute = parseRoute(location.hash),
+let currentRoute = parseRoute(location.hash),
   routeGeneration = 0;
 let pendingQuizStart = null;
 let settingsResetScope = null;
@@ -177,10 +180,8 @@ async function markAvailability(records) {
 
 function repaint() {
   currentWriting?.flush();
-  stopCarousel();
   stopPageEnhancements();
   main.innerHTML = currentPage();
-  stopCarousel = startCarousel();
   stopPageEnhancements = enhancePage();
   refreshMathKeys();
 }
@@ -193,8 +194,8 @@ async function selectPage(route, data, generation) {
       : {
           html: () =>
             emptyPage(
-              "Let’s get you back on track.",
-              "We couldn’t find that page. Pick a course to continue.",
+              "We can’t find that page.",
+              "The link may be old. Pick a course to continue.",
             ),
           title: "Page not found",
           description: "Choose a course to continue studying.",
@@ -275,15 +276,23 @@ async function selectPage(route, data, generation) {
     );
   }
   enhancements.push(() => shareController.enhance());
+  // On a phone the section list starts closed, so that the lesson title comes first.
+  enhancements.push(() => {
+    if (matchMedia("(max-width: 700px)").matches)
+      main
+        .querySelector(".lesson-nav > .reading-nav-disclosure")
+        ?.removeAttribute("open");
+  });
   if (enhancements.length)
     selected.enhance = () => {
       const cleanups = enhancements.map((enhance) => enhance()).filter(Boolean);
       return () => cleanups.forEach((cleanup) => cleanup());
     };
-  if (route.type === "home")
+  if (route.type === "home") {
     selected.html = () =>
       homePage(data, { resume: recentWork.resume(), items: recentWork.list() });
-  else if (route.type === "courses") {
+    selected.enhance = () => enhanceHome(main);
+  } else if (route.type === "courses") {
     selected.html = () => courseListPage(data);
     selected.title = "Courses";
   } else if (route.type === "course") selected.html = () => coursePage(data);
@@ -419,17 +428,89 @@ async function selectPage(route, data, generation) {
       "Prepare a clean browser printout from existing Page One material.";
     selected.html = print.page;
   } else if (route.type === "test-prep") {
-    const { testPrepIndexPage, testPrepTestPage } = await import("./test-prep/views.js");
+    const { testPrepIndexPage, testPrepTestPage, enhanceTestPage } =
+      await import("./test-prep/views.js");
+    const { createProgressStore } = await import("./test-prep/progress.js");
+    const { createLessonStore } = await import("./test-prep/lesson-progress.js");
     if (generation !== routeGeneration) return null;
+    const store = createProgressStore();
+    let transfer = {};
     if (data.test) {
       selected.title = `${data.test.title} prep`;
       selected.description = `Sections, skill domains, and timing for ${data.test.title} practice.`;
-      selected.html = () => testPrepTestPage(data);
+      selected.html = () =>
+        testPrepTestPage({
+          ...data,
+          progress: store.value,
+          lessons: createLessonStore().value,
+          now: store.now(),
+          transfer,
+        });
+      selected.enhance = () =>
+        enhanceTestPage(main, store, repaint, (state) => (transfer = state));
     } else {
       selected.title = "PSAT / SAT prep";
       selected.description = "Choose PSAT 8/9, PSAT 10, PSAT/NMSQT, or SAT practice.";
       selected.html = () => testPrepIndexPage(data);
     }
+  } else if (route.type === "test-skill") {
+    const [{ createSkillPage }, extra] = await Promise.all([
+      import("./test-prep/skill.js"),
+      content.testLesson(data.test, route.params.get("skill")),
+    ]);
+    if (generation !== routeGeneration) return null;
+    const skill = createSkillPage({ ...data, ...extra, params: route.params, repaint });
+    selected.title = skill.title;
+    selected.description = `A lesson on ${skill.title}: short sections, worked examples, and a quiz.`;
+    selected.html = skill.page;
+    selected.enhance = skill.enhance;
+  } else if (route.type === "test-learn") {
+    const lessonId = route.params.get("lesson");
+    if (lessonId) {
+      const [{ createStrategyPage }, { createLessonStore }, lesson] = await Promise.all([
+        import("./test-prep/strategy.js"),
+        import("./test-prep/lesson-progress.js"),
+        content.testStrategy(lessonId),
+      ]);
+      if (generation !== routeGeneration) return null;
+      const strategy = createStrategyPage({
+        ...data,
+        lesson,
+        store: createLessonStore(),
+      });
+      selected.title = strategy.title;
+      selected.description = `${strategy.title}: a short lesson on taking the ${data.test.title}.`;
+      selected.html = strategy.page;
+      selected.enhance = strategy.enhance;
+      return selected;
+    }
+    const { learnPage } = await import("./test-prep/learn.js");
+    const { createLessonStore } = await import("./test-prep/lesson-progress.js");
+    const { createProgressStore } = await import("./test-prep/progress.js");
+    if (generation !== routeGeneration) return null;
+    const lessons = createLessonStore();
+    const progress = createProgressStore();
+    selected.title = `Learn · ${data.test.title}`;
+    selected.description = `A short lesson for every skill on the ${data.test.title}, each with checks and a quiz.`;
+    selected.html = () =>
+      learnPage({ ...data, lessons: lessons.value, progress: progress.value });
+  } else if (route.type === "test-kinds") {
+    const { createMethodDrill } = await import("./test-prep/methods.js");
+    if (generation !== routeGeneration) return null;
+    const drill = createMethodDrill({ ...data, repaint });
+    selected.title = drill.title;
+    selected.description = "Name the kind of math question before you solve it.";
+    selected.html = drill.page;
+    selected.enhance = drill.enhance;
+  } else if (route.type === "test-words") {
+    const { createWordGym } = await import("./test-prep/words.js");
+    if (generation !== routeGeneration) return null;
+    const gym = createWordGym({ ...data, repaint });
+    selected.title = gym.title;
+    selected.description =
+      "Short rounds of academic vocabulary in context, with spaced review.";
+    selected.html = gym.page;
+    selected.enhance = gym.enhance;
   } else if (route.type === "test-practice" && route.params.get("mode") === "full") {
     const { createFullTest } = await import("./test-prep/full-test.js");
     if (generation !== routeGeneration) return null;
@@ -587,9 +668,11 @@ async function selectPage(route, data, generation) {
       };
 }
 
-// Math course pages and SAT practice get the calculator button.
+// Math course pages, SAT practice, and SAT math guides get the calculator button.
 function mathRoute(route) {
-  if (["test-prep", "test-practice", "calculator"].includes(route.type)) return true;
+  if (route.type === "test-skill")
+    return String(route.params.get("skill")).startsWith("math-");
+  if (["test-practice", "calculator"].includes(route.type)) return true;
   const courseId = route.type === "course" ? route.id : route.id?.split("-")[0];
   return isMathCourse(courseId);
 }
@@ -603,7 +686,6 @@ async function render(focus = false) {
   if (activePack) void announceOfflinePack(activePack);
   currentWriting?.flush();
   currentWriting?.destroy();
-  stopCarousel();
   stopPageEnhancements();
   stopPageEnhancements = () => {};
   enhancePage = () => () => {};
@@ -721,9 +803,18 @@ async function render(focus = false) {
         "print",
       ].includes(route.type);
       for (const [id, active] of [
-        ["nav-home", route.type === "home"],
         ["nav-courses", courseRoute],
-        ["nav-test-prep", ["test-prep", "test-practice"].includes(route.type)],
+        [
+          "nav-test-prep",
+          [
+            "test-prep",
+            "test-practice",
+            "test-skill",
+            "test-learn",
+            "test-words",
+            "test-kinds",
+          ].includes(route.type),
+        ],
         ["nav-history", route.type === "history"],
         ["nav-search", route.type === "search"],
         ["nav-session", route.type === "session"],
@@ -964,7 +1055,12 @@ document.addEventListener("click", (event) => {
       persistence
         .clearScope(scope)
         .then((result) => {
-          if (scope === "all") forgetCalculator();
+          if (scope === "all") {
+            forgetCalculator();
+            import("./test-prep/transfer.js").then(({ clearTestPrep }) =>
+              clearTestPrep(),
+            );
+          }
           const reloaded =
             scope === "preferences"
               ? readingPreferences.reload()
@@ -987,10 +1083,6 @@ document.addEventListener("click", (event) => {
   }
   const control = event.target.closest("[data-action]");
   if (!control) return;
-  if (control.dataset.action === "toggle-preview") {
-    toggleCarousel(control);
-    return;
-  }
   if (control.dataset.action === "retry-load") {
     render(true);
     return;
@@ -1028,8 +1120,12 @@ window.addEventListener("hashchange", () => {
 });
 render();
 startPolish();
+installSpotChecks(main);
+installMaps(main);
+installActivities(main);
 installGraphInteractions();
 installMathKeys();
+installNotation();
 installCalculator();
 
 // Phone-width menu: the header collapses its links behind one toggle button.

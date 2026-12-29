@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 8.5.
 
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-8-5",
@@ -63,6 +65,30 @@ export const lesson = {
           title: "Comparison",
           text: "Ghana and Algeria both won independence, but Ghana's came through elections and negotiation, while Algeria's came after an eight-year war against a settler colony.",
         },
+        sort(
+          "Negotiated or armed?",
+          "Sort each case by the main path to independence.",
+          ["Mainly negotiated", "Mainly armed struggle"],
+          [
+            [
+              "Ghana, 1957",
+              0,
+              "Kwame Nkrumah led strikes and campaigns, and Britain agreed to a transfer of power.",
+            ],
+            ["Algeria, 1962", 1, "Independence followed a long war against France."],
+            ["Vietnam, 1954", 1, "Vietnamese forces defeated France at Dien Bien Phu."],
+            [
+              "India, 1947",
+              0,
+              "Mass nonviolent protest and negotiation ended British rule, although partition brought terrible violence.",
+            ],
+            [
+              "Angola, 1975",
+              1,
+              "Independence came after more than a decade of fighting against Portugal.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "Settler populations and colonial resistance made armed struggle more likely.",

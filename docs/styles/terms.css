@@ -3,8 +3,21 @@
   padding: 1.2rem 0 1.5rem;
 }
 .study-heading h1 {
-  font-size: clamp(1.8rem, 4vw, 3rem);
+  max-width: 20em;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
   overflow-wrap: anywhere;
+}
+.unit-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin: 0 0 0.5rem;
+  font: 600 1.2rem/1.4 var(--serif);
+  color: var(--green);
+}
+.unit-kicker span {
+  font: 400 1rem/1.68 var(--sans);
+  color: var(--muted);
 }
 .study-heading p:last-child {
   margin: 0.8rem 0 0;
@@ -23,12 +36,6 @@
 .terms-page .study-heading {
   padding: 0.5rem 0 1rem;
 }
-.study-mode-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
-.study-mode,
 .term-set-card {
   display: flex;
   flex-direction: column;
@@ -39,107 +46,29 @@
   text-decoration: none;
   transition:
     border-color var(--dur-hover),
-    background var(--dur-hover),
-    transform var(--dur-hover) var(--ease-settle),
-    box-shadow var(--dur-base) var(--ease-settle);
+    background var(--dur-hover);
   min-width: 0;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
 }
-.study-mode h2,
 .term-set-card h2 {
   font-family: var(--serif);
   font-size: 1.45rem;
   line-height: 1.2;
   margin: 0.6rem 0;
 }
-.study-mode h2 {
-  margin-bottom: 0.9rem;
-}
-.study-mode p,
 .term-set-card p {
   color: var(--muted);
   font-size: var(--text-lg);
   margin: 0 0 0.8rem;
 }
-.study-mode:hover,
 .term-set-card:hover {
   background: var(--soft);
   border-color: var(--green);
 }
-/* Lift on hover (pointer devices only) and give under a press. */
-@media (hover: hover) {
-  .study-mode:not(.study-mode--soon):hover,
-  .term-set-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--lift-shadow);
-  }
-}
-.study-mode:not(.study-mode--soon):active,
-.term-set-card:active {
-  transform: scale(0.985);
-  transition-duration: var(--dur-press);
-}
-/* Soft highlight under the pointer. app/polish/spotlight.js sets --spot-x and --spot-y. */
-.study-mode:not(.study-mode--soon)::before,
-.term-set-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0;
-  background: radial-gradient(
-    220px circle at var(--spot-x, 50%) var(--spot-y, 0%),
-    rgba(255, 255, 255, 0.6),
-    transparent 70%
-  );
-  transition: opacity var(--dur-base) var(--ease-settle);
-}
-.study-mode:not(.study-mode--soon):hover::before,
-.term-set-card:hover::before {
-  opacity: 1;
-}
-.study-mode:first-child::before {
-  background: radial-gradient(
-    220px circle at var(--spot-x, 50%) var(--spot-y, 0%),
-    rgba(255, 255, 255, 0.16),
-    transparent 70%
-  );
-}
-.study-mode:first-child {
-  background: var(--green);
-  color: white;
-}
-.study-mode:first-child h2,
-.study-mode:first-child p,
-.study-mode:first-child .eyebrow {
-  color: inherit;
-}
-.study-mode__entry {
-  margin-top: auto;
-  font-size: var(--text-md);
-  font-weight: 650;
-  display: flex;
-  justify-content: space-between;
-}
-.study-mode--soon,
-.study-mode--soon:first-child {
-  background: var(--paper);
-  color: var(--muted);
-  border-style: dashed;
-}
-.study-mode--soon h2 {
-  color: var(--muted);
-}
-.study-mode--soon:hover {
-  border-color: var(--line);
-}
 .hub-description {
-  color: var(--muted);
-  margin: 1.5rem 0 2.5rem;
-  max-width: 65ch;
+  color: var(--ink);
+  margin: 0.9rem 0 0;
+  max-width: 42em;
+  font-size: 1.12rem;
 }
 .hub-section {
   scroll-margin-top: 6rem;
@@ -245,7 +174,7 @@
 }
 .term-number {
   color: var(--muted);
-  font: 0.8rem var(--mono);
+  font: 0.8rem var(--sans);
   min-width: 1.3rem;
   padding-top: 0.3rem;
 }
@@ -260,7 +189,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-xs);
   color: var(--muted);
-  font: 0.68rem var(--mono);
+  font: 0.68rem var(--sans);
   font-weight: 500;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -398,7 +327,7 @@
   font-size: var(--text-lg);
 }
 #terms-position {
-  font: 0.9rem var(--mono);
+  font: 0.9rem var(--sans);
 }
 .terms-settings {
   position: relative;
@@ -562,30 +491,9 @@
 .study-empty .actions {
   flex-wrap: wrap;
 }
-@media (max-width: 900px) {
-  .study-mode-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 @media (max-width: 600px) {
   .study-heading {
     padding: 0.7rem 0 1.2rem;
-  }
-  .study-mode-grid {
-    gap: 0.7rem;
-  }
-  .study-mode {
-    padding: 1rem;
-  }
-  .study-mode h2 {
-    font-size: 1.2rem;
-  }
-  .study-mode .eyebrow {
-    font-size: 0.6rem;
-    letter-spacing: 0.05em;
-  }
-  .study-mode p {
-    font-size: var(--text-sm);
   }
   .term-set-grid {
     grid-template-columns: 1fr;
@@ -682,7 +590,6 @@
   .flashcard__inner {
     transition: none;
   }
-  .study-mode,
   .term-set-card {
     transition: none;
   }

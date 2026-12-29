@@ -18,6 +18,8 @@ import {
   NOT_AFFILIATED,
   gridInEntryProblem,
 } from "../../docs/app/test-prep/engine.js";
+import { compileLessons, compileStrategy } from "./test-prep-lessons.mjs";
+import { labs } from "../../docs/app/test-prep/labs.js";
 
 export const TEST_IDS = Object.freeze(["psat89", "psat10", "psatnmsqt", "sat"]);
 export const SCALE_FAMILIES = Object.freeze(["psat89", "psat", "sat"]);
@@ -808,6 +810,7 @@ export const STEM_FORMS = Object.freeze({
     /^Which quotation from .+ most effectively illustrates the claim\?$/,
     /^Which finding, if true, would most directly (support|weaken) .+\?$/,
     /^Which choice most effectively uses data from the (table|graph) to (complete the statement|illustrate the claim|support .+)\?$/,
+    /^Which choice best describes data (in|from) the (table|graph) that (support|weaken) .+\?$/,
   ],
   "rw-inferences": [/^Which choice most logically completes the text\?$/],
   "rw-boundaries": [
@@ -1094,6 +1097,24 @@ export function validateFigure(figure, at) {
       at,
       "labels need at and text",
     );
+  if (figure.type === "shapes") {
+    // The same scale as shapesSvg in docs/app/test-prep/views.js: a margin of 1 on each side,
+    // and 360 units along the longer side. A label is about 16 units tall.
+    const scale = 360 / Math.max(figure.width + 2, figure.height + 2);
+    for (const label of figure.labels || []) {
+      const [x, y] = label.at;
+      const across = (4 * label.text.length) / scale;
+      const up = 8 / scale;
+      requireValue(
+        x - across >= -1 &&
+          x + across <= figure.width + 1 &&
+          y - up >= -1 &&
+          y + up <= figure.height + 1,
+        at,
+        `the label ${label.text} is cut off at the edge of the drawing`,
+      );
+    }
+  }
 }
 
 // Curves are sampled at build time, so the browser never evaluates expressions.
@@ -1317,6 +1338,95 @@ function publicItem(item, place, passages) {
   };
 }
 
+// Word gym entries: one blank, a clue that is really in the sentence, and three other
+// words that the grammar around the blank does not rule out.
+export function validateWords(words, location) {
+  requireValue(Array.isArray(words) && words.length >= 20, location, "add 20 words");
+  const seen = new Set();
+  const sentences = new Set();
+  for (const word of words) {
+    const at = `${location} ${word.id}`;
+    requireId(word.id, at);
+    requireValue(!seen.has(word.id), at, "is listed twice");
+    seen.add(word.id);
+    requireText(word.meaning, at);
+    requireValue(
+      word.sentence.split("___").length === 2 && !/___\w/.test(word.sentence),
+      at,
+      "the sentence needs one ___, with no letters attached",
+    );
+    requireValue(!sentences.has(word.sentence), at, "repeats a sentence");
+    sentences.add(word.sentence);
+    requireValue(
+      word.sentence.includes(word.clue),
+      at,
+      "the clue is not in the sentence",
+    );
+    requireValue(!word.clue.includes("___"), at, "the clue includes the blank");
+    requireValue(word.others?.length === 3, at, "needs three other words");
+    const choices = [word.id, ...word.others.map((other) => other.word)];
+    requireValue(new Set(choices).size === 4, at, "repeats a choice");
+    word.others.forEach((other) => requireText(other.meaning, at));
+    const article = word.sentence.match(/\b(an?) ___/i)?.[1].toLowerCase();
+    if (article)
+      for (const choice of choices)
+        requireValue(
+          /^[aeiou]/.test(choice) === (article === "an"),
+          at,
+          `"${article}" before the blank rules out ${choice}`,
+        );
+  }
+  return words;
+}
+
+// Skill guides: one per skill, short, with a worked example the student steps
+// through. Limits keep them from growing into long readings.
+export function validateGuides(guides, skills, location, labIds = []) {
+  requireValue(Array.isArray(guides), location, "guides must be an array");
+  const seen = new Set();
+  for (const guide of guides) {
+    const at = `${location} ${guide.skillId}`;
+    requireValue(skills.has(guide.skillId), at, `unknown skill ${guide.skillId}`);
+    requireValue(!seen.has(guide.skillId), at, "each skill has one guide");
+    seen.add(guide.skillId);
+    for (const field of ["spot", "trap"]) {
+      requireText(guide[field], at);
+      requireValue(wordCount(guide[field]) <= 40, at, `${field} is at most 40 words`);
+    }
+    requireValue(
+      Array.isArray(guide.moves) && guide.moves.length === 3,
+      at,
+      "a guide has three moves",
+    );
+    guide.moves.forEach((move) => requireText(move, at));
+    requireText(guide.example?.prompt, at);
+    requireValue(
+      Array.isArray(guide.example.steps) && guide.example.steps.length >= 2,
+      at,
+      "a worked example has at least two steps",
+    );
+    for (const step of guide.example.steps) {
+      requireText(step.ask, at);
+      requireText(step.why, at);
+      requireValue(
+        Array.isArray(step.options) &&
+          step.options.length >= 2 &&
+          new Set(step.options).size === step.options.length &&
+          Number.isInteger(step.correct) &&
+          step.correct >= 0 &&
+          step.correct < step.options.length,
+        at,
+        `step "${step.ask}" needs different options and a correct index`,
+      );
+    }
+    if (guide.lab !== undefined)
+      requireValue(labIds.includes(guide.lab), at, `unknown lab ${guide.lab}`);
+  }
+  for (const id of skills.keys())
+    requireValue(seen.has(id), location, `skill ${id} has no guide`);
+  return guides;
+}
+
 export async function compileTestPrep({
   contentRoot,
   emit,
@@ -1381,6 +1491,26 @@ export async function compileTestPrep({
         .map(({ item }) => item),
       `test-prep ${section.id} items`,
     );
+
+  emit("test-prep/words.json", {
+    schemaVersion: 1,
+    words: validateWords(
+      await readModule(join(root, "words.js"), "words"),
+      "test-prep/words.js",
+    ),
+  });
+  emit("test-prep/guides.json", {
+    schemaVersion: 1,
+    guides: validateGuides(
+      await readModule(join(root, "guides.js"), "guides"),
+      skills,
+      "test-prep/guides.js",
+      Object.keys(labs),
+    ),
+  });
+
+  const lessons = await compileLessons({ root, skills, emit, readModule, exists });
+  const strategy = await compileStrategy({ root, emit, readModule, exists });
 
   const count = (testId, predicate) =>
     items.filter(({ place }) => place.tests.includes(testId) && predicate(place)).length;
@@ -1452,13 +1582,19 @@ export async function compileTestPrep({
                   title: skill.title,
                   ...(skill.variants ? { variants: skill.variants } : {}),
                   itemCount: count(test.id, (place) => place.skill.id === skill.id),
+                  lesson: lessons[skill.id],
                 })),
             }))
             .filter((domain) => domain.skills.length),
         };
       }),
     }));
-  const body = { notice: NOT_AFFILIATED, sources, tests: testRecords };
+  const body = {
+    notice: NOT_AFFILIATED,
+    sources,
+    tests: testRecords,
+    ...(strategy.length ? { strategy } : {}),
+  };
   const revision = createHash("sha256").update(json(body)).digest("hex").slice(0, 16);
   emit("test-prep/index.json", { schemaVersion: 1, revision, ...body });
   return { tests: testRecords, itemCount: items.length };

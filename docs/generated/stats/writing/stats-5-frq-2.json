@@ -1,0 +1,432 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "stats-5-frq-2",
+    "version": 1,
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "exerciseType": "frq",
+    "promptTitle": "Practices 1 to 4, 10 points",
+    "instructions": "A calculator is allowed. Allow about 22 minutes. Show your work, and write every answer in context.",
+    "note": "Original practice question in the AP Statistics free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Stay in context",
+        "text": "Name the variable, the units, and the people or things. “The median is higher” is not enough."
+      },
+      {
+        "label": "Compare with comparing words",
+        "text": "Write “greater than” or “about the same as.” Two separate descriptions are not a comparison."
+      },
+      {
+        "label": "Show the numbers",
+        "text": "Write the setup for a calculation, such as Q3 + 1.5 × IQR, before the result."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) For Study 1, name the explanatory variable and the response variable.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-1",
+            "sectionId": "axes",
+            "label": "Set it up"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Interpret r = 0.62 in context.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-2",
+            "sectionId": "meaning",
+            "label": "What r says"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) Use the line to predict the score of a student who practices for 40 minutes a day. A student who practices for 40 minutes scored 70. Did the model overestimate or underestimate the score? By how much?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-4",
+            "sectionId": "sign",
+            "label": "What the sign says"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Find and interpret r².",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-5",
+            "sectionId": "rsquared",
+            "label": "r²"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) The teacher says that Study 1 shows that practice causes higher scores. Give another explanation for the association.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-2",
+            "sectionId": "cause",
+            "label": "What r does not mean"
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": "Part (f)",
+        "prompt": "(f) State a conclusion for Study 2 with α = 0.05, and explain why this study can support a claim about cause.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-4-8",
+            "sectionId": "cause",
+            "label": "What may you say about cause?"
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "label": "Part (g)",
+        "prompt": "(g) To which students may the result of Study 2 be applied? Explain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-4-9",
+            "sectionId": "conditions",
+            "label": "Check the conditions"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Variables",
+        "points": 1,
+        "guidance": "Earn the point for minutes of practice each day as the explanatory variable and the score as the response."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Correlation",
+        "points": 1,
+        "guidance": "Earn the point for a moderate, positive, linear association between daily practice and score."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for 58 + 0.45(40) = 76."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Residual",
+        "points": 1,
+        "guidance": "Earn the point for saying that the model overestimated by 6 points (residual −6)."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Value",
+        "points": 1,
+        "guidance": "Earn the point for 0.62² ≈ 0.38."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Interpretation",
+        "points": 1,
+        "guidance": "Earn the point for about 38% of the variation in scores is explained by the linear relationship with minutes of practice."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) Other explanation",
+        "points": 1,
+        "guidance": "Earn the point for naming a variable that could affect both, such as interest in music or years of playing, and linking it to both."
+      },
+      {
+        "id": "f-p1",
+        "field": "f",
+        "label": "(f) Conclusion",
+        "points": 1,
+        "guidance": "Earn the point for 0.003 is less than 0.05, so there is convincing evidence that the mean score is higher with 45 minutes of practice than with 15."
+      },
+      {
+        "id": "f-p2",
+        "field": "f",
+        "label": "(f) Cause",
+        "points": 1,
+        "guidance": "Earn the point for saying that the students were assigned to the two times at random."
+      },
+      {
+        "id": "g-p1",
+        "field": "g",
+        "label": "(g) Scope",
+        "points": 1,
+        "guidance": "Earn the point for students like the volunteers, because they were not a random sample of all students."
+      }
+    ],
+    "modelResponse": "(a) The explanatory variable is minutes of practice each day, and the response variable is the score on the test.\n\n(b) There is a moderate, positive, linear association between minutes of practice and test score.\n\n(c) The predicted score is 58 + 0.45(40) = 76. The residual is 70 − 76 = −6, so the model overestimated the score by 6 points.\n\n(d) r² = 0.62² ≈ 0.38. About 38% of the variation in scores is explained by the linear relationship with minutes of practice.\n\n(e) Students who have played for more years may practice more each day and also score higher. Their experience, and not the extra minutes, could explain the higher scores.\n\n(f) Because 0.003 is less than 0.05, we reject H₀. There is convincing evidence that the mean score is higher with 45 minutes of daily practice than with 15 for students like these. The students were assigned at random, so other differences between the groups should balance out, and the practice time is the likely cause.\n\n(g) Only to students like the volunteers. They were not chosen at random from all students, and people who volunteer may be more eager than others.",
+    "alternateModel": "In (e), age, private lessons, or interest in music would work, as long as you link it to both variables.",
+    "commonErrors": [
+      "Calling r = 0.62 “62%.” Only r² can be read as a percent of variation.",
+      "Naming a lurking variable in (e) without saying how it affects both practice and scores.",
+      "Mixing up random assignment and random sampling. The first is about cause, and the second is about the population.",
+      "Writing “proves” in (f)."
+    ],
+    "title": "Does practice help?",
+    "headline": "Compare two studies of the same question.",
+    "prompt": "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are made up for practice.)"
+  }
+}

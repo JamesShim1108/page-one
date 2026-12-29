@@ -41,7 +41,10 @@ FRQs use the typed writing engine with `exerciseType: "frq"`. Each has six respo
 
 ## Writing math in plain text
 
-Content is plain text, so write math with Unicode characters and no markup.
+Content is plain text, so write math with Unicode characters and no markup. The page sets it: `(x + 2)/(x − 1)` becomes a stacked fraction, `e^(2x)` a raised exponent, `√(x + 1)` a root with a bar, `log_b` a lowered base, and `lim x→2` or `lim[x → 2]` a limit. `docs/app/math/typeset.js` finds these, and `docs/app/math/notation.js` draws them. The text never changes, so search, copying, and screen readers get the line that you wrote.
+
+- Use parentheses when a line has two readings. `sin x/2`, `1/2(x + 1)`, and `3/4x` keep their slash; `(sin x)/2` and `(1/2)(x + 1)` are set.
+- Units (`m/s`), pairs of letters (`A/B`), `PSAT 8/9`, and directions such as “enter 7/2” keep their slash.
 
 - Minus is `−` (U+2212), not a hyphen, in expressions, tables, and answers. Use `×` or `·` for multiplication, `÷` or a slash for division, `≤`, `≥`, `≠`, `∞`, `→`, `√`, and superscripts such as `x²`, `x³`, and `xⁿ`.
 - Write limits as `lim x→3⁻ r(x) = −∞`, intervals as `(−∞, 3]`, and points as `(2, 4)`.

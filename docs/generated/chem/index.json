@@ -1,0 +1,2068 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what.",
+    "readyTopicCount": 91,
+    "questionCount": 728,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "chem-1-1",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Moles and Molar Mass",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+      },
+      {
+        "id": "chem-1-2",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Mass Spectra of Elements",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How to read an element’s mass spectrum and use it to find the average atomic mass."
+      },
+      {
+        "id": "chem-1-3",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Elemental Composition of Pure Substances",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why a compound always has the same composition, and how to turn mass data into a formula."
+      }
+    ],
+    "firstTopic": {
+      "id": "chem-1-1",
+      "courseId": "chem",
+      "unitId": "chem-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Moles and Molar Mass",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+    },
+    "indexPath": "chem/index.json",
+    "routesPath": "chem/routes.json",
+    "customPracticePath": "chem/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "chem-1",
+      "courseId": "chem",
+      "number": 1,
+      "title": "Atomic Structure and Properties",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+      "quizzes": [
+        {
+          "id": "chem-1-practice",
+          "courseId": "chem",
+          "unitId": "chem-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-1-7",
+              "questionIds": [
+                "chem-1-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-1-1",
+              "questionIds": [
+                "chem-1-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-1-6",
+              "questionIds": [
+                "chem-1-6-q05"
+              ]
+            },
+            {
+              "topicId": "chem-1-3",
+              "questionIds": [
+                "chem-1-3-q07"
+              ]
+            },
+            {
+              "topicId": "chem-1-5",
+              "questionIds": [
+                "chem-1-5-q08"
+              ]
+            },
+            {
+              "topicId": "chem-1-2",
+              "questionIds": [
+                "chem-1-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-1-8",
+              "questionIds": [
+                "chem-1-8-q05"
+              ]
+            },
+            {
+              "topicId": "chem-1-4",
+              "questionIds": [
+                "chem-1-4-q05"
+              ]
+            },
+            {
+              "topicId": "chem-1-7",
+              "questionIds": [
+                "chem-1-7-q08"
+              ]
+            },
+            {
+              "topicId": "chem-1-6",
+              "questionIds": [
+                "chem-1-6-q07"
+              ]
+            },
+            {
+              "topicId": "chem-1-1",
+              "questionIds": [
+                "chem-1-1-q08"
+              ]
+            },
+            {
+              "topicId": "chem-1-5",
+              "questionIds": [
+                "chem-1-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-1-4",
+              "questionIds": [
+                "chem-1-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-1-8",
+              "questionIds": [
+                "chem-1-8-q08"
+              ]
+            },
+            {
+              "topicId": "chem-1-3",
+              "questionIds": [
+                "chem-1-3-q05"
+              ]
+            },
+            {
+              "topicId": "chem-1-2",
+              "questionIds": [
+                "chem-1-2-q06"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-1-1-quiz",
+          "title": "Moles and Molar Mass topic quiz"
+        },
+        {
+          "id": "chem-1-2-quiz",
+          "title": "Mass Spectra of Elements topic quiz"
+        },
+        {
+          "id": "chem-1-3-quiz",
+          "title": "Elemental Composition of Pure Substances topic quiz"
+        },
+        {
+          "id": "chem-1-4-quiz",
+          "title": "Composition of Mixtures topic quiz"
+        },
+        {
+          "id": "chem-1-5-quiz",
+          "title": "Atomic Structure and Electron Configuration topic quiz"
+        },
+        {
+          "id": "chem-1-6-quiz",
+          "title": "Photoelectron Spectroscopy topic quiz"
+        },
+        {
+          "id": "chem-1-7-quiz",
+          "title": "Periodic Trends topic quiz"
+        },
+        {
+          "id": "chem-1-8-quiz",
+          "title": "Valence Electrons and Ionic Compounds topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "chem-1-1",
+        "courseId": "chem",
+        "unitId": "chem-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Moles and Molar Mass",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why chemists count by weighing, and how to move among grams, moles, and particles."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-1-frq-1",
+          "title": "An oxide of iron",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-1-frq-2",
+          "title": "Reading a photoelectron spectrum",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-2",
+      "courseId": "chem",
+      "number": 2,
+      "title": "Compound Structure and Properties",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+      "quizzes": [
+        {
+          "id": "chem-2-practice",
+          "courseId": "chem",
+          "unitId": "chem-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-2-2",
+              "questionIds": [
+                "chem-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "chem-2-5",
+              "questionIds": [
+                "chem-2-5-q03"
+              ]
+            },
+            {
+              "topicId": "chem-2-7",
+              "questionIds": [
+                "chem-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-2-1",
+              "questionIds": [
+                "chem-2-1-q05"
+              ]
+            },
+            {
+              "topicId": "chem-2-6",
+              "questionIds": [
+                "chem-2-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-2-3",
+              "questionIds": [
+                "chem-2-3-q08"
+              ]
+            },
+            {
+              "topicId": "chem-2-4",
+              "questionIds": [
+                "chem-2-4-q04"
+              ]
+            },
+            {
+              "topicId": "chem-2-7",
+              "questionIds": [
+                "chem-2-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-2-2",
+              "questionIds": [
+                "chem-2-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-2-5",
+              "questionIds": [
+                "chem-2-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-2-3",
+              "questionIds": [
+                "chem-2-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-2-6",
+              "questionIds": [
+                "chem-2-6-q03"
+              ]
+            },
+            {
+              "topicId": "chem-2-1",
+              "questionIds": [
+                "chem-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-2-4",
+              "questionIds": [
+                "chem-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-2-7",
+              "questionIds": [
+                "chem-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "chem-2-5",
+              "questionIds": [
+                "chem-2-5-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-2-1-quiz",
+          "title": "Types of Chemical Bonds topic quiz"
+        },
+        {
+          "id": "chem-2-2-quiz",
+          "title": "Intramolecular Force and Potential Energy topic quiz"
+        },
+        {
+          "id": "chem-2-3-quiz",
+          "title": "Structure of Ionic Solids topic quiz"
+        },
+        {
+          "id": "chem-2-4-quiz",
+          "title": "Structure of Metals and Alloys topic quiz"
+        },
+        {
+          "id": "chem-2-5-quiz",
+          "title": "Lewis Diagrams topic quiz"
+        },
+        {
+          "id": "chem-2-6-quiz",
+          "title": "Resonance and Formal Charge topic quiz"
+        },
+        {
+          "id": "chem-2-7-quiz",
+          "title": "VSEPR and Hybridization topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "chem-2-1",
+        "courseId": "chem",
+        "unitId": "chem-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Types of Chemical Bonds",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "How electronegativity separates ionic, polar covalent, nonpolar covalent, and metallic bonds."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-2-frq-1",
+          "title": "Nitrogen in molecules, ions, and solids",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-2-frq-2",
+          "title": "Three carbon–carbon bonds",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-3",
+      "courseId": "chem",
+      "number": 3,
+      "title": "Properties of Substances and Mixtures",
+      "period": "AP Exam weighting 18–22%",
+      "status": "ready",
+      "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+      "quizzes": [
+        {
+          "id": "chem-3-practice",
+          "courseId": "chem",
+          "unitId": "chem-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-3-1",
+              "questionIds": [
+                "chem-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-4",
+              "questionIds": [
+                "chem-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-9",
+              "questionIds": [
+                "chem-3-9-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-2",
+              "questionIds": [
+                "chem-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-13",
+              "questionIds": [
+                "chem-3-13-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-5",
+              "questionIds": [
+                "chem-3-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-7",
+              "questionIds": [
+                "chem-3-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-3",
+              "questionIds": [
+                "chem-3-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-10",
+              "questionIds": [
+                "chem-3-10-q05"
+              ]
+            },
+            {
+              "topicId": "chem-3-6",
+              "questionIds": [
+                "chem-3-6-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-12",
+              "questionIds": [
+                "chem-3-12-q05"
+              ]
+            },
+            {
+              "topicId": "chem-3-8",
+              "questionIds": [
+                "chem-3-8-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-1",
+              "questionIds": [
+                "chem-3-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-4",
+              "questionIds": [
+                "chem-3-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-11",
+              "questionIds": [
+                "chem-3-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-9",
+              "questionIds": [
+                "chem-3-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-3-5",
+              "questionIds": [
+                "chem-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-3-13",
+              "questionIds": [
+                "chem-3-13-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-2",
+              "questionIds": [
+                "chem-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-3-7",
+              "questionIds": [
+                "chem-3-7-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-3-1-quiz",
+          "title": "Intermolecular and Interparticle Forces topic quiz"
+        },
+        {
+          "id": "chem-3-2-quiz",
+          "title": "Properties of Solids topic quiz"
+        },
+        {
+          "id": "chem-3-3-quiz",
+          "title": "Solids, Liquids, and Gases topic quiz"
+        },
+        {
+          "id": "chem-3-4-quiz",
+          "title": "Ideal Gas Law topic quiz"
+        },
+        {
+          "id": "chem-3-5-quiz",
+          "title": "Kinetic Molecular Theory topic quiz"
+        },
+        {
+          "id": "chem-3-6-quiz",
+          "title": "Deviation from Ideal Gas Law topic quiz"
+        },
+        {
+          "id": "chem-3-7-quiz",
+          "title": "Solutions and Mixtures topic quiz"
+        },
+        {
+          "id": "chem-3-8-quiz",
+          "title": "Representations of Solutions topic quiz"
+        },
+        {
+          "id": "chem-3-9-quiz",
+          "title": "Separation of Solutions and Mixtures topic quiz"
+        },
+        {
+          "id": "chem-3-10-quiz",
+          "title": "Solubility topic quiz"
+        },
+        {
+          "id": "chem-3-11-quiz",
+          "title": "Spectroscopy and the Electromagnetic Spectrum topic quiz"
+        },
+        {
+          "id": "chem-3-12-quiz",
+          "title": "Properties of Photons topic quiz"
+        },
+        {
+          "id": "chem-3-13-quiz",
+          "title": "Beer-Lambert Law topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "chem-3-1",
+        "courseId": "chem",
+        "unitId": "chem-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Intermolecular and Interparticle Forces",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "The attractions between particles, where they come from, and how strong they are."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-3-frq-1",
+          "title": "Two gases in one tank",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-3-frq-2",
+          "title": "How purple is it?",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-4",
+      "courseId": "chem",
+      "number": 4,
+      "title": "Chemical Reactions",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+      "quizzes": [
+        {
+          "id": "chem-4-practice",
+          "courseId": "chem",
+          "unitId": "chem-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-4-2",
+              "questionIds": [
+                "chem-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-5",
+              "questionIds": [
+                "chem-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-7",
+              "questionIds": [
+                "chem-4-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-4",
+              "questionIds": [
+                "chem-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-3",
+              "questionIds": [
+                "chem-4-3-q05"
+              ]
+            },
+            {
+              "topicId": "chem-4-6",
+              "questionIds": [
+                "chem-4-6-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-8",
+              "questionIds": [
+                "chem-4-8-q04"
+              ]
+            },
+            {
+              "topicId": "chem-4-1",
+              "questionIds": [
+                "chem-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-4-9",
+              "questionIds": [
+                "chem-4-9-q05"
+              ]
+            },
+            {
+              "topicId": "chem-4-5",
+              "questionIds": [
+                "chem-4-5-q05"
+              ]
+            },
+            {
+              "topicId": "chem-4-2",
+              "questionIds": [
+                "chem-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-4-7",
+              "questionIds": [
+                "chem-4-7-q05"
+              ]
+            },
+            {
+              "topicId": "chem-4-3",
+              "questionIds": [
+                "chem-4-3-q08"
+              ]
+            },
+            {
+              "topicId": "chem-4-8",
+              "questionIds": [
+                "chem-4-8-q08"
+              ]
+            },
+            {
+              "topicId": "chem-4-6",
+              "questionIds": [
+                "chem-4-6-q08"
+              ]
+            },
+            {
+              "topicId": "chem-4-5",
+              "questionIds": [
+                "chem-4-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-4-4",
+              "questionIds": [
+                "chem-4-4-q08"
+              ]
+            },
+            {
+              "topicId": "chem-4-9",
+              "questionIds": [
+                "chem-4-9-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-4-1-quiz",
+          "title": "Introduction for Reactions topic quiz"
+        },
+        {
+          "id": "chem-4-2-quiz",
+          "title": "Net Ionic Equations topic quiz"
+        },
+        {
+          "id": "chem-4-3-quiz",
+          "title": "Representations of Reactions topic quiz"
+        },
+        {
+          "id": "chem-4-4-quiz",
+          "title": "Physical and Chemical Changes topic quiz"
+        },
+        {
+          "id": "chem-4-5-quiz",
+          "title": "Stoichiometry topic quiz"
+        },
+        {
+          "id": "chem-4-6-quiz",
+          "title": "Introduction to Titration topic quiz"
+        },
+        {
+          "id": "chem-4-7-quiz",
+          "title": "Types of Chemical Reactions topic quiz"
+        },
+        {
+          "id": "chem-4-8-quiz",
+          "title": "Introduction to Acid-Base Reactions topic quiz"
+        },
+        {
+          "id": "chem-4-9-quiz",
+          "title": "Oxidation-Reduction (Redox) Reactions topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "chem-4-1",
+        "courseId": "chem",
+        "unitId": "chem-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Introduction for Reactions",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "How to tell from what you see whether a new substance has formed."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-4-frq-1",
+          "title": "A blue solution and a gray metal",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-4-frq-2",
+          "title": "How much acid is in the vinegar?",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-5",
+      "courseId": "chem",
+      "number": 5,
+      "title": "Kinetics",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+      "quizzes": [
+        {
+          "id": "chem-5-practice",
+          "courseId": "chem",
+          "unitId": "chem-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-5-1",
+              "questionIds": [
+                "chem-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-2",
+              "questionIds": [
+                "chem-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-3",
+              "questionIds": [
+                "chem-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-4",
+              "questionIds": [
+                "chem-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-5",
+              "questionIds": [
+                "chem-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-6",
+              "questionIds": [
+                "chem-5-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-7",
+              "questionIds": [
+                "chem-5-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-8",
+              "questionIds": [
+                "chem-5-8-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-9",
+              "questionIds": [
+                "chem-5-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-10",
+              "questionIds": [
+                "chem-5-10-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-11",
+              "questionIds": [
+                "chem-5-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-5-1",
+              "questionIds": [
+                "chem-5-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-2",
+              "questionIds": [
+                "chem-5-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-3",
+              "questionIds": [
+                "chem-5-3-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-4",
+              "questionIds": [
+                "chem-5-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-5",
+              "questionIds": [
+                "chem-5-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-6",
+              "questionIds": [
+                "chem-5-6-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-7",
+              "questionIds": [
+                "chem-5-7-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-8",
+              "questionIds": [
+                "chem-5-8-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-9",
+              "questionIds": [
+                "chem-5-9-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-10",
+              "questionIds": [
+                "chem-5-10-q07"
+              ]
+            },
+            {
+              "topicId": "chem-5-11",
+              "questionIds": [
+                "chem-5-11-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-5-1-quiz",
+          "title": "Reaction Rates topic quiz"
+        },
+        {
+          "id": "chem-5-2-quiz",
+          "title": "Introduction to Rate Law topic quiz"
+        },
+        {
+          "id": "chem-5-3-quiz",
+          "title": "Concentration Changes Over Time topic quiz"
+        },
+        {
+          "id": "chem-5-4-quiz",
+          "title": "Elementary Reactions topic quiz"
+        },
+        {
+          "id": "chem-5-5-quiz",
+          "title": "Collision Model topic quiz"
+        },
+        {
+          "id": "chem-5-6-quiz",
+          "title": "Reaction Energy Profile topic quiz"
+        },
+        {
+          "id": "chem-5-7-quiz",
+          "title": "Introduction to Reaction Mechanisms topic quiz"
+        },
+        {
+          "id": "chem-5-8-quiz",
+          "title": "Reaction Mechanism and Rate Law topic quiz"
+        },
+        {
+          "id": "chem-5-9-quiz",
+          "title": "Pre-Equilibrium Approximation topic quiz"
+        },
+        {
+          "id": "chem-5-10-quiz",
+          "title": "Multistep Reaction Energy Profile topic quiz"
+        },
+        {
+          "id": "chem-5-11-quiz",
+          "title": "Catalysis topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "chem-5-1",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Reaction Rates",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-5-frq-1",
+          "title": "Bleach and a purple dye",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-5-frq-2",
+          "title": "Ozone in two steps",
+          "partCount": 3,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-6",
+      "courseId": "chem",
+      "number": 6,
+      "title": "Thermochemistry",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Follow energy into and out of a system, measure it in a cup, and calculate it from bonds, tables, and other reactions.",
+      "quizzes": [
+        {
+          "id": "chem-6-practice",
+          "courseId": "chem",
+          "unitId": "chem-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-6-1",
+              "questionIds": [
+                "chem-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-2",
+              "questionIds": [
+                "chem-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-3",
+              "questionIds": [
+                "chem-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-4",
+              "questionIds": [
+                "chem-6-4-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-5",
+              "questionIds": [
+                "chem-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-6",
+              "questionIds": [
+                "chem-6-6-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-7",
+              "questionIds": [
+                "chem-6-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-8",
+              "questionIds": [
+                "chem-6-8-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-9",
+              "questionIds": [
+                "chem-6-9-q04"
+              ]
+            },
+            {
+              "topicId": "chem-6-1",
+              "questionIds": [
+                "chem-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-2",
+              "questionIds": [
+                "chem-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-3",
+              "questionIds": [
+                "chem-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-4",
+              "questionIds": [
+                "chem-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-5",
+              "questionIds": [
+                "chem-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-6",
+              "questionIds": [
+                "chem-6-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-7",
+              "questionIds": [
+                "chem-6-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-8",
+              "questionIds": [
+                "chem-6-8-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-9",
+              "questionIds": [
+                "chem-6-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-6-1",
+              "questionIds": [
+                "chem-6-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-2",
+              "questionIds": [
+                "chem-6-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-3",
+              "questionIds": [
+                "chem-6-3-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-4",
+              "questionIds": [
+                "chem-6-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-5",
+              "questionIds": [
+                "chem-6-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-6",
+              "questionIds": [
+                "chem-6-6-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-7",
+              "questionIds": [
+                "chem-6-7-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-8",
+              "questionIds": [
+                "chem-6-8-q07"
+              ]
+            },
+            {
+              "topicId": "chem-6-9",
+              "questionIds": [
+                "chem-6-9-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-6-1-quiz",
+          "title": "Endothermic and Exothermic Processes topic quiz"
+        },
+        {
+          "id": "chem-6-2-quiz",
+          "title": "Energy Diagrams topic quiz"
+        },
+        {
+          "id": "chem-6-3-quiz",
+          "title": "Heat Transfer and Thermal Equilibrium topic quiz"
+        },
+        {
+          "id": "chem-6-4-quiz",
+          "title": "Heat Capacity and Calorimetry topic quiz"
+        },
+        {
+          "id": "chem-6-5-quiz",
+          "title": "Energy of Phase Changes topic quiz"
+        },
+        {
+          "id": "chem-6-6-quiz",
+          "title": "Introduction to Enthalpy of Reaction topic quiz"
+        },
+        {
+          "id": "chem-6-7-quiz",
+          "title": "Bond Enthalpies topic quiz"
+        },
+        {
+          "id": "chem-6-8-quiz",
+          "title": "Enthalpy of Formation topic quiz"
+        },
+        {
+          "id": "chem-6-9-quiz",
+          "title": "Hess’s Law topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "chem-6-1",
+        "courseId": "chem",
+        "unitId": "chem-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Endothermic and Exothermic Processes",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "A hand warmer gets hot. A cold pack gets cold. In both, energy moves, and the direction is what matters."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-6-frq-1",
+          "title": "A cold pack",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-6-frq-2",
+          "title": "Two roads to one number",
+          "partCount": 3,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-7",
+      "courseId": "chem",
+      "number": 7,
+      "title": "Equilibrium",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+      "quizzes": [
+        {
+          "id": "chem-7-practice",
+          "courseId": "chem",
+          "unitId": "chem-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-7-1",
+              "questionIds": [
+                "chem-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-2",
+              "questionIds": [
+                "chem-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-3",
+              "questionIds": [
+                "chem-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-4",
+              "questionIds": [
+                "chem-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-5",
+              "questionIds": [
+                "chem-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-6",
+              "questionIds": [
+                "chem-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-7",
+              "questionIds": [
+                "chem-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-8",
+              "questionIds": [
+                "chem-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-9",
+              "questionIds": [
+                "chem-7-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-10",
+              "questionIds": [
+                "chem-7-10-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-11",
+              "questionIds": [
+                "chem-7-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-12",
+              "questionIds": [
+                "chem-7-12-q06"
+              ]
+            },
+            {
+              "topicId": "chem-7-1",
+              "questionIds": [
+                "chem-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "chem-7-3",
+              "questionIds": [
+                "chem-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "chem-7-5",
+              "questionIds": [
+                "chem-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "chem-7-7",
+              "questionIds": [
+                "chem-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "chem-7-9",
+              "questionIds": [
+                "chem-7-9-q04"
+              ]
+            },
+            {
+              "topicId": "chem-7-11",
+              "questionIds": [
+                "chem-7-11-q04"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-7-1-quiz",
+          "title": "Introduction to Equilibrium topic quiz"
+        },
+        {
+          "id": "chem-7-2-quiz",
+          "title": "Direction of Reversible Reactions topic quiz"
+        },
+        {
+          "id": "chem-7-3-quiz",
+          "title": "Reaction Quotient and Equilibrium Constant topic quiz"
+        },
+        {
+          "id": "chem-7-4-quiz",
+          "title": "Calculating the Equilibrium Constant topic quiz"
+        },
+        {
+          "id": "chem-7-5-quiz",
+          "title": "Magnitude of the Equilibrium Constant topic quiz"
+        },
+        {
+          "id": "chem-7-6-quiz",
+          "title": "Properties of the Equilibrium Constant topic quiz"
+        },
+        {
+          "id": "chem-7-7-quiz",
+          "title": "Calculating Equilibrium Concentrations topic quiz"
+        },
+        {
+          "id": "chem-7-8-quiz",
+          "title": "Representations of Equilibrium topic quiz"
+        },
+        {
+          "id": "chem-7-9-quiz",
+          "title": "Introduction to Le Châtelier’s Principle topic quiz"
+        },
+        {
+          "id": "chem-7-10-quiz",
+          "title": "Reaction Quotient and Le Châtelier’s Principle topic quiz"
+        },
+        {
+          "id": "chem-7-11-quiz",
+          "title": "Introduction to Solubility Equilibria topic quiz"
+        },
+        {
+          "id": "chem-7-12-quiz",
+          "title": "Common-Ion Effect topic quiz"
+        }
+      ],
+      "topicCount": 12,
+      "firstTopic": {
+        "id": "chem-7-1",
+        "courseId": "chem",
+        "unitId": "chem-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Introduction to Equilibrium",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-7-frq-1",
+          "title": "Brown gas, clear gas",
+          "partCount": 6,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-7-frq-2",
+          "title": "How much silver?",
+          "partCount": 3,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-8",
+      "courseId": "chem",
+      "number": 8,
+      "title": "Acids and Bases",
+      "period": "AP Exam weighting 11–15%",
+      "status": "ready",
+      "description": "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+      "quizzes": [
+        {
+          "id": "chem-8-practice",
+          "courseId": "chem",
+          "unitId": "chem-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-8-1",
+              "questionIds": [
+                "chem-8-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-2",
+              "questionIds": [
+                "chem-8-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-3",
+              "questionIds": [
+                "chem-8-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-4",
+              "questionIds": [
+                "chem-8-4-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-5",
+              "questionIds": [
+                "chem-8-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-6",
+              "questionIds": [
+                "chem-8-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-7",
+              "questionIds": [
+                "chem-8-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-8",
+              "questionIds": [
+                "chem-8-8-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-9",
+              "questionIds": [
+                "chem-8-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-10",
+              "questionIds": [
+                "chem-8-10-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-11",
+              "questionIds": [
+                "chem-8-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-8-1",
+              "questionIds": [
+                "chem-8-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-2",
+              "questionIds": [
+                "chem-8-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-3",
+              "questionIds": [
+                "chem-8-3-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-4",
+              "questionIds": [
+                "chem-8-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-5",
+              "questionIds": [
+                "chem-8-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-6",
+              "questionIds": [
+                "chem-8-6-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-7",
+              "questionIds": [
+                "chem-8-7-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-8",
+              "questionIds": [
+                "chem-8-8-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-9",
+              "questionIds": [
+                "chem-8-9-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-10",
+              "questionIds": [
+                "chem-8-10-q07"
+              ]
+            },
+            {
+              "topicId": "chem-8-11",
+              "questionIds": [
+                "chem-8-11-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-8-1-quiz",
+          "title": "Introduction to Acids and Bases topic quiz"
+        },
+        {
+          "id": "chem-8-2-quiz",
+          "title": "pH and pOH of Strong Acids and Bases topic quiz"
+        },
+        {
+          "id": "chem-8-3-quiz",
+          "title": "Weak Acid and Base Equilibria topic quiz"
+        },
+        {
+          "id": "chem-8-4-quiz",
+          "title": "Acid-Base Reactions and Buffers topic quiz"
+        },
+        {
+          "id": "chem-8-5-quiz",
+          "title": "Acid-Base Titrations topic quiz"
+        },
+        {
+          "id": "chem-8-6-quiz",
+          "title": "Molecular Structure of Acids and Bases topic quiz"
+        },
+        {
+          "id": "chem-8-7-quiz",
+          "title": "pH and pKa topic quiz"
+        },
+        {
+          "id": "chem-8-8-quiz",
+          "title": "Properties of Buffers topic quiz"
+        },
+        {
+          "id": "chem-8-9-quiz",
+          "title": "Henderson-Hasselbalch Equation topic quiz"
+        },
+        {
+          "id": "chem-8-10-quiz",
+          "title": "Buffer Capacity topic quiz"
+        },
+        {
+          "id": "chem-8-11-quiz",
+          "title": "pH and Solubility topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "chem-8-1",
+        "courseId": "chem",
+        "unitId": "chem-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Introduction to Acids and Bases",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "The numbers are tiny, so chemists use a logarithm. That is all that pH is."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-8-frq-1",
+          "title": "Aspirin in a flask",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-8-frq-2",
+          "title": "Same pH, different strength",
+          "partCount": 3,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "chem-9",
+      "courseId": "chem",
+      "number": 9,
+      "title": "Thermodynamics and Electrochemistry",
+      "period": "AP Exam weighting 7–9%",
+      "status": "ready",
+      "description": "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+      "quizzes": [
+        {
+          "id": "chem-9-practice",
+          "courseId": "chem",
+          "unitId": "chem-9",
+          "title": "Unit 9 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "chem-9-1",
+              "questionIds": [
+                "chem-9-1-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-2",
+              "questionIds": [
+                "chem-9-2-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-3",
+              "questionIds": [
+                "chem-9-3-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-4",
+              "questionIds": [
+                "chem-9-4-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-5",
+              "questionIds": [
+                "chem-9-5-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-6",
+              "questionIds": [
+                "chem-9-6-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-7",
+              "questionIds": [
+                "chem-9-7-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-8",
+              "questionIds": [
+                "chem-9-8-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-9",
+              "questionIds": [
+                "chem-9-9-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-10",
+              "questionIds": [
+                "chem-9-10-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-11",
+              "questionIds": [
+                "chem-9-11-q06"
+              ]
+            },
+            {
+              "topicId": "chem-9-1",
+              "questionIds": [
+                "chem-9-1-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-2",
+              "questionIds": [
+                "chem-9-2-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-3",
+              "questionIds": [
+                "chem-9-3-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-4",
+              "questionIds": [
+                "chem-9-4-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-5",
+              "questionIds": [
+                "chem-9-5-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-6",
+              "questionIds": [
+                "chem-9-6-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-7",
+              "questionIds": [
+                "chem-9-7-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-8",
+              "questionIds": [
+                "chem-9-8-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-9",
+              "questionIds": [
+                "chem-9-9-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-10",
+              "questionIds": [
+                "chem-9-10-q07"
+              ]
+            },
+            {
+              "topicId": "chem-9-11",
+              "questionIds": [
+                "chem-9-11-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "chem-9-1-quiz",
+          "title": "Introduction to Entropy topic quiz"
+        },
+        {
+          "id": "chem-9-2-quiz",
+          "title": "Absolute Entropy and Entropy Change topic quiz"
+        },
+        {
+          "id": "chem-9-3-quiz",
+          "title": "Gibbs Free Energy and Thermodynamic Favorability topic quiz"
+        },
+        {
+          "id": "chem-9-4-quiz",
+          "title": "Thermodynamic and Kinetic Control topic quiz"
+        },
+        {
+          "id": "chem-9-5-quiz",
+          "title": "Free Energy and Equilibrium topic quiz"
+        },
+        {
+          "id": "chem-9-6-quiz",
+          "title": "Free Energy of Dissolution topic quiz"
+        },
+        {
+          "id": "chem-9-7-quiz",
+          "title": "Coupled Reactions topic quiz"
+        },
+        {
+          "id": "chem-9-8-quiz",
+          "title": "Galvanic (Voltaic) and Electrolytic Cells topic quiz"
+        },
+        {
+          "id": "chem-9-9-quiz",
+          "title": "Cell Potential and Free Energy topic quiz"
+        },
+        {
+          "id": "chem-9-10-quiz",
+          "title": "Cell Potential Under Nonstandard Conditions topic quiz"
+        },
+        {
+          "id": "chem-9-11-quiz",
+          "title": "Electrolysis and Faraday’s Law topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "chem-9-1",
+        "courseId": "chem",
+        "unitId": "chem-9",
+        "order": 1,
+        "code": "9.1",
+        "title": "Introduction to Entropy",
+        "period": "Unit 9",
+        "status": "ready",
+        "summary": "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "chem-9-frq-1",
+          "title": "A copper and lead cell",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "chem-9-frq-2",
+          "title": "When does the rock break down?",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

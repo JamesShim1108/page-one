@@ -174,23 +174,19 @@
 
   /* Quiz navigator: one scrolling row of numbers, compact helper buttons. */
   .question-navigator {
-    padding: 0.75rem;
     margin-bottom: 1rem;
   }
   .question-navigator-grid {
     flex-wrap: nowrap;
     overflow-x: auto;
     padding: 4px 4px 6px;
-    margin: 0.6rem -4px;
+    margin: 0 -4px;
     scrollbar-width: thin;
   }
   .question-nav-item {
     flex: 0 0 auto;
     min-width: 40px;
     min-height: 40px;
-  }
-  .question-navigator-legend {
-    display: none;
   }
   .question-navigator-actions {
     gap: 0.4rem 1rem;
@@ -207,26 +203,12 @@
     text-underline-offset: 3px;
   }
 
-  /* Choices: keep "Eliminate" as a small control beside the choice. */
   .choice-row {
-    grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.35rem;
   }
-  /* Fixed width so "Eliminate" (65px) and "Restore choice" (74px) no
-     longer resize the choice card when toggled; 13px text. */
   .elimination-control {
-    width: 4.5rem;
-    min-width: 0;
-    min-height: 44px;
-    padding: 0.3rem 0.35rem;
-    font-size: var(--text-sm);
-    line-height: 1.2;
-    white-space: normal;
     align-self: start;
     margin-top: 0.35rem;
-  }
-  .elimination-control:disabled {
-    visibility: hidden;
   }
   .elimination-state {
     grid-column: 1 / -1;
@@ -252,6 +234,9 @@
   }
   .question-actions p {
     max-width: none;
+  }
+  .question-prompt {
+    display: none;
   }
   .question-action-buttons {
     display: flex;
@@ -351,35 +336,36 @@
     min-height: 44px;
   }
 
-  /* Lesson/guide section actions (Copy link, Print, Report an issue) and
-     the passage Review row. Problem: buttons at 12.5px with mismatched
-     heights and the report link floating outside the grid. Fix: a
-     two-column grid with equal 44px targets. */
+  /* Lesson/guide section actions (Copy link, Print, Report an issue): one quiet row
+     of 44px-tall text links, so that they do not push the lesson down the page. */
   .reading-heading-actions {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 1.1rem;
     width: 100%;
-    margin-top: 0.5rem;
+    margin: 0;
+  }
+  .reading-section-heading > h2 {
+    margin-bottom: 0.4rem;
   }
   .reading-heading-actions > .reading-section-action,
-  .reading-heading-actions > a.reading-section-action {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    margin: 0;
-    font-size: var(--text-lg);
-    text-decoration: none;
-  }
+  .reading-heading-actions > a.reading-section-action,
   .reading-heading-actions > .report-trigger {
-    grid-column: 1 / -1;
-    justify-self: start;
-    margin: 0;
-    min-height: 44px;
     display: inline-flex;
     align-items: center;
-    font-size: var(--text-lg);
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font-size: var(--text-md);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 0.25em;
   }
   .reading-mark-controls {
     display: grid;
@@ -415,23 +401,23 @@
     margin-bottom: 0.5rem;
   }
 
-  /* Breadcrumbs (Courses / AP World / Unit 1) measured 22px tall. */
+  /* One link up, as in a phone app. The full trail wraps to two lines here. */
+  .breadcrumbs > :not(.crumb-up) {
+    display: none;
+  }
+  .breadcrumbs .crumb-up::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: 0 0.35rem 0 0.15rem;
+    border: solid currentColor;
+    border-width: 0 0 2px 2px;
+    rotate: 45deg;
+  }
   .breadcrumbs a {
     display: inline-flex;
     align-items: center;
     min-height: 40px;
-  }
-
-  /* Home carousel: the pause control sat alone at the far right above the
-     card, with dead space to its left. Center it over the track. */
-  .preview-toolbar {
-    justify-content: center;
-    padding: 0 24px 8px;
-  }
-  /* The empty spacer span plus the 16px gap left the button 8px right of
-     the track's center (button center 203px vs track 195px). */
-  .preview-toolbar > span:empty {
-    display: none;
   }
 
   /* Settings: backup checkboxes are 13x13 and their wrapping labels (the
@@ -470,24 +456,12 @@
     min-width: 0;
   }
 
-  /* Session builder: topic checkboxes are 13x13 inside 26px-tall inline
-     labels, and long titles wrap under the checkbox. */
-  .session-topic-row {
-    padding-top: 0.2rem;
-    padding-bottom: 0.45rem;
-  }
-  .session-topic-row label {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    align-self: stretch;
+  /* Session builder: rows tall enough for a thumb. */
+  .session-unit label,
+  .session-mode label,
+  .session-preference {
     min-height: 44px;
-  }
-  .session-topic-row input {
-    flex: none;
-    width: 18px;
-    height: 18px;
-    margin: 0;
+    padding: 0.55rem 0;
   }
 
   /* Search: the query box and course select inherit 13.76px text, so iOS
@@ -517,22 +491,12 @@
   .quiz-context p {
     font-size: var(--text-md);
   }
-  .quiz-context > span {
-    justify-content: flex-start;
-    align-items: center;
-    gap: 0 0.5rem;
-  }
+  /* The way back is at the top of the page. */
   .quiz-context a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-size: var(--text-md);
+    display: none;
   }
   .quiz-page > .text-link {
     min-height: 44px;
-  }
-  .question-navigator-heading span {
-    font-size: var(--text-sm);
   }
 }
 
@@ -552,8 +516,7 @@
 
 /* Meta and helper text that the component files shrink below 13px at
    phone width (measured at 390px): lesson meta, unit/topic/course row
-   descriptions, and quick-check progress at 12.8px; study-mode eyebrows
-   at 9.6px; stimulus eyebrows at 11.2px; search "Reading match" at
+   descriptions, and quick-check progress at 12.8px; stimulus eyebrows at 11.2px; search "Reading match" at
    12.16px; term status pills at 10.88px; terms counts, hint, source,
    and save notes, reading-settings help, and quiz footnotes at 12.8px.
    Raised to 13px on phones only. */
@@ -561,8 +524,6 @@
   .lesson-meta,
   .unit-row p,
   .topic-row p,
-  .study-mode p,
-  .study-mode .eyebrow,
   .stimulus .eyebrow,
   .quick-shell .quiz-progress,
   .question-actions p,
@@ -605,5 +566,19 @@
   .source-citation,
   .source-note {
     font-size: var(--text-sm);
+  }
+}
+
+/* A graph shrinks with the screen, and its text would shrink with it. */
+@media (max-width: 560px) {
+  .graph-tick {
+    font-size: 15px;
+  }
+  .graph-point-label {
+    font-size: 15px;
+  }
+  .graph-axis-label,
+  .graph-label {
+    font-size: 18px;
   }
 }

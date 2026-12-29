@@ -1,0 +1,36 @@
+// Drawings for AP Calculus. All are original work by Page One. BC uses the same files.
+export const assets = [
+  {
+    id: "calcab-solid-squares",
+    title: "Square slices on the region under a square root",
+    file: "./assets/solid-squares-1000.webp",
+    width: 1000,
+    height: 560,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/solid-squares-640.webp", width: 640, height: 358 }],
+  },
+  {
+    id: "calcab-solid-disc",
+    title: "Disc slices of a solid of revolution",
+    file: "./assets/solid-disc-1000.webp",
+    width: 1000,
+    height: 520,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/solid-disc-640.webp", width: 640, height: 333 }],
+  },
+  {
+    id: "calcab-washer-radii",
+    title: "The two radii of a washer",
+    file: "./assets/washer-radii-1000.webp",
+    width: 1000,
+    height: 520,
+    creator: "Page One",
+    sourceUrl: "https://github.com/JamesShim1108/page-one",
+    license: "Original work by Page One",
+    variants: [{ file: "./assets/washer-radii-640.webp", width: 640, height: 333 }],
+  },
+];

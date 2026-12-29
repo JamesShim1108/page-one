@@ -7,6 +7,7 @@
     "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
     "status": "ready",
     "period": "1491–present",
+    "subject": "History",
     "order": 4,
     "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
     "sourceReview": "ced_review"
@@ -298,6 +299,7 @@
       {
         "id": "apush-3-saq-01",
         "title": "Unit 3 SAQ 01",
+        "topic": "Common Sense and independence",
         "partCount": 3,
         "exerciseType": "saq",
         "availability": "available"
@@ -305,6 +307,7 @@
       {
         "id": "apush-3-saq-02",
         "title": "Unit 3 SAQ 02",
+        "topic": "Debating the Constitution",
         "partCount": 3,
         "exerciseType": "saq",
         "availability": "available"
@@ -312,6 +315,7 @@
       {
         "id": "apush-3-leq-society",
         "title": "LEQ: How much did the Revolution change society?",
+        "topic": "How much did the Revolution change society?",
         "partCount": 2,
         "exerciseType": "leq",
         "availability": "available"
@@ -402,7 +406,7 @@
       }
     ]
   },
-  "contentRevision": "609fc80e24c56e58",
+  "contentRevision": "97f7f1420a0f0815",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-3-8",
@@ -467,6 +471,37 @@
           {
             "type": "paragraph",
             "text": "Nine states had to approve the Constitution for it to take effect. Delaware ratified first, in December 1787, and New Hampshire became the ninth state in June 1788. The large states of Virginia and New York ratified after bitter debates."
+          },
+          {
+            "type": "sort",
+            "title": "Federalist or Anti-Federalist?",
+            "prompt": "Sort each position in the debate over ratification.",
+            "bins": [
+              "Federalist",
+              "Anti-Federalist"
+            ],
+            "items": [
+              {
+                "text": "A stronger central government will protect the nation",
+                "bin": 0,
+                "why": "Federalists supported the new Constitution."
+              },
+              {
+                "text": "The Constitution needs a bill of rights before we accept it",
+                "bin": 1,
+                "why": "The lack of one was a central objection."
+              },
+              {
+                "text": "A large republic can control the effects of factions",
+                "bin": 0,
+                "why": "James Madison made this argument in The Federalist Papers."
+              },
+              {
+                "text": "Power should stay close to the people, in the states",
+                "bin": 1,
+                "why": "Anti-Federalists feared a distant national government."
+              }
+            ]
           }
         ],
         "takeaway": "Federalists argued that a large republic with divided power would protect liberty, while Anti-Federalists feared distant, powerful government."

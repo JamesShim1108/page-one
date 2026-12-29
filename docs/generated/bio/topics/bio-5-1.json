@@ -1,0 +1,516 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-1",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Meiosis",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+  },
+  "framework": null,
+  "contentRevision": "7e425efc5e306675",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-5-1",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Meiosis",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-5-1-homologous-chromosomes",
+        "topicId": "bio-5-1",
+        "term": "Homologous chromosomes",
+        "definition": "A matching pair, one from each parent, that carry the same genes in the same places."
+      },
+      {
+        "id": "bio-5-1-diploid",
+        "topicId": "bio-5-1",
+        "term": "Diploid",
+        "definition": "Having two sets of chromosomes (2n)."
+      },
+      {
+        "id": "bio-5-1-haploid",
+        "topicId": "bio-5-1",
+        "term": "Haploid",
+        "definition": "Having one set of chromosomes (n)."
+      },
+      {
+        "id": "bio-5-1-gamete",
+        "topicId": "bio-5-1",
+        "term": "Gamete",
+        "definition": "A haploid sex cell, such as an egg or a sperm."
+      },
+      {
+        "id": "bio-5-1-synapsis",
+        "topicId": "bio-5-1",
+        "term": "Synapsis",
+        "definition": "The pairing of homologous chromosomes in prophase I."
+      }
+    ],
+    "sections": [
+      {
+        "id": "half",
+        "title": "Why the number has to be cut",
+        "conceptTitle": "Why the number has to be cut",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You have 46 chromosomes: 23 from your mother and 23 from your father. They come in matching pairs. The two members of a pair are called homologous chromosomes. They carry the same genes in the same places, but they may carry different versions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose that eggs and sperm were made by mitosis. Your parents would have given you 92. Your children would have 184. So before fertilization doubles the number, meiosis cuts it in half."
+          },
+          {
+            "type": "table",
+            "caption": "Two words to keep straight",
+            "columns": [
+              "Word",
+              "Means",
+              "In humans"
+            ],
+            "rows": [
+              [
+                "Diploid (2n)",
+                "two sets of chromosomes",
+                "46, in a body cell"
+              ],
+              [
+                "Haploid (n)",
+                "one set",
+                "23, in an egg or a sperm"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Fertilization doubles, and meiosis halves."
+      },
+      {
+        "id": "first",
+        "title": "Meiosis I: the pairs separate",
+        "conceptTitle": "Meiosis I: the pairs separate",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-meiosis",
+            "alt": "A cell with two pairs of chromosomes goes through meiosis. After the DNA is copied, it has four X-shaped chromosomes. In metaphase I, the pairs stand side by side at the middle, and the large pair has traded pieces. The pairs separate into two cells, each with two X-shaped chromosomes and labeled n = 2, already haploid. Then the chromatids separate, and there are four cells, each with two single chromosomes. All four are different.",
+            "caption": "Meiosis in a cell with four chromosomes. Teal ones came from one parent and gold ones from the other. Original drawing by Page One.",
+            "look": {
+              "ask": "When does the cell become haploid?",
+              "answer": "At the end of meiosis I. Each cell then has one chromosome from each pair, even though each chromosome still has two chromatids."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The DNA is copied before meiosis begins. In prophase I, something happens that never happens in mitosis: homologous chromosomes find each other and pair up along their whole length. This is called synapsis. While they are joined, they can trade pieces, which is the subject of the next lesson."
+          },
+          {
+            "type": "paragraph",
+            "text": "In metaphase I, the pairs stand side by side at the middle of the cell. In anaphase I, one member of each pair goes to each end. The sister chromatids stay together."
+          }
+        ],
+        "takeaway": "Pairs come apart in the first division."
+      },
+      {
+        "id": "second",
+        "title": "Meiosis II: the copies separate",
+        "conceptTitle": "Meiosis II: the copies separate",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "There is no more copying. In each of the two cells, the chromosomes line up again, this time in single file. In anaphase II, the proteins that hold the sister chromatids together break down, and the chromatids go to opposite ends."
+          },
+          {
+            "type": "order",
+            "title": "Put meiosis in order",
+            "prompt": "Order the events.",
+            "steps": [
+              "The DNA is copied.",
+              "Homologous chromosomes pair up.",
+              "Homologous chromosomes go to opposite ends.",
+              "Chromosomes line up in single file.",
+              "Sister chromatids go to opposite ends.",
+              "Four haploid cells form."
+            ],
+            "why": "Pairs first, and copies second. If you remember only one thing about meiosis, remember this."
+          }
+        ],
+        "takeaway": "The second division looks like mitosis, but in a haploid cell."
+      },
+      {
+        "id": "compare",
+        "title": "Side by side",
+        "conceptTitle": "Side by side",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Mitosis and meiosis",
+            "columns": [
+              "Feature",
+              "Mitosis",
+              "Meiosis"
+            ],
+            "rows": [
+              [
+                "Copies DNA",
+                "once",
+                "once"
+              ],
+              [
+                "Divides",
+                "once",
+                "twice"
+              ],
+              [
+                "Makes",
+                "2 cells",
+                "4 cells"
+              ],
+              [
+                "Chromosome sets",
+                "same as before",
+                "half as many"
+              ],
+              [
+                "Daughter cells",
+                "identical",
+                "all different"
+              ],
+              [
+                "Pairs up homologous chromosomes",
+                "no",
+                "yes, in prophase I"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Which one is it?",
+            "prompt": "Decide whether each statement is true of mitosis, of meiosis, or of both.",
+            "bins": [
+              "Mitosis only",
+              "Meiosis only",
+              "Both"
+            ],
+            "items": [
+              {
+                "text": "It uses a spindle to move chromosomes.",
+                "bin": 2,
+                "why": "Both need spindle fibers."
+              },
+              {
+                "text": "It heals a cut.",
+                "bin": 0,
+                "why": "New skin cells have to match the old ones."
+              },
+              {
+                "text": "Homologous chromosomes line up as pairs.",
+                "bin": 1,
+                "why": "This takes place in metaphase I."
+              },
+              {
+                "text": "The DNA is copied once beforehand.",
+                "bin": 2,
+                "why": "Both begin after S phase."
+              },
+              {
+                "text": "It makes haploid cells from a diploid cell.",
+                "bin": 1,
+                "why": "It halves the number of sets."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Same tools, different job."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Read a drawing of a dividing cell",
+        "body": "A drawing shows a cell with four X-shaped chromosomes in two side-by-side pairs across the middle.",
+        "transferQuestion": "How can you tell that this is metaphase I and not mitosis?",
+        "feedback": "The chromosomes are in pairs. In mitosis, all four would stand in single file. If you saw single file with only two chromosomes, it would be metaphase II of this same organism."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one.",
+    "minutes": 10,
+    "learningGoals": [
+      "5.1.A Explain how meiosis results in the transmission of chromosomes from one generation to the next.",
+      "5.1.B Describe similarities and differences between the phases and outcomes of mitosis and meiosis."
+    ],
+    "bigIdea": "Copy once, divide twice. The first division separates the pairs, and the second separates the copies.",
+    "context": "Unit 4 ended with mitosis, which makes two cells just like the first. That will not do for making a baby."
+  },
+  "bankPath": "bio/banks/bio-5-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Biology Unit 5 review",
+      "url": "https://fiveable.me/ap-bio/unit-5",
+      "note": "Checked for common mistakes, such as treating a tan or a winter coat as evolution."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Biology Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-meiosis": {
+      "id": "bio-meiosis",
+      "title": "The two divisions of meiosis",
+      "file": "content/ap-biology/assets/meiosis-1000.webp",
+      "width": 1000,
+      "height": 1330,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/meiosis-640.webp",
+          "width": 640,
+          "height": 851
+        }
+      ]
+    }
+  }
+}

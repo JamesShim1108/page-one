@@ -1,0 +1,580 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-14",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 14,
+    "code": "10.14",
+    "title": "Finding Taylor or Maclaurin Series for a Function",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Four series to know by heart. With them, you can build almost everything else."
+  },
+  "framework": null,
+  "contentRevision": "79f46fd582b8e059",
+  "questions": [
+    {
+      "id": "calcbc-10-14-q01",
+      "topicId": "calcbc-10-14",
+      "concept": "four",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which is the Maclaurin series for eˣ?",
+      "choices": [
+        "Σ[n = 0, ∞] xⁿ",
+        "Σ[n = 0, ∞] xⁿ/n!",
+        "Σ[n = 0, ∞] (−1)ⁿxⁿ/n!",
+        "Σ[n = 1, ∞] xⁿ/n"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Every derivative of eˣ at 0 is 1, so each coefficient is 1/n!.",
+      "choiceExplanations": [
+        "This is 1/(1 − x).",
+        "Every derivative of eˣ at 0 is 1, so each coefficient is 1/n!.",
+        "This is e^(−x).",
+        "The denominators are factorials."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What are the derivatives of eˣ at 0?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-10-14-q02",
+      "topicId": "calcbc-10-14",
+      "concept": "four",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Which function has the Maclaurin series x − x³/3! + x⁵/5! − ⋯?",
+      "choices": [
+        "cos x",
+        "eˣ",
+        "1/(1 − x)",
+        "sin x"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Sine is an odd function, so it has only odd powers.",
+      "choiceExplanations": [
+        "Cosine has even powers.",
+        "This has every power, and no minus signs.",
+        "This has no factorials.",
+        "Sine is an odd function, so it has only odd powers."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is the function odd or even?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-10-14-q03",
+      "topicId": "calcbc-10-14",
+      "concept": "four",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the coefficient of x⁴ in the Maclaurin series for cos x?",
+      "choices": [
+        "1/24",
+        "1/4",
+        "0",
+        "−1/24"
+      ],
+      "correctAnswer": 0,
+      "explanation": "cos x = 1 − x²/2! + x⁴/4! − ⋯.",
+      "choiceExplanations": [
+        "cos x = 1 − x²/2! + x⁴/4! − ⋯.",
+        "The denominator is 4!.",
+        "Cosine has even powers, and 4 is even.",
+        "The signs go +, −, +."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write the first three terms that are not 0.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-14-q04",
+      "topicId": "calcbc-10-14",
+      "concept": "sums",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the sum of 1 + 2 + 2²/2! + 2³/3! + ⋯?",
+      "choices": [
+        "2e",
+        "1/(1 − 2)",
+        "e²",
+        "The series diverges."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is Σ xⁿ/n! with x = 2.",
+      "choiceExplanations": [
+        "The 2 is in the place of x, so it goes in the exponent.",
+        "This is not a geometric series. It has factorials.",
+        "It is Σ xⁿ/n! with x = 2.",
+        "The series for eˣ converges for every x."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which of the four series has every power over a factorial?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-14-q05",
+      "topicId": "calcbc-10-14",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "For a function f, f⁽ⁿ⁾(0) = (−1)ⁿ(n + 1)! for every n ≥ 0. Which is the Maclaurin series for f?",
+      "choices": [
+        "Σ[n = 0, ∞] (−1)ⁿ(n + 1)!xⁿ",
+        "Σ[n = 0, ∞] (−1)ⁿxⁿ",
+        "Σ[n = 0, ∞] (−1)ⁿxⁿ/(n + 1)",
+        "Σ[n = 0, ∞] (−1)ⁿ(n + 1)xⁿ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1).",
+      "choiceExplanations": [
+        "Divide each derivative by n!.",
+        "(n + 1)!/n! is n + 1 and not 1.",
+        "The ratio is upside down.",
+        "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide by n!, and simplify the factorials.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-14-q06",
+      "topicId": "calcbc-10-14",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which is the Taylor series for eˣ about x = 1?",
+      "choices": [
+        "Σ[n = 0, ∞] (x − 1)ⁿ/n!",
+        "Σ[n = 0, ∞] e(x − 1)ⁿ/n!",
+        "Σ[n = 0, ∞] eⁿ(x − 1)ⁿ/n!",
+        "Σ[n = 0, ∞] exⁿ/n!"
+      ],
+      "correctAnswer": 1,
+      "explanation": "f⁽ⁿ⁾(1) = e for every n.",
+      "choiceExplanations": [
+        "Every derivative at 1 is e and not 1.",
+        "f⁽ⁿ⁾(1) = e for every n.",
+        "The derivative at 1 is e¹ each time.",
+        "The powers are of (x − 1)."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What are the derivatives of eˣ at x = 1?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-14-q07",
+      "topicId": "calcbc-10-14",
+      "concept": "sums",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A student puts x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and gets −1/2 = 1 + 3 + 9 + ⋯. What went wrong?",
+      "choices": [
+        "1/(1 − 3) is not −1/2.",
+        "The series should alternate.",
+        "The series is equal to the function only for −1 < x < 1.",
+        "The student left out the factorials."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At x = 3, the series diverges, although the function is defined.",
+      "choiceExplanations": [
+        "This part is right.",
+        "Its terms are all powers of x.",
+        "At x = 3, the series diverges, although the function is defined.",
+        "This series has none."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Where does this geometric series converge?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-14-q08",
+      "topicId": "calcbc-10-14",
+      "concept": "sums",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is the sum of 1 − π²/2! + π⁴/4! − π⁶/6! + ⋯?",
+      "choices": [
+        "−1",
+        "1",
+        "e^(−π)",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is the series for cos x with x = π, and cos π = −1.",
+      "choiceExplanations": [
+        "It is the series for cos x with x = π, and cos π = −1.",
+        "This is cos 0.",
+        "That series also has odd powers.",
+        "This is sin π."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Even powers, factorials, and signs that alternate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcbc-10-14-quick",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-14",
+      "title": "Topic 10.14 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcbc-10-14-q01",
+        "calcbc-10-14-q02",
+        "calcbc-10-14-q03"
+      ]
+    },
+    {
+      "id": "calcbc-10-14-quiz",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "topicId": "calcbc-10-14",
+      "title": "Finding Taylor or Maclaurin Series for a Function topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcbc-10-14-q04",
+        "calcbc-10-14-q05",
+        "calcbc-10-14-q06",
+        "calcbc-10-14-q07",
+        "calcbc-10-14-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "four": {
+      "id": "four",
+      "title": "The four to memorize",
+      "section": "four",
+      "topicId": "calcbc-10-14"
+    },
+    "build": {
+      "id": "build",
+      "title": "From derivatives to a series",
+      "section": "build",
+      "topicId": "calcbc-10-14"
+    },
+    "sums": {
+      "id": "sums",
+      "title": "A sum in disguise",
+      "section": "sums",
+      "topicId": "calcbc-10-14"
+    }
+  },
+  "assets": {}
+}

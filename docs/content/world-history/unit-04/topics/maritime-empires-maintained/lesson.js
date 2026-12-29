@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 4.5.
 
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-4-5",
@@ -65,6 +67,33 @@ export const lesson = {
           title: "Cause and effect",
           text: "Indigenous population collapse and the profits of sugar led planters to buy enslaved Africans, which expanded the slave trade and created racially defined slavery in the Americas.",
         },
+        sort(
+          "Which labor system?",
+          "Match each description to a system.",
+          ["Encomienda", "Mit’a", "Chattel slavery", "Hacienda labor"],
+          [
+            [
+              "A Spaniard is granted the labor and tribute of Indigenous people",
+              0,
+              "The grant came with a duty to teach Christianity, which was often ignored.",
+            ],
+            [
+              "A person and their children are held as property for life",
+              2,
+              "Chattel slavery treated people as property and passed from mother to child.",
+            ],
+            [
+              "Spain adapts an Inca system to send workers to the silver mines",
+              1,
+              "The mines of Potosí relied on the mit’a.",
+            ],
+            [
+              "Workers on a large estate are kept there by debt",
+              3,
+              "Haciendas grew as the crown restricted the encomienda.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "The Atlantic slave trade forcibly moved millions and built a racial hierarchy into colonial societies.",

@@ -1,0 +1,553 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-5-3",
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Linear Regression Models",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Give the line an x, and it gives you a guess. Know when the guess is worth having."
+  },
+  "framework": null,
+  "contentRevision": "716a6d59babc7b6b",
+  "questions": [
+    {
+      "id": "stats-5-3-q01",
+      "topicId": "stats-5-3",
+      "concept": "predict",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A model predicts the cost of a pizza, in dollars, from x, its diameter in inches: ŷ = 2 + 0.9x. What cost does it predict for a 14-inch pizza?",
+      "choices": [
+        "$12.60",
+        "$14.60",
+        "$16.90",
+        "$40.60"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ŷ = 2 + 0.9(14) = 2 + 12.6 = 14.60.",
+      "choiceExplanations": [
+        "This leaves out the 2.",
+        "ŷ = 2 + 0.9(14) = 2 + 12.6 = 14.60.",
+        "This adds 14, 2, and 0.9.",
+        "This adds 2 and 0.9 and then multiplies by 14."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Multiply first, and then add.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-5-3-q02",
+      "topicId": "stats-5-3",
+      "concept": "symbols",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "In ŷ = a + bx, what does ŷ stand for?",
+      "choices": [
+        "The observed value of the response",
+        "The mean of the response",
+        "The error in a prediction",
+        "The predicted value of the response"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The hat means “predicted.” Real values are usually a little higher or lower.",
+      "choiceExplanations": [
+        "This is y without the hat.",
+        "This is ȳ.",
+        "This is the residual.",
+        "The hat means “predicted.” Real values are usually a little higher or lower."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does the hat tell you?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-5-3-q03",
+      "topicId": "stats-5-3",
+      "concept": "range",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "What is extrapolation?",
+      "choices": [
+        "Making a prediction for an x outside the data",
+        "Leaving out a point that does not fit",
+        "Drawing a line through every point",
+        "Making a prediction with x equal to the mean"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The pattern may not continue beyond the values that you have.",
+      "choiceExplanations": [
+        "The pattern may not continue beyond the values that you have.",
+        "This is a choice about the data.",
+        "A regression line seldom does this.",
+        "This is inside the data."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "“Extra-” means outside. Outside of what?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-5-3-q04",
+      "topicId": "stats-5-3",
+      "concept": "range",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A model for the height of children was made with ages from 2 to 10. It predicts a height of 11 feet for a person of 45. What went wrong?",
+      "choices": [
+        "The slope should have been negative",
+        "The arithmetic must be wrong",
+        "The age of 45 is far beyond the data",
+        "The model should have used weight"
+      ],
+      "correctAnswer": 2,
+      "explanation": "People do not keep growing at the rate of a child. This is extrapolation.",
+      "choiceExplanations": [
+        "Children do grow taller with age.",
+        "The line really gives such a value.",
+        "People do not keep growing at the rate of a child. This is extrapolation.",
+        "This would not fix the problem."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare 45 with the ages that were used.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-5-3-q05",
+      "topicId": "stats-5-3",
+      "concept": "predict",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A model predicts the time of a race, in minutes, from weeks of training: ŷ = 62 − 1.5x. How much lower is the predicted time after 8 weeks than after 4 weeks?",
+      "choices": [
+        "1.5 minutes",
+        "12 minutes",
+        "50 minutes",
+        "6 minutes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Four more weeks change the prediction by 4(−1.5) = −6 minutes.",
+      "choiceExplanations": [
+        "This is the change for one week.",
+        "This is the change from week 0 to week 8.",
+        "This is the predicted time at 8 weeks.",
+        "Four more weeks change the prediction by 4(−1.5) = −6 minutes."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "How many weeks apart are they?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-5-3-q06",
+      "topicId": "stats-5-3",
+      "concept": "range",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A model was made from the data in the table. For which size is a prediction interpolation?",
+      "choices": [
+        "200 square feet",
+        "900 square feet",
+        "5,000 square feet",
+        "2,500 square feet"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sizes go from 450 to 1,600 square feet, and 900 is between them.",
+      "choiceExplanations": [
+        "This is smaller than any in the data.",
+        "The sizes go from 450 to 1,600 square feet, and 900 is between them.",
+        "This is far outside of the data.",
+        "This is larger than any in the data."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the smallest and the largest x in the table.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The data for a model of rent (made up for practice)",
+          "columns": [
+            "Size (square feet)",
+            "Rent"
+          ],
+          "rows": [
+            [
+              "450",
+              "$1,180"
+            ],
+            [
+              "620",
+              "$1,560"
+            ],
+            [
+              "800",
+              "$1,790"
+            ],
+            [
+              "1,100",
+              "$2,410"
+            ],
+            [
+              "1,600",
+              "$3,250"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-5-3-q07",
+      "topicId": "stats-5-3",
+      "concept": "symbols",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A model is ŷ = 30 + 4x. For which x does it predict 78?",
+      "choices": [
+        "9.6",
+        "27",
+        "12",
+        "342"
+      ],
+      "correctAnswer": 2,
+      "explanation": "78 = 30 + 4x, so 48 = 4x and x = 12.",
+      "choiceExplanations": [
+        "This leaves out part of the subtraction.",
+        "This adds 30 and 78 and divides by 4.",
+        "78 = 30 + 4x, so 48 = 4x and x = 12.",
+        "This puts 78 in for x."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put 78 in place of ŷ, and solve.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-5-3-q08",
+      "topicId": "stats-5-3",
+      "concept": "predict",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Two students use the same model to predict a score for 5 hours of study. The model gives 81. One of them studied for 5 hours and scored 74. What does this show?",
+      "choices": [
+        "Real scores vary around the prediction",
+        "The student did not really study for 5 hours",
+        "The slope should be made smaller",
+        "The model is wrong and should be thrown away"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A model gives the predicted value for a given x. Single values are scattered above and below the line.",
+      "choiceExplanations": [
+        "A model gives the predicted value for a given x. Single values are scattered above and below the line.",
+        "Nothing shows this.",
+        "One point does not decide the slope.",
+        "Every model misses some points."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Does a prediction promise a result for each person?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-5-3-quick",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-3",
+      "title": "Topic 5.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-5-3-q01",
+        "stats-5-3-q02",
+        "stats-5-3-q03"
+      ]
+    },
+    {
+      "id": "stats-5-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-3",
+      "title": "Linear Regression Models topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-5-3-q04",
+        "stats-5-3-q05",
+        "stats-5-3-q06",
+        "stats-5-3-q07",
+        "stats-5-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "symbols": {
+      "id": "symbols",
+      "title": "The hat matters",
+      "section": "symbols",
+      "topicId": "stats-5-3"
+    },
+    "predict": {
+      "id": "predict",
+      "title": "Make a prediction",
+      "section": "predict",
+      "topicId": "stats-5-3"
+    },
+    "range": {
+      "id": "range",
+      "title": "Inside or outside?",
+      "section": "range",
+      "topicId": "stats-5-3"
+    }
+  },
+  "assets": {}
+}

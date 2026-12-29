@@ -1,0 +1,170 @@
+import { bank as build, question, stimulus, graph } from "../../../kit.js";
+
+export const bank = build("3.2", [
+  question(
+    "define",
+    2,
+    "easy",
+    "You push a crate 6 m across a floor with a horizontal force of 50 N. How much work do you do on the crate?",
+    [
+      ["8.3 J", "This divides the force by the distance."],
+      ["300 J", null],
+      ["3,000 J", "This multiplies by 10 as well. The weight is not in this problem."],
+      ["0 J", "The force has the direction of the motion, so it does work."],
+    ],
+    "A",
+    "W = Fd = 50(6) = 300 J.",
+    "The force points along the motion.",
+  ),
+  question(
+    "define",
+    3,
+    "easy",
+    "A waiter carries a tray across a level room at a constant velocity. How much work does the upward force of his hand do on the tray?",
+    [
+      [
+        "Positive work, because he gets tired",
+        "Tired muscles do not mean that energy goes into the tray.",
+      ],
+      [
+        "Negative work, because gravity pulls the tray down",
+        "The question is about his hand. Its force is up, and the motion is sideways.",
+      ],
+      [
+        "Positive work, because the tray moves",
+        "The force has to have a part along the motion.",
+      ],
+      ["No work, because the force is at a right angle to the motion", null],
+    ],
+    "B",
+    "cos 90° = 0. The upward force does not change the energy of the tray.",
+    "What is the angle between the force and the displacement?",
+  ),
+  question(
+    "theorem",
+    2,
+    "medium",
+    "A 3 kg block slides at 4 m/s. A net force does 30 J of work on it. What is its new speed?",
+    [
+      ["6.0 m/s", null],
+      ["14 m/s", "This adds 10 to the first speed. Add energies, not speeds."],
+      ["8.5 m/s", "This adds 4.5 m/s to the first speed. Speeds do not add in this way."],
+      ["4.5 m/s", "This uses only the 30 J. The block had kinetic energy already."],
+    ],
+    "D",
+    "K₀ = ½(3)(16) = 24 J. K = 24 + 30 = 54 J, so v² = 36, and v = 6.0 m/s.",
+    "Find the first kinetic energy, and then add the work.",
+  ),
+  question(
+    "area",
+    2,
+    "medium",
+    "What is the net work on the cart from x = 0 to x = 8 m?",
+    [
+      ["60 J", "This counts the area below the axis as positive."],
+      ["80 J", "This is 10 N × 8 m, but the force does not stay at 10 N."],
+      ["40 J", null],
+      ["50 J", "This stops at 6 m. The force does negative work after that."],
+    ],
+    "B",
+    "The areas are 40 J from 0 to 4 m, 10 J from 4 to 6 m, and −10 J from 6 to 8 m. The sum is 40 J.",
+    "Split the area into three parts, and give each a sign.",
+    stimulus(
+      graph(
+        "Net force on a cart along its path",
+        "A graph of net force against position. The force is a constant 10 N from 0 to 4 m, falls in a straight line to 0 at 6 m, and continues down to −10 N at 8 m.",
+        [0, 9],
+        [-12, 14],
+        {
+          height: 290,
+          ticks: { x: 1, y: 4 },
+          axisLabels: { x: "x (m)", y: "F (N)" },
+          segments: [
+            { from: [0, 10], to: [4, 10] },
+            { from: [4, 10], to: [8, -10] },
+          ],
+          points: [{ at: [4, 10] }, { at: [6, 0] }, { at: [8, -10] }],
+          interactive: false,
+        },
+      ),
+    ),
+  ),
+  question(
+    "paths",
+    3,
+    "medium",
+    "A hiker walks from a camp to a peak by a steep, short path. Another hiker with the same mass takes a long, gentle path between the same two points. How does the work done by gravity compare?",
+    [
+      [
+        "It is larger in size for the steep path, because the slope is steeper.",
+        "A steeper slope is shorter. The two effects cancel.",
+      ],
+      [
+        "It is larger in size for the long path, because the distance is greater.",
+        "That would be true for friction, but not for gravity.",
+      ],
+      [
+        "It is zero for both, because they start and end at rest.",
+        "The net work is zero. Gravity alone does negative work.",
+      ],
+      ["It is the same, because the change in height is the same.", null],
+    ],
+    "C",
+    "Gravity is conservative, so its work depends only on the start and the end.",
+    "Is gravity a conservative force?",
+  ),
+  question(
+    "theorem",
+    3,
+    "medium",
+    "You lift a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
+    [
+      [
+        "Positive, because the book gains height",
+        "Your work is positive. The net work includes the work of gravity.",
+      ],
+      ["Zero, because the kinetic energy does not change", null],
+      [
+        "It depends on how high the shelf is.",
+        "The height changes the size of each work, but not their sum.",
+      ],
+      [
+        "Negative, because gravity acts against the motion",
+        "Gravity does negative work, but you do just as much positive work.",
+      ],
+    ],
+    "A",
+    "W_net = ΔK = 0. Your positive work and the negative work of gravity cancel.",
+    "Which change does the net work equal?",
+  ),
+  question(
+    "define",
+    2,
+    "medium",
+    "A child pulls a 5 kg sled 20 m with a force of 30 N at 37° above the horizontal. (cos 37° = 0.80, sin 37° = 0.60) Friction on the sled is 10 N. What is the net work on the sled?",
+    [
+      ["480 J", "This is the work of the child alone."],
+      ["400 J", "This leaves out the angle: (30 − 10)(20)."],
+      ["280 J", null],
+      ["160 J", "This uses the sine in place of the cosine."],
+    ],
+    "D",
+    "The child does 30(0.80)(20) = 480 J, and friction does −10(20) = −200 J. The sum is 280 J.",
+    "Find the work of each force with its sign, and then add.",
+  ),
+  question(
+    "theorem",
+    2,
+    "hard",
+    "A car that skids at 15 m/s stops in 20 m. On the same road, how far does it skid from 30 m/s? The friction is the same.",
+    [
+      ["80 m", null],
+      ["60 m", "This is the additional distance, not the total."],
+      ["30 m", "This adds the speeds in place of comparing the energies."],
+      ["40 m", "The distance grows with the square of the speed."],
+    ],
+    "D",
+    "F_f d = ½mv². Twice the speed gives 4 times the kinetic energy, so the distance is 4 × 20 = 80 m.",
+    "Compare the kinetic energies that friction has to remove.",
+  ),
+]);

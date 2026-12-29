@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-3",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 3,
+    "code": "8.3",
+    "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "People come in, people go out, and you want to know how many are in the room."
+  },
+  "framework": null,
+  "contentRevision": "b5e96328a1414d1c",
+  "questions": [
+    {
+      "id": "calcab-8-3-q01",
+      "topicId": "calcab-8-3",
+      "concept": "meaning",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "W′(t) is the rate, in pounds per week, at which a puppy gains weight. What does ∫[0, 8] W′(t) dt represent?",
+      "choices": [
+        "The puppy’s weight, in pounds, at the age of 8 weeks",
+        "The number of pounds that it gains in the first 8 weeks",
+        "The rate, in pounds per week, at which it gains at 8 weeks",
+        "The puppy’s average weight over the first 8 weeks"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The integral of a rate of change is the net change.",
+      "choiceExplanations": [
+        "This would need the weight at the start as well.",
+        "The integral of a rate of change is the net change.",
+        "This is W′(8).",
+        "An average would need a division by 8."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Units: pounds per week times weeks gives pounds.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-3-q02",
+      "topicId": "calcab-8-3",
+      "concept": "start",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "A tank holds 50 liters at t = 0, and water enters at a rate of R(t) liters per hour. Which expression gives the amount at t = 6?",
+      "choices": [
+        "∫[0, 6] R(t) dt",
+        "50 + R(6)",
+        "50R(6)",
+        "50 + ∫[0, 6] R(t) dt"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The amount is what was there plus the change.",
+      "choiceExplanations": [
+        "This leaves out the water that was there at the start.",
+        "R(6) is a rate and not an amount.",
+        "This multiplies an amount by a rate.",
+        "The amount is what was there plus the change."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Start value plus net change.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-3-q03",
+      "topicId": "calcab-8-3",
+      "concept": "in-out",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "People enter a museum at a rate of E(t) and leave at a rate of L(t), both in people per hour. The museum is empty at t = 0. Which expression gives the number inside at t = 3?",
+      "choices": [
+        "∫[0, 3] (E(t) − L(t)) dt",
+        "∫[0, 3] (E(t) + L(t)) dt",
+        "∫[0, 3] E(t) dt",
+        "E(3) − L(3)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The number changes at a rate of E − L, and the integral adds up the change.",
+      "choiceExplanations": [
+        "The number changes at a rate of E − L, and the integral adds up the change.",
+        "People who leave make the number smaller.",
+        "This counts everyone who has entered, even those who have left.",
+        "This is how fast the number is changing at t = 3."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "In minus out, added up over time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-8-3-q04",
+      "topicId": "calcab-8-3",
+      "concept": "in-out",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "People enter a museum at a rate of E(t) = 200 − 20t and leave at a rate of L(t) = 30t, both in people per hour, for 0 ≤ t ≤ 10. The museum is empty at t = 0. When is the number of people inside greatest?",
+      "choices": [
+        "t = 0",
+        "t = 10",
+        "t = 4",
+        "t = 5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The number rises while E > L. The rates are equal when 200 − 20t = 30t, so t = 4, and after that more leave than enter.",
+      "choiceExplanations": [
+        "The museum is empty then.",
+        "By then, people have been leaving faster than they enter for a long time.",
+        "The number rises while E > L. The rates are equal when 200 − 20t = 30t, so t = 4, and after that more leave than enter.",
+        "Set the two rates equal: 200 = 50t."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "When does the number stop rising?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-3-q05",
+      "topicId": "calcab-8-3",
+      "concept": "in-out",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "People enter a museum at a rate of E(t) = 200 − 20t and leave at a rate of L(t) = 30t, both in people per hour. If it is empty at t = 0, how many people are inside at t = 4?",
+      "choices": [
+        "0",
+        "640",
+        "240",
+        "400"
+      ],
+      "correctAnswer": 3,
+      "explanation": "∫[0, 4] (200 − 50t) dt = 800 − 400 = 400.",
+      "choiceExplanations": [
+        "This is the rate of change at t = 4.",
+        "This is the number who have entered.",
+        "This is the number who have left.",
+        "∫[0, 4] (200 − 50t) dt = 800 − 400 = 400."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Integrate the difference of the two rates.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-3-q06",
+      "topicId": "calcab-8-3",
+      "concept": "meaning",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Oil leaks from a pipe at a rate of r(t) gallons per hour, and r is decreasing. Which statement about ∫[0, 5] r(t) dt is true?",
+      "choices": [
+        "It is the rate at which the leak slows down.",
+        "It is the amount that leaks out in the first 5 hours.",
+        "It is exactly equal to 5r(5), the rate times the time.",
+        "It is the amount of oil that is left in the pipe after 5 hours."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The integral of a rate is a total. This one is in gallons.",
+      "choiceExplanations": [
+        "This would be r′.",
+        "The integral of a rate is a total. This one is in gallons.",
+        "Since r is decreasing, the integral is greater than this.",
+        "The integral counts the oil that has leaked out."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What are its units?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-3-q07",
+      "topicId": "calcab-8-3",
+      "concept": "start",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "The temperature of an oven rises at a rate of T′(t) = 40e^(−t/5) degrees per minute. It is 70 degrees at t = 0. What temperature does it approach as t grows?",
+      "choices": [
+        "200 degrees",
+        "110 degrees",
+        "270 degrees",
+        "It rises without any limit."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rise from 0 to t is 200(1 − e^(−t/5)), which approaches 200. 70 + 200 = 270.",
+      "choiceExplanations": [
+        "This is the total rise. Add the starting temperature.",
+        "This adds only the first rate, 40.",
+        "The rise from 0 to t is 200(1 − e^(−t/5)), which approaches 200. 70 + 200 = 270.",
+        "The rate falls quickly enough for the total to stay finite."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the rise from 0 to t, and let t grow.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-3-q08",
+      "topicId": "calcab-8-3",
+      "concept": "start",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "A reservoir holds 800 million gallons at t = 3 days. Its volume changes at a rate of V′(t). Which expression gives the volume at t = 1?",
+      "choices": [
+        "800 − ∫[1, 3] V′(t) dt",
+        "∫[1, 3] V′(t) dt",
+        "800 − V′(1)",
+        "800 + ∫[1, 3] V′(t) dt"
+      ],
+      "correctAnswer": 0,
+      "explanation": "V(3) = V(1) + ∫[1, 3] V′(t) dt, so V(1) = 800 − ∫[1, 3] V′(t) dt.",
+      "choiceExplanations": [
+        "V(3) = V(1) + ∫[1, 3] V′(t) dt, so V(1) = 800 − ∫[1, 3] V′(t) dt.",
+        "This is only the change.",
+        "V′(1) is a rate at one moment.",
+        "This adds the change that is still to come."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Write the usual equation for V(3), and solve it for V(1).",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-8-3-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-3",
+      "title": "Topic 8.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-8-3-q01",
+        "calcab-8-3-q02",
+        "calcab-8-3-q03"
+      ]
+    },
+    {
+      "id": "calcab-8-3-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-3",
+      "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-8-3-q04",
+        "calcab-8-3-q05",
+        "calcab-8-3-q06",
+        "calcab-8-3-q07",
+        "calcab-8-3-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "meaning": {
+      "id": "meaning",
+      "title": "What the integral says",
+      "section": "meaning",
+      "topicId": "calcab-8-3"
+    },
+    "start": {
+      "id": "start",
+      "title": "Do not forget the start",
+      "section": "start",
+      "topicId": "calcab-8-3"
+    },
+    "in-out": {
+      "id": "in-out",
+      "title": "In and out",
+      "section": "in-out",
+      "topicId": "calcab-8-3"
+    }
+  },
+  "assets": {}
+}

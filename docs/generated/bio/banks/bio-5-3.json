@@ -1,0 +1,695 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-3",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A monk counted peas for eight years. You will need his ratios, two rules of probability, and one test to see whether your own numbers fit."
+  },
+  "framework": null,
+  "contentRevision": "e6aa2dcd3f97d6f3",
+  "questions": [
+    {
+      "id": "bio-5-3-q01",
+      "topicId": "bio-5-3",
+      "concept": "pea",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In pea plants, purple flowers (P) are dominant to white (p). What color are the flowers of a plant with the genotype Pp?",
+      "choices": [
+        "White",
+        "Purple",
+        "Half of its flowers are purple and half are white",
+        "Pale purple"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The dominant allele hides the recessive one in a heterozygote.",
+      "choiceExplanations": [
+        "One dominant allele is enough to give the dominant trait.",
+        "The dominant allele hides the recessive one in a heterozygote.",
+        "Every cell of the plant has the same genotype.",
+        "A blend would mean incomplete dominance."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which allele shows when both are present?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-3-q02",
+      "topicId": "bio-5-3",
+      "concept": "pea",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "Two Pp plants are crossed. What share of the offspring should have white flowers?",
+      "choices": [
+        "1/2",
+        "None of them",
+        "3/4",
+        "1/4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each parent gives p half of the time. 1/2 × 1/2 = 1/4 of the offspring are pp.",
+      "choiceExplanations": [
+        "This is the share that are Pp.",
+        "Each parent carries one p.",
+        "This is the share with purple flowers.",
+        "Each parent gives p half of the time. 1/2 × 1/2 = 1/4 of the offspring are pp."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the chance that both parents give p?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q03",
+      "topicId": "bio-5-3",
+      "concept": "odds",
+      "difficulty": "easy",
+      "skill": "data-analysis",
+      "prompt": "Parents with the genotypes AaBb and AaBb have a child. The two genes are on different chromosomes. What is the chance that the child is aabb?",
+      "choices": [
+        "1/16",
+        "1/8",
+        "9/16",
+        "1/4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The chance of aa is 1/4, and the chance of bb is 1/4. “And” means multiply: 1/16.",
+      "choiceExplanations": [
+        "The chance of aa is 1/4, and the chance of bb is 1/4. “And” means multiply: 1/16.",
+        "Multiply 1/4 by 1/4.",
+        "This is the chance of showing both dominant traits.",
+        "This is the chance of aa alone."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Work out each gene by itself, and then multiply.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q04",
+      "topicId": "bio-5-3",
+      "concept": "pea",
+      "difficulty": "medium",
+      "skill": "questions-and-methods",
+      "prompt": "A gardener has a pea plant with purple flowers and wants to know whether it is PP or Pp. Which cross would tell her most clearly?",
+      "choices": [
+        "Cross it with a PP plant.",
+        "Cross it with a plant of unknown genotype.",
+        "Cross it with a pp plant.",
+        "Let two pp plants pollinate each other."
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is a test cross. If the plant is PP, all of the offspring are purple. If it is Pp, about half are white.",
+      "choiceExplanations": [
+        "All of the offspring would be purple, whatever the plant is.",
+        "You could not tell which parent had caused the result.",
+        "This is a test cross. If the plant is PP, all of the offspring are purple. If it is Pp, about half are white.",
+        "The plant in question would not take part."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Choose a partner that cannot hide anything.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-5-3-q05",
+      "topicId": "bio-5-3",
+      "concept": "tree",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Look at the pedigree. How is the trait most likely inherited?",
+      "choices": [
+        "Autosomal dominant",
+        "Y-linked",
+        "X-linked recessive",
+        "Autosomal recessive"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Neither parent has the trait, so both must carry a hidden allele. A daughter has it and her father does not, so it is not X-linked.",
+      "choiceExplanations": [
+        "Two parents without the trait have a child who has it.",
+        "A daughter has the trait, and daughters have no Y chromosome.",
+        "The daughter who has it would need a father who has it too.",
+        "Neither parent has the trait, so both must carry a hidden allele. A daughter has it and her father does not, so it is not X-linked."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "First ask whether it can be hidden. Then ask whether the father’s X could hide it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "bio-pedigree-recessive",
+          "alt": "A pedigree with three generations. In the first generation, a man and a woman are both unshaded. They have three children: an unshaded son, an unshaded daughter, and a shaded daughter. The shaded daughter and an unshaded man have two children, a son and a daughter, both unshaded.",
+          "caption": "Squares are males, and circles are females. A shaded shape is a person who has the trait. Original drawing by Page One."
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-5-3-q06",
+      "topicId": "bio-5-3",
+      "concept": "tree",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "The son in the second generation does not have the trait. What is the chance that he carries the allele?",
+      "choices": [
+        "1/4",
+        "2/3",
+        "1/2",
+        "1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The parents are Aa and Aa. Of the outcomes AA, Aa, and Aa, two are carriers. The outcome aa is ruled out.",
+      "choiceExplanations": [
+        "This is the chance of having the trait, before you know that he does not.",
+        "The parents are Aa and Aa. Of the outcomes AA, Aa, and Aa, two are carriers. The outcome aa is ruled out.",
+        "You know that he is not aa, so leave that outcome out.",
+        "He may be AA."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Cross out the box that you know is not his.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "image",
+          "assetId": "bio-pedigree-recessive",
+          "alt": "A pedigree with three generations. In the first generation, a man and a woman are both unshaded. They have three children: an unshaded son, an unshaded daughter, and a shaded daughter. The shaded daughter and an unshaded man have two children, a son and a daughter, both unshaded.",
+          "caption": "Squares are males, and circles are females. A shaded shape is a person who has the trait. Original drawing by Page One."
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q07",
+      "topicId": "bio-5-3",
+      "concept": "chi",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "What are the expected numbers for this cross if the ratio is 3 to 1?",
+      "choices": [
+        "75 round and 25 wrinkled",
+        "100 round and 100 wrinkled",
+        "150 round and 50 wrinkled",
+        "140 round and 60 wrinkled"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are 200 seeds. 3/4 of 200 is 150, and 1/4 of 200 is 50.",
+      "choiceExplanations": [
+        "These are percentages. Use the total number of seeds.",
+        "This is a ratio of 1 to 1.",
+        "There are 200 seeds. 3/4 of 200 is 150, and 1/4 of 200 is 50.",
+        "These are the observed numbers."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Start with the total, and split it into four parts.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Seeds from a cross of two plants that are both Rr (data made up for practice)",
+          "columns": [
+            "Seeds",
+            "Observed"
+          ],
+          "rows": [
+            [
+              "Round",
+              "140"
+            ],
+            [
+              "Wrinkled",
+              "60"
+            ],
+            [
+              "Total",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q08",
+      "topicId": "bio-5-3",
+      "concept": "chi",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "Calculate chi-square for these data, with an expected ratio of 3 to 1.",
+      "choices": [
+        "2.67",
+        "20",
+        "0.67",
+        "4.29"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(140 − 150)² ÷ 150 = 0.67, and (60 − 50)² ÷ 50 = 2.00. Together, they make 2.67.",
+      "choiceExplanations": [
+        "(140 − 150)² ÷ 150 = 0.67, and (60 − 50)² ÷ 50 = 2.00. Together, they make 2.67.",
+        "Square each difference, and divide by the expected number.",
+        "This is only the first term. Add the second.",
+        "Divide by the expected numbers and not the observed ones."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "For each group, square the difference and divide by what you expected.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Seeds from a cross of two plants that are both Rr (data made up for practice)",
+          "columns": [
+            "Seeds",
+            "Observed"
+          ],
+          "rows": [
+            [
+              "Round",
+              "140"
+            ],
+            [
+              "Wrinkled",
+              "60"
+            ],
+            [
+              "Total",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q09",
+      "topicId": "bio-5-3",
+      "concept": "chi",
+      "difficulty": "hard",
+      "skill": "data-analysis",
+      "prompt": "Chi-square for these data is 2.67. With 1 degree of freedom, the critical value at p = 0.05 is 3.84. What should you conclude?",
+      "choices": [
+        "Reject the hypothesis, because 2.67 is not 0",
+        "Do not reject the hypothesis of a 3 to 1 ratio.",
+        "Reject the hypothesis, because 2.67 is less than 3.84",
+        "The 3 to 1 ratio has been proved."
+      ],
+      "correctAnswer": 1,
+      "explanation": "2.67 is less than 3.84, so a difference of this size could easily happen by chance.",
+      "choiceExplanations": [
+        "Some difference is expected by chance.",
+        "2.67 is less than 3.84, so a difference of this size could easily happen by chance.",
+        "You reject when the value is greater than the critical value.",
+        "A test cannot prove a hypothesis. It can only fail to reject one."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is the number bigger or smaller than the critical value?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Seeds from a cross of two plants that are both Rr (data made up for practice)",
+          "columns": [
+            "Seeds",
+            "Observed"
+          ],
+          "rows": [
+            [
+              "Round",
+              "140"
+            ],
+            [
+              "Wrinkled",
+              "60"
+            ],
+            [
+              "Total",
+              "200"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-3-q10",
+      "topicId": "bio-5-3",
+      "concept": "odds",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Two plants, both RrYy, are crossed. Of 160 offspring, about 120 show both dominant traits and about 40 show both recessive traits. What is the best explanation?",
+      "choices": [
+        "The genes assort independently.",
+        "Both genes are on the Y chromosome.",
+        "The dominant alleles are often lost during meiosis in these plants.",
+        "The two genes are very close together on one chromosome."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The two traits always go together, in a ratio of 3 to 1, as one gene would. The alleles are passed on as a unit.",
+      "choiceExplanations": [
+        "You would then expect 9:3:3:1, with four groups.",
+        "Nothing here ties the traits to sex.",
+        "Three-quarters of the offspring show them.",
+        "The two traits always go together, in a ratio of 3 to 1, as one gene would. The alleles are passed on as a unit."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "You expected four kinds of offspring. What would make two of them disappear?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-5-3-quick",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-3",
+      "title": "Topic 5.3 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-5-3-q01",
+        "bio-5-3-q02",
+        "bio-5-3-q03"
+      ]
+    },
+    {
+      "id": "bio-5-3-quiz",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-3",
+      "title": "Mendelian Genetics topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-5-3-q04",
+        "bio-5-3-q05",
+        "bio-5-3-q06",
+        "bio-5-3-q07",
+        "bio-5-3-q08",
+        "bio-5-3-q09",
+        "bio-5-3-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "pea": {
+      "id": "pea",
+      "title": "One gene",
+      "section": "pea",
+      "topicId": "bio-5-3"
+    },
+    "odds": {
+      "id": "odds",
+      "title": "Two genes, two rules",
+      "section": "odds",
+      "topicId": "bio-5-3"
+    },
+    "chi": {
+      "id": "chi",
+      "title": "Do the numbers fit?",
+      "section": "chi",
+      "topicId": "bio-5-3"
+    },
+    "tree": {
+      "id": "tree",
+      "title": "Reading a family tree",
+      "section": "tree",
+      "topicId": "bio-5-3"
+    }
+  },
+  "assets": {
+    "bio-pedigree-recessive": {
+      "id": "bio-pedigree-recessive",
+      "title": "A pedigree for a recessive trait",
+      "file": "content/ap-biology/assets/pedigree-recessive-1000.webp",
+      "width": 1000,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/pedigree-recessive-640.webp",
+          "width": 640,
+          "height": 358
+        }
+      ]
+    }
+  }
+}

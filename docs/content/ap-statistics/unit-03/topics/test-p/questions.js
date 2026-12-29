@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.7", [
+  question(
+    "decide",
+    4,
+    "easy",
+    "The p-value is 0.08, and α = 0.05. What is the decision?",
+    [
+      ["Reject H₀", "This needs a p-value of 0.05 or less."],
+      ["Accept H₀", "We never accept the null."],
+      ["Fail to reject H₀", null],
+      ["Change α to 0.10", "α is chosen before the test and does not move."],
+    ],
+    "D",
+    "0.08 is greater than 0.05.",
+    "Is the p-value small enough?",
+  ),
+  question(
+    "the-statistic",
+    3,
+    "easy",
+    "What does the test statistic z = 2.5 tell you?",
+    [
+      ["p̂ is 2.5 standard deviations above the null value.", null],
+      [
+        "p̂ is 2.5 percentage points above the null value.",
+        "z counts standard deviations.",
+      ],
+      ["The p-value is 2.5%.", "The p-value is found from z."],
+      [
+        "The null hypothesis is 2.5 times as likely as the alternative.",
+        "z says nothing about how likely the hypotheses are.",
+      ],
+    ],
+    "B",
+    "A z-score measures distance in standard deviations.",
+    "Recall what z-scores measure.",
+  ),
+  question(
+    "the-statistic",
+    3,
+    "easy",
+    "For H₀: p = 0.50 and a sample of 100, which standard deviation is used to find z if p̂ = 0.58?",
+    [
+      ["√(0.58 × 0.42/100)", "This is the standard error for an interval."],
+      ["√(0.50 × 0.50/100)", null],
+      ["√(0.58 × 0.50/100)", "This mixes the two values."],
+      ["√(0.50/100)", "The factor 1 − p₀ is missing."],
+    ],
+    "A",
+    "A test uses p₀ because it assumes that the null is true.",
+    "p̂ or p₀?",
+  ),
+  question(
+    "the-statistic",
+    3,
+    "medium",
+    "A test has H₀: p = 0.50. In a random sample of 100, p̂ = 0.58. What is z?",
+    [
+      ["0.08", "This is the difference before it is divided."],
+      ["0.8", "Divide by 0.05 and not by 0.10."],
+      ["1.16", "This is 0.58/0.50."],
+      ["1.6", null],
+    ],
+    "B",
+    "z = (0.58 − 0.50)/√(0.50 × 0.50/100) = 0.08/0.05 = 1.6.",
+    "Find the standard deviation with p₀ first.",
+  ),
+  question(
+    "conclude",
+    4,
+    "medium",
+    "A test of whether more than 60% of a town’s voters favor a park has a p-value of 0.01. With α = 0.05, which conclusion is best?",
+    [
+      [
+        "The test proves that 60% of voters favor the park.",
+        "A test does not prove anything, and this is the null value.",
+      ],
+      [
+        "There is convincing evidence that more than 60% of all voters in the town favor the park.",
+        null,
+      ],
+      [
+        "There is not convincing evidence that more than 60% of voters in the town favor the park.",
+        "0.01 is less than 0.05.",
+      ],
+      [
+        "There is a 1% chance that more than 60% of all the voters in the town favor the park.",
+        "This misreads the p-value.",
+      ],
+    ],
+    "D",
+    "The p-value is less than α, so the evidence supports the alternative.",
+    "Compare, decide, and state Hₐ in context.",
+  ),
+  question(
+    "decide",
+    1,
+    "medium",
+    "When should the significance level be chosen?",
+    [
+      ["Before the data are collected", null],
+      [
+        "After the p-value is found",
+        "Then you could choose whatever gives the answer you want.",
+      ],
+      [
+        "After the test statistic is found but before the p-value is",
+        "The data have already been seen.",
+      ],
+      ["Only when the null hypothesis is rejected", "It is needed to make the decision."],
+    ],
+    "B",
+    "A cutoff that is chosen after you see the results is not a fair test.",
+    "When do you agree on the rules of a game?",
+  ),
+  question(
+    "conclude",
+    4,
+    "hard",
+    "A test of H₀: p = 0.30 against Hₐ: p ≠ 0.30 fails to reject at α = 0.05. Which statement must be true?",
+    [
+      ["p is equal to 0.30.", "Failing to reject does not prove the null."],
+      ["p̂ is equal to 0.30.", "It is close enough but probably not equal."],
+      ["The p-value is greater than 0.05.", null],
+      [
+        "A larger sample would also fail to reject.",
+        "A larger sample could give a different result.",
+      ],
+    ],
+    "B",
+    "This is what “fail to reject at α = 0.05” means.",
+    "What is the rule that leads to this decision?",
+  ),
+  question(
+    "the-statistic",
+    3,
+    "hard",
+    "A random sample of 225 bulbs from a factory has 36 that are faulty. For H₀: p = 0.10 and Hₐ: p > 0.10, which is closest to the p-value?",
+    [
+      ["0.16", "This is the sample proportion."],
+      ["0.06", "This is the difference between 0.16 and 0.10."],
+      ["0.023", "This is the area above z = 2, and here z = 3."],
+      ["0.001", null],
+    ],
+    "C",
+    "p̂ = 0.16, and the standard deviation is √(0.10 × 0.90/225) = 0.02. So z = 0.06/0.02 = 3, and the area above 3 is about 0.0013.",
+    "Find p̂, the standard deviation, and then z.",
+  ),
+]);

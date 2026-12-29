@@ -1,0 +1,506 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-3",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "An interval is a list of values that could reasonably be true. A claim is either on the list or off it."
+  },
+  "framework": null,
+  "contentRevision": "1b216749fd3a5a40",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-4-3",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 3,
+    "code": "4.3",
+    "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-4-3-confidence-level",
+        "topicId": "stats-4-3",
+        "term": "Confidence level",
+        "definition": "The percent of intervals, over many samples, that would contain the parameter."
+      },
+      {
+        "id": "stats-4-3-plausible-value",
+        "topicId": "stats-4-3",
+        "term": "Plausible value",
+        "definition": "A value of the parameter that the interval does not rule out."
+      },
+      {
+        "id": "stats-4-3-width",
+        "topicId": "stats-4-3",
+        "term": "Width",
+        "definition": "The distance from one end of the interval to the other, which is twice the margin of error."
+      }
+    ],
+    "sections": [
+      {
+        "id": "interpret",
+        "title": "Say what it means",
+        "conceptTitle": "Say what it means",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A 95% interval for the mean sleep of all students at a school is (6.4, 7.0) hours. Write: “We are 95% confident that the interval (6.4, 7.0) contains the mean sleep, in hours, of all students at the school.”"
+          },
+          {
+            "type": "callout",
+            "title": "People or a mean?",
+            "text": "It is wrong to say that 95% of students sleep between 6.4 and 7.0 hours. Many sleep 5, and some sleep 9. The interval is about where the average lies."
+          }
+        ],
+        "takeaway": "Name the mean and the population."
+      },
+      {
+        "id": "level",
+        "title": "What 95% describes",
+        "conceptTitle": "What 95% describes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Think of 200 researchers who each take a random sample and make a 95% interval. About 190 of the intervals will contain μ, and about 10 will miss it. No one can tell which ones have missed."
+          },
+          {
+            "type": "paragraph",
+            "text": "So the 95% belongs to the method. Once your interval is made, it either contains μ or it does not. Do not call it a 95% chance."
+          }
+        ],
+        "takeaway": "The method works 95% of the time."
+      },
+      {
+        "id": "claim",
+        "title": "Judge a claim",
+        "conceptTitle": "Judge a claim",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "What does the interval say?",
+            "prompt": "Each case gives a claim and a 95% interval. Is there convincing evidence for the claim?",
+            "bins": [
+              "Convincing evidence",
+              "Not convincing"
+            ],
+            "items": [
+              {
+                "text": "Claim: the mean is greater than 12. Interval: (12.1, 14.9).",
+                "bin": 0,
+                "why": "Every value is greater than 12."
+              },
+              {
+                "text": "Claim: the mean is less than 1,000. Interval: (962, 995).",
+                "bin": 0,
+                "why": "Every value is less than 1,000."
+              },
+              {
+                "text": "Claim: scores changed, on average. Interval for the mean difference: (−1.2, 4.6).",
+                "bin": 1,
+                "why": "0 is inside, so no change is plausible."
+              },
+              {
+                "text": "Claim: the mean is greater than 50. Interval: (48.7, 57.2).",
+                "bin": 1,
+                "why": "Some plausible values are below 50."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For a mean difference, look for 0. If 0 is inside, you have not shown a change. You have also not shown that there is no change."
+          }
+        ],
+        "takeaway": "Is the value in question inside or outside?"
+      },
+      {
+        "id": "width",
+        "title": "What makes it wide",
+        "conceptTitle": "What makes it wide",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Change one thing at a time",
+            "columns": [
+              "Change",
+              "Margin of error",
+              "Width"
+            ],
+            "rows": [
+              [
+                "Higher confidence level",
+                "larger",
+                "wider"
+              ],
+              [
+                "Larger sample",
+                "smaller",
+                "narrower"
+              ],
+              [
+                "Four times the sample",
+                "about half",
+                "about half"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The width is roughly proportional to 1/√n. An interval from 40 people that is 8 wide would be about 4 wide with 160 people."
+          }
+        ],
+        "takeaway": "Confidence costs width. Data buy it back."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Fix the sentence",
+        "body": "“There is a 95% probability that the true mean is between 6.4 and 7.0.”",
+        "transferQuestion": "Why does this lose the point, and what should replace it?",
+        "feedback": "The mean of the population is a fixed number, and so are 6.4 and 7.0, so there is nothing left to chance. Write, “We are 95% confident that the interval from 6.4 to 7.0 hours contains the mean sleep of all students at the school.”"
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "An interval is a list of values that could reasonably be true. A claim is either on the list or off it.",
+    "minutes": 6,
+    "learningGoals": [
+      "4.3.A Interpret a confidence interval in context for a population mean or mean difference.",
+      "4.3.B Justify a claim based on a confidence interval.",
+      "4.3.C Identify the relationships among sample size, width, confidence level, and margin of error."
+    ],
+    "bigIdea": "Values inside the interval are plausible. Values outside are not.",
+    "context": "The wording is nearly the same as in Topic 3.4. Change “proportion” to “mean,” and keep the rest."
+  },
+  "bankPath": "stats/banks/stats-4-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Statistics Unit 4 review",
+      "url": "https://fiveable.me/ap-stats/unit-4",
+      "note": "Checked for common mistakes, such as treating matched pairs as two independent samples."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Statistics Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 10 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

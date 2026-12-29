@@ -1,0 +1,344 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-4",
+    "courseId": "phys1",
+    "number": 4,
+    "title": "Linear Momentum",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "quizzes": [
+      {
+        "id": "phys1-4-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-4-1",
+            "questionIds": [
+              "phys1-4-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-2",
+            "questionIds": [
+              "phys1-4-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-3",
+            "questionIds": [
+              "phys1-4-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-4-4",
+            "questionIds": [
+              "phys1-4-4-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-4-1-quiz",
+        "title": "Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-2-quiz",
+        "title": "Change in Momentum and Impulse topic quiz"
+      },
+      {
+        "id": "phys1-4-3-quiz",
+        "title": "Conservation of Linear Momentum topic quiz"
+      },
+      {
+        "id": "phys1-4-4-quiz",
+        "title": "Elastic and Inelastic Collisions topic quiz"
+      }
+    ],
+    "topicCount": 4,
+    "firstTopic": {
+      "id": "phys1-4-1",
+      "courseId": "phys1",
+      "unitId": "phys1-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Linear Momentum",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "Mass times velocity. One simple product that makes crashes easy."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-4-frq-1",
+        "title": "Clay on a cart",
+        "partCount": 6,
+        "points": 12,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-4-frq-2",
+        "title": "Which ball knocks over the block?",
+        "partCount": 4,
+        "points": 8,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-4-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-4",
+    "exerciseType": "frq",
+    "promptTitle": "Qualitative and quantitative translation, 8 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (8 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Which ball delivers the larger impulse to the block? Justify your answer in words, without equations.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-4-2",
+            "sectionId": "theorem",
+            "label": "Impulse changes momentum"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the size of the impulse on the block for each ball, in terms of m and v.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-4-2",
+            "sectionId": "theorem",
+            "label": "Impulse changes momentum"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Do your expressions agree with your answer to (a)? Explain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-4-2",
+            "sectionId": "theorem",
+            "label": "Impulse changes momentum"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) A classmate says: “The clay ball should win, because it gives all of its kinetic energy to the block.” What is wrong with this argument?",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-4-4",
+            "sectionId": "kinds",
+            "label": "Elastic or not"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Rubber ball",
+        "points": 1,
+        "guidance": "Earn the point for choosing the rubber ball."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the rubber ball reverses its direction, so its velocity changes by more than that of the clay ball."
+      },
+      {
+        "id": "a1-p3",
+        "field": "a1",
+        "label": "(a) (i) Pair",
+        "points": 1,
+        "guidance": "Earn the point for saying that the impulse on the block has the same size as the impulse on the ball."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Theorem",
+        "points": 1,
+        "guidance": "Earn the point for writing J = Δp, or an equal statement."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Clay",
+        "points": 1,
+        "guidance": "Earn the point for mv."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Rubber",
+        "points": 1,
+        "guidance": "Earn the point for 1.8mv."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Agreement",
+        "points": 1,
+        "guidance": "Earn the point for pointing out that 1.8mv is larger than mv because of the term for the velocity after the bounce."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Energy",
+        "points": 1,
+        "guidance": "Earn the point for saying that the collision with the clay is inelastic, so its kinetic energy turns mostly into thermal energy and not into motion of the block."
+      }
+    ],
+    "modelResponse": "(a) (i) The rubber ball. The clay ball only has to stop, more or less. The rubber ball stops and is then sent back, so its momentum changes more. The impulse of the ball on the block has the same size as the impulse of the block on the ball.\n\n(b) (i) J = Δp = m(v_f − v_i). Clay: v_f is about 0, so the size is mv. Rubber: v_f = −0.8v, so the size is m(0.8v + v) = 1.8mv.\n\n(c) (i) Yes. 1.8mv is larger than mv. The additional 0.8mv comes from sending the ball back, which is the reason given in (a).\n\n(d) (i) The collision with the clay is inelastic. Most of the kinetic energy of the clay turns into thermal energy as the clay deforms. It is not given to the block as motion.",
+    "alternateModel": "In (a), you may argue with the average force: if the two hits last equally long, the ball with the larger change in momentum exerts the larger force.",
+    "commonErrors": [
+      "Subtracting 0.8v from v for the rubber ball. The velocities have opposite signs, so the sizes add.",
+      "Answering (a) with an equation only. The question asks for words.",
+      "Saying that momentum is lost when the clay sticks."
+    ],
+    "title": "Which ball knocks over the block?",
+    "headline": "Compare a ball that bounces with a ball that sticks.",
+    "prompt": "A tall wooden block stands on a table. A student wants to knock it over by rolling a ball into it. She has a rubber ball and a clay ball with the same mass m. Both hit the block horizontally with the same speed v. The rubber ball bounces back, and the clay ball sticks to the block."
+  }
+}

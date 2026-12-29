@@ -1,0 +1,52 @@
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
+
+export const unit = {
+  schemaVersion: 1,
+  id: "phys1-2",
+  courseId: "phys1",
+  number: 2,
+  title: "Force and Translational Dynamics",
+  period: "AP Exam weighting 18–23%",
+  status: "ready",
+  description:
+    "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+  quizzes: [
+    {
+      id: "phys1-2-practice",
+      courseId: "phys1",
+      unitId: "phys1-2",
+      title: "Unit 2 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("2.1", [4]),
+        mix("2.2", [4]),
+        mix("2.3", [4]),
+        mix("2.4", [4]),
+        mix("2.5", [4]),
+        mix("2.6", [4]),
+        mix("2.7", [4]),
+        mix("2.8", [4]),
+        mix("2.9", [4]),
+        mix("2.1", [6]),
+        mix("2.2", [6]),
+        mix("2.3", [6]),
+        mix("2.4", [6]),
+        mix("2.5", [6]),
+        mix("2.6", [6]),
+        mix("2.7", [6]),
+        mix("2.8", [6]),
+        mix("2.9", [6]),
+        mix("2.1", [7]),
+        mix("2.2", [7]),
+        mix("2.3", [7]),
+        mix("2.4", [7]),
+        mix("2.5", [7]),
+        mix("2.6", [7]),
+        mix("2.7", [7]),
+        mix("2.8", [7]),
+        mix("2.9", [7]),
+      ],
+    },
+  ],
+};

@@ -1,0 +1,152 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const survey = stimulus(
+  table(
+    "What happened to sales in one year (invented numbers)",
+    ["Good", "When income rose 5%", "When the price of coffee rose 10%"],
+    [
+      ["Tea", "+1%", "+4%"],
+      ["Sugar", "0%", "−3%"],
+      ["Instant soup", "−2%", "0%"],
+      ["Theater tickets", "+9%", "0%"],
+    ],
+  ),
+);
+
+export const bank = build("2.5", [
+  question(
+    "income",
+    1,
+    "easy",
+    "The income elasticity of a good is −0.5. What kind of good is it?",
+    [
+      ["A normal good", "Its elasticity would be positive."],
+      ["An inferior good", null],
+      ["A luxury", "This would be a large positive number."],
+      ["A complement", "Complements are found with cross-price elasticity."],
+    ],
+    "A",
+    "People buy less of it when their income rises.",
+    "Which way does the quantity move when income rises?",
+  ),
+  question(
+    "cross",
+    1,
+    "easy",
+    "Two goods have a cross-price elasticity of +1.4. What are they?",
+    [
+      ["Complements", "Their elasticity would be negative."],
+      ["Inferior goods", "This needs the income elasticity."],
+      ["Unrelated goods", "Their elasticity would be close to 0."],
+      ["Substitutes", null],
+    ],
+    "B",
+    "When one gets more expensive, people buy more of the other.",
+    "What does the plus sign say?",
+  ),
+  question(
+    "cross",
+    2,
+    "medium",
+    "Which good is a complement of coffee?",
+    [
+      ["Sugar", null],
+      ["Instant soup", "Its sales did not react to the price of coffee."],
+      ["Theater tickets", "Look at the last column."],
+      ["Tea", "Its sales rose when coffee got more expensive."],
+    ],
+    "D",
+    "Its cross-price elasticity is −3 ÷ 10 = −0.3.",
+    "Whose sales fell when coffee cost more?",
+    survey,
+  ),
+  question(
+    "income",
+    2,
+    "medium",
+    "What is the income elasticity of theater tickets?",
+    [
+      ["0.56", "This puts income on top."],
+      ["9", "Divide by the change in income."],
+      ["1.8", null],
+      ["0.9", "This uses the price of coffee and not income."],
+    ],
+    "D",
+    "9 ÷ 5 = 1.8, so theater tickets are a normal good and may be called a luxury.",
+    "The change in quantity goes on top.",
+    survey,
+  ),
+  question(
+    "income",
+    3,
+    "medium",
+    "A recession is expected to cut incomes. Which good should a store order more of?",
+    [
+      ["Tea", "Its sales fall a little when incomes fall."],
+      ["Sugar", "Its sales do not depend on income here."],
+      ["Theater tickets", "Their sales would fall the most."],
+      ["Instant soup", null],
+    ],
+    "B",
+    "Its income elasticity is negative, so its sales rise when incomes fall.",
+    "Which good has a minus sign in the first column of numbers?",
+    survey,
+  ),
+  question(
+    "cross",
+    2,
+    "medium",
+    "The price of tennis rackets falls by 20%, and sales of tennis balls rise by 12%. What is the cross-price elasticity of balls with respect to the price of rackets?",
+    [
+      ["+0.6", "The two changes have opposite signs."],
+      ["−0.6", null],
+      ["+1.67", "Check both the sign and the order."],
+      ["−1.67", "This puts the price of rackets on top."],
+    ],
+    "A",
+    "+12 ÷ −20 = −0.6, so the goods are complements.",
+    "Keep the signs of both changes.",
+  ),
+  question(
+    "use",
+    3,
+    "medium",
+    "A court asks whether two cola makers compete in the same market. Which finding is the strongest evidence that they do?",
+    [
+      ["An income elasticity of +0.3 for both colas", "Many unrelated goods share this."],
+      [
+        "A cross-price elasticity of −0.8 between them",
+        "This would make them complements.",
+      ],
+      ["A cross-price elasticity of +3.2 between them", null],
+      ["A cross-price elasticity of 0 between them", "Then buyers do not switch at all."],
+    ],
+    "B",
+    "A large positive number means that buyers move quickly from one to the other.",
+    "What do buyers do when one rival raises its price?",
+  ),
+  question(
+    "income",
+    3,
+    "hard",
+    "A country’s average income doubles in 30 years. The income elasticity of rice there is +0.1, and that of beef is +1.2. How does the share of income spent on each change, if prices stay the same?",
+    [
+      ["The share for rice falls, and the share for beef rises.", null],
+      [
+        "Both shares stay the same, because prices do not change.",
+        "Quantities change at different rates.",
+      ],
+      [
+        "The share for rice rises, and the share for beef falls.",
+        "It is the other way around.",
+      ],
+      [
+        "Both shares rise, because both are normal goods.",
+        "Compare each growth rate with the growth of income.",
+      ],
+    ],
+    "D",
+    "Purchases of rice grow more slowly than income, and purchases of beef grow faster.",
+    "Which grows faster than income?",
+  ),
+]);

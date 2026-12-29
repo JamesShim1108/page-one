@@ -212,4 +212,278 @@ export const sources = [
     url: "https://github.com/nltk/nltk_data",
     note: "Public-domain presidential address quoted in the Unit 5 Practice Test and short-answer questions. Quotations are checked against the corpus transcript.",
   },
+  {
+    id: "fiveable-apush-unit-6",
+    label: "Fiveable: AP U.S. History Unit 6 review",
+    url: "https://fiveable.me/apush/unit-6",
+    note: "Checked for coverage, common mistakes, and the topics that students miss most.",
+  },
+  {
+    id: "historical-statistics",
+    label:
+      "U.S. Census Bureau: Historical Statistics of the United States, Colonial Times to 1970",
+    url: "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html",
+    note: "Railroad mileage (series Q 321), steel production (P 265), wheat harvests and prices (K 507–508), unemployment (D 86), automobiles (Q 153), and households with radios (R 104).",
+  },
+  {
+    id: "dhs-yearbook",
+    label:
+      "U.S. Department of Homeland Security: Yearbook of Immigration Statistics, Table 1",
+    url: "https://ohss.dhs.gov/topics/immigration/yearbook/2022/table1",
+    note: "Number of immigrants in each year.",
+  },
+  {
+    id: "zitkala-1921",
+    label: "Zitkala-Sa, American Indian Stories (1921), Project Gutenberg eBook #10376",
+    url: "https://www.gutenberg.org/ebooks/10376",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "jackson-1881",
+    label:
+      "Helen Hunt Jackson, A Century of Dishonor (1881), Project Gutenberg eBook #50560",
+    url: "https://www.gutenberg.org/ebooks/50560",
+    note: "Used for Jackson’s argument about broken treaties in Topic 6.3.",
+  },
+  {
+    id: "grady-1886",
+    label: "Henry W. Grady, “The New South” (1886), in the American Yawp Reader",
+    url: "https://www.americanyawp.com/reader/18-industrial-america/henry-grady-on-the-new-south-1886/",
+    note: "Text of the speech quoted in Topic 6.4.",
+  },
+  {
+    id: "washington-1901",
+    label: "Booker T. Washington, Up from Slavery (1901), Project Gutenberg eBook #2376",
+    url: "https://www.gutenberg.org/ebooks/2376",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "wells-1892",
+    label:
+      "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (1892), Project Gutenberg eBook #14975",
+    url: "https://www.gutenberg.org/ebooks/14975",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "plessy-1896",
+    label:
+      "Legal Information Institute, Cornell Law School: Plessy v. Ferguson, 163 U.S. 537 (1896)",
+    url: "https://www.law.cornell.edu/supremecourt/text/163/537",
+    note: "The majority opinion and Justice Harlan’s dissent.",
+  },
+  {
+    id: "carnegie-1889",
+    label:
+      "Andrew Carnegie, “Wealth,” North American Review (June 1889), Swarthmore College",
+    url: "https://www.swarthmore.edu/SocSci/rbannis1/AIH19th/Carnegie.html",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "riis-1890",
+    label:
+      "Jacob A. Riis, How the Other Half Lives (1890), Project Gutenberg eBook #45502",
+    url: "https://www.gutenberg.org/ebooks/45502",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "addams-1910",
+    label:
+      "Jane Addams, Twenty Years at Hull-House (1910), Project Gutenberg eBook #1325",
+    url: "https://www.gutenberg.org/ebooks/1325",
+    note: "Used for the work of Hull House in Topic 6.9.",
+  },
+  {
+    id: "sumner-1883",
+    label:
+      "William Graham Sumner, What Social Classes Owe to Each Other (1883), Project Gutenberg eBook #18603",
+    url: "https://www.gutenberg.org/ebooks/18603",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "bellamy-1888",
+    label:
+      "Edward Bellamy, Looking Backward, 2000 to 1887 (1888), Project Gutenberg eBook #624",
+    url: "https://www.gutenberg.org/ebooks/624",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "george-1879",
+    label: "Henry George, Progress and Poverty (1879), Project Gutenberg eBook #55308",
+    url: "https://www.gutenberg.org/ebooks/55308",
+    note: "Used for George’s question about poverty and progress in Topic 6.11.",
+  },
+  {
+    id: "cleveland-1887",
+    label:
+      "Grover Cleveland, Veto Message (February 16, 1887), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/veto-message-237",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "omaha-1892",
+    label: "Populist Party Platform of 1892, The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/populist-party-platform-1892",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "plunkitt-1905",
+    label:
+      "William L. Riordon, Plunkitt of Tammany Hall (1905), Project Gutenberg eBook #2810",
+    url: "https://www.gutenberg.org/ebooks/2810",
+    note: "Public-domain text of a primary source quoted in Unit 6. Quotations are checked against this edition.",
+  },
+  {
+    id: "fiveable-apush-unit-7",
+    label: "Fiveable: AP U.S. History, Unit 7",
+    url: "https://fiveable.me/apush/unit-7",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "anti-imperialist-1899",
+    label:
+      "Platform of the American Anti-Imperialist League (1899), Internet Modern History Sourcebook",
+    url: "https://sourcebooks.fordham.edu/mod/1899antiimp.asp",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "sinclair-1906",
+    label: "Upton Sinclair, The Jungle (1906), Project Gutenberg eBook #140",
+    url: "https://www.gutenberg.org/ebooks/140",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "wilson-1917",
+    label:
+      "Woodrow Wilson, Address to a Joint Session of Congress (April 2, 1917), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-joint-session-congress-requesting-declaration-war-against-germany",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "fdr-1937-inaugural",
+    label: "Franklin D. Roosevelt, Second Inaugural Address (1937), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/froos2.asp",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "fdr-1937-chicago",
+    label:
+      "Franklin D. Roosevelt, Address at Chicago (October 5, 1937), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-chicago",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "korematsu-1944",
+    label: "Korematsu v. United States, 323 U.S. 214 (1944), Legal Information Institute",
+    url: "https://www.law.cornell.edu/supremecourt/text/323/214",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "eo-8802",
+    label: "Executive Order 8802 (1941), National Archives",
+    url: "https://www.archives.gov/milestone-documents/executive-order-8802",
+    note: "Public-domain text of a primary source quoted in Unit 7. Quotations are checked against this edition.",
+  },
+  {
+    id: "census-large-cities",
+    label:
+      "Gibson and Jung, Historical Census Statistics on Population Totals by Race for Large Cities (U.S. Census Bureau, 2005)",
+    url: "https://www.census.gov/library/working-papers/2005/demo/POP-twps0076.html",
+    note: "Black population of Chicago, Detroit, and New York, 1910–1930.",
+  },
+  {
+    id: "fiveable-apush-unit-8",
+    label: "Fiveable: AP U.S. History, Unit 8",
+    url: "https://fiveable.me/apush/unit-8",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "truman-1947",
+    label: "Harry S. Truman, Address to Congress (March 12, 1947), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/trudoc.asp",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "brown-1954",
+    label: "Brown v. Board of Education (1954), National Archives",
+    url: "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "eisenhower-1961",
+    label: "Dwight D. Eisenhower, Farewell Address (1961), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/eisenhower001.asp",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-1964",
+    label:
+      "Lyndon B. Johnson, Remarks at the University of Michigan (1964), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-the-university-michigan",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-1965",
+    label:
+      "Lyndon B. Johnson, The American Promise (1965), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "johnson-immigration",
+    label:
+      "Lyndon B. Johnson, Remarks at the Signing of the Immigration Bill (1965), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-the-signing-the-immigration-bill-liberty-island-new-york",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "nixon-1970",
+    label: "Richard Nixon, State of the Union (1970), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/annual-message-the-congress-the-state-the-union-2",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "carter-1979",
+    label:
+      "Jimmy Carter, Address on Energy and National Goals (1979), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-the-nation-energy-and-national-goals-the-malaise-speech",
+    note: "Public-domain text of a primary source quoted in Unit 8. Quotations are checked against this edition.",
+  },
+  {
+    id: "fiveable-apush-unit-9",
+    label: "Fiveable: AP U.S. History, Unit 9",
+    url: "https://fiveable.me/apush/unit-9",
+    note: "Used to check the order and scope of topics. No text was copied.",
+  },
+  {
+    id: "reagan-1981",
+    label: "Ronald Reagan, First Inaugural Address (1981), The Avalon Project",
+    url: "https://avalon.law.yale.edu/20th_century/reagan1.asp",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "reagan-1987",
+    label:
+      "Ronald Reagan, Remarks at the Brandenburg Gate (1987), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "bush-2001",
+    label:
+      "George W. Bush, Address to Congress (September 20, 2001), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-united-states-response-the-terrorist-attacks",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "clinton-1996",
+    label: "Bill Clinton, State of the Union (1996), The American Presidency Project",
+    url: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-10",
+    note: "Public-domain text of a primary source quoted in Unit 9. Quotations are checked against this edition.",
+  },
+  {
+    id: "census-foreign-born",
+    label: "U.S. Census Bureau, The Foreign-Born Population in the United States: 2022",
+    url: "https://www.census.gov/library/publications/2024/acs/acsbr-019.html",
+    note: "Number and share of people born in another country, 1970–2022, with Census Working Papers 81 and 96.",
+  },
 ];

@@ -1,0 +1,178 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("1.1", [
+  question(
+    "population-and-sample",
+    2,
+    "easy",
+    "A park has about 3,000 oak trees. A ranger measures the height of 45 of them. What is the sample?",
+    [
+      ["The 3,000 oak trees in the park", "This is the population."],
+      ["The 45 oak trees that were measured", null],
+      ["The height of an oak tree", "This is what was measured."],
+      [
+        "All of the trees in the park, of every kind",
+        "The study is about oak trees only.",
+      ],
+    ],
+    "A",
+    "The sample is the part of the population that gives you data.",
+    "Ask which trees the ranger really measured.",
+  ),
+  question(
+    "population-and-sample",
+    2,
+    "easy",
+    "Why do people usually study a sample instead of the whole population?",
+    [
+      ["The population may be too large, or it may be too hard to measure it all.", null],
+      [
+        "A sample always gives exactly the same result as the population.",
+        "A sample gives an estimate, and it can differ.",
+      ],
+      [
+        "The population does not have any data.",
+        "It does, but collecting all of it may not be practical.",
+      ],
+      [
+        "A sample does not need an investigative question.",
+        "Every study starts with a question.",
+      ],
+    ],
+    "B",
+    "Measuring everyone can cost too much, take too long, or destroy what is measured.",
+    "A sample is useful because it is practical and not because it is perfect.",
+  ),
+  question(
+    "good-questions",
+    1,
+    "easy",
+    "Which is an investigative question that could be answered with a statistical study?",
+    [
+      [
+        "What is the capital of Texas, and where is it on a map?",
+        "This has one answer that you can look up.",
+      ],
+      ["Is 91 a prime number?", "This is settled by mathematics and not by data."],
+      ["When does the next bus leave?", "This has one answer on a schedule."],
+      ["How far do students at this school travel to class?", null],
+    ],
+    "C",
+    "Distances vary from student to student, and you could collect them.",
+    "Look for a question whose answers would differ from one person to the next.",
+  ),
+  question(
+    "context",
+    4,
+    "medium",
+    "A sample of 80 bus riders in a city waited an average of 11 minutes. Which conclusion is best stated in context?",
+    [
+      [
+        "The average was 11.",
+        "This does not name the group, the variable, or the units.",
+      ],
+      [
+        "Every bus rider in the whole city waits for exactly 11 minutes.",
+        "An average does not describe each person.",
+      ],
+      ["The 80 riders waited an average of 11 minutes for a bus.", null],
+      [
+        "The sample proves that the buses are late.",
+        "Nothing here says when the buses were due.",
+      ],
+    ],
+    "A",
+    "It names the group, the variable, and the units, and it claims no more than the data show.",
+    "Context means who, what, and in which units.",
+  ),
+  question(
+    "good-questions",
+    1,
+    "medium",
+    "A student wants to study screen time. Which change most improves the question “Do kids use screens too much?”",
+    [
+      ["Is it bad that kids use screens so much?", "This still asks for an opinion."],
+      ["How many hours a day do our seventh graders use a phone?", null],
+      ["Why are screens so popular?", "This does not say what to measure."],
+      [
+        "Do you personally think that you use screens too much each day?",
+        "This asks one person for an opinion.",
+      ],
+    ],
+    "D",
+    "It names a population and a variable that can be measured.",
+    "A good question tells you exactly what to record and about whom.",
+  ),
+  question(
+    "good-questions",
+    1,
+    "medium",
+    "A researcher collects data to see if a vitamin improves memory. It does not. She then searches the data and notices that the vitamin group had fewer colds, and she reports that as the purpose of the study. What is the problem?",
+    [
+      ["She changed the question after she saw the results.", null],
+      [
+        "She should have used a sample instead of a population.",
+        "Nothing says that she studied a whole population.",
+      ],
+      [
+        "She should not have collected any data about colds.",
+        "Collecting it is fine. The trouble is how she used it.",
+      ],
+      [
+        "She should have kept searching for a second result.",
+        "This would make the problem worse.",
+      ],
+    ],
+    "C",
+    "With enough searching, some difference will appear by chance. The question has to come first.",
+    "Ask what was decided before the data and what was decided after.",
+  ),
+  question(
+    "population-and-sample",
+    2,
+    "hard",
+    "A company wants to know how long its light bulbs last. It lights 100 bulbs until they burn out. Why would a study of the whole population make no sense here?",
+    [
+      [
+        "The bulbs would all last for the same time.",
+        "If this were true, no study would be needed, but times vary.",
+      ],
+      [
+        "The company does not know how many bulbs it made.",
+        "It could count them, and that is not the main problem.",
+      ],
+      [
+        "A study of a population cannot answer a question.",
+        "It can, when everyone can be measured.",
+      ],
+      ["Testing every bulb would leave none to sell.", null],
+    ],
+    "B",
+    "The test destroys the bulb, so the company has to learn from a sample.",
+    "Think about what happens to a bulb once it has been tested.",
+  ),
+  question(
+    "population-and-sample",
+    2,
+    "hard",
+    "A school newspaper asks 50 students from the honors classes how much homework they do. The article says, “Students at our school do 3 hours a night.” What is wrong with this claim?",
+    [
+      [
+        "Fifty students are not enough to calculate an average.",
+        "You can find the average of 50 numbers.",
+      ],
+      [
+        "Homework time is not something that can be measured.",
+        "It can be measured in hours.",
+      ],
+      ["The sample came from one group and may not represent all students.", null],
+      [
+        "The article should have given the number of days in the school year.",
+        "This would not fix the claim.",
+      ],
+    ],
+    "A",
+    "Students in honors classes may have more homework than other students, so the sample does not stand for the whole school.",
+    "Compare the group that was asked with the group in the claim.",
+  ),
+]);

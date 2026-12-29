@@ -1,0 +1,1818 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "hug",
+    "title": "AP Human Geography",
+    "shortTitle": "AP Human Geography",
+    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas.",
+    "status": "ready",
+    "period": "People, places, and patterns",
+    "subject": "Social sciences",
+    "order": 13,
+    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”",
+    "readyTopicCount": 68,
+    "questionCount": 544,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "hug-1-1",
+        "courseId": "hug",
+        "unitId": "hug-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Maps",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Every map leaves something out and bends something else. Learn to ask what, and why."
+      },
+      {
+        "id": "hug-1-2",
+        "courseId": "hug",
+        "unitId": "hug-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Geographic Data",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "From satellites to front-porch interviews: how geographers find things out."
+      },
+      {
+        "id": "hug-1-3",
+        "courseId": "hug",
+        "unitId": "hug-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "The Power of Geographic Data",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Data about places move money, votes, stores, and help. Mistakes in the data move them too."
+      }
+    ],
+    "firstTopic": {
+      "id": "hug-1-1",
+      "courseId": "hug",
+      "unitId": "hug-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introduction to Maps",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Every map leaves something out and bends something else. Learn to ask what, and why."
+    },
+    "indexPath": "hug/index.json",
+    "routesPath": "hug/routes.json",
+    "customPracticePath": "hug/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "hug-1",
+      "courseId": "hug",
+      "number": 1,
+      "title": "Thinking Geographically",
+      "period": "AP Exam weighting 8–10%",
+      "status": "ready",
+      "description": "Learn the tools of the course: maps, data, scale, and regions, and the words that link people to places.",
+      "quizzes": [
+        {
+          "id": "hug-1-practice",
+          "courseId": "hug",
+          "unitId": "hug-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-1-4",
+              "questionIds": [
+                "hug-1-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-1-1",
+              "questionIds": [
+                "hug-1-1-q05"
+              ]
+            },
+            {
+              "topicId": "hug-1-7",
+              "questionIds": [
+                "hug-1-7-q05"
+              ]
+            },
+            {
+              "topicId": "hug-1-6",
+              "questionIds": [
+                "hug-1-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-1-2",
+              "questionIds": [
+                "hug-1-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-1-5",
+              "questionIds": [
+                "hug-1-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-1-3",
+              "questionIds": [
+                "hug-1-3-q05"
+              ]
+            },
+            {
+              "topicId": "hug-1-1",
+              "questionIds": [
+                "hug-1-1-q07"
+              ]
+            },
+            {
+              "topicId": "hug-1-4",
+              "questionIds": [
+                "hug-1-4-q06"
+              ]
+            },
+            {
+              "topicId": "hug-1-6",
+              "questionIds": [
+                "hug-1-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-1-7",
+              "questionIds": [
+                "hug-1-7-q08"
+              ]
+            },
+            {
+              "topicId": "hug-1-2",
+              "questionIds": [
+                "hug-1-2-q07"
+              ]
+            },
+            {
+              "topicId": "hug-1-5",
+              "questionIds": [
+                "hug-1-5-q08"
+              ]
+            },
+            {
+              "topicId": "hug-1-3",
+              "questionIds": [
+                "hug-1-3-q08"
+              ]
+            },
+            {
+              "topicId": "hug-1-1",
+              "questionIds": [
+                "hug-1-1-q08"
+              ]
+            },
+            {
+              "topicId": "hug-1-6",
+              "questionIds": [
+                "hug-1-6-q06"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-1-1-quiz",
+          "title": "Introduction to Maps topic quiz"
+        },
+        {
+          "id": "hug-1-2-quiz",
+          "title": "Geographic Data topic quiz"
+        },
+        {
+          "id": "hug-1-3-quiz",
+          "title": "The Power of Geographic Data topic quiz"
+        },
+        {
+          "id": "hug-1-4-quiz",
+          "title": "Spatial Concepts topic quiz"
+        },
+        {
+          "id": "hug-1-5-quiz",
+          "title": "Human–Environmental Interaction topic quiz"
+        },
+        {
+          "id": "hug-1-6-quiz",
+          "title": "Scales of Analysis topic quiz"
+        },
+        {
+          "id": "hug-1-7-quiz",
+          "title": "Regional Analysis topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "hug-1-1",
+        "courseId": "hug",
+        "unitId": "hug-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Maps",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Every map leaves something out and bends something else. Learn to ask what, and why."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-1-frq-1",
+          "title": "One country, two stories",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-1-frq-2",
+          "title": "A city in a dry place",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-2",
+      "courseId": "hug",
+      "number": 2,
+      "title": "Population and Migration Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+      "quizzes": [
+        {
+          "id": "hug-2-practice",
+          "courseId": "hug",
+          "unitId": "hug-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-2-5",
+              "questionIds": [
+                "hug-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-1",
+              "questionIds": [
+                "hug-2-1-q05"
+              ]
+            },
+            {
+              "topicId": "hug-2-11",
+              "questionIds": [
+                "hug-2-11-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-4",
+              "questionIds": [
+                "hug-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "hug-2-3",
+              "questionIds": [
+                "hug-2-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-12",
+              "questionIds": [
+                "hug-2-12-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-6",
+              "questionIds": [
+                "hug-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-9",
+              "questionIds": [
+                "hug-2-9-q05"
+              ]
+            },
+            {
+              "topicId": "hug-2-8",
+              "questionIds": [
+                "hug-2-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-10",
+              "questionIds": [
+                "hug-2-10-q05"
+              ]
+            },
+            {
+              "topicId": "hug-2-2",
+              "questionIds": [
+                "hug-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-2-7",
+              "questionIds": [
+                "hug-2-7-q05"
+              ]
+            },
+            {
+              "topicId": "hug-2-5",
+              "questionIds": [
+                "hug-2-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-2-1",
+              "questionIds": [
+                "hug-2-1-q08"
+              ]
+            },
+            {
+              "topicId": "hug-2-4",
+              "questionIds": [
+                "hug-2-4-q08"
+              ]
+            },
+            {
+              "topicId": "hug-2-12",
+              "questionIds": [
+                "hug-2-12-q07"
+              ]
+            },
+            {
+              "topicId": "hug-2-3",
+              "questionIds": [
+                "hug-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-2-11",
+              "questionIds": [
+                "hug-2-11-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-2-1-quiz",
+          "title": "Population Distribution topic quiz"
+        },
+        {
+          "id": "hug-2-2-quiz",
+          "title": "Consequences of Population Distribution topic quiz"
+        },
+        {
+          "id": "hug-2-3-quiz",
+          "title": "Population Composition topic quiz"
+        },
+        {
+          "id": "hug-2-4-quiz",
+          "title": "Population Dynamics topic quiz"
+        },
+        {
+          "id": "hug-2-5-quiz",
+          "title": "The Demographic Transition Model topic quiz"
+        },
+        {
+          "id": "hug-2-6-quiz",
+          "title": "Malthusian Theory topic quiz"
+        },
+        {
+          "id": "hug-2-7-quiz",
+          "title": "Population Policies topic quiz"
+        },
+        {
+          "id": "hug-2-8-quiz",
+          "title": "Women and Demographic Change topic quiz"
+        },
+        {
+          "id": "hug-2-9-quiz",
+          "title": "Aging Populations topic quiz"
+        },
+        {
+          "id": "hug-2-10-quiz",
+          "title": "Causes of Migration topic quiz"
+        },
+        {
+          "id": "hug-2-11-quiz",
+          "title": "Forced and Voluntary Migration topic quiz"
+        },
+        {
+          "id": "hug-2-12-quiz",
+          "title": "Effects of Migration topic quiz"
+        }
+      ],
+      "topicCount": 12,
+      "firstTopic": {
+        "id": "hug-2-1",
+        "courseId": "hug",
+        "unitId": "hug-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Population Distribution",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Where people live, why they live there, and three ways to say how crowded it is."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-2-frq-1",
+          "title": "Two countries, two futures",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-2-frq-2",
+          "title": "Will there be enough?",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-3",
+      "courseId": "hug",
+      "number": 3,
+      "title": "Cultural Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "How language, religion, food, and custom begin, spread, blend, and leave their marks on the land.",
+      "quizzes": [
+        {
+          "id": "hug-3-practice",
+          "courseId": "hug",
+          "unitId": "hug-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-3-1",
+              "questionIds": [
+                "hug-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-4",
+              "questionIds": [
+                "hug-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-2",
+              "questionIds": [
+                "hug-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-7",
+              "questionIds": [
+                "hug-3-7-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-3",
+              "questionIds": [
+                "hug-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-8",
+              "questionIds": [
+                "hug-3-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-5",
+              "questionIds": [
+                "hug-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-6",
+              "questionIds": [
+                "hug-3-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-3-4",
+              "questionIds": [
+                "hug-3-4-q05"
+              ]
+            },
+            {
+              "topicId": "hug-3-2",
+              "questionIds": [
+                "hug-3-2-q06"
+              ]
+            },
+            {
+              "topicId": "hug-3-7",
+              "questionIds": [
+                "hug-3-7-q07"
+              ]
+            },
+            {
+              "topicId": "hug-3-1",
+              "questionIds": [
+                "hug-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "hug-3-8",
+              "questionIds": [
+                "hug-3-8-q06"
+              ]
+            },
+            {
+              "topicId": "hug-3-5",
+              "questionIds": [
+                "hug-3-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-3-3",
+              "questionIds": [
+                "hug-3-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-3-6",
+              "questionIds": [
+                "hug-3-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-3-4",
+              "questionIds": [
+                "hug-3-4-q08"
+              ]
+            },
+            {
+              "topicId": "hug-3-8",
+              "questionIds": [
+                "hug-3-8-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-3-1-quiz",
+          "title": "Introduction to Culture topic quiz"
+        },
+        {
+          "id": "hug-3-2-quiz",
+          "title": "Cultural Landscapes topic quiz"
+        },
+        {
+          "id": "hug-3-3-quiz",
+          "title": "Cultural Patterns topic quiz"
+        },
+        {
+          "id": "hug-3-4-quiz",
+          "title": "Types of Diffusion topic quiz"
+        },
+        {
+          "id": "hug-3-5-quiz",
+          "title": "Historical Causes of Diffusion topic quiz"
+        },
+        {
+          "id": "hug-3-6-quiz",
+          "title": "Contemporary Causes of Diffusion topic quiz"
+        },
+        {
+          "id": "hug-3-7-quiz",
+          "title": "Diffusion of Religion and Language topic quiz"
+        },
+        {
+          "id": "hug-3-8-quiz",
+          "title": "Effects of Diffusion topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "hug-3-1",
+        "courseId": "hug",
+        "unitId": "hug-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Introduction to Culture",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "Culture is what people learn from one another. You can see some of it, and you can only infer the rest."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-3-frq-1",
+          "title": "A temple, a map, and a menu",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-3-frq-2",
+          "title": "What a language leaves behind",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-4",
+      "courseId": "hug",
+      "number": 4,
+      "title": "Political Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "How the world is divided into states, who drew the lines, and what holds countries together or pulls them apart.",
+      "quizzes": [
+        {
+          "id": "hug-4-practice",
+          "courseId": "hug",
+          "unitId": "hug-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-4-1",
+              "questionIds": [
+                "hug-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-2",
+              "questionIds": [
+                "hug-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-3",
+              "questionIds": [
+                "hug-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-4",
+              "questionIds": [
+                "hug-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-5",
+              "questionIds": [
+                "hug-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-6",
+              "questionIds": [
+                "hug-4-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-7",
+              "questionIds": [
+                "hug-4-7-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-8",
+              "questionIds": [
+                "hug-4-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-9",
+              "questionIds": [
+                "hug-4-9-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-10",
+              "questionIds": [
+                "hug-4-10-q04"
+              ]
+            },
+            {
+              "topicId": "hug-4-1",
+              "questionIds": [
+                "hug-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-2",
+              "questionIds": [
+                "hug-4-2-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-3",
+              "questionIds": [
+                "hug-4-3-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-4",
+              "questionIds": [
+                "hug-4-4-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-5",
+              "questionIds": [
+                "hug-4-5-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-6",
+              "questionIds": [
+                "hug-4-6-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-7",
+              "questionIds": [
+                "hug-4-7-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-8",
+              "questionIds": [
+                "hug-4-8-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-9",
+              "questionIds": [
+                "hug-4-9-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-10",
+              "questionIds": [
+                "hug-4-10-q06"
+              ]
+            },
+            {
+              "topicId": "hug-4-1",
+              "questionIds": [
+                "hug-4-1-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-2",
+              "questionIds": [
+                "hug-4-2-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-3",
+              "questionIds": [
+                "hug-4-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-4",
+              "questionIds": [
+                "hug-4-4-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-5",
+              "questionIds": [
+                "hug-4-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-6",
+              "questionIds": [
+                "hug-4-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-7",
+              "questionIds": [
+                "hug-4-7-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-8",
+              "questionIds": [
+                "hug-4-8-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-9",
+              "questionIds": [
+                "hug-4-9-q07"
+              ]
+            },
+            {
+              "topicId": "hug-4-10",
+              "questionIds": [
+                "hug-4-10-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-4-1-quiz",
+          "title": "Introduction to Political Geography topic quiz"
+        },
+        {
+          "id": "hug-4-2-quiz",
+          "title": "Political Processes topic quiz"
+        },
+        {
+          "id": "hug-4-3-quiz",
+          "title": "Political Power and Territoriality topic quiz"
+        },
+        {
+          "id": "hug-4-4-quiz",
+          "title": "Defining Political Boundaries topic quiz"
+        },
+        {
+          "id": "hug-4-5-quiz",
+          "title": "The Function of Political Boundaries topic quiz"
+        },
+        {
+          "id": "hug-4-6-quiz",
+          "title": "Internal Boundaries topic quiz"
+        },
+        {
+          "id": "hug-4-7-quiz",
+          "title": "Forms of Governance topic quiz"
+        },
+        {
+          "id": "hug-4-8-quiz",
+          "title": "Defining Devolutionary Factors topic quiz"
+        },
+        {
+          "id": "hug-4-9-quiz",
+          "title": "Challenges to Sovereignty topic quiz"
+        },
+        {
+          "id": "hug-4-10-quiz",
+          "title": "Consequences of Centrifugal and Centripetal Forces topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "hug-4-1",
+        "courseId": "hug",
+        "unitId": "hug-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Introduction to Political Geography",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "In everyday speech, nation, state, and country mean the same thing. In this course, they do not."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-4-frq-1",
+          "title": "A country under strain",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-4-frq-2",
+          "title": "Lines on land and at sea",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-5",
+      "courseId": "hug",
+      "number": 5,
+      "title": "Agriculture and Rural Land-Use Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "Where our food comes from, how farming changed the land, and who gains and loses from the way we eat.",
+      "quizzes": [
+        {
+          "id": "hug-5-practice",
+          "courseId": "hug",
+          "unitId": "hug-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-5-1",
+              "questionIds": [
+                "hug-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-2",
+              "questionIds": [
+                "hug-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-3",
+              "questionIds": [
+                "hug-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-4",
+              "questionIds": [
+                "hug-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-5",
+              "questionIds": [
+                "hug-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-6",
+              "questionIds": [
+                "hug-5-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-7",
+              "questionIds": [
+                "hug-5-7-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-8",
+              "questionIds": [
+                "hug-5-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-9",
+              "questionIds": [
+                "hug-5-9-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-10",
+              "questionIds": [
+                "hug-5-10-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-11",
+              "questionIds": [
+                "hug-5-11-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-12",
+              "questionIds": [
+                "hug-5-12-q04"
+              ]
+            },
+            {
+              "topicId": "hug-5-1",
+              "questionIds": [
+                "hug-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-2",
+              "questionIds": [
+                "hug-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-3",
+              "questionIds": [
+                "hug-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-4",
+              "questionIds": [
+                "hug-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-5",
+              "questionIds": [
+                "hug-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-6",
+              "questionIds": [
+                "hug-5-6-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-7",
+              "questionIds": [
+                "hug-5-7-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-8",
+              "questionIds": [
+                "hug-5-8-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-9",
+              "questionIds": [
+                "hug-5-9-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-10",
+              "questionIds": [
+                "hug-5-10-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-11",
+              "questionIds": [
+                "hug-5-11-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-12",
+              "questionIds": [
+                "hug-5-12-q06"
+              ]
+            },
+            {
+              "topicId": "hug-5-1",
+              "questionIds": [
+                "hug-5-1-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-2",
+              "questionIds": [
+                "hug-5-2-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-3",
+              "questionIds": [
+                "hug-5-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-4",
+              "questionIds": [
+                "hug-5-4-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-5",
+              "questionIds": [
+                "hug-5-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-6",
+              "questionIds": [
+                "hug-5-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-7",
+              "questionIds": [
+                "hug-5-7-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-8",
+              "questionIds": [
+                "hug-5-8-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-9",
+              "questionIds": [
+                "hug-5-9-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-10",
+              "questionIds": [
+                "hug-5-10-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-11",
+              "questionIds": [
+                "hug-5-11-q07"
+              ]
+            },
+            {
+              "topicId": "hug-5-12",
+              "questionIds": [
+                "hug-5-12-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-5-1-quiz",
+          "title": "Introduction to Agriculture topic quiz"
+        },
+        {
+          "id": "hug-5-2-quiz",
+          "title": "Settlement Patterns and Survey Methods topic quiz"
+        },
+        {
+          "id": "hug-5-3-quiz",
+          "title": "Agricultural Origins and Diffusions topic quiz"
+        },
+        {
+          "id": "hug-5-4-quiz",
+          "title": "The Second Agricultural Revolution topic quiz"
+        },
+        {
+          "id": "hug-5-5-quiz",
+          "title": "The Green Revolution topic quiz"
+        },
+        {
+          "id": "hug-5-6-quiz",
+          "title": "Agricultural Production Regions topic quiz"
+        },
+        {
+          "id": "hug-5-7-quiz",
+          "title": "Spatial Organization of Agriculture topic quiz"
+        },
+        {
+          "id": "hug-5-8-quiz",
+          "title": "Von Thünen Model topic quiz"
+        },
+        {
+          "id": "hug-5-9-quiz",
+          "title": "The Global System of Agriculture topic quiz"
+        },
+        {
+          "id": "hug-5-10-quiz",
+          "title": "Consequences of Agricultural Practices topic quiz"
+        },
+        {
+          "id": "hug-5-11-quiz",
+          "title": "Challenges of Contemporary Agriculture topic quiz"
+        },
+        {
+          "id": "hug-5-12-quiz",
+          "title": "Women in Agriculture topic quiz"
+        }
+      ],
+      "topicCount": 12,
+      "firstTopic": {
+        "id": "hug-5-1",
+        "courseId": "hug",
+        "unitId": "hug-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Introduction to Agriculture",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "Why does Italy grow olives, Kansas grow wheat, and Mongolia raise horses? Start with the weather, and then ask how much work goes into each acre."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-5-frq-1",
+          "title": "Rings that do not close",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-5-frq-2",
+          "title": "More food, more questions",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-6",
+      "courseId": "hug",
+      "number": 6,
+      "title": "Cities and Urban Land-Use Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "Why cities stand where they do, how they are arranged inside, and what happens to people when they change.",
+      "quizzes": [
+        {
+          "id": "hug-6-practice",
+          "courseId": "hug",
+          "unitId": "hug-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-6-1",
+              "questionIds": [
+                "hug-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-2",
+              "questionIds": [
+                "hug-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-3",
+              "questionIds": [
+                "hug-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-4",
+              "questionIds": [
+                "hug-6-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-5",
+              "questionIds": [
+                "hug-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-6",
+              "questionIds": [
+                "hug-6-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-7",
+              "questionIds": [
+                "hug-6-7-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-8",
+              "questionIds": [
+                "hug-6-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-9",
+              "questionIds": [
+                "hug-6-9-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-10",
+              "questionIds": [
+                "hug-6-10-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-11",
+              "questionIds": [
+                "hug-6-11-q04"
+              ]
+            },
+            {
+              "topicId": "hug-6-1",
+              "questionIds": [
+                "hug-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-2",
+              "questionIds": [
+                "hug-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-3",
+              "questionIds": [
+                "hug-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-4",
+              "questionIds": [
+                "hug-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-5",
+              "questionIds": [
+                "hug-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-6",
+              "questionIds": [
+                "hug-6-6-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-7",
+              "questionIds": [
+                "hug-6-7-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-8",
+              "questionIds": [
+                "hug-6-8-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-9",
+              "questionIds": [
+                "hug-6-9-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-10",
+              "questionIds": [
+                "hug-6-10-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-11",
+              "questionIds": [
+                "hug-6-11-q06"
+              ]
+            },
+            {
+              "topicId": "hug-6-1",
+              "questionIds": [
+                "hug-6-1-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-2",
+              "questionIds": [
+                "hug-6-2-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-3",
+              "questionIds": [
+                "hug-6-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-4",
+              "questionIds": [
+                "hug-6-4-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-5",
+              "questionIds": [
+                "hug-6-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-6",
+              "questionIds": [
+                "hug-6-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-7",
+              "questionIds": [
+                "hug-6-7-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-8",
+              "questionIds": [
+                "hug-6-8-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-9",
+              "questionIds": [
+                "hug-6-9-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-10",
+              "questionIds": [
+                "hug-6-10-q07"
+              ]
+            },
+            {
+              "topicId": "hug-6-11",
+              "questionIds": [
+                "hug-6-11-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-6-1-quiz",
+          "title": "The Origin and Influences of Urbanization topic quiz"
+        },
+        {
+          "id": "hug-6-2-quiz",
+          "title": "Cities Across the World topic quiz"
+        },
+        {
+          "id": "hug-6-3-quiz",
+          "title": "Cities and Globalization topic quiz"
+        },
+        {
+          "id": "hug-6-4-quiz",
+          "title": "The Size and Distribution of Cities topic quiz"
+        },
+        {
+          "id": "hug-6-5-quiz",
+          "title": "The Internal Structure of Cities topic quiz"
+        },
+        {
+          "id": "hug-6-6-quiz",
+          "title": "Density and Land Use topic quiz"
+        },
+        {
+          "id": "hug-6-7-quiz",
+          "title": "Infrastructure topic quiz"
+        },
+        {
+          "id": "hug-6-8-quiz",
+          "title": "Urban Sustainability topic quiz"
+        },
+        {
+          "id": "hug-6-9-quiz",
+          "title": "Urban Data topic quiz"
+        },
+        {
+          "id": "hug-6-10-quiz",
+          "title": "Challenges of Urban Changes topic quiz"
+        },
+        {
+          "id": "hug-6-11-quiz",
+          "title": "Challenges of Urban Sustainability topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "hug-6-1",
+        "courseId": "hug",
+        "unitId": "hug-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "The Origin and Influences of Urbanization",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "New Orleans is built on a swamp, below sea level, in the path of hurricanes. So why is there a city there at all?"
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-6-frq-1",
+          "title": "Two countries, two maps of cities",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-6-frq-2",
+          "title": "Who gets to stay?",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hug-7",
+      "courseId": "hug",
+      "number": 7,
+      "title": "Industrial and Economic Development Patterns and Processes",
+      "period": "AP Exam weighting 12–17%",
+      "status": "ready",
+      "description": "How factories, trade, and theories of development explain why some places grow rich and others do not.",
+      "quizzes": [
+        {
+          "id": "hug-7-practice",
+          "courseId": "hug",
+          "unitId": "hug-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "hug-7-1",
+              "questionIds": [
+                "hug-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-2",
+              "questionIds": [
+                "hug-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-3",
+              "questionIds": [
+                "hug-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-4",
+              "questionIds": [
+                "hug-7-4-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-5",
+              "questionIds": [
+                "hug-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-6",
+              "questionIds": [
+                "hug-7-6-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-7",
+              "questionIds": [
+                "hug-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-8",
+              "questionIds": [
+                "hug-7-8-q04"
+              ]
+            },
+            {
+              "topicId": "hug-7-1",
+              "questionIds": [
+                "hug-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-2",
+              "questionIds": [
+                "hug-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-3",
+              "questionIds": [
+                "hug-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-4",
+              "questionIds": [
+                "hug-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-5",
+              "questionIds": [
+                "hug-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-6",
+              "questionIds": [
+                "hug-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-7",
+              "questionIds": [
+                "hug-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-8",
+              "questionIds": [
+                "hug-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "hug-7-1",
+              "questionIds": [
+                "hug-7-1-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-2",
+              "questionIds": [
+                "hug-7-2-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-3",
+              "questionIds": [
+                "hug-7-3-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-4",
+              "questionIds": [
+                "hug-7-4-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-5",
+              "questionIds": [
+                "hug-7-5-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-6",
+              "questionIds": [
+                "hug-7-6-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-7",
+              "questionIds": [
+                "hug-7-7-q07"
+              ]
+            },
+            {
+              "topicId": "hug-7-8",
+              "questionIds": [
+                "hug-7-8-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "hug-7-1-quiz",
+          "title": "The Industrial Revolution topic quiz"
+        },
+        {
+          "id": "hug-7-2-quiz",
+          "title": "Economic Sectors and Patterns topic quiz"
+        },
+        {
+          "id": "hug-7-3-quiz",
+          "title": "Measures of Development topic quiz"
+        },
+        {
+          "id": "hug-7-4-quiz",
+          "title": "Women and Economic Development topic quiz"
+        },
+        {
+          "id": "hug-7-5-quiz",
+          "title": "Theories of Development topic quiz"
+        },
+        {
+          "id": "hug-7-6-quiz",
+          "title": "Trade and the World Economy topic quiz"
+        },
+        {
+          "id": "hug-7-7-quiz",
+          "title": "Changes as a Result of the World Economy topic quiz"
+        },
+        {
+          "id": "hug-7-8-quiz",
+          "title": "Sustainable Development topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "hug-7-1",
+        "courseId": "hug",
+        "unitId": "hug-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "The Industrial Revolution",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "In 1750, most cloth was made in cottages. A century later, one mill could make more in a day than a village did in a year."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "hug-7-frq-1",
+          "title": "Three countries, one table",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "hug-7-frq-2",
+          "title": "The factory moves",
+          "partCount": 7,
+          "points": 7,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("2.4", [
+  question(
+    "measure",
+    1,
+    "easy",
+    "Why is the price elasticity of supply usually positive?",
+    [
+      [
+        "Economists drop the minus sign.",
+        "They do this for demand. There is none to drop here.",
+      ],
+      ["Price and quantity supplied move in the same direction.", null],
+      ["Supply curves are straight.", "The shape does not decide the sign."],
+      ["Percentages cannot be negative.", "They can be."],
+    ],
+    "D",
+    "When the price rises, sellers offer more, so both changes have the same sign.",
+    "Which way does the supply curve slope?",
+  ),
+  question(
+    "why",
+    1,
+    "easy",
+    "Which seller probably has the most inelastic supply this week?",
+    [
+      ["A factory that uses half of its machines", "It can turn on the rest."],
+      ["A website that sells e-books", "Another copy costs almost nothing."],
+      ["A printer with a storeroom full of paper", "It can print more today."],
+      ["A farmer with a truck of ripe peaches", null],
+    ],
+    "A",
+    "The crop is already picked, so the farmer cannot offer more or save it for long.",
+    "Who cannot change the amount?",
+  ),
+  question(
+    "measure",
+    2,
+    "medium",
+    "The price of desks rises from $200 to $250. A workshop raises its output from 40 to 44 desks. What is its elasticity of supply?",
+    [
+      ["0.4", null],
+      ["2.5", "This puts price on top."],
+      ["1.1", "This is the new output divided by the old."],
+      ["0.08", "This divides 4 desks by 50 dollars."],
+    ],
+    "D",
+    "Output rises by 10%, the price by 25%, and 10 ÷ 25 = 0.4.",
+    "Find two percentages, with quantity on top.",
+  ),
+  question(
+    "time",
+    2,
+    "medium",
+    "Rents in a city jump. For a year, the number of apartments hardly changes, but after ten years there are many more. What does this show?",
+    [
+      [
+        "Demand for apartments became inelastic.",
+        "The question is about how many apartments exist.",
+      ],
+      [
+        "The supply of apartments shifted left at first.",
+        "Nothing raised the cost of building.",
+      ],
+      ["Supply is more elastic over a longer time.", null],
+      [
+        "Supply is perfectly elastic in both periods.",
+        "Then many more would have appeared at once.",
+      ],
+    ],
+    "D",
+    "Builders need years to find land, get permits, and build.",
+    "How long does it take to build an apartment house?",
+  ),
+  question(
+    "why",
+    3,
+    "medium",
+    "Two firms make chairs. Firm A can buy more wood at the same price. Firm B uses a rare wood that gets much more expensive as it buys more. How do their supply curves compare?",
+    [
+      [
+        "B’s is more elastic, because rare wood is worth more.",
+        "Its rising cost makes expansion hard.",
+      ],
+      [
+        "Both have the same elasticity, because both make chairs.",
+        "Elasticity depends on costs, not on the name of the good.",
+      ],
+      [
+        "A’s is perfectly inelastic, because its costs do not change.",
+        "Steady costs make it easy to expand.",
+      ],
+      ["A’s is more elastic, because its costs rise little as it expands.", null],
+    ],
+    "B",
+    "If each additional chair costs about the same, a small rise in price brings many more chairs.",
+    "Who can grow without paying much more for each chair?",
+  ),
+  question(
+    "measure",
+    4,
+    "medium",
+    "What does a vertical supply curve show?",
+    [
+      ["Sellers will offer any amount at one price.", "This is a horizontal curve."],
+      ["The quantity is the same at every price.", null],
+      ["The elasticity of supply is 1.", "Quantity does not change at all."],
+      [
+        "Sellers offer nothing until the price is high.",
+        "Then the curve would begin high on the axis.",
+      ],
+    ],
+    "C",
+    "The elasticity is 0, as for land in one place or paintings by a dead artist.",
+    "Move up the line. What changes?",
+  ),
+  question(
+    "time",
+    3,
+    "medium",
+    "Demand for a toy jumps in December. Compared with the price a year later, when the toy company has built a second factory, the December price is probably what?",
+    [
+      ["Lower, because supply is more elastic in December", "December is the short run."],
+      ["The same, because demand is the same", "Supply differs between the two dates."],
+      ["Higher, because supply is less elastic in December", null],
+      [
+        "Impossible to compare, because demand has shifted",
+        "It has, but supply explains the difference.",
+      ],
+    ],
+    "A",
+    "With little time to respond, the higher demand goes mostly into the price.",
+    "When can the company make many more toys?",
+  ),
+  question(
+    "why",
+    3,
+    "hard",
+    "Demand for a good rises by the same amount in two markets. In market M, the price rises from $10 to $11. In market N, it rises from $10 to $16. What is the most likely reason?",
+    [
+      ["Supply is more inelastic in N.", null],
+      ["Demand is more elastic in N.", "This would hold the price down in N."],
+      ["Supply shifted left in M.", "This would raise the price in M further."],
+      ["Supply is more inelastic in M.", "Then M would have the larger price change."],
+    ],
+    "B",
+    "If sellers cannot offer much more, buyers bid the price up.",
+    "Where was it harder to add quantity?",
+  ),
+]);

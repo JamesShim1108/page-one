@@ -20,6 +20,18 @@ export const lesson = topicLesson("3.1", {
       "The colonies in 1754",
       ["NAT", "GEO", "WOR"],
       [
+        {
+          type: "image",
+          assetId: "apush-join-or-die",
+          alt: "A woodcut of a snake cut into eight pieces, each labeled with the initials of a colony or region, above the words Join, or Die.",
+          caption:
+            "Join, or Die, from Benjamin Franklin’s Pennsylvania Gazette, May 9, 1754. A popular belief held that a cut snake could live again if its pieces were joined.",
+          look: {
+            ask: "The cartoon appeared before the Revolution. Whom did Franklin want the colonies to unite against?",
+            answer:
+              "In 1754 the threat was France and its Native allies in the Ohio Valley, not Britain. Patriots reused the snake years later with a new meaning, so always check the date of a source.",
+          },
+        },
         "By 1754 the British colonies were growing quickly. They were tied to Britain by trade, print, and English political habits, and they governed themselves through elected assemblies. At the same time, the growing colonial population was expanding into the interior of North America, where it ran into French colonies and American Indian nations that depended on the fur trade and wanted to keep their lands.",
         "The competition among the British, French, and American Indians for economic and political advantage culminated in the Seven Years' War (the French and Indian War), in which Britain defeated France and its Native allies. That victory is the starting point for nearly everything else in Period 3.",
         [

@@ -1,0 +1,450 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-1",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Modeling Situations with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "An equation that does not tell you where something is, but only how it is changing."
+  },
+  "framework": null,
+  "contentRevision": "e58ee31f1d35db26",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-7-1",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 1,
+    "code": "7.1",
+    "title": "Modeling Situations with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-7-1-differential-equation",
+        "topicId": "calcab-7-1",
+        "term": "Differential equation",
+        "definition": "An equation that relates a function to one or more of its derivatives."
+      },
+      {
+        "id": "calcab-7-1-constant-of-proportionality",
+        "topicId": "calcab-7-1",
+        "term": "Constant of proportionality",
+        "definition": "The constant k in a statement such as “y is proportional to x,” or y = kx."
+      }
+    ],
+    "sections": [
+      {
+        "id": "parts",
+        "title": "What a differential equation is",
+        "conceptTitle": "What a differential equation is",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A differential equation is an equation that has a derivative in it. dy/dx = 2x is one, and so is dy/dt = 0.05y. The unknown is not a number. It is a function."
+          },
+          {
+            "type": "paragraph",
+            "text": "Units can check your work. If y is in grams and t is in days, then dy/dt is in grams per day. In dy/dt = ky, the k has to be in 1/day, so that the two sides match."
+          },
+          {
+            "type": "paragraph",
+            "text": "Many situations have something coming in and something going out. Then the rate of change is the rate in minus the rate out. If water runs into a tank at 5 gallons per minute, and 2% of the W gallons in the tank leaks out each minute, then dW/dt = 5 − 0.02W."
+          }
+        ],
+        "takeaway": "An equation about a rate, whose answer is a function."
+      },
+      {
+        "id": "words",
+        "title": "From words to symbols",
+        "conceptTitle": "From words to symbols",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "A phrase book",
+            "columns": [
+              "Words",
+              "Symbols"
+            ],
+            "rows": [
+              [
+                "the rate of change of P with respect to t",
+                "dP/dt"
+              ],
+              [
+                "is proportional to P",
+                "= kP"
+              ],
+              [
+                "is inversely proportional to P",
+                "= k/P"
+              ],
+              [
+                "is proportional to the square of P",
+                "= kP²"
+              ],
+              [
+                "is proportional to the product of A and B",
+                "= kAB"
+              ],
+              [
+                "is proportional to the difference between H and 70",
+                "= k(H − 70)"
+              ],
+              [
+                "decreases at a rate of ...",
+                "a negative sign, if k > 0"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Match the sentence",
+            "prompt": "Which side of the equation does each sentence give?",
+            "bins": [
+              "ky",
+              "kt",
+              "k(A − y)"
+            ],
+            "items": [
+              {
+                "text": "The rate of growth is proportional to the size of the population.",
+                "bin": 0,
+                "why": "The size is y."
+              },
+              {
+                "text": "The rate is proportional to the time that has passed.",
+                "bin": 1,
+                "why": "The time is t."
+              },
+              {
+                "text": "The rate is proportional to the amount that is still missing from A.",
+                "bin": 2,
+                "why": "What is missing is A − y."
+              },
+              {
+                "text": "Radioactive material decays at a rate proportional to the amount that is present.",
+                "bin": 0,
+                "why": "Here, k is negative."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Do not read ahead",
+            "text": "You are writing down a rate, and you do not have to solve anything yet. If the question asks only for the equation, stop when you have it."
+          }
+        ],
+        "takeaway": "Rate, equals, constant, and the thing that it depends on."
+      },
+      {
+        "id": "checking",
+        "title": "Check the sign with a number",
+        "conceptTitle": "Check the sign with a number",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Soup cools in a room at 70°F. Its rate of change is proportional to the difference between its temperature H and 70. Is it k(H − 70) or −k(H − 70)? Try a number. If H = 100, then H − 70 = 30. The soup is cooling, so the rate must be negative. With k > 0, the equation is dH/dt = −k(H − 70)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Does it work for iced tea as well? If H = 40, then H − 70 = −30, and −k(−30) is positive. The tea warms up. One equation covers both."
+          },
+          {
+            "type": "order",
+            "title": "Write a model",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Name the quantity and the independent variable, with units.",
+              "Write the derivative on the left.",
+              "Write what the rate depends on, on the right.",
+              "Put in the constant of proportionality.",
+              "Try a number to check the sign."
+            ],
+            "why": "The last step takes ten seconds and catches most of the mistakes."
+          }
+        ],
+        "takeaway": "Put in a number, and see whether the sign makes sense."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Read the equation back",
+        "body": "A question gives dP/dt = 0.3P − 60, where P is the number of fish in a lake and t is in months.",
+        "transferQuestion": "Say in words what this model describes.",
+        "feedback": "The population grows at a rate of 30% of its size per month, and 60 fish are taken out each month. When P = 200, the two balance. Being able to read an equation back in words is the best test of whether you can write one."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-7",
+      "albert-7"
+    ],
+    "summary": "An equation that does not tell you where something is, but only how it is changing.",
+    "minutes": 8,
+    "learningGoals": [
+      "FUN-7.A Interpret verbal statements of problems as differential equations involving a derivative expression."
+    ],
+    "bigIdea": "Translate the sentence one phrase at a time. “The rate of change” is a derivative, “is” is an equal sign, and “proportional to” is a constant times something.",
+    "context": "Until now, you were given f and asked for f′. In the world, it is often the other way around: we can see how fast something changes, and we want to know the thing itself."
+  },
+  "bankPath": "calcab/banks/calcab-7-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-7",
+      "label": "Fiveable: AP Calculus Unit 7 overview",
+      "url": "https://fiveable.me/ap-calc/unit-7",
+      "note": "Checked for common mistakes, such as adding the constant after solving for y."
+    },
+    {
+      "id": "albert-7",
+      "label": "Albert: AP Calculus AB Unit 7 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-7-cheat-sheet/",
+      "note": "Checked for coverage of the seven AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

@@ -202,6 +202,301 @@ export const EXCERPT_SOURCES = Object.freeze({
     label:
       "Project Gutenberg #23 (Narrative of the Life of Frederick Douglass, an American Slave), file 23.txt",
   },
+  "bondage-": {
+    files: ["douglass-bondage.txt"],
+    label:
+      "Project Gutenberg #202 (Frederick Douglass, My Bondage and My Freedom), file 202.txt",
+  },
+  "james-talks-": {
+    files: ["james-talks.txt"],
+    label: "Project Gutenberg #16287 (William James, Talks to Teachers on Psychology)",
+  },
+  "washington-atlanta-": {
+    files: ["washington-slavery.txt"],
+    label: "Project Gutenberg #2376 (Booker T. Washington, Up from Slavery)",
+  },
+  "huxley-method-": {
+    files: ["huxley-method.txt"],
+    label:
+      "Project Gutenberg #2923 (T. H. Huxley, lecture III to working men), file 2923.txt",
+  },
+  "franklin-autobiography-": {
+    files: ["franklin-autobiography.txt"],
+    label: "Project Gutenberg #20203 (The Autobiography of Benjamin Franklin)",
+  },
+  "keller-life-": {
+    files: ["keller-life.txt"],
+    label: "Project Gutenberg #2397 (Helen Keller, The Story of My Life)",
+  },
+  "darwin-origin-": {
+    files: ["darwin-origin.txt"],
+    label:
+      "Project Gutenberg #1228 (Charles Darwin, On the Origin of Species, first edition)",
+  },
+  "pinchot-fight-": {
+    files: ["pinchot-fight.txt"],
+    label: "Project Gutenberg #11238 (Gifford Pinchot, The Fight for Conservation)",
+  },
+  "muir-yosemite-": {
+    files: ["muir-yosemite.txt"],
+    label: "Project Gutenberg #7091 (John Muir, The Yosemite)",
+  },
+  "roosevelt-holidays-": {
+    files: ["roosevelt-holidays.txt"],
+    label:
+      "Project Gutenberg #34135 (Theodore Roosevelt, A Book-Lover's Holidays in the Open)",
+  },
+  "norris-guide-": {
+    files: ["norris-guide.txt"],
+    label:
+      "Project Gutenberg #66364 (George A. Algard, Guide to the Norris Geyser Basin)",
+  },
+  "organic-act-1916-": {
+    files: ["organic-act-1916.txt"],
+    label: "nps.gov, NPS Organic Act of 1916 (39 Stat. 535), section 1",
+  },
+  "chesterton-": {
+    files: ["chesterton-things.txt"],
+    label: "Project Gutenberg #11505 (G. K. Chesterton, All Things Considered)",
+  },
+  "shelley-frankenstein-": {
+    files: ["shelley-frankenstein.txt"],
+    label: "Project Gutenberg #84 (Mary Shelley, Frankenstein)",
+  },
+  "dickens-expectations-": {
+    files: ["dickens-expectations.txt"],
+    label: "Project Gutenberg #1400 (Charles Dickens, Great Expectations)",
+  },
+  "glaspell-trifles-": {
+    files: ["glaspell-plays.txt"],
+    label: "Project Gutenberg #10623 (Susan Glaspell, Plays)",
+  },
+  "ibsen-doll-": {
+    files: ["ibsen-dolls-house.txt"],
+    label:
+      "Project Gutenberg #2542 (Henrik Ibsen, A Doll’s House, in English translation)",
+  },
+  "hull-house-": {
+    files: ["addams-hull-house.txt"],
+    label: "Project Gutenberg #1325 (Jane Addams, Twenty Years at Hull-House, 1910)",
+  },
+  "lincoln-second-inaugural-": {
+    files: ["lincoln-second-inaugural.txt"],
+    label: "The Avalon Project (Lincoln, Second Inaugural Address, 1865), as plain text",
+  },
+  "muir-mountains-": {
+    files: ["muir-mountains.txt"],
+    label: "Project Gutenberg #10012 (John Muir, The Mountains of California, 1894)",
+  },
+  "lincoln-hooker-": {
+    files: ["lincoln-writings-6.txt"],
+    label:
+      "Project Gutenberg #2658 (The Papers and Writings of Abraham Lincoln, Volume 6)",
+  },
+  "franklin-convention-": {
+    files: ["franklin-convention.txt"],
+    label: "The Avalon Project (Madison Debates, September 17, 1787), as plain text",
+  },
+  "kennedy-1961-": {
+    files: ["kennedy-1961.txt"],
+    label: "The Avalon Project (Kennedy, Inaugural Address, 1961), as plain text",
+  },
+  "roosevelt-arena-": {
+    files: ["roosevelt-arena.txt"],
+    label:
+      "The American Presidency Project (Theodore Roosevelt, April 23, 1910), as plain text",
+  },
+  "swift-": {
+    files: ["swift-proposal.txt"],
+    label: "Project Gutenberg #1080 (Jonathan Swift, A Modest Proposal, 1729)",
+  },
+  "johnson-letter-": {
+    files: ["boswell-johnson-1.txt"],
+    label: "Project Gutenberg #1564 (Boswell, Life of Johnson, volume 1)",
+  },
+  "twain-german-": {
+    files: ["twain-tramp.txt"],
+    label: "Project Gutenberg #119 (Mark Twain, A Tramp Abroad, 1880)",
+  },
+  "origin-": {
+    files: ["darwin-origin.txt"],
+    label: "Project Gutenberg #1228 (Charles Darwin, On the Origin of Species, 1859)",
+  },
+  "common-sense-": {
+    files: ["paine-common-sense-147.txt"],
+    label: "Project Gutenberg #147 (Thomas Paine, Common Sense, 1776)",
+  },
+  "huxley-education-": {
+    files: ["huxley-education.txt"],
+    label: "Project Gutenberg #7150 (T. H. Huxley, Science & Education, 1893)",
+  },
+  "dewey-school-": {
+    files: ["dewey-school.txt"],
+    label: "Project Gutenberg #53910 (John Dewey, The School and Society, 1899)",
+  },
+  "hawthorne-birthmark-": {
+    files: ["hawthorne-mosses.txt"],
+    label: "Project Gutenberg #512 (Hawthorne, Mosses from an Old Manse)",
+  },
+  "poe-usher-": {
+    files: ["poe-usher.txt"],
+    label: "Project Gutenberg #932 (Poe, The Fall of the House of Usher)",
+  },
+  "poe-tell-tale-": {
+    files: ["poe-works-2.txt"],
+    label: "Project Gutenberg #2148 (The Works of Edgar Allan Poe, Volume 2)",
+  },
+  "maupassant-necklace-": {
+    files: ["maupassant-stories.txt"],
+    label: "Project Gutenberg #3090 (Maupassant, Original Short Stories)",
+  },
+  "woolf-mark-": {
+    files: ["woolf-monday.txt"],
+    label: "Project Gutenberg #29220 (Virginia Woolf, Monday or Tuesday)",
+  },
+  "shelley-ozymandias": {
+    files: ["shelley-poems.txt"],
+    label: "Project Gutenberg #4800 (Shelley, Complete Poetical Works)",
+  },
+  "whitman-spider": {
+    files: ["whitman-leaves.txt"],
+    label: "Project Gutenberg #1322 (Whitman, Leaves of Grass)",
+  },
+  "keats-to-autumn": {
+    files: ["keats-1820.txt"],
+    label: "Project Gutenberg #23684 (Keats, Poems Published in 1820)",
+  },
+  "burns-red-rose": {
+    files: ["burns-poems.txt"],
+    label: "Project Gutenberg #1279 (Burns, Poems and Songs)",
+  },
+  "hardy-man-killed": {
+    files: ["hardy-laughingstocks.txt"],
+    label: "Project Gutenberg #2997 (Hardy, Time’s Laughingstocks)",
+  },
+  "dickinson-hope": {
+    files: ["dickinson-poems-complete.txt"],
+    label: "Project Gutenberg #12242 (Dickinson, Poems, Three Series)",
+  },
+  "lazarus-colossus": {
+    files: ["lazarus-poems.txt"],
+    label: "Project Gutenberg #3295 (The Poems of Emma Lazarus, Volume 1)",
+  },
+  "macbeth-": {
+    files: ["shakespeare-macbeth.txt"],
+    label: "Project Gutenberg #1533 (Shakespeare, Macbeth)",
+  },
+  "gatsby-": {
+    files: ["fitzgerald-gatsby.txt"],
+    label: "Project Gutenberg #64317 (Fitzgerald, The Great Gatsby)",
+  },
+  "hawthorne-veil-": {
+    files: ["hawthorne-twice-told.txt"],
+    label: "Project Gutenberg #13707 (Hawthorne, Twice-Told Tales)",
+  },
+  "crane-boat-": {
+    files: ["crane-open-boat.txt"],
+    label: "Project Gutenberg #45524 (Crane, The Open Boat and Other Stories)",
+  },
+  "gilman-wallpaper-": {
+    files: ["gilman-wallpaper.txt"],
+    label: "Project Gutenberg #1952 (Gilman, The Yellow Wallpaper)",
+  },
+  "frost-stopping-": {
+    files: ["frost-new-hampshire.txt"],
+    label: "Project Gutenberg #58611 (Frost, New Hampshire, 1923)",
+  },
+  "frost-fire-": {
+    files: ["frost-new-hampshire.txt"],
+    label: "Project Gutenberg #58611 (Frost, New Hampshire, 1923)",
+  },
+  "mckay-": {
+    files: ["mckay-harlem-shadows.txt"],
+    label: "Project Gutenberg #64989 (McKay, Harlem Shadows, 1922)",
+  },
+  "blake-": {
+    files: ["blake-songs.txt"],
+    label: "Project Gutenberg #1934 (Blake, Songs of Innocence and of Experience)",
+  },
+  "donne-": {
+    files: ["donne-poems-1.txt"],
+    label: "Project Gutenberg #48688 (The Poems of John Donne, Volume 1)",
+  },
+  "pride-": {
+    files: ["austen-pride.txt"],
+    label: "Project Gutenberg #1342 (Austen, Pride and Prejudice)",
+  },
+  "hamlet-": {
+    files: ["shakespeare-hamlet.txt"],
+    label: "Project Gutenberg #1524 (Shakespeare, Hamlet)",
+  },
+  "huck-": {
+    files: ["twain-huck-finn.txt"],
+    label: "Project Gutenberg #76 (Twain, Adventures of Huckleberry Finn)",
+  },
+  "walden-": {
+    files: ["thoreau-walden.txt"],
+    label:
+      "Project Gutenberg #205 (Henry David Thoreau, Walden, and On the Duty of Civil Disobedience)",
+  },
+  "bacon-": {
+    files: ["bacon-essays.txt"],
+    label: "Project Gutenberg #575 (Francis Bacon, Essays)",
+  },
+  "twain-": {
+    files: ["twain-mississippi.txt"],
+    label: "Project Gutenberg #245 (Mark Twain, Life on the Mississippi)",
+  },
+  "dubois-": {
+    files: ["dubois-souls.txt"],
+    label: "Project Gutenberg #408 (W. E. B. Du Bois, The Souls of Black Folk)",
+  },
+  "tremendous-": {
+    files: ["chesterton-tremendous.txt"],
+    label: "Project Gutenberg #8092 (G. K. Chesterton, Tremendous Trifles)",
+  },
+  "chopin-": {
+    files: ["chopin-awakening-stories.txt"],
+    label:
+      "Project Gutenberg #160 (Kate Chopin, The Awakening and Selected Short Stories)",
+  },
+  "mansfield-": {
+    files: ["mansfield-garden-party.txt"],
+    label:
+      "Project Gutenberg #1429 (Katherine Mansfield, The Garden Party and Other Stories)",
+  },
+  "joyce-": {
+    files: ["joyce-dubliners.txt"],
+    label: "Project Gutenberg #2814 (James Joyce, Dubliners), file 2814-0.txt",
+  },
+  "housman-": {
+    files: ["housman-shropshire.txt"],
+    label: "Project Gutenberg #5720 (A. E. Housman, A Shropshire Lad)",
+  },
+  "shakespeare-sonnet-": {
+    files: ["shakespeare-sonnets.txt"],
+    label: "Project Gutenberg #1041 (Shakespeare’s Sonnets)",
+  },
+  "frost-road-": {
+    files: ["frost-mountain-interval.txt"],
+    label: "Project Gutenberg #29345 (Robert Frost, Mountain Interval)",
+  },
+  "frost-storm-": {
+    files: ["frost-boys-will.txt"],
+    label: "Project Gutenberg #3021 (Robert Frost, A Boy’s Will)",
+  },
+  "dickinson-": {
+    files: ["dickinson-poems-1890.txt"],
+    label: "Project Gutenberg #2678 (Emily Dickinson, Poems, first series)",
+  },
+  "dunbar-": {
+    files: ["dunbar-complete-poems.txt"],
+    label: "Project Gutenberg #18338 (The Complete Poems of Paul Laurence Dunbar)",
+  },
+  "millay-": {
+    files: ["millay-figs.txt"],
+    label: "Project Gutenberg #4399 (Edna St. Vincent Millay, A Few Figs from Thistles)",
+  },
   "polk-inaugural-": {
     files: ["inaugural-1845-Polk.txt"],
     label: "NLTK inaugural corpus, 1845-Polk.txt (C-SPAN transcript)",
@@ -239,6 +534,128 @@ export const EXCERPT_SOURCES = Object.freeze({
     files: ["lincoln-noted-speeches.txt"],
     label:
       "Project Gutenberg #48364 (Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate), file 48364-0.txt",
+  },
+  "zitkala-": {
+    files: ["zitkala-stories.txt"],
+    label: "Project Gutenberg #10376 (Zitkala-Sa, American Indian Stories, 1921)",
+  },
+  "up-from-slavery-": {
+    files: ["washington-slavery.txt"],
+    label: "Project Gutenberg #2376 (Booker T. Washington, Up from Slavery, 1901)",
+  },
+  "wells-": {
+    files: ["wells-southern-horrors.txt"],
+    label: "Project Gutenberg #14975 (Ida B. Wells, Southern Horrors, 1892)",
+  },
+  "carnegie-": {
+    files: ["carnegie-wealth.txt"],
+    label:
+      "Swarthmore College transcription of the North American Review, June 1889 (Carnegie, Wealth), as plain text",
+  },
+  "riis-": {
+    files: ["riis-other-half.txt"],
+    label: "Project Gutenberg #45502 (Riis, How the Other Half Lives, 1890)",
+  },
+  "sumner-": {
+    files: ["sumner-social-classes.txt"],
+    label: "Project Gutenberg #18603 (Sumner, What Social Classes Owe to Each Other)",
+  },
+  "cleveland-": {
+    files: ["cleveland-texas-seed.txt"],
+    label:
+      "The American Presidency Project (Cleveland, veto of February 16, 1887), as plain text",
+  },
+  "omaha-": {
+    files: ["omaha-platform.txt"],
+    label:
+      "The American Presidency Project (Populist Party Platform of 1892), as plain text",
+  },
+  "plunkitt-": {
+    files: ["plunkitt.txt"],
+    label: "Project Gutenberg #2810 (Riordon, Plunkitt of Tammany Hall, 1905)",
+  },
+  "anti-imperialist-": {
+    files: ["antiimp-platform.txt"],
+    label:
+      "Internet Modern History Sourcebook (Anti-Imperialist League platform, 1899), as plain text",
+  },
+  "sinclair-": {
+    files: ["sinclair-jungle.txt"],
+    label: "Project Gutenberg #140 (Sinclair, The Jungle, 1906)",
+  },
+  "wilson-war-": {
+    files: ["wilson-war-1917.txt"],
+    label: "The American Presidency Project (Wilson, April 2, 1917), as plain text",
+  },
+  "fdr-one-third-": {
+    files: ["fdr-second-inaugural.txt"],
+    label:
+      "The Avalon Project (Roosevelt, Second Inaugural Address, 1937), as plain text",
+  },
+  "fdr-quarantine-": {
+    files: ["fdr-quarantine.txt"],
+    label: "The American Presidency Project (Roosevelt, October 5, 1937), as plain text",
+  },
+  "korematsu-": {
+    files: ["korematsu.txt"],
+    label:
+      "Legal Information Institute (Korematsu v. United States, 1944), as plain text",
+  },
+  "eo-8802-": {
+    files: ["eo-8802.txt"],
+    label: "National Archives (Executive Order 8802, 1941), as plain text",
+  },
+  "truman-doctrine-": {
+    files: ["truman-doctrine.txt"],
+    label: "The Avalon Project (Truman, March 12, 1947), as plain text",
+  },
+  "brown-v-board-": {
+    files: ["brown.txt"],
+    label: "National Archives (Brown v. Board of Education, 1954), as plain text",
+  },
+  "eisenhower-farewell-": {
+    files: ["eisenhower-farewell.txt"],
+    label: "The Avalon Project (Eisenhower, January 17, 1961), as plain text",
+  },
+  "johnson-michigan-": {
+    files: ["johnson-michigan.txt"],
+    label: "The American Presidency Project (Johnson, May 22, 1964), as plain text",
+  },
+  "johnson-promise-": {
+    files: ["johnson-promise.txt"],
+    label: "The American Presidency Project (Johnson, March 15, 1965), as plain text",
+  },
+  "johnson-immigration-": {
+    files: ["johnson-immigration.txt"],
+    label: "The American Presidency Project (Johnson, October 3, 1965), as plain text",
+  },
+  "nixon-environment-": {
+    files: ["nixon-1970.txt"],
+    label: "The American Presidency Project (Nixon, January 22, 1970), as plain text",
+  },
+  "carter-confidence-": {
+    files: ["carter-confidence.txt"],
+    label: "The American Presidency Project (Carter, July 15, 1979), as plain text",
+  },
+  "reagan-1981-": {
+    files: ["reagan-1981.txt"],
+    label: "The Avalon Project (Reagan, First Inaugural Address, 1981), as plain text",
+  },
+  "reagan-berlin-": {
+    files: ["reagan-berlin.txt"],
+    label: "The American Presidency Project (Reagan, June 12, 1987), as plain text",
+  },
+  "bush-2001-": {
+    files: ["bush-2001.txt"],
+    label: "The American Presidency Project (Bush, September 20, 2001), as plain text",
+  },
+  "clinton-1996-": {
+    files: ["clinton-1996.txt"],
+    label: "The American Presidency Project (Clinton, January 23, 1996), as plain text",
+  },
+  "bellamy-": {
+    files: ["bellamy-backward.txt"],
+    label: "Project Gutenberg #624 (Bellamy, Looking Backward)",
   },
   "hayes-inaugural-": {
     files: ["inaugural-1877-Hayes.txt"],

@@ -1,0 +1,530 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-1",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Sampling Distributions for Sample Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+  },
+  "framework": null,
+  "contentRevision": "69133e3a97e96505",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-4-1",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 1,
+    "code": "4.1",
+    "title": "Sampling Distributions for Sample Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-4-1-sampling-distribution-of-x",
+        "topicId": "stats-4-1",
+        "term": "Sampling distribution of x̄",
+        "definition": "The distribution of the means of all possible samples of one size from a population."
+      },
+      {
+        "id": "stats-4-1-central-limit-theorem",
+        "topicId": "stats-4-1",
+        "term": "Central limit theorem",
+        "definition": "The rule that the sampling distribution of a mean becomes closer to normal as the sample size grows."
+      },
+      {
+        "id": "stats-4-1-10-condition",
+        "topicId": "stats-4-1",
+        "term": "10% condition",
+        "definition": "The rule that a sample taken without replacement should be at most 10% of the population."
+      }
+    ],
+    "sections": [
+      {
+        "id": "center",
+        "title": "Center and spread",
+        "conceptTitle": "Center and spread",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take every possible random sample of size n from a population, and find x̄ for each. The means have a distribution of their own, with center μ and standard deviation σ/√n."
+          },
+          {
+            "type": "table",
+            "caption": "Apples with μ = 180 g and σ = 24 g",
+            "columns": [
+              "Sample size",
+              "Mean of x̄",
+              "Standard deviation of x̄"
+            ],
+            "rows": [
+              [
+                "1",
+                "180",
+                "24"
+              ],
+              [
+                "4",
+                "180",
+                "24/2 = 12"
+              ],
+              [
+                "16",
+                "180",
+                "24/4 = 6"
+              ],
+              [
+                "36",
+                "180",
+                "24/6 = 4"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The center does not move. The spread shrinks, but slowly. To cut it in half, you need four times as many apples."
+          }
+        ],
+        "takeaway": "Mean μ, standard deviation σ/√n."
+      },
+      {
+        "id": "shape",
+        "title": "Shape: the central limit theorem",
+        "conceptTitle": "Shape: the central limit theorem",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-central-limit-means",
+            "alt": "Three curves on the same scale with the mean marked. The population is strongly skewed to the right. Means of samples of 5 are less skewed and narrower. Means of samples of 30 are close to normal and narrower still.",
+            "caption": "One population, and the means of samples from it. Original drawing by Page One.",
+            "look": {
+              "ask": "What changes from the top to the bottom, and what stays the same?",
+              "answer": "The spread gets smaller, and the shape gets closer to normal. The center stays at μ."
+            }
+          },
+          {
+            "type": "table",
+            "caption": "When is x̄ approximately normal?",
+            "columns": [
+              "The population is",
+              "You need"
+            ],
+            "rows": [
+              [
+                "approximately normal",
+                "any sample size"
+              ],
+              [
+                "not normal",
+                "n ≥ 30"
+              ],
+              [
+                "extremely skewed",
+                "much more than 30"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "It is about means, not data",
+            "text": "A large sample from a skewed population is still skewed. The theorem says that the means of many samples would look normal. Mixing these up is one of the most common mistakes in the unit."
+          }
+        ],
+        "takeaway": "Normal population, or n ≥ 30."
+      },
+      {
+        "id": "use",
+        "title": "Use it",
+        "conceptTitle": "Use it",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Bags of flour have weights that are approximately normal, with a mean of 1,000 grams and a standard deviation of 12 grams. How likely is a mean below 992 grams for a random sample of 9 bags?"
+          },
+          {
+            "type": "order",
+            "title": "Four steps",
+            "prompt": "Put the solution in order.",
+            "steps": [
+              "Say why x̄ is normal: the population is.",
+              "Find the standard deviation of x̄: 12/√9 = 4 grams.",
+              "Find z: (992 − 1,000)/4 = −2.",
+              "Find the area to the left of −2: about 0.023."
+            ],
+            "why": "About 2.3% of samples of 9 bags would have a mean below 992 grams. A single bag would be below 992 about 25% of the time."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you use σ/√n, check two things. The sample should be random. And if you sample without replacement, it should be no more than 10% of the population, so that the values are close to independent."
+          }
+        ],
+        "takeaway": "Divide by √n before you find z."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "One bag, nine bags",
+        "body": "For the same flour, a single bag weighs less than 992 grams about 25% of the time. The mean of 9 bags does so about 2% of the time.",
+        "transferQuestion": "Explain the difference without a formula.",
+        "feedback": "In a sample of 9, light bags and heavy bags tend to balance. For the mean to be low, most of the bags would have to be light at the same time, which is unusual. So means vary less than single values do."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict.",
+    "minutes": 8,
+    "learningGoals": [
+      "4.1.A Calculate the mean and standard deviation of a sampling distribution of a sample mean.",
+      "4.1.B Justify the appropriateness of conditions for the sampling distribution of a sample mean.",
+      "4.1.C Interpret the mean, standard deviation, and probabilities for the sampling distribution of a sample mean."
+    ],
+    "bigIdea": "Sample means center on μ, vary less than single values, and look more and more normal as samples grow.",
+    "context": "Unit 3 did all of this for proportions. The ideas return here with means, and one new curve."
+  },
+  "bankPath": "stats/banks/stats-4-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Statistics Unit 4 review",
+      "url": "https://fiveable.me/ap-stats/unit-4",
+      "note": "Checked for common mistakes, such as treating matched pairs as two independent samples."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Statistics Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 10 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-central-limit-means": {
+      "id": "stats-central-limit-means",
+      "title": "Means of larger samples",
+      "file": "content/ap-statistics/assets/central-limit-means-1000.webp",
+      "width": 1000,
+      "height": 1240,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/central-limit-means-640.webp",
+          "width": 640,
+          "height": 794
+        }
+      ]
+    }
+  }
+}

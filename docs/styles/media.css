@@ -1,10 +1,6 @@
-/* Figures use an opaque surface so the page grid never crosses an image caption. */
+/* The picture itself is the figure. A frame around it would only make it smaller. */
 .lesson-figure {
   margin: 1.75rem 0;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--white);
 }
 
 .lesson-figure__enlarge {
@@ -19,10 +15,10 @@
 }
 
 .lesson-figure figcaption {
-  margin-top: 0.875rem;
-  color: var(--ink);
-  font-size: var(--text-lg);
-  line-height: 1.6;
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
 }
 
 .lesson-figure figcaption small {
@@ -60,12 +56,6 @@
 @keyframes skeleton-shimmer {
   to {
     background-position: -200% 0;
-  }
-}
-
-@media (max-width: 700px) {
-  .lesson-figure {
-    padding: 0.75rem;
   }
 }
 
@@ -112,6 +102,9 @@
   font: 12px var(--sans);
 }
 .graph-axis-label,
+.graph-index {
+  font-size: 0.76em;
+}
 .graph-label {
   fill: var(--ink);
   font: italic 15px var(--serif);
@@ -151,6 +144,31 @@
 .graph-curve.graph-ink-4,
 .graph-point.graph-ink-4 {
   stroke: var(--focus);
+}
+.graph-region {
+  fill-opacity: 0.2;
+}
+.graph-region--piece {
+  stroke-width: 1.2;
+}
+.graph-fill-1 {
+  fill: var(--green);
+  stroke: var(--green);
+}
+.graph-fill-2 {
+  fill: var(--amber);
+  stroke: var(--amber);
+}
+.graph-fill-3 {
+  fill: var(--red);
+  stroke: var(--red);
+}
+.graph-fill-4 {
+  fill: var(--focus);
+  stroke: var(--focus);
+}
+.graph-region:not(.graph-region--piece) {
+  stroke: none;
 }
 .graph-dashed {
   stroke-dasharray: 8 6;
@@ -340,4 +358,371 @@
   .graph-slider input {
     display: none;
   }
+}
+
+/* Tall images stay inside one screen. */
+.lesson-figure img {
+  max-height: min(78vh, 720px);
+  object-fit: contain;
+}
+.look-closer {
+  margin-top: 0.3rem;
+}
+.look-closer summary {
+  min-height: 44px;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.look-closer summary span {
+  margin-right: 0.6rem;
+  color: var(--amber);
+}
+.look-closer p {
+  margin: 0 0 0.4rem;
+}
+
+/* Recall and spot checks inside a reading */
+.recall {
+  margin: 1.4rem 0 1.2rem;
+}
+.recall summary,
+.transfer-check > summary {
+  display: grid;
+  grid-template-columns: 1.55rem auto 1fr;
+  align-items: center;
+  align-content: center;
+  column-gap: 0;
+  min-height: 48px;
+  color: var(--green);
+  font-weight: 600;
+  cursor: pointer;
+}
+.transfer-check {
+  margin: 0.6rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.transfer-check > summary {
+  grid-template-columns: 1.55rem 1fr;
+}
+.transfer-check > p {
+  margin: 0;
+  padding: 0 0 0.6rem 1.55rem;
+}
+.connection:last-child {
+  border-bottom: 0;
+}
+.recall summary::before,
+.transfer-check > summary::before {
+  content: "+";
+  font: 500 1.35rem/1 var(--sans);
+}
+.recall[open] summary::before,
+.transfer-check[open] > summary::before {
+  content: "–";
+}
+.recall summary::-webkit-details-marker,
+.transfer-check > summary::-webkit-details-marker {
+  display: none;
+}
+/* The instruction is needed once in a lesson. */
+[data-reading-section] ~ [data-reading-section] .recall summary span {
+  display: none;
+}
+.recall summary span {
+  padding-left: 0.45rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+@media (max-width: 700px) {
+  .recall summary span {
+    grid-column: 2 / -1;
+    padding-left: 0;
+  }
+}
+.recall .note {
+  margin: 0;
+  padding: 0 0 0.6rem 1.55rem;
+  background: none;
+  font-size: 1rem !important;
+}
+
+/* A short aside, set between two rules as in a textbook margin. */
+.note--aside {
+  padding: 0.9rem 0 1rem;
+  border-block: 1px solid var(--line);
+  background: none;
+}
+.note--aside > strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--ink);
+}
+.spot-check {
+  margin: 0 0 1.5rem;
+  padding: 1.1rem 1.2rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.spot-check-prompt {
+  margin: 0 0 0.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.spot-check-prompt span {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--amber);
+  font-size: 0.85rem;
+}
+.spot-check-choices {
+  display: grid;
+  gap: 0.5rem;
+}
+.spot-check button {
+  min-height: 46px;
+  padding: 0.6rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  font: 400 0.95rem/1.45 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.spot-check button:hover:not(:disabled) {
+  border-color: var(--green);
+  background: var(--soft);
+}
+.spot-check button.is-right {
+  border-color: var(--green);
+  background: var(--soft);
+  font-weight: 600;
+}
+.spot-check button.is-wrong {
+  color: var(--red);
+  text-decoration: line-through;
+}
+.spot-check.is-solved button:not(.is-right) {
+  opacity: 0.6;
+}
+.spot-check-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.95rem;
+}
+.spot-check-note:empty {
+  margin: 0;
+}
+
+/* Route maps */
+.route-map {
+  margin: 1.75rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+}
+.route-map-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.route-map-head p {
+  margin: 0;
+  font-weight: 600;
+}
+.route-map-head .btn {
+  flex: none;
+}
+.route-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #cfdfe0;
+}
+.map-land {
+  fill: #f3efe0;
+  stroke: #a9b8a6;
+  stroke-width: 1;
+}
+.map-route {
+  fill: none;
+  stroke: #a9472f;
+  stroke-width: 3.5;
+  stroke-dasharray: 9 6;
+  stroke-linecap: round;
+}
+.map-route.is-sea {
+  stroke: #2f6f86;
+}
+.map-place {
+  cursor: pointer;
+  outline: none;
+}
+.map-hit {
+  fill: transparent;
+}
+.map-dot {
+  fill: #173e34;
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+.map-label {
+  fill: #173e34;
+  stroke: #f8f6ec;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: 650 19px var(--sans);
+}
+.map-place:hover .map-dot,
+.map-place:focus-visible .map-dot,
+.map-place.is-active .map-dot {
+  r: 12;
+  fill: #b98227;
+}
+.map-place:focus-visible .map-dot {
+  stroke: #173e34;
+}
+.route-map.is-quiz .map-label {
+  visibility: hidden;
+}
+.route-map-key {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.route-map-key span::before {
+  content: "";
+  display: inline-block;
+  width: 1.8rem;
+  margin-right: 0.5rem;
+  border-top: 3px dashed #a9472f;
+  vertical-align: middle;
+}
+.route-map-key .is-sea::before {
+  border-color: #2f6f86;
+}
+.route-map-panel {
+  min-height: 4.6rem;
+  margin: 0.8rem 0;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  background: var(--soft);
+}
+.route-map-panel p {
+  margin: 0;
+}
+.route-map-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.route-map-choices .is-wrong {
+  color: var(--red);
+  text-decoration: line-through;
+}
+.route-map figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 600px) {
+  .route-map {
+    padding: 0.75rem;
+  }
+  .map-label {
+    font-size: 26px;
+  }
+  .map-dot {
+    r: 11;
+  }
+}
+
+/* Sort and order activities */
+.activity {
+  margin: 1.75rem 0;
+  padding: 1.25rem 1.3rem;
+  border: 1.5px solid var(--green);
+  border-radius: 12px;
+  background: var(--white);
+}
+.activity h4 {
+  margin: 0.15rem 0 0.4rem;
+  font: 600 1.2rem/1.35 var(--serif);
+}
+.activity p {
+  margin: 0 0 0.8rem;
+}
+.activity .activity-kind {
+  margin: 0;
+  color: var(--amber);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.activity .activity-count {
+  margin: 0.6rem 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.activity .activity-item {
+  padding: 1rem 1.1rem;
+  border-radius: 10px;
+  background: var(--soft);
+  font-weight: 600;
+}
+.activity-item:focus {
+  outline: none;
+}
+.activity-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.activity-choices--wide {
+  display: grid;
+}
+.activity-choices--wide .tp-chip {
+  border-radius: 10px;
+  text-align: left;
+}
+.activity .activity-note {
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--green);
+}
+.activity .activity-note.is-wrong {
+  border-color: var(--red);
+}
+.activity .is-wrong.tp-chip {
+  border-color: var(--red);
+  color: var(--red);
+}
+.activity-steps {
+  margin: 0 0 0.6rem;
+  padding-left: 1.4rem;
+}
+.activity-steps li {
+  padding: 0.3rem 0;
+}
+/* Activities need taps, so they are left off paper and print previews. */
+.print-document__body .activity {
+  display: none;
+}
+@media print {
+  .activity {
+    display: none;
+  }
+}
+
+.graph-figure figcaption,
+.lesson-figure figcaption,
+.content-table caption {
+  text-wrap: balance;
 }

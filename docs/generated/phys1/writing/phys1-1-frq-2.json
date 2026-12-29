@@ -1,0 +1,454 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-1",
+    "courseId": "phys1",
+    "number": 1,
+    "title": "Kinematics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "quizzes": [
+      {
+        "id": "phys1-1-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-1-1",
+            "questionIds": [
+              "phys1-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-2",
+            "questionIds": [
+              "phys1-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-3",
+            "questionIds": [
+              "phys1-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-4",
+            "questionIds": [
+              "phys1-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-1-5",
+            "questionIds": [
+              "phys1-1-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-1-1-quiz",
+        "title": "Scalars and Vectors in One Dimension topic quiz"
+      },
+      {
+        "id": "phys1-1-2-quiz",
+        "title": "Displacement, Velocity, and Acceleration topic quiz"
+      },
+      {
+        "id": "phys1-1-3-quiz",
+        "title": "Representing Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-4-quiz",
+        "title": "Reference Frames and Relative Motion topic quiz"
+      },
+      {
+        "id": "phys1-1-5-quiz",
+        "title": "Vectors and Motion in Two Dimensions topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-1-1",
+      "courseId": "phys1",
+      "unitId": "phys1-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-1-frq-1",
+        "title": "A ball from the roof",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-1-frq-2",
+        "title": "Measuring g with a falling ball",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-1-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-1",
+    "exerciseType": "frq",
+    "promptTitle": "Experimental design and analysis, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Data for part (c)",
+        "columns": [
+          "Drop height h (m)",
+          "Fall time t (s)",
+          "t² (s²)"
+        ],
+        "rows": [
+          [
+            "0.40",
+            "0.28",
+            "0.078"
+          ],
+          [
+            "0.80",
+            "0.40",
+            "0.160"
+          ],
+          [
+            "1.20",
+            "0.50",
+            "0.250"
+          ],
+          [
+            "1.60",
+            "0.57",
+            "0.325"
+          ],
+          [
+            "2.00",
+            "0.63",
+            "0.397"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find g. Say what you measure, with what, and what you change.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "fall",
+            "label": "Free fall"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Describe one way to make the result less uncertain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "fall",
+            "label": "Free fall"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) The students want a straight-line graph whose slope they can use to find g. What should they put on each axis? How is the slope related to g?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "equations",
+            "label": "Three equations for constant acceleration"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Plot h against t² for the data in the table, and draw a line of best fit. Which two points on the line did you use for the slope, and what slope did you get?",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "slopes",
+            "label": "Slope and area"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Part (c) (ii)",
+        "prompt": "(c) (ii) Calculate g from your slope.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "equations",
+            "label": "Three equations for constant acceleration"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) A student starts the stopwatch slightly late in every trial. Is the value of g from this data too large, too small, or unchanged? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-1-3",
+            "sectionId": "slopes",
+            "label": "Slope and area"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Measurements",
+        "points": 1,
+        "guidance": "Earn the point for measuring the drop height with the meterstick and the fall time with the stopwatch or the video."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Change one quantity",
+        "points": 1,
+        "guidance": "Earn the point for using several different heights."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Less uncertainty",
+        "points": 1,
+        "guidance": "Earn the point for repeating each height several times and averaging, or using video instead of a hand-held stopwatch, or using greater heights."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Axes",
+        "points": 1,
+        "guidance": "Earn the point for h on the vertical axis and t² on the horizontal axis, or another pair that gives a straight line."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for slope = g/2, or the matching result for the axes chosen."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Plot and line",
+        "points": 1,
+        "guidance": "Earn the point for a graph with labeled axes and units, a sensible scale, and a straight line that passes close to all five points."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for a slope of about 5.0 m/s², from two points on the line."
+      },
+      {
+        "id": "c2-p1",
+        "field": "c2",
+        "label": "(c) (ii) Value of g",
+        "points": 1,
+        "guidance": "Earn the point for twice the slope, about 10 m/s², with units."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Too large",
+        "points": 1,
+        "guidance": "Earn the point for saying that g comes out too large."
+      },
+      {
+        "id": "d1-p2",
+        "field": "d1",
+        "label": "(d) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the measured times are too short, so t² is too small and the slope of h against t² is too steep."
+      }
+    ],
+    "modelResponse": "(a) (i) Hold the ball at a height h above the floor, measured with the meterstick. Release it from rest and record the fall on video to find the time t. Repeat for five or more different heights.\n\n(a) (ii) Drop the ball several times from each height, and use the average of the times.\n\n(b) (i) From rest, h = ½gt². A graph of h against t² is a straight line through the origin with the slope g/2.\n\n(c) (i) The points lie close to a straight line through the origin. With the points (0, 0) and (0.40, 2.0) on the line, the slope is 2.0 ÷ 0.40 = 5.0 m/s².\n\n(c) (ii) g = 2 × slope = 2(5.0) = 10 m/s².\n\n(d) (i) The value is too large. A late start makes every measured time too short. The values of t² are too small, so the graph of h against t² is steeper.",
+    "alternateModel": "You may graph t² against h. Then the slope is 2/g, and g = 2 ÷ slope.",
+    "commonErrors": [
+      "Plotting h against t and drawing a straight line. That graph is a curve.",
+      "Using two data points for the slope when they do not lie on the line of best fit.",
+      "Forgetting the factor of 2 between the slope and g."
+    ],
+    "title": "Measuring g with a falling ball",
+    "headline": "Plan an experiment, choose a graph, and use a slope.",
+    "prompt": "Students want to find the acceleration due to gravity, g. They have a small steel ball, a meterstick, a stopwatch or a video camera, and a stand that can hold the ball at different heights."
+  }
+}

@@ -1,0 +1,162 @@
+// Original practice questions for Topic 9.4.
+import { mc, topicBank } from "../../../kit.js";
+
+export const bank = topicBank("9.4", [
+  mc(
+    "q01",
+    "digital",
+    "1.B",
+    "Which effect of the internet on the American economy is most accurately described?",
+    1,
+    "It let companies work with partners and customers across the world",
+    [
+      [
+        "It brought back most of the factory jobs of the 1950s",
+        "These jobs kept shrinking.",
+      ],
+      ["It ended trade with other nations", "Trade grew."],
+      ["It had little effect, since few businesses used it", "Most used it long before."],
+    ],
+    "Orders, designs, and payments could now move in seconds.",
+    "The factory jobs choice is close because technology did create many jobs, but mostly in other fields.",
+  ),
+  mc(
+    "q02",
+    "work",
+    "1.A",
+    "Between 1980 and 2020, the share of American workers who belonged to unions",
+    3,
+    "fell by about half",
+    [
+      ["doubled", "It moved the other way."],
+      ["stayed about the same", "The change was large."],
+      [
+        "rose at first in the 1980s and then fell slowly to the level at which it had started",
+        "It fell from the start.",
+      ],
+    ],
+    "It went from about one worker in five to about one in ten.",
+    "The stayed the same choice is close because unions kept much of their strength among government workers, but the total fell.",
+    { kc: ["KC-9.2.I.C"] },
+  ),
+  mc(
+    "q03",
+    "work",
+    "5.B",
+    "Which of the following best explains the loss of factory jobs in the Midwest after 1980?",
+    0,
+    "Competition from abroad and new machines that did the work of many people",
+    [
+      ["A federal law that closed most steel mills", "There was no such act."],
+      ["The return of most families to farm work", "Farm work was shrinking too."],
+      [
+        "A great rise in the number of strikes, which kept factories closed for most of the 1990s",
+        "Strikes became rare.",
+      ],
+    ],
+    "Production of many goods rose while the number of workers fell.",
+    "The strikes choice is close because employers often blamed unions for high costs, but strikes were fewer than before.",
+    { r: "causation", kc: ["KC-9.2.I.C"] },
+  ),
+  mc(
+    "q04",
+    "gap",
+    "1.B",
+    "Which statement best describes incomes in the United States from 1980 to 2010?",
+    2,
+    "Incomes at the top rose much faster than those in the middle",
+    [
+      [
+        "All groups gained at about the same rate",
+        "This had been closer to the truth from 1945 to 1973.",
+      ],
+      ["Incomes at the bottom rose the fastest", "They rose the least."],
+      [
+        "Incomes fell for the richest families in almost every year because of higher taxes",
+        "They rose greatly, and tax rates were cut.",
+      ],
+    ],
+    "Economists call this a growth in inequality.",
+    "The same rate choice is close because it describes the years after World War II, and this pattern is what changed.",
+    { kc: ["KC-9.2.I.D"] },
+  ),
+  mc(
+    "q05",
+    "digital",
+    "5.A",
+    "The spread of the personal computer and the internet was most like the spread of which earlier technology?",
+    1,
+    "The telephone and radio",
+    [
+      ["The cotton gin", "It changed one crop and strengthened slavery."],
+      ["The steel plow", "It changed farming on the Plains."],
+      [
+        "The Bessemer process, which made it possible to produce large amounts of steel at low cost",
+        "It changed industry and not the home.",
+      ],
+    ],
+    "Each one entered homes and changed how people received news and kept in touch.",
+    "The Bessemer choice is close because it also changed the economy, but families did not use it.",
+    { r: "comparison" },
+  ),
+  mc(
+    "q06",
+    "trade",
+    "5.B",
+    "Supporters of the North American Free Trade Agreement (NAFTA), which began in 1994, expected that it would",
+    3,
+    "lower prices and open markets in Mexico and Canada",
+    [
+      ["raise tariffs on goods from Mexico", "It removed most tariffs."],
+      [
+        "protect American factories from all foreign competition",
+        "Critics feared the opposite.",
+      ],
+      [
+        "give the three nations one president and one currency, as in parts of Europe",
+        "It covered trade and not government.",
+      ],
+    ],
+    "Critics warned that factories would move south, and some did.",
+    "The protect choice is close because jobs were at the center of the debate, but free trade means less protection.",
+    { r: "causation", kc: ["KC-9.2.I.A"] },
+  ),
+  mc(
+    "q07",
+    "gap",
+    "3.B",
+    "Which evidence would best support the claim that wages for many workers stagnated after 1973?",
+    0,
+    "A table that shows average hourly pay, adjusted for prices, from 1973 to 2010",
+    [
+      ["A report on the pay of the heads of large companies", "This is about the top."],
+      ["A list of the inventions of the 1990s", "This is not about wages."],
+      [
+        "A graph of average hourly pay from 1973 to 2010 that has not been adjusted for the rise in prices",
+        "This would show a rise that is only on paper.",
+      ],
+    ],
+    "Only pay adjusted for prices shows what workers could buy.",
+    "The not adjusted choice is close because it covers the right years and the right workers, but it hides the effect of inflation.",
+    { kc: ["KC-9.2.I.D"] },
+  ),
+  mc(
+    "q08",
+    "trade",
+    "4.B",
+    "Compared with the 1950s, the American economy of the 2000s was",
+    2,
+    "more closely tied to the economies of other nations",
+    [
+      ["less dependent on imported goods", "Imports had grown a great deal."],
+      ["more dependent on factory workers", "Their share had fallen."],
+      [
+        "run by a smaller number of people with college degrees, since most jobs no longer needed them",
+        "The share of graduates had grown.",
+      ],
+    ],
+    "Cars, clothes, and phones were often designed in one country and made in several others.",
+    "The less dependent choice is close because the nation did produce more of its own oil after 2008, but imports of goods had grown.",
+    { kc: ["KC-9.2.I.A"] },
+  ),
+]);

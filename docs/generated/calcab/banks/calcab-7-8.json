@@ -1,0 +1,535 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-7-8",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "order": 8,
+    "code": "7.8",
+    "title": "Exponential Models with Differential Equations",
+    "period": "Unit 7",
+    "status": "ready",
+    "summary": "“The more there is, the faster it grows.” One sentence, one equation, and one function."
+  },
+  "framework": null,
+  "contentRevision": "8b1036adc9be59f0",
+  "questions": [
+    {
+      "id": "calcab-7-8-q01",
+      "topicId": "calcab-7-8",
+      "concept": "model",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "If dy/dt = 0.05y and y(0) = 200, what is y(t)?",
+      "choices": [
+        "y = 0.05e^(200t)",
+        "y = 200e^(0.05t)",
+        "y = 200 + 0.05t",
+        "y = 200e^(−0.05t)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The solution to dy/dt = ky with y(0) = y₀ is y = y₀e^(kt).",
+      "choiceExplanations": [
+        "The two numbers have traded places.",
+        "The solution to dy/dt = ky with y(0) = y₀ is y = y₀e^(kt).",
+        "This would mean a constant rate.",
+        "The rate is positive, so y grows."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The starting value goes in front, and k goes in the exponent.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-8-q02",
+      "topicId": "calcab-7-8",
+      "concept": "model",
+      "difficulty": "easy",
+      "skill": "justification",
+      "prompt": "What does it mean if k is negative in dy/dt = ky, with y > 0?",
+      "choices": [
+        "y is negative.",
+        "y grows, but slowly.",
+        "y falls by the same amount in each unit of time.",
+        "y decays toward zero."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The rate is negative and becomes smaller in size as y falls, so y approaches zero.",
+      "choiceExplanations": [
+        "The question says that y is positive.",
+        "A negative rate means that y falls.",
+        "It falls by the same percentage and not by the same amount.",
+        "The rate is negative and becomes smaller in size as y falls, so y approaches zero."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What is the sign of dy/dt? What happens to it as y becomes small?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-8-q03",
+      "topicId": "calcab-7-8",
+      "concept": "half-life",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A substance decays by dy/dt = −0.02y, with t in years. What is its half-life?",
+      "choices": [
+        "(ln 2)/0.02 years",
+        "50 years",
+        "(ln 2)(0.02) years",
+        "25 years"
+      ],
+      "correctAnswer": 0,
+      "explanation": "1/2 = e^(−0.02t), so −ln 2 = −0.02t and t = (ln 2)/0.02, or about 34.7 years.",
+      "choiceExplanations": [
+        "1/2 = e^(−0.02t), so −ln 2 = −0.02t and t = (ln 2)/0.02, or about 34.7 years.",
+        "This is 1/0.02.",
+        "Divide by 0.02. Do not multiply.",
+        "This divides 0.5 by 0.02."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Set y equal to half of its starting value, and take the logarithm.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-8-q04",
+      "topicId": "calcab-7-8",
+      "concept": "half-life",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A population that satisfies dP/dt = kP doubles every 6 years. What is k?",
+      "choices": [
+        "2/6",
+        "6 ln 2",
+        "(ln 2)/6",
+        "(ln 6)/2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "2 = e^(6k), so ln 2 = 6k and k = (ln 2)/6.",
+      "choiceExplanations": [
+        "The growth is exponential and not a constant 2 every 6 years.",
+        "Divide by 6. Do not multiply.",
+        "2 = e^(6k), so ln 2 = 6k and k = (ln 2)/6.",
+        "The population becomes 2 times as large, in 6 years."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put the doubling into P = P₀e^(kt) with t = 6.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-8-q05",
+      "topicId": "calcab-7-8",
+      "concept": "model",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A culture has 100 cells at t = 0 and 300 cells at t = 4 hours. If it grows exponentially, how many cells are there at t = 8 hours?",
+      "choices": [
+        "500",
+        "600",
+        "1,200",
+        "900"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The number triples in 4 hours. In the next 4 hours, it triples again: 300 · 3 = 900.",
+      "choiceExplanations": [
+        "This adds 200 again, as in linear growth.",
+        "This doubles the number at 4 hours, but it triples every 4 hours.",
+        "Triple 300. Do not multiply it by 4.",
+        "The number triples in 4 hours. In the next 4 hours, it triples again: 300 · 3 = 900."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "By what factor did it grow in the first 4 hours?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-8-q06",
+      "topicId": "calcab-7-8",
+      "concept": "cooling",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Tea at 90°C cools in a room at 20°C by dH/dt = −k(H − 20), with k > 0. What happens to H as t becomes very large?",
+      "choices": [
+        "It approaches 0.",
+        "It approaches 20, the temperature of the room.",
+        "It falls without end.",
+        "It approaches 70."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term goes to zero.",
+      "choiceExplanations": [
+        "At H = 0, the tea would be colder than the room, and dH/dt would be positive.",
+        "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term goes to zero.",
+        "The rate goes to zero as H nears 20.",
+        "This is the difference at the start."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "At which temperature does the tea stop cooling?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-7-8-q07",
+      "topicId": "calcab-7-8",
+      "concept": "cooling",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "Using the model dH/dt = −k(H − 20) with H(0) = 90, the tea is at 55°C after 10 minutes. What is its temperature after 20 minutes?",
+      "choices": [
+        "20°C",
+        "45°C",
+        "37.5°C",
+        "27.5°C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The difference from 20 goes from 70 to 35 in 10 minutes, so it halves. After 10 more minutes, it is 17.5, and H = 37.5.",
+      "choiceExplanations": [
+        "This assumes that the temperature falls by 35 degrees every 10 minutes.",
+        "Half of 90 is not what the model uses. Work with the difference from 20.",
+        "The difference from 20 goes from 70 to 35 in 10 minutes, so it halves. After 10 more minutes, it is 17.5, and H = 37.5.",
+        "This halves 55 and not the difference from 20."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Keep track of H − 20.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-7-8-q08",
+      "topicId": "calcab-7-8",
+      "concept": "cooling",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "A dose of medicine is given steadily, so that the amount A in the blood satisfies dA/dt = 12 − 0.4A. In the long run, what does A approach?",
+      "choices": [
+        "30",
+        "4.8",
+        "It grows without bound.",
+        "12"
+      ],
+      "correctAnswer": 0,
+      "explanation": "dA/dt = 0 when 0.4A = 12, so A = 30. Below 30 the amount rises, and above 30 it falls.",
+      "choiceExplanations": [
+        "dA/dt = 0 when 0.4A = 12, so A = 30. Below 30 the amount rises, and above 30 it falls.",
+        "This multiplies the two numbers.",
+        "When A is large, dA/dt is negative.",
+        "This is the rate in and not the amount."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "At what amount do the rate in and the rate out balance?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-7-8-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-8",
+      "title": "Topic 7.8 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-7-8-q01",
+        "calcab-7-8-q02",
+        "calcab-7-8-q03"
+      ]
+    },
+    {
+      "id": "calcab-7-8-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "topicId": "calcab-7-8",
+      "title": "Exponential Models with Differential Equations topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-7-8-q04",
+        "calcab-7-8-q05",
+        "calcab-7-8-q06",
+        "calcab-7-8-q07",
+        "calcab-7-8-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "model": {
+      "id": "model",
+      "title": "dy/dt = ky",
+      "section": "model",
+      "topicId": "calcab-7-8"
+    },
+    "half-life": {
+      "id": "half-life",
+      "title": "Doubling and halving",
+      "section": "half-life",
+      "topicId": "calcab-7-8"
+    },
+    "cooling": {
+      "id": "cooling",
+      "title": "When it settles somewhere else",
+      "section": "cooling",
+      "topicId": "calcab-7-8"
+    }
+  },
+  "assets": {}
+}

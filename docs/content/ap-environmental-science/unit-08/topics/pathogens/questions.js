@@ -1,0 +1,148 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const cases = stimulus(
+  table(
+    "Malaria in a highland town (made up for practice)",
+    ["Years", "Mean temperature (°C)", "Cases per year"],
+    [
+      ["1980–1989", "16.8", "4"],
+      ["1990–1999", "17.3", "19"],
+      ["2000–2009", "18.1", "75"],
+      ["2010–2019", "18.7", "160"],
+    ],
+  ),
+);
+
+export const bank = build("8.15", [
+  question(
+    "list",
+    1,
+    "easy",
+    "How does malaria spread to people?",
+    [
+      ["Through water that is polluted by sewage", "Cholera spreads this way."],
+      ["Through mosquito bites", null],
+      ["Through bites from infected fleas", "Plague spreads this way."],
+      ["Through the air when a sick person coughs", "Tuberculosis spreads this way."],
+    ],
+    "C",
+    "The mosquito carries a parasite from one person to the next.",
+    "Which insect lives near still water?",
+  ),
+  question(
+    "list",
+    1,
+    "easy",
+    "Which disease is caused by bacteria in contaminated water?",
+    [
+      ["West Nile virus", "Mosquitoes carry it."],
+      ["Tuberculosis", "It spreads through the air."],
+      ["Zika", "Mosquitoes carry it."],
+      ["Cholera", null],
+    ],
+    "A",
+    "Cholera spreads where sewage reaches the drinking water, often after floods or wars.",
+    "Which one would clean water prevent?",
+  ),
+  question(
+    "list",
+    1,
+    "medium",
+    "What is a vector?",
+    [
+      ["An animal that carries a pathogen", null],
+      ["A person who has recovered from a disease", "This person may be immune."],
+      ["A drug that kills bacteria", "This is an antibiotic."],
+      ["A place where sick people are treated", "This is a hospital."],
+    ],
+    "B",
+    "Mosquitoes, ticks, and fleas are vectors.",
+    "What is the role of a mosquito in malaria?",
+  ),
+  question(
+    "list",
+    1,
+    "medium",
+    "Which two diseases are both spread by mosquitoes?",
+    [
+      ["Cholera and dysentery", "Both spread in dirty water."],
+      ["Tuberculosis and SARS", "Both spread through air and fluids."],
+      ["Zika and West Nile", null],
+      ["Plague and MERS", "They are linked to fleas and to other animals."],
+    ],
+    "A",
+    "Both are viruses that mosquitoes pass on when they bite.",
+    "Which pair would nets and draining ponds help to prevent?",
+  ),
+  question(
+    "change",
+    1,
+    "medium",
+    "Why could climate change bring malaria to new places?",
+    [
+      ["Warm air turns harmless bacteria into parasites.", "This does not happen."],
+      [
+        "Rivers flow toward the poles in warm years.",
+        "Rivers do not change direction in this way.",
+      ],
+      ["People stop sleeping when it is warm.", "This is not the reason."],
+      ["Mosquitoes can live in places that were too cold.", null],
+    ],
+    "A",
+    "As warm zones spread away from the equator and up mountains, so do the insects.",
+    "What do mosquitoes need in order to survive?",
+  ),
+  question(
+    "change",
+    5,
+    "medium",
+    "What relationship do the data show?",
+    [
+      ["Cases fell as the temperature rose.", "They rose from 4 to 160."],
+      ["Cases rose as the temperature rose.", null],
+      ["The temperature fell in each period.", "It rose from 16.8 to 18.7°C."],
+      ["Cases stayed the same.", "They rose in each period."],
+    ],
+    "C",
+    "The mean temperature rose by 1.9°C, and cases rose from 4 to 160 a year.",
+    "Follow both columns down.",
+    cases,
+  ),
+  question(
+    "change",
+    1,
+    "medium",
+    "Why do infectious diseases often spread faster in poor areas?",
+    [
+      ["Poor areas are always near the equator.", "Poverty exists in every climate."],
+      ["Pathogens prefer people with little money.", "Pathogens do not choose."],
+      ["Many lack clean water and sewers.", null],
+      ["Poor areas have no insects or animals.", "They do."],
+    ],
+    "B",
+    "Waste reaches the drinking water, and pathogens pass from person to person.",
+    "What services protect people from pathogens?",
+  ),
+  question(
+    "change",
+    7,
+    "hard",
+    "The highland town wants to reduce malaria during the next year. Which step is likely to work soonest?",
+    [
+      ["Give out bed nets and drain still water", null],
+      ["Build a new sewage plant", "Malaria does not spread through sewage."],
+      [
+        "Give everyone antibiotics",
+        "Malaria is caused by a parasite and carried by insects.",
+      ],
+      [
+        "Join a treaty to cut carbon emissions",
+        "This matters, but it would take decades to change the temperature.",
+      ],
+    ],
+    "D",
+    "Nets stop bites at night, and mosquitoes cannot breed without still water.",
+    "Which step breaks the path from mosquito to person this year?",
+    cases,
+  ),
+]);

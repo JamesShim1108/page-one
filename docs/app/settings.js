@@ -1,4 +1,4 @@
-import { breadcrumbs, escapeHtml as esc, link } from "./ui.js";
+import { breadcrumbs, escapeHtml as esc } from "./ui.js";
 import { readingSettingsPanel } from "./reading/preferences.js";
 
 function storageExplanation(adapter) {
@@ -11,7 +11,7 @@ function storageExplanation(adapter) {
   if (adapter.availability === "persistent")
     return {
       title: "Saved in this browser",
-      text: "Page One is using this browser's local storage. There is no account or cloud sync, so another browser will not see this work.",
+      text: "Page One is using this browser's local storage. There is no account or cloud sync, so another browser or device will not see this work.",
       action: "Use this tab temporarily",
     };
   if (adapter.availability === "session")
@@ -40,15 +40,15 @@ function resetButton(scope, label, detail, records) {
     if (scope === "preferences") return record.kind === "preferences";
     return false;
   });
-  return `<div class="settings-action"><div><h3>${esc(label)}</h3><p>${esc(detail)}</p><small>${count} stored record${count === 1 ? "" : "s"} in this scope</small></div><button type="button" class="btn secondary" data-settings-action="prepare-reset" data-settings-scope="${esc(scope)}">Clear</button></div>`;
+  return `<div class="settings-action"><div><h3>${esc(label)}</h3><p>${esc(detail)}</p></div>${count ? `<button type="button" class="btn secondary" aria-label="Clear: ${esc(label)}" data-settings-action="prepare-reset" data-settings-scope="${esc(scope)}">Clear</button>` : '<span class="muted">Nothing saved</span>'}</div>`;
 }
 
 function confirmation(scope) {
   const label =
     scope === "all"
-      ? "all Page One private work"
+      ? "everything"
       : scope === "recent"
-        ? "recent destinations"
+        ? "recent pages"
         : scope === "preferences"
           ? "reading settings"
           : `private work in ${scope.replace(/^course:/, "the ")} `;
@@ -67,31 +67,34 @@ export function settingsPage({
 }) {
   const storage = storageExplanation(adapter);
   return `<div class="container settings-page">${breadcrumbs([["Home", "/"], ["Settings"]])}
-    <header class="page-intro"><p class="eyebrow">LOCAL CONTROLS</p><h1>Settings</h1><p>Choose how this tab keeps work. Page One does not ask for an account or a name.</p></header>
+    <header class="page-intro"><h1>Settings</h1><p>Your work is saved in this browser. There is no account.</p></header>
     ${feedback ? `<p class="note" role="status">${esc(feedback)}</p>` : ""}
-    <section class="settings-card reading-settings-card" aria-labelledby="reading-settings-title"><p class="eyebrow">READING COMFORT</p><h2 id="reading-settings-title">Reading settings</h2><p>Adjust explanatory reading without changing drafts, attempts, Terms progress, or the graph-paper identity.</p>${readingSettingsPanel(readingPreferences)}</section>
-    <section class="settings-card" aria-labelledby="storage-title"><p class="eyebrow">SAVE LOCATION</p><h2 id="storage-title">${esc(storage.title)}</h2><p>${esc(storage.text)}</p><p class="muted">Saved work is local to this browser and deployment. It is not synced, encrypted, or guaranteed to survive a managed-device reset.</p><button type="button" class="btn secondary" data-settings-action="toggle-mode">${esc(storage.action)}</button></section>
-    <section class="settings-card" aria-labelledby="clear-title"><p class="eyebrow">PRIVATE WORK</p><h2 id="clear-title">Clear only what you mean to clear.</h2><p>These actions operate on Page One records only. They do not clear another project on the same browser origin.</p>
+    <section class="settings-section" aria-labelledby="reading-settings-title"><h2 id="reading-settings-title">Reading</h2>${readingSettingsPanel(readingPreferences)}</section>
+    ${offline?.page?.() || ""}
+    ${backup?.page?.() || ""}
+    <section class="settings-section" aria-labelledby="storage-title"><h2 id="storage-title">${esc(storage.title)}</h2><p>${esc(storage.text)} It is not encrypted, and if your school resets this device, it may be lost.</p><button type="button" class="btn secondary" data-settings-action="toggle-mode">${esc(storage.action)}</button></section>
+    <section class="settings-section" aria-labelledby="clear-title"><h2 id="clear-title">Clear saved work</h2><p>You cannot undo these. To keep a copy first, download a file under “Move your work.” Clearing deletes work from this browser only, and not from any backups that a school keeps.</p>
       ${resetScope ? confirmation(resetScope) : ""}
       <div class="settings-actions">
-        ${resetButton("preferences", "Reset reading settings", "Return reading preferences to their defaults. Progress remains.", records)}
-        ${resetButton("recent", "Clear recent destinations", "Remove the short list of places shown as recent work. Saved drafts and attempts remain.", records)}
+        ${resetButton("preferences", "Reading settings", "Go back to the usual text size and spacing. Your progress stays.", records)}
+        ${resetButton("recent", "Recent pages", "Empty the “Recently opened” list. Drafts and quiz attempts stay.", records)}
         ${courses
-          .filter((course) => course.status === "ready")
+          .filter(
+            (course) =>
+              course.status === "ready" &&
+              countFor(records, (record) => record.namespace === `course:${course.id}`),
+          )
           .map((course) =>
             resetButton(
               `course:${course.id}`,
-              `Clear ${course.shortTitle} private work`,
-              "Remove attempts, drafts, terms progress, and conflict copies for this course.",
+              course.shortTitle,
+              "Delete quiz attempts, drafts, and term progress for this course.",
               records,
             ),
           )
           .join("")}
-        ${resetButton("all", "Clear all Page One private work", "Remove private work in this browser, including drafts, attempts, Terms progress, calculator history, and recovery copies. Preferences stay unless reset separately.", records)}
+        ${resetButton("all", "Everything", "Delete all drafts, attempts, term progress, PSAT and SAT progress, and calculator history in this browser. Your reading settings stay.", records)}
       </div>
     </section>
-    ${backup?.page?.() || ""}
-    ${offline?.page?.() || ""}
-    <section class="settings-card"><p class="eyebrow">BOUNDARIES</p><h2>What these controls cannot promise</h2><p>Clearing Page One records is an app-level cleanup control. It cannot promise deletion from school-managed backups, browser session restoration, or device administration tools.</p>${link("/courses", "Back to courses", "btn secondary")}</section>
   </div>`;
 }

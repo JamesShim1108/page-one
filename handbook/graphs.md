@@ -35,25 +35,27 @@ Then run `npm run build`. The build stops with a clear message if an expression 
 
 ## Fields
 
-| Field         | Required | What it does                                                                                                     |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------- |
-| `caption`     | Yes      | Text shown under the graph and used as its accessible name.                                                      |
-| `alt`         | Yes      | A sentence that describes the shape for screen readers: where it rises, falls, crosses, and levels off.          |
-| `window`      | Yes      | `{ x: [min, max], y: [min, max] }`. Everything is clipped to this rectangle.                                     |
-| `ticks`       | No       | A step for each axis, `{ x: 1, y: 2 }`, or a list of labeled ticks, `{ x: [{ at: 3.14159, label: "π" }] }`.      |
-| `tickLabels`  | No       | `false` hides the numbers, for "no scale is indicated" questions.                                                |
-| `axes`        | No       | `false` also hides the axes and axis names, for "no axes are presented" questions. Needs `tickLabels: false`.    |
-| `grid`        | No       | `false` hides the grid lines; `"polar"` draws circles (at the x tick step) and rays every π/12 instead.          |
-| `axisLabels`  | No       | `{ x: "t", y: "h(t)" }`. Defaults to `x` and `y`.                                                                |
-| `height`      | No       | Drawing height from 160 to 520. The default is 300; the width is fixed, so a larger height makes a taller graph. |
-| `functions`   | One of   | Curves from expressions (below).                                                                                 |
-| `curves`      | these    | Smooth curves through listed points, for "the graph of f is shown" questions about a general function.           |
-| `polar`       | five is  | Polar curves r = f(θ): `{ expr: "2 + 2cos(θ)", domain: [0, "2pi"], label: "r", labelAt: 1.2 }` (below).          |
-| `segments`    | required | Straight segments, such as secant lines: `{ from: [1, 1], to: [3, 9], dashed: true }`.                           |
-| `points`      |          | Marked points: `{ at: [2, 4], open: true, label: "(2, 4)", position: "se" }`.                                    |
-| `asymptotes`  | No       | Dashed lines: `{ x: 2 }`, `{ y: 1 }`, or `{ slope: 2, intercept: 0 }`.                                           |
-| `sliders`     | No       | Parameters readers can change (below).                                                                           |
-| `interactive` | No       | `false` keeps the graph still on screen.                                                                         |
+| Field          | Required | What it does                                                                                                                                             |
+| -------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `caption`      | Yes      | Text shown under the graph and used as its accessible name.                                                                                              |
+| `alt`          | Yes      | A sentence that describes the shape for screen readers: where it rises, falls, crosses, and levels off.                                                  |
+| `window`       | Yes      | `{ x: [min, max], y: [min, max] }`. Everything is clipped to this rectangle.                                                                             |
+| `ticks`        | No       | A step for each axis, `{ x: 1, y: 2 }`, or a list of labeled ticks, `{ x: [{ at: 3.14159, label: "π" }] }`.                                              |
+| `tickLabels`   | No       | `false` hides the numbers, for "no scale is indicated" questions.                                                                                        |
+| `axes`         | No       | `false` also hides the axes and axis names, for "no axes are presented" questions. Needs `tickLabels: false`.                                            |
+| `grid`         | No       | `false` hides the grid lines; `"polar"` draws circles (at the x tick step) and rays every π/12 instead.                                                  |
+| `axisLabels`   | No       | `{ x: "t", y: "h(t)" }`. Defaults to `x` and `y`.                                                                                                        |
+| `height`       | No       | Drawing height from 160 to 520. The default is 300; the width is fixed, so a larger height makes a taller graph.                                         |
+| `functions`    | One of   | Curves from expressions (below).                                                                                                                         |
+| `curves`       | these    | Smooth curves through listed points, for "the graph of f is shown" questions about a general function.                                                   |
+| `polar`        | five is  | Polar curves r = f(θ): `{ expr: "2 + 2cos(θ)", domain: [0, "2pi"], label: "r", labelAt: 1.2 }` (below).                                                  |
+| `parametric`   | needed   | Curves x(t), y(t): `{ x: "3cos(t)", y: "2sin(t)", domain: [0, "2pi"], arrows: [1, 4] }`. `arrows` lists times at which an arrowhead shows the direction. |
+| `polarRegions` | No       | Shading between two polar curves: `{ expr: "2 + 2cos(θ)", base: "2", from: 0, to: "pi/2" }`.                                                             |
+| `segments`     | required | Straight segments, such as secant lines: `{ from: [1, 1], to: [3, 9], dashed: true }`.                                                                   |
+| `points`       |          | Marked points: `{ at: [2, 4], open: true, label: "(2, 4)", position: "se" }`.                                                                            |
+| `asymptotes`   | No       | Dashed lines: `{ x: 2 }`, `{ y: 1 }`, or `{ slope: 2, intercept: 0 }`.                                                                                   |
+| `sliders`      | No       | Parameters readers can change (below).                                                                                                                   |
+| `interactive`  | No       | `false` keeps the graph still on screen.                                                                                                                 |
 
 ### Functions
 
@@ -64,7 +66,7 @@ Then run `npm run build`. The build stops with a clear message if an expression 
 - `expr` is the only required field. Use `variable: "t"` when the expression is written in t.
 - `domain` limits the curve, which is how piecewise-defined functions are drawn: one entry per piece.
 - `endpoints` puts a closed or open circle at each end of the domain. Use `null` for no marker.
-- `label` names the curve on the graph. It is placed near `labelAt` (an x-value), or near the right end of the visible part if `labelAt` is left out. `labelPosition` is one of `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw`.
+- `label` names the curve on the graph. It is placed near `labelAt` (an x-value), or near the right end of the visible part if `labelAt` is left out. `labelPosition` is one of `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw`. A point that has `mark: false` can also use `c`, which centers its label on the place.
 - `color` is 1 (green, the default), 2 (amber), 3 (red), or 4 (teal). Use `dashed: true` as well when two curves must be told apart in print or by color-blind readers.
 
 Curves are split automatically at vertical asymptotes and wherever the expression is undefined, so `1/(x − 2)` draws as two branches. A hole is undefined at one input, so mark it with an open point: `points: [{ at: [2, 4], open: true }]`.
@@ -138,7 +140,20 @@ A slider gives a one-letter name a value the reader can change. Use the name in 
 
 ### Segment labels
 
-Segments take `label`, `labelAt` (an x-value), and `labelPosition`, like functions: `{ from: [0, -3], to: [4, 13], label: "slope 4", labelAt: 2 }`.
+A segment with `arrow: true` ends in an arrowhead, for forces, velocities, and other vectors. Segments take `label`, `labelAt` (an x-value), and `labelPosition`, like functions: `{ from: [0, -3], to: [4, 13], label: "slope 4", labelAt: 2 }`.
+
+### Shaded regions and Riemann sums
+
+```js
+regions: [{ expr: "4 - x^2", base: "x + 2", from: -2, to: 1, color: 2 }],
+rectangles: [{ expr: "x^2", from: 0, to: 2, count: "n", rule: "left" }],
+```
+
+- A region is shaded between `expr` and `base`. `base` is the x-axis when it is left out. Use one region above the axis and another, in a second color, below it.
+- `rule` is `left`, `right`, `midpoint`, or `trapezoid`. `count` is a number or a slider name, from 1 to 60.
+- `from` and `to` can use slider names, so a slider can sweep out an area.
+- To write a label inside a region, use a point with `mark: false`, which leaves out the dot.
+- Shading helps readers who can see color, so the caption or label should also say which part is which.
 
 ## Checklist for a question graph
 

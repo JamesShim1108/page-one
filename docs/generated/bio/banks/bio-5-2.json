@@ -1,0 +1,639 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-2",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Meiosis and Genetic Diversity",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Two parents could have trillions of different children. Here is where all of that variety comes from, and what happens when the machinery slips."
+  },
+  "framework": null,
+  "contentRevision": "77af4f40339f4944",
+  "questions": [
+    {
+      "id": "bio-5-2-q01",
+      "topicId": "bio-5-2",
+      "concept": "cross",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "When does crossing over take place?",
+      "choices": [
+        "Anaphase II",
+        "Prophase I",
+        "Between meiosis I and meiosis II",
+        "Interphase"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Homologous chromosomes pair up in prophase I. While they are side by side, they can trade pieces.",
+      "choiceExplanations": [
+        "The chromatids are being pulled apart by then.",
+        "Homologous chromosomes pair up in prophase I. While they are side by side, they can trade pieces.",
+        "The homologous chromosomes are in different cells by then.",
+        "The chromosomes have not yet paired up."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "They have to be next to each other in order to trade.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-2-q02",
+      "topicId": "bio-5-2",
+      "concept": "cross",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Crossing over exchanges DNA between which two structures?",
+      "choices": [
+        "Sister chromatids of one chromosome",
+        "A chromosome and the spindle",
+        "An X chromosome and an unrelated chromosome",
+        "Non-sister chromatids of a homologous pair"
+      ],
+      "correctAnswer": 3,
+      "explanation": "One chromosome of the pair came from the mother and one from the father. A trade between them makes a chromatid with some of each.",
+      "choiceExplanations": [
+        "Sister chromatids are copies of each other, so a trade would change nothing.",
+        "The spindle is made of protein fibers.",
+        "Only chromosomes that carry the same genes pair up.",
+        "One chromosome of the pair came from the mother and one from the father. A trade between them makes a chromatid with some of each."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The trade matters only if the two pieces can differ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-2-q03",
+      "topicId": "bio-5-2",
+      "concept": "error",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What is nondisjunction?",
+      "choices": [
+        "The failure of chromosomes to separate correctly",
+        "The random joining of an egg and a sperm",
+        "A change in one base of a gene",
+        "The exchange of DNA between homologous chromosomes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When chromosomes or chromatids do not separate, some gametes get an extra one and others are missing one.",
+      "choiceExplanations": [
+        "When chromosomes or chromatids do not separate, some gametes get an extra one and others are missing one.",
+        "This is fertilization.",
+        "This is a point mutation.",
+        "This is crossing over, which is normal."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Break up the word: “non,” “dis,” “junction.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-2-q04",
+      "topicId": "bio-5-2",
+      "concept": "shuffle",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "An organism has 2n = 6. Because of independent assortment alone, how many different combinations of chromosomes can its gametes have?",
+      "choices": [
+        "6",
+        "9",
+        "8",
+        "64"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are 3 pairs, and each can face either way. 2 × 2 × 2 = 8.",
+      "choiceExplanations": [
+        "This is the number of chromosomes and not the number of combinations.",
+        "This is 3², but each pair has two ways to line up.",
+        "There are 3 pairs, and each can face either way. 2 × 2 × 2 = 8.",
+        "This is 2⁶. Use the number of pairs, which is 3."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How many pairs are there? How many ways can each one face?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-2-q05",
+      "topicId": "bio-5-2",
+      "concept": "shuffle",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What makes independent assortment possible?",
+      "choices": [
+        "Chromatids trade pieces at chiasmata.",
+        "Each egg can be fertilized by any one of many sperm.",
+        "DNA polymerase sometimes makes mistakes.",
+        "Each pair of chromosomes lines up without regard to the others."
+      ],
+      "correctAnswer": 3,
+      "explanation": "In metaphase I, the mother’s chromosome may face either pole. The way that one pair faces does not affect the next pair.",
+      "choiceExplanations": [
+        "This is crossing over.",
+        "This is random fertilization.",
+        "This is a source of new mutations.",
+        "In metaphase I, the mother’s chromosome may face either pole. The way that one pair faces does not affect the next pair."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about how the pairs stand in metaphase I.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-5-2-q06",
+      "topicId": "bio-5-2",
+      "concept": "error",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Look at the table. In which division did the error happen, and how do you know?",
+      "choices": [
+        "Meiosis II, because no gamete is normal",
+        "Meiosis I, because all four gametes are affected",
+        "Meiosis II, because two gametes have an extra chromosome",
+        "Meiosis I, because two gametes are normal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong too.",
+      "choiceExplanations": [
+        "An error in meiosis II would leave two of the gametes normal.",
+        "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong too.",
+        "This is true of an error in meiosis I. Look at all four.",
+        "None of these gametes has the normal number, 4."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "If only one of the second divisions had gone wrong, how many gametes would be normal?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Chromosomes in the four gametes made by one cell with 2n = 8",
+          "columns": [
+            "Gamete",
+            "Number of chromosomes"
+          ],
+          "rows": [
+            [
+              "1",
+              "5"
+            ],
+            [
+              "2",
+              "5"
+            ],
+            [
+              "3",
+              "3"
+            ],
+            [
+              "4",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "bio-5-2-q07",
+      "topicId": "bio-5-2",
+      "concept": "error",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "A gamete with 5 chromosomes from this table joins a normal gamete of the same species. How many chromosomes will the zygote have?",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A normal gamete has 4. 5 + 4 = 9, which is one more than the usual 8.",
+      "choiceExplanations": [
+        "This would be the number if both gametes were normal.",
+        "The other gamete is normal and has 4.",
+        "A normal gamete has 4. 5 + 4 = 9, which is one more than the usual 8.",
+        "Add the chromosomes of the other gamete."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add the two gametes together.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Chromosomes in the four gametes made by one cell with 2n = 8",
+          "columns": [
+            "Gamete",
+            "Number of chromosomes"
+          ],
+          "rows": [
+            [
+              "1",
+              "5"
+            ],
+            [
+              "2",
+              "5"
+            ],
+            [
+              "3",
+              "3"
+            ],
+            [
+              "4",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Statistical tests and data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "bio-5-2-q08",
+      "topicId": "bio-5-2",
+      "concept": "cross",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A scientist breeds yeast cells that cannot form chiasmata. She compares their spores with the spores of normal yeast. Which difference should she expect?",
+      "choices": [
+        "Alleles on the same chromosome will stay together more often in the mutant.",
+        "The mutant’s spores will be diploid.",
+        "The mutant’s spores will show more new combinations of alleles.",
+        "The mutant’s spores will all be genetically identical."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Without crossing over, each chromosome is passed on in one piece, so alleles that sit on the same chromosome go together.",
+      "choiceExplanations": [
+        "Without crossing over, each chromosome is passed on in one piece, so alleles that sit on the same chromosome go together.",
+        "The question does not say that the divisions fail to take place.",
+        "Taking away a source of variation would not add variation.",
+        "Independent assortment still mixes whole chromosomes."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does crossing over do to alleles that are neighbors?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "bio-5-2-q09",
+      "topicId": "bio-5-2",
+      "concept": "shuffle",
+      "difficulty": "hard",
+      "skill": "questions-and-methods",
+      "prompt": "Which question could be tested by looking at sperm cells from one mouse?",
+      "choices": [
+        "Do mice with more offspring live longer?",
+        "Does heat change how often crossing over takes place?",
+        "Is sexual reproduction better than asexual reproduction?",
+        "Which female will choose this mouse as a mate?"
+      ],
+      "correctAnswer": 1,
+      "explanation": "You could compare the share of recombinant sperm made at two temperatures. This has one factor to change and one thing to measure.",
+      "choiceExplanations": [
+        "This would take many mice, followed over their lives.",
+        "You could compare the share of recombinant sperm made at two temperatures. This has one factor to change and one thing to measure.",
+        "“Better” would have to be defined, and one mouse could not settle it.",
+        "Sperm cells would not tell you this."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a factor that you can change and a result that you can count in sperm.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Questions and methods",
+      "skillCode": "3"
+    },
+    {
+      "id": "bio-5-2-q10",
+      "topicId": "bio-5-2",
+      "concept": "error",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "A test that only counts chromosomes can find Down syndrome. Why?",
+      "choices": [
+        "It changes the sequence of one gene.",
+        "It is caused by crossing over between sister chromatids.",
+        "It comes from a chromosome that has lost all of its genes.",
+        "It usually comes from having an extra copy of chromosome 21."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes and not 46.",
+      "choiceExplanations": [
+        "A change in one gene would not change the count.",
+        "Such a trade would not change the number of chromosomes.",
+        "Nothing has been lost. There is something extra.",
+        "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes and not 46."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The test counts. What would make the count come out differently?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bio-5-2-quick",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-2",
+      "title": "Topic 5.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "bio-5-2-q01",
+        "bio-5-2-q02",
+        "bio-5-2-q03"
+      ]
+    },
+    {
+      "id": "bio-5-2-quiz",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "topicId": "bio-5-2",
+      "title": "Meiosis and Genetic Diversity topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "bio-5-2-q04",
+        "bio-5-2-q05",
+        "bio-5-2-q06",
+        "bio-5-2-q07",
+        "bio-5-2-q08",
+        "bio-5-2-q09",
+        "bio-5-2-q10"
+      ]
+    }
+  ],
+  "concepts": {
+    "cross": {
+      "id": "cross",
+      "title": "Trading pieces",
+      "section": "cross",
+      "topicId": "bio-5-2"
+    },
+    "shuffle": {
+      "id": "shuffle",
+      "title": "Shuffling whole chromosomes",
+      "section": "shuffle",
+      "topicId": "bio-5-2"
+    },
+    "error": {
+      "id": "error",
+      "title": "When they do not separate",
+      "section": "error",
+      "topicId": "bio-5-2"
+    }
+  },
+  "assets": {}
+}

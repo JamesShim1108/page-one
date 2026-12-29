@@ -1,3 +1,5 @@
+import { routeMap } from "../../../../maps/index.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-2-4",
@@ -27,6 +29,78 @@ export const lesson = {
       conceptTitle: "Crossing an arid environment",
       lenses: ["In", "T"],
       blocks: [
+        routeMap({
+          title: "Trans-Saharan routes, c. 1200–1450",
+          caption:
+            "Caravan routes across the Sahara. Routes are approximate and depended on wells. Coastlines: Natural Earth, public domain.",
+          alt: "Map of North and West Africa with caravan routes between the Mediterranean and the Niger River.",
+          view: [-19, 4, 40, 38],
+          routes: [
+            {
+              label: "Western route",
+              points: [
+                [-4.3, 31.3],
+                [-6, 27],
+                [-5, 23.6],
+                [-4, 20],
+                [-3, 16.8],
+                [-4.6, 13.9],
+              ],
+            },
+            {
+              label: "Niger River towns",
+              points: [
+                [-3, 16.8],
+                [0, 16.3],
+              ],
+            },
+            {
+              label: "Route to Egypt",
+              points: [
+                [0, 16.3],
+                [6, 20.5],
+                [11, 25],
+                [20, 29],
+                [31.2, 30],
+              ],
+            },
+          ],
+          places: [
+            {
+              name: "Sijilmasa",
+              at: [-4.3, 31.3],
+              clue: "Caravans gathered at this Moroccan oasis town before the long crossing south.",
+            },
+            {
+              name: "Taghaza",
+              at: [-5, 23.6],
+              clue: "Workers at this desert mine cut slabs of salt that were traded for gold.",
+            },
+            {
+              name: "Timbuktu",
+              at: [-3, 16.8],
+              side: "left",
+              clue: "This city near the great bend of the Niger River became known for its scholars and books.",
+            },
+            {
+              name: "Gao",
+              at: [0, 16.3],
+              clue: "This Niger River city later became the capital of the Songhai Empire.",
+            },
+            {
+              name: "Djenné",
+              at: [-4.6, 13.9],
+              side: "left",
+              clue: "Gold and farm goods from the south passed through this town on a branch of the Niger.",
+            },
+            {
+              name: "Cairo",
+              at: [31.2, 30],
+              side: "left",
+              clue: "Mansa Musa spent so much gold in this city in 1324 that its price fell.",
+            },
+          ],
+        }),
         {
           type: "paragraph",
           text: "The Sahara contains immense stretches of desert separated by oases and routes with limited water. Camels could travel long distances, tolerate heat, and carry heavy loads. Their usefulness depended on handlers who knew grazing, wells, timing, and route conditions.",

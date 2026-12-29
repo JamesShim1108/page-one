@@ -18,10 +18,20 @@
 //   curves: [{ through: [[0, 1], [2, 3], [4, 0]], label: "g" }],
 //   polar: [{ expr: "2 + 2cos(θ)", domain: [0, "2pi"], label: "r", labelAt: 1.2 }],
 //                                                 r = f(θ), labelAt is an angle
+//   parametric: [{ x: "3cos(t)", y: "2sin(t)", domain: [0, "2pi"], arrows: [1, 4] }],
+//                                                 x(t) and y(t), arrows show direction
+//   polarRegions: [{ expr: "2 + 2cos(θ)", base: "0", from: 0, to: "pi", color: 1 }],
+//                                                 shades between two polar curves
 //   grid: "polar",                                circles and rays instead of squares
+//   regions: [{ expr: "x^2", base: "0", from: 0, to: 2, color: 1 }],
+//                                                 shades between expr and base (default 0)
+//   rectangles: [{ expr: "x^2", from: 0, to: 2, count: "n", rule: "left" }],
+//                                                 left, right, midpoint, or trapezoid sum
 //   segments: [{ from: [1, 1], to: [3, 9], dashed: true, label: "slope 4", labelAt: 2 }],
+//                                                 arrow: true puts a head on the end
 //   asymptotes: [{ x: 2 }, { y: 1 }, { slope: 2, intercept: 0 }],
 //   points: [{ at: [2, 4], open: true, label: "(2, 4)", position: "ne" }],
+//                                                 mark: false shows the label alone
 //   sliders: [{ name: "h", min: -4, max: 4, step: 1, value: 3, label: "Shift" }],
 //   interactive: false,                           keep a lesson graph still
 // }
@@ -45,6 +55,13 @@ const escapeXml = (value) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+
+// F_net and v_y put the letters after the underscore below the line.
+const lowered = (text) =>
+  escapeXml(text).replace(
+    /([A-Za-zα-ωΑ-Ω])_([a-z]{1,9}(?![a-z\d_])|[A-Z](?![A-Za-z\d_]))/gu,
+    '$1<tspan class="graph-index" dy="4">$2</tspan><tspan dy="-4">\u200b</tspan>',
+  );
 
 function hashText(text) {
   let hash = 2166136261;
@@ -197,6 +214,23 @@ export function samplePolar(r, [from, to], samples = 720) {
   return pieces;
 }
 
+// Points (x(t), y(t)) of a parametric curve, split where either one is undefined.
+export function sampleParametric(x, y, [from, to], samples = 720) {
+  const pieces = [];
+  let current = [];
+  for (let k = 0; k <= samples; k += 1) {
+    const t = from + ((to - from) * k) / samples;
+    const point = [x(t), y(t)];
+    if (point.every(Number.isFinite)) current.push(point);
+    else {
+      if (current.length > 1) pieces.push(current);
+      current = [];
+    }
+  }
+  if (current.length > 1) pieces.push(current);
+  return pieces;
+}
+
 export function graphLayout(block, view = block.window) {
   const [xMin, xMax] = view.x;
   const [yMin, yMax] = view.y;
@@ -269,6 +303,20 @@ export function graphModel(block, values = sliderValues(block)) {
         label: curve.label ? fillLabel(curve.label, values) : "",
       };
     }),
+    parametric: (block.parametric || []).map((curve) => ({
+      source: curve,
+      x: compileExpression(curve.x, { variable: "t", parameters }),
+      y: compileExpression(curve.y, { variable: "t", parameters }),
+      domain: curve.domain.map(at),
+      label: curve.label ? fillLabel(curve.label, values) : "",
+    })),
+    polarRegions: (block.polarRegions || []).map((region) => ({
+      source: region,
+      outer: compileExpression(region.expr, { variable: "θ", parameters }),
+      inner: compileExpression(region.base ?? "0", { variable: "θ", parameters }),
+      from: at(region.from),
+      to: at(region.to),
+    })),
     curves: (block.curves || []).map((curve) => ({
       source: curve,
       points: monotoneSpline([...curve.through].sort((p, q) => p[0] - q[0])),
@@ -286,6 +334,20 @@ export function graphModel(block, values = sliderValues(block)) {
       slope: line.slope === undefined ? undefined : at(line.slope),
       intercept: line.intercept === undefined ? undefined : at(line.intercept),
     })),
+    regions: (block.regions || []).map((region) => ({
+      source: region,
+      top: compileExpression(region.expr, { variable: "x", parameters }),
+      base: compileExpression(region.base ?? "0", { variable: "x", parameters }),
+      from: at(region.from),
+      to: at(region.to),
+    })),
+    rectangles: (block.rectangles || []).map((sum) => ({
+      source: sum,
+      f: compileExpression(sum.expr, { variable: "x", parameters }),
+      from: at(sum.from),
+      to: at(sum.to),
+      count: Math.round(at(sum.count)),
+    })),
     points: (block.points || []).map((point) => ({
       source: point,
       x: at(point.at[0]),
@@ -295,7 +357,28 @@ export function graphModel(block, values = sliderValues(block)) {
   };
 }
 
+// The corners of each piece of a Riemann or trapezoidal sum, in graph units.
+export function sumShapes({ f, from, to, count, source }) {
+  const width = (to - from) / count;
+  const where = { left: 0, right: 1, midpoint: 0.5 }[source.rule];
+  return Array.from({ length: count }, (_, k) => {
+    const a = from + k * width;
+    const b = a + width;
+    const [ya, yb] =
+      source.rule === "trapezoid"
+        ? [f(a), f(b)]
+        : [f(a + where * width), f(a + where * width)];
+    return [
+      [a, 0],
+      [a, ya],
+      [b, yb],
+      [b, 0],
+    ];
+  });
+}
+
 const LABEL_OFFSETS = {
+  c: [0, 4, "middle"],
   n: [0, -10, "middle"],
   s: [0, 18, "middle"],
   e: [9, 4, "start"],
@@ -308,7 +391,7 @@ const LABEL_OFFSETS = {
 
 function labelText(text, x, y, position, className) {
   const [dx, dy, anchor] = LABEL_OFFSETS[position] || LABEL_OFFSETS.ne;
-  return `<text class="${className}" x="${r2(x + dx)}" y="${r2(y + dy)}" text-anchor="${anchor}">${escapeXml(text)}</text>`;
+  return `<text class="${className}" x="${r2(x + dx)}" y="${r2(y + dy)}" text-anchor="${anchor}">${lowered(text)}</text>`;
 }
 
 // True when the figure gets live controls: tracing needs a scale to read, so a
@@ -399,16 +482,42 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
   const axisLabels = { x: "x", y: "y", ...(block.axisLabels || {}) };
   if (showAxes)
     parts.push(
-      `<text class="graph-axis-label" x="${MARGIN.left + plotW - 4}" y="${r2((xAxisY ?? MARGIN.top + plotH) - 6)}" text-anchor="end">${escapeXml(axisLabels.x)}</text>`,
+      `<text class="graph-axis-label" x="${MARGIN.left + plotW - 4}" y="${r2((xAxisY ?? MARGIN.top + plotH) - 6)}" text-anchor="end">${lowered(axisLabels.x)}</text>`,
     );
   if (showAxes)
     parts.push(
-      `<text class="graph-axis-label" x="${r2((yAxisX ?? MARGIN.left) + 6)}" y="${MARGIN.top + 13}" text-anchor="start">${escapeXml(axisLabels.y)}</text>`,
+      `<text class="graph-axis-label" x="${r2((yAxisX ?? MARGIN.left) + 6)}" y="${MARGIN.top + 13}" text-anchor="start">${lowered(axisLabels.y)}</text>`,
     );
 
   // Everything plotted is clipped to the frame.
   const plotted = [];
   const overlays = [];
+
+  const closed = (points) => `${pathFrom(points, layout)}Z`;
+  const fillClass = (item) => `graph-fill-${item.color || 1}`;
+  for (const region of model.regions) {
+    const { from, to, top, base } = region;
+    if (!(to > from)) continue;
+    const xs = Array.from({ length: 121 }, (_, k) => from + ((to - from) * k) / 120);
+    const edge = (f) => xs.map((x) => [x, f(x)]).filter(([, y]) => Number.isFinite(y));
+    plotted.push(
+      `<path class="graph-region ${fillClass(region.source)}" d="${closed([...edge(top), ...edge(base).reverse()])}"/>`,
+    );
+  }
+  for (const region of model.polarRegions) {
+    const { from, to, outer, inner } = region;
+    if (!(to > from)) continue;
+    const edge = (f) => samplePolar(f, [from, to], 180).flat();
+    plotted.push(
+      `<path class="graph-region ${fillClass(region.source)}" d="${closed([...edge(outer), ...edge(inner).reverse()])}"/>`,
+    );
+  }
+  for (const sum of model.rectangles)
+    if (sum.count >= 1)
+      for (const shape of sumShapes(sum))
+        plotted.push(
+          `<path class="graph-region graph-region--piece ${fillClass(sum.source)}" d="${closed(shape)}"/>`,
+        );
 
   for (const asymptote of model.asymptotes) {
     let d;
@@ -451,6 +560,18 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
       ),
     );
   };
+
+  // An arrow points to the end of its segment, such as a force or a velocity.
+  for (const segment of model.segments)
+    if (segment.source.arrow && [...segment.from, ...segment.to].every(Number.isFinite)) {
+      const [x1, y1] = [px(segment.to[0]), py(segment.to[1])];
+      const angle = Math.atan2(y1 - py(segment.from[1]), x1 - px(segment.from[0]));
+      const wing = (turn) =>
+        `${r2(x1 - 11 * Math.cos(angle + turn))} ${r2(y1 - 11 * Math.sin(angle + turn))}`;
+      plotted.push(
+        `<path class="graph-curve ${inkClass({ color: segment.source.color })}" d="M${wing(0.45)}L${r2(x1)} ${r2(y1)}L${wing(-0.45)}"/>`,
+      );
+    }
 
   for (const segment of model.segments)
     if (segment.label && [...segment.from, ...segment.to].every(Number.isFinite))
@@ -503,6 +624,36 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
     );
   });
 
+  model.parametric.forEach((curve, index) => {
+    const pieces = sampleParametric(curve.x, curve.y, curve.domain);
+    for (const piece of pieces)
+      plotted.push(
+        `<path class="graph-curve ${inkClass(curve.source)}" data-graph-curve="t${index}" d="${pathFrom(piece, layout)}"/>`,
+      );
+    // An arrowhead at time t points the way that the curve is traced.
+    for (const t of curve.source.arrows || []) {
+      const step = (curve.domain[1] - curve.domain[0]) / 2000;
+      const [x0, y0] = [px(curve.x(t - step)), py(curve.y(t - step))];
+      const [x1, y1] = [px(curve.x(t + step)), py(curve.y(t + step))];
+      const angle = Math.atan2(y1 - y0, x1 - x0);
+      const tip = [
+        (x0 + x1) / 2 + 6 * Math.cos(angle),
+        (y0 + y1) / 2 + 6 * Math.sin(angle),
+      ];
+      const wing = (turn) =>
+        `${r2(tip[0] - 12 * Math.cos(angle + turn))} ${r2(tip[1] - 12 * Math.sin(angle + turn))}`;
+      plotted.push(
+        `<path class="graph-curve ${inkClass(curve.source)}" d="M${wing(0.5)}L${r2(tip[0])} ${r2(tip[1])}L${wing(-0.5)}"/>`,
+      );
+    }
+    const t = curve.source.labelAt;
+    labelFor(
+      { labelPosition: curve.source.labelPosition },
+      curve.label,
+      t === undefined ? pieces.flat() : [[curve.x(t), curve.y(t)]],
+    );
+  });
+
   model.curves.forEach((curve, index) => {
     plotted.push(
       `<path class="graph-curve ${inkClass(curve.source)}" data-graph-curve="c${index}" d="${pathFrom(curve.points, layout)}"/>`,
@@ -513,9 +664,10 @@ export function drawGraphSvg(block, { values, view, interactive = false } = {}) 
   for (const point of model.points) {
     const { x, y } = point;
     if (!Number.isFinite(x) || !Number.isFinite(y) || !inside(x, y)) continue;
-    overlays.push(
-      `<circle class="graph-point${point.source.open ? " graph-point--open" : ""}" cx="${r2(px(x))}" cy="${r2(py(y))}" r="4.5"/>`,
-    );
+    if (point.source.mark !== false)
+      overlays.push(
+        `<circle class="graph-point${point.source.open ? " graph-point--open" : ""}" cx="${r2(px(x))}" cy="${r2(py(y))}" r="4.5"/>`,
+      );
     if (point.label)
       overlays.push(
         labelText(

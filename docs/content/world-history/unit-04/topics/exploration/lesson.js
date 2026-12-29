@@ -76,6 +76,18 @@ export const lesson = {
       lenses: ["P", "E"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-waldseemuller-world-map",
+          alt: "A large printed world map in twelve sheets. The Americas appear at the left as long, narrow lands separated from Asia by an ocean.",
+          caption:
+            "Martin Waldseemüller’s world map of 1507, printed fifteen years after Columbus’s first voyage. It is the first known map to use the name America.",
+          look: {
+            ask: "Compare the Americas with Europe and Africa. What did the mapmaker know well, and what was he guessing?",
+            answer:
+              "Europe and most of Africa’s coast are close to their real shapes because sailors had charted them. The Americas are thin strips with little inland detail, since Europeans had seen only parts of the eastern coast.",
+          },
+        },
+        {
           type: "paragraph",
           text: "Christopher Columbus sailed for Spain in 1492, hoping to reach Asia by sailing west, and reached the Caribbean. The Treaty of Tordesillas in 1494 divided newly claimed lands between Spain and Portugal.",
         },

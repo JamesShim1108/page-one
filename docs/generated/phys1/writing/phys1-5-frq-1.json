@@ -1,0 +1,429 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-5",
+    "courseId": "phys1",
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "quizzes": [
+      {
+        "id": "phys1-5-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-5-1",
+            "questionIds": [
+              "phys1-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-2",
+            "questionIds": [
+              "phys1-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-3",
+            "questionIds": [
+              "phys1-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-4",
+            "questionIds": [
+              "phys1-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-5",
+            "questionIds": [
+              "phys1-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-5-6",
+            "questionIds": [
+              "phys1-5-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-5-1-quiz",
+        "title": "Rotational Kinematics topic quiz"
+      },
+      {
+        "id": "phys1-5-2-quiz",
+        "title": "Connecting Linear and Rotational Motion topic quiz"
+      },
+      {
+        "id": "phys1-5-3-quiz",
+        "title": "Torque topic quiz"
+      },
+      {
+        "id": "phys1-5-4-quiz",
+        "title": "Rotational Inertia topic quiz"
+      },
+      {
+        "id": "phys1-5-5-quiz",
+        "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form topic quiz"
+      },
+      {
+        "id": "phys1-5-6-quiz",
+        "title": "Newton’s Second Law in Rotational Form topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "phys1-5-1",
+      "courseId": "phys1",
+      "unitId": "phys1-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Rotational Kinematics",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-5-frq-1",
+        "title": "A sign on a beam",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-5-frq-2",
+        "title": "The inertia of a wheel",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-5-frq-1",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-5",
+    "exerciseType": "frq",
+    "promptTitle": "Mathematical routines, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a force diagram of the beam. Name each force, its direction, and the point where it acts.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-3",
+            "sectionId": "diagram",
+            "label": "Force diagrams"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Derive an expression for the tension F_T in the rope in terms of M, m, L, x, and g. Begin with a fundamental principle.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-5",
+            "sectionId": "solve",
+            "label": "Choose a clever axis"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Calculate F_T for M = 10 kg, m = 6 kg, L = 3.0 m, and x = 2.0 m.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-5",
+            "sectionId": "solve",
+            "label": "Choose a clever axis"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) The sign is moved closer to the wall. Does the tension grow, fall, or stay the same? Use your expression from (b).",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-3",
+            "sectionId": "lever",
+            "label": "The lever arm"
+          }
+        ]
+      },
+      {
+        "id": "e1",
+        "label": "Part (e) (i)",
+        "prompt": "(e) (i) The sign is removed, and then the rope is cut. Derive the angular acceleration of the beam just after the cut, in terms of g and L.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-5-6",
+            "sectionId": "law",
+            "label": "The rotational second law"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Weight of the beam",
+        "points": 1,
+        "guidance": "Earn the point for Mg down at the middle of the beam."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Other forces",
+        "points": 1,
+        "guidance": "Earn the point for the pull of the sign down at x, the tension up at the right end, and a force of the hinge at the left end."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Principle",
+        "points": 1,
+        "guidance": "Earn the point for stating that the net torque on the beam is zero."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Torques",
+        "points": 1,
+        "guidance": "Earn the point for F_T L = MgL/2 + mgx."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for F_T = Mg/2 + mgx/L."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 90 N, with units."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Falls, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the tension falls because x is smaller in the term mgx/L."
+      },
+      {
+        "id": "e1-p1",
+        "field": "e1",
+        "label": "(e) (i) Net torque",
+        "points": 1,
+        "guidance": "Earn the point for τ = MgL/2."
+      },
+      {
+        "id": "e1-p2",
+        "field": "e1",
+        "label": "(e) (i) Second law",
+        "points": 1,
+        "guidance": "Earn the point for α = τ/I with I = ⅓ML²."
+      },
+      {
+        "id": "e1-p3",
+        "field": "e1",
+        "label": "(e) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for α = 3g/(2L)."
+      }
+    ],
+    "modelResponse": "(a) (i) The weight of the beam, Mg, points down at L/2. The sign pulls down with mg at x. The rope pulls up at the right end. The hinge pushes on the left end (up, if x is not at the very end).\n\n(b) (i) The beam is at rest, so the net torque about the hinge is zero: F_T L − Mg(L/2) − mgx = 0. So F_T = Mg/2 + mgx/L.\n\n(c) (i) F_T = 10(10)/2 + 6(10)(2.0)/3.0 = 50 + 40 = 90 N.\n\n(d) (i) It falls. The term mgx/L gets smaller as x gets smaller. The lever arm of the sign is shorter, so the rope needs less torque.\n\n(e) (i) Only the weight of the beam has a torque about the hinge: τ = MgL/2. So α = (MgL/2)/(⅓ML²) = 3g/(2L).",
+    "alternateModel": "In (b), you may take torques about the right end first to find the force of the hinge, and then use ΣF = 0.",
+    "commonErrors": [
+      "Leaving out the weight of the beam.",
+      "Putting the weight of the beam at its end.",
+      "Using ΣF = 0 alone in (b). The hinge also exerts an unknown force."
+    ],
+    "title": "A sign on a beam",
+    "headline": "Balance torques on a beam, and predict what happens when a rope is cut.",
+    "prompt": "A uniform beam of mass M and length L is attached to a wall by a hinge at its left end. A light vertical rope at its right end holds the beam level. A sign of mass m hangs from the beam at a distance x from the hinge. The rotational inertia of the beam about the hinge is ⅓ML²."
+  }
+}

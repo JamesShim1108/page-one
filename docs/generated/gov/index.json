@@ -1,0 +1,1226 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "gov",
+    "title": "AP U.S. Government and Politics",
+    "shortTitle": "AP U.S. Government",
+    "description": "See how the Constitution divides power, and why people still argue about where the lines are.",
+    "status": "ready",
+    "period": "Power, rights, and participation",
+    "subject": "Social sciences",
+    "order": 11,
+    "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for.",
+    "readyTopicCount": 60,
+    "questionCount": 480,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "gov-1-1",
+        "courseId": "gov",
+        "unitId": "gov-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Ideals of Democracy",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Four ideas under the whole system, and the documents that state them."
+      },
+      {
+        "id": "gov-1-2",
+        "courseId": "gov",
+        "unitId": "gov-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Types of Democracy",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Three models of who really shapes decisions, all of them alive in one system."
+      },
+      {
+        "id": "gov-1-3",
+        "courseId": "gov",
+        "unitId": "gov-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Government Power and Individual Rights",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Federalist No. 10 against Brutus No. 1: is a large republic the cure or the danger?"
+      }
+    ],
+    "firstTopic": {
+      "id": "gov-1-1",
+      "courseId": "gov",
+      "unitId": "gov-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Ideals of Democracy",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Four ideas under the whole system, and the documents that state them."
+    },
+    "indexPath": "gov/index.json",
+    "routesPath": "gov/routes.json",
+    "customPracticePath": "gov/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "gov-1",
+      "courseId": "gov",
+      "number": 1,
+      "title": "Foundations of American Democracy",
+      "period": "AP Exam weighting 15–22%",
+      "status": "ready",
+      "description": "Meet the ideals, the bargains, and the arguments behind the Constitution, and see how power is divided between the nation and the states.",
+      "quizzes": [
+        {
+          "id": "gov-1-practice",
+          "courseId": "gov",
+          "unitId": "gov-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-1-6",
+              "questionIds": [
+                "gov-1-6-q04"
+              ]
+            },
+            {
+              "topicId": "gov-1-3",
+              "questionIds": [
+                "gov-1-3-q04"
+              ]
+            },
+            {
+              "topicId": "gov-1-7",
+              "questionIds": [
+                "gov-1-7-q04"
+              ]
+            },
+            {
+              "topicId": "gov-1-1",
+              "questionIds": [
+                "gov-1-1-q07"
+              ]
+            },
+            {
+              "topicId": "gov-1-8",
+              "questionIds": [
+                "gov-1-8-q06"
+              ]
+            },
+            {
+              "topicId": "gov-1-5",
+              "questionIds": [
+                "gov-1-5-q06"
+              ]
+            },
+            {
+              "topicId": "gov-1-2",
+              "questionIds": [
+                "gov-1-2-q07"
+              ]
+            },
+            {
+              "topicId": "gov-1-4",
+              "questionIds": [
+                "gov-1-4-q04"
+              ]
+            },
+            {
+              "topicId": "gov-1-9",
+              "questionIds": [
+                "gov-1-9-q05"
+              ]
+            },
+            {
+              "topicId": "gov-1-7",
+              "questionIds": [
+                "gov-1-7-q07"
+              ]
+            },
+            {
+              "topicId": "gov-1-3",
+              "questionIds": [
+                "gov-1-3-q07"
+              ]
+            },
+            {
+              "topicId": "gov-1-6",
+              "questionIds": [
+                "gov-1-6-q06"
+              ]
+            },
+            {
+              "topicId": "gov-1-8",
+              "questionIds": [
+                "gov-1-8-q07"
+              ]
+            },
+            {
+              "topicId": "gov-1-1",
+              "questionIds": [
+                "gov-1-1-q05"
+              ]
+            },
+            {
+              "topicId": "gov-1-5",
+              "questionIds": [
+                "gov-1-5-q04"
+              ]
+            },
+            {
+              "topicId": "gov-1-7",
+              "questionIds": [
+                "gov-1-7-q05"
+              ]
+            },
+            {
+              "topicId": "gov-1-2",
+              "questionIds": [
+                "gov-1-2-q06"
+              ]
+            },
+            {
+              "topicId": "gov-1-9",
+              "questionIds": [
+                "gov-1-9-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "gov-1-1-quiz",
+          "title": "Ideals of Democracy topic quiz"
+        },
+        {
+          "id": "gov-1-2-quiz",
+          "title": "Types of Democracy topic quiz"
+        },
+        {
+          "id": "gov-1-3-quiz",
+          "title": "Government Power and Individual Rights topic quiz"
+        },
+        {
+          "id": "gov-1-4-quiz",
+          "title": "Challenges of the Articles of Confederation topic quiz"
+        },
+        {
+          "id": "gov-1-5-quiz",
+          "title": "Ratification of the U.S. Constitution topic quiz"
+        },
+        {
+          "id": "gov-1-6-quiz",
+          "title": "Principles of American Government topic quiz"
+        },
+        {
+          "id": "gov-1-7-quiz",
+          "title": "Relationship Between the States and National Government topic quiz"
+        },
+        {
+          "id": "gov-1-8-quiz",
+          "title": "Constitutional Interpretations of Federalism topic quiz"
+        },
+        {
+          "id": "gov-1-9-quiz",
+          "title": "Federalism in Action topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "gov-1-1",
+        "courseId": "gov",
+        "unitId": "gov-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Ideals of Democracy",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Four ideas under the whole system, and the documents that state them."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "gov-1-frq-1",
+          "title": "A bridge and a condition",
+          "partCount": 3,
+          "points": 3,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-1-frq-2",
+          "title": "Two cases, one clause",
+          "partCount": 3,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gov-2",
+      "courseId": "gov",
+      "number": 2,
+      "title": "Interactions Among Branches of Government",
+      "period": "AP Exam weighting 25–36%",
+      "status": "ready",
+      "description": "Congress, the president, the courts, and the bureaucracy: what each can do, and who can stop it.",
+      "quizzes": [
+        {
+          "id": "gov-2-practice",
+          "courseId": "gov",
+          "unitId": "gov-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-2-4",
+              "questionIds": [
+                "gov-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-11",
+              "questionIds": [
+                "gov-2-11-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-2",
+              "questionIds": [
+                "gov-2-2-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-8",
+              "questionIds": [
+                "gov-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-3",
+              "questionIds": [
+                "gov-2-3-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-12",
+              "questionIds": [
+                "gov-2-12-q05"
+              ]
+            },
+            {
+              "topicId": "gov-2-1",
+              "questionIds": [
+                "gov-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-6",
+              "questionIds": [
+                "gov-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-14",
+              "questionIds": [
+                "gov-2-14-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-9",
+              "questionIds": [
+                "gov-2-9-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-5",
+              "questionIds": [
+                "gov-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-7",
+              "questionIds": [
+                "gov-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "gov-2-13",
+              "questionIds": [
+                "gov-2-13-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-10",
+              "questionIds": [
+                "gov-2-10-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-15",
+              "questionIds": [
+                "gov-2-15-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-11",
+              "questionIds": [
+                "gov-2-11-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-4",
+              "questionIds": [
+                "gov-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "gov-2-2",
+              "questionIds": [
+                "gov-2-2-q08"
+              ]
+            },
+            {
+              "topicId": "gov-2-12",
+              "questionIds": [
+                "gov-2-12-q06"
+              ]
+            },
+            {
+              "topicId": "gov-2-15",
+              "questionIds": [
+                "gov-2-15-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "gov-2-1-quiz",
+          "title": "Congress: The Senate and the House of Representatives topic quiz"
+        },
+        {
+          "id": "gov-2-2-quiz",
+          "title": "Structures, Powers, and Functions of Congress topic quiz"
+        },
+        {
+          "id": "gov-2-3-quiz",
+          "title": "Congressional Behavior topic quiz"
+        },
+        {
+          "id": "gov-2-4-quiz",
+          "title": "Roles and Powers of the President topic quiz"
+        },
+        {
+          "id": "gov-2-5-quiz",
+          "title": "Checks on the Presidency topic quiz"
+        },
+        {
+          "id": "gov-2-6-quiz",
+          "title": "Expansion of Presidential Power topic quiz"
+        },
+        {
+          "id": "gov-2-7-quiz",
+          "title": "Presidential Communication topic quiz"
+        },
+        {
+          "id": "gov-2-8-quiz",
+          "title": "The Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-9-quiz",
+          "title": "The Role of the Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-10-quiz",
+          "title": "The Court in Action topic quiz"
+        },
+        {
+          "id": "gov-2-11-quiz",
+          "title": "Checks on the Judicial Branch topic quiz"
+        },
+        {
+          "id": "gov-2-12-quiz",
+          "title": "The Bureaucracy topic quiz"
+        },
+        {
+          "id": "gov-2-13-quiz",
+          "title": "Discretionary and Rulemaking Authority topic quiz"
+        },
+        {
+          "id": "gov-2-14-quiz",
+          "title": "Holding the Bureaucracy Accountable topic quiz"
+        },
+        {
+          "id": "gov-2-15-quiz",
+          "title": "Policy and the Branches of Government topic quiz"
+        }
+      ],
+      "topicCount": 15,
+      "firstTopic": {
+        "id": "gov-2-1",
+        "courseId": "gov",
+        "unitId": "gov-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Congress: The Senate and the House of Representatives",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Two chambers, built to be different, so that they would slow each other down."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "gov-2-frq-1",
+          "title": "Waiting for a vote",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-2-frq-2",
+          "title": "How strong should a president be?",
+          "partCount": 4,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gov-3",
+      "courseId": "gov",
+      "number": 3,
+      "title": "Civil Liberties and Civil Rights",
+      "period": "AP Exam weighting 13–18%",
+      "status": "ready",
+      "description": "What the government may not do to you, what it must do for everyone, and the cases that drew the lines.",
+      "quizzes": [
+        {
+          "id": "gov-3-practice",
+          "courseId": "gov",
+          "unitId": "gov-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-3-1",
+              "questionIds": [
+                "gov-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "gov-3-4",
+              "questionIds": [
+                "gov-3-4-q05"
+              ]
+            },
+            {
+              "topicId": "gov-3-9",
+              "questionIds": [
+                "gov-3-9-q06"
+              ]
+            },
+            {
+              "topicId": "gov-3-2",
+              "questionIds": [
+                "gov-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "gov-3-7",
+              "questionIds": [
+                "gov-3-7-q04"
+              ]
+            },
+            {
+              "topicId": "gov-3-12",
+              "questionIds": [
+                "gov-3-12-q04"
+              ]
+            },
+            {
+              "topicId": "gov-3-3",
+              "questionIds": [
+                "gov-3-3-q06"
+              ]
+            },
+            {
+              "topicId": "gov-3-8",
+              "questionIds": [
+                "gov-3-8-q05"
+              ]
+            },
+            {
+              "topicId": "gov-3-5",
+              "questionIds": [
+                "gov-3-5-q06"
+              ]
+            },
+            {
+              "topicId": "gov-3-13",
+              "questionIds": [
+                "gov-3-13-q05"
+              ]
+            },
+            {
+              "topicId": "gov-3-10",
+              "questionIds": [
+                "gov-3-10-q06"
+              ]
+            },
+            {
+              "topicId": "gov-3-6",
+              "questionIds": [
+                "gov-3-6-q06"
+              ]
+            },
+            {
+              "topicId": "gov-3-11",
+              "questionIds": [
+                "gov-3-11-q05"
+              ]
+            },
+            {
+              "topicId": "gov-3-2",
+              "questionIds": [
+                "gov-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "gov-3-9",
+              "questionIds": [
+                "gov-3-9-q08"
+              ]
+            },
+            {
+              "topicId": "gov-3-7",
+              "questionIds": [
+                "gov-3-7-q07"
+              ]
+            },
+            {
+              "topicId": "gov-3-4",
+              "questionIds": [
+                "gov-3-4-q07"
+              ]
+            },
+            {
+              "topicId": "gov-3-12",
+              "questionIds": [
+                "gov-3-12-q08"
+              ]
+            },
+            {
+              "topicId": "gov-3-13",
+              "questionIds": [
+                "gov-3-13-q07"
+              ]
+            },
+            {
+              "topicId": "gov-3-3",
+              "questionIds": [
+                "gov-3-3-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "gov-3-1-quiz",
+          "title": "The Bill of Rights topic quiz"
+        },
+        {
+          "id": "gov-3-2-quiz",
+          "title": "First Amendment: Freedom of Religion topic quiz"
+        },
+        {
+          "id": "gov-3-3-quiz",
+          "title": "First Amendment: Freedom of Speech topic quiz"
+        },
+        {
+          "id": "gov-3-4-quiz",
+          "title": "First Amendment: Freedom of the Press topic quiz"
+        },
+        {
+          "id": "gov-3-5-quiz",
+          "title": "Second Amendment: Right to Bear Arms topic quiz"
+        },
+        {
+          "id": "gov-3-6-quiz",
+          "title": "Balancing Individual Freedom with Public Order and Safety topic quiz"
+        },
+        {
+          "id": "gov-3-7-quiz",
+          "title": "Selective Incorporation topic quiz"
+        },
+        {
+          "id": "gov-3-8-quiz",
+          "title": "Due Process and the Rights of the Accused topic quiz"
+        },
+        {
+          "id": "gov-3-9-quiz",
+          "title": "Due Process and the Right to Privacy topic quiz"
+        },
+        {
+          "id": "gov-3-10-quiz",
+          "title": "Social Movements and Equal Protection topic quiz"
+        },
+        {
+          "id": "gov-3-11-quiz",
+          "title": "Government Responses to Social Movements topic quiz"
+        },
+        {
+          "id": "gov-3-12-quiz",
+          "title": "Balancing Minority and Majority Rights topic quiz"
+        },
+        {
+          "id": "gov-3-13-quiz",
+          "title": "Affirmative Action topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "gov-3-1",
+        "courseId": "gov",
+        "unitId": "gov-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "The Bill of Rights",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "Ten amendments, most of them telling the government what it may not do."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "gov-3-frq-1",
+          "title": "A shirt in the hallway",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-3-frq-2",
+          "title": "A law about phones",
+          "partCount": 3,
+          "points": 3,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gov-4",
+      "courseId": "gov",
+      "number": 4,
+      "title": "American Political Ideologies and Beliefs",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Where political beliefs come from, how pollsters measure them, and how they turn into policy.",
+      "quizzes": [
+        {
+          "id": "gov-4-practice",
+          "courseId": "gov",
+          "unitId": "gov-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-4-1",
+              "questionIds": [
+                "gov-4-1-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-5",
+              "questionIds": [
+                "gov-4-5-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-3",
+              "questionIds": [
+                "gov-4-3-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-7",
+              "questionIds": [
+                "gov-4-7-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-9",
+              "questionIds": [
+                "gov-4-9-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-2",
+              "questionIds": [
+                "gov-4-2-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-6",
+              "questionIds": [
+                "gov-4-6-q02"
+              ]
+            },
+            {
+              "topicId": "gov-4-8",
+              "questionIds": [
+                "gov-4-8-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-10",
+              "questionIds": [
+                "gov-4-10-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-4",
+              "questionIds": [
+                "gov-4-4-q03"
+              ]
+            },
+            {
+              "topicId": "gov-4-5",
+              "questionIds": [
+                "gov-4-5-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-9",
+              "questionIds": [
+                "gov-4-9-q04"
+              ]
+            },
+            {
+              "topicId": "gov-4-1",
+              "questionIds": [
+                "gov-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "gov-4-7",
+              "questionIds": [
+                "gov-4-7-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-6",
+              "questionIds": [
+                "gov-4-6-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-3",
+              "questionIds": [
+                "gov-4-3-q05"
+              ]
+            },
+            {
+              "topicId": "gov-4-10",
+              "questionIds": [
+                "gov-4-10-q06"
+              ]
+            },
+            {
+              "topicId": "gov-4-9",
+              "questionIds": [
+                "gov-4-9-q07"
+              ]
+            },
+            {
+              "topicId": "gov-4-2",
+              "questionIds": [
+                "gov-4-2-q08"
+              ]
+            },
+            {
+              "topicId": "gov-4-6",
+              "questionIds": [
+                "gov-4-6-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "gov-4-1-quiz",
+          "title": "American Attitudes About Government and Politics topic quiz"
+        },
+        {
+          "id": "gov-4-2-quiz",
+          "title": "Political Socialization topic quiz"
+        },
+        {
+          "id": "gov-4-3-quiz",
+          "title": "Changes in Ideology topic quiz"
+        },
+        {
+          "id": "gov-4-4-quiz",
+          "title": "Influence of Political Events on Ideology topic quiz"
+        },
+        {
+          "id": "gov-4-5-quiz",
+          "title": "Measuring Public Opinion topic quiz"
+        },
+        {
+          "id": "gov-4-6-quiz",
+          "title": "Evaluating Public Opinion Data topic quiz"
+        },
+        {
+          "id": "gov-4-7-quiz",
+          "title": "Ideologies of Political Parties topic quiz"
+        },
+        {
+          "id": "gov-4-8-quiz",
+          "title": "Ideology and Policymaking topic quiz"
+        },
+        {
+          "id": "gov-4-9-quiz",
+          "title": "Ideology and Economic Policy topic quiz"
+        },
+        {
+          "id": "gov-4-10-quiz",
+          "title": "Ideology and Social Policy topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "gov-4-1",
+        "courseId": "gov",
+        "unitId": "gov-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "American Attitudes About Government and Politics",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "Most Americans say that they believe in the same few ideas. They disagree about what those ideas ask the government to do."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "gov-4-frq-1",
+          "title": "Trust, then and now",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-4-frq-2",
+          "title": "The poll and the stadium",
+          "partCount": 3,
+          "points": 3,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-4-frq-3",
+          "title": "Markets and rules",
+          "partCount": 4,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "gov-5",
+      "courseId": "gov",
+      "number": 5,
+      "title": "Political Participation",
+      "period": "AP Exam weighting 20–27%",
+      "status": "ready",
+      "description": "Who votes and why, how parties and interest groups work, and what money and media do to elections.",
+      "quizzes": [
+        {
+          "id": "gov-5-practice",
+          "courseId": "gov",
+          "unitId": "gov-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "gov-5-6",
+              "questionIds": [
+                "gov-5-6-q03"
+              ]
+            },
+            {
+              "topicId": "gov-5-1",
+              "questionIds": [
+                "gov-5-1-q02"
+              ]
+            },
+            {
+              "topicId": "gov-5-8",
+              "questionIds": [
+                "gov-5-8-q02"
+              ]
+            },
+            {
+              "topicId": "gov-5-2",
+              "questionIds": [
+                "gov-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-11",
+              "questionIds": [
+                "gov-5-11-q03"
+              ]
+            },
+            {
+              "topicId": "gov-5-5",
+              "questionIds": [
+                "gov-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-9",
+              "questionIds": [
+                "gov-5-9-q02"
+              ]
+            },
+            {
+              "topicId": "gov-5-3",
+              "questionIds": [
+                "gov-5-3-q05"
+              ]
+            },
+            {
+              "topicId": "gov-5-12",
+              "questionIds": [
+                "gov-5-12-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-4",
+              "questionIds": [
+                "gov-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-8",
+              "questionIds": [
+                "gov-5-8-q05"
+              ]
+            },
+            {
+              "topicId": "gov-5-6",
+              "questionIds": [
+                "gov-5-6-q07"
+              ]
+            },
+            {
+              "topicId": "gov-5-7",
+              "questionIds": [
+                "gov-5-7-q05"
+              ]
+            },
+            {
+              "topicId": "gov-5-10",
+              "questionIds": [
+                "gov-5-10-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-13",
+              "questionIds": [
+                "gov-5-13-q03"
+              ]
+            },
+            {
+              "topicId": "gov-5-9",
+              "questionIds": [
+                "gov-5-9-q07"
+              ]
+            },
+            {
+              "topicId": "gov-5-11",
+              "questionIds": [
+                "gov-5-11-q04"
+              ]
+            },
+            {
+              "topicId": "gov-5-1",
+              "questionIds": [
+                "gov-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "gov-5-2",
+              "questionIds": [
+                "gov-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "gov-5-5",
+              "questionIds": [
+                "gov-5-5-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "gov-5-1-quiz",
+          "title": "Voting Rights and Models of Voting Behavior topic quiz"
+        },
+        {
+          "id": "gov-5-2-quiz",
+          "title": "Voter Turnout topic quiz"
+        },
+        {
+          "id": "gov-5-3-quiz",
+          "title": "Political Parties topic quiz"
+        },
+        {
+          "id": "gov-5-4-quiz",
+          "title": "How and Why Political Parties Change and Adapt topic quiz"
+        },
+        {
+          "id": "gov-5-5-quiz",
+          "title": "Third-Party Politics topic quiz"
+        },
+        {
+          "id": "gov-5-6-quiz",
+          "title": "Interest Groups Influencing Policymaking topic quiz"
+        },
+        {
+          "id": "gov-5-7-quiz",
+          "title": "Groups Influencing Policy Outcomes topic quiz"
+        },
+        {
+          "id": "gov-5-8-quiz",
+          "title": "Electing a President topic quiz"
+        },
+        {
+          "id": "gov-5-9-quiz",
+          "title": "Congressional Elections topic quiz"
+        },
+        {
+          "id": "gov-5-10-quiz",
+          "title": "Modern Campaigns topic quiz"
+        },
+        {
+          "id": "gov-5-11-quiz",
+          "title": "Campaign Finance topic quiz"
+        },
+        {
+          "id": "gov-5-12-quiz",
+          "title": "The Media topic quiz"
+        },
+        {
+          "id": "gov-5-13-quiz",
+          "title": "Changing Media topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "gov-5-1",
+        "courseId": "gov",
+        "unitId": "gov-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Voting Rights and Models of Voting Behavior",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "Who may vote, how that changed, and four ways that voters make up their minds."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "gov-5-frq-1",
+          "title": "Who shows up?",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-5-frq-2",
+          "title": "The bank and the ballot question",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-5-frq-3",
+          "title": "Water in the valley",
+          "partCount": 3,
+          "points": 3,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "gov-5-frq-4",
+          "title": "Do interest groups help democracy?",
+          "partCount": 4,
+          "points": 6,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

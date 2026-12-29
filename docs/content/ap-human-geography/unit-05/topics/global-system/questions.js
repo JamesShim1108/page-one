@@ -1,0 +1,150 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const exports = stimulus(
+  table(
+    "The largest export of four countries (made up for practice)",
+    ["Country", "Largest export", "Share of all exports"],
+    [
+      ["E", "Machinery", "14%"],
+      ["F", "Oil", "31%"],
+      ["G", "Cacao", "64%"],
+      ["H", "Clothing", "9%"],
+    ],
+  ),
+);
+
+export const bank = build("5.9", [
+  question(
+    "dependence",
+    1,
+    "easy",
+    "What is a commodity?",
+    [
+      ["A meal that has been cooked and packed", "This is a finished product."],
+      ["A basic good that is bought and sold, such as coffee", null],
+      ["A tax on goods that enter a country", "This is a tariff."],
+      ["A farm that is owned by the government", "This is a state farm."],
+    ],
+    "A",
+    "One producer’s coffee beans are much like another’s, so the price is set by the world market.",
+    "Think of wheat, sugar, cotton, and copper.",
+  ),
+  question(
+    "dependence",
+    3,
+    "easy",
+    "Which country in the table depends most on a single export?",
+    [
+      ["Country E", "Its largest export is 14 percent of the total."],
+      ["Country F", "Its largest export is 31 percent of the total."],
+      ["Country H", "Its largest export is 9 percent of the total."],
+      ["Country G", null],
+    ],
+    "C",
+    "Cacao makes up 64 percent of its exports.",
+    "Find the largest percent.",
+    exports,
+  ),
+  question(
+    "dependence",
+    2,
+    "easy",
+    "What is a risk for a country that depends on one export crop?",
+    [
+      ["A fall in the price can harm the whole economy", null],
+      ["It will have too many kinds of industry", "It usually has few."],
+      ["Its people will stop buying any imports", "They often need to import food."],
+      ["Its farmers will learn too many skills", "They often learn few others."],
+    ],
+    "B",
+    "A disease in the crop or a large harvest in another country can have the same effect.",
+    "What happens if you sell only one thing and its price drops by half?",
+  ),
+  question(
+    "networks",
+    2,
+    "medium",
+    "A country grows enough food, but much of it rots before it reaches the cities. What is the most likely cause?",
+    [
+      [
+        "The people in the cities refuse to eat it",
+        "The question gives no sign of this.",
+      ],
+      [
+        "The harvest is too small for the country",
+        "The question says that it is large enough.",
+      ],
+      ["Roads and cold storage are poor", null],
+      [
+        "The government has signed a trade agreement",
+        "This would not make food rot at home.",
+      ],
+    ],
+    "A",
+    "Infrastructure matters as much as the harvest.",
+    "What happens between the farm and the shop?",
+  ),
+  question(
+    "networks",
+    1,
+    "medium",
+    "A government stops grain exports after a poor harvest. What kind of factor is affecting the food network?",
+    [
+      ["A cultural factor", "Tastes and beliefs have not changed."],
+      ["A technological factor", "No new tool is involved."],
+      ["A religious factor", "No belief is mentioned."],
+      ["A political factor", null],
+    ],
+    "C",
+    "Export bans, tariffs, and wars can all cut off food that other countries depend on.",
+    "Who made the decision?",
+  ),
+  question(
+    "networks",
+    2,
+    "medium",
+    "Why did the war in Ukraine in 2022 raise bread prices in Egypt?",
+    [
+      ["Egypt sent its own wheat to Ukraine as a gift", "Egypt imports wheat."],
+      ["Egypt bought much of its wheat from the region", null],
+      ["People in Egypt began to eat twice as much bread", "Demand did not double."],
+      ["Most Egyptian bakers had moved to Ukraine", "This did not happen."],
+    ],
+    "D",
+    "Ukraine and Russia are major exporters. When ships could not leave the Black Sea, prices rose worldwide.",
+    "Where did the wheat come from?",
+  ),
+  question(
+    "dependence",
+    1,
+    "hard",
+    "Many exporters of cacao and coffee were once colonies. How can history help to explain this?",
+    [
+      ["Colonizers forbade the export of any crops", "They wanted exports."],
+      ["The crops were first grown in Europe", "Neither one grows well there."],
+      ["Colonizers set up plantations to supply their own markets", null],
+      ["The colonies chose these crops by vote", "They had little say."],
+    ],
+    "A",
+    "Railways and ports were built to carry out one or two products, and changing that takes money and time.",
+    "Who built the first plantations, and for whom?",
+  ),
+  question(
+    "dependence",
+    5,
+    "hard",
+    "Which statement best shows the interdependence of regions in the food system?",
+    [
+      ["Brazil grows soybeans that feed pigs in China", null],
+      ["A town in Japan holds a festival for its rice", "This is local."],
+      ["A school in Canada plants a small garden", "This is local too."],
+      [
+        "A family in Peru eats potatoes from its own field",
+        "No other region is involved.",
+      ],
+    ],
+    "C",
+    "A drought in Brazil can raise the price of pork in China, and a drop in demand in China can hurt farmers in Brazil.",
+    "In which one would a change in one country affect the other?",
+  ),
+]);

@@ -1,0 +1,147 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const tract = stimulus(
+  table(
+    "One census tract (made up for practice)",
+    ["Measure", "2010", "2020"],
+    [
+      ["Typical income", "$41,000", "$74,000"],
+      ["Typical rent", "$780", "$1,690"],
+      ["Adults with a college degree", "19%", "52%"],
+      ["Residents of 20 years or more", "48%", "21%"],
+    ],
+  ),
+);
+
+export const bank = build("6.9", [
+  question(
+    "kinds",
+    3,
+    "easy",
+    "Which of these is quantitative data?",
+    [
+      ["A resident’s story about moving to the city", "This is qualitative."],
+      ["The number of people in each census tract", null],
+      ["A photograph of a street market", "This is qualitative too."],
+      ["Notes from a walk through a neighborhood", "These describe and do not count."],
+    ],
+    "A",
+    "Quantitative data are numbers that can be counted or measured.",
+    "Which one could go into a graph?",
+  ),
+  question(
+    "kinds",
+    3,
+    "easy",
+    "A geographer wants to know how older residents feel about new cafés on their street. What should she use?",
+    [
+      ["A count of the cafés on each block", "This would not show feelings."],
+      ["A map of property taxes", "This would show money and not feelings."],
+      [
+        "The population figures from the census",
+        "The census does not ask this question.",
+      ],
+      ["Interviews with people who live there", null],
+    ],
+    "C",
+    "Qualitative data from interviews and field studies show attitudes and reasons.",
+    "How do you find out what someone thinks?",
+  ),
+  question(
+    "census",
+    3,
+    "easy",
+    "What can the census show about a city from one decade to the next?",
+    [
+      ["How its population has changed", null],
+      ["Which mayor the people liked best", "Elections and polls show this."],
+      ["How safe people feel at night", "Surveys and interviews show this."],
+      ["Why each family decided to move", "It does not ask for reasons."],
+    ],
+    "B",
+    "It counts people and records facts such as age, race, and type of household.",
+    "What does a census do?",
+  ),
+  question(
+    "census",
+    3,
+    "medium",
+    "What is most likely happening in the neighborhood in the table?",
+    [
+      ["Many poor families are moving in", "Income went up by 80 percent."],
+      [
+        "Its buildings are being abandoned",
+        "Rent more than doubled, so demand is strong.",
+      ],
+      ["Gentrification", null],
+      ["Nothing has changed since 2010", "Every figure changed."],
+    ],
+    "A",
+    "Income, rent, and the share with college degrees all rose quickly, while the number of people who had lived there for 20 years fell.",
+    "Who seems to be moving in, and who is leaving?",
+    tract,
+  ),
+  question(
+    "census",
+    3,
+    "medium",
+    "A map shows the average income of each county. Why could it hide poverty in a city?",
+    [
+      ["Maps can show only physical features", "Many maps show data about people."],
+      ["Counties are always smaller than cities", "They are often larger."],
+      ["Poor people are not counted in averages", "They are."],
+      ["Rich suburbs in the county raise the average", null],
+    ],
+    "C",
+    "Data for smaller areas, such as census tracts, would show the difference. Scale matters.",
+    "What gets lost when one number describes a large area?",
+  ),
+  question(
+    "together",
+    3,
+    "medium",
+    "Why might a planner use both census data and interviews to study a neighborhood?",
+    [
+      ["The law requires at least two sources", "There is no such rule."],
+      ["Numbers show what changed, and stories help to show why", null],
+      ["The census is taken only in small towns", "It counts everyone."],
+      ["Interviews are always more accurate", "Each kind has its own limits."],
+    ],
+    "D",
+    "Each kind of data answers questions that the other cannot.",
+    "What does each source do well?",
+  ),
+  question(
+    "together",
+    3,
+    "hard",
+    "A survey about a new bus line was given only at a golf club on a Tuesday morning. What is the main problem?",
+    [
+      [
+        "Tuesday is not a good day for a survey of any kind",
+        "The time matters less than the place.",
+      ],
+      ["Surveys cannot ask about buses", "They can ask about any subject."],
+      ["Those who answered may be unlike most people", null],
+      ["The survey gives only qualitative data", "It could give either kind."],
+    ],
+    "A",
+    "People who most need the bus were probably not there. The sample is not representative.",
+    "Who was asked, and who was left out?",
+  ),
+  question(
+    "kinds",
+    5,
+    "hard",
+    "At which scale would data best show whether streetlights on one block have made people feel safer?",
+    [
+      ["The scale of the neighborhood", null],
+      ["The national scale", "One block would disappear in such data."],
+      ["The scale of the metropolitan area", "This is still much too large."],
+      ["The world scale", "This is far too large."],
+    ],
+    "C",
+    "Match the scale of the data to the scale of the question.",
+    "How large is the thing that you are studying?",
+  ),
+]);

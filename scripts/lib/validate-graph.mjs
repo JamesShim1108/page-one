@@ -9,7 +9,7 @@ const fail = (location, message) => {
 const isNum = (value) => typeof value === "number" && Number.isFinite(value);
 const isPair = (value) =>
   Array.isArray(value) && value.length === 2 && value.every(isNum);
-const POSITIONS = new Set(["n", "s", "e", "w", "ne", "nw", "se", "sw"]);
+const POSITIONS = new Set(["c", "n", "s", "e", "w", "ne", "nw", "se", "sw"]);
 const ALLOWED = new Set([
   "type",
   "id",
@@ -25,6 +25,10 @@ const ALLOWED = new Set([
   "functions",
   "curves",
   "polar",
+  "parametric",
+  "polarRegions",
+  "regions",
+  "rectangles",
   "segments",
   "asymptotes",
   "points",
@@ -55,6 +59,7 @@ export function validateGraph(block, location) {
   if (block.sliders !== undefined && !Array.isArray(block.sliders))
     fail(location, "sliders must be a list");
   const variables = new Set((block.functions || []).map((fn) => fn.variable || "x"));
+  if (block.parametric?.length) variables.add("t");
   const names = new Set();
   (block.sliders || []).forEach((slider, index) => {
     const at = `${location} sliders[${index}]`;
@@ -172,6 +177,7 @@ export function validateGraph(block, location) {
     (block.functions?.length || 0) +
     (block.curves?.length || 0) +
     (block.polar?.length || 0) +
+    (block.parametric?.length || 0) +
     (block.segments?.length || 0) +
     (block.points?.length || 0);
   if (!drawn)
@@ -242,6 +248,57 @@ export function validateGraph(block, location) {
     if (!visible) fail(at, `"${curve.expr}" never appears inside the window`);
   });
 
+  (block.parametric || []).forEach((curve, index) => {
+    const at = `${location} parametric[${index}]`;
+    let x;
+    let y;
+    try {
+      x = compileExpression(curve.x, { variable: "t", parameters });
+      y = compileExpression(curve.y, { variable: "t", parameters });
+    } catch (error) {
+      fail(at, error.message);
+    }
+    checkStyle(curve, at);
+    checkPlaceholders(curve.label, at);
+    if (!isPolarDomain(curve.domain))
+      fail(at, 'needs a domain [from, to] with from < to, such as [0, "2pi"]');
+    if (curve.labelAt !== undefined && !isNum(curve.labelAt))
+      fail(at, "labelAt must be a value of t");
+    const [from, to] = curve.domain.map(resolveAngle);
+    if (
+      curve.arrows !== undefined &&
+      (!Array.isArray(curve.arrows) ||
+        curve.arrows.some((t) => !isNum(t) || t <= from || t >= to))
+    )
+      fail(at, "arrows must be values of t inside the domain");
+    let visible = 0;
+    for (let k = 0; k <= 360; k += 1) {
+      const t = from + ((to - from) * k) / 360;
+      const [a, b] = [x(t), y(t)];
+      if (a >= xMin && a <= xMax && b >= yMin && b <= yMax) visible += 1;
+    }
+    if (visible < 60) fail(at, "shows too little of its curve inside the window");
+  });
+
+  (block.polarRegions || []).forEach((region, index) => {
+    const at = `${location} polarRegions[${index}]`;
+    checkStyle(region, at);
+    if (!isPolarDomain([region.from, region.to]))
+      fail(at, "needs angles from and to with from < to");
+    const [from, to] = [region.from, region.to].map(resolveAngle);
+    for (const source of [region.expr, region.base ?? "0"]) {
+      let r;
+      try {
+        r = compileExpression(source, { variable: "θ", parameters });
+      } catch (error) {
+        fail(at, error.message);
+      }
+      for (let k = 0; k <= 60; k += 1)
+        if (!Number.isFinite(r(from + ((to - from) * k) / 60)))
+          fail(at, `"${source}" is undefined inside the region`);
+    }
+  });
+
   (block.curves || []).forEach((curve, index) => {
     const at = `${location} curves[${index}]`;
     checkStyle(curve, at);
@@ -258,12 +315,41 @@ export function validateGraph(block, location) {
   (block.segments || []).forEach((segment, index) => {
     const at = `${location} segments[${index}]`;
     checkStyle(segment, at);
+    if (segment.arrow !== undefined && typeof segment.arrow !== "boolean")
+      fail(at, "arrow must be true or false");
     if (!isCoordPair(segment.from) || !isCoordPair(segment.to))
       fail(at, "needs from: [x, y] and to: [x, y]");
     if (segment.labelAt !== undefined && !isNum(segment.labelAt))
       fail(at, "labelAt must be a number");
     checkPlaceholders(segment.label, at);
   });
+
+  for (const kind of ["regions", "rectangles"])
+    (block[kind] || []).forEach((item, index) => {
+      const at = `${location} ${kind}[${index}]`;
+      checkStyle(item, at);
+      let f;
+      try {
+        f = compileExpression(item.expr, { variable: "x", parameters });
+        if (item.base !== undefined)
+          compileExpression(item.base, { variable: "x", parameters });
+      } catch (error) {
+        fail(at, error.message);
+      }
+      if (!isCoord(item.from) || !isCoord(item.to)) fail(at, "needs from and to");
+      const [from, to] = [item.from, item.to].map(resolve);
+      if (!(from <= to)) fail(at, "from must be less than to");
+      // A piece may end at an asymptote, but it must be drawn in the middle.
+      if (!Number.isFinite(f((from + to) / 2))) fail(at, "has no value in the middle");
+      if (kind === "regions") return;
+      if (!["left", "right", "midpoint", "trapezoid"].includes(item.rule))
+        fail(at, "rule must be left, right, midpoint, or trapezoid");
+      if (
+        !isCoord(item.count) ||
+        !(resolve(item.count) >= 1 && resolve(item.count) <= 60)
+      )
+        fail(at, "count must be from 1 to 60");
+    });
 
   (block.asymptotes || []).forEach((line, index) => {
     const at = `${location} asymptotes[${index}]`;
@@ -286,6 +372,8 @@ export function validateGraph(block, location) {
       fail(at, `(${x}, ${y}) is outside the window`);
     if (point.open !== undefined && typeof point.open !== "boolean")
       fail(at, "open must be true or false");
+    if (point.mark !== undefined && (typeof point.mark !== "boolean" || !point.label))
+      fail(at, "mark must be true or false, and an unmarked point needs a label");
     if (point.label !== undefined && typeof point.label !== "string")
       fail(at, "label must be text");
     checkPlaceholders(point.label, at);

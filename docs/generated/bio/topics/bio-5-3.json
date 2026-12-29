@@ -1,0 +1,551 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-3",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A monk counted peas for eight years. You will need his ratios, two rules of probability, and one test to see whether your own numbers fit."
+  },
+  "framework": null,
+  "contentRevision": "e6aa2dcd3f97d6f3",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-5-3",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 3,
+    "code": "5.3",
+    "title": "Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-5-3-allele",
+        "topicId": "bio-5-3",
+        "term": "Allele",
+        "definition": "One version of a gene."
+      },
+      {
+        "id": "bio-5-3-genotype",
+        "topicId": "bio-5-3",
+        "term": "Genotype",
+        "definition": "The alleles that an organism has."
+      },
+      {
+        "id": "bio-5-3-phenotype",
+        "topicId": "bio-5-3",
+        "term": "Phenotype",
+        "definition": "The traits that can be observed."
+      },
+      {
+        "id": "bio-5-3-homozygous",
+        "topicId": "bio-5-3",
+        "term": "Homozygous",
+        "definition": "Having two copies of the same allele."
+      },
+      {
+        "id": "bio-5-3-heterozygous",
+        "topicId": "bio-5-3",
+        "term": "Heterozygous",
+        "definition": "Having two different alleles of a gene."
+      },
+      {
+        "id": "bio-5-3-test-cross",
+        "topicId": "bio-5-3",
+        "term": "Test cross",
+        "definition": "A cross with a homozygous recessive individual to find an unknown genotype."
+      },
+      {
+        "id": "bio-5-3-null-hypothesis",
+        "topicId": "bio-5-3",
+        "term": "Null hypothesis",
+        "definition": "The statement that any difference from the expected result is due to chance."
+      }
+    ],
+    "sections": [
+      {
+        "id": "pea",
+        "title": "One gene",
+        "conceptTitle": "One gene",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A gene can come in different versions, called alleles. You have two, one from each parent. If they are the same (PP or pp), you are homozygous. If they differ (Pp), you are heterozygous. The alleles that you have are your genotype. What can be seen is your phenotype."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mendel’s law of segregation says that the two alleles separate, and each gamete gets one. You have already watched this happen. It is anaphase I."
+          },
+          {
+            "type": "table",
+            "caption": "Pp × Pp",
+            "columns": [
+              "Egg or sperm",
+              "P",
+              "p"
+            ],
+            "rows": [
+              [
+                "P",
+                "PP purple",
+                "Pp purple"
+              ],
+              [
+                "p",
+                "Pp purple",
+                "pp white"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The square gives genotypes of 1:2:1 and phenotypes of 3:1. White has not been lost or thinned out. It was hidden, and it comes back whole."
+          },
+          {
+            "type": "callout",
+            "title": "Dominant does not mean common",
+            "text": "It says only which allele shows in a heterozygote. An allele can be dominant and very rare."
+          }
+        ],
+        "takeaway": "One square, two ratios: 1:2:1 and 3:1."
+      },
+      {
+        "id": "odds",
+        "title": "Two genes, two rules",
+        "conceptTitle": "Two genes, two rules",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If two genes are on different chromosomes, how one pair separates does not affect the other. This is the law of independent assortment. A cross of AaBb × AaBb gives 9:3:3:1. You could draw a square with 16 boxes. It is faster to multiply."
+          },
+          {
+            "type": "table",
+            "caption": "The rules of probability",
+            "columns": [
+              "If you see",
+              "Do this",
+              "Example, for AaBb × AaBb"
+            ],
+            "rows": [
+              [
+                "and (both must happen)",
+                "multiply",
+                "aabb: 1/4 × 1/4 = 1/16"
+              ],
+              [
+                "or (either will do, but not both at once)",
+                "add",
+                "AA or aa: 1/4 + 1/4 = 1/2"
+              ]
+            ]
+          },
+          {
+            "type": "sort",
+            "title": "Multiply or add?",
+            "prompt": "Decide which rule to use.",
+            "bins": [
+              "Multiply",
+              "Add"
+            ],
+            "items": [
+              {
+                "text": "The chance that two children in a row are both aa",
+                "bin": 0,
+                "why": "Both have to happen."
+              },
+              {
+                "text": "The chance that a child is Aa or aa",
+                "bin": 1,
+                "why": "Either one will do, and a child cannot be both."
+              },
+              {
+                "text": "The chance that a child is aa and also a girl",
+                "bin": 0,
+                "why": "Both have to be true."
+              },
+              {
+                "text": "The chance of getting a 1 or a 6 on one roll of a die",
+                "bin": 1,
+                "why": "It is one roll, and either result will do."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To find out whether a plant that shows the dominant trait is PP or Pp, cross it with pp. This is a test cross. If even one of the offspring is white, the plant is Pp."
+          }
+        ],
+        "takeaway": "“And” means multiply. “Or” means add."
+      },
+      {
+        "id": "chi",
+        "title": "Do the numbers fit?",
+        "conceptTitle": "Do the numbers fit?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You expect 3 to 1. You count 200 seeds, and you get 140 and 60, not 150 and 50. Is that close enough? Chi-square answers the question. For each group, take the observed number minus the expected number, square it, and divide by the expected number. Then add the results."
+          },
+          {
+            "type": "table",
+            "caption": "Chi-square for 200 seeds",
+            "columns": [
+              "Seeds",
+              "Observed",
+              "Expected",
+              "(O − E)² ÷ E"
+            ],
+            "rows": [
+              [
+                "Round",
+                "140",
+                "150",
+                "100 ÷ 150 = 0.67"
+              ],
+              [
+                "Wrinkled",
+                "60",
+                "50",
+                "100 ÷ 50 = 2.00"
+              ],
+              [
+                "Total",
+                "200",
+                "200",
+                "2.67"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Degrees of freedom are the number of groups minus 1. Here, that is 1. The table on the exam gives a critical value of 3.84 for p = 0.05. Since 2.67 is less than 3.84, a difference this large could easily come from chance. You do not reject the 3 to 1 ratio."
+          },
+          {
+            "type": "order",
+            "title": "A chi-square test",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "State the null hypothesis, such as “the ratio is 3 to 1.”",
+              "Work out the expected numbers from the total.",
+              "Calculate chi-square.",
+              "Find the critical value for your degrees of freedom.",
+              "Compare the two, and say whether you reject the hypothesis."
+            ],
+            "why": "Use counts and not percentages, and never write that the test “proves” anything."
+          }
+        ],
+        "takeaway": "Below the critical value, do not reject. Above it, reject."
+      },
+      {
+        "id": "tree",
+        "title": "Reading a family tree",
+        "conceptTitle": "Reading a family tree",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "bio-pedigree-recessive",
+            "alt": "A pedigree with three generations. In the first generation, a man and a woman are both unshaded. They have three children: an unshaded son, an unshaded daughter, and a shaded daughter. The shaded daughter and an unshaded man have two children, a son and a daughter, both unshaded.",
+            "caption": "Squares are males, and circles are females. A shaded shape is a person who has the trait. Original drawing by Page One.",
+            "look": {
+              "ask": "What are the genotypes of the first couple?",
+              "answer": "Both are Aa. Neither of them has the trait, but they had a daughter who does, so each must have given her an a."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "Two questions will take you a long way. First: do two parents without the trait have a child who has it? If so, it is recessive. Second: does a daughter have it when her father does not? If so, it is not X-linked, since her father’s only X would have shown it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is a trap. The healthy son has parents who are both Aa. The chance that he is a carrier is not 1/2. You know that he is not aa. That leaves AA, Aa, and Aa, so the chance is 2/3."
+          }
+        ],
+        "takeaway": "Unaffected parents with an affected child: recessive."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Write the sentence that earns the point",
+        "body": "Your chi-square is 9.2, with 3 degrees of freedom. The critical value is 7.81.",
+        "transferQuestion": "What do you write?",
+        "feedback": "“The chi-square value of 9.2 is greater than the critical value of 7.81, so we reject the null hypothesis. The difference between the observed and expected numbers is probably not due to chance.” Give both numbers, the decision, and what it means."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "A monk counted peas for eight years. You will need his ratios, two rules of probability, and one test to see whether your own numbers fit.",
+    "minutes": 14,
+    "learningGoals": [
+      "5.3.A Explain the inheritance of genes and traits as described by Mendel’s laws."
+    ],
+    "bigIdea": "Mendel’s laws describe what meiosis does to alleles. Chance does the rest, so you can predict the odds but not the child.",
+    "context": "Mendel knew nothing about chromosomes. You do, so his laws should look familiar."
+  },
+  "bankPath": "bio/banks/bio-5-3.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Biology Unit 5 review",
+      "url": "https://fiveable.me/ap-bio/unit-5",
+      "note": "Checked for common mistakes, such as treating a tan or a winter coat as evolution."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Biology Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {
+    "bio-pedigree-recessive": {
+      "id": "bio-pedigree-recessive",
+      "title": "A pedigree for a recessive trait",
+      "file": "content/ap-biology/assets/pedigree-recessive-1000.webp",
+      "width": 1000,
+      "height": 560,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-biology/assets/pedigree-recessive-640.webp",
+          "width": 640,
+          "height": 358
+        }
+      ]
+    }
+  }
+}

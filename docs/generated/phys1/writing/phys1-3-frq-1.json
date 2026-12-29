@@ -1,0 +1,401 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-3-frq-1",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "exerciseType": "frq",
+    "promptTitle": "Mathematical routines, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) The system is the block, the spring, and Earth. Describe the energy bar chart of the system (i) just before the block is let go and (ii) at its highest point on the ramp.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "charts",
+            "label": "Energy bar charts"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Derive an expression for the greatest height H that the block reaches, in terms of m, k, x, and g. Begin with a fundamental principle or an equation from the equation sheet.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "mechanical",
+            "label": "Mechanical energy"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Calculate the speed of the block on the level floor after it leaves the spring, for k = 500 N/m, x = 0.20 m, and m = 0.80 kg.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "mechanical",
+            "label": "Mechanical energy"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) The spring is now squeezed by 2x. A student says: “The block will reach a height of 2H.” Is the student correct? Justify your answer.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-3",
+            "sectionId": "spring",
+            "label": "In a spring"
+          }
+        ]
+      },
+      {
+        "id": "e1",
+        "label": "Part (e) (i)",
+        "prompt": "(e) (i) The ramp is replaced with a rough one of the same shape. Is the greatest height now larger than, smaller than, or equal to H? Explain in terms of energy.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "friction",
+            "label": "When friction acts"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Start",
+        "points": 1,
+        "guidance": "Earn the point for only spring potential energy at the start."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) End",
+        "points": 1,
+        "guidance": "Earn the point for only gravitational potential energy at the end, with a bar of the same height."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Principle",
+        "points": 1,
+        "guidance": "Earn the point for stating that the mechanical energy of the system is conserved, or writing K₁ + U₁ = K₂ + U₂."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Energies",
+        "points": 1,
+        "guidance": "Earn the point for setting ½kx² equal to mgH."
+      },
+      {
+        "id": "b1-p3",
+        "field": "b1",
+        "label": "(b) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for H = kx²/(2mg)."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Setup",
+        "points": 1,
+        "guidance": "Earn the point for ½kx² = ½mv²."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Answer",
+        "points": 1,
+        "guidance": "Earn the point for 5.0 m/s, with units."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) Claim",
+        "points": 1,
+        "guidance": "Earn the point for saying that the student is wrong, or that the height is 4H."
+      },
+      {
+        "id": "d1-p2",
+        "field": "d1",
+        "label": "(d) (i) Reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the energy of the spring depends on the square of the compression."
+      },
+      {
+        "id": "e1-p1",
+        "field": "e1",
+        "label": "(e) (i) Smaller, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the height is smaller because friction turns part of the mechanical energy into thermal energy."
+      }
+    ],
+    "modelResponse": "(a) (i) Just before the release, all the energy is in the spring. At the highest point, all of it is gravitational potential energy. The two bars have the same height.\n\n(b) (i) The mechanical energy is conserved: ½kx² = mgH. So H = kx²/(2mg).\n\n(c) (i) ½(500)(0.20²) = 10 J = ½(0.80)v². So v² = 25, and v = 5.0 m/s.\n\n(d) (i) The student is wrong. The energy of the spring is ½kx², so twice the compression gives four times the energy. The height is proportional to the energy, so the block reaches 4H.\n\n(e) (i) It is smaller than H. Friction turns some of the mechanical energy into thermal energy, so less is left as gravitational potential energy.",
+    "alternateModel": "In (b), you may first find the speed after the spring, v = x√(k/m), and then use H = v²/(2g).",
+    "commonErrors": [
+      "Writing the energy of the spring as kx or kx².",
+      "Including the kinetic energy at the highest point. The block stops there for an instant.",
+      "Saying in (e) that energy is lost. It changes into thermal energy."
+    ],
+    "title": "Launched by a spring",
+    "headline": "Follow the energy from a spring to a ramp, with and without friction.",
+    "prompt": "A block of mass m is held against a spring with the spring constant k. The spring is squeezed by a distance x. When the block is let go, it slides along a level floor and then up a ramp. The floor and the ramp are smooth."
+  }
+}

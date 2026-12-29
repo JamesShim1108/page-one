@@ -1,0 +1,147 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const farm = stimulus(
+  table(
+    "Options for one farm (made up for practice)",
+    ["Method", "Water pumped (L/day)", "Share lost", "Cost per hectare"],
+    [
+      ["Furrow", "90,000", "1/3", "$40"],
+      ["Spray", "80,000", "1/4", "$500"],
+      ["Drip", "63,000", "5%", "$1,400"],
+    ],
+  ),
+);
+
+export const bank = build("5.5", [
+  question(
+    "methods",
+    1,
+    "easy",
+    "About what share of the freshwater that people use in the world goes to agriculture?",
+    [
+      ["5%", "This is about the share of water that a drip system loses."],
+      ["70%", null],
+      ["40%", "Agriculture uses much more than this."],
+      ["20%", "This is about the share that flood irrigation loses."],
+    ],
+    "C",
+    "The course description gives about 70%. This is why small changes in irrigation can save a great deal of water.",
+    "Agriculture is by far the largest user.",
+  ),
+  question(
+    "methods",
+    1,
+    "easy",
+    "Which irrigation method loses the smallest share of its water?",
+    [
+      ["Flood", "It loses about 20%."],
+      ["Furrow", "It loses about one third."],
+      ["Spray", "It loses up to one fourth."],
+      ["Drip", null],
+    ],
+    "A",
+    "Drip irrigation puts water at the roots, so only about 5% is lost.",
+    "Which one puts the water where the roots are?",
+  ),
+  question(
+    "methods",
+    1,
+    "medium",
+    "Why is drip irrigation not used on most farms?",
+    [
+      ["It is expensive to install.", null],
+      ["It wastes more water than the other methods.", "It wastes the least."],
+      ["It works only for rice.", "Rice is often grown in flooded fields."],
+      ["It cannot deliver water to the roots.", "This is what it does best."],
+    ],
+    "B",
+    "Hoses must be bought, laid along each row, and replaced. Many farms cannot pay for this.",
+    "What is the trade-off for saving water?",
+  ),
+  question(
+    "methods",
+    1,
+    "medium",
+    "Which describes furrow irrigation?",
+    [
+      ["Water covers the whole field like a shallow lake.", "This is flood irrigation."],
+      ["Water is pumped through nozzles above the plants.", "This is spray irrigation."],
+      ["Water runs through ditches between the rows of the crop.", null],
+      [
+        "Water leaves small holes in a hose beside the roots.",
+        "This is drip irrigation.",
+      ],
+    ],
+    "A",
+    "A furrow is a narrow ditch. This method is cheap, but about one third of the water is lost.",
+    "What is a furrow?",
+  ),
+  question(
+    "harm",
+    1,
+    "medium",
+    "A field in a dry region has been irrigated with groundwater for decades. A white crust appears, and crops die. What has happened?",
+    [
+      ["Waterlogging", "This would leave the soil soggy, with no crust."],
+      ["Saltwater intrusion", "This is seawater that enters an aquifer near a coast."],
+      ["Eutrophication", "This happens in lakes and streams with too many nutrients."],
+      ["Salinization", null],
+    ],
+    "A",
+    "The water evaporated and left its salt in the soil. Over time, the salt became toxic to the plants.",
+    "What stays behind when water evaporates?",
+  ),
+  question(
+    "harm",
+    1,
+    "medium",
+    "How does waterlogging harm crops?",
+    [
+      ["Salt draws water out of the leaves.", "This is harm from salinization."],
+      ["Water fills the spaces in the soil, so roots cannot get oxygen.", null],
+      [
+        "Roots grow too quickly to be harvested.",
+        "Roots grow poorly in waterlogged soil.",
+      ],
+      [
+        "The water table falls below the reach of the roots.",
+        "In waterlogged soil, the water table rises.",
+      ],
+    ],
+    "A",
+    "Roots need oxygen for respiration. They normally get it from air in the soil.",
+    "What is normally in the spaces between bits of soil?",
+  ),
+  question(
+    "methods",
+    6,
+    "medium",
+    "How much water reaches the crop each day with furrow irrigation?",
+    [
+      ["30,000 L", "This is the amount that is lost."],
+      ["90,000 L", "This is the amount that is pumped."],
+      ["60,000 L", null],
+      ["45,000 L", "This would be right if half were lost."],
+    ],
+    "A",
+    "One third of 90,000 L is lost, so two thirds reach the crop: 90,000 × 2/3 = 60,000 L.",
+    "If one third is lost, what share is left?",
+    farm,
+  ),
+  question(
+    "methods",
+    7,
+    "hard",
+    "The three systems deliver almost the same amount of water to the crop. Which statement gives a fair reason to choose drip?",
+    [
+      ["It takes 27,000 L a day less from the source than furrow does.", null],
+      ["It delivers far more water to the crop.", "Each system delivers about 60,000 L."],
+      ["It needs no hoses or pipes.", "Hoses are the main part of a drip system."],
+      ["It costs less than furrow irrigation.", "It costs 35 times as much per hectare."],
+    ],
+    "D",
+    "90,000 − 63,000 = 27,000 L a day. If the farm pumps from a falling aquifer, this saving could matter more than the cost.",
+    "Compare the water that is pumped with the water that arrives.",
+    farm,
+  ),
+]);

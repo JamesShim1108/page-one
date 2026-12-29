@@ -1,0 +1,613 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-1",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 1,
+    "code": "5.1",
+    "title": "Reaction Rates",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+  },
+  "framework": null,
+  "contentRevision": "39c30f580b1fd43e",
+  "questions": [
+    {
+      "id": "chem-5-1-q01",
+      "topicId": "chem-5-1",
+      "concept": "measure",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What does the rate of a reaction measure?",
+      "choices": [
+        "The amount of product that forms in total",
+        "How quickly a concentration changes",
+        "The time at which the reaction stops",
+        "The energy that is released"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Rate = change in concentration ÷ change in time.",
+      "choiceExplanations": [
+        "This is the yield. A rate includes time.",
+        "Rate = change in concentration ÷ change in time.",
+        "A rate is a change divided by time.",
+        "Energy and speed are different things."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Which quantity is divided by time?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-1-q02",
+      "topicId": "chem-5-1",
+      "concept": "coefficients",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "In 2 H₂O₂ → 2 H₂O + O₂, H₂O₂ disappears at 0.040 M/s. How fast does O₂ form?",
+      "choices": [
+        "0.040 M/s",
+        "0.080 M/s",
+        "0.010 M/s",
+        "0.020 M/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "0.040 × (1 O₂ ÷ 2 H₂O₂) = 0.020 M/s.",
+      "choiceExplanations": [
+        "Two H₂O₂ are used for each O₂.",
+        "Multiply by 1/2 and not by 2.",
+        "Divide by 2 only once.",
+        "0.040 × (1 O₂ ÷ 2 H₂O₂) = 0.020 M/s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the mole ratio.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-1-q03",
+      "topicId": "chem-5-1",
+      "concept": "factors",
+      "difficulty": "easy",
+      "skill": "argumentation",
+      "prompt": "Why does powdered calcium carbonate react with acid faster than a lump of the same mass?",
+      "choices": [
+        "More of its particles are exposed to the acid.",
+        "The powder lowers the activation energy.",
+        "The powder is hotter than the lump.",
+        "The powder has more moles of CaCO₃."
+      ],
+      "correctAnswer": 0,
+      "explanation": "More surface area means more collisions between H⁺ and the solid each second.",
+      "choiceExplanations": [
+        "More surface area means more collisions between H⁺ and the solid each second.",
+        "Only a new path, such as with a catalyst, does this.",
+        "They are at the same temperature.",
+        "The masses are the same, so the moles are too."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "What changes when you break a solid into small pieces?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-1-q04",
+      "topicId": "chem-5-1",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the average rate of disappearance of A from 0 to 10 s?",
+      "choices": [
+        "0.060 M/s",
+        "0.10 M/s",
+        "0.040 M/s",
+        "0.026 M/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(1.00 − 0.60) ÷ 10 s = 0.040 M/s.",
+      "choiceExplanations": [
+        "This divides the final concentration by the time.",
+        "This divides the starting concentration by the time.",
+        "(1.00 − 0.60) ÷ 10 s = 0.040 M/s.",
+        "This is the average over 30 s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Change in concentration ÷ time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Concentration of a reactant (made up for practice)",
+          "columns": [
+            "Time (s)",
+            "[A] (M)"
+          ],
+          "rows": [
+            [
+              "0",
+              "1.00"
+            ],
+            [
+              "10",
+              "0.60"
+            ],
+            [
+              "20",
+              "0.36"
+            ],
+            [
+              "30",
+              "0.22"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-1-q05",
+      "topicId": "chem-5-1",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why is the rate smaller from 20 to 30 s than from 0 to 10 s?",
+      "choices": [
+        "The activation energy has become higher.",
+        "The products have cooled the mixture to 0 K.",
+        "The rate constant gets smaller as time passes.",
+        "There are fewer particles of A left to collide."
+      ],
+      "correctAnswer": 3,
+      "explanation": "As [A] falls, there are fewer collisions each second.",
+      "choiceExplanations": [
+        "It does not change during the reaction.",
+        "This cannot happen.",
+        "At a constant temperature, k stays the same.",
+        "As [A] falls, there are fewer collisions each second."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What has happened to [A]?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Concentration of a reactant (made up for practice)",
+          "columns": [
+            "Time (s)",
+            "[A] (M)"
+          ],
+          "rows": [
+            [
+              "0",
+              "1.00"
+            ],
+            [
+              "10",
+              "0.60"
+            ],
+            [
+              "20",
+              "0.36"
+            ],
+            [
+              "30",
+              "0.22"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-1-q06",
+      "topicId": "chem-5-1",
+      "concept": "coefficients",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "In N₂ + 3 H₂ → 2 NH₃, NH₃ forms at 0.60 M/min. How fast does H₂ disappear?",
+      "choices": [
+        "0.40 M/min",
+        "0.90 M/min",
+        "1.8 M/min",
+        "0.30 M/min"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0.60 × 3/2 = 0.90 M/min.",
+      "choiceExplanations": [
+        "The ratio is 3 H₂ to 2 NH₃. Turn it over.",
+        "0.60 × 3/2 = 0.90 M/min.",
+        "Multiply by 3/2 and not by 3.",
+        "This is the rate for N₂."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "3 H₂ for every 2 NH₃.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-1-q07",
+      "topicId": "chem-5-1",
+      "concept": "measure",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "On a graph of the concentration of a reactant against time, how do you find the rate at one moment?",
+      "choices": [
+        "Read the height of the curve.",
+        "Find the area under the curve.",
+        "Find the slope of the tangent line, and make it positive.",
+        "Divide the height by the time."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rate of disappearance is −Δ[A]/Δt, the steepness of the curve.",
+      "choiceExplanations": [
+        "This is the concentration.",
+        "This does not give a rate.",
+        "The rate of disappearance is −Δ[A]/Δt, the steepness of the curve.",
+        "This is not the change at that moment."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What tells you how steep a curve is?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-5-1-q08",
+      "topicId": "chem-5-1",
+      "concept": "coefficients",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "In a reaction, A disappears at 0.12 M/s, B disappears at 0.24 M/s, and C forms at 0.36 M/s. Which equation fits?",
+      "choices": [
+        "A + 2 B → 3 C",
+        "A + B → C",
+        "2 A + B → 3 C",
+        "3 A + 2 B → C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "0.12 : 0.24 : 0.36 = 1 : 2 : 3.",
+      "choiceExplanations": [
+        "0.12 : 0.24 : 0.36 = 1 : 2 : 3.",
+        "All three rates would be the same.",
+        "Then A would disappear faster than B.",
+        "The largest rate belongs to the largest coefficient."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide each rate by the smallest one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-1-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-1",
+      "title": "Topic 5.1 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-1-q01",
+        "chem-5-1-q02",
+        "chem-5-1-q03"
+      ]
+    },
+    {
+      "id": "chem-5-1-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-1",
+      "title": "Reaction Rates topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-1-q04",
+        "chem-5-1-q05",
+        "chem-5-1-q06",
+        "chem-5-1-q07",
+        "chem-5-1-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "measure": {
+      "id": "measure",
+      "title": "Change over time",
+      "section": "measure",
+      "topicId": "chem-5-1"
+    },
+    "coefficients": {
+      "id": "coefficients",
+      "title": "Not everything changes at the same rate",
+      "section": "coefficients",
+      "topicId": "chem-5-1"
+    },
+    "factors": {
+      "id": "factors",
+      "title": "What makes a reaction faster?",
+      "section": "factors",
+      "topicId": "chem-5-1"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,518 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "bio-5-4",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Non-Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Pink flowers, blood type AB, color blindness, and genes that refuse to separate. Mendel’s ratios fail in ways that tell you something."
+  },
+  "framework": null,
+  "contentRevision": "895ae89f9fa7b4a0",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "bio-5-4",
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "order": 4,
+    "code": "5.4",
+    "title": "Non-Mendelian Genetics",
+    "period": "Unit 5",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the biology.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "bio-5-4-incomplete-dominance",
+        "topicId": "bio-5-4",
+        "term": "Incomplete dominance",
+        "definition": "A pattern in which the heterozygote falls between the two homozygotes."
+      },
+      {
+        "id": "bio-5-4-codominance",
+        "topicId": "bio-5-4",
+        "term": "Codominance",
+        "definition": "A pattern in which both alleles are fully expressed in the heterozygote."
+      },
+      {
+        "id": "bio-5-4-linked-genes",
+        "topicId": "bio-5-4",
+        "term": "Linked genes",
+        "definition": "Genes on the same chromosome that tend to be inherited together."
+      },
+      {
+        "id": "bio-5-4-map-unit",
+        "topicId": "bio-5-4",
+        "term": "Map unit",
+        "definition": "A distance between genes equal to 1% recombination."
+      },
+      {
+        "id": "bio-5-4-sex-linked",
+        "topicId": "bio-5-4",
+        "term": "Sex-linked",
+        "definition": "Carried on a sex chromosome."
+      },
+      {
+        "id": "bio-5-4-pleiotropy",
+        "topicId": "bio-5-4",
+        "term": "Pleiotropy",
+        "definition": "The effect of one gene on several traits."
+      }
+    ],
+    "sections": [
+      {
+        "id": "blend",
+        "title": "When neither allele wins",
+        "conceptTitle": "When neither allele wins",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cross a red snapdragon with a white one, and you get pink. Neither allele can hide the other, and the heterozygote comes out in between. This is incomplete dominance. Cross two of the pink ones, and you get 1 red, 2 pink, and 1 white. The genotype ratio and the phenotype ratio are now the same."
+          },
+          {
+            "type": "paragraph",
+            "text": "Blood type AB is different. The red blood cells carry A markers and B markers, both at full strength. This is codominance. Nothing has been blended."
+          },
+          {
+            "type": "sort",
+            "title": "Blended or both?",
+            "prompt": "Sort each heterozygote.",
+            "bins": [
+              "Incomplete dominance",
+              "Codominance"
+            ],
+            "items": [
+              {
+                "text": "A chicken with some black feathers and some white ones",
+                "bin": 1,
+                "why": "Both colors can be seen."
+              },
+              {
+                "text": "A pink four-o’clock flower from red and white parents",
+                "bin": 0,
+                "why": "The color is in between."
+              },
+              {
+                "text": "A person with both M and N markers on their red blood cells",
+                "bin": 1,
+                "why": "Both markers are made."
+              },
+              {
+                "text": "A horse with a coat between two parents’ shades",
+                "bin": 0,
+                "why": "It is in the middle."
+              }
+            ]
+          }
+        ],
+        "takeaway": "In between, or both at once?"
+      },
+      {
+        "id": "linked",
+        "title": "Genes that travel together",
+        "conceptTitle": "Genes that travel together",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Two genes on the same chromosome are linked. If they are close together, they usually go into the same gamete, and independent assortment does not hold. Only a crossover between them can separate them."
+          },
+          {
+            "type": "table",
+            "caption": "A test cross with linked genes (1,000 offspring; made up for practice)",
+            "columns": [
+              "Offspring",
+              "Number",
+              "Type"
+            ],
+            "rows": [
+              [
+                "Gray, long wings",
+                "410",
+                "like a parent"
+              ],
+              [
+                "Black, short wings",
+                "410",
+                "like a parent"
+              ],
+              [
+                "Gray, short wings",
+                "90",
+                "recombinant"
+              ],
+              [
+                "Black, long wings",
+                "90",
+                "recombinant"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the genes had been on different chromosomes, you would see about 250 of each. Here, two groups are large and two are small. The small groups are the recombinants. Add them, divide by the total, and multiply by 100: (90 + 90) ÷ 1,000 = 18%. The genes are 18 map units apart."
+          },
+          {
+            "type": "paragraph",
+            "text": "The largest distance is always between the two genes on the outside. If A to B is 5, B to C is 12, and A to C is 17, then B is in the middle."
+          }
+        ],
+        "takeaway": "Rare groups over the total, times 100, gives map units."
+      },
+      {
+        "id": "xlinked",
+        "title": "Genes on the X",
+        "conceptTitle": "Genes on the X",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A human male has one X, from his mother, and one Y, from his father. The Y carries very few genes. So if a male gets a recessive allele on his X, nothing is there to hide it. This is why red-green color blindness is much more common in men."
+          },
+          {
+            "type": "table",
+            "caption": "A carrier mother (XᴺXⁿ) and a father with normal vision (XᴺY)",
+            "columns": [
+              "Egg or sperm",
+              "Xᴺ",
+              "Y"
+            ],
+            "rows": [
+              [
+                "Xᴺ",
+                "XᴺXᴺ daughter, normal",
+                "XᴺY son, normal"
+              ],
+              [
+                "Xⁿ",
+                "XᴺXⁿ daughter, carrier",
+                "XⁿY son, color-blind"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Half of the sons will be color-blind, and so will one quarter of all the children. Read the question to see which one it wants."
+          },
+          {
+            "type": "callout",
+            "title": "The father’s trail",
+            "text": "A father gives his X to every daughter and to none of his sons. If a father and his son both have an X-linked trait, the son got it from his mother."
+          },
+          {
+            "type": "paragraph",
+            "text": "Not every animal does it this way. In birds, the female has two different sex chromosomes, ZW. In bees, males come from eggs that were never fertilized."
+          }
+        ],
+        "takeaway": "A son’s X always comes from his mother."
+      },
+      {
+        "id": "mother",
+        "title": "One gene, many effects, and genes outside the nucleus",
+        "conceptTitle": "One gene, many effects, and genes outside the nucleus",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sometimes one gene affects several traits. This is pleiotropy. A single change in the gene for hemoglobin can cause pain, tiredness, and damage to the spleen. Since there is only one gene, these effects are never separated."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mitochondria and chloroplasts have DNA of their own. In animals, they come from the egg. A mother with a trait in her mitochondrial DNA passes it to all of her children. A father passes it to none. Plants usually do the same: chloroplasts come in the ovule and not in the pollen."
+          },
+          {
+            "type": "table",
+            "caption": "What broke the ratio?",
+            "columns": [
+              "What you see",
+              "Think of"
+            ],
+            "rows": [
+              [
+                "The heterozygote is in between",
+                "incomplete dominance"
+              ],
+              [
+                "Two large groups and two small ones",
+                "linked genes"
+              ],
+              [
+                "Different results in sons and daughters",
+                "a sex-linked gene"
+              ],
+              [
+                "Every child is like the mother",
+                "mitochondrial or chloroplast DNA"
+              ],
+              [
+                "Several traits that always go together",
+                "pleiotropy, or genes that are very close"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "If all of the children take after the mother, look outside the nucleus."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Use the ratio to find the pattern",
+        "body": "Two plants with pale yellow flowers are crossed. The offspring are 26 deep yellow, 49 pale yellow, and 25 white.",
+        "transferQuestion": "Which pattern of inheritance fits, and what are the parents?",
+        "feedback": "Incomplete dominance. The ratio is close to 1:2:1, and the middle group is the largest. Both parents are heterozygous. Under complete dominance, there would be only two groups, close to 75 and 25."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-5",
+      "albert-5"
+    ],
+    "summary": "Pink flowers, blood type AB, color blindness, and genes that refuse to separate. Mendel’s ratios fail in ways that tell you something.",
+    "minutes": 12,
+    "learningGoals": [
+      "5.4.A Explain deviations from Mendel’s model of the inheritance of traits."
+    ],
+    "bigIdea": "When the numbers do not fit 3:1 or 9:3:3:1, do not throw them out. Ask which of Mendel’s assumptions was wrong.",
+    "context": "Mendel was lucky, or careful, in his choice of traits. Each had two clear forms, and one of them hid the other."
+  },
+  "bankPath": "bio/banks/bio-5-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Biology Course and Exam Description (effective fall 2025)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and exclusions."
+    },
+    {
+      "id": "fiveable-5",
+      "label": "Fiveable: AP Biology Unit 5 review",
+      "url": "https://fiveable.me/ap-bio/unit-5",
+      "note": "Checked for common mistakes, such as treating a tan or a winter coat as evolution."
+    },
+    {
+      "id": "albert-5",
+      "label": "Albert: AP Biology Unit 5 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-biology-unit-5-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s five topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

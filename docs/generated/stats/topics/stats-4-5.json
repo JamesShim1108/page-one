@@ -1,0 +1,537 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-5",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How many standard errors is your sample from the claim? That is all a t-statistic says."
+  },
+  "framework": null,
+  "contentRevision": "7fb8b4c92317f8d1",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-4-5",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 5,
+    "code": "4.5",
+    "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-4-5-t-statistic",
+        "topicId": "stats-4-5",
+        "term": "t-statistic",
+        "definition": "The number of standard errors between a sample mean and the value in the null hypothesis."
+      },
+      {
+        "id": "stats-4-5-p-value",
+        "topicId": "stats-4-5",
+        "term": "p-value",
+        "definition": "The probability of a result at least as extreme as the one observed, if the null hypothesis is true."
+      },
+      {
+        "id": "stats-4-5-significance-level",
+        "topicId": "stats-4-5",
+        "term": "Significance level",
+        "definition": "The cutoff, α, that the p-value is compared with."
+      },
+      {
+        "id": "stats-4-5-statistically-significant",
+        "topicId": "stats-4-5",
+        "term": "Statistically significant",
+        "definition": "Unlikely to have come from chance alone if the null hypothesis were true."
+      }
+    ],
+    "sections": [
+      {
+        "id": "statistic",
+        "title": "The test statistic",
+        "conceptTitle": "The test statistic",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "t = (x̄ − μ₀)/(s/√n), with n − 1 degrees of freedom. The top is how far the sample is from the claim. The bottom is how far samples usually are."
+          },
+          {
+            "type": "table",
+            "caption": "Three samples, with μ₀ = 50",
+            "columns": [
+              "x̄",
+              "s",
+              "n",
+              "Standard error",
+              "t"
+            ],
+            "rows": [
+              [
+                "52",
+                "9",
+                "36",
+                "1.5",
+                "1.33"
+              ],
+              [
+                "52",
+                "9",
+                "144",
+                "0.75",
+                "2.67"
+              ],
+              [
+                "52",
+                "18",
+                "36",
+                "3",
+                "0.67"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The sample mean is 52 each time. More data, or less variation, makes the same distance more convincing."
+          }
+        ],
+        "takeaway": "Distance ÷ standard error."
+      },
+      {
+        "id": "pvalue",
+        "title": "The p-value",
+        "conceptTitle": "The p-value",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The p-value is the probability of a t at least as extreme as yours, in the direction of Hₐ, if H₀ is true. Find it with technology or a table. For a two-sided test, double the area in one tail."
+          },
+          {
+            "type": "paragraph",
+            "text": "To interpret it, begin with the assumption. “If the mean battery life is really 8 hours, there is a 7% chance of getting a sample mean this low or lower, by chance alone.”"
+          },
+          {
+            "type": "callout",
+            "title": "What it is not",
+            "text": "It is not the probability that H₀ is true. It is a statement about data, made while we pretend that H₀ is true."
+          }
+        ],
+        "takeaway": "“If H₀ is true, …”"
+      },
+      {
+        "id": "decision",
+        "title": "The decision",
+        "conceptTitle": "The decision",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the p-value is at most α, reject H₀. If it is greater, fail to reject H₀. Never accept H₀. A trial that ends in “not guilty” has not proved that the person is innocent."
+          }
+        ],
+        "takeaway": "At most α: reject."
+      },
+      {
+        "id": "conclusion",
+        "title": "The conclusion",
+        "conceptTitle": "The conclusion",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "A full conclusion",
+            "prompt": "Put the parts in order.",
+            "steps": [
+              "Compare: because 0.012 is less than α = 0.05,",
+              "decide: we reject H₀.",
+              "Conclude: there is convincing evidence that",
+              "the mean time that all customers wait is greater than 20 minutes."
+            ],
+            "why": "Compare, decide, and conclude in context, in the words of Hₐ. Leave out any of these, and a point may go with it."
+          },
+          {
+            "type": "sort",
+            "title": "Which conclusions could earn the point?",
+            "prompt": "Each one follows a test. Sort them.",
+            "bins": [
+              "Could earn it",
+              "Would lose it"
+            ],
+            "items": [
+              {
+                "text": "“There is not convincing evidence that the mean speed goes up.”",
+                "bin": 0,
+                "why": "It is careful, and it is about Hₐ."
+              },
+              {
+                "text": "“The test proves that the mean is 20 minutes.”",
+                "bin": 1,
+                "why": "A test never proves H₀, or anything else."
+              },
+              {
+                "text": "“We accept H₀, since the p-value is large.”",
+                "bin": 1,
+                "why": "Say “fail to reject.”"
+              },
+              {
+                "text": "“There is convincing evidence that the mean weight of all boxes is less than 500 grams.”",
+                "bin": 0,
+                "why": "It names the parameter, the population, and the direction."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Significant is not the same as important",
+            "text": "In a sample of 10,000, a change of 0.2 points can have a tiny p-value. The evidence for a change is strong. Whether 0.2 points matters is a question for a doctor."
+          }
+        ],
+        "takeaway": "Compare, decide, and say it in context."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "A test and an interval",
+        "body": "A two-sided test of μ = 50 gives a p-value of 0.20.",
+        "transferQuestion": "Would a 95% confidence interval from the same data contain 50?",
+        "feedback": "Yes. The test does not reject 50 at the 5% level, so 50 is still plausible, and the 95% interval contains it. If the p-value had been below 0.05, the interval would have left 50 out."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How many standard errors is your sample from the claim? That is all a t-statistic says.",
+    "minutes": 8,
+    "learningGoals": [
+      "4.5.A Calculate an appropriate test statistic and p-value.",
+      "4.5.B Interpret the p-value.",
+      "4.5.C Justify a claim about the population based on the results of a hypothesis test."
+    ],
+    "bigIdea": "A result far from μ₀, measured in standard errors, would be rare if H₀ were true. That is evidence against H₀.",
+    "context": "The setup is done. Now the arithmetic, which is short, and the conclusion, which needs care."
+  },
+  "bankPath": "stats/banks/stats-4-5.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Statistics Unit 4 review",
+      "url": "https://fiveable.me/ap-stats/unit-4",
+      "note": "Checked for common mistakes, such as treating matched pairs as two independent samples."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Statistics Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 10 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

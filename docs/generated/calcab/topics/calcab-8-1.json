@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-1",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Finding the Average Value of a Function on an Interval",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "How do you average infinitely many numbers? Level out the area."
+  },
+  "framework": null,
+  "contentRevision": "6fee9b3023d07c75",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-1",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 1,
+    "code": "8.1",
+    "title": "Finding the Average Value of a Function on an Interval",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-1-average-value",
+        "topicId": "calcab-8-1",
+        "term": "Average value",
+        "definition": "The integral of a function over an interval, divided by the length of the interval."
+      },
+      {
+        "id": "calcab-8-1-mean-value-theorem-for-integrals",
+        "topicId": "calcab-8-1",
+        "term": "Mean Value Theorem for integrals",
+        "definition": "The theorem that a continuous function takes on its average value somewhere in the interval."
+      }
+    ],
+    "sections": [
+      {
+        "id": "define",
+        "title": "Integral over length",
+        "conceptTitle": "Integral over length",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To average five numbers, you add them and divide by five. To average a function, you integrate it and divide by the length of the interval: (1/(b − a)) ∫[a, b] f(x) dx."
+          },
+          {
+            "type": "graph",
+            "caption": "f(x) = 3x² on [0, 2], and its average value, 4",
+            "alt": "The parabola y = 3x squared from x = 0 to x = 2, with the region under it shaded, and a dashed horizontal line at height 4. The rectangle under the line has the same area as the region under the curve.",
+            "window": {
+              "x": [
+                -0.4,
+                2.8
+              ],
+              "y": [
+                -1,
+                12.6
+              ]
+            },
+            "height": 280,
+            "ticks": {
+              "x": 1,
+              "y": 2
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "3x^2",
+                "from": 0,
+                "to": 2
+              }
+            ],
+            "functions": [
+              {
+                "expr": "3x^2",
+                "domain": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "expr": "4",
+                "domain": [
+                  0,
+                  2
+                ],
+                "dashed": true,
+                "color": 3
+              }
+            ],
+            "points": [
+              {
+                "mark": false,
+                "at": [
+                  2.05,
+                  4
+                ],
+                "label": "average = 4",
+                "position": "e"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Here the integral is 8, the length is 2, and the average is 4. It is not the average of the two ends, which would be 6. The curve spends more of its time low than high."
+          },
+          {
+            "type": "callout",
+            "title": "Two averages",
+            "text": "The average value of f uses an integral of f. The average rate of change of f is (f(b) − f(a))/(b − a). If the question gives you a rate and asks for its average, use the integral."
+          }
+        ],
+        "takeaway": "(1/(b − a)) times the integral."
+      },
+      {
+        "id": "meaning",
+        "title": "A rectangle with the same area",
+        "conceptTitle": "A rectangle with the same area",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Think of the region under f as water in a narrow tank. When the water settles, its level is the average value. Whatever stood above that level has filled in the places below it."
+          },
+          {
+            "type": "sort",
+            "title": "Average value or average rate of change?",
+            "prompt": "Which one does each phrase ask for?",
+            "bins": [
+              "Average value",
+              "Average rate of change"
+            ],
+            "items": [
+              {
+                "text": "The average temperature T(t) from noon to 6 p.m.",
+                "bin": 0,
+                "why": "Average the values of T."
+              },
+              {
+                "text": "The average rate at which the temperature T(t) rose from noon to 6 p.m.",
+                "bin": 1,
+                "why": "This is (T(6) − T(0))/6."
+              },
+              {
+                "text": "The average velocity, when you are given v(t)",
+                "bin": 0,
+                "why": "Average the values of v."
+              },
+              {
+                "text": "The average velocity, when you are given the position s(t)",
+                "bin": 1,
+                "why": "This is the change in s over the change in t."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Level out the area."
+      },
+      {
+        "id": "theorem",
+        "title": "It is reached somewhere",
+        "conceptTitle": "It is reached somewhere",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If f is continuous on [a, b], then f takes on its average value at least once. If the integral from 1 to 5 is 20, the average is 5, and f(c) = 5 for some c between 1 and 5. This is the Mean Value Theorem for integrals."
+          },
+          {
+            "type": "paragraph",
+            "text": "It does not say where. The point is usually not in the middle, and there may be more than one."
+          }
+        ],
+        "takeaway": "Continuous functions reach their average."
+      },
+      {
+        "id": "contexts",
+        "title": "In words",
+        "conceptTitle": "In words",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "R(t) is a rate in gallons per minute. (1/10) ∫[0, 10] R(t) dt is the average rate over the first 10 minutes, in gallons per minute. Without the 1/10, it is the number of gallons."
+          },
+          {
+            "type": "order",
+            "title": "Answer an average-value question in context",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the integral with 1 over the length in front.",
+              "Find the integral.",
+              "Divide by the length.",
+              "Say what it means, with the units of f and the interval."
+            ],
+            "why": "The setup is usually worth a point by itself."
+          }
+        ],
+        "takeaway": "The average has the same units as f."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Without a formula",
+        "body": "You are given a graph of f made of line segments, and asked for its average value on [0, 8].",
+        "transferQuestion": "What do you do?",
+        "feedback": "Find the integral with geometry: triangles and trapezoids above the axis count as positive, and those below as negative. Then divide by 8. The most common mistake is to stop before dividing."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "How do you average infinitely many numbers? Level out the area.",
+    "minutes": 7,
+    "learningGoals": [
+      "CHA-4.B Determine the average value of a function using definite integrals."
+    ],
+    "bigIdea": "The average value of f on [a, b] is the height of the rectangle that has the same area as the region under f.",
+    "context": "This unit asks what integrals are good for. The first answer is averages."
+  },
+  "bankPath": "calcab/banks/calcab-8-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

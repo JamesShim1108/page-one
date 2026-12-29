@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("3.9", [
+  question(
+    "mean-sd",
+    3,
+    "easy",
+    "p₁ = 0.70 and p₂ = 0.45. What is the mean of the sampling distribution of p̂₁ − p̂₂?",
+    [
+      ["1.15", "This adds the two proportions."],
+      ["0.25", null],
+      ["−0.25", "This is for p̂₂ − p̂₁."],
+      ["0.575", "This is the average of the two."],
+    ],
+    "C",
+    "0.70 − 0.45 = 0.25.",
+    "Subtract in the order that is given.",
+  ),
+  question(
+    "mean-sd",
+    3,
+    "easy",
+    "What do you do with the two variances to find the standard deviation of p̂₁ − p̂₂?",
+    [
+      [
+        "Subtract them, and take the square root",
+        "The difference varies more than either one, so they must be added.",
+      ],
+      ["Multiply them, and take the square root", "Variances are not multiplied here."],
+      ["Average them, and take the square root", "They are added in full."],
+      ["Add them, and take the square root", null],
+    ],
+    "A",
+    "Both samples add luck to the difference.",
+    "Recall Topic 2.9: variances add.",
+  ),
+  question(
+    "conditions",
+    2,
+    "easy",
+    "Which design gives two independent random samples?",
+    [
+      ["Choose 60 seniors at random, and choose 60 juniors at random separately", null],
+      [
+        "Choose 60 seniors at random, and ask each to bring a junior friend",
+        "The juniors depend on which seniors were chosen.",
+      ],
+      [
+        "Choose 60 seniors at random, and ask them the same question twice",
+        "There is only one group.",
+      ],
+      [
+        "Choose 60 seniors and 60 juniors who are near the office",
+        "Neither group is random.",
+      ],
+    ],
+    "B",
+    "The choice of seniors has no effect on the choice of juniors.",
+    "Does the first choice affect the second?",
+  ),
+  question(
+    "mean-sd",
+    3,
+    "medium",
+    "p₁ = 0.20 with n₁ = 100, and p₂ = 0.10 with n₂ = 100. What is the standard deviation of p̂₁ − p̂₂?",
+    [
+      ["0.07", "This adds the two standard deviations, 0.04 and 0.03."],
+      ["0.01", "This subtracts the two standard deviations."],
+      ["0.05", null],
+      ["0.10", "This is the mean of the difference."],
+    ],
+    "A",
+    "√(0.16/100 + 0.09/100) = √0.0025 = 0.05.",
+    "Add the variances first, 0.0016 and 0.0009.",
+  ),
+  question(
+    "conditions",
+    2,
+    "medium",
+    "In an experiment, 90 volunteers are assigned at random to two groups. Which condition does not have to be checked?",
+    [
+      ["Random assignment", "This is needed in an experiment."],
+      ["The 10% condition", null],
+      [
+        "At least 10 successes in each group",
+        "The large counts condition still applies.",
+      ],
+      ["At least 10 failures in each group", "The large counts condition still applies."],
+    ],
+    "D",
+    "Nobody was sampled from a larger population, so the 10% condition does not apply.",
+    "Which condition is about sampling without replacement?",
+  ),
+  question(
+    "conditions",
+    2,
+    "medium",
+    "p₁ = 0.05 with n₁ = 100, and p₂ = 0.40 with n₂ = 100. Is p̂₁ − p̂₂ approximately normal?",
+    [
+      [
+        "Yes, because both samples have more than 30 people",
+        "This is not the rule for proportions.",
+      ],
+      ["Yes, because three of the four counts are at least 10", "All four must be."],
+      ["No, because the two proportions are not equal", "They do not have to be."],
+      ["No, because n₁p₁ is only 5", null],
+    ],
+    "B",
+    "The counts are 5, 95, 40, and 60, and 5 is too small.",
+    "Find all four counts.",
+  ),
+  question(
+    "probability",
+    4,
+    "hard",
+    "The sampling distribution of p̂₁ − p̂₂ is approximately normal, with a mean of 0.10 and a standard deviation of 0.05. About how often would p̂₂ be greater than p̂₁?",
+    [
+      ["About 2% of the time", null],
+      ["About 5% of the time", "The standard deviation is not a probability."],
+      ["About 10% of the time", "The mean is not a probability."],
+      ["Never, because p₁ is greater than p₂", "Samples vary, so this can happen."],
+    ],
+    "D",
+    "p̂₂ is greater when the difference is less than 0. Here z = (0 − 0.10)/0.05 = −2, and the area to the left is about 0.023.",
+    "What value of the difference means that the two are equal?",
+  ),
+  question(
+    "mean-sd",
+    2,
+    "hard",
+    "You can afford to survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
+    [
+      [
+        "300 from the first and 100 from the second",
+        "The small second sample adds a lot of variance.",
+      ],
+      [
+        "100 from the first and 300 from the second",
+        "The small first sample adds a lot of variance.",
+      ],
+      ["200 from each population", null],
+      [
+        "390 from the first and 10 from the second",
+        "The very small sample would vary greatly.",
+      ],
+    ],
+    "B",
+    "The variance is p(1 − p)(1/n₁ + 1/n₂), and 1/200 + 1/200 is smaller than 1/300 + 1/100.",
+    "Try 1/n₁ + 1/n₂ for each plan.",
+  ),
+]);

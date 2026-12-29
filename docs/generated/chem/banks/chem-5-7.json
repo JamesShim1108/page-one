@@ -1,0 +1,617 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-7",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 7,
+    "code": "5.7",
+    "title": "Introduction to Reaction Mechanisms",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "The balanced equation is the headline. The mechanism is the story."
+  },
+  "framework": null,
+  "contentRevision": "7ee8ea9ae640e343",
+  "questions": [
+    {
+      "id": "chem-5-7-q01",
+      "topicId": "chem-5-7",
+      "concept": "add",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the overall equation?",
+      "choices": [
+        "NO + O₃ + O → NO₂ + 2 O₂",
+        "O₃ + O → 2 O₂",
+        "2 O₃ → 3 O₂",
+        "NO₂ + O₃ → NO + 2 O₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NO and NO₂ appear on both sides and cancel.",
+      "choiceExplanations": [
+        "NO₂ is used in step 2, so it cancels.",
+        "NO and NO₂ appear on both sides and cancel.",
+        "Only one O₃ is used, together with one O.",
+        "O is a reactant, and NO and NO₂ cancel."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Add the steps, and cross out what is on both sides.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A mechanism",
+          "columns": [
+            "Step",
+            "Equation"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO + O₃ → NO₂ + O₂"
+            ],
+            [
+              "2",
+              "NO₂ + O → NO + O₂"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-7-q02",
+      "topicId": "chem-5-7",
+      "concept": "cast",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the role of NO?",
+      "choices": [
+        "Reactant",
+        "Intermediate",
+        "Product",
+        "Catalyst"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is used in step 1 and made again in step 2.",
+      "choiceExplanations": [
+        "It comes back in step 2.",
+        "An intermediate is made first and used later.",
+        "It was there at the start.",
+        "It is used in step 1 and made again in step 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is it used first or made first?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A mechanism",
+          "columns": [
+            "Step",
+            "Equation"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO + O₃ → NO₂ + O₂"
+            ],
+            [
+              "2",
+              "NO₂ + O → NO + O₂"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-7-q03",
+      "topicId": "chem-5-7",
+      "concept": "cast",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is the role of NO₂?",
+      "choices": [
+        "Intermediate",
+        "Reactant",
+        "Product",
+        "Catalyst"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is made in step 1 and used in step 2.",
+      "choiceExplanations": [
+        "It is made in step 1 and used in step 2.",
+        "It is not in the overall equation.",
+        "It is used up in step 2.",
+        "A catalyst is there at the start."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "In which step does it first appear, and on which side?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A mechanism",
+          "columns": [
+            "Step",
+            "Equation"
+          ],
+          "rows": [
+            [
+              "1",
+              "NO + O₃ → NO₂ + O₂"
+            ],
+            [
+              "2",
+              "NO₂ + O → NO + O₂"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-7-q04",
+      "topicId": "chem-5-7",
+      "concept": "cast",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "How is an intermediate different from a transition state?",
+      "choices": [
+        "An intermediate lasts for a shorter time.",
+        "An intermediate is at the top of an energy hill.",
+        "An intermediate can exist for a time.",
+        "They are two names for the same thing."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It sits in a valley of the energy profile and sometimes can be detected.",
+      "choiceExplanations": [
+        "It is the other way around.",
+        "A transition state is.",
+        "It sits in a valley of the energy profile and sometimes can be detected.",
+        "They are in different places on the profile."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which one is in a valley, and which one is on a peak?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-7-q05",
+      "topicId": "chem-5-7",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "question-and-method",
+      "prompt": "Which result would support a mechanism that has N₂O₂ as an intermediate?",
+      "choices": [
+        "N₂O₂ is left over at the end in large amounts.",
+        "The final mixture weighs less than the reactants.",
+        "The reaction releases heat.",
+        "A small amount of N₂O₂ is detected during the reaction."
+      ],
+      "correctAnswer": 3,
+      "explanation": "An intermediate exists only while the reaction is going on.",
+      "choiceExplanations": [
+        "Then it would be a product.",
+        "Mass is conserved.",
+        "This says nothing about the steps.",
+        "An intermediate exists only while the reaction is going on."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "When would you find an intermediate?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Question and method",
+      "skillCode": "2"
+    },
+    {
+      "id": "chem-5-7-q06",
+      "topicId": "chem-5-7",
+      "concept": "add",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Two steps are proposed for 2 NO₂ + F₂ → 2 NO₂F. Step 1 is NO₂ + F₂ → NO₂F + F. What must step 2 be?",
+      "choices": [
+        "F + F → F₂",
+        "NO₂ + F → NO₂F",
+        "F₂ → F + F",
+        "NO₂F + F → NO₂ + F₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sum has to use the F atom and a second NO₂.",
+      "choiceExplanations": [
+        "Then the sum would not use a second NO₂.",
+        "The sum has to use the F atom and a second NO₂.",
+        "Then more F would be made and never used.",
+        "This only undoes step 1."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What has to be used up, and what still has to be made?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-7-q07",
+      "topicId": "chem-5-7",
+      "concept": "evidence",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "A mechanism adds up to the right overall equation, and it predicts the rate law found by experiment. What can you say?",
+      "choices": [
+        "It is proven to be the true mechanism.",
+        "It must have only one step.",
+        "It agrees with the evidence so far.",
+        "It must be wrong if it has an intermediate."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Data can rule out a mechanism, but agreement does not prove one.",
+      "choiceExplanations": [
+        "Another mechanism might predict the same things.",
+        "This does not follow.",
+        "Data can rule out a mechanism, but agreement does not prove one.",
+        "Most mechanisms have one."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Could a second mechanism pass the same tests?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-7-q08",
+      "topicId": "chem-5-7",
+      "concept": "cast",
+      "difficulty": "hard",
+      "skill": "models",
+      "prompt": "Steps: (1) A + E → AE; (2) AE + B → C + E. Which statement is correct?",
+      "choices": [
+        "E is a catalyst, and AE is an intermediate.",
+        "The overall equation is A + B + E → C + E.",
+        "AE is a product of the overall reaction.",
+        "E is an intermediate, and AE is a catalyst."
+      ],
+      "correctAnswer": 0,
+      "explanation": "E is used and comes back. AE is made and used. Overall, A + B → C.",
+      "choiceExplanations": [
+        "E is used and comes back. AE is made and used. Overall, A + B → C.",
+        "E cancels.",
+        "It is used up in step 2.",
+        "These are switched."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "This is how an enzyme works.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-7-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-7",
+      "title": "Topic 5.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-7-q01",
+        "chem-5-7-q02",
+        "chem-5-7-q03"
+      ]
+    },
+    {
+      "id": "chem-5-7-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-7",
+      "title": "Introduction to Reaction Mechanisms topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-7-q04",
+        "chem-5-7-q05",
+        "chem-5-7-q06",
+        "chem-5-7-q07",
+        "chem-5-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "add": {
+      "id": "add",
+      "title": "Add up the steps",
+      "section": "add",
+      "topicId": "chem-5-7"
+    },
+    "cast": {
+      "id": "cast",
+      "title": "Intermediate or catalyst?",
+      "section": "cast",
+      "topicId": "chem-5-7"
+    },
+    "evidence": {
+      "id": "evidence",
+      "title": "You can never prove one",
+      "section": "evidence",
+      "topicId": "chem-5-7"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,621 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-6",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 6,
+    "code": "1.6",
+    "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "Put the two curves together, and the market finds its own price."
+  },
+  "framework": null,
+  "contentRevision": "20393b58882c9bf4",
+  "questions": [
+    {
+      "id": "macro-1-6-q01",
+      "topicId": "macro-1-6",
+      "concept": "balance",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What is the equilibrium price?",
+      "choices": [
+        "$10",
+        "$12",
+        "$8",
+        "$14"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At $12, quantity demanded and quantity supplied are both 60.",
+      "choiceExplanations": [
+        "At $10, buyers want 75, and sellers offer 45.",
+        "At $12, quantity demanded and quantity supplied are both 60.",
+        "At $8, there is a large shortage.",
+        "At $14, sellers offer 30 more than buyers want."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the row where the two quantities are equal.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The market for umbrellas",
+          "columns": [
+            "Price",
+            "Quantity demanded",
+            "Quantity supplied"
+          ],
+          "rows": [
+            [
+              "$8",
+              "90",
+              "30"
+            ],
+            [
+              "$10",
+              "75",
+              "45"
+            ],
+            [
+              "$12",
+              "60",
+              "60"
+            ],
+            [
+              "$14",
+              "45",
+              "75"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-1-6-q02",
+      "topicId": "macro-1-6",
+      "concept": "gaps",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "prompt": "There is a surplus in a market. What will happen to the price if nothing holds it in place?",
+      "choices": [
+        "It will rise until the surplus is gone.",
+        "It will stay the same, because demand has not changed.",
+        "It will fall to zero.",
+        "It will fall until the surplus is gone."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Sellers with unsold goods cut the price. Buyers then want more, and sellers offer less.",
+      "choiceExplanations": [
+        "A higher price would make the surplus larger.",
+        "Unsold goods give sellers a reason to act.",
+        "It stops falling at equilibrium.",
+        "Sellers with unsold goods cut the price. Buyers then want more, and sellers offer less."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What would you do with a full stockroom?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "macro-1-6-q03",
+      "topicId": "macro-1-6",
+      "concept": "one",
+      "difficulty": "easy",
+      "skill": "manipulation",
+      "prompt": "The demand for rental homes in a city increases. What happens to the equilibrium rent and the number of homes rented?",
+      "choices": [
+        "Both rise.",
+        "Rent rises, and the number falls.",
+        "Rent falls, and the number rises.",
+        "Both fall."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The demand curve shifts right, and the market moves up along the supply curve.",
+      "choiceExplanations": [
+        "The demand curve shifts right, and the market moves up along the supply curve.",
+        "This is what a decrease in supply would do.",
+        "This is what an increase in supply would do.",
+        "This is what a decrease in demand would do."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Draw it: which way does the crossing point move?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-6-q04",
+      "topicId": "macro-1-6",
+      "concept": "gaps",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "What happens in this market if the price is $10?",
+      "choices": [
+        "There is a surplus of 30 umbrellas.",
+        "There is a shortage of 75 umbrellas.",
+        "There is a shortage of 30 umbrellas.",
+        "There is a shortage of 15 umbrellas."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At $10, quantity demanded is 75, and quantity supplied is 45. 75 − 45 = 30.",
+      "choiceExplanations": [
+        "Buyers want more than sellers offer.",
+        "This is the quantity demanded.",
+        "At $10, quantity demanded is 75, and quantity supplied is 45. 75 − 45 = 30.",
+        "This compares $10 with $12."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Subtract the smaller quantity from the larger one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "The market for umbrellas",
+          "columns": [
+            "Price",
+            "Quantity demanded",
+            "Quantity supplied"
+          ],
+          "rows": [
+            [
+              "$8",
+              "90",
+              "30"
+            ],
+            [
+              "$10",
+              "75",
+              "45"
+            ],
+            [
+              "$12",
+              "60",
+              "60"
+            ],
+            [
+              "$14",
+              "45",
+              "75"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-6-q05",
+      "topicId": "macro-1-6",
+      "concept": "one",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Farms use a new seed that doubles the wheat from each field. What happens in the market for wheat?",
+      "choices": [
+        "The price rises, and the quantity rises.",
+        "The price falls, and the quantity falls.",
+        "The price rises, and the quantity falls.",
+        "The price falls, and the quantity rises."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Better technology shifts supply to the right, and the market moves down along the demand curve.",
+      "choiceExplanations": [
+        "This would follow an increase in demand.",
+        "This would follow a decrease in demand.",
+        "This would follow a decrease in supply.",
+        "Better technology shifts supply to the right, and the market moves down along the demand curve."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which side of the market uses the seed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-6-q06",
+      "topicId": "macro-1-6",
+      "concept": "one",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "The price of coffee rises because of a frost in Brazil. A student writes, “The higher price then reduces demand, so the demand curve shifts left.” What is wrong with this?",
+      "choices": [
+        "The frost shifts demand and not supply.",
+        "Only the quantity demanded falls. The curve stays.",
+        "Demand shifts to the right when the price rises.",
+        "The price of coffee falls after a frost."
+      ],
+      "correctAnswer": 1,
+      "explanation": "One event shifted one curve. Buyers respond to the new price by moving along theirs.",
+      "choiceExplanations": [
+        "The frost destroys the crop, so it shifts supply.",
+        "One event shifted one curve. Buyers respond to the new price by moving along theirs.",
+        "Price does not shift demand either way.",
+        "Less coffee means a higher price."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Is price a determinant of demand?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "macro-1-6-q07",
+      "topicId": "macro-1-6",
+      "concept": "two",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "In the market for electric cars, demand increases and supply increases at the same time. What can you say for certain?",
+      "choices": [
+        "Both the price and the quantity rise.",
+        "The price rises, and the quantity is indeterminate.",
+        "The quantity rises, and the price is indeterminate.",
+        "The price falls, and the quantity rises."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both shifts push the quantity up. They push the price in opposite directions, so it depends on which one is larger.",
+      "choiceExplanations": [
+        "The price could go either way.",
+        "Both shifts raise the quantity.",
+        "Both shifts push the quantity up. They push the price in opposite directions, so it depends on which one is larger.",
+        "This is true only if supply shifts by more."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the effect of each shift, and look for the one on which they agree.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "macro-1-6-q08",
+      "topicId": "macro-1-6",
+      "concept": "two",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "The equilibrium price of beef rises, and the equilibrium quantity stays about the same. Which pair of changes could explain this?",
+      "choices": [
+        "Demand increased, and supply decreased.",
+        "Demand and supply both decreased.",
+        "Demand decreased, and supply increased.",
+        "Demand and supply both increased."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Both of these push the price up. One raises the quantity, and the other lowers it, so the two can cancel.",
+      "choiceExplanations": [
+        "Both of these push the price up. One raises the quantity, and the other lowers it, so the two can cancel.",
+        "The quantity would have fallen.",
+        "The price would have fallen.",
+        "The quantity would have risen."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Which two shifts both raise the price?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "macro-1-6-quick",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-6",
+      "title": "Topic 1.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "macro-1-6-q01",
+        "macro-1-6-q02",
+        "macro-1-6-q03"
+      ]
+    },
+    {
+      "id": "macro-1-6-quiz",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "topicId": "macro-1-6",
+      "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "macro-1-6-q04",
+        "macro-1-6-q05",
+        "macro-1-6-q06",
+        "macro-1-6-q07",
+        "macro-1-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "balance": {
+      "id": "balance",
+      "title": "Where the curves cross",
+      "section": "balance",
+      "topicId": "macro-1-6"
+    },
+    "gaps": {
+      "id": "gaps",
+      "title": "Surplus and shortage",
+      "section": "gaps",
+      "topicId": "macro-1-6"
+    },
+    "one": {
+      "id": "one",
+      "title": "When one curve shifts",
+      "section": "one",
+      "topicId": "macro-1-6"
+    },
+    "two": {
+      "id": "two",
+      "title": "When both curves shift",
+      "section": "two",
+      "topicId": "macro-1-6"
+    }
+  },
+  "assets": {}
+}

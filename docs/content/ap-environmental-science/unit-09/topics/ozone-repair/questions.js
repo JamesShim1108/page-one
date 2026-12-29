@@ -1,0 +1,155 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const cool = stimulus(
+  table(
+    "Four coolants (rounded, typical values)",
+    ["Coolant", "Harm to ozone (CFC-11 = 1)", "Global warming potential"],
+    [
+      ["CFC-12", "0.8", "10,000"],
+      ["HCFC-22", "0.05", "1,800"],
+      ["HFC-134a", "0", "1,400"],
+      ["Ammonia", "0", "0"],
+    ],
+  ),
+);
+
+export const bank = build("9.2", [
+  question(
+    "treaty",
+    1,
+    "easy",
+    "What did the Montreal Protocol do?",
+    [
+      [
+        "It limited the number of fish that ships can catch.",
+        "Other agreements deal with fishing.",
+      ],
+      ["It phased out CFCs.", null],
+      [
+        "It banned trade in ivory and tiger skins.",
+        "CITES deals with trade in endangered species.",
+      ],
+      ["It set a tax on carbon dioxide in each country.", "This treaty is about ozone."],
+    ],
+    "A",
+    "Countries agreed in 1987 to stop making chemicals that destroy ozone.",
+    "It is about the ozone layer.",
+  ),
+  question(
+    "substitutes",
+    1,
+    "easy",
+    "Why do HFCs not harm the ozone layer?",
+    [
+      ["They are too heavy to leave the ground.", "Gases mix through the air."],
+      [
+        "They turn into ozone when they are heated.",
+        "HFCs hold no oxygen, so they cannot become ozone.",
+      ],
+      ["They are found only in the ocean.", "They are used in cooling machines."],
+      ["They contain no chlorine.", null],
+    ],
+    "C",
+    "Chlorine is what destroys ozone. HFCs are made of hydrogen, fluorine, and carbon.",
+    "Which atom in a CFC does the damage?",
+  ),
+  question(
+    "substitutes",
+    1,
+    "medium",
+    "What is a disadvantage of HFCs?",
+    [
+      ["Many are strong greenhouse gases.", null],
+      ["They cause acid rain over large areas.", "This comes from SO₂ and NOₓ."],
+      ["They cost nothing, so people waste them.", "They are not free."],
+      ["They destroy ozone faster than CFCs do.", "They do not harm ozone."],
+    ],
+    "B",
+    "A ton of some HFCs traps as much heat as thousands of tons of carbon dioxide.",
+    "Which other global problem can they add to?",
+  ),
+  question(
+    "treaty",
+    1,
+    "medium",
+    "CFCs were phased out years ago. Why has the ozone layer not fully recovered?",
+    [
+      ["Ozone can never form again once it is lost.", "It forms all the time."],
+      [
+        "The treaty allows CFCs in most new products.",
+        "The treaty ended nearly all of their uses.",
+      ],
+      ["CFCs last for decades in the atmosphere.", null],
+      ["Farm animals now release more CFCs.", "CFCs are made by people."],
+    ],
+    "A",
+    "Molecules that were released long ago are still breaking down and releasing chlorine.",
+    "How long do CFCs stay in the air?",
+  ),
+  question(
+    "substitutes",
+    5,
+    "medium",
+    "Which coolant does no harm to ozone but adds a great deal to warming if it leaks?",
+    [
+      ["CFC-12", "It harms ozone."],
+      ["HCFC-22", "It harms ozone a little."],
+      ["Ammonia", "Its global warming potential is 0."],
+      ["HFC-134a", null],
+    ],
+    "A",
+    "Its harm to ozone is 0, and its GWP is 1,400.",
+    "Look for 0 in one column and a large number in the other.",
+    cool,
+  ),
+  question(
+    "substitutes",
+    6,
+    "medium",
+    "An old building leaks 3 tons of CFC-12 a year. How many tons of CO₂ would trap as much heat?",
+    [
+      ["3,333 tons", "This divides 10,000 by 3."],
+      ["30,000 tons", null],
+      ["2.4 tons", "This uses the harm to ozone and not the GWP."],
+      ["10,003 tons", "This adds the numbers. Multiply them."],
+    ],
+    "C",
+    "3 × 10,000 = 30,000 tons.",
+    "Multiply the mass by the GWP.",
+    cool,
+  ),
+  question(
+    "substitutes",
+    7,
+    "medium",
+    "Which coolant would you choose to protect both the ozone layer and the climate, and what might limit its use?",
+    [
+      ["CFC-12, because it is easy to make", "It harms both."],
+      ["HFC-134a, because it has no effect on ozone", "It still adds to warming."],
+      ["Ammonia, but it is toxic if it leaks", null],
+      ["HCFC-22, because its values are in the middle", "It harms both to some degree."],
+    ],
+    "B",
+    "Ammonia has zeros in both columns. It is used in large cold stores, where workers are trained to handle leaks.",
+    "Which row has the lowest values?",
+    cool,
+  ),
+  question(
+    "treaty",
+    7,
+    "hard",
+    "Which feature of the ozone treaty best explains why it worked better than many other agreements?",
+    [
+      ["Substitutes for CFCs were ready to use.", null],
+      ["It was signed by only two countries.", "Nearly all countries joined."],
+      [
+        "It dealt with a problem that cost nothing to solve.",
+        "Changing the chemicals cost money.",
+      ],
+      ["It asked nothing of any country.", "It asked them to stop making CFCs."],
+    ],
+    "D",
+    "Companies could make other coolants, so countries could give up CFCs without giving up refrigerators.",
+    "What made it easy for people to stop using CFCs?",
+  ),
+]);

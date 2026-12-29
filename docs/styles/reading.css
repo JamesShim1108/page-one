@@ -157,6 +157,15 @@
   white-space: nowrap;
 }
 
+.reading-section-action--icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+}
+
 .reading-section-action:hover,
 .reading-block-action:hover {
   background: var(--soft);
@@ -299,6 +308,11 @@
     margin-left: auto;
   }
 
+  /* The share button at the end of the page does this job on a phone. */
+  .reading-heading-actions > .reading-section-action.reading-section-action--icon {
+    display: none;
+  }
+
   .reading-guide-nav {
     display: block;
   }
@@ -366,22 +380,42 @@
   }
 }
 
-/* Paragraph toolbar: one quiet row of symbols after each paragraph. On
-   pointer screens it appears on hover or focus; touch screens keep it visible. */
+/* Paragraph toolbar: a small floating row of symbols that takes no space in the
+   text. Pointer screens show it on hover or focus. Touch screens show it after a
+   tap on the paragraph, and keep it for a paragraph that is bookmarked. */
 .reading-block-actions {
+  position: absolute;
+  z-index: 3;
+  top: -2.1rem;
+  right: 0;
   align-items: center;
   gap: 0.2rem;
-  margin: 0.1rem 0 0.9rem;
+  margin: 0;
+  padding: 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  box-shadow: var(--lift-shadow);
 }
 
 @media (hover: hover) {
   .reading-block-actions {
     opacity: 0;
+    pointer-events: none;
     transition: opacity var(--dur-hover) ease;
   }
 
   .reading-block:hover .reading-block-actions,
   .reading-block:focus-within .reading-block-actions {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .reading-subsection-heading .reading-heading-actions {
+    opacity: 0;
+    transition: opacity var(--dur-hover) ease;
+  }
+  .concept:hover > .reading-subsection-heading .reading-heading-actions,
+  .reading-subsection-heading:focus-within .reading-heading-actions {
     opacity: 1;
   }
 }
@@ -456,5 +490,124 @@
     width: 44px;
     height: 44px;
     min-height: 44px;
+  }
+}
+
+@media (hover: none) {
+  .reading-block-actions {
+    display: none;
+  }
+  .reading-block.is-tapped .reading-block-actions,
+  .reading-block:focus-within .reading-block-actions,
+  .reading-block:has(.reading-mark-button--icon.is-active) .reading-block-actions {
+    display: flex;
+  }
+  #learn > .reading-section-heading::after {
+    content: "Tap a paragraph to bookmark it, share it, or report a problem.";
+    flex-basis: 100%;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 700px) {
+  .reading-subsection-heading .reading-heading-actions {
+    display: none;
+  }
+}
+
+/* Lesson tables wrap to fit the page. Only tables with four or more columns scroll. */
+.table-wrap.content-table {
+  margin: 1.4rem 0;
+  border-radius: 8px;
+}
+.table-wrap.content-table table {
+  min-width: 0;
+}
+.table-wrap.content-table.is-wide table {
+  min-width: 560px;
+}
+.table-wrap.content-table tbody th {
+  width: auto;
+  min-width: 5.5rem;
+}
+.reading-copy .note {
+  margin: 1.4rem 0;
+}
+.lesson-tools {
+  margin-top: 1rem;
+}
+.lesson-tools > summary {
+  width: fit-content;
+  padding: 0.6rem 0;
+  color: var(--green);
+  font-weight: 600;
+  cursor: pointer;
+}
+.lesson-tools > div {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+  padding-top: 0.4rem;
+}
+.lesson-tools > div > :not(.btn) {
+  width: 100%;
+}
+
+/* Key terms: cover the definitions and recall them first */
+.terms-cover {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 0.4rem 0 1rem;
+  min-height: 44px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.terms-cover input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--green);
+}
+.terms.is-covered dd[role] {
+  border-radius: 8px;
+  background: var(--soft);
+  color: transparent;
+  cursor: pointer;
+}
+.terms.is-covered dd[role] * {
+  color: transparent;
+}
+@media (max-width: 600px) {
+  .table-wrap.content-table th,
+  .table-wrap.content-table td,
+  .table-wrap.content-table caption {
+    padding: 0.65rem 0.7rem;
+    font-size: 0.94rem;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+  .table-wrap.content-table tbody th {
+    min-width: 4.6rem;
+  }
+  .term-row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
+@media print {
+  .terms-cover,
+  .lesson-tools {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .table-wrap.content-table :is(th, td) {
+    padding: 0.6rem 0.42rem;
+    font-size: 0.9rem;
+    hyphens: auto;
+  }
+  .table-wrap.content-table tbody th {
+    min-width: 0;
+    font-size: 0.84rem;
   }
 }

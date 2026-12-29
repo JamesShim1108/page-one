@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "courseId": "stats",
+  "revision": "1c194bb5a86cb923",
+  "pools": [
+    {
+      "id": "stats-1-1:stats-1-1-quiz",
+      "quizId": "stats-1-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-1",
+      "code": "1.1",
+      "title": "Introducing Statistics: What Can We Learn from Data?",
+      "bankPath": "stats/banks/stats-1-1.json",
+      "questionIds": [
+        "stats-1-1-q04",
+        "stats-1-1-q05",
+        "stats-1-1-q07",
+        "stats-1-1-q08",
+        "stats-1-1-q01",
+        "stats-1-1-q02",
+        "stats-1-1-q03"
+      ]
+    },
+    {
+      "id": "stats-1-2:stats-1-2-quiz",
+      "quizId": "stats-1-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-2",
+      "code": "1.2",
+      "title": "Variables",
+      "bankPath": "stats/banks/stats-1-2.json",
+      "questionIds": [
+        "stats-1-2-q04",
+        "stats-1-2-q05",
+        "stats-1-2-q07",
+        "stats-1-2-q08",
+        "stats-1-2-q01",
+        "stats-1-2-q02",
+        "stats-1-2-q03"
+      ]
+    },
+    {
+      "id": "stats-1-3:stats-1-3-quiz",
+      "quizId": "stats-1-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-3",
+      "code": "1.3",
+      "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
+      "bankPath": "stats/banks/stats-1-3.json",
+      "questionIds": [
+        "stats-1-3-q04",
+        "stats-1-3-q05",
+        "stats-1-3-q06",
+        "stats-1-3-q07",
+        "stats-1-3-q01",
+        "stats-1-3-q02",
+        "stats-1-3-q03"
+      ]
+    },
+    {
+      "id": "stats-1-4:stats-1-4-quiz",
+      "quizId": "stats-1-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-4",
+      "code": "1.4",
+      "title": "Graphical Representations for One Categorical Variable",
+      "bankPath": "stats/banks/stats-1-4.json",
+      "questionIds": [
+        "stats-1-4-q04",
+        "stats-1-4-q05",
+        "stats-1-4-q07",
+        "stats-1-4-q08",
+        "stats-1-4-q01",
+        "stats-1-4-q02",
+        "stats-1-4-q03"
+      ]
+    },
+    {
+      "id": "stats-1-5:stats-1-5-quiz",
+      "quizId": "stats-1-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-5",
+      "code": "1.5",
+      "title": "Graphical Representations for One Quantitative Variable",
+      "bankPath": "stats/banks/stats-1-5.json",
+      "questionIds": [
+        "stats-1-5-q04",
+        "stats-1-5-q06",
+        "stats-1-5-q07",
+        "stats-1-5-q08",
+        "stats-1-5-q01",
+        "stats-1-5-q02",
+        "stats-1-5-q03"
+      ]
+    },
+    {
+      "id": "stats-1-6:stats-1-6-quiz",
+      "quizId": "stats-1-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-6",
+      "code": "1.6",
+      "title": "Descriptions for One Quantitative Variable Distributions",
+      "bankPath": "stats/banks/stats-1-6.json",
+      "questionIds": [
+        "stats-1-6-q04",
+        "stats-1-6-q05",
+        "stats-1-6-q06",
+        "stats-1-6-q08",
+        "stats-1-6-q01",
+        "stats-1-6-q02",
+        "stats-1-6-q03"
+      ]
+    },
+    {
+      "id": "stats-1-7:stats-1-7-quiz",
+      "quizId": "stats-1-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-7",
+      "code": "1.7",
+      "title": "Summary Statistics for One Quantitative Variable",
+      "bankPath": "stats/banks/stats-1-7.json",
+      "questionIds": [
+        "stats-1-7-q05",
+        "stats-1-7-q07",
+        "stats-1-7-q08",
+        "stats-1-7-q01",
+        "stats-1-7-q02",
+        "stats-1-7-q03"
+      ]
+    },
+    {
+      "id": "stats-1-8:stats-1-8-quiz",
+      "quizId": "stats-1-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-8",
+      "code": "1.8",
+      "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+      "bankPath": "stats/banks/stats-1-8.json",
+      "questionIds": [
+        "stats-1-8-q04",
+        "stats-1-8-q06",
+        "stats-1-8-q07",
+        "stats-1-8-q01",
+        "stats-1-8-q02",
+        "stats-1-8-q03"
+      ]
+    },
+    {
+      "id": "stats-1-9:stats-1-9-quiz",
+      "quizId": "stats-1-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-9",
+      "code": "1.9",
+      "title": "Comparisons of the Distributions for One Quantitative Variable",
+      "bankPath": "stats/banks/stats-1-9.json",
+      "questionIds": [
+        "stats-1-9-q04",
+        "stats-1-9-q06",
+        "stats-1-9-q08",
+        "stats-1-9-q01",
+        "stats-1-9-q02",
+        "stats-1-9-q03"
+      ]
+    },
+    {
+      "id": "stats-1-10:stats-1-10-quiz",
+      "quizId": "stats-1-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-10",
+      "code": "1.10",
+      "title": "The Investigative Question Revisited and Data Collection",
+      "bankPath": "stats/banks/stats-1-10.json",
+      "questionIds": [
+        "stats-1-10-q04",
+        "stats-1-10-q07",
+        "stats-1-10-q08",
+        "stats-1-10-q01",
+        "stats-1-10-q02",
+        "stats-1-10-q03"
+      ]
+    },
+    {
+      "id": "stats-1-11:stats-1-11-quiz",
+      "quizId": "stats-1-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-11",
+      "code": "1.11",
+      "title": "Random Sampling",
+      "bankPath": "stats/banks/stats-1-11.json",
+      "questionIds": [
+        "stats-1-11-q05",
+        "stats-1-11-q06",
+        "stats-1-11-q08",
+        "stats-1-11-q01",
+        "stats-1-11-q02",
+        "stats-1-11-q03"
+      ]
+    },
+    {
+      "id": "stats-1-12:stats-1-12-quiz",
+      "quizId": "stats-1-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-12",
+      "code": "1.12",
+      "title": "Potential Problems with Sampling",
+      "bankPath": "stats/banks/stats-1-12.json",
+      "questionIds": [
+        "stats-1-12-q04",
+        "stats-1-12-q06",
+        "stats-1-12-q08",
+        "stats-1-12-q01",
+        "stats-1-12-q02",
+        "stats-1-12-q03"
+      ]
+    },
+    {
+      "id": "stats-1-13:stats-1-13-quiz",
+      "quizId": "stats-1-13-quiz",
+      "courseId": "stats",
+      "unitId": "stats-1",
+      "topicId": "stats-1-13",
+      "code": "1.13",
+      "title": "Experimental Design",
+      "bankPath": "stats/banks/stats-1-13.json",
+      "questionIds": [
+        "stats-1-13-q05",
+        "stats-1-13-q07",
+        "stats-1-13-q08",
+        "stats-1-13-q01",
+        "stats-1-13-q02",
+        "stats-1-13-q03"
+      ]
+    },
+    {
+      "id": "stats-2-1:stats-2-1-quiz",
+      "quizId": "stats-2-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-1",
+      "code": "2.1",
+      "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+      "bankPath": "stats/banks/stats-2-1.json",
+      "questionIds": [
+        "stats-2-1-q04",
+        "stats-2-1-q05",
+        "stats-2-1-q07",
+        "stats-2-1-q08",
+        "stats-2-1-q01",
+        "stats-2-1-q02",
+        "stats-2-1-q03"
+      ]
+    },
+    {
+      "id": "stats-2-2:stats-2-2-quiz",
+      "quizId": "stats-2-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-2",
+      "code": "2.2",
+      "title": "Summary Statistics for Two Categorical Variables",
+      "bankPath": "stats/banks/stats-2-2.json",
+      "questionIds": [
+        "stats-2-2-q05",
+        "stats-2-2-q06",
+        "stats-2-2-q08",
+        "stats-2-2-q01",
+        "stats-2-2-q02",
+        "stats-2-2-q03"
+      ]
+    },
+    {
+      "id": "stats-2-3:stats-2-3-quiz",
+      "quizId": "stats-2-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-3",
+      "code": "2.3",
+      "title": "Estimating Probabilities Using Simulation",
+      "bankPath": "stats/banks/stats-2-3.json",
+      "questionIds": [
+        "stats-2-3-q05",
+        "stats-2-3-q06",
+        "stats-2-3-q07",
+        "stats-2-3-q08",
+        "stats-2-3-q01",
+        "stats-2-3-q02",
+        "stats-2-3-q03"
+      ]
+    },
+    {
+      "id": "stats-2-4:stats-2-4-quiz",
+      "quizId": "stats-2-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-4",
+      "code": "2.4",
+      "title": "Introduction to Probability",
+      "bankPath": "stats/banks/stats-2-4.json",
+      "questionIds": [
+        "stats-2-4-q04",
+        "stats-2-4-q06",
+        "stats-2-4-q07",
+        "stats-2-4-q08",
+        "stats-2-4-q01",
+        "stats-2-4-q02",
+        "stats-2-4-q03"
+      ]
+    },
+    {
+      "id": "stats-2-5:stats-2-5-quiz",
+      "quizId": "stats-2-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-5",
+      "code": "2.5",
+      "title": "Mutually Exclusive Events",
+      "bankPath": "stats/banks/stats-2-5.json",
+      "questionIds": [
+        "stats-2-5-q05",
+        "stats-2-5-q06",
+        "stats-2-5-q08",
+        "stats-2-5-q01",
+        "stats-2-5-q02",
+        "stats-2-5-q03"
+      ]
+    },
+    {
+      "id": "stats-2-6:stats-2-6-quiz",
+      "quizId": "stats-2-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-6",
+      "code": "2.6",
+      "title": "Conditional Probability",
+      "bankPath": "stats/banks/stats-2-6.json",
+      "questionIds": [
+        "stats-2-6-q05",
+        "stats-2-6-q07",
+        "stats-2-6-q08",
+        "stats-2-6-q01",
+        "stats-2-6-q02",
+        "stats-2-6-q03"
+      ]
+    },
+    {
+      "id": "stats-2-7:stats-2-7-quiz",
+      "quizId": "stats-2-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-7",
+      "code": "2.7",
+      "title": "Independent Events and Unions of Events",
+      "bankPath": "stats/banks/stats-2-7.json",
+      "questionIds": [
+        "stats-2-7-q05",
+        "stats-2-7-q08",
+        "stats-2-7-q01",
+        "stats-2-7-q02",
+        "stats-2-7-q03"
+      ]
+    },
+    {
+      "id": "stats-2-8:stats-2-8-quiz",
+      "quizId": "stats-2-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-8",
+      "code": "2.8",
+      "title": "Introduction to Random Variables and Probability Distributions",
+      "bankPath": "stats/banks/stats-2-8.json",
+      "questionIds": [
+        "stats-2-8-q05",
+        "stats-2-8-q06",
+        "stats-2-8-q07",
+        "stats-2-8-q08",
+        "stats-2-8-q01",
+        "stats-2-8-q02",
+        "stats-2-8-q03"
+      ]
+    },
+    {
+      "id": "stats-2-9:stats-2-9-quiz",
+      "quizId": "stats-2-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-9",
+      "code": "2.9",
+      "title": "Parameters of Random Variables",
+      "bankPath": "stats/banks/stats-2-9.json",
+      "questionIds": [
+        "stats-2-9-q05",
+        "stats-2-9-q06",
+        "stats-2-9-q07",
+        "stats-2-9-q01",
+        "stats-2-9-q02",
+        "stats-2-9-q03"
+      ]
+    },
+    {
+      "id": "stats-2-10:stats-2-10-quiz",
+      "quizId": "stats-2-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-10",
+      "code": "2.10",
+      "title": "The Binomial Distribution",
+      "bankPath": "stats/banks/stats-2-10.json",
+      "questionIds": [
+        "stats-2-10-q05",
+        "stats-2-10-q07",
+        "stats-2-10-q08",
+        "stats-2-10-q01",
+        "stats-2-10-q02",
+        "stats-2-10-q03"
+      ]
+    },
+    {
+      "id": "stats-2-11:stats-2-11-quiz",
+      "quizId": "stats-2-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-11",
+      "code": "2.11",
+      "title": "The Normal Distribution",
+      "bankPath": "stats/banks/stats-2-11.json",
+      "questionIds": [
+        "stats-2-11-q06",
+        "stats-2-11-q07",
+        "stats-2-11-q08",
+        "stats-2-11-q01",
+        "stats-2-11-q02",
+        "stats-2-11-q03"
+      ]
+    },
+    {
+      "id": "stats-2-12:stats-2-12-quiz",
+      "quizId": "stats-2-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-2",
+      "topicId": "stats-2-12",
+      "code": "2.12",
+      "title": "Sampling Distributions and the Central Limit Theorem",
+      "bankPath": "stats/banks/stats-2-12.json",
+      "questionIds": [
+        "stats-2-12-q05",
+        "stats-2-12-q07",
+        "stats-2-12-q01",
+        "stats-2-12-q02",
+        "stats-2-12-q03"
+      ]
+    },
+    {
+      "id": "stats-3-1:stats-3-1-quiz",
+      "quizId": "stats-3-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-1",
+      "code": "3.1",
+      "title": "Estimators",
+      "bankPath": "stats/banks/stats-3-1.json",
+      "questionIds": [
+        "stats-3-1-q05",
+        "stats-3-1-q06",
+        "stats-3-1-q07",
+        "stats-3-1-q08",
+        "stats-3-1-q01",
+        "stats-3-1-q02",
+        "stats-3-1-q03"
+      ]
+    },
+    {
+      "id": "stats-3-2:stats-3-2-quiz",
+      "quizId": "stats-3-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-2",
+      "code": "3.2",
+      "title": "Sampling Distributions for Sample Proportions",
+      "bankPath": "stats/banks/stats-3-2.json",
+      "questionIds": [
+        "stats-3-2-q04",
+        "stats-3-2-q06",
+        "stats-3-2-q07",
+        "stats-3-2-q08",
+        "stats-3-2-q01",
+        "stats-3-2-q02",
+        "stats-3-2-q03"
+      ]
+    },
+    {
+      "id": "stats-3-3:stats-3-3-quiz",
+      "quizId": "stats-3-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-3",
+      "code": "3.3",
+      "title": "Constructing a Confidence Interval for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-3.json",
+      "questionIds": [
+        "stats-3-3-q05",
+        "stats-3-3-q06",
+        "stats-3-3-q08",
+        "stats-3-3-q01",
+        "stats-3-3-q02",
+        "stats-3-3-q03"
+      ]
+    },
+    {
+      "id": "stats-3-4:stats-3-4-quiz",
+      "quizId": "stats-3-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-4",
+      "code": "3.4",
+      "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-4.json",
+      "questionIds": [
+        "stats-3-4-q06",
+        "stats-3-4-q07",
+        "stats-3-4-q08",
+        "stats-3-4-q01",
+        "stats-3-4-q02",
+        "stats-3-4-q03"
+      ]
+    },
+    {
+      "id": "stats-3-5:stats-3-5-quiz",
+      "quizId": "stats-3-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-5",
+      "code": "3.5",
+      "title": "Setting Up a Test for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-5.json",
+      "questionIds": [
+        "stats-3-5-q05",
+        "stats-3-5-q06",
+        "stats-3-5-q07",
+        "stats-3-5-q08",
+        "stats-3-5-q01",
+        "stats-3-5-q02",
+        "stats-3-5-q03"
+      ]
+    },
+    {
+      "id": "stats-3-6:stats-3-6-quiz",
+      "quizId": "stats-3-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-6",
+      "code": "3.6",
+      "title": "p-Values",
+      "bankPath": "stats/banks/stats-3-6.json",
+      "questionIds": [
+        "stats-3-6-q04",
+        "stats-3-6-q07",
+        "stats-3-6-q08",
+        "stats-3-6-q01",
+        "stats-3-6-q02",
+        "stats-3-6-q03"
+      ]
+    },
+    {
+      "id": "stats-3-7:stats-3-7-quiz",
+      "quizId": "stats-3-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-7",
+      "code": "3.7",
+      "title": "Carrying Out a Test for a Population Proportion",
+      "bankPath": "stats/banks/stats-3-7.json",
+      "questionIds": [
+        "stats-3-7-q04",
+        "stats-3-7-q06",
+        "stats-3-7-q07",
+        "stats-3-7-q01",
+        "stats-3-7-q02",
+        "stats-3-7-q03"
+      ]
+    },
+    {
+      "id": "stats-3-8:stats-3-8-quiz",
+      "quizId": "stats-3-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-8",
+      "code": "3.8",
+      "title": "Potential Errors When Performing Tests",
+      "bankPath": "stats/banks/stats-3-8.json",
+      "questionIds": [
+        "stats-3-8-q05",
+        "stats-3-8-q07",
+        "stats-3-8-q08",
+        "stats-3-8-q01",
+        "stats-3-8-q02",
+        "stats-3-8-q03"
+      ]
+    },
+    {
+      "id": "stats-3-9:stats-3-9-quiz",
+      "quizId": "stats-3-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-9",
+      "code": "3.9",
+      "title": "Sampling Distributions for the Difference Between Sample Proportions",
+      "bankPath": "stats/banks/stats-3-9.json",
+      "questionIds": [
+        "stats-3-9-q05",
+        "stats-3-9-q06",
+        "stats-3-9-q07",
+        "stats-3-9-q08",
+        "stats-3-9-q01",
+        "stats-3-9-q02",
+        "stats-3-9-q03"
+      ]
+    },
+    {
+      "id": "stats-3-10:stats-3-10-quiz",
+      "quizId": "stats-3-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-10",
+      "code": "3.10",
+      "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-10.json",
+      "questionIds": [
+        "stats-3-10-q05",
+        "stats-3-10-q06",
+        "stats-3-10-q07",
+        "stats-3-10-q08",
+        "stats-3-10-q01",
+        "stats-3-10-q02",
+        "stats-3-10-q03"
+      ]
+    },
+    {
+      "id": "stats-3-11:stats-3-11-quiz",
+      "quizId": "stats-3-11-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-11",
+      "code": "3.11",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-11.json",
+      "questionIds": [
+        "stats-3-11-q05",
+        "stats-3-11-q06",
+        "stats-3-11-q07",
+        "stats-3-11-q08",
+        "stats-3-11-q01",
+        "stats-3-11-q02",
+        "stats-3-11-q03"
+      ]
+    },
+    {
+      "id": "stats-3-12:stats-3-12-quiz",
+      "quizId": "stats-3-12-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-12",
+      "code": "3.12",
+      "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-12.json",
+      "questionIds": [
+        "stats-3-12-q05",
+        "stats-3-12-q06",
+        "stats-3-12-q07",
+        "stats-3-12-q08",
+        "stats-3-12-q01",
+        "stats-3-12-q02",
+        "stats-3-12-q03"
+      ]
+    },
+    {
+      "id": "stats-3-13:stats-3-13-quiz",
+      "quizId": "stats-3-13-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-13",
+      "code": "3.13",
+      "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+      "bankPath": "stats/banks/stats-3-13.json",
+      "questionIds": [
+        "stats-3-13-q04",
+        "stats-3-13-q05",
+        "stats-3-13-q08",
+        "stats-3-13-q01",
+        "stats-3-13-q02",
+        "stats-3-13-q03"
+      ]
+    },
+    {
+      "id": "stats-3-14:stats-3-14-quiz",
+      "quizId": "stats-3-14-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-14",
+      "code": "3.14",
+      "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+      "bankPath": "stats/banks/stats-3-14.json",
+      "questionIds": [
+        "stats-3-14-q05",
+        "stats-3-14-q06",
+        "stats-3-14-q08",
+        "stats-3-14-q01",
+        "stats-3-14-q02",
+        "stats-3-14-q03"
+      ]
+    },
+    {
+      "id": "stats-3-15:stats-3-15-quiz",
+      "quizId": "stats-3-15-quiz",
+      "courseId": "stats",
+      "unitId": "stats-3",
+      "topicId": "stats-3-15",
+      "code": "3.15",
+      "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+      "bankPath": "stats/banks/stats-3-15.json",
+      "questionIds": [
+        "stats-3-15-q04",
+        "stats-3-15-q06",
+        "stats-3-15-q07",
+        "stats-3-15-q08",
+        "stats-3-15-q01",
+        "stats-3-15-q02",
+        "stats-3-15-q03"
+      ]
+    },
+    {
+      "id": "stats-4-1:stats-4-1-quiz",
+      "quizId": "stats-4-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-1",
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "bankPath": "stats/banks/stats-4-1.json",
+      "questionIds": [
+        "stats-4-1-q05",
+        "stats-4-1-q08",
+        "stats-4-1-q01",
+        "stats-4-1-q02",
+        "stats-4-1-q03"
+      ]
+    },
+    {
+      "id": "stats-4-2:stats-4-2-quiz",
+      "quizId": "stats-4-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-2",
+      "code": "4.2",
+      "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+      "bankPath": "stats/banks/stats-4-2.json",
+      "questionIds": [
+        "stats-4-2-q05",
+        "stats-4-2-q08",
+        "stats-4-2-q01",
+        "stats-4-2-q02",
+        "stats-4-2-q03"
+      ]
+    },
+    {
+      "id": "stats-4-3:stats-4-3-quiz",
+      "quizId": "stats-4-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-3",
+      "code": "4.3",
+      "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+      "bankPath": "stats/banks/stats-4-3.json",
+      "questionIds": [
+        "stats-4-3-q05",
+        "stats-4-3-q08",
+        "stats-4-3-q01",
+        "stats-4-3-q02",
+        "stats-4-3-q03"
+      ]
+    },
+    {
+      "id": "stats-4-4:stats-4-4-quiz",
+      "quizId": "stats-4-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-4",
+      "code": "4.4",
+      "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+      "bankPath": "stats/banks/stats-4-4.json",
+      "questionIds": [
+        "stats-4-4-q05",
+        "stats-4-4-q08",
+        "stats-4-4-q01",
+        "stats-4-4-q02",
+        "stats-4-4-q03"
+      ]
+    },
+    {
+      "id": "stats-4-5:stats-4-5-quiz",
+      "quizId": "stats-4-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-5",
+      "code": "4.5",
+      "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+      "bankPath": "stats/banks/stats-4-5.json",
+      "questionIds": [
+        "stats-4-5-q05",
+        "stats-4-5-q08",
+        "stats-4-5-q01",
+        "stats-4-5-q02",
+        "stats-4-5-q03"
+      ]
+    },
+    {
+      "id": "stats-4-6:stats-4-6-quiz",
+      "quizId": "stats-4-6-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-6",
+      "code": "4.6",
+      "title": "Sampling Distributions for the Difference Between Two Sample Means",
+      "bankPath": "stats/banks/stats-4-6.json",
+      "questionIds": [
+        "stats-4-6-q05",
+        "stats-4-6-q08",
+        "stats-4-6-q01",
+        "stats-4-6-q02",
+        "stats-4-6-q03"
+      ]
+    },
+    {
+      "id": "stats-4-7:stats-4-7-quiz",
+      "quizId": "stats-4-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-7",
+      "code": "4.7",
+      "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+      "bankPath": "stats/banks/stats-4-7.json",
+      "questionIds": [
+        "stats-4-7-q05",
+        "stats-4-7-q08",
+        "stats-4-7-q01",
+        "stats-4-7-q02",
+        "stats-4-7-q03"
+      ]
+    },
+    {
+      "id": "stats-4-8:stats-4-8-quiz",
+      "quizId": "stats-4-8-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-8",
+      "code": "4.8",
+      "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+      "bankPath": "stats/banks/stats-4-8.json",
+      "questionIds": [
+        "stats-4-8-q05",
+        "stats-4-8-q08",
+        "stats-4-8-q01",
+        "stats-4-8-q02",
+        "stats-4-8-q03"
+      ]
+    },
+    {
+      "id": "stats-4-9:stats-4-9-quiz",
+      "quizId": "stats-4-9-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-9",
+      "code": "4.9",
+      "title": "Setting Up a Test for the Difference Between Two Population Means",
+      "bankPath": "stats/banks/stats-4-9.json",
+      "questionIds": [
+        "stats-4-9-q05",
+        "stats-4-9-q08",
+        "stats-4-9-q01",
+        "stats-4-9-q02",
+        "stats-4-9-q03"
+      ]
+    },
+    {
+      "id": "stats-4-10:stats-4-10-quiz",
+      "quizId": "stats-4-10-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-10",
+      "code": "4.10",
+      "title": "Carrying Out a Test for the Difference Between Two Population Means",
+      "bankPath": "stats/banks/stats-4-10.json",
+      "questionIds": [
+        "stats-4-10-q05",
+        "stats-4-10-q08",
+        "stats-4-10-q01",
+        "stats-4-10-q02",
+        "stats-4-10-q03"
+      ]
+    },
+    {
+      "id": "stats-5-1:stats-5-1-quiz",
+      "quizId": "stats-5-1-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-1",
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "bankPath": "stats/banks/stats-5-1.json",
+      "questionIds": [
+        "stats-5-1-q05",
+        "stats-5-1-q01",
+        "stats-5-1-q02",
+        "stats-5-1-q03",
+        "stats-5-1-q04"
+      ]
+    },
+    {
+      "id": "stats-5-2:stats-5-2-quiz",
+      "quizId": "stats-5-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-2",
+      "code": "5.2",
+      "title": "Correlation",
+      "bankPath": "stats/banks/stats-5-2.json",
+      "questionIds": [
+        "stats-5-2-q05",
+        "stats-5-2-q01",
+        "stats-5-2-q02",
+        "stats-5-2-q03",
+        "stats-5-2-q04"
+      ]
+    },
+    {
+      "id": "stats-5-3:stats-5-3-quiz",
+      "quizId": "stats-5-3-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-3",
+      "code": "5.3",
+      "title": "Linear Regression Models",
+      "bankPath": "stats/banks/stats-5-3.json",
+      "questionIds": [
+        "stats-5-3-q05",
+        "stats-5-3-q01",
+        "stats-5-3-q02",
+        "stats-5-3-q03",
+        "stats-5-3-q04"
+      ]
+    },
+    {
+      "id": "stats-5-4:stats-5-4-quiz",
+      "quizId": "stats-5-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-4",
+      "code": "5.4",
+      "title": "Residuals",
+      "bankPath": "stats/banks/stats-5-4.json",
+      "questionIds": [
+        "stats-5-4-q05",
+        "stats-5-4-q01",
+        "stats-5-4-q02",
+        "stats-5-4-q03",
+        "stats-5-4-q04"
+      ]
+    },
+    {
+      "id": "stats-5-5:stats-5-5-quiz",
+      "quizId": "stats-5-5-quiz",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "topicId": "stats-5-5",
+      "code": "5.5",
+      "title": "Least-Squares Regression",
+      "bankPath": "stats/banks/stats-5-5.json",
+      "questionIds": [
+        "stats-5-5-q05",
+        "stats-5-5-q01",
+        "stats-5-5-q02",
+        "stats-5-5-q03",
+        "stats-5-5-q04"
+      ]
+    }
+  ]
+}

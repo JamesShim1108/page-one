@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("1.1", [
+  question(
+    "road-map",
+    5,
+    "easy",
+    "How many moles are in 36.0 g of carbon (molar mass 12.0 g/mol)?",
+    [
+      ["0.333 mol", "This divides the molar mass by the mass."],
+      ["3.00 mol", null],
+      ["24.0 mol", "This subtracts the two numbers."],
+      ["432 mol", "This multiplies instead of dividing."],
+    ],
+    "D",
+    "n = m/M = 36.0 g ÷ 12.0 g/mol = 3.00 mol.",
+    "Grams divided by grams per mole leaves moles. Multiplying leaves units that make no sense.",
+  ),
+  question(
+    "counting-by-weighing",
+    1,
+    "easy",
+    "Which statement about one mole of iron and one mole of silver is correct?",
+    [
+      ["They have the same mass.", "Iron is 55.85 g/mol, and silver is 107.87 g/mol."],
+      [
+        "They have the same volume.",
+        "The volume depends on density as well as molar mass.",
+      ],
+      [
+        "They contain the same number of protons.",
+        "Each iron atom has 26 protons, and each silver atom has 47.",
+      ],
+      ["They contain the same number of atoms.", null],
+    ],
+    "A",
+    "A mole of any element contains 6.022 × 10²³ atoms.",
+    "A mole fixes a number of particles and not a mass.",
+  ),
+  question(
+    "road-map",
+    5,
+    "medium",
+    "How many molecules are in 8.00 g of O₂ (molar mass 32.00 g/mol)?",
+    [
+      ["1.51 × 10²³", null],
+      ["3.01 × 10²³", "This uses 16.00 g/mol, the molar mass of O atoms, instead of O₂."],
+      ["2.41 × 10²⁴", "This divides 32.00 by 8.00."],
+      ["4.82 × 10²⁴", "This multiplies grams by Avogadro’s number and skips moles."],
+    ],
+    "B",
+    "8.00 g ÷ 32.00 g/mol = 0.250 mol, and 0.250 × 6.022 × 10²³ = 1.51 × 10²³ molecules.",
+    "The question asks for O₂ molecules, so use the molar mass of O₂.",
+  ),
+  question(
+    "road-map",
+    5,
+    "medium",
+    "How many hydrogen atoms are in 0.50 mol of ammonia, NH₃?",
+    [
+      ["3.0 × 10²³", "This is the number of NH₃ molecules."],
+      ["6.0 × 10²³", "This is the number of molecules in a full mole."],
+      ["9.0 × 10²³", null],
+      ["1.0 × 10²³", "This divides by 3 instead of multiplying."],
+    ],
+    "A",
+    "0.50 mol has 3.0 × 10²³ molecules. Each has 3 hydrogen atoms, for a total of 9.0 × 10²³.",
+    "Read carefully: atoms of hydrogen, and not molecules of ammonia.",
+  ),
+  question(
+    "check-the-size",
+    4,
+    "medium",
+    "Which 5.0 g sample contains the greatest number of atoms?",
+    [
+      [
+        "Cu (63.55 g/mol)",
+        "Copper has the largest molar mass here, so it has the fewest atoms.",
+      ],
+      ["Mg (24.31 g/mol)", null],
+      [
+        "Ca (40.08 g/mol)",
+        "Calcium atoms are heavier than magnesium atoms, so 5.0 g holds fewer.",
+      ],
+      ["Fe (55.85 g/mol)", "Iron atoms are more than twice as heavy as magnesium atoms."],
+    ],
+    "A",
+    "For equal masses, the element with the smallest molar mass has the most moles, and so the most atoms.",
+    "A larger molar mass means heavier atoms, and fewer of them in the same mass.",
+  ),
+  question(
+    "counting-by-weighing",
+    5,
+    "medium",
+    "What is the molar mass of calcium nitrate, Ca(NO₃)₂? (Ca 40.08, N 14.01, O 16.00 g/mol)",
+    [
+      ["102.09 g/mol", "This counts only one NO₃ group."],
+      ["148.10 g/mol", "This counts five oxygen atoms instead of six."],
+      ["204.18 g/mol", "This doubles the calcium as well as the nitrate."],
+      ["164.10 g/mol", null],
+    ],
+    "A",
+    "40.08 + 2(14.01) + 6(16.00) = 164.10 g/mol.",
+    "The subscript 2 applies to everything inside the parentheses and to nothing outside.",
+  ),
+  question(
+    "check-the-size",
+    6,
+    "hard",
+    "A student claims that 10 g of hydrogen gas, H₂, has about as many molecules as 10 g of oxygen gas, O₂, because the masses are equal. Which is the best response?",
+    [
+      [
+        "The claim is wrong, because H₂ has about 16 times as many molecules as O₂ in equal masses.",
+        null,
+      ],
+      [
+        "The claim is correct, because equal masses always contain equal numbers of molecules.",
+        "Equal numbers of moles do, but equal masses do not.",
+      ],
+      [
+        "The claim is wrong, because O₂ has about 16 times as many molecules.",
+        "Oxygen molecules are heavier, so there are fewer of them.",
+      ],
+      [
+        "The claim cannot be judged without knowing the volumes.",
+        "Mass and molar mass are enough.",
+      ],
+    ],
+    "C",
+    "10 g of H₂ is about 5 mol, and 10 g of O₂ is about 0.31 mol, a ratio of about 16.",
+    "The lighter molecule has more particles in the same mass.",
+  ),
+  question(
+    "road-map",
+    5,
+    "hard",
+    "A sample of glucose, C₆H₁₂O₆ (180.16 g/mol), contains 1.20 × 10²³ carbon atoms. What is the mass of the sample?",
+    [
+      ["35.9 g", "This treats the number of carbon atoms as the number of molecules."],
+      [
+        "2.39 g",
+        "This uses the molar mass of carbon in place of the molar mass of glucose.",
+      ],
+      ["5.98 g", null],
+      ["215 g", "This multiplies by 6 instead of dividing by 6."],
+    ],
+    "A",
+    "1.20 × 10²³ C atoms ÷ 6 = 2.00 × 10²² molecules. That is 0.0332 mol, and 0.0332 × 180.16 = 5.98 g.",
+    "Six carbon atoms share one molecule, so divide by 6 first.",
+  ),
+]);

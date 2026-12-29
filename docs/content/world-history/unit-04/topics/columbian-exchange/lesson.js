@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 4.3.
 
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-4-3",
@@ -65,6 +67,27 @@ export const lesson = {
           type: "paragraph",
           text: "Europeans brought wheat, sugarcane, horses, cattle, and pigs to the Americas. Horses changed hunting and warfare on the Great Plains, while grazing animals reshaped landscapes.",
         },
+        sort(
+          "Which way did it travel?",
+          "Each item crossed the Atlantic after 1492. Decide where it started.",
+          ["Began in the Americas", "Began in Afro-Eurasia"],
+          [
+            ["Maize", 0, "It became a major food crop in Africa, Europe, and Asia."],
+            ["Horses", 1, "They changed life for many peoples of the Plains."],
+            [
+              "Potatoes",
+              0,
+              "They came from the Andes and later fed growing populations in Europe.",
+            ],
+            ["Sugarcane", 1, "It was brought to the Americas and grown on plantations."],
+            ["Smallpox", 1, "Indigenous peoples had no immunity to it."],
+            [
+              "Manioc",
+              0,
+              "It came from South America and became a staple food in parts of Africa.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "New foods fed growing populations in Afro-Eurasia, and new animals transformed American environments.",

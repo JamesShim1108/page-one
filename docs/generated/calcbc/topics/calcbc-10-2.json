@@ -1,0 +1,519 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 2,
+    "code": "10.2",
+    "title": "Working with Geometric Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "The most useful series of all. You can tell at a glance whether it converges, and you can find its sum."
+  },
+  "framework": null,
+  "contentRevision": "378212c55a661597",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-2",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 2,
+    "code": "10.2",
+    "title": "Working with Geometric Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-2-geometric-series",
+        "topicId": "calcbc-10-2",
+        "term": "Geometric series",
+        "definition": "A series in which each term is the one before it times a constant ratio, r."
+      },
+      {
+        "id": "calcbc-10-2-common-ratio",
+        "topicId": "calcbc-10-2",
+        "term": "Common ratio",
+        "definition": "The number r that you multiply by to get the next term."
+      }
+    ],
+    "sections": [
+      {
+        "id": "ratio",
+        "title": "Always times the same number",
+        "conceptTitle": "Always times the same number",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a geometric series, you multiply by the same number r to get from each term to the next. In 12 − 6 + 3 − 3/2 + ⋯, r = −1/2."
+          },
+          {
+            "type": "paragraph",
+            "text": "If |r| < 1, the terms shrink fast enough, and the series converges. If |r| ≥ 1, the terms do not go to 0, and it diverges. A negative r is fine."
+          },
+          {
+            "type": "sort",
+            "title": "Does it converge?",
+            "prompt": "Find r first.",
+            "bins": [
+              "Converges",
+              "Diverges"
+            ],
+            "items": [
+              {
+                "text": "Σ 5(−2/3)ⁿ",
+                "bin": 0,
+                "why": "|r| = 2/3."
+              },
+              {
+                "text": "Σ 0.01(1.1)ⁿ",
+                "bin": 1,
+                "why": "r = 1.1. A small first term does not help."
+              },
+              {
+                "text": "Σ 3ⁿ/4ⁿ",
+                "bin": 0,
+                "why": "r = 3/4."
+              },
+              {
+                "text": "1 − 1 + 1 − 1 + ⋯",
+                "bin": 1,
+                "why": "|r| = 1."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Is |r| less than 1?"
+      },
+      {
+        "id": "sum",
+        "title": "First term over 1 − r",
+        "conceptTitle": "First term over 1 − r",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "The partial sums of 1 + 2/3 + 4/9 + ⋯ climb to 3",
+            "alt": "Dots rise more and more slowly for n from 1 to 8, at heights of 1, 1.67, 2.11, 2.41, 2.60, 2.74, 2.82, and 2.88. They come closer and closer to the dashed line y = 3.",
+            "window": {
+              "x": [
+                0,
+                9
+              ],
+              "y": [
+                0,
+                3.6
+              ]
+            },
+            "height": 240,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "n",
+              "y": "Sₙ"
+            },
+            "interactive": false,
+            "asymptotes": [
+              {
+                "y": 3
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  1.667
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  2.111
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  2.407
+                ]
+              },
+              {
+                "at": [
+                  5,
+                  2.605
+                ]
+              },
+              {
+                "at": [
+                  6,
+                  2.737
+                ]
+              },
+              {
+                "at": [
+                  7,
+                  2.824
+                ]
+              },
+              {
+                "at": [
+                  8,
+                  2.883
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The sum is a/(1 − r), where a is the first term. Here a = 1 and r = 2/3, so the sum is 1/(1/3) = 3."
+          },
+          {
+            "type": "order",
+            "title": "Find Σ[n = 1, ∞] 4(1/5)ⁿ",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Put in n = 1 to find the first term: 4/5.",
+              "Find the ratio: 1/5.",
+              "Check that |1/5| < 1.",
+              "Divide: (4/5)/(1 − 1/5) = 1."
+            ],
+            "why": "The series starts at n = 1, so the first term is 4/5 and not 4."
+          },
+          {
+            "type": "callout",
+            "title": "a is the first term that is really there",
+            "text": "If the counter starts at 1 or 2, put that number in. Do not take the number in front."
+          }
+        ],
+        "takeaway": "First term on top, 1 − r below."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Connection",
+        "title": "Repeating decimals",
+        "body": "0.272727… is 27/100 + 27/10,000 + ⋯.",
+        "transferQuestion": "Which fraction is it?",
+        "feedback": "a = 27/100 and r = 1/100, so the sum is (27/100)/(99/100) = 27/99 = 3/11."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "The most useful series of all. You can tell at a glance whether it converges, and you can find its sum.",
+    "minutes": 6,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "If |r| < 1, then a + ar + ar² + ⋯ = a/(1 − r).",
+    "context": "For most series, you can say only whether they converge. For this kind, you also get the exact sum."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

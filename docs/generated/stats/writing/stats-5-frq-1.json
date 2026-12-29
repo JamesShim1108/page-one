@@ -1,0 +1,456 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-5",
+    "courseId": "stats",
+    "number": 5,
+    "title": "Regression Analysis",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "quizzes": [
+      {
+        "id": "stats-5-practice",
+        "courseId": "stats",
+        "unitId": "stats-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-5-1",
+            "questionIds": [
+              "stats-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-2",
+            "questionIds": [
+              "stats-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-3",
+            "questionIds": [
+              "stats-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-4",
+            "questionIds": [
+              "stats-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "stats-5-5",
+            "questionIds": [
+              "stats-5-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-5-1-quiz",
+        "title": "Graphical Representations Between Two Quantitative Variables topic quiz"
+      },
+      {
+        "id": "stats-5-2-quiz",
+        "title": "Correlation topic quiz"
+      },
+      {
+        "id": "stats-5-3-quiz",
+        "title": "Linear Regression Models topic quiz"
+      },
+      {
+        "id": "stats-5-4-quiz",
+        "title": "Residuals topic quiz"
+      },
+      {
+        "id": "stats-5-5-quiz",
+        "title": "Least-Squares Regression topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "stats-5-1",
+      "courseId": "stats",
+      "unitId": "stats-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Graphical Representations Between Two Quantitative Variables",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-5-frq-1",
+        "title": "Cold days, hot chocolate",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-5-frq-2",
+        "title": "Does practice help?",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "stats-5-frq-1",
+    "version": 1,
+    "courseId": "stats",
+    "unitId": "stats-5",
+    "exerciseType": "frq",
+    "promptTitle": "Practices 3 and 4, 10 points",
+    "instructions": "A calculator is allowed. Allow about 22 minutes. Show your work, and write every answer in context.",
+    "note": "Original practice question in the AP Statistics free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Cups sold and temperature",
+        "columns": [
+          "Predictor",
+          "Coefficient"
+        ],
+        "rows": [
+          [
+            "Constant",
+            "148"
+          ],
+          [
+            "Temperature (°F)",
+            "−1.9"
+          ],
+          [
+            "r²",
+            "0.81"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Stay in context",
+        "text": "Name the variable, the units, and the people or things. “The median is higher” is not enough."
+      },
+      {
+        "label": "Compare with comparing words",
+        "text": "Write “greater than” or “about the same as.” Two separate descriptions are not a comparison."
+      },
+      {
+        "label": "Show the numbers",
+        "text": "Write the setup for a calculation, such as Q3 + 1.5 × IQR, before the result."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Write the equation of the least-squares regression line. Define your variables.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-5",
+            "sectionId": "output",
+            "label": "Read a printout"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part (b)",
+        "prompt": "(b) Interpret the slope in context.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-5",
+            "sectionId": "slope",
+            "label": "Slope and intercept in words"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part (c)",
+        "prompt": "(c) On a day with a high of 40°F, the café sold 79 cups. Calculate and interpret the residual.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-4",
+            "sectionId": "compute",
+            "label": "Observed minus predicted"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) Find the correlation, and describe the association.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-2",
+            "sectionId": "meaning",
+            "label": "What r says"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Part (e)",
+        "prompt": "(e) Interpret r² in context.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-5",
+            "sectionId": "rsquared",
+            "label": "r²"
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": "Part (f)",
+        "prompt": "(f) Is a linear model appropriate? Explain.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-4",
+            "sectionId": "plot",
+            "label": "The residual plot"
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "label": "Part (g)",
+        "prompt": "(g) The owner uses the model to predict sales for a day with a high of 95°F. Explain why this is not a good idea.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer in context: name the variable, the units, and the group.",
+        "review": [
+          {
+            "topicId": "stats-5-3",
+            "sectionId": "range",
+            "label": "Inside or outside?"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Equation",
+        "points": 1,
+        "guidance": "Earn the point for predicted cups = 148 − 1.9(temperature), with both variables named."
+      },
+      {
+        "id": "b-p1",
+        "field": "b",
+        "label": "(b) Slope",
+        "points": 1,
+        "guidance": "Earn the point for saying that the number goes down by 1.9 cups for each additional degree."
+      },
+      {
+        "id": "b-p2",
+        "field": "b",
+        "label": "(b) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for using the word “predicted,” or an equivalent."
+      },
+      {
+        "id": "c-p1",
+        "field": "c",
+        "label": "(c) Residual",
+        "points": 1,
+        "guidance": "Earn the point for 79 − (148 − 1.9 × 40) = 79 − 72 = 7."
+      },
+      {
+        "id": "c-p2",
+        "field": "c",
+        "label": "(c) Interpretation",
+        "points": 1,
+        "guidance": "Earn the point for saying that the café sold 7 more cups than the model predicts for a day of 40°F."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Correlation",
+        "points": 1,
+        "guidance": "Earn the point for r = −0.9, with the negative sign because the slope is negative."
+      },
+      {
+        "id": "d-p2",
+        "field": "d",
+        "label": "(d) Description",
+        "points": 1,
+        "guidance": "Earn the point for a strong, negative, linear association between temperature and cups sold."
+      },
+      {
+        "id": "e-p1",
+        "field": "e",
+        "label": "(e) r²",
+        "points": 1,
+        "guidance": "Earn the point for “81% of the variation in the number of cups sold is explained by the linear relationship with temperature.”"
+      },
+      {
+        "id": "f-p1",
+        "field": "f",
+        "label": "(f) Appropriate",
+        "points": 1,
+        "guidance": "Earn the point for saying yes, because the residual plot shows no pattern."
+      },
+      {
+        "id": "g-p1",
+        "field": "g",
+        "label": "(g) Extrapolation",
+        "points": 1,
+        "guidance": "Earn the point for saying that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups."
+      }
+    ],
+    "modelResponse": "(a) Predicted number of cups = 148 − 1.9(high temperature in °F).\n\n(b) For each additional degree Fahrenheit, the predicted number of cups sold goes down by 1.9.\n\n(c) The prediction is 148 − 1.9(40) = 72 cups. The residual is 79 − 72 = 7. The café sold 7 more cups than the model predicts for a day with a high of 40°F.\n\n(d) r = −√0.81 = −0.9, since the slope is negative. There is a strong, negative, linear association between temperature and the number of cups sold.\n\n(e) 81% of the variation in the number of cups sold is explained by the linear relationship with temperature.\n\n(f) Yes. The residual plot shows no pattern, so a line has captured the form of the association.\n\n(g) 95°F is far outside the temperatures in the data, 24°F to 66°F, so this is extrapolation. The model predicts 148 − 1.9(95) = −32.5 cups, which is impossible.",
+    "alternateModel": "In (d), you could say “fairly strong.” The sign and the word “linear” matter more.",
+    "commonErrors": [
+      "Giving r = 0.9. The slope is negative, so r is negative.",
+      "Leaving out “predicted” in (b).",
+      "Subtracting in the wrong order in (c). It is observed minus predicted.",
+      "Using r or r² as the reason in (f). The residual plot is the evidence for the form."
+    ],
+    "title": "Cold days, hot chocolate",
+    "headline": "Read a regression printout, use the line, and judge it.",
+    "prompt": "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are made up for practice.)"
+  }
+}

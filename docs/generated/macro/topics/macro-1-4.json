@@ -1,0 +1,601 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-4",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Demand",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "When the price falls, people buy more. When anything else changes, the whole curve moves."
+  },
+  "framework": null,
+  "contentRevision": "b37cf49c14bf1cf7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "macro-1-4",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 4,
+    "code": "1.4",
+    "title": "Demand",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the economics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "macro-1-4-law-of-demand",
+        "topicId": "macro-1-4",
+        "term": "Law of demand",
+        "definition": "When the price of a good rises, the quantity demanded falls, other things being equal."
+      },
+      {
+        "id": "macro-1-4-quantity-demanded",
+        "topicId": "macro-1-4",
+        "term": "Quantity demanded",
+        "definition": "The amount that buyers want at one price: a single point on the curve."
+      },
+      {
+        "id": "macro-1-4-determinant-of-demand",
+        "topicId": "macro-1-4",
+        "term": "Determinant of demand",
+        "definition": "Something other than the good’s own price that shifts its demand curve."
+      },
+      {
+        "id": "macro-1-4-normal-good",
+        "topicId": "macro-1-4",
+        "term": "Normal good",
+        "definition": "A good that people buy more of when their income rises."
+      },
+      {
+        "id": "macro-1-4-inferior-good",
+        "topicId": "macro-1-4",
+        "term": "Inferior good",
+        "definition": "A good that people buy less of when their income rises, such as instant noodles."
+      },
+      {
+        "id": "macro-1-4-substitutes",
+        "topicId": "macro-1-4",
+        "term": "Substitutes",
+        "definition": "Goods that can be used in place of each other."
+      },
+      {
+        "id": "macro-1-4-complements",
+        "topicId": "macro-1-4",
+        "term": "Complements",
+        "definition": "Goods that are used together."
+      }
+    ],
+    "sections": [
+      {
+        "id": "law",
+        "title": "The law of demand",
+        "conceptTitle": "The law of demand",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Demand for movie tickets in one town",
+            "alt": "A line that slopes down from left to right. At $12 people buy 40 tickets a day, and at $6 they buy 100.",
+            "window": {
+              "x": [
+                0,
+                140
+              ],
+              "y": [
+                0,
+                18
+              ]
+            },
+            "ticks": {
+              "x": 20,
+              "y": 2
+            },
+            "axisLabels": {
+              "x": "Tickets each day",
+              "y": "Price ($)"
+            },
+            "functions": [
+              {
+                "expr": "16 - 0.1x",
+                "domain": [
+                  10,
+                  130
+                ],
+                "label": "D",
+                "labelAt": 125,
+                "labelPosition": "ne"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  40,
+                  12
+                ],
+                "label": "$12, 40",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  100,
+                  6
+                ],
+                "label": "$6, 100",
+                "position": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The law of demand says that when the price of a good goes up, the quantity demanded goes down, if nothing else changes. That is why the curve slopes downward."
+          },
+          {
+            "type": "paragraph",
+            "text": "Why? A ticket that costs more looks worse beside other ways to spend an evening, so people switch (the substitution effect). A higher price also means that the same pay buys less (the income effect)."
+          }
+        ],
+        "takeaway": "Price up, quantity demanded down."
+      },
+      {
+        "id": "shift",
+        "title": "Slide or shift?",
+        "conceptTitle": "Slide or shift?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the price falls from $12 to $6, the town moves along the curve, from 40 tickets to 100. The curve stays where it is. This is a change in quantity demanded."
+          },
+          {
+            "type": "paragraph",
+            "text": "If something else changes, people want more or fewer tickets at every price. Then the whole curve shifts. This is a change in demand."
+          },
+          {
+            "type": "graph",
+            "caption": "An increase in demand",
+            "alt": "A downward-sloping demand curve labeled D₁ and a second one, dashed and labeled D₂, to the right of it.",
+            "window": {
+              "x": [
+                0,
+                10
+              ],
+              "y": [
+                0,
+                10
+              ]
+            },
+            "ticks": {
+              "x": [
+                {
+                  "at": 10,
+                  "label": ""
+                }
+              ],
+              "y": [
+                {
+                  "at": 10,
+                  "label": ""
+                }
+              ]
+            },
+            "grid": false,
+            "axisLabels": {
+              "x": "Quantity",
+              "y": "Price"
+            },
+            "height": 300,
+            "functions": [
+              {
+                "expr": "8 - x",
+                "domain": [
+                  0.8,
+                  6.3
+                ],
+                "label": "D₁",
+                "labelAt": 6.3,
+                "labelPosition": "ne"
+              },
+              {
+                "expr": "11 - x",
+                "domain": [
+                  2,
+                  8.8
+                ],
+                "label": "D₂",
+                "labelAt": 8.8,
+                "labelPosition": "ne",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "segments": [],
+            "points": [],
+            "interactive": false
+          },
+          {
+            "type": "callout",
+            "title": "Right and left",
+            "text": "Say that demand shifts right or left. “Up” and “down” cause mistakes later, when you draw supply."
+          }
+        ],
+        "takeaway": "Own price: slide. Anything else: shift."
+      },
+      {
+        "id": "determinants",
+        "title": "What shifts demand",
+        "conceptTitle": "What shifts demand",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "The determinants of demand",
+            "columns": [
+              "Determinant",
+              "Demand shifts right when…"
+            ],
+            "rows": [
+              [
+                "Income",
+                "income rises (for a normal good) or falls (for an inferior good)"
+              ],
+              [
+                "Related goods",
+                "a substitute costs more, or a complement costs less"
+              ],
+              [
+                "Tastes",
+                "the good becomes more popular"
+              ],
+              [
+                "Expectations",
+                "buyers expect a higher price soon"
+              ],
+              [
+                "Number of buyers",
+                "more people enter the market"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A substitute is something that you could buy in its place, like tea for coffee. A complement goes with it, like printers and ink."
+          },
+          {
+            "type": "sort",
+            "title": "What happens to the demand for coffee?",
+            "prompt": "Think about the curve for coffee only.",
+            "bins": [
+              "Shifts right",
+              "Shifts left",
+              "Slides along the curve"
+            ],
+            "items": [
+              {
+                "text": "The price of tea goes up.",
+                "bin": 0,
+                "why": "Tea is a substitute, so some people switch to coffee."
+              },
+              {
+                "text": "The price of coffee goes down.",
+                "bin": 2,
+                "why": "Coffee’s own price moves you along its curve."
+              },
+              {
+                "text": "A study makes people worry about caffeine.",
+                "bin": 1,
+                "why": "Tastes have changed against coffee."
+              },
+              {
+                "text": "Incomes rise, and coffee is a normal good.",
+                "bin": 0,
+                "why": "People buy more normal goods when they earn more."
+              },
+              {
+                "text": "People expect coffee to be much cheaper next week.",
+                "bin": 1,
+                "why": "Some of them wait, so they want less at today’s price."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Income, related goods, tastes, expectations, buyers."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Look ahead",
+        "title": "Not the same curve",
+        "body": "Unit 3 has a curve called aggregate demand. It slopes down too, but for different reasons.",
+        "transferQuestion": "The substitution effect says that people switch to other goods when one price rises. Why can’t this explain a curve for all goods at once?",
+        "feedback": "If all prices rise together, there is no other good that has become cheaper by comparison. Aggregate demand needs its own reasons, and you will meet three of them."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "princeton",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "When the price falls, people buy more. When anything else changes, the whole curve moves.",
+    "minutes": 9,
+    "learningGoals": [
+      "MKT-2.A Define the law of demand, and explain how price and quantity demanded are related.",
+      "MKT-2.B Explain what shifts a demand curve."
+    ],
+    "bigIdea": "A change in the good’s own price moves you along the curve. A change in anything else shifts it.",
+    "context": "The next three topics build the graph that you will use, with new labels, in every unit of this course."
+  },
+  "bankPath": "macro/banks/macro-1-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Macroeconomics Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, exam format, and content that is not assessed."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: AP Macroeconomics Exam guide",
+      "url": "https://princetonreview.com/college-advice/ap-macroecon-exam",
+      "note": "Checked for the list of units, the exam format, and the place of graphs on the exam."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Macroeconomics Unit 1 review",
+      "url": "https://fiveable.me/ap-macro/unit-1",
+      "note": "Checked for common mistakes, such as using absolute advantage to decide who specializes."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Macroeconomics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-macroeconomics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for common mistakes, such as shifting the curve for a recession."
+    }
+  ],
+  "assets": {}
+}

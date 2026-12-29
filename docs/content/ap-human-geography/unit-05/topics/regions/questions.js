@@ -1,0 +1,143 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const rents = stimulus(
+  table(
+    "The most that each farmer would pay for an acre, in dollars (made up for practice)",
+    ["Distance from the city", "Vegetables", "Grain", "Ranching"],
+    [
+      ["2 miles", "900", "300", "120"],
+      ["10 miles", "200", "240", "110"],
+      ["40 miles", "0", "60", "90"],
+    ],
+  ),
+);
+
+export const bank = build("5.6", [
+  question(
+    "purpose",
+    1,
+    "easy",
+    "What is subsistence agriculture?",
+    [
+      ["Growing one crop to sell on the world market", "This is commercial."],
+      ["Growing food mainly for one’s own family", null],
+      ["Raising animals in large indoor sheds", "This is usually commercial."],
+      ["Farming without the use of any tools", "Subsistence farmers use tools."],
+    ],
+    "A",
+    "Little or nothing is left to sell.",
+    "Who eats the food?",
+  ),
+  question(
+    "purpose",
+    1,
+    "easy",
+    "A farm grows only soybeans, on all of its land, year after year. What is this called?",
+    [
+      ["Crop rotation", "Here, the crop would change from year to year."],
+      ["Market gardening", "This grows many kinds of vegetables and fruit."],
+      ["Mixed farming", "This combines crops with animals."],
+      ["Monocropping", null],
+    ],
+    "C",
+    "“Mono” means one. It is efficient, but it wears out the soil and helps pests to spread.",
+    "How many crops are there?",
+  ),
+  question(
+    "rent",
+    1,
+    "easy",
+    "According to bid-rent theory, what usually happens to the price of land as you move away from a city center?",
+    [
+      ["It falls", null],
+      ["It stays the same", "Distance makes a large difference."],
+      ["It depends only on the soil", "The theory is about access to the center."],
+      ["It rises steadily", "It usually does the reverse."],
+    ],
+    "B",
+    "More people want land near the market, so they bid more for it.",
+    "Where would a shop owner pay the most?",
+  ),
+  question(
+    "rent",
+    2,
+    "medium",
+    "Why is farming close to a city usually intensive?",
+    [
+      [
+        "The soil under cities is always the best",
+        "This is sometimes true but is not the reason.",
+      ],
+      ["City laws require farms to be small", "The reason is economic."],
+      ["High land costs push farmers to earn more per acre", null],
+      ["Farmers there have no access to machines", "They have easy access to them."],
+    ],
+    "A",
+    "If an acre costs a great deal, it has to earn a great deal. Vegetables, flowers, and greenhouses can do this.",
+    "What would you have to do if your land were very expensive?",
+  ),
+  question(
+    "rent",
+    2,
+    "medium",
+    "At which distance would a rancher in the table be able to outbid the other two?",
+    [
+      ["2 miles", "The vegetable grower would pay the most there."],
+      ["10 miles", "The grain farmer would pay the most there."],
+      ["At none of the distances", "Look at the last row."],
+      ["40 miles", null],
+    ],
+    "C",
+    "At 40 miles, the rancher would pay $90, the grain farmer $60, and the vegetable grower nothing.",
+    "In each row, find the largest number.",
+    rents,
+  ),
+  question(
+    "purpose",
+    2,
+    "medium",
+    "Which area is mostly a region of subsistence farming?",
+    [
+      ["The Corn Belt of the United States", "It is highly commercial."],
+      ["The highlands of Papua New Guinea", null],
+      ["The wine regions of southern France", "They sell their wine."],
+      ["The wheat fields of western Canada", "They grow grain for the world."],
+    ],
+    "D",
+    "Many families there grow sweet potatoes and other foods for themselves.",
+    "Where do most families eat what they grow?",
+  ),
+  question(
+    "rent",
+    5,
+    "hard",
+    "A dairy near a growing city is sold, and houses are built on the land. How does bid-rent theory explain this?",
+    [
+      ["Cows cannot live within sight of houses", "The theory is about price."],
+      [
+        "The city forced the farmer to sell at a low price",
+        "The theory assumes that the highest bidder wins.",
+      ],
+      ["The builder could pay more for the land than the farmer", null],
+      ["Milk can no longer be sold in the city", "It still can."],
+    ],
+    "A",
+    "As the city grew, land there became worth more for homes than for milk.",
+    "Who would bid more for an acre at the edge of a growing city?",
+  ),
+  question(
+    "purpose",
+    2,
+    "hard",
+    "Why is it often wrong to sort all farms into either “subsistence” or “commercial”?",
+    [
+      ["Many families both eat and sell what they grow", null],
+      ["No farms anywhere sell their crops", "Many do."],
+      ["The terms apply only to animals", "They apply to crops as well."],
+      ["The two words have the same meaning", "They have different meanings."],
+    ],
+    "C",
+    "A family in Ghana may eat its yams and sell its cacao. The two terms are the ends of a range.",
+    "Think of a family with a small farm and a stall at the market.",
+  ),
+]);

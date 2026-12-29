@@ -1,0 +1,653 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-2",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 2,
+    "code": "5.2",
+    "title": "Introduction to Rate Law",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "Double a concentration, and the rate may double, become four times as large, or not change at all. Only an experiment can tell you."
+  },
+  "framework": null,
+  "contentRevision": "3059dabcf218948e",
+  "questions": [
+    {
+      "id": "chem-5-2-q01",
+      "topicId": "chem-5-2",
+      "concept": "orders",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A reaction is second order in X. What happens to the rate when [X] is tripled?",
+      "choices": [
+        "It triples.",
+        "It is multiplied by 9.",
+        "It does not change.",
+        "It is multiplied by 6."
+      ],
+      "correctAnswer": 1,
+      "explanation": "3² = 9.",
+      "choiceExplanations": [
+        "This is first order.",
+        "3² = 9.",
+        "This is zeroth order.",
+        "Square 3. Do not double it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Raise the factor to the order.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-2-q02",
+      "topicId": "chem-5-2",
+      "concept": "data",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the order of the reaction in A?",
+      "choices": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "From trial 1 to trial 2, [A] doubles, [B] stays the same, and the rate doubles.",
+      "choiceExplanations": [
+        "From trial 1 to trial 2, the rate changes.",
+        "The rate doubles and is not multiplied by 4.",
+        "This is the overall order.",
+        "From trial 1 to trial 2, [A] doubles, [B] stays the same, and the rate doubles."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare trials 1 and 2.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Initial rates for A + 2 B → C (made up for practice)",
+          "columns": [
+            "Trial",
+            "[A] (M)",
+            "[B] (M)",
+            "Rate (M/s)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10",
+              "0.0030"
+            ],
+            [
+              "2",
+              "0.20",
+              "0.10",
+              "0.0060"
+            ],
+            [
+              "3",
+              "0.20",
+              "0.20",
+              "0.0240"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-2-q03",
+      "topicId": "chem-5-2",
+      "concept": "data",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the rate law?",
+      "choices": [
+        "rate = k[A][B]²",
+        "rate = k[A][B]",
+        "rate = k[A]²[B]²",
+        "rate = k[A]²[B]"
+      ],
+      "correctAnswer": 0,
+      "explanation": "[A] doubles, and the rate doubles: order 1. [B] doubles, and the rate is multiplied by 4: order 2.",
+      "choiceExplanations": [
+        "[A] doubles, and the rate doubles: order 1. [B] doubles, and the rate is multiplied by 4: order 2.",
+        "From trial 2 to trial 3, the rate is multiplied by 4 and not by 2.",
+        "From trial 1 to trial 2, the rate only doubles.",
+        "The orders are switched."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare trials 2 and 3 for B.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Initial rates for A + 2 B → C (made up for practice)",
+          "columns": [
+            "Trial",
+            "[A] (M)",
+            "[B] (M)",
+            "Rate (M/s)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10",
+              "0.0030"
+            ],
+            [
+              "2",
+              "0.20",
+              "0.10",
+              "0.0060"
+            ],
+            [
+              "3",
+              "0.20",
+              "0.20",
+              "0.0240"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-2-q04",
+      "topicId": "chem-5-2",
+      "concept": "constant",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the value of k?",
+      "choices": [
+        "0.30 M⁻²s⁻¹",
+        "0.0030 M/s",
+        "3.0 M⁻²s⁻¹",
+        "3.0 × 10⁻⁶ M⁻²s⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "k = 0.0030 ÷ (0.10 × 0.10²) = 3.0.",
+      "choiceExplanations": [
+        "Square [B] in the denominator.",
+        "This is a rate.",
+        "k = 0.0030 ÷ (0.10 × 0.10²) = 3.0.",
+        "Divide the rate by the concentrations. Do not multiply."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Put trial 1 into the rate law.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Initial rates for A + 2 B → C (made up for practice)",
+          "columns": [
+            "Trial",
+            "[A] (M)",
+            "[B] (M)",
+            "Rate (M/s)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.10",
+              "0.10",
+              "0.0030"
+            ],
+            [
+              "2",
+              "0.20",
+              "0.10",
+              "0.0060"
+            ],
+            [
+              "3",
+              "0.20",
+              "0.20",
+              "0.0240"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-2-q05",
+      "topicId": "chem-5-2",
+      "concept": "constant",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "The units of k for a reaction are M⁻¹s⁻¹. What is the overall order?",
+      "choices": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "M⁻¹s⁻¹ × M² = M/s.",
+      "choiceExplanations": [
+        "Then k would be in M/s.",
+        "Then k would be in s⁻¹.",
+        "Then k would be in M⁻²s⁻¹.",
+        "M⁻¹s⁻¹ × M² = M/s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which power of M turns k into M/s?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-2-q06",
+      "topicId": "chem-5-2",
+      "concept": "orders",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which change would change the value of k?",
+      "choices": [
+        "Doubling the concentration of a reactant",
+        "Raising the temperature",
+        "Waiting until half of the reactant is gone",
+        "Adding more solvent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "k depends on temperature.",
+      "choiceExplanations": [
+        "This changes the rate and not k.",
+        "k depends on temperature.",
+        "k is the same during the whole reaction.",
+        "This lowers the concentrations."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which change affects how hard particles collide?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-2-q07",
+      "topicId": "chem-5-2",
+      "concept": "data",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "Why can you not write the rate law of 2 NO + 2 H₂ → N₂ + 2 H₂O from its coefficients?",
+      "choices": [
+        "The equation is not balanced.",
+        "Gases do not have rate laws.",
+        "The overall reaction may happen in several steps.",
+        "Coefficients are never orders."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The orders depend on the mechanism, so you need data.",
+      "choiceExplanations": [
+        "It is balanced.",
+        "They do.",
+        "The orders depend on the mechanism, so you need data.",
+        "They are, in an elementary step."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does an overall equation leave out?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
+    },
+    {
+      "id": "chem-5-2-q08",
+      "topicId": "chem-5-2",
+      "concept": "data",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "From one trial to the next, [A] doubles, [B] doubles, and the rate is multiplied by 8. The reaction is first order in A. What is the order in B?",
+      "choices": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A accounts for a factor of 2. The rest, 4, is 2², so the order in B is 2.",
+      "choiceExplanations": [
+        "A accounts for a factor of 2. The rest, 4, is 2², so the order in B is 2.",
+        "Then the rate would be multiplied by 16.",
+        "Then the rate would only double.",
+        "Then the rate would be multiplied by 4."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Divide 8 by the factor that comes from A.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-2-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-2",
+      "title": "Topic 5.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-2-q01",
+        "chem-5-2-q02",
+        "chem-5-2-q03"
+      ]
+    },
+    {
+      "id": "chem-5-2-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-2",
+      "title": "Introduction to Rate Law topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-2-q04",
+        "chem-5-2-q05",
+        "chem-5-2-q06",
+        "chem-5-2-q07",
+        "chem-5-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "orders": {
+      "id": "orders",
+      "title": "What the exponents say",
+      "section": "orders",
+      "topicId": "chem-5-2"
+    },
+    "data": {
+      "id": "data",
+      "title": "Compare two trials",
+      "section": "data",
+      "topicId": "chem-5-2"
+    },
+    "constant": {
+      "id": "constant",
+      "title": "Find k, with its units",
+      "section": "constant",
+      "topicId": "chem-5-2"
+    }
+  },
+  "assets": {}
+}

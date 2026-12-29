@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 5.2.
 
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-5-2",
@@ -89,6 +91,18 @@ export const lesson = {
           title: "Common trap",
           text: "Nationalism was not always democratic. Bismarck's unification was led by a conservative monarchy through war.",
         },
+        order(
+          "A century of revolutions",
+          "Tap the events in the order they happened.",
+          [
+            "Britain’s North American colonies declare independence",
+            "The French Revolution begins",
+            "Haiti becomes independent",
+            "Most of Spanish South America is independent",
+            "Germany is unified",
+          ],
+          "The dates are 1776, 1789, 1804, 1825, and 1871. Earlier revolutions gave later ones ideas, examples, or an opening.",
+        ),
       ],
       takeaway:
         "Nationalism created Italy and Germany and threatened multiethnic empires.",

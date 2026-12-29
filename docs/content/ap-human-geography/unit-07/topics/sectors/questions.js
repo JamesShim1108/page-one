@@ -1,0 +1,146 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const jobs = stimulus(
+  table(
+    "Share of workers in each sector (made up for practice)",
+    ["Country", "Primary", "Secondary", "Tertiary and above"],
+    [
+      ["A", "2%", "19%", "79%"],
+      ["B", "21%", "35%", "44%"],
+      ["C", "68%", "9%", "23%"],
+    ],
+  ),
+);
+
+export const bank = build("7.2", [
+  question(
+    "sectors",
+    1,
+    "easy",
+    "In which sector does a fisherman work?",
+    [
+      ["Secondary", "This makes things out of raw materials."],
+      ["Primary", null],
+      ["Tertiary", "This provides services."],
+      ["Quaternary", "This works with knowledge and information."],
+    ],
+    "A",
+    "The primary sector takes resources directly from the earth or the sea.",
+    "Does he take something from nature, make something, or serve someone?",
+  ),
+  question(
+    "sectors",
+    1,
+    "easy",
+    "In which sector does a worker in a car factory belong?",
+    [
+      ["Primary", "This would be mining the iron for the car."],
+      ["Tertiary", "This would be selling the car."],
+      ["Quinary", "This would be running the company at the top."],
+      ["Secondary", null],
+    ],
+    "C",
+    "The secondary sector turns raw materials into products.",
+    "What is being done to the materials?",
+  ),
+  question(
+    "containers",
+    1,
+    "easy",
+    "How have shipping containers changed world trade?",
+    [
+      ["They have made it much cheaper to move goods", null],
+      ["They have made goods heavier to move", "The boxes make goods easier to move."],
+      ["They can be used only on trains", "They move between ships, trains, and trucks."],
+      [
+        "They have made large ports by the sea unnecessary",
+        "Ports are busier than ever.",
+      ],
+    ],
+    "B",
+    "A crane can lift a whole box from a ship to a truck in a minute or two. Before, workers carried the goods by hand.",
+    "Think of how long it once took to empty a ship.",
+  ),
+  question(
+    "weber",
+    2,
+    "medium",
+    "According to Weber’s theory, where should a factory be if its raw materials are much heavier than its product?",
+    [
+      ["Near its customers", "This suits a product that gains weight."],
+      ["Halfway around the world", "This would raise the cost of transport."],
+      ["Near the raw materials", null],
+      ["In the capital city", "The theory is about cost and not politics."],
+    ],
+    "A",
+    "Copper ore is a common case. Most of it is waste rock, so it is processed near the mine.",
+    "Which would you want to carry a shorter distance: the heavy thing or the light one?",
+  ),
+  question(
+    "weber",
+    2,
+    "medium",
+    "Why are most soft drinks bottled close to the people who drink them?",
+    [
+      [
+        "The sugar in them comes from farms that are always nearby",
+        "Sugar is light and easy to ship.",
+      ],
+      ["Bottling plants need very few workers", "This does not explain where they are."],
+      ["Water can be found only in large cities", "It can be found nearly everywhere."],
+      ["Adding water makes the product heavier than what goes in", null],
+    ],
+    "C",
+    "Bottling is a bulk-gaining industry. It is cheaper to ship syrup than full bottles.",
+    "Compare the weight of the syrup with the weight of the bottles.",
+  ),
+  question(
+    "containers",
+    2,
+    "medium",
+    "What happens at a break-of-bulk point?",
+    [
+      ["A product is broken and thrown away", "“Break” does not mean damage."],
+      ["Goods move from one kind of transport to another", null],
+      ["A company divides into two smaller ones", "This is about business."],
+      [
+        "Workers stop for a meal and then return to the factory",
+        "The term is about freight.",
+      ],
+    ],
+    "D",
+    "At a port, cargo goes from a ship to trucks or trains. Cities and warehouses often grow there.",
+    "What happens when a ship reaches land?",
+  ),
+  question(
+    "sectors",
+    3,
+    "hard",
+    "Which country in the table is most likely in the periphery of the world economy?",
+    [
+      ["Country A", "Most of its workers are in services."],
+      ["Country B", "It has a large industrial sector."],
+      ["Country C", null],
+      ["All three are in the core", "Their economies are very different."],
+    ],
+    "A",
+    "In Country C, 68 percent of workers are in the primary sector, which is typical of poorer countries.",
+    "Look for the country with the most farmers.",
+    jobs,
+  ),
+  question(
+    "weber",
+    5,
+    "hard",
+    "A company moves its factory from Ohio to Vietnam, though shipping its goods now costs more. How does least cost theory explain this?",
+    [
+      ["Cheaper labor can outweigh the higher cost of transport", null],
+      ["Vietnam has many more customers for the product", "The product is shipped back."],
+      ["Transport is the only cost that matters", "Weber included labor as well."],
+      ["The company does not care about its costs", "It is trying to lower them."],
+    ],
+    "C",
+    "A firm looks for the lowest total cost, which includes transport, labor, and the gains from being near other firms.",
+    "What must have become cheaper by more than shipping rose?",
+  ),
+]);

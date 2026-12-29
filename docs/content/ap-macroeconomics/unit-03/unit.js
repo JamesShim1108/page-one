@@ -1,0 +1,52 @@
+// Unit metadata and the unit practice quiz. Topic order comes from each lesson.
+import { mix } from "../kit.js";
+
+export const unit = {
+  schemaVersion: 1,
+  id: "macro-3",
+  courseId: "macro",
+  number: 3,
+  title: "National Income and Price Determination",
+  period: "AP Exam weighting 17–27%",
+  status: "ready",
+  description:
+    "Build the AD–AS model curve by curve, and use it to explain recessions, inflation, and what governments do about them.",
+  quizzes: [
+    {
+      id: "macro-3-practice",
+      courseId: "macro",
+      unitId: "macro-3",
+      title: "Unit 3 mixed practice",
+      quizType: "unit",
+      selections: [
+        mix("3.1", [4]),
+        mix("3.2", [4]),
+        mix("3.3", [4]),
+        mix("3.4", [4]),
+        mix("3.5", [4]),
+        mix("3.6", [4]),
+        mix("3.7", [4]),
+        mix("3.8", [4]),
+        mix("3.9", [4]),
+        mix("3.1", [6]),
+        mix("3.2", [6]),
+        mix("3.3", [6]),
+        mix("3.4", [6]),
+        mix("3.5", [6]),
+        mix("3.6", [6]),
+        mix("3.7", [6]),
+        mix("3.8", [6]),
+        mix("3.9", [6]),
+        mix("3.1", [7]),
+        mix("3.2", [7]),
+        mix("3.3", [7]),
+        mix("3.4", [7]),
+        mix("3.5", [7]),
+        mix("3.6", [7]),
+        mix("3.7", [7]),
+        mix("3.8", [7]),
+        mix("3.9", [7]),
+      ],
+    },
+  ],
+};

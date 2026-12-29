@@ -1,0 +1,473 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-6",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 6,
+    "code": "8.6",
+    "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel."
+  },
+  "framework": null,
+  "contentRevision": "2d6e72f6cd9a0554",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcab-8-6",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 6,
+    "code": "8.6",
+    "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+    "period": "Unit 8",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcab-8-6-total-area",
+        "topicId": "calcab-8-6",
+        "term": "Total area",
+        "definition": "The sum of the areas of all of the regions, each counted as positive."
+      },
+      {
+        "id": "calcab-8-6-net-area",
+        "topicId": "calcab-8-6",
+        "term": "Net area",
+        "definition": "The result of an integral in which regions on opposite sides count with opposite signs."
+      }
+    ],
+    "sections": [
+      {
+        "id": "crossings",
+        "title": "Find every crossing",
+        "conceptTitle": "Find every crossing",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "y = x³ and y = x",
+            "alt": "The cubic and the line meet at x = −1, 0, and 1. From −1 to 0 the cubic is on top, and from 0 to 1 the line is on top. The two regions are shaded in different colors.",
+            "window": {
+              "x": [
+                -1.7,
+                1.7
+              ],
+              "y": [
+                -1.7,
+                1.7
+              ]
+            },
+            "height": 290,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "interactive": false,
+            "regions": [
+              {
+                "expr": "x^3",
+                "base": "x",
+                "from": -1,
+                "to": 0,
+                "color": 3
+              },
+              {
+                "expr": "x",
+                "base": "x^3",
+                "from": 0,
+                "to": 1
+              }
+            ],
+            "functions": [
+              {
+                "expr": "x^3",
+                "domain": [
+                  -1.18,
+                  1.18
+                ],
+                "color": 2
+              },
+              {
+                "expr": "x",
+                "domain": [
+                  -1.5,
+                  1.5
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "x³ = x gives x(x − 1)(x + 1) = 0, so the curves meet at −1, 0, and 1. From −1 to 0, the cubic is on top. From 0 to 1, the line is. The total area is 1/4 + 1/4 = 1/2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Three crossings make two regions. The number of integrals is one less than the number of crossings, unless the curves only touch and do not trade places."
+          }
+        ],
+        "takeaway": "One integral for each region."
+      },
+      {
+        "id": "absolute",
+        "title": "Or use an absolute value",
+        "conceptTitle": "Or use an absolute value",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "∫[a, b] |f(x) − g(x)| dx gives the total area in one line. By hand, you still have to split it. On a calculator, you can type it just as it is."
+          },
+          {
+            "type": "callout",
+            "title": "Inside, not outside",
+            "text": "|∫ (f − g) dx| is not the same. By then, the parts have already canceled."
+          }
+        ],
+        "takeaway": "The absolute value goes inside the integral."
+      },
+      {
+        "id": "signs",
+        "title": "What the plain integral tells you",
+        "conceptTitle": "What the plain integral tells you",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose that f is on top in a region of area 5, and g is on top in the next, of area 2. Then ∫ (f − g) dx = 5 − 2 = 3, and the total area is 7. If the plain integral is 0, the curves must cross, or be the same."
+          },
+          {
+            "type": "sort",
+            "title": "Net or total?",
+            "prompt": "What does each expression give, if the curves cross?",
+            "bins": [
+              "Total area",
+              "A net amount"
+            ],
+            "items": [
+              {
+                "text": "∫ |f(x) − g(x)| dx",
+                "bin": 0,
+                "why": "Nothing cancels."
+              },
+              {
+                "text": "∫ (f(x) − g(x)) dx",
+                "bin": 1,
+                "why": "Regions where g is on top count as negative."
+              },
+              {
+                "text": "The sum of ∫ (top − bottom) dx over each region",
+                "bin": 0,
+                "why": "Each piece is positive."
+              },
+              {
+                "text": "|∫ (f(x) − g(x)) dx|",
+                "bin": 1,
+                "why": "The canceling happens before the absolute value."
+              }
+            ]
+          },
+          {
+            "type": "order",
+            "title": "Find the total area when curves cross",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Set the curves equal, and find every crossing.",
+              "Test a point in each region.",
+              "Write one integral for each region, top minus bottom.",
+              "Add the areas."
+            ],
+            "why": "If the regions match, you can find one and double it. Say why they match."
+          }
+        ],
+        "takeaway": "Net can be zero. Total cannot, unless the curves are the same."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Look back",
+        "title": "The same idea, three times",
+        "body": "Displacement and distance. The net and the total area under a curve. The net and the total area between two curves.",
+        "transferQuestion": "What do the three pairs have in common?",
+        "feedback": "In each pair, the first is a plain integral, in which positive and negative parts cancel. The second is the integral of an absolute value, in which nothing does. If you can say which one a question wants, you have done the hard part."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-8",
+      "albert-8"
+    ],
+    "summary": "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel.",
+    "minutes": 7,
+    "learningGoals": [
+      "CHA-5.A Calculate areas in the plane using the definite integral."
+    ],
+    "bigIdea": "Split at every crossing, and make every piece positive.",
+    "context": "You have met this problem before, as total distance. It is the same idea in a new picture."
+  },
+  "bankPath": "calcab/banks/calcab-8-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-8",
+      "label": "Fiveable: AP Calculus Unit 8 overview",
+      "url": "https://fiveable.me/ap-calc/unit-8",
+      "note": "Checked for common mistakes, such as treating displacement as total distance."
+    },
+    {
+      "id": "albert-8",
+      "label": "Albert: AP Calculus AB Unit 8 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-ab-unit-8-cheat-sheet/",
+      "note": "Checked for coverage of the twelve AB topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

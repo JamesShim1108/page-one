@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
+import { keepShortMath } from "../docs/app/math/typeset.js";
 import { parseRoute } from "../docs/app/router.js";
 import { createContentStore } from "../docs/app/content-store.js";
 import {
@@ -204,6 +205,9 @@ test("routes reach the selection page and each test page", async () => {
   const files = {
     "catalog.json": await readGenerated("catalog.json"),
     "test-prep/index.json": index,
+    // A test page also reads its banks, to show what is due for review.
+    "test-prep/banks/rw.json": { items: [] },
+    "test-prep/banks/math.json": { items: [] },
   };
   const store = createContentStore({ fetchJson: async (path) => files[path] });
   assert.equal((await store.page("test-prep")).testPrep.tests.length, 4);
@@ -211,27 +215,26 @@ test("routes reach the selection page and each test page", async () => {
   assert.equal(await store.page("test-prep", "act"), null);
 });
 
-test("the selection page shows four cards, the scale note, and no affiliation", async () => {
+test("the selection page lists four tests, the scale note, and no affiliation", async () => {
   const index = await readGenerated("test-prep/index.json");
   const html = testPrepIndexPage({ testPrep: index });
   for (const id of ["psat89", "psat10", "psatnmsqt", "sat"])
     assert.ok(html.includes(`href="#/test-prep/${id}"`), id);
-  assert.equal(html.match(/class="tp-test-card"/g).length, 4);
+  assert.equal(html.match(/class="tp-test-row"/g).length, 4);
   assert.match(html, /240–1440/);
   assert.match(html, /400–1600/);
-  assert.match(html, /never shows a PSAT 8\/9 estimate as equal/);
+  assert.match(html, /do not compare a PSAT 8\/9 score with/);
   assert.match(html, /not affiliated with or endorsed by the College Board/);
-  assert.match(html, /\d+ practice items/);
+  assert.match(html, /\d+ questions/);
+  assert.equal(html.match(/tp-day-block/g).length, 5, "four modules and a break");
 
   const psat89 = testPrepTestPage({ testPrep: index, test: index.tests[0] });
   assert.match(psat89, /<h3>Geometry<\/h3>/);
   assert.doesNotMatch(psat89, /Circles|trigonometry/);
   const sat = testPrepTestPage({ testPrep: index, test: index.tests[3] });
   assert.match(sat, /Circles/);
-  assert.match(
-    sat,
-    /Command of Evidence<\/a><span class="muted"> \(Textual, Quantitative\)/,
-  );
+  assert.match(sat, /href="#\/test-skill\/sat\?skill=rw-command-of-evidence"/);
+  assert.match(sat, /href="#\/test-practice\/sat\?mode=smart"/);
   assert.match(
     sat,
     /href="#\/test-practice\/sat\?section=math&amp;mode=module"|href="#\/test-practice\/sat\?section=math&mode=module"/,
@@ -557,7 +560,7 @@ test("compiled banks strip verification and update counts", async () => {
     const source = fileURLToPath(new URL("docs/content/test-prep/", root));
     const target = join(temp, "test-prep");
     await mkdir(join(target, "items"), { recursive: true });
-    for (const file of ["tests.js", "taxonomy.js", "sources.js"])
+    for (const file of ["tests.js", "taxonomy.js", "sources.js", "guides.js", "words.js"])
       await copyFile(join(source, file), join(target, file));
     // Every passage must belong to an item, so the fixture build has none.
     await writeFile(join(target, "passages.js"), "export const passages = [];\n");
@@ -812,7 +815,10 @@ test("authored items fit their tests and never ship verification", async () => {
       );
     if (item.skillId === "math-circles") assert.deepEqual(item.tests, ["sat"]);
     for (const passage of [item.passage, ...(item.passages || [])].filter(Boolean)) {
-      assert.ok(passage.source.year <= 1930, `${passage.id} is public domain`);
+      assert.ok(
+        passage.source.year <= 1930 || passage.source.basis === "us-government-work",
+        `${passage.id} is public domain`,
+      );
       assert.match(passage.source.url, /^https:\/\/www\.gutenberg\.org\/ebooks\/\d+$/);
     }
     if (item.sectionId === "rw")
@@ -851,6 +857,9 @@ test("hidden wording never appears in another item's text", async () => {
       // Transition words such as "In fact," are common to many texts; seeing one
       // elsewhere does not reveal which transition a particular text needs.
       if (item.skillId === "rw-transitions") continue;
+      // The same holds for a one-word verb or pronoun form, such as "are": the
+      // answer depends on the sentence it sits in, not on the word itself.
+      if (item.skillId === "rw-form-structure-sense" && !/\s/.test(item.blank)) continue;
       // Whole words only: "possession" does not reveal a blank of "possess".
       const pattern = new RegExp(
         `(^|[^\\w])${item.blank.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^\\w])`,
@@ -1201,4 +1210,13 @@ test("test pages link to the full-length test only when it can be built", async 
     })),
   };
   assert.doesNotMatch(testPrepTestPage({ testPrep: index, test: notReady }), /mode=full/);
+});
+
+test("a short math statement does not break across lines", () => {
+  const shown = (text) => keepShortMath(text).replaceAll("\u00a0", "_");
+  assert.equal(shown("40x + 65y ≥ 1,800 and y ≥ 10"), "40x + 65y ≥ 1,800 and y_≥_10");
+  assert.equal(shown("If g(3) = 14, find"), "If g(3)_=_14, find");
+  // Longer expressions keep ordinary spaces so that they can still wrap.
+  for (const text of ["y = 7x − 2", "x = 3 + y", "2x + y = 17"])
+    assert.equal(shown(text), text);
 });

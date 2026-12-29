@@ -24,7 +24,7 @@
   font-size: var(--text-md);
 }
 .inspect-badges b {
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 .inspect-guide {
   margin: 24px 0 0;
@@ -55,7 +55,7 @@
   display: inline-block;
   min-width: 30px;
   color: var(--green);
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 .inspect-guide dd {
   margin: 8px 0 0;
@@ -78,9 +78,34 @@
   margin-bottom: 18px;
   line-height: 1.2;
 }
-.writing-invite > p:last-child {
-  margin: 16px 0 0;
-  font: 0.875rem/1.6 var(--mono);
+.writing-invite-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.writing-invite-list li {
+  border-top: 1px solid var(--line);
+}
+.writing-invite-list li > a,
+.writing-invite-list li:not(:has(a)) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.1rem 1rem;
+  padding: 0.85rem 0;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.writing-invite-list li > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.writing-invite-list span {
+  color: var(--muted);
+  font-size: var(--text-md);
+  font-weight: 500;
 }
 .guide-surface {
   padding: clamp(22px, 3vw, 36px);
@@ -109,7 +134,7 @@
   padding-bottom: 0;
 }
 .guide-timeline dt {
-  font: 1rem/1.6 var(--mono);
+  font: 1rem/1.6 var(--sans);
 }
 .guide-timeline dd {
   margin: 0;
@@ -180,7 +205,7 @@
   font-size: 3.25rem;
 }
 .writing-meta {
-  font: 1rem/1.6 var(--mono);
+  font: 1rem/1.6 var(--sans);
   color: var(--muted);
 }
 .writing-layout {
@@ -208,6 +233,19 @@
   font-size: 1.9rem;
   line-height: 1.25;
   margin-bottom: 16px;
+}
+.writing-help {
+  margin-top: 14px;
+}
+.writing-help summary {
+  min-height: 44px;
+  display: list-item;
+  align-content: center;
+  font-weight: 600;
+  cursor: pointer;
+}
+.writing-help > p {
+  margin: 4px 0 16px;
 }
 .writing-prompt-disclosure {
   display: none;
@@ -238,7 +276,7 @@
   padding-top: 10px;
 }
 .ape-steps b {
-  font: 600 0.9375rem/1.6 var(--mono);
+  font: 600 0.9375rem/1.6 var(--sans);
   display: block;
 }
 .ape-steps span {
@@ -524,7 +562,7 @@
   stroke-width: 2;
 }
 .network-nodes text {
-  font: 10px var(--mono);
+  font: 10px var(--sans);
   fill: var(--ink);
 }
 .network-place-grid {
@@ -653,7 +691,7 @@
 }
 .document-card dt {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: var(--text-xs);
 }
 .document-card dd {
@@ -760,4 +798,20 @@
   .document-card dl {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.frq-review-part {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.frq-your-answer {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--line-strong, var(--line));
+  background: var(--soft);
+  overflow-wrap: anywhere;
+}
+.frq-your-answer p:last-child {
+  margin-bottom: 0;
 }

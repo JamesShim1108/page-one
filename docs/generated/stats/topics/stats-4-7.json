@@ -1,0 +1,485 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-7",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How much longer? How much heavier? An interval for a difference answers with a range."
+  },
+  "framework": null,
+  "contentRevision": "cb1e6f4b7ec39107",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-4-7",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-4-7-two-sample-t-interval",
+        "topicId": "stats-4-7",
+        "term": "Two-sample t-interval",
+        "definition": "A confidence interval for the difference between the means of two populations, from independent samples."
+      },
+      {
+        "id": "stats-4-7-standard-error-of-x-x",
+        "topicId": "stats-4-7",
+        "term": "Standard error of x̄₁ − x̄₂",
+        "definition": "The estimated standard deviation of the difference, √(s₁²/n₁ + s₂²/n₂)."
+      },
+      {
+        "id": "stats-4-7-point-estimate",
+        "topicId": "stats-4-7",
+        "term": "Point estimate",
+        "definition": "The single best guess for a parameter. For a difference in means, it is x̄₁ − x̄₂."
+      }
+    ],
+    "sections": [
+      {
+        "id": "choose",
+        "title": "Two groups, or pairs?",
+        "conceptTitle": "Two groups, or pairs?",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Which interval?",
+            "prompt": "Can you draw a line from each value in one list to a partner in the other?",
+            "bins": [
+              "Two-sample t",
+              "One-sample t for paired differences"
+            ],
+            "items": [
+              {
+                "text": "80 cars are assigned at random to two kinds of gas, 40 each.",
+                "bin": 0,
+                "why": "No car is linked to another."
+              },
+              {
+                "text": "40 people drive the same car once with each kind of gas.",
+                "bin": 1,
+                "why": "Each driver gives a pair."
+              },
+              {
+                "text": "Random samples of nurses and of teachers report their sleep.",
+                "bin": 0,
+                "why": "The two samples are separate."
+              },
+              {
+                "text": "Each patient’s left eye gets one drop and the right eye another.",
+                "bin": 1,
+                "why": "The two eyes belong to one person."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The name to write is “two-sample t-interval for the difference between two population means.”"
+          }
+        ],
+        "takeaway": "No partners: two-sample t."
+      },
+      {
+        "id": "conditions",
+        "title": "Check both samples",
+        "conceptTitle": "Check both samples",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Randomization, the 10% condition for each sample, and the shape of each sample. If either n is below 30 and the populations are not known to be normal, look at both graphs for strong skewness and outliers. Two samples of 18 and 50 do not count as 68."
+          }
+        ],
+        "takeaway": "Everything twice."
+      },
+      {
+        "id": "build",
+        "title": "Build one",
+        "conceptTitle": "Build one",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sample 1 has a mean of 64, s₁ = 12, and n₁ = 36. Sample 2 has a mean of 56, s₂ = 15, and n₂ = 45. Technology gives 79.0 degrees of freedom and t* = 1.99 for 95% confidence."
+          },
+          {
+            "type": "order",
+            "title": "Five lines",
+            "prompt": "Put the work in order.",
+            "steps": [
+              "Point estimate: 64 − 56 = 8.",
+              "Standard error: √(144/36 + 225/45) = √9 = 3.",
+              "Margin of error: 1.99(3) = 5.97.",
+              "Interval: 8 ± 5.97.",
+              "Result: (2.0, 14.0)."
+            ],
+            "why": "0 is not in the interval. Topic 4.8 says what to do with this fact."
+          }
+        ],
+        "takeaway": "(x̄₁ − x̄₂) ± t*√(s₁²/n₁ + s₂²/n₂)."
+      },
+      {
+        "id": "df",
+        "title": "Degrees of freedom",
+        "conceptTitle": "Degrees of freedom",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The formula for the degrees of freedom is long, so let technology do it. The answer is often a decimal. It always falls between the smaller of n₁ − 1 and n₂ − 1 and the sum n₁ + n₂ − 2. If you have no technology, use the smaller value. The interval will be slightly too wide, which is the safe direction."
+          }
+        ],
+        "takeaway": "From technology, or the smaller n − 1."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Compare",
+        "title": "Why pair at all?",
+        "body": "Two studies compare running shoes. In one, 40 runners wear both kinds. In the other, 80 runners are split into two groups.",
+        "transferQuestion": "Which study will probably give the narrower interval, and why?",
+        "feedback": "Probably the paired one. Runners differ greatly in speed, and in the second study this variation goes into both groups. When each runner is compared with himself or herself, the differences between runners drop out, so the standard error is usually smaller."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "How much longer? How much heavier? An interval for a difference answers with a range.",
+    "minutes": 6,
+    "learningGoals": [
+      "4.7.A Identify an appropriate confidence interval procedure for the difference between two population means.",
+      "4.7.B Verify the conditions.",
+      "4.7.C Calculate the interval.",
+      "4.7.D Calculate the standard error and margin of error."
+    ],
+    "bigIdea": "Difference ± t* × standard error, for two independent groups.",
+    "context": "Same form as always. The new parts are the standard error and the degrees of freedom."
+  },
+  "bankPath": "stats/banks/stats-4-7.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Statistics Unit 4 review",
+      "url": "https://fiveable.me/ap-stats/unit-4",
+      "note": "Checked for common mistakes, such as treating matched pairs as two independent samples."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Statistics Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 10 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {}
+}

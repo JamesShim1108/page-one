@@ -1,0 +1,156 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const goals = stimulus(
+  table(
+    "X = number of goals that a team scores in a random game (made up for practice)",
+    ["x", "P(X = x)"],
+    [
+      ["0", "0.15"],
+      ["1", "0.30"],
+      ["2", "0.28"],
+      ["3", "k"],
+      ["4", "0.09"],
+    ],
+  ),
+);
+
+export const bank = build("2.8", [
+  question(
+    "distribution",
+    3,
+    "easy",
+    "What is the value of k?",
+    [
+      ["0.27", "This is the total for 3 and 4 together."],
+      ["0.18", null],
+      ["0.20", "The five values are not equally likely."],
+      ["0.82", "This is the sum of the other four."],
+    ],
+    "A",
+    "1 − (0.15 + 0.30 + 0.28 + 0.09) = 0.18.",
+    "What must all of the probabilities add up to?",
+    goals,
+  ),
+  question(
+    "what-is-it",
+    4,
+    "easy",
+    "Which is a discrete random variable?",
+    [
+      ["The number of cars that pass a school in an hour", null],
+      ["The height of a randomly chosen tree", "This can be any number in a range."],
+      ["The time that it takes to run a mile", "This can be any number in a range."],
+      ["The color of a randomly chosen car", "This is not a number."],
+    ],
+    "C",
+    "It is a count, so its values can be listed.",
+    "Look for something that you count.",
+  ),
+  question(
+    "cumulative",
+    3,
+    "easy",
+    "What is P(X ≤ 1) for the team?",
+    [
+      ["0.30", "This is P(X = 1). Include 0 as well."],
+      ["0.15", "This is P(X < 1)."],
+      ["0.55", "This is P(X > 1)."],
+      ["0.45", null],
+    ],
+    "A",
+    "P(X = 0) + P(X = 1) = 0.15 + 0.30.",
+    "“At most 1” includes 0 and 1.",
+    goals,
+  ),
+  question(
+    "cumulative",
+    3,
+    "medium",
+    "What is the probability that the team scores at least 2 goals?",
+    [
+      ["0.28", "This is exactly 2."],
+      ["0.27", "This is more than 2."],
+      ["0.55", null],
+      ["0.73", "This is at most 2."],
+    ],
+    "B",
+    "1 − P(X ≤ 1) = 1 − 0.45 = 0.55.",
+    "What is the complement of “at least 2”?",
+    goals,
+  ),
+  question(
+    "distribution",
+    3,
+    "medium",
+    "Let X be the number of heads in two flips of a fair coin. What is P(X = 1)?",
+    [
+      ["1/4", "This is the probability of one order, such as heads and then tails."],
+      ["1/3", "The three values are not equally likely."],
+      ["1/2", null],
+      ["3/4", "This is the probability of at least one head."],
+    ],
+    "B",
+    "Two of the four equally likely outcomes, HT and TH, have one head.",
+    "List all four outcomes.",
+  ),
+  question(
+    "what-is-it",
+    4,
+    "medium",
+    "A game pays $5 if a die shows a 6 and nothing if it does not. Let W be the amount paid. Which statement about W is correct?",
+    [
+      [
+        "W has six possible values, one for each side of the die.",
+        "W is the amount paid, and only two amounts are possible.",
+      ],
+      ["W has two possible values, 0 and 5, that are not equally likely.", null],
+      [
+        "W is not a random variable, because the die decides the amount.",
+        "This is just what makes it random.",
+      ],
+      [
+        "W has two possible values, 0 and 5, with a probability of 1/2 each.",
+        "Only one side of the six pays.",
+      ],
+    ],
+    "D",
+    "P(W = 5) = 1/6, and P(W = 0) = 5/6.",
+    "What are the possible amounts, and how often does each happen?",
+  ),
+  question(
+    "cumulative",
+    3,
+    "hard",
+    "For a random variable Y with whole-number values, P(Y ≤ 3) = 0.70 and P(Y ≤ 4) = 0.85. What is P(Y = 4)?",
+    [
+      ["0.15", null],
+      ["0.85", "This includes every value up to 4."],
+      ["0.30", "This is P(Y > 3)."],
+      ["0.60", "This multiplies the two."],
+    ],
+    "C",
+    "The only difference between the two is the value 4: 0.85 − 0.70.",
+    "What does the second include that the first does not?",
+  ),
+  question(
+    "distribution",
+    4,
+    "hard",
+    "A student makes a probability distribution with values 1, 2, 3, and 4 and P(X = x) = x/10. Is it valid?",
+    [
+      ["No, because the probabilities are not equal.", "They do not have to be."],
+      [
+        "No, because a probability cannot depend on x.",
+        "A rule may give the probabilities.",
+      ],
+      [
+        "Yes, because each value of x is less than 10.",
+        "This is not enough. Check the sum.",
+      ],
+      ["Yes, because each is from 0 to 1 and they add to 1.", null],
+    ],
+    "C",
+    "0.1 + 0.2 + 0.3 + 0.4 = 1.",
+    "Work out the four probabilities, and check two things.",
+  ),
+]);

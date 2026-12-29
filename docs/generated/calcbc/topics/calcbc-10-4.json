@@ -1,0 +1,493 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 4,
+    "code": "10.4",
+    "title": "Integral Test for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "A series is a staircase, and an integral is a ramp. If one goes to infinity, so does the other."
+  },
+  "framework": null,
+  "contentRevision": "9c8cb68b9ac4897f",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-4",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 4,
+    "code": "10.4",
+    "title": "Integral Test for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-4-integral-test",
+        "topicId": "calcbc-10-4",
+        "term": "Integral test",
+        "definition": "If f is positive, continuous, and decreasing, then Σ f(n) and the improper integral of f both converge or both diverge."
+      },
+      {
+        "id": "calcbc-10-4-improper-integral",
+        "topicId": "calcbc-10-4",
+        "term": "Improper integral",
+        "definition": "An integral with an infinite limit or an integrand that has no bound, found with a limit."
+      }
+    ],
+    "sections": [
+      {
+        "id": "picture",
+        "title": "Rectangles and a curve",
+        "conceptTitle": "Rectangles and a curve",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Each rectangle has a width of 1 and a height of 1/n",
+            "alt": "The curve y = 1/x from x = 1 to x = 7, with six rectangles of width 1 whose left tops touch the curve. The rectangles cover all of the area under the curve and a little more.",
+            "window": {
+              "x": [
+                0,
+                7.6
+              ],
+              "y": [
+                -0.1,
+                1.2
+              ]
+            },
+            "height": 260,
+            "ticks": {
+              "x": 1,
+              "y": 0.5
+            },
+            "interactive": false,
+            "functions": [
+              {
+                "expr": "1/x",
+                "domain": [
+                  0.85,
+                  7.4
+                ],
+                "label": "y = 1/x",
+                "labelAt": 1.35
+              }
+            ],
+            "rectangles": [
+              {
+                "expr": "1/x",
+                "from": 1,
+                "to": 7,
+                "count": 6,
+                "rule": "left"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The rectangles have areas 1, 1/2, 1/3, and so on. Together they are 1 + 1/2 + 1/3 + ⋯. They cover more than the area under y = 1/x, and that area is infinite. So the sum is infinite too."
+          },
+          {
+            "type": "paragraph",
+            "text": "Slide the rectangles one step to the left, and they fit under the curve. That is how a finite integral shows that a sum is finite."
+          }
+        ],
+        "takeaway": "Same shape, same fate."
+      },
+      {
+        "id": "conditions",
+        "title": "Check three things first",
+        "conceptTitle": "Check three things first",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The function f, with f(n) = aₙ, must be positive, continuous, and decreasing, at least from some point on. On the exam, you have to say so."
+          },
+          {
+            "type": "order",
+            "title": "Test Σ[n = 1, ∞] 1/(n² + 1)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Let f(x) = 1/(x² + 1).",
+              "Say that f is positive, continuous, and decreasing for x ≥ 1.",
+              "Write lim[b → ∞] ∫[1, b] 1/(x² + 1) dx.",
+              "Find it: lim[b → ∞] (arctan b − arctan 1) = π/2 − π/4 = π/4.",
+              "Conclude: the integral converges, so the series converges."
+            ],
+            "why": "The conditions come before the integral."
+          },
+          {
+            "type": "callout",
+            "title": "π/4 is not the sum",
+            "text": "The integral tells you that the series converges. It does not tell you what it converges to. The rectangles and the area are close but not equal."
+          }
+        ],
+        "takeaway": "Positive, continuous, decreasing."
+      },
+      {
+        "id": "when",
+        "title": "When to use it",
+        "conceptTitle": "When to use it",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use this test when you can see an antiderivative. A good sign is a function with its derivative beside it, such as 1/(x ln x) or xe^(−x²)."
+          },
+          {
+            "type": "sort",
+            "title": "What does the integral say?",
+            "prompt": "Each integral goes from 2 to infinity.",
+            "bins": [
+              "Converges",
+              "Diverges"
+            ],
+            "items": [
+              {
+                "text": "Σ 1/(n ln n)",
+                "bin": 1,
+                "why": "ln(ln x) grows without limit."
+              },
+              {
+                "text": "Σ 1/(n(ln n)²)",
+                "bin": 0,
+                "why": "−1/(ln x) goes to 0."
+              },
+              {
+                "text": "Σ n/(n² + 1)",
+                "bin": 1,
+                "why": "(1/2)ln(x² + 1) grows without limit."
+              },
+              {
+                "text": "Σ ne^(−n²)",
+                "bin": 0,
+                "why": "−(1/2)e^(−x²) goes to 0."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Is there an easy antiderivative?"
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Between two bounds",
+        "body": "Suppose that f meets the conditions, f(1) = 2, and ∫[1, ∞] f(x) dx = 3.",
+        "transferQuestion": "What can you say about Σ[n = 1, ∞] f(n)?",
+        "feedback": "The rectangles cover the area, so the sum is at least 3. Without the first rectangle, they fit under the curve, so the sum is at most 2 + 3 = 5."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "A series is a staircase, and an integral is a ramp. If one goes to infinity, so does the other.",
+    "minutes": 7,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "If f is positive, continuous, and decreasing, then Σ f(n) and ∫ f(x) dx do the same thing.",
+    "context": "In Topic 6.13, you learned to find improper integrals. Now they pay off."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

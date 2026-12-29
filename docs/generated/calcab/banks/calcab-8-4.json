@@ -1,0 +1,612 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-8",
+    "courseId": "calcab",
+    "number": 8,
+    "title": "Applications of Integration",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "quizzes": [
+      {
+        "id": "calcab-8-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-8",
+        "title": "Unit 8 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-5",
+            "questionIds": [
+              "calcab-8-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-6",
+            "questionIds": [
+              "calcab-8-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-8",
+            "questionIds": [
+              "calcab-8-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-10",
+            "questionIds": [
+              "calcab-8-10-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-8-2",
+            "questionIds": [
+              "calcab-8-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-8-4",
+            "questionIds": [
+              "calcab-8-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-9",
+            "questionIds": [
+              "calcab-8-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-11",
+            "questionIds": [
+              "calcab-8-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-8-3",
+            "questionIds": [
+              "calcab-8-3-q05"
+            ]
+          },
+          {
+            "topicId": "calcab-8-7",
+            "questionIds": [
+              "calcab-8-7-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-12",
+            "questionIds": [
+              "calcab-8-12-q07"
+            ]
+          },
+          {
+            "topicId": "calcab-8-1",
+            "questionIds": [
+              "calcab-8-1-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-8-1-quiz",
+        "title": "Finding the Average Value of a Function on an Interval topic quiz"
+      },
+      {
+        "id": "calcab-8-2-quiz",
+        "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals topic quiz"
+      },
+      {
+        "id": "calcab-8-3-quiz",
+        "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts topic quiz"
+      },
+      {
+        "id": "calcab-8-4-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz"
+      },
+      {
+        "id": "calcab-8-5-quiz",
+        "title": "Finding the Area Between Curves Expressed as Functions of y topic quiz"
+      },
+      {
+        "id": "calcab-8-6-quiz",
+        "title": "Finding the Area Between Curves That Intersect at More Than Two Points topic quiz"
+      },
+      {
+        "id": "calcab-8-7-quiz",
+        "title": "Volumes with Cross Sections: Squares and Rectangles topic quiz"
+      },
+      {
+        "id": "calcab-8-8-quiz",
+        "title": "Volumes with Cross Sections: Triangles and Semicircles topic quiz"
+      },
+      {
+        "id": "calcab-8-9-quiz",
+        "title": "Volume with Disc Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-10-quiz",
+        "title": "Volume with Disc Method: Revolving Around Other Axes topic quiz"
+      },
+      {
+        "id": "calcab-8-11-quiz",
+        "title": "Volume with Washer Method: Revolving Around the x- or y-Axis topic quiz"
+      },
+      {
+        "id": "calcab-8-12-quiz",
+        "title": "Volume with Washer Method: Revolving Around Other Axes topic quiz"
+      }
+    ],
+    "topicCount": 12,
+    "firstTopic": {
+      "id": "calcab-8-1",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "order": 1,
+      "code": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "period": "Unit 8",
+      "status": "ready",
+      "summary": "How do you average infinitely many numbers? Level out the area."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-8-frq-1",
+        "title": "One region, three questions",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-8-frq-2",
+        "title": "Back and forth",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcab-8-4",
+    "courseId": "calcab",
+    "unitId": "calcab-8",
+    "order": 4,
+    "code": "8.4",
+    "title": "Finding the Area Between Curves Expressed as Functions of x",
+    "period": "Unit 8",
+    "status": "ready",
+    "summary": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one."
+  },
+  "framework": null,
+  "contentRevision": "105b4a97024b3be8",
+  "questions": [
+    {
+      "id": "calcab-8-4-q01",
+      "topicId": "calcab-8-4",
+      "concept": "top-bottom",
+      "difficulty": "easy",
+      "skill": "notation",
+      "prompt": "The graph of f lies above the graph of g for a ≤ x ≤ b. Which integral gives the area between them?",
+      "choices": [
+        "∫[a, b] (g(x) − f(x)) dx",
+        "∫[a, b] (f(x) − g(x)) dx",
+        "∫[a, b] f(x) dx − g(x)",
+        "∫[a, b] f(x)g(x) dx"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At each x, the height of the region is top minus bottom.",
+      "choiceExplanations": [
+        "This gives the negative of the area.",
+        "At each x, the height of the region is top minus bottom.",
+        "g has to be inside an integral as well.",
+        "The height of the region is a difference and not a product."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is the height of a thin strip at x?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Communication and notation",
+      "skillCode": "4"
+    },
+    {
+      "id": "calcab-8-4-q02",
+      "topicId": "calcab-8-4",
+      "concept": "limits",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "The curves y = x² and y = 2x meet at which values of x?",
+      "choices": [
+        "0 and 4",
+        "1 and 2",
+        "−2 and 2",
+        "0 and 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x² = 2x gives x(x − 2) = 0, so x = 0 or x = 2.",
+      "choiceExplanations": [
+        "4 is the y-coordinate of the second point.",
+        "At x = 1, the values are 1 and 2.",
+        "At x = −2, the values are 4 and −4.",
+        "x² = 2x gives x(x − 2) = 0, so x = 0 or x = 2."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Set the two expressions equal. Do not divide by x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-4-q03",
+      "topicId": "calcab-8-4",
+      "concept": "top-bottom",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the area of the shaded region?",
+      "choices": [
+        "4/3",
+        "4",
+        "2",
+        "8/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The integral of 2x − x² from 0 to 2 is 4 − 8/3 = 4/3.",
+      "choiceExplanations": [
+        "The integral of 2x − x² from 0 to 2 is 4 − 8/3 = 4/3.",
+        "This is the area under the line from 0 to 2.",
+        "This is the width of the region.",
+        "This is the area under the parabola from 0 to 2."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The line is on top. Integrate 2x − x².",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "graph",
+          "caption": "The region between y = 2x and y = x²",
+          "alt": "The line y = 2x and the parabola y = x squared meet at (0, 0) and (2, 4). The region between them, with the line on top, is shaded.",
+          "window": {
+            "x": [
+              -0.8,
+              3
+            ],
+            "y": [
+              -0.8,
+              5
+            ]
+          },
+          "height": 260,
+          "ticks": {
+            "x": 1,
+            "y": 1
+          },
+          "regions": [
+            {
+              "expr": "2x",
+              "base": "x^2",
+              "from": 0,
+              "to": 2
+            }
+          ],
+          "functions": [
+            {
+              "expr": "2x",
+              "domain": [
+                -0.4,
+                2.4
+              ]
+            },
+            {
+              "expr": "x^2",
+              "domain": [
+                -0.8,
+                2.2
+              ],
+              "color": 2
+            }
+          ],
+          "points": [
+            {
+              "at": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": [
+                2,
+                4
+              ],
+              "label": "(2, 4)",
+              "position": "e"
+            }
+          ]
+        }
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-4-q04",
+      "topicId": "calcab-8-4",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the area of the region between y = 4 − x² and the x-axis?",
+      "choices": [
+        "16/3",
+        "16",
+        "32/3",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The curve meets the axis at −2 and 2. The integral of 4 − x² from −2 to 2 is 16 − 16/3 = 32/3.",
+      "choiceExplanations": [
+        "This is only the right half of the region.",
+        "This is the area of a rectangle around the region.",
+        "The curve meets the axis at −2 and 2. The integral of 4 − x² from −2 to 2 is 16 − 16/3 = 32/3.",
+        "The curve is above the axis between −2 and 2."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find where 4 − x² = 0 first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-4-q05",
+      "topicId": "calcab-8-4",
+      "concept": "top-bottom",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What is the area of the region between y = eˣ and y = 1 from x = 0 to x = 2?",
+      "choices": [
+        "e² − 1",
+        "e² + 1",
+        "e² − 2",
+        "e² − 3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The integral of eˣ − 1 is eˣ − x. From 0 to 2, this is (e² − 2) − 1 = e² − 3.",
+      "choiceExplanations": [
+        "This is the area under eˣ, down to the x-axis.",
+        "The line y = 1 takes area away.",
+        "The integral of eˣ from 0 to 2 is e² − 1.",
+        "The integral of eˣ − 1 is eˣ − x. From 0 to 2, this is (e² − 2) − 1 = e² − 3."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Top minus bottom is eˣ − 1.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-4-q06",
+      "topicId": "calcab-8-4",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The region between y = x² and y = x + 2 has which area?",
+      "choices": [
+        "3/2",
+        "9/2",
+        "10/3",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The curves meet at −1 and 2. The integral of x + 2 − x² from −1 to 2 is 10/3 − (−7/6) = 9/2.",
+      "choiceExplanations": [
+        "Check the limits, which are −1 and 2.",
+        "The curves meet at −1 and 2. The integral of x + 2 − x² from −1 to 2 is 10/3 − (−7/6) = 9/2.",
+        "This is only the part from 0 to 2.",
+        "Half of this would be right. Check the arithmetic."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Solve x² = x + 2 for the limits. The line is on top.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcab-8-4-q07",
+      "topicId": "calcab-8-4",
+      "concept": "below",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "Both f and g are negative on [1, 4], and f(x) > g(x). Which expression gives the area between their graphs?",
+      "choices": [
+        "∫[1, 4] (g(x) − f(x)) dx",
+        "∫[1, 4] (f(x) + g(x)) dx",
+        "∫[1, 4] f(x) dx − ∫[1, 4] g(x) dx",
+        "∫[1, 4] f(x)g(x) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The distance between two graphs is top minus bottom, wherever the x-axis is. The integral of f − g can be split into two.",
+      "choiceExplanations": [
+        "This is negative, since g is below f.",
+        "This adds two negative values.",
+        "The distance between two graphs is top minus bottom, wherever the x-axis is. The integral of f − g can be split into two.",
+        "The height of the region is a difference and not a product."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Does moving both graphs up by 100 change the area between them?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-4-q08",
+      "topicId": "calcab-8-4",
+      "concept": "below",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For which value of k > 0 does the region between y = kx and y = x² have an area of 36?",
+      "choices": [
+        "6",
+        "12",
+        "3",
+        "36"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The curves meet at 0 and k. The area is k³/2 − k³/3 = k³/6. Setting this equal to 36 gives k³ = 216, and k = 6.",
+      "choiceExplanations": [
+        "The curves meet at 0 and k. The area is k³/2 − k³/3 = k³/6. Setting this equal to 36 gives k³ = 216, and k = 6.",
+        "The area is k³/6, and 12³/6 is 288.",
+        "The area would be 27/6 = 4.5.",
+        "This is the area and not k."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the area in terms of k first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "calcab-8-4-quick",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-4",
+      "title": "Topic 8.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "calcab-8-4-q01",
+        "calcab-8-4-q02",
+        "calcab-8-4-q03"
+      ]
+    },
+    {
+      "id": "calcab-8-4-quiz",
+      "courseId": "calcab",
+      "unitId": "calcab-8",
+      "topicId": "calcab-8-4",
+      "title": "Finding the Area Between Curves Expressed as Functions of x topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "calcab-8-4-q04",
+        "calcab-8-4-q05",
+        "calcab-8-4-q06",
+        "calcab-8-4-q07",
+        "calcab-8-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "top-bottom": {
+      "id": "top-bottom",
+      "title": "Top minus bottom",
+      "section": "top-bottom",
+      "topicId": "calcab-8-4"
+    },
+    "limits": {
+      "id": "limits",
+      "title": "Where does it begin and end?",
+      "section": "limits",
+      "topicId": "calcab-8-4"
+    },
+    "below": {
+      "id": "below",
+      "title": "Below the axis",
+      "section": "below",
+      "topicId": "calcab-8-4"
+    }
+  },
+  "assets": {}
+}

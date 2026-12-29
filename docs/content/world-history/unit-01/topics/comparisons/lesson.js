@@ -1,5 +1,7 @@
 // Edit lesson text here. IDs are permanent because review links and saved attempts use them.
 
+import { sort } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-1-7",
@@ -40,6 +42,34 @@ export const lesson = {
           type: "paragraph",
           text: "Maya and Hausa city-states show that shared cultural traditions did not require permanent political unity. Mali and Great Zimbabwe show that African societies also built substantial centralized states. Select cases that support a qualified claim rather than turning a regional tendency into an absolute rule.",
         },
+        sort(
+          "How did each state govern?",
+          "Recall Topics 1.1 and 1.4. Match each method to the state that is known for it.",
+          ["Song China", "Inca Empire", "Mexica Empire"],
+          [
+            [
+              "Officials earn posts by passing exams on Confucian texts",
+              0,
+              "The Song expanded the civil service examinations.",
+            ],
+            ["Subjects owe rotating labor to the state", 1, "This is the mit’a."],
+            [
+              "Conquered city-states send goods as tribute",
+              2,
+              "The Mexica drew wealth from tribute and often left local rulers in place.",
+            ],
+            [
+              "Officials keep records on knotted cords",
+              1,
+              "The Inca used cords called khipu instead of a writing system.",
+            ],
+            [
+              "A large, educated bureaucracy runs the empire",
+              0,
+              "The scholar-gentry staffed the Song government.",
+            ],
+          ],
+        ),
       ],
       takeaway:
         "Name the category, give evidence for each society, and explain the relationship.",

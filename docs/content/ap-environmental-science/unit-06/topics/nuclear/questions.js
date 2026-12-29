@@ -1,0 +1,148 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const samples = stimulus(
+  table(
+    "A radioactive sample (made up for practice)",
+    ["Time (years)", "Mass left (g)"],
+    [
+      ["0", "160"],
+      ["12", "80"],
+      ["24", "40"],
+      ["36", "20"],
+    ],
+  ),
+);
+
+export const bank = build("6.6", [
+  question(
+    "fission",
+    1,
+    "easy",
+    "What happens in nuclear fission?",
+    [
+      [
+        "Two small atoms join to make a larger one.",
+        "This is fusion, which happens in the sun.",
+      ],
+      ["A large atom splits and releases heat.", null],
+      ["Uranium burns with oxygen.", "Nothing is burned in a reactor."],
+      ["Water breaks into hydrogen and oxygen.", "This is electrolysis."],
+    ],
+    "A",
+    "A neutron strikes uranium-235. The atom splits and releases heat and more neutrons.",
+    "Think of the word “fissure,” a split or crack.",
+  ),
+  question(
+    "fission",
+    1,
+    "easy",
+    "What do control rods do in a reactor?",
+    [
+      ["They hold the uranium fuel.", "Fuel rods do this."],
+      ["They carry heat to the turbine.", "The coolant carries heat."],
+      ["They store radioactive waste.", "Waste is stored elsewhere."],
+      ["They absorb neutrons and slow the reaction.", null],
+    ],
+    "C",
+    "With fewer free neutrons, fewer atoms split.",
+    "What keeps the chain reaction going?",
+  ),
+  question(
+    "judge",
+    1,
+    "medium",
+    "Which is an environmental advantage of nuclear power over coal?",
+    [
+      ["It releases no air pollutants while it runs.", null],
+      ["It produces no waste.", "It produces radioactive waste."],
+      ["It uses a renewable fuel.", "Uranium is nonrenewable."],
+      [
+        "It releases no heat into rivers.",
+        "It causes thermal pollution, as coal plants do.",
+      ],
+    ],
+    "B",
+    "Fission burns nothing, so no carbon dioxide, sulfur dioxide, or particulates are released.",
+    "What does burning coal put into the air?",
+  ),
+  question(
+    "judge",
+    1,
+    "medium",
+    "Why is the waste from nuclear plants hard to dispose of?",
+    [
+      ["It turns into a gas at room temperature.", "Used fuel is solid."],
+      ["It weighs more than all of the coal ash in the world.", "Its mass is small."],
+      ["It stays radioactive for thousands of years.", null],
+      ["It can be used as fertilizer only once.", "It must never be used in this way."],
+    ],
+    "A",
+    "Storage sites must keep people and groundwater safe for a very long time.",
+    "Think about how long it stays dangerous.",
+  ),
+  question(
+    "halflife",
+    6,
+    "medium",
+    "What is the half-life of the sample?",
+    [
+      ["80 years", "80 is a mass in grams."],
+      ["24 years", "After 24 years, a quarter is left, so two half-lives have passed."],
+      ["36 years", "This is three half-lives."],
+      ["12 years", null],
+    ],
+    "B",
+    "The mass falls from 160 g to 80 g in 12 years, and it halves again in the next 12.",
+    "How long does it take for half of the mass to decay?",
+    samples,
+  ),
+  question(
+    "halflife",
+    6,
+    "medium",
+    "How much of the sample will be left after 60 years?",
+    [
+      ["0 g", "The mass is halved each time and does not reach zero."],
+      ["5 g", null],
+      ["10 g", "This is the mass after 48 years."],
+      ["32 g", "This is 160 ÷ 5. Halve the mass five times."],
+    ],
+    "A",
+    "60 ÷ 12 = 5 half-lives. 160 → 80 → 40 → 20 → 10 → 5 g.",
+    "How many half-lives are there in 60 years?",
+    samples,
+  ),
+  question(
+    "judge",
+    1,
+    "medium",
+    "What caused the release of radiation at Fukushima in 2011?",
+    [
+      [
+        "A mistake during a test of the reactor",
+        "This was part of the cause at Chernobyl.",
+      ],
+      ["A fire in a coal mine", "No coal was involved."],
+      ["A tsunami that cut off power for cooling", null],
+      ["A leak from a ship that carried uranium", "This did not happen there."],
+    ],
+    "B",
+    "Without cooling, the fuel overheated, and explosions damaged the buildings.",
+    "What natural disaster struck Japan that year?",
+  ),
+  question(
+    "halflife",
+    6,
+    "hard",
+    "Waste from a hospital must fall to 1/8 of its first level of radioactivity before it can be thrown away. Its half-life is 6 hours. How long must it be stored?",
+    [
+      ["18 hours", null],
+      ["12 hours", "After 12 hours, 1/4 is left."],
+      ["24 hours", "After 24 hours, 1/16 is left."],
+      ["48 hours", "This multiplies 6 by 8. Count the half-lives."],
+    ],
+    "D",
+    "1/8 = 1/2 × 1/2 × 1/2, so three half-lives must pass. 3 × 6 = 18 hours.",
+    "How many times must you halve 1 to get 1/8?",
+  ),
+]);

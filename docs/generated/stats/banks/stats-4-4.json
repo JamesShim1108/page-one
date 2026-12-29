@@ -1,0 +1,607 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-4",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Before any calculation, a test needs four sentences. They are worth points by themselves."
+  },
+  "framework": null,
+  "contentRevision": "3346479b3a8e01a4",
+  "questions": [
+    {
+      "id": "stats-4-4-q01",
+      "topicId": "stats-4-4",
+      "concept": "procedure",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "A company wants to know whether the mean weight of its cereal boxes is less than the 500 grams on the label. It weighs a random sample of 40. Which test fits?",
+      "choices": [
+        "A one-sample z-test for a proportion",
+        "A one-sample t-test for a mean",
+        "A two-sample t-test for a difference in means",
+        "A chi-square test for homogeneity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are one sample, one quantitative variable, and an unknown σ.",
+      "choiceExplanations": [
+        "Weight is a quantitative variable.",
+        "There are one sample, one quantitative variable, and an unknown σ.",
+        "There is only one sample.",
+        "Weight is not categorical."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many samples are there? Is the variable a number or a category?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-q02",
+      "topicId": "stats-4-4",
+      "concept": "hypotheses",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "What are the hypotheses for the cereal question?",
+      "choices": [
+        "H₀: μ < 500 and Hₐ: μ = 500",
+        "H₀: x̄ = 500 and Hₐ: x̄ < 500",
+        "H₀: μ = 500 and Hₐ: μ ≠ 500",
+        "H₀: μ = 500 and Hₐ: μ < 500"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The null has the equal sign. The alternative shows what the company wants to find out.",
+      "choiceExplanations": [
+        "The equal sign belongs in the null.",
+        "Hypotheses are about the population and use μ.",
+        "The company asks only whether it is less.",
+        "The null has the equal sign. The alternative shows what the company wants to find out."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which symbol stands for the population mean? Which direction is the question about?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-q03",
+      "topicId": "stats-4-4",
+      "concept": "paired",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "Which design gives matched pairs?",
+      "choices": [
+        "30 people who each taste both drinks",
+        "One sample of 50 people who are weighed once",
+        "60 people assigned at random to two groups of 30",
+        "Two random samples from two different cities"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each person gives two values that belong together.",
+      "choiceExplanations": [
+        "Each person gives two values that belong together.",
+        "This has no pairs.",
+        "The groups are independent.",
+        "These are independent samples."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "In which one does each value have a partner?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-q04",
+      "topicId": "stats-4-4",
+      "concept": "paired",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "Twins are used in a study. One twin in each of 32 pairs takes a new vitamin, chosen at random. The researchers want to know whether it raises energy. With differences of vitamin − no vitamin, what is the alternative hypothesis?",
+      "choices": [
+        "Hₐ: μd = 0",
+        "Hₐ: μd < 0",
+        "Hₐ: μd > 0",
+        "Hₐ: x̄d > 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "If the vitamin raises energy, vitamin − no vitamin is positive on average.",
+      "choiceExplanations": [
+        "This would mean no effect.",
+        "This would mean that the vitamin lowers energy.",
+        "If the vitamin raises energy, vitamin − no vitamin is positive on average.",
+        "Hypotheses use the parameter μd."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which sign would the differences have if the vitamin worked?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-q05",
+      "topicId": "stats-4-4",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A random sample of 12 wait times has no outliers and is roughly symmetric. The store served 5,000 people that week. Are the conditions for a t-test met?",
+      "choices": [
+        "No, because 12 is less than 30",
+        "No, because σ is unknown",
+        "Yes, because 12 is an even number",
+        "Yes, all three conditions are met"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The sample is random, 12 is less than 10% of 5,000, and the data have no strong skew or outliers.",
+      "choiceExplanations": [
+        "A small sample is allowed if its graph shows no strong skew or outliers.",
+        "This is why a t-test is used.",
+        "This has nothing to do with it.",
+        "The sample is random, 12 is less than 10% of 5,000, and the data have no strong skew or outliers."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Go through the three conditions one at a time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-4-q06",
+      "topicId": "stats-4-4",
+      "concept": "hypotheses",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A report says that adults in a town watch 3.2 hours of TV a day on average. A researcher thinks that the figure is wrong but does not know in which direction. Which alternative hypothesis should she use?",
+      "choices": [
+        "μ > 3.2",
+        "μ ≠ 3.2",
+        "μ = 3.2",
+        "μ < 3.2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "“Wrong” could mean higher or lower, so the test is two-sided.",
+      "choiceExplanations": [
+        "This looks in only one direction.",
+        "“Wrong” could mean higher or lower, so the test is two-sided.",
+        "This is what the report says.",
+        "This looks in only one direction as well."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Does she say in which direction the figure is wrong?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-q07",
+      "topicId": "stats-4-4",
+      "concept": "paired",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "For 14 matched pairs, what has to be free of strong skewness and outliers?",
+      "choices": [
+        "The 14 values from before",
+        "All 28 values taken together",
+        "The 14 differences",
+        "The two sample means"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A paired test is a one-sample test on the differences, so you check the graph of the differences.",
+      "choiceExplanations": [
+        "The test does not use these alone.",
+        "Pairs should not be mixed in this way.",
+        "A paired test is a one-sample test on the differences, so you check the graph of the differences.",
+        "Two numbers have no shape."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which list of numbers does the test really use?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-4-q08",
+      "topicId": "stats-4-4",
+      "concept": "procedure",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "Why is a t-test used for a mean when a z-test is used for a proportion?",
+      "choices": [
+        "For a mean, σ is unknown and must be estimated with s",
+        "Samples for means are always small",
+        "Proportions are never normal",
+        "Means are always smaller than proportions"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ says nothing about σ.",
+      "choiceExplanations": [
+        "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ says nothing about σ.",
+        "They can be large.",
+        "Sample proportions can be approximately normal.",
+        "The size of the value does not matter."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What extra unknown is there with a mean?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-4-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-4",
+      "title": "Topic 4.4 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-4-q01",
+        "stats-4-4-q02",
+        "stats-4-4-q03"
+      ]
+    },
+    {
+      "id": "stats-4-4-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-4",
+      "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-4-q04",
+        "stats-4-4-q05",
+        "stats-4-4-q06",
+        "stats-4-4-q07",
+        "stats-4-4-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "procedure": {
+      "id": "procedure",
+      "title": "Which test?",
+      "section": "procedure",
+      "topicId": "stats-4-4"
+    },
+    "hypotheses": {
+      "id": "hypotheses",
+      "title": "Hypotheses",
+      "section": "hypotheses",
+      "topicId": "stats-4-4"
+    },
+    "paired": {
+      "id": "paired",
+      "title": "Pairs again",
+      "section": "paired",
+      "topicId": "stats-4-4"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Conditions, with numbers",
+      "section": "conditions",
+      "topicId": "stats-4-4"
+    }
+  },
+  "assets": {}
+}

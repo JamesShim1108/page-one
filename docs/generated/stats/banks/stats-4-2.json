@@ -1,0 +1,640 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-2",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 2,
+    "code": "4.2",
+    "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "You do not know μ. That is why you are sampling. You do not know σ either, and that takes a new curve."
+  },
+  "framework": null,
+  "contentRevision": "62cda5243420a84f",
+  "questions": [
+    {
+      "id": "stats-4-2-q01",
+      "topicId": "stats-4-2",
+      "concept": "t-curve",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "How is a t-distribution different from the standard normal distribution?",
+      "choices": [
+        "It is skewed to the right",
+        "It has more area in its tails",
+        "It has a mean that is greater than 0",
+        "It is used only for proportions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The extra area allows for the uncertainty that comes from using s in place of σ.",
+      "choiceExplanations": [
+        "It is symmetric.",
+        "The extra area allows for the uncertainty that comes from using s in place of σ.",
+        "Its mean is 0.",
+        "It is used for means."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Picture a bell that is lower in the middle.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-2-q02",
+      "topicId": "stats-4-2",
+      "concept": "t-curve",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A random sample has 25 values. How many degrees of freedom are used for a one-sample t-interval?",
+      "choices": [
+        "5",
+        "25",
+        "26",
+        "24"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For one sample, df = n − 1 = 24.",
+      "choiceExplanations": [
+        "This is the square root of 25.",
+        "You have to subtract 1.",
+        "You subtract 1 and do not add it.",
+        "For one sample, df = n − 1 = 24."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The formula is n minus something.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-2-q03",
+      "topicId": "stats-4-2",
+      "concept": "choose",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "Forty students take a test before and after a course. A teacher wants to estimate the mean gain. Which procedure fits?",
+      "choices": [
+        "A one-sample t-interval for a mean difference",
+        "A two-sample t-interval for a difference in means",
+        "A chi-square test for independence",
+        "A one-sample z-interval for a proportion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each student has two scores. Subtract them, and work with one list of 40 gains.",
+      "choiceExplanations": [
+        "Each student has two scores. Subtract them, and work with one list of 40 gains.",
+        "The two sets of scores come from the same students.",
+        "This is for two categorical variables.",
+        "A test score is quantitative."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Are there two groups of people, or one group measured twice?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-2-q04",
+      "topicId": "stats-4-2",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A random sample of 16 batteries has a mean life of 50 hours and a standard deviation of 6 hours. What is the standard error of the mean?",
+      "choices": [
+        "0.375 hours",
+        "2.13 hours",
+        "1.5 hours",
+        "6 hours"
+      ],
+      "correctAnswer": 2,
+      "explanation": "SE = s/√n = 6/√16 = 1.5 hours.",
+      "choiceExplanations": [
+        "This divides 6 by 16.",
+        "This is close to the critical value and not the standard error.",
+        "SE = s/√n = 6/√16 = 1.5 hours.",
+        "This is the standard deviation of single batteries."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Divide s by √n.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-2-q05",
+      "topicId": "stats-4-2",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "For the same 16 batteries, with x̄ = 50 and SE = 1.5, the critical value for 95% confidence is t* = 2.131. What is the interval?",
+      "choices": [
+        "(47.06, 52.94)",
+        "(48.5, 51.5)",
+        "(37.2, 62.8)",
+        "(46.80, 53.20)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "50 ± 2.131(1.5) = 50 ± 3.20.",
+      "choiceExplanations": [
+        "This uses 1.96 in place of t*.",
+        "This goes only one standard error each way.",
+        "This uses s = 6 in place of the standard error.",
+        "50 ± 2.131(1.5) = 50 ± 3.20."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Multiply the critical value by the standard error, and then go both ways from 50.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-2-q06",
+      "topicId": "stats-4-2",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A one-sample t-interval needs a check of the sample data. For which sample in the table is the condition NOT met?",
+      "choices": [
+        "Sample 1",
+        "Sample 3",
+        "Sample 4",
+        "Sample 2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It has only 11 values, and they are strongly skewed with an outlier.",
+      "choiceExplanations": [
+        "It has 45 values, and 45 is at least 30.",
+        "It has only 11 values, and they are strongly skewed with an outlier.",
+        "The population is known to be approximately normal.",
+        "It is small but roughly symmetric with no outliers."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "If n is less than 30, what must the graph look like?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Four random samples from large populations (made up for practice)",
+          "columns": [
+            "Sample",
+            "n",
+            "What the graph or the population shows"
+          ],
+          "rows": [
+            [
+              "1",
+              "45",
+              "Skewed to the right"
+            ],
+            [
+              "2",
+              "14",
+              "Roughly symmetric, with no outliers"
+            ],
+            [
+              "3",
+              "11",
+              "Strongly skewed, with one outlier"
+            ],
+            [
+              "4",
+              "8",
+              "The population is known to be approximately normal"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-2-q07",
+      "topicId": "stats-4-2",
+      "concept": "build",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "For a given sample, why is a 95% t-interval wider than an interval that uses 1.96?",
+      "choices": [
+        "The t-interval uses a larger sample",
+        "The t-interval is not centered on x̄",
+        "The critical value t* is greater than 1.96",
+        "The standard error is larger for t"
+      ],
+      "correctAnswer": 2,
+      "explanation": "With wider tails, you have to go farther from the center to hold 95% of the area.",
+      "choiceExplanations": [
+        "The sample is the same.",
+        "Both are centered on x̄.",
+        "With wider tails, you have to go farther from the center to hold 95% of the area.",
+        "Both use s/√n."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which part of the formula is different?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-2-q08",
+      "topicId": "stats-4-2",
+      "concept": "conditions",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Researchers choose 20 volunteers and assign each one at random to try two keyboards, in random order. Why do they not need to check the 10% condition?",
+      "choices": [
+        "It is an experiment and not a sample from a population",
+        "The 10% condition is only for proportions",
+        "Volunteers are always a random sample",
+        "Twenty is always less than 10% of people"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 10% condition is about sampling without replacement. Random assignment meets the randomization condition here.",
+      "choiceExplanations": [
+        "The 10% condition is about sampling without replacement. Random assignment meets the randomization condition here.",
+        "It applies to means as well.",
+        "They are not.",
+        "This is not the reason, and it is not always true."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Were the people sampled, or were treatments assigned?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-2-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-2",
+      "title": "Topic 4.2 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-2-q01",
+        "stats-4-2-q02",
+        "stats-4-2-q03"
+      ]
+    },
+    {
+      "id": "stats-4-2-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-2",
+      "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-2-q04",
+        "stats-4-2-q05",
+        "stats-4-2-q06",
+        "stats-4-2-q07",
+        "stats-4-2-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "t-curve": {
+      "id": "t-curve",
+      "title": "Why t?",
+      "section": "t-curve",
+      "topicId": "stats-4-2"
+    },
+    "choose": {
+      "id": "choose",
+      "title": "One list or pairs?",
+      "section": "choose",
+      "topicId": "stats-4-2"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Three conditions",
+      "section": "conditions",
+      "topicId": "stats-4-2"
+    },
+    "build": {
+      "id": "build",
+      "title": "Build one",
+      "section": "build",
+      "topicId": "stats-4-2"
+    }
+  },
+  "assets": {}
+}

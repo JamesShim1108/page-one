@@ -1,0 +1,470 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 6,
+    "code": "10.6",
+    "title": "Comparison Tests for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "This series looks a lot like one that I know. Two tests turn that feeling into a proof."
+  },
+  "framework": null,
+  "contentRevision": "c98081d83ec92264",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-6",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 6,
+    "code": "10.6",
+    "title": "Comparison Tests for Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-6-comparison-test",
+        "topicId": "calcbc-10-6",
+        "term": "Comparison test",
+        "definition": "If 0 ≤ aₙ ≤ bₙ, then Σ aₙ converges when Σ bₙ does, and Σ bₙ diverges when Σ aₙ does."
+      },
+      {
+        "id": "calcbc-10-6-limit-comparison-test",
+        "topicId": "calcbc-10-6",
+        "term": "Limit comparison test",
+        "definition": "If aₙ/bₙ has a positive, finite limit, and all terms are positive, then both series converge or both diverge."
+      }
+    ],
+    "sections": [
+      {
+        "id": "direct",
+        "title": "Smaller than finite, larger than infinite",
+        "conceptTitle": "Smaller than finite, larger than infinite",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Take Σ 1/(n² + 5). Each term is positive and smaller than 1/n², and Σ 1/n² converges. A smaller total must also be finite, so this series converges."
+          },
+          {
+            "type": "paragraph",
+            "text": "Take Σ 1/(√n − 1), starting at n = 2. Each term is larger than 1/√n, and Σ 1/√n diverges. So this one diverges."
+          },
+          {
+            "type": "table",
+            "caption": "What a comparison proves",
+            "columns": [
+              "Your terms are…",
+              "The other converges",
+              "The other diverges"
+            ],
+            "rows": [
+              [
+                "smaller",
+                "yours converges",
+                "nothing"
+              ],
+              [
+                "larger",
+                "nothing",
+                "yours diverges"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Two of the four boxes say “nothing”",
+            "text": "1/(n + 5) is smaller than 1/n, and Σ 1/n diverges. That does not help. Being smaller than infinity is no achievement."
+          }
+        ],
+        "takeaway": "Check which way the inequality points."
+      },
+      {
+        "id": "limit",
+        "title": "When the inequality points the wrong way",
+        "conceptTitle": "When the inequality points the wrong way",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Compare the sizes with a limit. If lim[n → ∞] aₙ/bₙ is a positive, finite number, then the two series do the same thing. Both series must have positive terms."
+          },
+          {
+            "type": "order",
+            "title": "Test Σ (3n + 1)/(n³ + 2)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Keep the largest powers: the terms act like 3n/n³ = 3/n².",
+              "Choose bₙ = 1/n².",
+              "Find lim[n → ∞] aₙ/bₙ = lim[n → ∞] (3n³ + n²)/(n³ + 2) = 3.",
+              "Say that 3 is positive and finite.",
+              "Σ 1/n² converges (p = 2), so this series converges by the limit comparison test."
+            ],
+            "why": "Name the series that you compare with, and say what it does."
+          }
+        ],
+        "takeaway": "Positive and finite: same fate."
+      },
+      {
+        "id": "choose",
+        "title": "Choose the partner",
+        "conceptTitle": "Choose the partner",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Which series would you compare with?",
+            "prompt": "Keep only the parts that grow the fastest.",
+            "bins": [
+              "Σ 1/n",
+              "Σ 1/n²",
+              "Σ (2/3)ⁿ"
+            ],
+            "items": [
+              {
+                "text": "Σ n/(n² + 4)",
+                "bin": 0,
+                "why": "n/n² = 1/n. It diverges."
+              },
+              {
+                "text": "Σ 5/(2n² − 1)",
+                "bin": 1,
+                "why": "It acts like a multiple of 1/n². It converges."
+              },
+              {
+                "text": "Σ 2ⁿ/(3ⁿ + n)",
+                "bin": 2,
+                "why": "3ⁿ is much larger than n. It converges."
+              },
+              {
+                "text": "Σ sin(1/n)",
+                "bin": 0,
+                "why": "For a small angle, sin x is close to x. It diverges."
+              }
+            ]
+          }
+        ],
+        "takeaway": "Largest part of the top over largest part of the bottom."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Say it completely",
+        "body": "A student writes, “It’s like 1/n², so it converges.”",
+        "transferQuestion": "What is missing?",
+        "feedback": "The test by name, the inequality or the limit that shows why the comparison works, and the reason that Σ 1/n² converges (it is a p-series with p = 2)."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "This series looks a lot like one that I know. Two tests turn that feeling into a proof.",
+    "minutes": 8,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "Smaller than a convergent series: converges. Larger than a divergent series: diverges.",
+    "context": "You know geometric series and p-series. Most other series on the exam behave like one of these in the long run."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

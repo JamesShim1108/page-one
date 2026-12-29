@@ -1,0 +1,527 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-13",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 13,
+    "code": "10.13",
+    "title": "Radius and Interval of Convergence of Power Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Put an x into a series, and it converges for some values and not for others. Find out which."
+  },
+  "framework": null,
+  "contentRevision": "dcb74e3c4da45f2c",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-13",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 13,
+    "code": "10.13",
+    "title": "Radius and Interval of Convergence of Power Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-13-power-series",
+        "topicId": "calcbc-10-13",
+        "term": "Power series",
+        "definition": "A series of the form Σ aₙ(x − c)ⁿ."
+      },
+      {
+        "id": "calcbc-10-13-radius-of-convergence",
+        "topicId": "calcbc-10-13",
+        "term": "Radius of convergence",
+        "definition": "The distance R from the center within which a power series converges."
+      },
+      {
+        "id": "calcbc-10-13-interval-of-convergence",
+        "topicId": "calcbc-10-13",
+        "term": "Interval of convergence",
+        "definition": "All the values of x for which a power series converges, with the endpoints checked."
+      }
+    ],
+    "sections": [
+      {
+        "id": "shape",
+        "title": "Always centered",
+        "conceptTitle": "Always centered",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A power series has the form Σ aₙ(x − c)ⁿ. It always converges at its center, x = c. There are three possibilities: only at the center, everywhere, or inside some distance R on both sides."
+          },
+          {
+            "type": "paragraph",
+            "text": "The distance R is the radius of convergence. If R = 3 and the center is 2, the series converges for −1 < x < 5, and it diverges outside. At −1 and at 5, anything can happen."
+          },
+          {
+            "type": "sort",
+            "title": "Find the center",
+            "prompt": "Write each one as (x − c).",
+            "bins": [
+              "2",
+              "−4",
+              "0"
+            ],
+            "items": [
+              {
+                "text": "Σ (x − 2)ⁿ/n",
+                "bin": 0,
+                "why": "x − 2 is 0 at 2."
+              },
+              {
+                "text": "Σ (x + 4)ⁿ/n!",
+                "bin": 1,
+                "why": "x + 4 = x − (−4)."
+              },
+              {
+                "text": "Σ xⁿ/5ⁿ",
+                "bin": 2,
+                "why": "x = x − 0."
+              },
+              {
+                "text": "Σ n(x − 2)ⁿ",
+                "bin": 0,
+                "why": "The n in front does not move the center."
+              }
+            ]
+          }
+        ],
+        "takeaway": "A center, and a distance on each side."
+      },
+      {
+        "id": "ratio",
+        "title": "The ratio test finds R",
+        "conceptTitle": "The ratio test finds R",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Find the interval of convergence of Σ (x − 2)ⁿ/(n · 3ⁿ)",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write the ratio |aₙ₊₁/aₙ| and simplify: (|x − 2|/3) · n/(n + 1).",
+              "Take the limit: |x − 2|/3.",
+              "Set it below 1: |x − 2| < 3, so −1 < x < 5.",
+              "Test x = 5: Σ 1/n diverges.",
+              "Test x = −1: Σ (−1)ⁿ/n converges.",
+              "Write the interval: −1 ≤ x < 5."
+            ],
+            "why": "At the endpoints, L = 1, so the ratio test cannot decide."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the limit is 0 for every x, as in Σ xⁿ/n!, the series converges everywhere. If it is infinite, as in Σ n!xⁿ, the series converges only at its center."
+          }
+        ],
+        "takeaway": "Limit below 1, and solve for x."
+      },
+      {
+        "id": "ends",
+        "title": "The ends need their own tests",
+        "conceptTitle": "The ends need their own tests",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Converges from −1, which is included, to 5, which is not",
+            "alt": "A number line from −3 to 7. A thick segment runs from a filled circle at −1 to an open circle at 5. The center, 2, is marked.",
+            "window": {
+              "x": [
+                -3,
+                7
+              ],
+              "y": [
+                -1,
+                1
+              ]
+            },
+            "height": 160,
+            "ticks": {
+              "x": 1,
+              "y": 5
+            },
+            "grid": false,
+            "axisLabels": {
+              "x": "",
+              "y": ""
+            },
+            "interactive": false,
+            "segments": [
+              {
+                "from": [
+                  -1,
+                  0
+                ],
+                "to": [
+                  5,
+                  0
+                ],
+                "color": 3
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  -1,
+                  0
+                ],
+                "label": "Σ (−1)ⁿ/n",
+                "position": "n"
+              },
+              {
+                "at": [
+                  5,
+                  0
+                ],
+                "open": true,
+                "label": "Σ 1/n",
+                "position": "n"
+              },
+              {
+                "mark": false,
+                "at": [
+                  2,
+                  0
+                ],
+                "label": "center 2",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Put each endpoint in for x. You get a series of numbers, often a p-series or an alternating series. Test each one, and include the endpoint only if it converges."
+          },
+          {
+            "type": "callout",
+            "title": "Differentiate or integrate, and R stays",
+            "text": "If a series has radius 3, its derivative and its integral also have radius 3. The endpoints may change, so test them again."
+          }
+        ],
+        "takeaway": "Put each end in, and test it."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "What one point tells you",
+        "body": "A power series centered at 2 converges at x = 6.",
+        "transferQuestion": "Must it converge at x = −1? At x = −2?",
+        "feedback": "It converges at a distance of 4, so R is at least 4. The point −1 is only 3 away, so yes. The point −2 is exactly 4 away, on the other side. It could be an endpoint, so you cannot be sure."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "Put an x into a series, and it converges for some values and not for others. Find out which.",
+    "minutes": 9,
+    "learningGoals": [
+      "LIM-8.D Determine the radius of convergence and interval of convergence for a power series."
+    ],
+    "bigIdea": "Use the ratio test to find the radius, and then test each endpoint by hand.",
+    "context": "A Taylor polynomial has a last term. A power series does not. So the first question is where it makes sense at all."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-13.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

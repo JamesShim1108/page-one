@@ -29,6 +29,18 @@ export const lesson = {
       lenses: ["S"],
       blocks: [
         {
+          type: "image",
+          assetId: "world-menzel-iron-rolling-mill",
+          alt: "Workers with long tongs guide a glowing bar of iron through rollers in a dark, smoky mill. At the edges, others wash, drink, and eat.",
+          caption:
+            "The Iron Rolling Mill, painted by Adolph Menzel in the 1870s after he sketched workers at a mill in Silesia, then part of Germany.",
+          look: {
+            ask: "What does the painting show about work and rest for the industrial working class?",
+            answer:
+              "Men eat and wash a few steps from the hot iron, so the workday seems to have no separate place for rest. The crowd works as a team at the machine’s speed, and the heat, smoke, and crowding suggest danger.",
+          },
+        },
+        {
           type: "paragraph",
           text: "The industrial working class labored in factories and mines for wages, often twelve hours a day or more. A growing middle class of managers, professionals, and shopkeepers gained wealth and influence.",
         },

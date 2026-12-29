@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 3.3.
+import { order } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("3.3", {
@@ -45,8 +46,32 @@ export const lesson = topicLesson("3.3", {
       "Popular movements and shared sacrifice",
       ["SOC", "WXT", "PCE"],
       [
+        {
+          type: "image",
+          assetId: "apush-revere-boston-massacre",
+          alt: "A line of British soldiers fires together at a small group of unarmed townspeople. An officer raises his sword behind the soldiers, and wounded men lie in the street.",
+          caption:
+            "Paul Revere’s engraving of the Boston Massacre, sold within weeks of the shooting on March 5, 1770.",
+          look: {
+            ask: "Which details turn this event into an argument against British rule?",
+            answer:
+              "The soldiers fire in a neat line on an officer’s command, the crowd looks peaceful, and a shop behind the troops is labeled Butcher’s Hall. Other accounts describe a confused scene in which the crowd threw objects at the soldiers.",
+          },
+        },
         "The effort for American independence was energized by colonial leaders such as Benjamin Franklin, as well as by popular movements that included the political activism of laborers, artisans, and women. Franklin, who lived in London as a colonial agent, explained colonial objections to Parliament. In port cities, crowds known as the Sons of Liberty pressured stamp distributors to resign. Artisans and merchants joined boycotts, and women formed groups such as the Daughters of Liberty, who spun cloth at home and gave up British tea. Committees of correspondence, organized in the early 1770s, linked towns and colonies so that they could share news and coordinate resistance.",
         "In the face of economic shortages and the British military occupation of some regions, men and women mobilized in large numbers to provide financial and material support to the Patriot movement. Women ran farms and shops while men served in the army, raised money, and made clothing for soldiers.",
+        order(
+          "From taxes to a boycott",
+          "Tap the events in the order they happened.",
+          [
+            "Parliament passes the Stamp Act",
+            "Parliament passes the Townshend Acts",
+            "British soldiers fire on a crowd in the Boston Massacre",
+            "Colonists destroy tea in Boston Harbor",
+            "Parliament passes the Coercive Acts",
+          ],
+          "The dates are 1765, 1767, 1770, 1773, and 1774. The pattern repeats: a British measure, a colonial response, and a harsher British measure.",
+        ),
       ],
       "Leaders, crowds, artisans, and women all took part in organized resistance, which gave the movement broad support.",
     ),

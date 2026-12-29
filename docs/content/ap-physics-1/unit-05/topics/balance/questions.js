@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.5", [
+  question(
+    "condition",
+    3,
+    "easy",
+    "The net torque on a spinning wheel is zero. What does the wheel do?",
+    [
+      ["It slows down and stops.", "Slowing down needs a torque against the spin."],
+      ["It keeps spinning at the same rate.", null],
+      [
+        "It spins faster at a steady rate.",
+        "A change in the angular velocity needs a net torque.",
+      ],
+      ["It must be at rest already.", "Zero net torque allows a steady spin as well."],
+    ],
+    "A",
+    "Zero net torque means zero angular acceleration, so ω stays constant.",
+    "This is the first law for rotation.",
+  ),
+  question(
+    "solve",
+    2,
+    "easy",
+    "A seesaw balances on its center. A 500 N person sits 1.2 m from the center. How far from the center must a 400 N person sit on the other side?",
+    [
+      ["0.96 m", "The lighter person has to sit farther away."],
+      ["1.2 m", "Equal distances need equal weights."],
+      ["2.4 m", "This doubles the distance. Balance the torques."],
+      ["1.5 m", null],
+    ],
+    "B",
+    "500(1.2) = 400d, so d = 1.5 m.",
+    "Set the two torques equal.",
+  ),
+  question(
+    "condition",
+    3,
+    "medium",
+    "Two forces of the same size act on a level rod that lies on smooth ice. One pushes the left end north, and the other pushes the right end south. What does the rod do?",
+    [
+      ["It turns, and its center stays at rest.", null],
+      [
+        "It stays at rest, because the forces cancel.",
+        "The forces cancel, but their torques do not.",
+      ],
+      ["It moves east without turning.", "No force acts to the east."],
+      [
+        "It moves north without turning.",
+        "The forces cancel, so its center does not speed up.",
+      ],
+    ],
+    "D",
+    "The net force is zero. Both forces turn the rod clockwise, so the net torque is not zero.",
+    "Check the net force and the net torque one at a time.",
+  ),
+  question(
+    "solve",
+    2,
+    "medium",
+    "A uniform 6 m beam with a weight of 300 N rests on supports at its two ends. A 120 N box sits 2 m from the left end. What is the force of the right support?",
+    [
+      ["210 N", "This gives each support half of the total weight."],
+      ["150 N", "This leaves out the box."],
+      ["190 N", null],
+      ["40 N", "This leaves out the weight of the beam."],
+    ],
+    "D",
+    "About the left end: 6F = 300(3) + 120(2) = 1,140, so F = 190 N.",
+    "Take torques about the left end. Where does the weight of the beam act?",
+  ),
+  question(
+    "solve",
+    3,
+    "medium",
+    "You want to find the force of a cable that holds up a hinged beam. Why is it useful to take torques about the hinge?",
+    [
+      [
+        "The hinge is always the center of mass.",
+        "The center of mass of a uniform beam is its middle.",
+      ],
+      [
+        "The net torque is zero only about the hinge.",
+        "For a beam at rest, it is zero about every axis.",
+      ],
+      [
+        "The weight of the beam has no torque about the hinge.",
+        "It does, because it acts at the middle.",
+      ],
+      ["The unknown force of the hinge has no torque about it.", null],
+    ],
+    "A",
+    "A force that acts at the axis has a lever arm of zero, so it drops out of the equation.",
+    "Which unknown force disappears with this choice?",
+  ),
+  question(
+    "solve",
+    2,
+    "medium",
+    "A uniform meterstick balances at the 40 cm mark when a 0.10 kg mass hangs from the 10 cm mark. What is the mass of the meterstick?",
+    [
+      [
+        "0.10 kg",
+        "Equal masses would need equal distances from the pivot: here 30 cm and 10 cm.",
+      ],
+      ["0.30 kg", null],
+      ["0.060 kg", "Measure the distances from the 40 cm mark, not from the end."],
+      ["0.033 kg", "This turns the ratio of the distances around."],
+    ],
+    "D",
+    "The mass is 30 cm from the pivot, and the center of the stick is 10 cm from it. 0.10(30) = M(10), so M = 0.30 kg.",
+    "Where does the weight of the meterstick act?",
+  ),
+  question(
+    "condition",
+    3,
+    "easy",
+    "Which object is in both translational and rotational equilibrium?",
+    [
+      ["A wheel that spins faster and faster in place", "Its angular velocity changes."],
+      [
+        "A satellite that moves in a circle around Earth",
+        "Its velocity changes direction, so a net force acts.",
+      ],
+      ["A shelf that holds books and stays level on its brackets", null],
+      ["A yo-yo that speeds up as it unwinds", "It moves and spins faster and faster."],
+    ],
+    "D",
+    "At rest, both the net force and the net torque are zero.",
+    "Look for the object whose velocity and spin do not change.",
+  ),
+  question(
+    "solve",
+    2,
+    "hard",
+    "A 4 m uniform beam with a weight of 100 N is hinged to a wall. A vertical rope holds up its other end, and the beam is level. A 200 N sign hangs 3 m from the wall. What is the tension in the rope?",
+    [
+      ["200 N", null],
+      ["150 N", "This leaves out the weight of the beam."],
+      ["250 N", "This puts the weight of the beam at its end."],
+      ["300 N", "This makes the rope carry everything. The hinge carries a part."],
+    ],
+    "D",
+    "About the hinge: 4F_T = 100(2) + 200(3) = 800, so F_T = 200 N.",
+    "Take torques about the hinge, and include the beam’s weight.",
+  ),
+]);

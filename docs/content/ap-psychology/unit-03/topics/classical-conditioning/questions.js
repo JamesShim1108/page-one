@@ -1,0 +1,190 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const trials = stimulus(
+  table(
+    "Drops of saliva when a tone sounds (data made up for practice)",
+    ["Trial", "1", "4", "8", "12", "16", "20"],
+    [["Drops", "0", "7", "11", "6", "2", "0"]],
+  ),
+);
+
+export const bank = build("3.7", [
+  question(
+    "the-four-parts",
+    1,
+    "easy",
+    "A cat runs to the kitchen when it hears a can opener, because the sound has always come before food. What is the sound of the can opener?",
+    [
+      [
+        "The unconditioned stimulus",
+        "This is the food, which causes a response with no learning.",
+      ],
+      ["The conditioned stimulus", null],
+      ["The conditioned response", "This is running to the kitchen at the sound."],
+      ["The unconditioned response", "This is the natural response to the food."],
+    ],
+    "A",
+    "The sound meant nothing at first. It became a signal because it came before food.",
+    "Ask whether the cat had to learn it. A kitten does not run to a can opener the first time.",
+  ),
+  question(
+    "over-time",
+    1,
+    "easy",
+    "A dog drools at the sound of a bell. The bell then rings many times without any food, and the dog stops drooling. What has happened?",
+    [
+      ["Acquisition", "Acquisition is when the response is first learned."],
+      ["Generalization", "This is responding to similar sounds."],
+      ["Spontaneous recovery", "This is the return of the response after a rest."],
+      ["Extinction", null],
+    ],
+    "C",
+    "The bell no longer comes with food, so the learned response fades.",
+    "Extinction is the fading. Spontaneous recovery is what may happen later.",
+  ),
+  question(
+    "similar-signals",
+    1,
+    "easy",
+    "After being stung by a bee, Eli is afraid of flies, wasps, and beetles too. What does this show?",
+    [
+      ["Generalization", null],
+      ["Discrimination", "Discrimination would mean that he fears only bees."],
+      ["Extinction", "His fear has spread and has not faded."],
+      ["Habituation", "His response is not getting weaker with repetition."],
+    ],
+    "B",
+    "He responds with fear to insects that are similar to a bee.",
+    "Generalization spreads to similar things. Discrimination tells them apart.",
+  ),
+  question(
+    "the-four-parts",
+    1,
+    "medium",
+    "Every time her roommate flushes the toilet, the shower turns very hot, and Kim jumps back. Now she jumps back whenever she hears a flush. What is the unconditioned stimulus?",
+    [
+      [
+        "The sound of the flush",
+        "This is the conditioned stimulus. It had to be learned.",
+      ],
+      ["Jumping back at the flush", "This is the conditioned response."],
+      ["The very hot water", null],
+      ["Jumping back from the hot water", "This is the unconditioned response."],
+    ],
+    "A",
+    "Hot water makes a person jump back with no learning.",
+    "Find the natural response first, and then ask what caused it.",
+  ),
+  question(
+    "emotion-and-biology",
+    1,
+    "medium",
+    "Raj ate a new kind of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this show best?",
+    [
+      ["Higher-order conditioning", "This uses a stimulus that is already conditioned."],
+      ["Biological preparedness", null],
+      ["Spontaneous recovery", "No response has faded and come back."],
+      ["Habituation", "Habituation weakens a response through repetition."],
+    ],
+    "A",
+    "People and other animals are ready by nature to link a taste with later sickness, so one trial is enough.",
+    "One trial and a delay of hours are the two signs of a taste aversion.",
+  ),
+  question(
+    "over-time",
+    3,
+    "medium",
+    "The table shows results from a study in which a tone was paired with food for the first part of the trials. Around which trial did the pairing most likely stop?",
+    [
+      ["Trial 1", "The dog had not learned anything yet."],
+      ["Trial 4", "The response was still growing."],
+      ["Trial 20", "The response had already faded by then."],
+      ["Trial 8", null],
+    ],
+    "C",
+    "The response grows until trial 8 and then fades, which is what happens when the food no longer follows the tone.",
+    "Look for the turning point. Extinction begins when the pairing stops and not when the response reaches 0.",
+    trials,
+  ),
+  question(
+    "emotion-and-biology",
+    1,
+    "medium",
+    "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this show?",
+    [
+      ["Habituation", null],
+      [
+        "Extinction of a conditioned response",
+        "Waking at a loud noise was never learned, and nothing was paired with it.",
+      ],
+      ["Stimulus discrimination", "She is not telling two similar sounds apart."],
+      ["Counterconditioning", "The noise was not paired with something pleasant."],
+    ],
+    "B",
+    "Her response to a repeated sound became weaker.",
+    "Extinction needs a learned link to break. Here there is only one stimulus.",
+  ),
+  question(
+    "emotion-and-biology",
+    1,
+    "medium",
+    "A therapist helps a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room, and then a little closer each day. Which process is the therapist using?",
+    [
+      ["Acquisition of a new fear", "The goal is to reduce a fear."],
+      ["Higher-order conditioning", "This builds a new signal on top of an old one."],
+      ["Counterconditioning", null],
+      ["Spontaneous recovery", "This is the return of a response that had faded."],
+    ],
+    "B",
+    "The thing that he fears is paired with something pleasant, so a new response can replace the fear.",
+    "“Counter” means against. The new response works against the old one.",
+  ),
+  question(
+    "similar-signals",
+    1,
+    "hard",
+    "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which statement is correct?",
+    [
+      [
+        "The light is an unconditioned stimulus.",
+        "A light does not make a rat freeze unless it learns to.",
+      ],
+      ["The tone acted in place of the unconditioned stimulus.", null],
+      [
+        "The rat has generalized from the tone to the light.",
+        "A light is not similar to a tone. The two were paired.",
+      ],
+      [
+        "The rat’s response to the shock was extinguished.",
+        "The rat still freezes, so the response has not faded.",
+      ],
+    ],
+    "C",
+    "This is higher-order conditioning. A tone that already worked as a signal was used to condition the light.",
+    "Generalization needs things that are alike. Here the light was paired with the tone.",
+  ),
+  question(
+    "over-time",
+    4,
+    "hard",
+    "A researcher believes that extinction does not erase learning. Which result would best support this belief?",
+    [
+      [
+        "The response fades more slowly in older animals.",
+        "This is about the speed of extinction and not about whether learning is erased.",
+      ],
+      [
+        "The animal never responds to the signal again.",
+        "This would suggest that the learning was erased.",
+      ],
+      [
+        "A different animal learns the same response.",
+        "This tells us nothing about the first animal.",
+      ],
+      ["After a day of rest, the response returns without new pairing.", null],
+    ],
+    "A",
+    "Spontaneous recovery could not happen if nothing of the learning were left.",
+    "Look for evidence that something remained in the same animal.",
+  ),
+]);

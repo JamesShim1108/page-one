@@ -1,0 +1,607 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-7",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 7,
+    "code": "4.7",
+    "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "How much longer? How much heavier? An interval for a difference answers with a range."
+  },
+  "framework": null,
+  "contentRevision": "cb1e6f4b7ec39107",
+  "questions": [
+    {
+      "id": "stats-4-7-q01",
+      "topicId": "stats-4-7",
+      "concept": "choose",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "A biologist takes random samples of 40 fish from one lake and 45 from another, to estimate the difference in mean length. Which procedure fits?",
+      "choices": [
+        "A one-sample t-interval for a mean difference",
+        "A two-sample t-interval for a difference in means",
+        "A two-sample z-interval for a difference in proportions",
+        "A one-sample z-interval for a proportion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are two independent samples and one quantitative variable.",
+      "choiceExplanations": [
+        "The fish do not come in pairs.",
+        "There are two independent samples and one quantitative variable.",
+        "Length is quantitative.",
+        "There are two samples, and the variable is a number."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many samples? Are they paired?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-7-q02",
+      "topicId": "stats-4-7",
+      "concept": "build",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Two independent samples have means of 24.5 and 21.0. What is the point estimate for μ₁ − μ₂?",
+      "choices": [
+        "1.17",
+        "22.75",
+        "45.5",
+        "3.5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The best single estimate is x̄₁ − x̄₂ = 24.5 − 21.0 = 3.5.",
+      "choiceExplanations": [
+        "This divides them.",
+        "This is their average.",
+        "This is their sum.",
+        "The best single estimate is x̄₁ − x̄₂ = 24.5 − 21.0 = 3.5."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Subtract the second mean from the first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-7-q03",
+      "topicId": "stats-4-7",
+      "concept": "conditions",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "Two random samples have 18 and 50 values. What must be checked about the shape of the data?",
+      "choices": [
+        "That neither sample has strong skewness or outliers",
+        "Only that the sample of 50 is normal",
+        "Only that the two samples have the same shape",
+        "Nothing, because 18 + 50 is more than 30"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If either sample has fewer than 30 values, look at the graphs of both.",
+      "choiceExplanations": [
+        "If either sample has fewer than 30 values, look at the graphs of both.",
+        "The small sample needs the check most.",
+        "They do not have to match.",
+        "Each sample is checked by itself."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What happens when one n is less than 30?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
+    },
+    {
+      "id": "stats-4-7-q04",
+      "topicId": "stats-4-7",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Sample 1 has s₁ = 12 and n₁ = 36. Sample 2 has s₂ = 15 and n₂ = 45. What is the standard error of x̄₁ − x̄₂?",
+      "choices": [
+        "0.67",
+        "4.24",
+        "3",
+        "27"
+      ],
+      "correctAnswer": 2,
+      "explanation": "√(144/36 + 225/45) = √(4 + 5) = 3.",
+      "choiceExplanations": [
+        "This adds 12/36 and 15/45.",
+        "This adds 2 and √5.",
+        "√(144/36 + 225/45) = √(4 + 5) = 3.",
+        "This adds the standard deviations."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Square, divide, add, and take the square root.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-7-q05",
+      "topicId": "stats-4-7",
+      "concept": "build",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A difference in means is 8, its standard error is 3, and t* = 1.99. What is the 95% confidence interval?",
+      "choices": [
+        "(5.0, 11.0)",
+        "(6.0, 10.0)",
+        "(2.1, 13.9)",
+        "(2.0, 14.0)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "8 ± 1.99(3) = 8 ± 5.97, or about (2.0, 14.0).",
+      "choiceExplanations": [
+        "This leaves out the critical value.",
+        "This leaves out the standard error.",
+        "This uses 1.96 in place of t*.",
+        "8 ± 1.99(3) = 8 ± 5.97, or about (2.0, 14.0)."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the margin of error first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-7-q06",
+      "topicId": "stats-4-7",
+      "concept": "df",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Two samples have 12 and 20 values. Which could be the degrees of freedom that technology gives for a two-sample t-interval?",
+      "choices": [
+        "8.4",
+        "26.7",
+        "240",
+        "32"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It falls between the smaller of n₁ − 1 and n₂ − 1, which is 11, and n₁ + n₂ − 2, which is 30.",
+      "choiceExplanations": [
+        "This is less than the smaller of 11 and 19.",
+        "It falls between the smaller of n₁ − 1 and n₂ − 1, which is 11, and n₁ + n₂ − 2, which is 30.",
+        "This multiplies the sizes.",
+        "This is n₁ + n₂."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Find the lowest and highest values that are possible.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-7-q07",
+      "topicId": "stats-4-7",
+      "concept": "choose",
+      "difficulty": "hard",
+      "skill": "collect-data",
+      "prompt": "Which study calls for a two-sample t-interval and not a paired one?",
+      "choices": [
+        "40 people drive the same car with two kinds of gas",
+        "The left and right eyes of 25 patients get different drops",
+        "80 cars are assigned at random to two kinds of gas",
+        "30 stores are measured before and after a sale"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two groups of 40 cars are independent, and no car in one group is matched to a car in the other.",
+      "choiceExplanations": [
+        "Each driver gives a pair of values.",
+        "Each patient gives a pair.",
+        "The two groups of 40 cars are independent, and no car in one group is matched to a car in the other.",
+        "Each store gives a pair."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "In which one can you NOT draw a line between a value in one group and a value in the other?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-4-7-q08",
+      "topicId": "stats-4-7",
+      "concept": "df",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "A student uses the smaller of n₁ − 1 and n₂ − 1 for the degrees of freedom. How does the interval compare with the one from technology?",
+      "choices": [
+        "It is a little wider",
+        "It is a little narrower",
+        "It is exactly the same",
+        "It is centered on a different value"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fewer degrees of freedom mean wider tails and a larger t*, so the margin of error is larger. This is the cautious choice.",
+      "choiceExplanations": [
+        "Fewer degrees of freedom mean wider tails and a larger t*, so the margin of error is larger. This is the cautious choice.",
+        "Fewer degrees of freedom give a larger t*.",
+        "The critical values differ.",
+        "Both are centered on x̄₁ − x̄₂."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What happens to t* when df goes down?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "stats-4-7-quick",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-7",
+      "title": "Topic 4.7 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "stats-4-7-q01",
+        "stats-4-7-q02",
+        "stats-4-7-q03"
+      ]
+    },
+    {
+      "id": "stats-4-7-quiz",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "topicId": "stats-4-7",
+      "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "stats-4-7-q04",
+        "stats-4-7-q05",
+        "stats-4-7-q06",
+        "stats-4-7-q07",
+        "stats-4-7-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "choose": {
+      "id": "choose",
+      "title": "Two groups, or pairs?",
+      "section": "choose",
+      "topicId": "stats-4-7"
+    },
+    "conditions": {
+      "id": "conditions",
+      "title": "Check both samples",
+      "section": "conditions",
+      "topicId": "stats-4-7"
+    },
+    "build": {
+      "id": "build",
+      "title": "Build one",
+      "section": "build",
+      "topicId": "stats-4-7"
+    },
+    "df": {
+      "id": "df",
+      "title": "Degrees of freedom",
+      "section": "df",
+      "topicId": "stats-4-7"
+    }
+  },
+  "assets": {}
+}

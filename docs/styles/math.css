@@ -633,6 +633,10 @@ html.mathkeys-open .calc-launcher,
 html:has(.tp-module-bar) .calc-launcher {
   display: none;
 }
+/* Stay clear of the action bar that sticks to the bottom of a question. */
+body:has(.question-actions) .calc-launcher {
+  bottom: 6.5rem;
+}
 .calc-panel {
   position: fixed;
   right: 1rem;
@@ -735,4 +739,121 @@ html:has(.tp-module-bar) .calc-launcher {
   .mathkeys-toggle {
     display: none !important;
   }
+}
+
+/* Integrals, sums, and limits, set by app/math/notation.js. */
+.math-op {
+  white-space: nowrap;
+}
+.math-op-drawn {
+  display: inline-flex;
+  align-items: center;
+  margin-inline: 0.08em 0.18em;
+  vertical-align: middle;
+  line-height: 1;
+}
+.math-op-sign {
+  font-family: var(--serif);
+  font-size: 1.5em;
+  font-style: normal;
+  font-weight: 400;
+}
+.math-op-limits {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch;
+  margin-left: 0.1em;
+  font-size: max(0.72em, 11px);
+}
+.math-op-limits > :last-child {
+  margin-left: -0.25em;
+}
+.math-op--sum .math-op-drawn,
+.math-op--limit .math-op-drawn {
+  flex-direction: column;
+}
+.math-op--limit + .math-fraction {
+  margin-inline-start: 0.25em;
+}
+.math-op--limit .math-op-sign {
+  font-family: inherit;
+  font-size: 1em;
+}
+.math-op-small {
+  font-size: max(0.68em, 11px);
+}
+
+/* Fractions, exponents, and roots inside a line of text (math/typeset.js). */
+.math-run {
+  position: relative;
+  white-space: nowrap;
+}
+.math-run--long {
+  white-space: normal;
+}
+.math-fraction {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: 100%;
+  margin-inline: 0.14em;
+  font-size: 0.84em;
+  line-height: 1.22;
+  text-align: center;
+  vertical-align: middle;
+}
+.math-fraction > math-part:first-child {
+  padding: 0 0.22em 0.08em;
+  border-bottom: max(1px, 0.07em) solid currentColor;
+}
+.math-fraction > math-part:last-child {
+  padding: 0.1em 0.22em 0;
+}
+.math-power {
+  font-size: 0.74em;
+  line-height: 0;
+  vertical-align: 0.5em;
+  margin-left: 0.04em;
+}
+.math-base {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: -0.25em;
+}
+.math-power .math-power {
+  font-size: 0.86em;
+}
+.math-paren {
+  display: inline-block;
+  transform: scale(1.15, 1.85);
+  margin-inline: 0.04em;
+}
+.math-root {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  margin-inline: 0.06em;
+  line-height: 1.15;
+  vertical-align: baseline;
+}
+/* The sign is drawn, so that it stretches with what is under it and meets the bar. */
+.math-root-sign {
+  flex: none;
+  width: 0.62em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 115' preserveAspectRatio='none'%3E%3Cpath d='M3 66 15 60 31 104 58 4 62 4' fill='none' stroke='%23000' stroke-width='8'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+  print-color-adjust: exact;
+}
+.math-root-index {
+  align-self: flex-start;
+  margin-right: -0.3em;
+  font-size: 0.58em;
+  line-height: 1;
+}
+.math-root-inside {
+  align-self: baseline;
+  padding: 0.02em 0.12em 0 0.08em;
+  border-top: max(1px, 0.075em) solid currentColor;
 }

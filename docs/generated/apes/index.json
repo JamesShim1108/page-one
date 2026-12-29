@@ -1,0 +1,2068 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
+    "readyTopicCount": 99,
+    "questionCount": 792,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "apes-1-1",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Ecosystems",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How species interact when they share space and resources, and how they avoid competing."
+      },
+      {
+        "id": "apes-1-2",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Terrestrial Biomes",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How temperature and rainfall sort the land into nine major biomes, and how to identify one from its climate."
+      },
+      {
+        "id": "apes-1-3",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Aquatic Biomes",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How salt, depth, light, nutrients, and temperature shape life in fresh and salt water."
+      }
+    ],
+    "firstTopic": {
+      "id": "apes-1-1",
+      "courseId": "apes",
+      "unitId": "apes-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Introduction to Ecosystems",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "How species interact when they share space and resources, and how they avoid competing."
+    },
+    "indexPath": "apes/index.json",
+    "routesPath": "apes/routes.json",
+    "customPracticePath": "apes/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "apes-1",
+      "courseId": "apes",
+      "number": 1,
+      "title": "The Living World: Ecosystems",
+      "period": "AP Exam weighting 6–8%",
+      "status": "ready",
+      "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+      "quizzes": [
+        {
+          "id": "apes-1-practice",
+          "courseId": "apes",
+          "unitId": "apes-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-1-10",
+              "questionIds": [
+                "apes-1-10-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-5",
+              "questionIds": [
+                "apes-1-5-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-2",
+              "questionIds": [
+                "apes-1-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-1-8",
+              "questionIds": [
+                "apes-1-8-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-6",
+              "questionIds": [
+                "apes-1-6-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-11",
+              "questionIds": [
+                "apes-1-11-q03"
+              ]
+            },
+            {
+              "topicId": "apes-1-4",
+              "questionIds": [
+                "apes-1-4-q05"
+              ]
+            },
+            {
+              "topicId": "apes-1-1",
+              "questionIds": [
+                "apes-1-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-1-7",
+              "questionIds": [
+                "apes-1-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-3",
+              "questionIds": [
+                "apes-1-3-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-9",
+              "questionIds": [
+                "apes-1-9-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-5",
+              "questionIds": [
+                "apes-1-5-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-8",
+              "questionIds": [
+                "apes-1-8-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-11",
+              "questionIds": [
+                "apes-1-11-q08"
+              ]
+            },
+            {
+              "topicId": "apes-1-10",
+              "questionIds": [
+                "apes-1-10-q07"
+              ]
+            },
+            {
+              "topicId": "apes-1-4",
+              "questionIds": [
+                "apes-1-4-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-1-1-quiz",
+          "title": "Introduction to Ecosystems topic quiz"
+        },
+        {
+          "id": "apes-1-2-quiz",
+          "title": "Terrestrial Biomes topic quiz"
+        },
+        {
+          "id": "apes-1-3-quiz",
+          "title": "Aquatic Biomes topic quiz"
+        },
+        {
+          "id": "apes-1-4-quiz",
+          "title": "The Carbon Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-5-quiz",
+          "title": "The Nitrogen Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-6-quiz",
+          "title": "The Phosphorus Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-7-quiz",
+          "title": "The Hydrologic (Water) Cycle topic quiz"
+        },
+        {
+          "id": "apes-1-8-quiz",
+          "title": "Primary Productivity topic quiz"
+        },
+        {
+          "id": "apes-1-9-quiz",
+          "title": "Trophic Levels topic quiz"
+        },
+        {
+          "id": "apes-1-10-quiz",
+          "title": "Energy Flow and the 10% Rule topic quiz"
+        },
+        {
+          "id": "apes-1-11-quiz",
+          "title": "Food Chains and Food Webs topic quiz"
+        }
+      ],
+      "topicCount": 11,
+      "firstTopic": {
+        "id": "apes-1-1",
+        "courseId": "apes",
+        "unitId": "apes-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Introduction to Ecosystems",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "How species interact when they share space and resources, and how they avoid competing."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-1-frq-1",
+          "title": "Fertilizer in pond water",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-2",
+      "courseId": "apes",
+      "number": 2,
+      "title": "The Living World: Biodiversity",
+      "period": "AP Exam weighting 6–8%",
+      "status": "ready",
+      "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+      "quizzes": [
+        {
+          "id": "apes-2-practice",
+          "courseId": "apes",
+          "unitId": "apes-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-2-3",
+              "questionIds": [
+                "apes-2-3-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-1",
+              "questionIds": [
+                "apes-2-1-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "apes-2-4",
+              "questionIds": [
+                "apes-2-4-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-2",
+              "questionIds": [
+                "apes-2-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q05"
+              ]
+            },
+            {
+              "topicId": "apes-2-5",
+              "questionIds": [
+                "apes-2-5-q03"
+              ]
+            },
+            {
+              "topicId": "apes-2-1",
+              "questionIds": [
+                "apes-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-3",
+              "questionIds": [
+                "apes-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-2-2",
+              "questionIds": [
+                "apes-2-2-q05"
+              ]
+            },
+            {
+              "topicId": "apes-2-4",
+              "questionIds": [
+                "apes-2-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-2-5",
+              "questionIds": [
+                "apes-2-5-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-7",
+              "questionIds": [
+                "apes-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "apes-2-6",
+              "questionIds": [
+                "apes-2-6-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-2-1-quiz",
+          "title": "Introduction to Biodiversity topic quiz"
+        },
+        {
+          "id": "apes-2-2-quiz",
+          "title": "Ecosystem Services topic quiz"
+        },
+        {
+          "id": "apes-2-3-quiz",
+          "title": "Island Biogeography topic quiz"
+        },
+        {
+          "id": "apes-2-4-quiz",
+          "title": "Ecological Tolerance topic quiz"
+        },
+        {
+          "id": "apes-2-5-quiz",
+          "title": "Natural Disruptions to Ecosystems topic quiz"
+        },
+        {
+          "id": "apes-2-6-quiz",
+          "title": "Adaptations topic quiz"
+        },
+        {
+          "id": "apes-2-7-quiz",
+          "title": "Ecological Succession topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "apes-2-1",
+        "courseId": "apes",
+        "unitId": "apes-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Introduction to Biodiversity",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "The three levels of biodiversity, and why variety helps living things recover."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-2-frq-1",
+          "title": "A forest cut into pieces",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-3",
+      "courseId": "apes",
+      "number": 3,
+      "title": "Populations",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+      "quizzes": [
+        {
+          "id": "apes-3-practice",
+          "courseId": "apes",
+          "unitId": "apes-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-3-2",
+              "questionIds": [
+                "apes-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-8",
+              "questionIds": [
+                "apes-3-8-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-4",
+              "questionIds": [
+                "apes-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-6",
+              "questionIds": [
+                "apes-3-6-q05"
+              ]
+            },
+            {
+              "topicId": "apes-3-1",
+              "questionIds": [
+                "apes-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-9",
+              "questionIds": [
+                "apes-3-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-3",
+              "questionIds": [
+                "apes-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-7",
+              "questionIds": [
+                "apes-3-7-q05"
+              ]
+            },
+            {
+              "topicId": "apes-3-5",
+              "questionIds": [
+                "apes-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-3-8",
+              "questionIds": [
+                "apes-3-8-q05"
+              ]
+            },
+            {
+              "topicId": "apes-3-2",
+              "questionIds": [
+                "apes-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-3-6",
+              "questionIds": [
+                "apes-3-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-3-4",
+              "questionIds": [
+                "apes-3-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-3-9",
+              "questionIds": [
+                "apes-3-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-3-3",
+              "questionIds": [
+                "apes-3-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-3-1",
+              "questionIds": [
+                "apes-3-1-q08"
+              ]
+            },
+            {
+              "topicId": "apes-3-5",
+              "questionIds": [
+                "apes-3-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-3-7",
+              "questionIds": [
+                "apes-3-7-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-3-1-quiz",
+          "title": "Generalist and Specialist Species topic quiz"
+        },
+        {
+          "id": "apes-3-2-quiz",
+          "title": "K-Selected r-Selected Species topic quiz"
+        },
+        {
+          "id": "apes-3-3-quiz",
+          "title": "Survivorship Curves topic quiz"
+        },
+        {
+          "id": "apes-3-4-quiz",
+          "title": "Carrying Capacity topic quiz"
+        },
+        {
+          "id": "apes-3-5-quiz",
+          "title": "Population Growth and Resource Availability topic quiz"
+        },
+        {
+          "id": "apes-3-6-quiz",
+          "title": "Age Structure Diagrams topic quiz"
+        },
+        {
+          "id": "apes-3-7-quiz",
+          "title": "Total Fertility Rate topic quiz"
+        },
+        {
+          "id": "apes-3-8-quiz",
+          "title": "Human Population Dynamics topic quiz"
+        },
+        {
+          "id": "apes-3-9-quiz",
+          "title": "Demographic Transition topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "apes-3-1",
+        "courseId": "apes",
+        "unitId": "apes-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Generalist and Specialist Species",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "Why raccoons are everywhere and giant pandas are not."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-3-frq-1",
+          "title": "Two countries, two futures",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-4",
+      "courseId": "apes",
+      "number": 4,
+      "title": "Earth Systems and Resources",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+      "quizzes": [
+        {
+          "id": "apes-4-practice",
+          "courseId": "apes",
+          "unitId": "apes-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-4-5",
+              "questionIds": [
+                "apes-4-5-q05"
+              ]
+            },
+            {
+              "topicId": "apes-4-2",
+              "questionIds": [
+                "apes-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-1",
+              "questionIds": [
+                "apes-4-1-q05"
+              ]
+            },
+            {
+              "topicId": "apes-4-8",
+              "questionIds": [
+                "apes-4-8-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-3",
+              "questionIds": [
+                "apes-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-7",
+              "questionIds": [
+                "apes-4-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-4",
+              "questionIds": [
+                "apes-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-6",
+              "questionIds": [
+                "apes-4-6-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-9",
+              "questionIds": [
+                "apes-4-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-4-5",
+              "questionIds": [
+                "apes-4-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-4-3",
+              "questionIds": [
+                "apes-4-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-4-1",
+              "questionIds": [
+                "apes-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-4-7",
+              "questionIds": [
+                "apes-4-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-4-8",
+              "questionIds": [
+                "apes-4-8-q08"
+              ]
+            },
+            {
+              "topicId": "apes-4-6",
+              "questionIds": [
+                "apes-4-6-q05"
+              ]
+            },
+            {
+              "topicId": "apes-4-2",
+              "questionIds": [
+                "apes-4-2-q08"
+              ]
+            },
+            {
+              "topicId": "apes-4-9",
+              "questionIds": [
+                "apes-4-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-4-4",
+              "questionIds": [
+                "apes-4-4-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-4-1-quiz",
+          "title": "Plate Tectonics topic quiz"
+        },
+        {
+          "id": "apes-4-2-quiz",
+          "title": "Soil Formation and Erosion topic quiz"
+        },
+        {
+          "id": "apes-4-3-quiz",
+          "title": "Soil Composition and Properties topic quiz"
+        },
+        {
+          "id": "apes-4-4-quiz",
+          "title": "Earth’s Atmosphere topic quiz"
+        },
+        {
+          "id": "apes-4-5-quiz",
+          "title": "Global Wind Patterns topic quiz"
+        },
+        {
+          "id": "apes-4-6-quiz",
+          "title": "Watersheds topic quiz"
+        },
+        {
+          "id": "apes-4-7-quiz",
+          "title": "Solar Radiation and Earth’s Seasons topic quiz"
+        },
+        {
+          "id": "apes-4-8-quiz",
+          "title": "Earth’s Geography and Climate topic quiz"
+        },
+        {
+          "id": "apes-4-9-quiz",
+          "title": "El Niño and La Niña topic quiz"
+        }
+      ],
+      "topicCount": 9,
+      "firstTopic": {
+        "id": "apes-4-1",
+        "courseId": "apes",
+        "unitId": "apes-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Plate Tectonics",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "What happens where plates meet, and how to find it on a map."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-4-frq-1",
+          "title": "What keeps soil on a hillside?",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-5",
+      "courseId": "apes",
+      "number": 5,
+      "title": "Land and Water Use",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+      "quizzes": [
+        {
+          "id": "apes-5-practice",
+          "courseId": "apes",
+          "unitId": "apes-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-5-1",
+              "questionIds": [
+                "apes-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-2",
+              "questionIds": [
+                "apes-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-3",
+              "questionIds": [
+                "apes-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-4",
+              "questionIds": [
+                "apes-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-5",
+              "questionIds": [
+                "apes-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-6",
+              "questionIds": [
+                "apes-5-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-7",
+              "questionIds": [
+                "apes-5-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-8",
+              "questionIds": [
+                "apes-5-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-9",
+              "questionIds": [
+                "apes-5-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-10",
+              "questionIds": [
+                "apes-5-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-11",
+              "questionIds": [
+                "apes-5-11-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-12",
+              "questionIds": [
+                "apes-5-12-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-13",
+              "questionIds": [
+                "apes-5-13-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-14",
+              "questionIds": [
+                "apes-5-14-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-15",
+              "questionIds": [
+                "apes-5-15-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-16",
+              "questionIds": [
+                "apes-5-16-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-17",
+              "questionIds": [
+                "apes-5-17-q06"
+              ]
+            },
+            {
+              "topicId": "apes-5-1",
+              "questionIds": [
+                "apes-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-3",
+              "questionIds": [
+                "apes-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-5",
+              "questionIds": [
+                "apes-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-7",
+              "questionIds": [
+                "apes-5-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-9",
+              "questionIds": [
+                "apes-5-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-11",
+              "questionIds": [
+                "apes-5-11-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-13",
+              "questionIds": [
+                "apes-5-13-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-15",
+              "questionIds": [
+                "apes-5-15-q04"
+              ]
+            },
+            {
+              "topicId": "apes-5-17",
+              "questionIds": [
+                "apes-5-17-q04"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-5-1-quiz",
+          "title": "The Tragedy of the Commons topic quiz"
+        },
+        {
+          "id": "apes-5-2-quiz",
+          "title": "Clearcutting topic quiz"
+        },
+        {
+          "id": "apes-5-3-quiz",
+          "title": "The Green Revolution topic quiz"
+        },
+        {
+          "id": "apes-5-4-quiz",
+          "title": "Impact of Agricultural Practices topic quiz"
+        },
+        {
+          "id": "apes-5-5-quiz",
+          "title": "Irrigation Methods topic quiz"
+        },
+        {
+          "id": "apes-5-6-quiz",
+          "title": "Pest Control Methods topic quiz"
+        },
+        {
+          "id": "apes-5-7-quiz",
+          "title": "Meat Production Methods topic quiz"
+        },
+        {
+          "id": "apes-5-8-quiz",
+          "title": "Impacts of Overfishing topic quiz"
+        },
+        {
+          "id": "apes-5-9-quiz",
+          "title": "Impacts of Mining topic quiz"
+        },
+        {
+          "id": "apes-5-10-quiz",
+          "title": "Impacts of Urbanization topic quiz"
+        },
+        {
+          "id": "apes-5-11-quiz",
+          "title": "Ecological Footprints topic quiz"
+        },
+        {
+          "id": "apes-5-12-quiz",
+          "title": "Introduction to Sustainability topic quiz"
+        },
+        {
+          "id": "apes-5-13-quiz",
+          "title": "Methods to Reduce Urban Runoff topic quiz"
+        },
+        {
+          "id": "apes-5-14-quiz",
+          "title": "Integrated Pest Management topic quiz"
+        },
+        {
+          "id": "apes-5-15-quiz",
+          "title": "Sustainable Agriculture topic quiz"
+        },
+        {
+          "id": "apes-5-16-quiz",
+          "title": "Aquaculture topic quiz"
+        },
+        {
+          "id": "apes-5-17-quiz",
+          "title": "Sustainable Forestry topic quiz"
+        }
+      ],
+      "topicCount": 17,
+      "firstTopic": {
+        "id": "apes-5-1",
+        "courseId": "apes",
+        "unitId": "apes-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "The Tragedy of the Commons",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "One extra cow helps the family that owns it. If every family adds one, the pasture dies."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-5-frq-1",
+          "title": "A farm on a falling aquifer",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-5-frq-2",
+          "title": "How much forest, how much fish?",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-6",
+      "courseId": "apes",
+      "number": 6,
+      "title": "Energy Resources and Consumption",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+      "quizzes": [
+        {
+          "id": "apes-6-practice",
+          "courseId": "apes",
+          "unitId": "apes-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-6-1",
+              "questionIds": [
+                "apes-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-2",
+              "questionIds": [
+                "apes-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-3",
+              "questionIds": [
+                "apes-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-4",
+              "questionIds": [
+                "apes-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-5",
+              "questionIds": [
+                "apes-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-6",
+              "questionIds": [
+                "apes-6-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-7",
+              "questionIds": [
+                "apes-6-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-8",
+              "questionIds": [
+                "apes-6-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-9",
+              "questionIds": [
+                "apes-6-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-10",
+              "questionIds": [
+                "apes-6-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-11",
+              "questionIds": [
+                "apes-6-11-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-12",
+              "questionIds": [
+                "apes-6-12-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-13",
+              "questionIds": [
+                "apes-6-13-q06"
+              ]
+            },
+            {
+              "topicId": "apes-6-1",
+              "questionIds": [
+                "apes-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-3",
+              "questionIds": [
+                "apes-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-5",
+              "questionIds": [
+                "apes-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-7",
+              "questionIds": [
+                "apes-6-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-9",
+              "questionIds": [
+                "apes-6-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-11",
+              "questionIds": [
+                "apes-6-11-q04"
+              ]
+            },
+            {
+              "topicId": "apes-6-13",
+              "questionIds": [
+                "apes-6-13-q04"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-6-1-quiz",
+          "title": "Renewable and Nonrenewable Resources topic quiz"
+        },
+        {
+          "id": "apes-6-2-quiz",
+          "title": "Global Energy Consumption topic quiz"
+        },
+        {
+          "id": "apes-6-3-quiz",
+          "title": "Fuel Types and Uses topic quiz"
+        },
+        {
+          "id": "apes-6-4-quiz",
+          "title": "Distribution of Natural Energy Resources topic quiz"
+        },
+        {
+          "id": "apes-6-5-quiz",
+          "title": "Fossil Fuels topic quiz"
+        },
+        {
+          "id": "apes-6-6-quiz",
+          "title": "Nuclear Power topic quiz"
+        },
+        {
+          "id": "apes-6-7-quiz",
+          "title": "Energy from Biomass topic quiz"
+        },
+        {
+          "id": "apes-6-8-quiz",
+          "title": "Solar Energy topic quiz"
+        },
+        {
+          "id": "apes-6-9-quiz",
+          "title": "Hydroelectric Power topic quiz"
+        },
+        {
+          "id": "apes-6-10-quiz",
+          "title": "Geothermal Energy topic quiz"
+        },
+        {
+          "id": "apes-6-11-quiz",
+          "title": "Hydrogen Fuel Cell topic quiz"
+        },
+        {
+          "id": "apes-6-12-quiz",
+          "title": "Wind Energy topic quiz"
+        },
+        {
+          "id": "apes-6-13-quiz",
+          "title": "Energy Conservation topic quiz"
+        }
+      ],
+      "topicCount": 13,
+      "firstTopic": {
+        "id": "apes-6-1",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "Renewable and Nonrenewable Resources",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-6-frq-1",
+          "title": "Heating a town",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-6-frq-2",
+          "title": "A nuclear plant and its river",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-7",
+      "courseId": "apes",
+      "number": 7,
+      "title": "Atmospheric Pollution",
+      "period": "AP Exam weighting 7–10%",
+      "status": "ready",
+      "description": "Trace what we put into the air, how it changes there, and what we can do about it.",
+      "quizzes": [
+        {
+          "id": "apes-7-practice",
+          "courseId": "apes",
+          "unitId": "apes-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q04"
+              ]
+            },
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-7-1",
+              "questionIds": [
+                "apes-7-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-2",
+              "questionIds": [
+                "apes-7-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-3",
+              "questionIds": [
+                "apes-7-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-4",
+              "questionIds": [
+                "apes-7-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-5",
+              "questionIds": [
+                "apes-7-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-6",
+              "questionIds": [
+                "apes-7-6-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-7",
+              "questionIds": [
+                "apes-7-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-7-8",
+              "questionIds": [
+                "apes-7-8-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-7-1-quiz",
+          "title": "Introduction to Air Pollution topic quiz"
+        },
+        {
+          "id": "apes-7-2-quiz",
+          "title": "Photochemical Smog topic quiz"
+        },
+        {
+          "id": "apes-7-3-quiz",
+          "title": "Thermal Inversion topic quiz"
+        },
+        {
+          "id": "apes-7-4-quiz",
+          "title": "Atmospheric CO₂ and Particulates topic quiz"
+        },
+        {
+          "id": "apes-7-5-quiz",
+          "title": "Indoor Air Pollutants topic quiz"
+        },
+        {
+          "id": "apes-7-6-quiz",
+          "title": "Reduction of Air Pollutants topic quiz"
+        },
+        {
+          "id": "apes-7-7-quiz",
+          "title": "Acid Rain topic quiz"
+        },
+        {
+          "id": "apes-7-8-quiz",
+          "title": "Noise Pollution topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "apes-7-1",
+        "courseId": "apes",
+        "unitId": "apes-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Introduction to Air Pollution",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-7-frq-1",
+          "title": "A brown sky by afternoon",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-7-frq-2",
+          "title": "Dead fish in a mountain lake",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-8",
+      "courseId": "apes",
+      "number": 8,
+      "title": "Aquatic and Terrestrial Pollution",
+      "period": "AP Exam weighting 7–10%",
+      "status": "ready",
+      "description": "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+      "quizzes": [
+        {
+          "id": "apes-8-practice",
+          "courseId": "apes",
+          "unitId": "apes-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-8-1",
+              "questionIds": [
+                "apes-8-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-2",
+              "questionIds": [
+                "apes-8-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-3",
+              "questionIds": [
+                "apes-8-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-4",
+              "questionIds": [
+                "apes-8-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-5",
+              "questionIds": [
+                "apes-8-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-6",
+              "questionIds": [
+                "apes-8-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-7",
+              "questionIds": [
+                "apes-8-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-8",
+              "questionIds": [
+                "apes-8-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-9",
+              "questionIds": [
+                "apes-8-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-10",
+              "questionIds": [
+                "apes-8-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-11",
+              "questionIds": [
+                "apes-8-11-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-12",
+              "questionIds": [
+                "apes-8-12-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-13",
+              "questionIds": [
+                "apes-8-13-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-14",
+              "questionIds": [
+                "apes-8-14-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-15",
+              "questionIds": [
+                "apes-8-15-q06"
+              ]
+            },
+            {
+              "topicId": "apes-8-1",
+              "questionIds": [
+                "apes-8-1-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-3",
+              "questionIds": [
+                "apes-8-3-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-5",
+              "questionIds": [
+                "apes-8-5-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-7",
+              "questionIds": [
+                "apes-8-7-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-9",
+              "questionIds": [
+                "apes-8-9-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-11",
+              "questionIds": [
+                "apes-8-11-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-13",
+              "questionIds": [
+                "apes-8-13-q04"
+              ]
+            },
+            {
+              "topicId": "apes-8-15",
+              "questionIds": [
+                "apes-8-15-q04"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-8-1-quiz",
+          "title": "Sources of Pollution topic quiz"
+        },
+        {
+          "id": "apes-8-2-quiz",
+          "title": "Human Impacts on Ecosystems topic quiz"
+        },
+        {
+          "id": "apes-8-3-quiz",
+          "title": "Endocrine Disruptors topic quiz"
+        },
+        {
+          "id": "apes-8-4-quiz",
+          "title": "Human Impacts on Wetlands and Mangroves topic quiz"
+        },
+        {
+          "id": "apes-8-5-quiz",
+          "title": "Eutrophication topic quiz"
+        },
+        {
+          "id": "apes-8-6-quiz",
+          "title": "Thermal Pollution topic quiz"
+        },
+        {
+          "id": "apes-8-7-quiz",
+          "title": "Persistent Organic Pollutants (POPs) topic quiz"
+        },
+        {
+          "id": "apes-8-8-quiz",
+          "title": "Bioaccumulation and Biomagnification topic quiz"
+        },
+        {
+          "id": "apes-8-9-quiz",
+          "title": "Solid Waste Disposal topic quiz"
+        },
+        {
+          "id": "apes-8-10-quiz",
+          "title": "Waste Reduction Methods topic quiz"
+        },
+        {
+          "id": "apes-8-11-quiz",
+          "title": "Sewage Treatment topic quiz"
+        },
+        {
+          "id": "apes-8-12-quiz",
+          "title": "Lethal Dose 50% (LD₅₀) topic quiz"
+        },
+        {
+          "id": "apes-8-13-quiz",
+          "title": "Dose Response Curve topic quiz"
+        },
+        {
+          "id": "apes-8-14-quiz",
+          "title": "Pollution and Human Health topic quiz"
+        },
+        {
+          "id": "apes-8-15-quiz",
+          "title": "Pathogens and Infectious Diseases topic quiz"
+        }
+      ],
+      "topicCount": 15,
+      "firstTopic": {
+        "id": "apes-8-1",
+        "courseId": "apes",
+        "unitId": "apes-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Sources of Pollution",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "You can point at a pipe. You cannot point at a thousand lawns."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-8-frq-1",
+          "title": "Upstream and downstream of a town",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-8-frq-2",
+          "title": "What to do with 40,000 tons",
+          "partCount": 8,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apes-9",
+      "courseId": "apes",
+      "number": 9,
+      "title": "Global Change",
+      "period": "AP Exam weighting 15–20%",
+      "status": "ready",
+      "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+      "quizzes": [
+        {
+          "id": "apes-9-practice",
+          "courseId": "apes",
+          "unitId": "apes-9",
+          "title": "Unit 9 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "apes-9-1",
+              "questionIds": [
+                "apes-9-1-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-2",
+              "questionIds": [
+                "apes-9-2-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-3",
+              "questionIds": [
+                "apes-9-3-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-4",
+              "questionIds": [
+                "apes-9-4-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-5",
+              "questionIds": [
+                "apes-9-5-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-6",
+              "questionIds": [
+                "apes-9-6-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-7",
+              "questionIds": [
+                "apes-9-7-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-8",
+              "questionIds": [
+                "apes-9-8-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-9",
+              "questionIds": [
+                "apes-9-9-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-10",
+              "questionIds": [
+                "apes-9-10-q06"
+              ]
+            },
+            {
+              "topicId": "apes-9-1",
+              "questionIds": [
+                "apes-9-1-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-2",
+              "questionIds": [
+                "apes-9-2-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-3",
+              "questionIds": [
+                "apes-9-3-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-4",
+              "questionIds": [
+                "apes-9-4-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-5",
+              "questionIds": [
+                "apes-9-5-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-6",
+              "questionIds": [
+                "apes-9-6-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-7",
+              "questionIds": [
+                "apes-9-7-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-8",
+              "questionIds": [
+                "apes-9-8-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-9",
+              "questionIds": [
+                "apes-9-9-q07"
+              ]
+            },
+            {
+              "topicId": "apes-9-10",
+              "questionIds": [
+                "apes-9-10-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "apes-9-1-quiz",
+          "title": "Stratospheric Ozone Depletion topic quiz"
+        },
+        {
+          "id": "apes-9-2-quiz",
+          "title": "Reducing Ozone Depletion topic quiz"
+        },
+        {
+          "id": "apes-9-3-quiz",
+          "title": "The Greenhouse Effect topic quiz"
+        },
+        {
+          "id": "apes-9-4-quiz",
+          "title": "Increases in the Greenhouse Gases topic quiz"
+        },
+        {
+          "id": "apes-9-5-quiz",
+          "title": "Global Climate Change topic quiz"
+        },
+        {
+          "id": "apes-9-6-quiz",
+          "title": "Ocean Warming topic quiz"
+        },
+        {
+          "id": "apes-9-7-quiz",
+          "title": "Ocean Acidification topic quiz"
+        },
+        {
+          "id": "apes-9-8-quiz",
+          "title": "Invasive Species topic quiz"
+        },
+        {
+          "id": "apes-9-9-quiz",
+          "title": "Endangered Species topic quiz"
+        },
+        {
+          "id": "apes-9-10-quiz",
+          "title": "Human Impacts on Biodiversity topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "apes-9-1",
+        "courseId": "apes",
+        "unitId": "apes-9",
+        "order": 1,
+        "code": "9.1",
+        "title": "Stratospheric Ozone Depletion",
+        "period": "Unit 9",
+        "status": "ready",
+        "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "apes-9-frq-1",
+          "title": "White coral, thin shells",
+          "partCount": 9,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "apes-9-frq-2",
+          "title": "A highway through the forest",
+          "partCount": 7,
+          "points": 10,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

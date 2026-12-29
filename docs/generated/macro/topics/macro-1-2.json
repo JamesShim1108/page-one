@@ -1,0 +1,655 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "macro",
+    "title": "AP Macroeconomics",
+    "shortTitle": "AP Macroeconomics",
+    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "status": "ready",
+    "period": "Markets, money, and policy",
+    "subject": "Social sciences",
+    "order": 16,
+    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "macro-1",
+    "courseId": "macro",
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "quizzes": [
+      {
+        "id": "macro-1-practice",
+        "courseId": "macro",
+        "unitId": "macro-1",
+        "title": "Unit 1 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q04"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q06"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q07"
+            ]
+          },
+          {
+            "topicId": "macro-1-1",
+            "questionIds": [
+              "macro-1-1-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-2",
+            "questionIds": [
+              "macro-1-2-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-3",
+            "questionIds": [
+              "macro-1-3-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-4",
+            "questionIds": [
+              "macro-1-4-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-5",
+            "questionIds": [
+              "macro-1-5-q08"
+            ]
+          },
+          {
+            "topicId": "macro-1-6",
+            "questionIds": [
+              "macro-1-6-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "macro-1-1-quiz",
+        "title": "Scarcity topic quiz"
+      },
+      {
+        "id": "macro-1-2-quiz",
+        "title": "Opportunity Cost and the Production Possibilities Curve (PPC) topic quiz"
+      },
+      {
+        "id": "macro-1-3-quiz",
+        "title": "Comparative Advantage and Gains from Trade topic quiz"
+      },
+      {
+        "id": "macro-1-4-quiz",
+        "title": "Demand topic quiz"
+      },
+      {
+        "id": "macro-1-5-quiz",
+        "title": "Supply topic quiz"
+      },
+      {
+        "id": "macro-1-6-quiz",
+        "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium topic quiz"
+      }
+    ],
+    "topicCount": 6,
+    "firstTopic": {
+      "id": "macro-1-1",
+      "courseId": "macro",
+      "unitId": "macro-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Scarcity",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "macro-1-frq-1",
+        "title": "An island with two goods",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "macro-1-frq-2",
+        "title": "Two neighbors trade",
+        "partCount": 5,
+        "points": 5,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "macro-1-2",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Opportunity Cost and the Production Possibilities Curve (PPC)",
+    "period": "Unit 1",
+    "status": "ready",
+    "summary": "One curve shows what an economy can do, what it is wasting, and what each choice costs."
+  },
+  "framework": null,
+  "contentRevision": "5217509419cea410",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "macro-1-2",
+    "courseId": "macro",
+    "unitId": "macro-1",
+    "order": 2,
+    "code": "1.2",
+    "title": "Opportunity Cost and the Production Possibilities Curve (PPC)",
+    "period": "Unit 1",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the economics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "macro-1-2-opportunity-cost",
+        "topicId": "macro-1-2",
+        "term": "Opportunity cost",
+        "definition": "The value of the next best choice that you give up."
+      },
+      {
+        "id": "macro-1-2-production-possibilities-curve-ppc",
+        "topicId": "macro-1-2",
+        "term": "Production possibilities curve (PPC)",
+        "definition": "A graph of the most that an economy can make of two goods with all of its resources and technology."
+      },
+      {
+        "id": "macro-1-2-productive-efficiency",
+        "topicId": "macro-1-2",
+        "term": "Productive efficiency",
+        "definition": "Making as much as possible with the resources at hand, at any point on the PPC."
+      },
+      {
+        "id": "macro-1-2-economic-growth",
+        "topicId": "macro-1-2",
+        "term": "Economic growth",
+        "definition": "An increase in what an economy is able to produce, shown by an outward shift of the PPC."
+      }
+    ],
+    "sections": [
+      {
+        "id": "cost",
+        "title": "The cost of a choice",
+        "conceptTitle": "The cost of a choice",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The opportunity cost of a choice is the value of the next best thing that you gave up. If you spend an hour on this lesson, the cost is not zero. It is whatever you would have done with the hour."
+          },
+          {
+            "type": "graph",
+            "caption": "What an island can make in one day",
+            "alt": "A curve that bows outward from 20 fish on the vertical axis to 10 baskets of fruit on the horizontal axis. Marked points: A at 0 fruit and 20 fish, B at 4 and 18, C at 8 and 12, D at 10 and 0. Point U is inside the curve at 4 and 8, and point X is outside at 9 and 17.",
+            "window": {
+              "x": [
+                0,
+                14
+              ],
+              "y": [
+                0,
+                24
+              ]
+            },
+            "ticks": {
+              "x": 2,
+              "y": 4
+            },
+            "axisLabels": {
+              "x": "Fruit",
+              "y": "Fish"
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    20
+                  ],
+                  [
+                    4,
+                    18
+                  ],
+                  [
+                    8,
+                    12
+                  ],
+                  [
+                    10,
+                    0
+                  ]
+                ],
+                "label": "PPC",
+                "labelAt": 6,
+                "labelPosition": "ne"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  0,
+                  20
+                ],
+                "label": "A",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  4,
+                  18
+                ],
+                "label": "B",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  8,
+                  12
+                ],
+                "label": "C",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  10,
+                  0
+                ],
+                "label": "D",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  4,
+                  8
+                ],
+                "label": "U",
+                "position": "e",
+                "color": 3
+              },
+              {
+                "at": [
+                  9,
+                  17
+                ],
+                "label": "X",
+                "position": "e",
+                "color": 2
+              }
+            ],
+            "interactive": false,
+            "height": 320
+          },
+          {
+            "type": "paragraph",
+            "text": "Go from A to B on the graph, and the island gains 4 baskets of fruit and gives up 2 fish. Each basket costs half a fish. Go from B to C, and 4 more baskets cost 6 fish, or 1.5 fish each."
+          }
+        ],
+        "takeaway": "Cost = what you give up ÷ what you gain."
+      },
+      {
+        "id": "points",
+        "title": "On, inside, or outside",
+        "conceptTitle": "On, inside, or outside",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At A, B, C, and D, the island uses all of its resources well. Every one of these points is productively efficient. At U, something is idle: people are out of work, or boats sit in the harbor. The island could have more fish and more fruit at once."
+          },
+          {
+            "type": "paragraph",
+            "text": "X would be nice, but the island cannot get there with what it has."
+          },
+          {
+            "type": "sort",
+            "title": "Where is the economy?",
+            "prompt": "Use the production possibilities curve.",
+            "bins": [
+              "On the curve",
+              "Inside the curve",
+              "Outside the curve"
+            ],
+            "items": [
+              {
+                "text": "Everyone who wants a job has one, and every factory is busy.",
+                "bin": 0,
+                "why": "All resources are in use."
+              },
+              {
+                "text": "A recession leaves a tenth of the workers without jobs.",
+                "bin": 1,
+                "why": "Idle workers mean that the economy could make more."
+              },
+              {
+                "text": "A country wants more of both goods than its resources allow.",
+                "bin": 2,
+                "why": "It cannot reach this point now."
+              },
+              {
+                "text": "Half of the country’s factories stand empty.",
+                "bin": 1,
+                "why": "Unused capital puts the economy inside its curve."
+              },
+              {
+                "text": "A country makes only tanks, and it uses every resource to do so.",
+                "bin": 0,
+                "why": "The end of the curve is still on the curve."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "A recession does not move the curve",
+            "text": "The workers and the machines are still there. The economy moves to a point inside the same curve."
+          }
+        ],
+        "takeaway": "Inside means waste. Outside means not yet."
+      },
+      {
+        "id": "shape",
+        "title": "Why the curve bends",
+        "conceptTitle": "Why the curve bends",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The first baskets of fruit are cheap, because the island sends its best pickers. The last ones are expensive, because it has to send its best fishers up the trees. Resources are not equally good at everything, so the opportunity cost rises, and the curve bows outward."
+          },
+          {
+            "type": "table",
+            "caption": "What the shape tells you",
+            "columns": [
+              "Shape",
+              "Opportunity cost",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Bowed outward",
+                "Increasing",
+                "Resources suit one good better than the other"
+              ],
+              [
+                "Straight line",
+                "Constant",
+                "Resources suit both goods equally well"
+              ],
+              [
+                "Bowed inward",
+                "Decreasing",
+                "Rare: each unit becomes cheaper than the last"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Bowed out means increasing cost."
+      },
+      {
+        "id": "shifts",
+        "title": "What moves the curve",
+        "conceptTitle": "What moves the curve",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The curve shifts outward when a country gets more resources, or better ones, or new technology. This is economic growth. It shifts inward when resources are lost, for example in a war or an earthquake."
+          },
+          {
+            "type": "graph",
+            "caption": "Better fishing boats help with only one good",
+            "alt": "Two curves that meet at 10 baskets of fruit on the horizontal axis. The original reaches 20 fish on the vertical axis, and the new dashed curve reaches 23 fish.",
+            "window": {
+              "x": [
+                0,
+                14
+              ],
+              "y": [
+                0,
+                25
+              ]
+            },
+            "ticks": {
+              "x": 2,
+              "y": 5
+            },
+            "axisLabels": {
+              "x": "Fruit",
+              "y": "Fish"
+            },
+            "curves": [
+              {
+                "through": [
+                  [
+                    0,
+                    17
+                  ],
+                  [
+                    4,
+                    15
+                  ],
+                  [
+                    8,
+                    9
+                  ],
+                  [
+                    10,
+                    0
+                  ]
+                ],
+                "label": "PPC₁",
+                "labelAt": 3,
+                "labelPosition": "sw"
+              },
+              {
+                "through": [
+                  [
+                    0,
+                    23
+                  ],
+                  [
+                    4,
+                    20.5
+                  ],
+                  [
+                    8,
+                    12.5
+                  ],
+                  [
+                    10,
+                    0
+                  ]
+                ],
+                "label": "PPC₂",
+                "labelAt": 4,
+                "labelPosition": "ne",
+                "color": 2,
+                "dashed": true
+              }
+            ],
+            "interactive": false
+          },
+          {
+            "type": "paragraph",
+            "text": "What a country makes today also matters. If it makes more machines and fewer goods for people to enjoy now, it will have more capital later, and its curve will move out faster."
+          }
+        ],
+        "takeaway": "More resources or better technology: outward."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Look ahead",
+        "title": "The same line, twice",
+        "body": "In Unit 3, you will draw a vertical line called long-run aggregate supply.",
+        "transferQuestion": "That line shows the most that an economy can produce when all of its resources are in use. Which feature of the PPC says the same thing?",
+        "feedback": "The curve itself. Both show full use of resources. When the PPC shifts outward, the long-run aggregate supply line shifts to the right."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "princeton",
+      "fiveable",
+      "albert"
+    ],
+    "summary": "One curve shows what an economy can do, what it is wasting, and what each choice costs.",
+    "minutes": 10,
+    "learningGoals": [
+      "MOD-1.B Define the PPC, use it to explain opportunity cost, efficiency, and growth, and calculate opportunity cost from a graph or a table."
+    ],
+    "bigIdea": "Points on the curve use all resources well, points inside waste some, and the curve moves only when resources or technology change.",
+    "context": "Scarcity forces a choice. The PPC puts a number on what the choice costs."
+  },
+  "bankPath": "macro/banks/macro-1-2.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Macroeconomics Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, exam format, and content that is not assessed."
+    },
+    {
+      "id": "princeton",
+      "label": "The Princeton Review: AP Macroeconomics Exam guide",
+      "url": "https://princetonreview.com/college-advice/ap-macroecon-exam",
+      "note": "Checked for the list of units, the exam format, and the place of graphs on the exam."
+    },
+    {
+      "id": "fiveable",
+      "label": "Fiveable: AP Macroeconomics Unit 1 review",
+      "url": "https://fiveable.me/ap-macro/unit-1",
+      "note": "Checked for common mistakes, such as using absolute advantage to decide who specializes."
+    },
+    {
+      "id": "albert",
+      "label": "Albert: AP Macroeconomics Unit 1 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-macroeconomics-unit-1-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s six topics and for common mistakes, such as shifting the curve for a recession."
+    }
+  ],
+  "assets": {}
+}

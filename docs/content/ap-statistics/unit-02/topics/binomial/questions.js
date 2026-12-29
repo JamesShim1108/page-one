@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("2.10", [
+  question(
+    "check",
+    4,
+    "easy",
+    "Which random variable is binomial?",
+    [
+      [
+        "The number of flips of a coin until it lands on heads",
+        "The number of tries is not fixed.",
+      ],
+      ["The number of heads in 12 flips of a coin", null],
+      ["The height of the tallest of 12 students", "This does not count successes."],
+      [
+        "The number of red marbles in 4 draws, without replacement, from a bag of 10",
+        "The draws are not independent.",
+      ],
+    ],
+    "A",
+    "There are 12 independent tries with two results and the same probability each time.",
+    "Check all four conditions.",
+  ),
+  question(
+    "center-spread",
+    3,
+    "easy",
+    "A binomial random variable has n = 50 and p = 0.2. What is its mean?",
+    [
+      ["10", null],
+      ["8", "This is np(1 − p). Leave out the last factor for the mean."],
+      ["2.83", "This is the standard deviation."],
+      ["25", "This would be the mean if p were 0.5."],
+    ],
+    "C",
+    "μ = np = 50(0.2) = 10.",
+    "How many successes would you expect?",
+  ),
+  question(
+    "formula",
+    3,
+    "easy",
+    "In the binomial formula, what does C(n, x) count?",
+    [
+      ["The number of tries", "This is n."],
+      ["The number of failures", "This is n − x."],
+      ["The probability of x successes in a row", "This is p to the power x."],
+      ["The orders in which x successes can happen", null],
+    ],
+    "C",
+    "For example, 2 successes in 3 tries can happen in 3 orders: SSF, SFS, and FSS.",
+    "Why is one order not enough?",
+  ),
+  question(
+    "formula",
+    3,
+    "medium",
+    "A seed sprouts with probability 0.9, independently of others. What is the probability that exactly 4 of 5 seeds sprout?",
+    [
+      ["0.066", "This is the probability of one order. There are 5."],
+      ["0.590", "This is the probability that all 5 sprout."],
+      ["0.328", null],
+      ["0.919", "This is the probability that at least 4 sprout."],
+    ],
+    "A",
+    "C(5, 4)(0.9)⁴(0.1) = 5(0.6561)(0.1), or about 0.328.",
+    "Which of the five seeds could be the one that fails?",
+  ),
+  question(
+    "center-spread",
+    3,
+    "medium",
+    "A company finds that 10% of its orders are returned. In random samples of 400 orders, what are the mean and the standard deviation of the number returned?",
+    [
+      ["Mean 40, standard deviation 6", null],
+      ["Mean 40, standard deviation 36", "This is the variance."],
+      ["Mean 40, standard deviation 6.3", "This leaves out the factor 1 − p."],
+      ["Mean 10, standard deviation 3", "The mean is np, which is 10% of 400."],
+    ],
+    "C",
+    "μ = 400(0.1) = 40, and σ = √(400 · 0.1 · 0.9) = √36 = 6.",
+    "Use both shortcuts, with n = 400 and p = 0.1.",
+  ),
+  question(
+    "center-spread",
+    4,
+    "medium",
+    "A player makes 75% of her free throws. In 20 tries, the mean number made is 15. Which interpretation is best?",
+    [
+      [
+        "She will make 15 of her next 20 tries.",
+        "The number made changes from set to set.",
+      ],
+      [
+        "She has a 75% chance of making exactly 15 of 20.",
+        "This chance is only about 0.20.",
+      ],
+      ["Over many sets of 20 tries, she would make about 15 on average.", null],
+      [
+        "In 75% of sets of 20 tries, she will make at least 15.",
+        "The 75% is for each try and not for sets.",
+      ],
+    ],
+    "A",
+    "A mean describes the long run.",
+    "Look for an average over many sets.",
+  ),
+  question(
+    "check",
+    4,
+    "hard",
+    "A teacher chooses 10 different students at random from a class of 25, of whom 15 are girls. Is the number of girls chosen binomial?",
+    [
+      [
+        "Yes, because each student is a girl or not.",
+        "This is only one of the four checks.",
+      ],
+      [
+        "Yes, because the number of students chosen is fixed.",
+        "This is only one of the four checks.",
+      ],
+      [
+        "No, because more than half of the class are girls.",
+        "The value of p does not matter here.",
+      ],
+      ["No, because each choice changes who is left.", null],
+    ],
+    "C",
+    "The choices are made without replacement from a small group, so they are not independent.",
+    "What is the chance that the second student is a girl if the first one was?",
+  ),
+  question(
+    "formula",
+    3,
+    "hard",
+    "A machine makes 5% of its parts badly, independently. What is the probability that a box of 20 has at least 2 bad parts?",
+    [
+      ["0.189", "This is the probability of exactly 2."],
+      ["0.264", null],
+      ["0.642", "This is the probability of at least 1."],
+      ["0.736", "This is the probability of 0 or 1."],
+    ],
+    "C",
+    "P(X = 0) is about 0.358, and P(X = 1) is about 0.377. 1 − (0.358 + 0.377) is about 0.264.",
+    "The complement of “at least 2” is “0 or 1.”",
+  ),
+]);

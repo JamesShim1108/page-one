@@ -7,6 +7,7 @@
     "description": "Trace how Americans have argued over identity, power, work, and their place in the world, from the societies that existed before 1491 to the present.",
     "status": "ready",
     "period": "1491–present",
+    "subject": "History",
     "order": 4,
     "previewDescription": "Follow the nation's development from early contact and colonization through independence, civil war, industrialization, world wars, and recent decades.",
     "sourceReview": "ced_review"
@@ -298,6 +299,7 @@
       {
         "id": "apush-3-saq-01",
         "title": "Unit 3 SAQ 01",
+        "topic": "Common Sense and independence",
         "partCount": 3,
         "exerciseType": "saq",
         "availability": "available"
@@ -305,6 +307,7 @@
       {
         "id": "apush-3-saq-02",
         "title": "Unit 3 SAQ 02",
+        "topic": "Debating the Constitution",
         "partCount": 3,
         "exerciseType": "saq",
         "availability": "available"
@@ -312,6 +315,7 @@
       {
         "id": "apush-3-leq-society",
         "title": "LEQ: How much did the Revolution change society?",
+        "topic": "How much did the Revolution change society?",
         "partCount": 2,
         "exerciseType": "leq",
         "availability": "available"
@@ -402,7 +406,7 @@
       }
     ]
   },
-  "contentRevision": "9b47445368b5cc72",
+  "contentRevision": "756f926d54a57e28",
   "lesson": {
     "schemaVersion": 1,
     "id": "apush-3-9",
@@ -463,6 +467,43 @@
           {
             "type": "paragraph",
             "text": "The process of amending the Constitution was made difficult but not impossible, which allowed it to change over time."
+          },
+          {
+            "type": "sort",
+            "title": "Which branch?",
+            "prompt": "Name the branch that holds each power.",
+            "bins": [
+              "Congress",
+              "President",
+              "Federal courts"
+            ],
+            "items": [
+              {
+                "text": "Vetoes a bill",
+                "bin": 1,
+                "why": "The president can reject a bill, which checks Congress."
+              },
+              {
+                "text": "Overrides a veto with a two-thirds vote",
+                "bin": 0,
+                "why": "Congress can check the president in return."
+              },
+              {
+                "text": "Decides cases under federal law",
+                "bin": 2,
+                "why": "This is the work of the federal courts."
+              },
+              {
+                "text": "Impeaches an official",
+                "bin": 0,
+                "why": "The House impeaches, and the Senate holds the trial."
+              },
+              {
+                "text": "Carries out the laws",
+                "bin": 1,
+                "why": "Congress makes the laws, and the president puts them into effect."
+              }
+            ]
           }
         ],
         "takeaway": "Three branches with checks on one another limit the power of each, and indirect election limited the influence of popular majorities."

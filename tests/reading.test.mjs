@@ -185,7 +185,7 @@ test("structured reading renderers expose stable anchors without changing author
   );
   const lessonHtml = lessonPage(lesson, { attempt: () => null, quickView: () => "" });
   assert.match(lessonHtml, /class="container reading-surface"/);
-  assert.match(lessonHtml, /data-reading-nav-link="learn"/);
+  assert.match(lessonHtml, /data-reading-nav-link="islam-states"/);
   assert.match(lessonHtml, /data-reading-section="islam-states"/);
   assert.match(lessonHtml, /data-reading-action="copy-section"/);
   assert.match(lessonHtml, /data-reading-disclosure="sources"/);

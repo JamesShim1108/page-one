@@ -797,4 +797,571 @@ export const excerpts = {
     note: "Hayes uses “local self-government” to mean that Southern states would run their own affairs without federal troops. “The white and … the colored people” means white and Black Southerners.",
     text: "The people of those States are still impoverished, and the inestimable blessing of wise, honest, and peaceful local self-government is not fully enjoyed. Whatever difference of opinion may exist as to the cause of this condition of things, the fact is clear that in the progress of events the time has come when such government is the imperative necessity required by all the varied interests, public and private, of those States. But it must not be forgotten that only a local government which recognizes and maintains inviolate the rights of all is a true self-government.\n\nLet me assure my countrymen of the Southern States that it is my earnest desire to regard and promote their truest interest -- the interests of the white and of the colored people both and equally -- and to put forth my best efforts in behalf of a civil policy which will forever wipe out in our political affairs the color line and the distinction between North and South, to the end that we may have not merely a united North or a united South, but a united country.",
   },
+
+  // ---------- Unit 6 ----------
+  wheatTable: {
+    id: "wheat-1870-1895",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 6.2, KC-6.1.III.A: improvements in mechanization helped agricultural production to increase and contributed to declines in food prices",
+    ced_review: "pending",
+    attribution: "Wheat harvests and prices, compiled by the U.S. Census Bureau",
+    caption: "Wheat in the United States, 1870–1895",
+    columns: ["Year", "Harvest, in millions of bushels", "Average price per bushel"],
+    rows: [
+      ["1870", "254", "$1.04"],
+      ["1875", "314", "$1.01"],
+      ["1880", "502", "$0.95"],
+      ["1885", "400", "$0.77"],
+      ["1890", "449", "$0.84"],
+      ["1895", "542", "$0.51"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series K 507 and K 508.",
+  },
+  railSteelTable: {
+    id: "rail-steel-1865-1890",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 6.6, KC-6.1.I: large-scale industrial production, technological change, and pro-growth government policies generated rapid economic development",
+    ced_review: "pending",
+    attribution:
+      "Railroad mileage and steel production, compiled by the U.S. Census Bureau",
+    caption: "Railroads and steel in the United States, 1865–1890",
+    columns: ["Year", "Miles of railroad in operation", "Steel produced, in short tons"],
+    rows: [
+      ["1865", "35,085", "15,000"],
+      ["1870", "52,922", "77,000"],
+      ["1875", "74,096", "437,000"],
+      ["1880", "93,262", "1,397,000"],
+      ["1885", "128,320", "1,917,000"],
+      ["1890", "166,703", "4,779,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series Q 321 and P 265.",
+  },
+  zitkalaSchool: {
+    id: "zitkala-braids",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.3, KC-6.2.II.E: many American Indians preserved their cultures and tribal identities despite government policies promoting assimilation",
+    ced_review: "pending",
+    attribution:
+      "Zitkála-Šá (Gertrude Bonnin), a Yankton Dakota writer, remembering the boarding school that she entered in Indiana as a child in 1884. She first published this account in a national magazine in 1900",
+    citation:
+      "Zitkala-Sa, American Indian Stories (Washington, 1921). Project Gutenberg eBook #10376.",
+    note: "“Shingled” means cut short.",
+    text: "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities. People had stared at me. I had been tossed about in the air like a wooden puppet. And now my long hair was shingled like a coward's! In my anguish I moaned for my mother, but no one came to comfort me. Not a soul reasoned quietly with me, as my own mother used to do; for now I was only one of many little animals driven by a herder.",
+  },
+  washingtonAtlanta: {
+    id: "up-from-slavery-atlanta",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.4, KC-6.3.II.C: African American reformers continued to fight for political and social equality",
+    ced_review: "pending",
+    attribution:
+      "Booker T. Washington, principal of the Tuskegee Institute, in a speech to a mostly white audience at the Cotton States Exposition in Atlanta, Georgia, 1895",
+    citation:
+      "Booker T. Washington, Up from Slavery (New York, 1901). Project Gutenberg eBook #2376.",
+    note: "“Bettering their condition in a foreign land” refers to plans for Black Americans to move to Africa.",
+    text: 'To those of my race who depend on bettering their condition in a foreign land or who underestimate the importance of cultivating friendly relations with the Southern white man, who is their next-door neighbour, I would say: "Cast down your bucket where you are"--cast it down in making friends in every manly way of the people of all races by whom we are surrounded.\n\nNo race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem. It is at the bottom of life we must begin, and not at the top. Nor should we permit our grievances to overshadow our opportunities.',
+  },
+  wellsHorrors: {
+    id: "wells-horrors",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.4, KC-6.3.II.C: facing increased violence and discrimination, African American reformers continued to fight for political and social equality",
+    ced_review: "pending",
+    attribution:
+      "Ida B. Wells, a journalist who had been driven out of Memphis, Tennessee, for her reports on lynching, in a pamphlet published in New York, 1892",
+    citation:
+      "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (New York, 1892). Project Gutenberg eBook #14975.",
+    note: "Here “the race” means African Americans.",
+    text: "Thoughtful Afro-Americans with the strong arm of the government withdrawn and with the hope to stop such wholesale massacres urged the race to sacrifice its political rights for sake of peace. They honestly believed the race should fit itself for government, and when that should be done, the objection to race participation in politics would be removed. But the sacrifice did not remove the trouble, nor move the South to justice.",
+  },
+  carnegieWealth: {
+    id: "carnegie-wealth",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.6 and 6.10, KC-6.3.I.B: some business leaders argued that the wealthy had a moral obligation to help the less fortunate and improve society",
+    ced_review: "pending",
+    attribution:
+      "Andrew Carnegie, owner of the largest steel company in the United States, in a magazine article, 1889",
+    citation:
+      "Andrew Carnegie, “Wealth,” North American Review 148, no. 391 (June 1889). Text from Swarthmore College.",
+    note: "“Unostentatious” means without showing off.",
+    text: "This, then, is held to be the duty of the man of Wealth: First, to set an example of modest, unostentatious living, shunning display or extravagance; to provide moderately for the legitimate wants of those dependent upon him; and after doing so to consider all surplus revenues which come to him simply as trust funds, which he is called upon to administer, and strictly bound as a matter of duty to administer in the manner which, in his judgment, is best calculated to produce the most beneficial results for the community--the man of wealth thus becoming the mere agent and trustee for his poorer brethren, bringing to their service his superior wisdom, experience and ability to administer, doing for them better than they would or could do for themselves.",
+  },
+  riisTenements: {
+    id: "riis-boundary",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.8, KC-6.2.I.A: as cities became areas of economic growth, they attracted immigrants and migrants",
+    ced_review: "pending",
+    attribution:
+      "Jacob Riis, a newspaper reporter and Danish immigrant, in the introduction to a book of words and pictures about New York City, 1890",
+    citation:
+      "Jacob A. Riis, How the Other Half Lives (New York, 1890). Project Gutenberg eBook #45502.",
+    note: "“Pauperism” means deep poverty.",
+    text: ". . . because they are the hot-beds of the epidemics that carry death to rich and poor alike; the nurseries of pauperism and crime that fill our jails and police courts; that throw off a scum of forty thousand human wrecks to the island asylums and workhouses year by year; that turned out in the last eight years a round half million beggars to prey upon our charities; that maintain a standing army of ten thousand tramps with all that that implies; because, above all, they touch the family life with deadly moral contagion. This is their worst crime, inseparable from the system.\n\nThat we have to own it the child of our own wrong does not excuse it, even though it gives it claim upon our utmost patience and tenderest charity. What are you going to do about it? is the question of to-day.",
+  },
+  sumnerForgotten: {
+    id: "sumner-forgotten",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.9, KC-6.3.I.A: social commentators advocated theories later described as Social Darwinism",
+    ced_review: "pending",
+    attribution:
+      "William Graham Sumner, professor of political and social science at Yale, in a book, 1883",
+    citation:
+      "William Graham Sumner, What Social Classes Owe to Each Other (New York, 1883). Project Gutenberg eBook #18603.",
+    note: "A “maxim” is a short rule for living. Sumner is being sarcastic when he gives the maxim.",
+    text: 'Their schemes, therefore, may always be reduced to this type--that A and B decide what C shall do for D.\n\nIn all the discussions attention is concentrated on A and B, the noble social reformers, and on D, the "poor man." I call C the Forgotten Man, because I have never seen that any notice was taken of him in any of the discussions.\n\nPoverty is the best policy. If you get wealth, you will have to support other people; if you do not get wealth, it will be the duty of other people to support you.',
+  },
+  clevelandTexasSeed: {
+    id: "cleveland-texas-seed",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.12, KC-6.1.II.A: some argued that laissez-faire policies promoted economic growth and opposed government intervention during economic downturns",
+    ced_review: "pending",
+    attribution:
+      "President Grover Cleveland, in a message to the House of Representatives, vetoing a bill to buy seeds for farmers in Texas after a drought, 1887",
+    citation:
+      "Grover Cleveland, Veto Message, February 16, 1887. The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “warrant” is a permission or a legal basis. The “General Government” is the national government.",
+    text: "I can find no warrant for such an appropriation in the Constitution, and I do not believe that the power and duty of the General Government ought to be extended to the relief of individual suffering which is in no manner properly related to the public service or benefit. A prevalent tendency to disregard the limited mission of this power and duty should, I think, be steadfastly resisted, to the end that the lesson should be constantly enforced that though the people support the Government the Government should not support the people.\n\nThe friendliness and charity of our countrymen can always be relied upon to relieve their fellow-citizens in misfortune. This has been repeatedly and quite lately demonstrated. Federal aid in such cases encourages the expectation of paternal care on the part of the Government and weakens the sturdiness of our national character, while it prevents the indulgence among our people of that kindly sentiment and conduct which strengthens the bonds of a common brotherhood.",
+  },
+  omahaPlatform: {
+    id: "omaha-platform",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.13, KC-6.1.III.C: economic instability inspired agrarian activists to create the People’s (Populist) Party",
+    ced_review: "pending",
+    attribution:
+      "Preamble to the platform of the People’s Party, adopted at a convention in Omaha, Nebraska, July 4, 1892",
+    citation:
+      "People’s Party Platform (July 4, 1892). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Ermine” is the fur on a judge’s robe and stands for the courts. “Subsidized” here means paid to take a side.",
+    text: ". . . we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists. The urban workmen are denied the right to organize for self-protection; imported pauperized labor beats down their wages . . .\n\nThe fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires.",
+  },
+  plunkittHelp: {
+    id: "plunkitt-fire",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.13, KC-6.2.I.D: political machines thrived, in part by providing immigrants and the poor with social services",
+    ced_review: "pending",
+    attribution:
+      "George Washington Plunkitt, a district leader of Tammany Hall in New York City, talking with a reporter about his long career, published in 1905",
+    citation:
+      "William L. Riordon, Plunkitt of Tammany Hall (New York, 1905). Project Gutenberg eBook #2810.",
+    note: "The Charity Organization Society was a private group that studied each family before it gave help.",
+    text: "If there's a fire in Ninth, Tenth, or Eleventh Avenue, for example, any hour of the day or night, I'm usually there with some of my election district captains as soon as the fire engines. If a family is burned out I don't ask whether they are Republicans or Democrats, and I don't refer them to the Charity Organization Society, which would investigate their case in a month or two and decide they were worthy of help about the time they are dead from starvation. I just get quarters for them, buy clothes for them if their clothes were burned up, and fix them up till they get things runnin' again. It's philanthropy, but it's politics, too--mighty good politics. Who can tell how many votes one of these fires bring me?",
+  },
+  bellamyCoach: {
+    id: "bellamy-coach",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 6.11, KC-6.3.I.C: critics, including utopians and socialists, championed alternative visions for the economy and U.S. society",
+    ced_review: "pending",
+    attribution:
+      "Edward Bellamy, in a novel whose narrator lives in the year 2000 and looks back on the society of the 1880s, 1888",
+    citation:
+      "Edward Bellamy, Looking Backward, 2000 to 1887 (Boston, 1888). Project Gutenberg eBook #624.",
+    note: "“Prodigious” means huge.",
+    text: ". . . to compare society as it then was to a prodigious coach which the masses of humanity were harnessed to and dragged toilsomely along a very hilly and sandy road. The driver was hunger, and permitted no lagging, though the pace was necessarily very slow.\n\nBy the rule of the coach a man could leave his seat to whom he wished, but on the other hand there were many accidents by which it might at any time be wholly lost.",
+  },
+  antiImperialistPlatform: {
+    id: "anti-imperialist-1899",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.2, KC-7.3.I.B: anti-imperialists cited principles of self-determination",
+    ced_review: "pending",
+    attribution:
+      "Platform of the American Anti-Imperialist League, adopted in Chicago, October 1899, during the war in the Philippines",
+    citation:
+      "Platform of the American Anti-Imperialist League (1899). Internet Modern History Sourcebook, Fordham University.",
+    note: "“Subjugation” means bringing people under control by force. “Extinguish” means put out.",
+    text: 'We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is "criminal aggression" and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Philippines. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war.',
+  },
+  sinclairJungle: {
+    id: "sinclair-jungle-sausage",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.4, KC-7.1.II.A: Progressive Era journalists attacked what they saw as political corruption, social injustice, and economic inequality",
+    ced_review: "pending",
+    attribution:
+      "Upton Sinclair, The Jungle, a novel about workers in the meatpacking plants of Chicago, 1906",
+    citation:
+      "Upton Sinclair, The Jungle (New York, 1906). Project Gutenberg eBook #140.",
+    note: "“Consumption” is an old name for tuberculosis. “Borax and glycerine” are chemicals that hid the smell and color of bad meat.",
+    text: "There was never the least attention paid to what was cut up for sausage; there would come all the way back from Europe old sausage that had been rejected, and that was moldy and white—it would be dosed with borax and glycerine, and dumped into the hoppers, and made over again for home consumption. There would be meat that had tumbled out on the floor, in the dirt and sawdust, where the workers had tramped and spit uncounted billions of consumption germs. There would be meat stored in great piles in rooms; and the water from leaky roofs would drip over it, and thousands of rats would race about on it. It was too dark in these storage places to see well, but a man could run his hand over these piles of meat and sweep off handfuls of the dried dung of rats. These rats were nuisances, and the packers would put poisoned bread out for them; they would die, and then rats, bread, and meat would go into the hoppers together.",
+  },
+  wilsonWarMessage: {
+    id: "wilson-war-message-1917",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.5, KC-7.3.II.A: the nation entered the conflict in response to Wilson’s call for the defense of humanitarian and democratic principles",
+    ced_review: "pending",
+    attribution:
+      "Woodrow Wilson, asking Congress to declare war on Germany, April 2, 1917",
+    citation:
+      "Woodrow Wilson, Address to a Joint Session of Congress (April 2, 1917). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “dominion of right” means a world ruled by what is right. A “concert” here is an agreement to act together.",
+    text: "It is a fearful thing to lead this great peaceful people into war, into the most terrible and disastrous of all wars, civilization itself seeming to be in the balance. But the right is more precious than peace, and we shall fight for the things which we have always carried nearest our hearts--for democracy, for the right of those who submit to authority to have a voice in their own Governments, for the rights and liberties of small nations, for a universal dominion of right by such a concert of free peoples as shall bring peace and safety to all nations and make the world itself at last free.",
+  },
+  rooseveltSecondInaugural: {
+    id: "fdr-one-third-1937",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.10, KC-7.1.III.A: the New Deal used government power to provide relief to the poor, stimulate recovery, and reform the American economy",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, second inaugural address, January 20, 1937",
+    citation:
+      "Franklin D. Roosevelt, Second Inaugural Address (January 20, 1937). The Avalon Project, Yale Law School.",
+    note: "“Meager” means very small.",
+    text: "I see millions of families trying to live on incomes so meager that the pall of family disaster hangs over them day by day. . . .\n\nI see millions denied education, recreation, and the opportunity to better their lot and the lot of their children.\n\nI see millions lacking the means to buy the products of farm and factory and by their poverty denying work and productiveness to many other millions.\n\nI see one-third of a nation ill-housed, ill-clad, ill-nourished.\n\nIt is not in despair that I paint you that picture. I paint it for you in hope--because the Nation, seeing and understanding the injustice in it, proposes to paint it out. . . . The test of our progress is not whether we add more to the abundance of those who have much; it is whether we provide enough for those who have too little.",
+  },
+  quarantineSpeech: {
+    id: "fdr-quarantine-1937",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.11, KC-7.3.II.E: many Americans were concerned about the rise of fascism and totalitarianism, yet most opposed taking military action",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, speech in Chicago, October 5, 1937",
+    citation:
+      "Franklin D. Roosevelt, Address at Chicago (October 5, 1937). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “quarantine” keeps sick people apart from others so that a disease does not spread. “Contagion” is the spread of a disease.",
+    text: "It seems to be unfortunately true that the epidemic of world lawlessness is spreading.\n\nWhen an epidemic of physical disease starts to spread, the community approves and joins in a quarantine of the patients in order to protect the health of the community against the spread of the disease.\n\nIt is my determination to pursue a policy of peace. It is my determination to adopt every practicable measure to avoid involvement in war. . . .\n\nWar is a contagion, whether it be declared or undeclared.",
+  },
+  murphyDissent: {
+    id: "korematsu-murphy-1944",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.12, KC-7.3.III.C.i: wartime experiences generated challenges to civil liberties, such as the internment of Japanese Americans",
+    ced_review: "pending",
+    attribution:
+      "Justice Frank Murphy, disagreeing with the Supreme Court’s decision in Korematsu v. United States, 1944",
+    citation:
+      "Korematsu v. United States, 323 U.S. 214 (1944) (Murphy, J., dissenting). Legal Information Institute, Cornell Law School.",
+    note: "“Martial law” is rule by the army in place of the usual courts. “Discretion” is the freedom to decide.",
+    text: "This exclusion of 'all persons of Japanese ancestry, both alien and non-alien,' from the Pacific Coast area on a plea of military necessity in the absence of martial law ought not to be approved. Such exclusion goes over 'the very brink of constitutional power' and falls into the ugly abyss of racism. . . .\n\nAt the same time, however, it is essential that there be definite limits to military discretion, especially where martial law has not been declared. Individuals must not be left impoverished of their constitutional rights on a plea of military necessity that has neither substance nor support.",
+  },
+  executiveOrder8802: {
+    id: "eo-8802-1941",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 7.12, KC-7.3.III.C.i: mobilization provided opportunities for women and minorities while also leading to debates over racial segregation",
+    ced_review: "pending",
+    attribution: "Franklin D. Roosevelt, Executive Order 8802, June 25, 1941",
+    citation:
+      "Executive Order 8802, Prohibition of Discrimination in the Defense Industry (June 25, 1941). National Archives.",
+    note: "“Detriment” means harm. “Morale” is the spirit of a group. A “creed” is a religious faith.",
+    text: "WHEREAS it is the policy of the United States to encourage full participation in the national defense program by all citizens of the United States, regardless of race, creed, color, or national origin, in the firm belief that the democratic way of life within the Nation can be defended successfully only with the help and support of all groups within its borders; and\n\nWHEREAS there is evidence that available and needed workers have been barred from employment in industries engaged in defense production solely because of considerations of race, creed, color, or national origin, to the detriment of workers' morale and of national unity . . .\n\nI do hereby reaffirm the policy of the United States that there shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin . . .",
+  },
+  greatMigrationTable: {
+    id: "great-migration-1910-1930",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.6, KC-7.2.II.C: in the Great Migration, African Americans moved to the North and West",
+    ced_review: "pending",
+    attribution: "Census counts of the Black population of three cities",
+    caption: "Black population of three cities, 1910–1930",
+    columns: ["Year", "Chicago", "Detroit", "New York"],
+    rows: [
+      ["1910", "44,103", "5,741", "91,709"],
+      ["1920", "109,458", "40,838", "152,467"],
+      ["1930", "233,903", "120,066", "327,706"],
+    ],
+    citation:
+      "Campbell Gibson and Kay Jung, Historical Census Statistics on Population Totals by Race for Large Cities (U.S. Census Bureau, 2005).",
+  },
+  unemploymentTable: {
+    id: "unemployment-1929-1944",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.9, KC-7.1.III: policymakers responded to the mass unemployment of the Great Depression",
+    ced_review: "pending",
+    attribution: "Unemployment, compiled by the U.S. Census Bureau",
+    caption: "Unemployed share of the civilian labor force, 1929–1944",
+    columns: ["Year", "Percent unemployed"],
+    rows: [
+      ["1929", "3.2"],
+      ["1931", "15.9"],
+      ["1933", "24.9"],
+      ["1935", "20.1"],
+      ["1937", "14.3"],
+      ["1938", "19.0"],
+      ["1940", "14.6"],
+      ["1942", "4.7"],
+      ["1944", "1.2"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series D 86.",
+  },
+  carsRadiosTable: {
+    id: "cars-radios-1920-1929",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 7.7, KC-7.1.I.A: new technologies and manufacturing techniques helped focus the economy on consumer goods",
+    ced_review: "pending",
+    attribution: "Automobiles and radios, compiled by the U.S. Census Bureau",
+    caption: "Cars and radios in the United States, 1922–1929",
+    columns: ["Year", "Registered automobiles", "Households with a radio"],
+    rows: [
+      ["1922", "10,704,000", "60,000"],
+      ["1925", "17,481,000", "2,750,000"],
+      ["1927", "20,193,000", "6,750,000"],
+      ["1929", "23,121,000", "10,250,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series Q 153 and R 104.",
+  },
+  trumanDoctrine: {
+    id: "truman-doctrine-1947",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.2, KC-8.1.I.B.i: the United States sought to contain communism through a variety of measures",
+    ced_review: "pending",
+    attribution:
+      "Harry S. Truman, asking Congress for aid to Greece and Turkey, March 12, 1947",
+    citation:
+      "Harry S. Truman, Address to a Joint Session of Congress (March 12, 1947). The Avalon Project, Yale Law School.",
+    note: "“Subjugation” means bringing people under control by force.",
+    text: "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one.\n\nOne way of life is based upon the will of the majority, and is distinguished by free institutions, representative government, free elections, guarantees of individual liberty, freedom of speech and religion, and freedom from political oppression.\n\nThe second way of life is based upon the will of a minority forcibly imposed upon the majority. It relies upon terror and oppression, a controlled press and radio; fixed elections, and the suppression of personal freedoms.\n\nI believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.",
+  },
+  brownDecision: {
+    id: "brown-v-board-1954",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.6, KC-8.2.I.B.i: the three branches of the federal government used measures including Brown v. Board of Education (1954) to promote greater racial equality",
+    ced_review: "pending",
+    attribution:
+      "Chief Justice Earl Warren, for a unanimous Supreme Court, Brown v. Board of Education of Topeka, May 17, 1954",
+    citation:
+      "Brown v. Board of Education of Topeka, 347 U.S. 483 (1954). National Archives.",
+    note: "“Inherently” means by its nature. “Facilities” here means schools.",
+    text: 'To separate them from others of similar age and qualifications solely because of their race generates a feeling of inferiority as to their status in the community that may affect their hearts and minds in a way unlikely ever to be undone. . . .\n\nWe conclude that, in the field of public education, the doctrine of "separate but equal" has no place. Separate educational facilities are inherently unequal.',
+  },
+  eisenhowerFarewell: {
+    id: "eisenhower-farewell-1961",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.7, KC-8.1.II.C.i: Americans debated the merits of a large nuclear arsenal and the military–industrial complex",
+    ced_review: "pending",
+    attribution: "Dwight D. Eisenhower, farewell address to the nation, January 17, 1961",
+    citation:
+      "Dwight D. Eisenhower, Farewell Address (January 17, 1961). The Avalon Project, Yale Law School.",
+    note: "“Imperative” means necessary. “Conjunction” means joining together. The source prints “military-industrial” as one word.",
+    text: "This conjunction of an immense military establishment and a large arms industry is new in the American experience. The total influence -- economic, political, even spiritual -- is felt in every city, every State house, every office of the Federal government. We recognize the imperative need for this development. Yet we must not fail to comprehend its grave implications. . . .\n\nIn the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the militaryindustrial complex. The potential for the disastrous rise of misplaced power exists and will persist.\n\nWe must never let the weight of this combination endanger our liberties or democratic processes.",
+  },
+  johnsonGreatSociety: {
+    id: "johnson-michigan-1964",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.9, KC-8.2.III.B.i: liberal ideas found expression in Lyndon Johnson’s Great Society",
+    ced_review: "pending",
+    attribution: "Lyndon B. Johnson, speech at the University of Michigan, May 22, 1964",
+    citation:
+      "Lyndon B. Johnson, Remarks at the University of Michigan (May 22, 1964). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Abundance” means having plenty.",
+    text: "The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time. But that is just the beginning.\n\nThe Great Society is a place where every child can find knowledge to enrich his mind and to enlarge his talents. . . . It is a place where the city of man serves not only the needs of the body and the demands of commerce but the desire for beauty and the hunger for community.\n\nIt is a place where man can renew contact with nature. . . . It is a place where men are more concerned with the quality of their goals than the quantity of their goods.",
+  },
+  johnsonVotingRights: {
+    id: "johnson-promise-1965",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.10, KC-8.2.I.A: civil rights activists and leaders combated racial discrimination using a variety of strategies",
+    ced_review: "pending",
+    attribution: "Lyndon B. Johnson, speech to Congress, March 15, 1965",
+    citation:
+      "Lyndon B. Johnson, Special Message to the Congress: The American Promise (March 15, 1965). The American Presidency Project, University of California, Santa Barbara.",
+    note: "The speaker uses “Negro,” a common word for Black Americans at the time.",
+    text: "The real hero of this struggle is the American Negro. His actions and protests, his courage to risk safety and even to risk his life, have awakened the conscience of this Nation. His demonstrations have been designed to call attention to injustice, designed to provoke change, designed to stir reform.\n\nHe has called upon us to make good the promise of America. And who among us can say that we would have made the same progress were it not for his persistent bravery, and his faith in American democracy.\n\nFor at the real heart of battle for equality is a deep-seated belief in the democratic process. Equality depends not on the force of arms or tear gas but upon the force of moral right; not on recourse to violence but on respect for law and order.",
+  },
+  nixonEnvironment: {
+    id: "nixon-environment-1970",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.13, KC-8.2.II.D: the federal government established new environmental programs and regulations",
+    ced_review: "pending",
+    attribution: "Richard Nixon, State of the Union message, January 22, 1970",
+    citation:
+      "Richard Nixon, Annual Message to the Congress on the State of the Union (January 22, 1970). The American Presidency Project, University of California, Santa Barbara.",
+    note: "A “birthright” is something that a person is entitled to from birth.",
+    text: "Clean air, clean water, open spaces-these should once again be the birthright of every American. If we act now, they can be.\n\nWe still think of air as free. But clean air is not free, and neither is clean water. The price tag on pollution control is high. Through our years of past carelessness we incurred a debt to nature, and now that debt is being called.\n\nThe program I shall propose to Congress will be the most comprehensive and costly program in this field in America's history.\n\nIt is not a program for just one year. A year's plan in this field is no plan at all.",
+  },
+  carterConfidence: {
+    id: "carter-confidence-1979",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.14, KC-8.2.III.E: public confidence and trust in government’s ability to solve social and economic problems declined in the 1970s",
+    ced_review: "pending",
+    attribution: "Jimmy Carter, speech to the nation on television, July 15, 1979",
+    citation:
+      "Jimmy Carter, Address to the Nation on Energy and National Goals (July 15, 1979). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Erosion” means a slow wearing away.",
+    text: "The threat is nearly invisible in ordinary ways. It is a crisis of confidence. It is a crisis that strikes at the very heart and soul and spirit of our national will. We can see this crisis in the growing doubt about the meaning of our own lives and in the loss of a unity of purpose for our Nation.\n\nThe erosion of our confidence in the future is threatening to destroy the social and the political fabric of America. . . .\n\nOur people are losing that faith, not only in government itself but in the ability as citizens to serve as the ultimate rulers and shapers of our democracy.",
+  },
+  johnsonImmigration: {
+    id: "johnson-immigration-1965",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 8.9, KC-8.3.I.C: immigrants sought access to opportunities in the United States, especially after new immigration laws in 1965",
+    ced_review: "pending",
+    attribution:
+      "Lyndon B. Johnson, speech at the Statue of Liberty when he signed the Immigration and Nationality Act, October 3, 1965",
+    citation:
+      "Lyndon B. Johnson, Remarks at the Signing of the Immigration Bill (October 3, 1965). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Merit” means worth or ability.",
+    text: "Yet the fact is that for over four decades the immigration policy of the United States has been twisted and has been distorted by the harsh injustice of the national origins quota system.\n\nUnder that system the ability of new immigrants to come to America depended upon the country of their birth. Only 3 countries were allowed to supply 70 percent of all the immigrants.\n\nFamilies were kept apart because a husband or a wife or a child had been born in the wrong place. . . .\n\nThis system violated the basic principle of American democracy--the principle that values and rewards each man on the basis of his merit as a man.",
+  },
+  birthsAndTelevision: {
+    id: "births-television-1940-1970",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 8.4, KC-8.3.I.A: a burgeoning private sector, federal spending, the baby boom, and technological developments helped spur economic growth",
+    ced_review: "pending",
+    attribution: "Births and televisions, compiled by the U.S. Census Bureau",
+    caption: "Births and televisions in the United States, 1940–1970",
+    columns: ["Year", "Births in the year", "Homes with a television"],
+    rows: [
+      ["1940", "2,559,000", "None"],
+      ["1945", "2,858,000", "Almost none"],
+      ["1950", "3,632,000", "3,875,000"],
+      ["1955", "4,104,000", "30,700,000"],
+      ["1960", "4,258,000", "45,750,000"],
+      ["1965", "3,760,000", "52,700,000"],
+      ["1970", "3,731,000", "59,550,000"],
+    ],
+    citation:
+      "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970 (1975), series B 1 and R 105.",
+  },
+  littleRockPhoto: {
+    id: "little-rock-photo-1959",
+    type: "source",
+    medium: "image",
+    sourceType: "primary",
+    assetId: "apush-little-rock-rally",
+    source: "CED Topic 8.6, KC-8.2.I: progress toward racial equality was slow",
+    ced_review: "pending",
+    attribution:
+      "John T. Bledsoe, photograph of a rally at the Arkansas state capitol, Little Rock, 1959, for U.S. News and World Report",
+    alt: "A crowd of white people, mostly men, stands on the steps of a large stone building with columns. Some carry American flags. Their signs read: Race mixing is communism, and Stop the race mixing.",
+    description:
+      "A crowd of white men, women, and a few young people stands on the steps of the state capitol, a stone building with tall columns. Several hold American flags. Two signs read “Race mixing is communism.” Another reads “Stop the race mixing.” A man in a checked shirt speaks into a microphone.",
+    citation:
+      "Library of Congress, Prints and Photographs Division, U.S. News and World Report Magazine Collection, LC-DIG-ppmsca-19754.",
+  },
+  reaganGovernment: {
+    id: "reagan-1981-government",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.2, KC-9.1.I.A: Ronald Reagan’s victory in the election of 1980 allowed conservatives to enact significant tax cuts and continue the deregulation of many industries",
+    ced_review: "pending",
+    attribution: "Ronald Reagan, first inaugural address, January 20, 1981",
+    citation:
+      "Ronald Reagan, First Inaugural Address (January 20, 1981). The Avalon Project, Yale Law School.",
+    note: "An “elite” is a small group with special power or knowledge.",
+    text: "The economic ills we suffer have come upon us over several decades. They will not go away in days, weeks, or months, but they will go away. . . .\n\nIn this present crisis, government is not the solution to our problem; government is the problem. From time to time, we have been tempted to believe that society has become too complex to be managed by self-rule, that government by an elite group is superior to government for, by, and of the people. But if no one among us is capable of governing himself, then who among us has the capacity to govern someone else?",
+  },
+  reaganBerlin: {
+    id: "reagan-berlin-1987",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.3, KC-9.3.I.A: Reagan asserted U.S. opposition to communism through speeches, diplomatic efforts, and a buildup of weapons",
+    ced_review: "pending",
+    attribution:
+      "Ronald Reagan, speech at the Brandenburg Gate in West Berlin, June 12, 1987",
+    citation:
+      "Ronald Reagan, Remarks on East-West Relations at the Brandenburg Gate (June 12, 1987). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Token gestures” are small acts that change little. “Liberalization” means giving people more freedom.",
+    text: "Are these the beginnings of profound changes in the Soviet state? Or are they token gestures, intended to raise false hopes in the West, or to strengthen the Soviet system without changing it? We welcome change and openness; for we believe that freedom and security go together, that the advance of human liberty can only strengthen the cause of world peace. There is one sign the Soviets can make that would be unmistakable, that would advance dramatically the cause of freedom and peace.\n\nGeneral Secretary Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!",
+  },
+  bushTerror: {
+    id: "bush-2001-terror",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.6, KC-9.3.II.A: in the wake of the attacks of 2001, the United States launched military efforts against terrorism",
+    ced_review: "pending",
+    attribution: "George W. Bush, speech to Congress, September 20, 2001",
+    citation:
+      "George W. Bush, Address Before a Joint Session of the Congress (September 20, 2001). The American Presidency Project, University of California, Santa Barbara.",
+    note: "Al Qaida is another spelling of Al Qaeda, the group that carried out the attacks of September 11.",
+    text: "The enemy of America is not our many Muslim friends; it is not our many Arab friends. Our enemy is a radical network of terrorists and every government that supports them.\n\nOur war on terror begins with Al Qaida, but it does not end there. It will not end until every terrorist group of global reach has been found, stopped, and defeated.\n\nAmericans are asking, why do they hate us? They hate what we see right here in this Chamber, a democratically elected government. Their leaders are self-appointed. They hate our freedoms—our freedom of religion, our freedom of speech, our freedom to vote and assemble and disagree with each other.",
+  },
+  clintonBigGovernment: {
+    id: "clinton-1996-government",
+    type: "source",
+    sourceType: "primary",
+    source:
+      "CED Topic 9.2, KC-9.1.I.B: some efforts to reduce the size and scope of government met with inertia and liberal opposition",
+    ced_review: "pending",
+    attribution: "Bill Clinton, State of the Union address, January 23, 1996",
+    citation:
+      "Bill Clinton, Address Before a Joint Session of the Congress on the State of the Union (January 23, 1996). The American Presidency Project, University of California, Santa Barbara.",
+    note: "“Bureaucratic” means full of offices and rules. “To fend for themselves” means to look after themselves with no help.",
+    text: "We know big Government does not have all the answers. We know there's not a program for every problem. We know, and we have worked to give the American people a smaller, less bureaucratic Government in Washington. And we have to give the American people one that lives within its means. The era of big Government is over.\n\nBut we cannot go back to the time when our citizens were left to fend for themselves. Instead, we must go forward as one America, one nation working together to meet the challenges we face together. Self-reliance and teamwork are not opposing virtues; we must have both.",
+  },
+  foreignBornTable: {
+    id: "foreign-born-1970-2022",
+    type: "source",
+    medium: "table",
+    sourceType: "secondary",
+    source:
+      "CED Topic 9.5, KC-9.2.II.B: international migration from Latin America and Asia increased dramatically",
+    ced_review: "pending",
+    attribution: "People born in another country, counted by the U.S. Census Bureau",
+    caption: "Foreign-born population of the United States, 1970–2022",
+    columns: ["Year", "Number of people", "Share of the population"],
+    rows: [
+      ["1970", "9.6 million", "4.7 percent"],
+      ["1980", "14.1 million", "6.2 percent"],
+      ["1990", "19.8 million", "7.9 percent"],
+      ["2000", "31.1 million", "11.1 percent"],
+      ["2010", "40.0 million", "12.9 percent"],
+      ["2022", "46.2 million", "13.9 percent"],
+    ],
+    citation:
+      "U.S. Census Bureau, Working Papers 81 and 96, and The Foreign-Born Population in the United States: 2022 (2024).",
+  },
 };

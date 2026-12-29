@@ -3,7 +3,7 @@ export const OFFLINE_PACK_VERSION = 1;
 export const MAX_PACK_BYTES = 25 * 1024 * 1024;
 export const MAX_TOTAL_PACK_BYTES = 100 * 1024 * 1024;
 export const DOWNLOAD_CONCURRENCY = 4;
-export const OFFLINE_SHELL_RELEASE = "20260921-reading-packs-v1";
+export const OFFLINE_SHELL_RELEASE = "20261225-reading-packs-v2";
 
 const STATIC_READING_RESOURCES = Object.freeze([
   "index.html",
@@ -11,7 +11,6 @@ const STATIC_READING_RESOURCES = Object.freeze([
   "styles/backup.css",
   "styles/offline.css",
   "styles/base.css",
-  "styles/carousel.css",
   "styles/catalog.css",
   "styles/concepts.css",
   "styles/layout.css",
@@ -29,12 +28,22 @@ const STATIC_READING_RESOURCES = Object.freeze([
   "styles/terms.css",
   "styles/mobile.css",
   "styles/tokens.css",
+  "styles/ambient.css",
+  "styles/exam.css",
+  "styles/glass.css",
+  "styles/icons.css",
+  "styles/motion.css",
+  "styles/practice.css",
+  "styles/rounded.css",
+  "styles/test-prep-study.css",
+  "styles/test-prep.css",
   "service-worker.js",
   "app/backup/controller.js",
   "app/backup/format.js",
   "app/backup/views.js",
   "app/blocks.js",
-  "app/carousel.js",
+  "app/covers.js",
+  "app/home-questions.js",
   "app/concepts/controller.js",
   "app/concepts/position.js",
   "app/concepts/text.js",
@@ -93,6 +102,24 @@ const STATIC_READING_RESOURCES = Object.freeze([
   "app/terms/engine.js",
   "app/terms/store.js",
   "app/terms/views.js",
+  "app/activities.js",
+  "app/icons.js",
+  "app/map.js",
+  "app/math/notation.js",
+  "app/math/typeset.js",
+  "app/offline/views.js",
+  "app/polish/index.js",
+  "app/polish/nav-indicator.js",
+  "app/polish/page-enter.js",
+  "app/polish/scroll-state.js",
+  "app/practice/algebra.js",
+  "app/practice/answers.js",
+  "app/practice/intervals.js",
+  "app/practice/read.js",
+  "app/quiz/free-views.js",
+  "app/quiz/free.js",
+  "app/typography.js",
+  "app/views/spot-check.js",
   "app/ui.js",
   "app/unit-tools.js",
   "app/views/catalog.js",
@@ -300,8 +327,8 @@ export function createReadingPackPlan(
 export function formatBytes(bytes) {
   if (!Number.isFinite(bytes)) return "size unavailable";
   if (bytes < 1024) return `${bytes} B`;
-  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KiB`;
-  return `${(bytes / (1024 * 1024)).toFixed(2)} MiB`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(1).replace(/\.0$/, "")} MB`;
 }
 
 export function totalPackBytes(records = []) {

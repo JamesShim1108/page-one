@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 4.8.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("4.8", {
@@ -22,6 +23,30 @@ export const lesson = topicLesson("4.8", {
       [
         "By the 1820s and 1830s, new political parties arose, the Democrats, led by Andrew Jackson, and the Whigs, led by Henry Clay, that disagreed about the role and powers of the federal government and issues such as the national bank, tariffs, and federally funded internal improvements. Democrats generally favored limited federal power, a more limited role for the national government in the economy, and the interests of farmers and workers. Whigs, who formed in opposition to what they called “King Andrew,” supported the American System of a national bank, a protective tariff, and federal funding of roads and canals.",
         "Jackson's fight against the Second Bank of the United States showed the difference. Jackson saw the Bank as a monopoly that favored the wealthy. In 1832 he vetoed the bill to renew its charter, and he won reelection that year. He then removed federal deposits from the Bank and placed them in state banks, which critics called “pet banks.” A financial panic began in 1837, and it led to a depression that hurt the Democrats in the election of 1840.",
+        sort(
+          "Democrat or Whig?",
+          "Sort each position from the 1830s.",
+          ["Democrats", "Whigs"],
+          [
+            [
+              "Opposes the national bank",
+              0,
+              "Andrew Jackson vetoed the bank’s new charter.",
+            ],
+            [
+              "Supports federally funded roads and canals",
+              1,
+              "Whigs favored internal improvements.",
+            ],
+            ["Follows Henry Clay", 1, "Clay was a leading Whig."],
+            ["Follows Andrew Jackson", 0, "Jackson led the Democrats."],
+            [
+              "Supports a protective tariff",
+              1,
+              "Whigs believed that a tariff would help American manufacturing.",
+            ],
+          ],
+        ),
       ],
       "Democrats and Whigs differed over the bank, tariffs, and internal improvements, and the Bank War made the divide sharper.",
     ),

@@ -1,0 +1,540 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "stats",
+    "title": "AP Statistics",
+    "shortTitle": "AP Statistics",
+    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "status": "ready",
+    "period": "Data, chance, and inference",
+    "subject": "Math",
+    "order": 12,
+    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "stats-4",
+    "courseId": "stats",
+    "number": 4,
+    "title": "Inference for Quantitative Data: Means",
+    "period": "AP Exam weighting 10–20%",
+    "status": "ready",
+    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "quizzes": [
+      {
+        "id": "stats-4-practice",
+        "courseId": "stats",
+        "unitId": "stats-4",
+        "title": "Unit 4 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q04"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q06"
+            ]
+          },
+          {
+            "topicId": "stats-4-1",
+            "questionIds": [
+              "stats-4-1-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-2",
+            "questionIds": [
+              "stats-4-2-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-3",
+            "questionIds": [
+              "stats-4-3-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-4",
+            "questionIds": [
+              "stats-4-4-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-5",
+            "questionIds": [
+              "stats-4-5-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-6",
+            "questionIds": [
+              "stats-4-6-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-7",
+            "questionIds": [
+              "stats-4-7-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-8",
+            "questionIds": [
+              "stats-4-8-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-9",
+            "questionIds": [
+              "stats-4-9-q07"
+            ]
+          },
+          {
+            "topicId": "stats-4-10",
+            "questionIds": [
+              "stats-4-10-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "stats-4-1-quiz",
+        "title": "Sampling Distributions for Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-2-quiz",
+        "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-3-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-4-quiz",
+        "title": "Setting Up a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-5-quiz",
+        "title": "Carrying Out a Test for a Population Mean or Population Mean Difference topic quiz"
+      },
+      {
+        "id": "stats-4-6-quiz",
+        "title": "Sampling Distributions for the Difference Between Two Sample Means topic quiz"
+      },
+      {
+        "id": "stats-4-7-quiz",
+        "title": "Constructing a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-8-quiz",
+        "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-9-quiz",
+        "title": "Setting Up a Test for the Difference Between Two Population Means topic quiz"
+      },
+      {
+        "id": "stats-4-10-quiz",
+        "title": "Carrying Out a Test for the Difference Between Two Population Means topic quiz"
+      }
+    ],
+    "topicCount": 10,
+    "firstTopic": {
+      "id": "stats-4-1",
+      "courseId": "stats",
+      "unitId": "stats-4",
+      "order": 1,
+      "code": "4.1",
+      "title": "Sampling Distributions for Sample Means",
+      "period": "Unit 4",
+      "status": "ready",
+      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "stats-4-frq-1",
+        "title": "Do the new shoes help?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "stats-4-frq-2",
+        "title": "Two bus lines",
+        "partCount": 7,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "stats-4-4",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "summary": "Before any calculation, a test needs four sentences. They are worth points by themselves."
+  },
+  "framework": null,
+  "contentRevision": "3346479b3a8e01a4",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "stats-4-4",
+    "courseId": "stats",
+    "unitId": "stats-4",
+    "order": 4,
+    "code": "4.4",
+    "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+    "period": "Unit 4",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the statistics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "stats-4-4-one-sample-t-test",
+        "topicId": "stats-4-4",
+        "term": "One-sample t-test",
+        "definition": "A test of a claim about one population mean, or about the mean of paired differences."
+      },
+      {
+        "id": "stats-4-4-",
+        "topicId": "stats-4-4",
+        "term": "μ₀",
+        "definition": "The value of the mean that the null hypothesis states."
+      },
+      {
+        "id": "stats-4-4-d",
+        "topicId": "stats-4-4",
+        "term": "μd",
+        "definition": "The mean of all the differences in a population of pairs."
+      },
+      {
+        "id": "stats-4-4-two-sided-test",
+        "topicId": "stats-4-4",
+        "term": "Two-sided test",
+        "definition": "A test whose alternative says only that the mean is different, in either direction."
+      }
+    ],
+    "sections": [
+      {
+        "id": "procedure",
+        "title": "Which test?",
+        "conceptTitle": "Which test?",
+        "blocks": [
+          {
+            "type": "image",
+            "assetId": "stats-which-procedure",
+            "alt": "A flow chart. Is the variable a number or a category? If it is a category, use a z procedure for proportions or chi-square, from Unit 3. If it is a number, ask whether each value has a partner in the other list. If yes, or if there is only one list, use one-sample t. If no, use two-sample t for two independent groups.",
+            "caption": "How to choose. Original drawing by Page One.",
+            "look": {
+              "ask": "Forty people rate two brands of coffee, and each person tastes both. Which box do they end in?",
+              "answer": "One-sample t. A rating is a number, and each rating for brand A has a partner: the same person’s rating for brand B."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "If the question gives you one sample of numbers and a claimed mean, use a one-sample t-test for a population mean. If it gives matched pairs, use a one-sample t-test for a population mean difference."
+          }
+        ],
+        "takeaway": "A number, one list: one-sample t."
+      },
+      {
+        "id": "hypotheses",
+        "title": "Hypotheses",
+        "conceptTitle": "Hypotheses",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Two forms",
+            "columns": [
+              "Case",
+              "H₀",
+              "Hₐ (choose one)"
+            ],
+            "rows": [
+              [
+                "One mean",
+                "μ = μ₀",
+                "μ < μ₀, μ > μ₀, or μ ≠ μ₀"
+              ],
+              [
+                "Mean difference",
+                "μd = 0",
+                "μd < 0, μd > 0, or μd ≠ 0"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The words of the question choose the sign. “Less than,” “longer,” and “improved” point one way. “Different” and “changed” point both ways."
+          },
+          {
+            "type": "callout",
+            "title": "Greek, not Roman",
+            "text": "Hypotheses are about the population, so write μ and never x̄. You already know what x̄ is."
+          }
+        ],
+        "takeaway": "Equal sign in H₀. Direction in Hₐ."
+      },
+      {
+        "id": "paired",
+        "title": "Pairs again",
+        "conceptTitle": "Pairs again",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Thirty-two pairs of twins take part in a study. In each pair, one twin, chosen at random, takes a vitamin. Let μd be the mean difference in energy score (vitamin − no vitamin). If the researchers think that the vitamin helps, Hₐ is μd > 0."
+          },
+          {
+            "type": "paragraph",
+            "text": "Had they subtracted the other way, the same belief would be μd < 0. Define the order first, and then choose the sign."
+          }
+        ],
+        "takeaway": "Define the difference before you write the sign."
+      },
+      {
+        "id": "conditions",
+        "title": "Conditions, with numbers",
+        "conceptTitle": "Conditions, with numbers",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Is the condition met?",
+            "prompt": "Each case describes data for a one-sample t-test. Can the test go ahead?",
+            "bins": [
+              "Yes",
+              "No"
+            ],
+            "items": [
+              {
+                "text": "A random sample of 12 from a population of 5,000, roughly symmetric, with no outliers.",
+                "bin": 0,
+                "why": "A small sample is fine if its graph is."
+              },
+              {
+                "text": "A random sample of 15 with two large outliers.",
+                "bin": 1,
+                "why": "With n below 30, outliers are a problem."
+              },
+              {
+                "text": "The first 50 people to enter a store.",
+                "bin": 1,
+                "why": "They were not chosen at random."
+              },
+              {
+                "text": "A random sample of 45 from a population of 9,000, with a skewed graph.",
+                "bin": 0,
+                "why": "n is at least 30."
+              },
+              {
+                "text": "A random sample of 60 of the 300 students at a school.",
+                "bin": 1,
+                "why": "This is 20% of the population."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Write the check with the numbers in it: “12 is less than 10% of 5,000.” Naming a condition is not the same as checking it."
+          }
+        ],
+        "takeaway": "Show the check and not only the name."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Define the parameter",
+        "body": "“Let μ = the mean.”",
+        "transferQuestion": "A box of cereal should hold 500 grams. Rewrite the definition so that it earns the point.",
+        "feedback": "“Let μ be the mean weight, in grams, of all boxes of this cereal that the company fills.” It needs the measure, the variable, and the population. The word “all” does much of the work."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-4",
+      "albert-4"
+    ],
+    "summary": "Before any calculation, a test needs four sentences. They are worth points by themselves.",
+    "minutes": 6,
+    "learningGoals": [
+      "4.4.A Identify an appropriate testing method and parameter for a population mean or mean difference.",
+      "4.4.B Identify the null and alternative hypotheses.",
+      "4.4.C Verify the conditions."
+    ],
+    "bigIdea": "Name the test, define the parameter, write the hypotheses, and check the conditions.",
+    "context": "In Unit 3, the test statistic was z. For means it is t, because σ is unknown."
+  },
+  "bankPath": "stats/banks/stats-4-4.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Statistics Course and Exam Description (effective fall 2026)",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description-effective-fall-2026.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and sample scoring."
+    },
+    {
+      "id": "fiveable-4",
+      "label": "Fiveable: AP Statistics Unit 4 review",
+      "url": "https://fiveable.me/ap-stats/unit-4",
+      "note": "Checked for common mistakes, such as treating matched pairs as two independent samples."
+    },
+    {
+      "id": "albert-4",
+      "label": "Albert: AP Statistics Unit 4 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-statistics-unit-4-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 10 topics, formulas, and exam tips."
+    }
+  ],
+  "assets": {
+    "stats-which-procedure": {
+      "id": "stats-which-procedure",
+      "title": "Which procedure for means?",
+      "file": "content/ap-statistics/assets/which-procedure-1000.webp",
+      "width": 1000,
+      "height": 960,
+      "creator": "Page One",
+      "sourceUrl": "https://github.com/JamesShim1108/page-one",
+      "license": "Original work by Page One",
+      "variants": [
+        {
+          "file": "content/ap-statistics/assets/which-procedure-640.webp",
+          "width": 640,
+          "height": 614
+        }
+      ]
+    }
+  }
+}

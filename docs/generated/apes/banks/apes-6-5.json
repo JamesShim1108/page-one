@@ -1,0 +1,603 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-5",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 5,
+    "code": "6.5",
+    "title": "Fossil Fuels",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "A coal plant is a very large kettle. It boils water, and the steam does the rest."
+  },
+  "framework": null,
+  "contentRevision": "8ee0a1a62ea9a9ef",
+  "questions": [
+    {
+      "id": "apes-6-5-q01",
+      "topicId": "apes-6-5",
+      "concept": "plant",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "In a coal power plant, what turns the turbine?",
+      "choices": [
+        "Burning coal that falls on the blades",
+        "Steam from boiling water",
+        "Electricity from the generator",
+        "Smoke from the chimney"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The heat boils water, and steam at high pressure pushes the blades.",
+      "choiceExplanations": [
+        "The coal is burned in a furnace.",
+        "The heat boils water, and steam at high pressure pushes the blades.",
+        "The generator makes electricity after the turbine turns.",
+        "Smoke leaves without doing this work."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What does the heat do first?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-5-q02",
+      "topicId": "apes-6-5",
+      "concept": "plant",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What are the main products when a fossil fuel burns completely?",
+      "choices": [
+        "Oxygen and methane",
+        "Hydrogen and uranium",
+        "Nitrogen and sand",
+        "Carbon dioxide and water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Carbon in the fuel becomes CO₂, and hydrogen becomes H₂O.",
+      "choiceExplanations": [
+        "Oxygen is used up, and methane is a fuel.",
+        "Neither one forms.",
+        "These are not products of combustion.",
+        "Carbon in the fuel becomes CO₂, and hydrogen becomes H₂O."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "CH₄ + 2O₂ → ?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-5-q03",
+      "topicId": "apes-6-5",
+      "concept": "plant",
+      "difficulty": "medium",
+      "skill": "visual-representations",
+      "prompt": "Which order is correct for a power plant that burns natural gas?",
+      "choices": [
+        "Combustion → steam → turbine → generator",
+        "Combustion → generator → turbine → steam",
+        "Steam → combustion → generator → turbine",
+        "Generator → steam → turbine → combustion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Heat makes steam, steam spins the turbine, and the turbine turns the generator.",
+      "choiceExplanations": [
+        "Heat makes steam, steam spins the turbine, and the turbine turns the generator.",
+        "The steam has to come before the turbine.",
+        "Combustion must come first, to make the steam.",
+        "The generator comes last."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Start with the fuel, and end with electricity.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Visual representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "apes-6-5-q04",
+      "topicId": "apes-6-5",
+      "concept": "costs",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is hydraulic fracturing?",
+      "choices": [
+        "Digging a large open pit to reach coal",
+        "Separating crude oil into gasoline and diesel",
+        "Cracking rock with fluid at high pressure to release gas",
+        "Cooling steam with water from a river"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Water, sand, and chemicals are pumped into shale, which cracks and lets gas or oil flow out.",
+      "choiceExplanations": [
+        "This is surface mining.",
+        "This is refining.",
+        "Water, sand, and chemicals are pumped into shale, which cracks and lets gas or oil flow out.",
+        "This happens in a condenser."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "“Fracture” means to crack.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-5-q05",
+      "topicId": "apes-6-5",
+      "concept": "costs",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which is an environmental concern about fracking?",
+      "choices": [
+        "It makes rivers too cold for fish.",
+        "It removes carbon dioxide from the air.",
+        "It turns farmland into rainforest.",
+        "It can contaminate groundwater."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Chemicals or methane may reach aquifers. The process also uses a great deal of water and can release volatile organic compounds.",
+      "choiceExplanations": [
+        "Fracking is not known for this.",
+        "It does not.",
+        "It does not.",
+        "Chemicals or methane may reach aquifers. The process also uses a great deal of water and can release volatile organic compounds."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What lies under the ground near many wells?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-5-q06",
+      "topicId": "apes-6-5",
+      "concept": "costs",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Which statement do the data support?",
+      "choices": [
+        "Coal releases less CO₂ than natural gas.",
+        "Natural gas releases the least of both gases.",
+        "Natural gas releases no CO₂ when it burns.",
+        "Oil releases less SO₂ than coal."
+      ],
+      "correctAnswer": 1,
+      "explanation": "For each megawatt-hour, gas releases 440 kg of CO₂ and 0.01 kg of SO₂, the lowest in both columns.",
+      "choiceExplanations": [
+        "It releases more than twice as much.",
+        "For each megawatt-hour, gas releases 440 kg of CO₂ and 0.01 kg of SO₂, the lowest in both columns.",
+        "It releases 440 kg for each megawatt-hour.",
+        "It releases 1.0 kg, and coal releases 0.5 kg."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the last row with the others.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Emissions for each megawatt-hour of electricity (rounded, typical values)",
+          "columns": [
+            "Fuel",
+            "CO₂ (kg)",
+            "SO₂ (kg)"
+          ],
+          "rows": [
+            [
+              "Coal",
+              "1,000",
+              "0.5"
+            ],
+            [
+              "Oil",
+              "1,000",
+              "1.0"
+            ],
+            [
+              "Natural gas",
+              "440",
+              "0.01"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "5"
+    },
+    {
+      "id": "apes-6-5-q07",
+      "topicId": "apes-6-5",
+      "concept": "costs",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A town uses 5,000 MWh of electricity a month. How much less CO₂ would be released each month if it switched from coal to natural gas?",
+      "choices": [
+        "560 kg",
+        "2,200,000 kg",
+        "2,800,000 kg",
+        "5,000,000 kg"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1,000 − 440 = 560 kg for each MWh. 560 × 5,000 = 2,800,000 kg.",
+      "choiceExplanations": [
+        "This is the saving for one megawatt-hour.",
+        "This is the amount that gas would release.",
+        "1,000 − 440 = 560 kg for each MWh. 560 × 5,000 = 2,800,000 kg.",
+        "This is the amount that coal releases."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Find the saving for one MWh, and multiply.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Emissions for each megawatt-hour of electricity (rounded, typical values)",
+          "columns": [
+            "Fuel",
+            "CO₂ (kg)",
+            "SO₂ (kg)"
+          ],
+          "rows": [
+            [
+              "Coal",
+              "1,000",
+              "0.5"
+            ],
+            [
+              "Oil",
+              "1,000",
+              "1.0"
+            ],
+            [
+              "Natural gas",
+              "440",
+              "0.01"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-5-q08",
+      "topicId": "apes-6-5",
+      "concept": "costs",
+      "difficulty": "hard",
+      "skill": "environmental-solutions",
+      "prompt": "A coal plant returns water to a river 8°C warmer than it was. Which step would reduce the harm to fish most directly?",
+      "choices": [
+        "Cool the water in a tower first",
+        "Build a taller chimney",
+        "Burn coal that has less sulfur in it",
+        "Add fertilizer to the river"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The harm is thermal pollution, because warm water holds less oxygen. The water must lose its heat first.",
+      "choiceExplanations": [
+        "The harm is thermal pollution, because warm water holds less oxygen. The water must lose its heat first.",
+        "This spreads smoke and does not cool the water.",
+        "This would reduce acid rain and not heat.",
+        "This could cause algae to bloom and lower the oxygen."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Which kind of pollution is this?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-5-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-5",
+      "title": "Topic 6.5 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-5-q01",
+        "apes-6-5-q02",
+        "apes-6-5-q03"
+      ]
+    },
+    {
+      "id": "apes-6-5-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-5",
+      "title": "Fossil Fuels topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-5-q04",
+        "apes-6-5-q05",
+        "apes-6-5-q06",
+        "apes-6-5-q07",
+        "apes-6-5-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "plant": {
+      "id": "plant",
+      "title": "How a power plant works",
+      "section": "plant",
+      "topicId": "apes-6-5"
+    },
+    "costs": {
+      "id": "costs",
+      "title": "What it does to the environment",
+      "section": "costs",
+      "topicId": "apes-6-5"
+    }
+  },
+  "assets": {}
+}

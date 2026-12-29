@@ -1,0 +1,685 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-10",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 10,
+    "code": "5.10",
+    "title": "Multistep Reaction Energy Profile",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "One hill for each step. The highest climb is the slow one."
+  },
+  "framework": null,
+  "contentRevision": "ec68a495ad3825ec",
+  "questions": [
+    {
+      "id": "chem-5-10-q01",
+      "topicId": "chem-5-10",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "representing-data",
+      "prompt": "An energy profile has three peaks. How many steps does the mechanism have?",
+      "choices": [
+        "1",
+        "3",
+        "6",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each step has its own transition state.",
+      "choiceExplanations": [
+        "Each peak is a separate step.",
+        "Each step has its own transition state.",
+        "Count only the peaks.",
+        "This is the number of intermediates."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "One hill for each step.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-5-10-q02",
+      "topicId": "chem-5-10",
+      "concept": "read",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What does the valley at 45 kJ/mol stand for?",
+      "choices": [
+        "A transition state",
+        "The products",
+        "A catalyst",
+        "An intermediate"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is made in the first step and used up in the second.",
+      "choiceExplanations": [
+        "Transition states are at the peaks.",
+        "They are at −10 kJ/mol.",
+        "A catalyst is not a point on the profile.",
+        "It is made in the first step and used up in the second."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "It lies between two peaks.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies along a reaction path (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "20"
+            ],
+            [
+              "First peak",
+              "60"
+            ],
+            [
+              "Valley",
+              "45"
+            ],
+            [
+              "Second peak",
+              "130"
+            ],
+            [
+              "Products",
+              "−10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-10-q03",
+      "topicId": "chem-5-10",
+      "concept": "compare",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the activation energy of the second step?",
+      "choices": [
+        "85 kJ/mol",
+        "130 kJ/mol",
+        "70 kJ/mol",
+        "110 kJ/mol"
+      ],
+      "correctAnswer": 0,
+      "explanation": "130 − 45 = 85 kJ/mol.",
+      "choiceExplanations": [
+        "130 − 45 = 85 kJ/mol.",
+        "Subtract the energy of the starting point.",
+        "This is the difference between the peaks.",
+        "The second step starts in the valley and not at the reactants."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Where does the second step begin?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies along a reaction path (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "20"
+            ],
+            [
+              "First peak",
+              "60"
+            ],
+            [
+              "Valley",
+              "45"
+            ],
+            [
+              "Second peak",
+              "130"
+            ],
+            [
+              "Products",
+              "−10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-10-q04",
+      "topicId": "chem-5-10",
+      "concept": "compare",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which step is rate-determining, and why?",
+      "choices": [
+        "The first, because it comes first",
+        "The first, because its peak is lower",
+        "The second, because its activation energy is larger",
+        "The second, because it releases more energy"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The climbs are 40 and 85 kJ/mol.",
+      "choiceExplanations": [
+        "The order of the steps does not decide this.",
+        "A low climb means a fast step.",
+        "The climbs are 40 and 85 kJ/mol.",
+        "The energy released does not set the speed."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the two climbs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies along a reaction path (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "20"
+            ],
+            [
+              "First peak",
+              "60"
+            ],
+            [
+              "Valley",
+              "45"
+            ],
+            [
+              "Second peak",
+              "130"
+            ],
+            [
+              "Products",
+              "−10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-10-q05",
+      "topicId": "chem-5-10",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the overall energy change?",
+      "choices": [
+        "+110 kJ/mol",
+        "−55 kJ/mol",
+        "+30 kJ/mol",
+        "−30 kJ/mol"
+      ],
+      "correctAnswer": 3,
+      "explanation": "−10 − 20 = −30 kJ/mol.",
+      "choiceExplanations": [
+        "This goes from the reactants to the highest peak.",
+        "This starts at the valley.",
+        "The products are lower, so the change is negative.",
+        "−10 − 20 = −30 kJ/mol."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Only the two ends matter.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies along a reaction path (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "20"
+            ],
+            [
+              "First peak",
+              "60"
+            ],
+            [
+              "Valley",
+              "45"
+            ],
+            [
+              "Second peak",
+              "130"
+            ],
+            [
+              "Products",
+              "−10"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-10-q06",
+      "topicId": "chem-5-10",
+      "concept": "match",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "Which profile fits a mechanism with a slow first step and a fast second step?",
+      "choices": [
+        "Two peaks, with a small first climb and a large second climb",
+        "Two peaks, with a large first climb and a small second climb",
+        "Two peaks of the same height, measured from the reactants, with no valley",
+        "One tall peak"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The slow step has the larger activation energy.",
+      "choiceExplanations": [
+        "This is a fast first step.",
+        "The slow step has the larger activation energy.",
+        "There must be a valley between two steps.",
+        "This is a single step."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Slow means a big climb.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data and phenomena",
+      "skillCode": "3"
+    },
+    {
+      "id": "chem-5-10-q07",
+      "topicId": "chem-5-10",
+      "concept": "match",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "The first step of a mechanism has ΔE = +25 kJ/mol, and the second has ΔE = −70 kJ/mol. What is ΔE for the overall reaction?",
+      "choices": [
+        "−95 kJ/mol",
+        "+95 kJ/mol",
+        "−45 kJ/mol",
+        "−70 kJ/mol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "25 + (−70) = −45 kJ/mol.",
+      "choiceExplanations": [
+        "The first change is positive.",
+        "Keep the signs when you add.",
+        "25 + (−70) = −45 kJ/mol.",
+        "Include the first step."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Add the changes of the steps.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-10-q08",
+      "topicId": "chem-5-10",
+      "concept": "compare",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "On a profile, the second peak is higher than the first, but the first step has the larger activation energy. How is this possible?",
+      "choices": [
+        "The valley between the peaks is high.",
+        "The second step must be endothermic.",
+        "The products must lie above both peaks.",
+        "It is not possible."
+      ],
+      "correctAnswer": 0,
+      "explanation": "If the valley is high, the second climb is short, although its peak is higher.",
+      "choiceExplanations": [
+        "If the valley is high, the second climb is short, although its peak is higher.",
+        "This does not explain it.",
+        "Products are always below the last peak.",
+        "Each climb is measured from its own starting point."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Where does the second climb start?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-10-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-10",
+      "title": "Topic 5.10 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-10-q01",
+        "chem-5-10-q02",
+        "chem-5-10-q03"
+      ]
+    },
+    {
+      "id": "chem-5-10-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-10",
+      "title": "Multistep Reaction Energy Profile topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-10-q04",
+        "chem-5-10-q05",
+        "chem-5-10-q06",
+        "chem-5-10-q07",
+        "chem-5-10-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "read": {
+      "id": "read",
+      "title": "Peaks and valleys",
+      "section": "read",
+      "topicId": "chem-5-10"
+    },
+    "compare": {
+      "id": "compare",
+      "title": "Measure each climb from its own start",
+      "section": "compare",
+      "topicId": "chem-5-10"
+    },
+    "match": {
+      "id": "match",
+      "title": "Match a mechanism with a picture",
+      "section": "match",
+      "topicId": "chem-5-10"
+    }
+  },
+  "assets": {}
+}

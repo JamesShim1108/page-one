@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 3.9.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("3.9", {
@@ -33,6 +34,38 @@ export const lesson = topicLesson("3.9", {
         "The Constitution provided for a separation of powers among three branches. Congress, which makes laws, is divided into a House of Representatives and a Senate. The president, who carries out the laws, is chosen by an Electoral College, and the federal courts interpret the law. Each branch can check the others. The president can veto bills, Congress can override a veto and can impeach officials, the Senate approves treaties and appointments, including federal judges, and the courts decide cases under the Constitution and federal law.",
         "These arrangements reflected the fear of concentrated power that Revolutionary leaders had learned from republican thinkers and from Montesquieu. They also limited excessive popular influence. Senators were chosen by state legislatures and presidents were chosen by electors rather than by direct vote, so only the House was elected directly by voters.",
         "The process of amending the Constitution was made difficult but not impossible, which allowed it to change over time.",
+        sort(
+          "Which branch?",
+          "Name the branch that holds each power.",
+          ["Congress", "President", "Federal courts"],
+          [
+            [
+              "Vetoes a bill",
+              1,
+              "The president can reject a bill, which checks Congress.",
+            ],
+            [
+              "Overrides a veto with a two-thirds vote",
+              0,
+              "Congress can check the president in return.",
+            ],
+            [
+              "Decides cases under federal law",
+              2,
+              "This is the work of the federal courts.",
+            ],
+            [
+              "Impeaches an official",
+              0,
+              "The House impeaches, and the Senate holds the trial.",
+            ],
+            [
+              "Carries out the laws",
+              1,
+              "Congress makes the laws, and the president puts them into effect.",
+            ],
+          ],
+        ),
       ],
       "Three branches with checks on one another limit the power of each, and indirect election limited the influence of popular majorities.",
     ),

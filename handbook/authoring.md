@@ -10,7 +10,7 @@ For the AP Precalculus course, its math-writing conventions, and how to add a to
 
 For AP U.S. History, its CED framework file, the May 2027 exam format, visual and data stimuli, and the practice types it needs, see [AP U.S. History](ap-us-history.md).
 
-To draw a coordinate graph from data instead of adding an image, see [Graphs](graphs.md). The calculator and math keys for math courses are described in [Math tools](math-tools.md). A proposal for practice questions that generate themselves is in [Generated practice](generated-practice.md).
+To draw a coordinate graph from data instead of adding an image, see [Graphs](graphs.md). The calculator and math keys for math courses are described in [Math tools](math-tools.md). A proposal for practice questions that generate themselves is in [Generated practice](generated-practice.md). Newer AP courses use shared builders, described in [The shared course kit](course-kit.md).
 
 For the PSAT / SAT section, its item schema, and grid-in rules, see [PSAT / SAT prep](test-prep.md).
 
@@ -40,8 +40,8 @@ All paths start at the repository root. The current course folder is `docs/conte
 | Paragraphs, tables, and figures                   | `docs/app/blocks.js`                                                                              |
 | Graph drawing and expressions                     | `docs/app/graph/`, guide in `handbook/graphs.md`                                                  |
 | Calculator, math engine, and math keys            | `docs/app/calculator/`, `docs/app/math/`, `docs/app/mathkeys/`, guide in `handbook/math-tools.md` |
-| Animation timing and direction                    | `docs/app/carousel.js`                                                                            |
-| Animation sizes, fading, transitions              | `docs/styles/carousel.css`                                                                        |
+| Course cover art and its caption                  | `docs/app/covers.js`                                                                              |
+| Sample questions on the home page                 | `docs/app/home-questions.js`                                                                      |
 | Shared colors and fonts                           | `docs/styles/tokens.css`                                                                          |
 | Reading background and spacing                    | `docs/styles/lesson.css`                                                                          |
 | Other visual components                           | `docs/styles/`, one file per area                                                                 |
@@ -126,6 +126,12 @@ Add a figure to a section's `blocks` array:
 }
 ```
 
+Add `look: { ask, answer }` to an image block to ask a question the picture can answer. It appears as "Look closer" under the caption, and the answer opens on a tap.
+
+For a map of routes and places, call `routeMap()` from `docs/content/maps/index.js` inside a section's `blocks`. Students tap a place to read its clue, or take a quiz in which the clue is the question, so a clue may not contain the place's name. Coastlines come from Natural Earth (public domain).
+
+Every section ends with two prompts the build adds by itself: the takeaway, hidden until the student tries to recall it, and one question from the topic's bank (`docs/app/views/spot-check.js`). It prefers a question that no quiz uses; otherwise it borrows one from the topic quiz and says that it will return.
+
 Alt text describes useful visual information. The caption connects it to the lesson. Creator, source, and license stay in the manifest, so repeated uses share one credit record. The renderer provides responsive sizes, reserved dimensions, lazy loading, captions, credits, and a full-size link. Include a text equivalent for important information shown in a diagram.
 
 Blocks also support `paragraph`, `callout`, `list`, and `table`. Question `stimulusBlocks` can use the same images and tables. Existing `stimulus` strings remain supported.
@@ -188,3 +194,18 @@ All modes use the same cards. Shuffle and filters operate on copied ID lists.
 Filtered rounds snapshot their membership so auto-advance cannot skip a card.
 Restart retains classifications; Reset Progress clears this set only and starts
 all cards again. Changing a set's content invalidates its prior session revision.
+
+## Sort and order activities
+
+Any lesson can use two short activities as blocks. Nothing is stored, and the answers stay hidden until a student tries.
+
+```js
+{ type: "sort", title, prompt, bins: ["A", "B"], items: [{ text, bin: 0, why }] }
+{ type: "order", title, prompt, steps: ["First", "Second", "Third"], why }
+```
+
+Import the `sort()` and `order()` builders from `docs/content/activities.js` to write them briefly. Everything in an activity should already be taught in the lesson, or the prompt should name the earlier topics to recall.
+
+A sort needs two or more groups, four or more examples, and a `why` for each example. An order needs three or more steps, written in the correct order. Use `order` only when the sequence is truly fixed.
+
+Key terms have a “cover the definitions” switch on every lesson that has a `vocabulary` list. No setup is needed.

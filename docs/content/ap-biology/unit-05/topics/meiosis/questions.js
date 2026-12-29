@@ -1,0 +1,193 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.1", [
+  question(
+    "half",
+    1,
+    "easy",
+    "A human body cell has 46 chromosomes. How many does a human egg cell have?",
+    [
+      ["46", "A fertilized egg would then have 92."],
+      ["23", null],
+      ["92", "Meiosis lowers the number. It does not raise it."],
+      ["12", "The number is cut in half once, and not twice."],
+    ],
+    "A",
+    "Meiosis makes haploid cells, with one chromosome from each pair. When an egg and a sperm meet, 23 and 23 make 46 again.",
+    "Think about what the number has to be after the egg is fertilized.",
+  ),
+  question(
+    "first",
+    1,
+    "easy",
+    "What separates in anaphase I of meiosis?",
+    [
+      [
+        "The two strands of each DNA molecule",
+        "DNA strands separate when DNA is copied, before meiosis begins.",
+      ],
+      ["The nucleus and the cytoplasm", "The cytoplasm divides later, in cytokinesis."],
+      ["Sister chromatids", "These stay together until anaphase II."],
+      ["Homologous chromosomes", null],
+    ],
+    "C",
+    "In anaphase I, the two members of each pair go to opposite ends. Each one still has two sister chromatids.",
+    "The first division breaks up pairs.",
+  ),
+  question(
+    "second",
+    1,
+    "easy",
+    "Which list gives the products of one complete round of meiosis in an animal cell?",
+    [
+      ["Four haploid cells", null],
+      ["Two haploid cells", "This is only the end of meiosis I."],
+      ["Four diploid cells", "The number of chromosomes is halved."],
+      ["Two diploid cells", "This describes mitosis."],
+    ],
+    "B",
+    "One round of copying is followed by two divisions, so one diploid cell gives four cells, each with one set.",
+    "Count the divisions, and then count the sets.",
+  ),
+  question(
+    "first",
+    2,
+    "medium",
+    "You look at a dividing cell through a microscope. Pairs of homologous chromosomes stand side by side across the middle. Which stage is it?",
+    [
+      ["Metaphase II", "In metaphase II, the chromosomes stand in single file."],
+      ["Metaphase of mitosis", "Homologous chromosomes do not pair up in mitosis."],
+      ["Metaphase I", null],
+      ["Prophase II", "The pairs have already been separated by then."],
+    ],
+    "A",
+    "Only in metaphase I do homologous pairs line up together. In mitosis and in meiosis II, the chromosomes stand one behind another.",
+    "Are they in pairs or in single file?",
+  ),
+  question(
+    "half",
+    5,
+    "medium",
+    "A cell with 8 chromosomes (2n = 8) enters meiosis. How many chromosomes, and how many chromatids, are in each cell at the end of meiosis I?",
+    [
+      [
+        "8 chromosomes and 16 chromatids",
+        "These are the numbers before the first division.",
+      ],
+      ["4 chromosomes and 4 chromatids", "The sister chromatids have not separated yet."],
+      [
+        "8 chromosomes and 8 chromatids",
+        "The first division sends only one of each pair to each cell.",
+      ],
+      ["4 chromosomes, with 8 chromatids in all", null],
+    ],
+    "B",
+    "Each cell gets one of each pair, which makes 4. Every chromosome still has two sister chromatids, which makes 8.",
+    "Count centromeres for chromosomes. Then ask whether the chromatids have come apart.",
+  ),
+  question(
+    "compare",
+    1,
+    "medium",
+    "Which statement is true of both mitosis and meiosis II?",
+    [
+      ["Homologous chromosomes pair up.", "This happens only in prophase I."],
+      ["Sister chromatids are pulled apart.", null],
+      ["The number of chromosome sets is halved.", "That takes place in meiosis I."],
+      [
+        "The cells that divide are always diploid.",
+        "A cell that enters meiosis II is haploid.",
+      ],
+    ],
+    "C",
+    "Meiosis II works much like mitosis. The chromosomes line up in single file, and their chromatids separate.",
+    "The second division of meiosis looks a lot like mitosis. What do they share?",
+  ),
+  question(
+    "compare",
+    6,
+    "medium",
+    "A student claims, “Meiosis II is what cuts the number of chromosomes in half.” Which response is best?",
+    [
+      [
+        "The student is right, because meiosis II makes four cells.",
+        "The number of cells is not the number of chromosomes in each one.",
+      ],
+      [
+        "The student is right, because the chromatids separate in meiosis II.",
+        "Separating chromatids does not change the number of sets.",
+      ],
+      [
+        "The student is wrong, because the homologous pairs had already been separated in meiosis I.",
+        null,
+      ],
+      [
+        "The student is wrong, because the DNA is copied again before meiosis II.",
+        "The DNA is not copied between the two divisions.",
+      ],
+    ],
+    "A",
+    "A cell becomes haploid when homologous chromosomes go to different cells. This is finished by the end of meiosis I.",
+    "When does a cell stop having two of each kind?",
+  ),
+  question(
+    "second",
+    6,
+    "hard",
+    "A drug stops the proteins at the centromere from breaking down, so that sister chromatids cannot come apart. A cell treated with it begins meiosis. What is the first step that will fail?",
+    [
+      ["Anaphase II", null],
+      ["Anaphase I", "Sister chromatids stay together in anaphase I in any case."],
+      [
+        "The pairing of homologous chromosomes",
+        "This comes before any chromosomes are pulled apart.",
+      ],
+      [
+        "Copying the DNA before meiosis",
+        "The drug acts on the centromere and not on copying.",
+      ],
+    ],
+    "B",
+    "Anaphase I separates homologous chromosomes and leaves the chromatids joined. The cell needs to break those centromere proteins only in anaphase II.",
+    "Go through the steps, and stop at the first one that needs chromatids to come apart.",
+  ),
+  question(
+    "half",
+    5,
+    "hard",
+    "In a certain insect, a body cell in G1 contains 6 units of DNA. How much DNA is in one of its sperm cells?",
+    [
+      ["6 units", "This would be a full diploid amount."],
+      ["3 units", null],
+      ["1.5 units", "There are two divisions, but the DNA was doubled first."],
+      ["12 units", "A cell has this much only after it copies its DNA."],
+    ],
+    "A",
+    "The DNA doubles to 12 before meiosis. Two divisions then share it among four cells: 12 ÷ 4 = 3.",
+    "Double it once, and then halve it twice.",
+  ),
+  question(
+    "compare",
+    6,
+    "hard",
+    "Skin cells of a plant were grown into a new plant by mitosis. Seeds from the same plant grew into other plants. Which prediction is best supported?",
+    [
+      [
+        "Both groups will be identical to the parent plant.",
+        "Seeds come from egg and pollen cells, which are made by way of meiosis.",
+      ],
+      [
+        "The plant grown from skin cells will have half the number of chromosomes.",
+        "Mitosis keeps the number the same.",
+      ],
+      [
+        "The plants grown from seeds will have twice as many chromosomes.",
+        "Fertilization brings back the usual number.",
+      ],
+      ["The plants grown from seeds will differ more from the parent.", null],
+    ],
+    "C",
+    "Mitosis makes genetically identical cells, so the first plant is a copy. Meiosis and fertilization mix alleles, so the seedlings vary.",
+    "Which process makes copies, and which makes mixtures?",
+  ),
+]);

@@ -1,0 +1,1738 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "strategy-calculator",
+      "title": "Use the graphing calculator",
+      "minutes": 9,
+      "lead": "A Desmos graphing calculator is built into the test and is open for every math question. It can solve some of the hardest ones in seconds, if you know what to type.",
+      "parts": [
+        {
+          "title": "Solve an equation by drawing it",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Type the left side as one graph and the right side as another. Where the graphs cross, the two sides are equal. The x-value there is a solution."
+            },
+            {
+              "type": "example",
+              "title": "No algebra needed",
+              "prompt": "2x² − 5x = 3x + 10. What is the positive solution?",
+              "steps": [
+                {
+                  "move": "Type the left side.",
+                  "why": "y = 2x² − 5x"
+                },
+                {
+                  "move": "Type the right side.",
+                  "why": "y = 3x + 10"
+                },
+                {
+                  "move": "Click where they cross.",
+                  "why": "(−1, 7) and (5, 25). The gray dots show the numbers."
+                },
+                {
+                  "move": "Answer the question.",
+                  "why": "The positive solution is x = 5."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "figure": {
+                "type": "plot",
+                "alt": "A parabola and a line that cross at (−1, 7) and (5, 25).",
+                "x": {
+                  "min": -3,
+                  "max": 7,
+                  "step": 1
+                },
+                "y": {
+                  "min": -10,
+                  "max": 35,
+                  "step": 5
+                },
+                "points": [
+                  [
+                    -1,
+                    7
+                  ],
+                  [
+                    5,
+                    25
+                  ]
+                ],
+                "lines": [
+                  {
+                    "points": [
+                      [
+                        -2.3,
+                        22.08
+                      ],
+                      [
+                        -2.2325,
+                        21.1306
+                      ],
+                      [
+                        -2.165,
+                        20.1994
+                      ],
+                      [
+                        -2.0975,
+                        19.2865
+                      ],
+                      [
+                        -2.03,
+                        18.3918
+                      ],
+                      [
+                        -1.9625,
+                        17.5153
+                      ],
+                      [
+                        -1.895,
+                        16.657
+                      ],
+                      [
+                        -1.8275,
+                        15.817
+                      ],
+                      [
+                        -1.76,
+                        14.9952
+                      ],
+                      [
+                        -1.6925,
+                        14.1916
+                      ],
+                      [
+                        -1.625,
+                        13.4062
+                      ],
+                      [
+                        -1.5575,
+                        12.6391
+                      ],
+                      [
+                        -1.49,
+                        11.8902
+                      ],
+                      [
+                        -1.4225,
+                        11.1595
+                      ],
+                      [
+                        -1.355,
+                        10.4471
+                      ],
+                      [
+                        -1.2875,
+                        9.7528
+                      ],
+                      [
+                        -1.22,
+                        9.0768
+                      ],
+                      [
+                        -1.1525,
+                        8.419
+                      ],
+                      [
+                        -1.085,
+                        7.7794
+                      ],
+                      [
+                        -1.0175,
+                        7.1581
+                      ],
+                      [
+                        -0.95,
+                        6.555
+                      ],
+                      [
+                        -0.8825,
+                        5.9701
+                      ],
+                      [
+                        -0.815,
+                        5.4034
+                      ],
+                      [
+                        -0.7475,
+                        4.855
+                      ],
+                      [
+                        -0.68,
+                        4.3248
+                      ],
+                      [
+                        -0.6125,
+                        3.8128
+                      ],
+                      [
+                        -0.545,
+                        3.319
+                      ],
+                      [
+                        -0.4775,
+                        2.8435
+                      ],
+                      [
+                        -0.41,
+                        2.3862
+                      ],
+                      [
+                        -0.3425,
+                        1.9471
+                      ],
+                      [
+                        -0.275,
+                        1.5262
+                      ],
+                      [
+                        -0.2075,
+                        1.1236
+                      ],
+                      [
+                        -0.14,
+                        0.7392
+                      ],
+                      [
+                        -0.0725,
+                        0.373
+                      ],
+                      [
+                        -0.005,
+                        0.025
+                      ],
+                      [
+                        0.0625,
+                        -0.3047
+                      ],
+                      [
+                        0.13,
+                        -0.6162
+                      ],
+                      [
+                        0.1975,
+                        -0.9095
+                      ],
+                      [
+                        0.265,
+                        -1.1846
+                      ],
+                      [
+                        0.3325,
+                        -1.4414
+                      ],
+                      [
+                        0.4,
+                        -1.68
+                      ],
+                      [
+                        0.4675,
+                        -1.9004
+                      ],
+                      [
+                        0.535,
+                        -2.1026
+                      ],
+                      [
+                        0.6025,
+                        -2.2865
+                      ],
+                      [
+                        0.67,
+                        -2.4522
+                      ],
+                      [
+                        0.7375,
+                        -2.5997
+                      ],
+                      [
+                        0.805,
+                        -2.7289
+                      ],
+                      [
+                        0.8725,
+                        -2.84
+                      ],
+                      [
+                        0.94,
+                        -2.9328
+                      ],
+                      [
+                        1.0075,
+                        -3.0074
+                      ],
+                      [
+                        1.075,
+                        -3.0638
+                      ],
+                      [
+                        1.1425,
+                        -3.1019
+                      ],
+                      [
+                        1.21,
+                        -3.1218
+                      ],
+                      [
+                        1.2775,
+                        -3.1235
+                      ],
+                      [
+                        1.345,
+                        -3.107
+                      ],
+                      [
+                        1.4125,
+                        -3.0722
+                      ],
+                      [
+                        1.48,
+                        -3.0192
+                      ],
+                      [
+                        1.5475,
+                        -2.948
+                      ],
+                      [
+                        1.615,
+                        -2.8586
+                      ],
+                      [
+                        1.6825,
+                        -2.7509
+                      ],
+                      [
+                        1.75,
+                        -2.625
+                      ],
+                      [
+                        1.8175,
+                        -2.4809
+                      ],
+                      [
+                        1.885,
+                        -2.3186
+                      ],
+                      [
+                        1.9525,
+                        -2.138
+                      ],
+                      [
+                        2.02,
+                        -1.9392
+                      ],
+                      [
+                        2.0875,
+                        -1.7222
+                      ],
+                      [
+                        2.155,
+                        -1.487
+                      ],
+                      [
+                        2.2225,
+                        -1.2335
+                      ],
+                      [
+                        2.29,
+                        -0.9618
+                      ],
+                      [
+                        2.3575,
+                        -0.6719
+                      ],
+                      [
+                        2.425,
+                        -0.3638
+                      ],
+                      [
+                        2.4925,
+                        -0.0374
+                      ],
+                      [
+                        2.56,
+                        0.3072
+                      ],
+                      [
+                        2.6275,
+                        0.67
+                      ],
+                      [
+                        2.695,
+                        1.0511
+                      ],
+                      [
+                        2.7625,
+                        1.4503
+                      ],
+                      [
+                        2.83,
+                        1.8678
+                      ],
+                      [
+                        2.8975,
+                        2.3035
+                      ],
+                      [
+                        2.965,
+                        2.7574
+                      ],
+                      [
+                        3.0325,
+                        3.2296
+                      ],
+                      [
+                        3.1,
+                        3.72
+                      ],
+                      [
+                        3.1675,
+                        4.2286
+                      ],
+                      [
+                        3.235,
+                        4.7554
+                      ],
+                      [
+                        3.3025,
+                        5.3005
+                      ],
+                      [
+                        3.37,
+                        5.8638
+                      ],
+                      [
+                        3.4375,
+                        6.4453
+                      ],
+                      [
+                        3.505,
+                        7.0451
+                      ],
+                      [
+                        3.5725,
+                        7.663
+                      ],
+                      [
+                        3.64,
+                        8.2992
+                      ],
+                      [
+                        3.7075,
+                        8.9536
+                      ],
+                      [
+                        3.775,
+                        9.6263
+                      ],
+                      [
+                        3.8425,
+                        10.3171
+                      ],
+                      [
+                        3.91,
+                        11.0262
+                      ],
+                      [
+                        3.9775,
+                        11.7535
+                      ],
+                      [
+                        4.045,
+                        12.499
+                      ],
+                      [
+                        4.1125,
+                        13.2628
+                      ],
+                      [
+                        4.18,
+                        14.0448
+                      ],
+                      [
+                        4.2475,
+                        14.845
+                      ],
+                      [
+                        4.315,
+                        15.6634
+                      ],
+                      [
+                        4.3825,
+                        16.5001
+                      ],
+                      [
+                        4.45,
+                        17.355
+                      ],
+                      [
+                        4.5175,
+                        18.2281
+                      ],
+                      [
+                        4.585,
+                        19.1194
+                      ],
+                      [
+                        4.6525,
+                        20.029
+                      ],
+                      [
+                        4.72,
+                        20.9568
+                      ],
+                      [
+                        4.7875,
+                        21.9028
+                      ],
+                      [
+                        4.855,
+                        22.867
+                      ],
+                      [
+                        4.9225,
+                        23.8495
+                      ],
+                      [
+                        4.99,
+                        24.8502
+                      ],
+                      [
+                        5.0575,
+                        25.8691
+                      ],
+                      [
+                        5.125,
+                        26.9063
+                      ],
+                      [
+                        5.1925,
+                        27.9616
+                      ],
+                      [
+                        5.26,
+                        29.0352
+                      ],
+                      [
+                        5.3275,
+                        30.127
+                      ],
+                      [
+                        5.395,
+                        31.237
+                      ],
+                      [
+                        5.4625,
+                        32.3653
+                      ],
+                      [
+                        5.53,
+                        33.5118
+                      ],
+                      [
+                        5.5975,
+                        34.6765
+                      ],
+                      [
+                        5.665,
+                        35.8594
+                      ],
+                      [
+                        5.7325,
+                        37.0606
+                      ],
+                      [
+                        5.8,
+                        38.28
+                      ]
+                    ],
+                    "smooth": true
+                  },
+                  {
+                    "points": [
+                      [
+                        -3,
+                        1
+                      ],
+                      [
+                        -2.9167,
+                        1.25
+                      ],
+                      [
+                        -2.8333,
+                        1.5
+                      ],
+                      [
+                        -2.75,
+                        1.75
+                      ],
+                      [
+                        -2.6667,
+                        2
+                      ],
+                      [
+                        -2.5833,
+                        2.25
+                      ],
+                      [
+                        -2.5,
+                        2.5
+                      ],
+                      [
+                        -2.4167,
+                        2.75
+                      ],
+                      [
+                        -2.3333,
+                        3
+                      ],
+                      [
+                        -2.25,
+                        3.25
+                      ],
+                      [
+                        -2.1667,
+                        3.5
+                      ],
+                      [
+                        -2.0833,
+                        3.75
+                      ],
+                      [
+                        -2,
+                        4
+                      ],
+                      [
+                        -1.9167,
+                        4.25
+                      ],
+                      [
+                        -1.8333,
+                        4.5
+                      ],
+                      [
+                        -1.75,
+                        4.75
+                      ],
+                      [
+                        -1.6667,
+                        5
+                      ],
+                      [
+                        -1.5833,
+                        5.25
+                      ],
+                      [
+                        -1.5,
+                        5.5
+                      ],
+                      [
+                        -1.4167,
+                        5.75
+                      ],
+                      [
+                        -1.3333,
+                        6
+                      ],
+                      [
+                        -1.25,
+                        6.25
+                      ],
+                      [
+                        -1.1667,
+                        6.5
+                      ],
+                      [
+                        -1.0833,
+                        6.75
+                      ],
+                      [
+                        -1,
+                        7
+                      ],
+                      [
+                        -0.9167,
+                        7.25
+                      ],
+                      [
+                        -0.8333,
+                        7.5
+                      ],
+                      [
+                        -0.75,
+                        7.75
+                      ],
+                      [
+                        -0.6667,
+                        8
+                      ],
+                      [
+                        -0.5833,
+                        8.25
+                      ],
+                      [
+                        -0.5,
+                        8.5
+                      ],
+                      [
+                        -0.4167,
+                        8.75
+                      ],
+                      [
+                        -0.3333,
+                        9
+                      ],
+                      [
+                        -0.25,
+                        9.25
+                      ],
+                      [
+                        -0.1667,
+                        9.5
+                      ],
+                      [
+                        -0.0833,
+                        9.75
+                      ],
+                      [
+                        0,
+                        10
+                      ],
+                      [
+                        0.0833,
+                        10.25
+                      ],
+                      [
+                        0.1667,
+                        10.5
+                      ],
+                      [
+                        0.25,
+                        10.75
+                      ],
+                      [
+                        0.3333,
+                        11
+                      ],
+                      [
+                        0.4167,
+                        11.25
+                      ],
+                      [
+                        0.5,
+                        11.5
+                      ],
+                      [
+                        0.5833,
+                        11.75
+                      ],
+                      [
+                        0.6667,
+                        12
+                      ],
+                      [
+                        0.75,
+                        12.25
+                      ],
+                      [
+                        0.8333,
+                        12.5
+                      ],
+                      [
+                        0.9167,
+                        12.75
+                      ],
+                      [
+                        1,
+                        13
+                      ],
+                      [
+                        1.0833,
+                        13.25
+                      ],
+                      [
+                        1.1667,
+                        13.5
+                      ],
+                      [
+                        1.25,
+                        13.75
+                      ],
+                      [
+                        1.3333,
+                        14
+                      ],
+                      [
+                        1.4167,
+                        14.25
+                      ],
+                      [
+                        1.5,
+                        14.5
+                      ],
+                      [
+                        1.5833,
+                        14.75
+                      ],
+                      [
+                        1.6667,
+                        15
+                      ],
+                      [
+                        1.75,
+                        15.25
+                      ],
+                      [
+                        1.8333,
+                        15.5
+                      ],
+                      [
+                        1.9167,
+                        15.75
+                      ],
+                      [
+                        2,
+                        16
+                      ],
+                      [
+                        2.0833,
+                        16.25
+                      ],
+                      [
+                        2.1667,
+                        16.5
+                      ],
+                      [
+                        2.25,
+                        16.75
+                      ],
+                      [
+                        2.3333,
+                        17
+                      ],
+                      [
+                        2.4167,
+                        17.25
+                      ],
+                      [
+                        2.5,
+                        17.5
+                      ],
+                      [
+                        2.5833,
+                        17.75
+                      ],
+                      [
+                        2.6667,
+                        18
+                      ],
+                      [
+                        2.75,
+                        18.25
+                      ],
+                      [
+                        2.8333,
+                        18.5
+                      ],
+                      [
+                        2.9167,
+                        18.75
+                      ],
+                      [
+                        3,
+                        19
+                      ],
+                      [
+                        3.0833,
+                        19.25
+                      ],
+                      [
+                        3.1667,
+                        19.5
+                      ],
+                      [
+                        3.25,
+                        19.75
+                      ],
+                      [
+                        3.3333,
+                        20
+                      ],
+                      [
+                        3.4167,
+                        20.25
+                      ],
+                      [
+                        3.5,
+                        20.5
+                      ],
+                      [
+                        3.5833,
+                        20.75
+                      ],
+                      [
+                        3.6667,
+                        21
+                      ],
+                      [
+                        3.75,
+                        21.25
+                      ],
+                      [
+                        3.8333,
+                        21.5
+                      ],
+                      [
+                        3.9167,
+                        21.75
+                      ],
+                      [
+                        4,
+                        22
+                      ],
+                      [
+                        4.0833,
+                        22.25
+                      ],
+                      [
+                        4.1667,
+                        22.5
+                      ],
+                      [
+                        4.25,
+                        22.75
+                      ],
+                      [
+                        4.3333,
+                        23
+                      ],
+                      [
+                        4.4167,
+                        23.25
+                      ],
+                      [
+                        4.5,
+                        23.5
+                      ],
+                      [
+                        4.5833,
+                        23.75
+                      ],
+                      [
+                        4.6667,
+                        24
+                      ],
+                      [
+                        4.75,
+                        24.25
+                      ],
+                      [
+                        4.8333,
+                        24.5
+                      ],
+                      [
+                        4.9167,
+                        24.75
+                      ],
+                      [
+                        5,
+                        25
+                      ],
+                      [
+                        5.0833,
+                        25.25
+                      ],
+                      [
+                        5.1667,
+                        25.5
+                      ],
+                      [
+                        5.25,
+                        25.75
+                      ],
+                      [
+                        5.3333,
+                        26
+                      ],
+                      [
+                        5.4167,
+                        26.25
+                      ],
+                      [
+                        5.5,
+                        26.5
+                      ],
+                      [
+                        5.5833,
+                        26.75
+                      ],
+                      [
+                        5.6667,
+                        27
+                      ],
+                      [
+                        5.75,
+                        27.25
+                      ],
+                      [
+                        5.8333,
+                        27.5
+                      ],
+                      [
+                        5.9167,
+                        27.75
+                      ],
+                      [
+                        6,
+                        28
+                      ],
+                      [
+                        6.0833,
+                        28.25
+                      ],
+                      [
+                        6.1667,
+                        28.5
+                      ],
+                      [
+                        6.25,
+                        28.75
+                      ],
+                      [
+                        6.3333,
+                        29
+                      ],
+                      [
+                        6.4167,
+                        29.25
+                      ],
+                      [
+                        6.5,
+                        29.5
+                      ],
+                      [
+                        6.5833,
+                        29.75
+                      ],
+                      [
+                        6.6667,
+                        30
+                      ],
+                      [
+                        6.75,
+                        30.25
+                      ],
+                      [
+                        6.8333,
+                        30.5
+                      ],
+                      [
+                        6.9167,
+                        30.75
+                      ],
+                      [
+                        7,
+                        31
+                      ]
+                    ],
+                    "smooth": true
+                  }
+                ]
+              }
+            }
+          ],
+          "check": {
+            "prompt": "You graph both sides of an equation, and the graphs never meet. What does this tell you?",
+            "options": [
+              {
+                "text": "The equation has infinitely many solutions.",
+                "why": "Then the two graphs would lie on top of each other."
+              },
+              {
+                "text": "The equation has no real solution.",
+                "why": null
+              },
+              {
+                "text": "The solution is 0.",
+                "why": "Then they would cross where x = 0."
+              }
+            ],
+            "explanation": "A solution is a point where both sides are equal. No crossing point means no solution. Zoom out first, to be sure."
+          }
+        },
+        {
+          "title": "Let a slider find the constant",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some questions hide a number behind a letter such as k. Type the equation with the letter, and the calculator offers a slider. Move it until the graph does what the question says."
+            },
+            {
+              "type": "example",
+              "title": "Touch once",
+              "prompt": "The line y = 4x + k touches the parabola y = x² + 1 at exactly one point. What is k?",
+              "steps": [
+                {
+                  "move": "Type both.",
+                  "why": "y = x² + 1 and y = 4x + k. Add the slider for k."
+                },
+                {
+                  "move": "Move it.",
+                  "why": "At k = 0 the line crosses twice. At k = −5 it misses."
+                },
+                {
+                  "move": "Find the edge.",
+                  "why": "At k = −3 the line touches the curve at (2, 5) only."
+                },
+                {
+                  "move": "Check it.",
+                  "why": "x² + 1 = 4x − 3 gives (x − 2)² = 0, so there is one solution."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "title": "Type every condition",
+              "text": "You can type a limit next to a rule, such as y = 3x {x > 2}. You can also type an inequality, and the calculator shades it."
+            }
+          ],
+          "check": {
+            "prompt": "x² − 6x + c = 0 has exactly one solution. With a slider for c, what should you look for?",
+            "options": [
+              {
+                "text": "The parabola touches the x-axis at one point.",
+                "why": null
+              },
+              {
+                "text": "The parabola crosses the y-axis at one point.",
+                "why": "Every parabola like this one does that, whatever c is."
+              },
+              {
+                "text": "The parabola is entirely above the x-axis.",
+                "why": "Then there is no real solution."
+              }
+            ],
+            "explanation": "Solutions are where the graph meets the x-axis. One meeting point means one solution, and it happens at c = 9."
+          }
+        },
+        {
+          "title": "Fit a line or a curve to a table",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Put a table of values in the calculator, and it can find the rule. Use a tilde (~) where an equation would have an equals sign."
+            },
+            {
+              "type": "table",
+              "caption": "What to type under a table with columns x₁ and y₁",
+              "columns": [
+                "Kind of rule",
+                "Type this"
+              ],
+              "rows": [
+                [
+                  "Linear",
+                  "y₁ ~ mx₁ + b"
+                ],
+                [
+                  "Quadratic",
+                  "y₁ ~ ax₁² + bx₁ + c"
+                ],
+                [
+                  "Exponential",
+                  "y₁ ~ a · b^x₁"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "If the question says that the rule is exactly linear, two points are enough. For a quadratic, use three. The calculator gives you each constant."
+            }
+          ],
+          "check": {
+            "prompt": "A table gives f(0) = 5, f(1) = 15, and f(2) = 45, and f is exponential. You type y₁ ~ a · b^x₁. What does the calculator give?",
+            "options": [
+              {
+                "text": "a = 5 and b = 10",
+                "why": "This adds 10. An exponential rule multiplies."
+              },
+              {
+                "text": "a = 3 and b = 5",
+                "why": "At x = 0 the value is a, and f(0) is 5."
+              },
+              {
+                "text": "a = 5 and b = 3",
+                "why": null
+              }
+            ],
+            "explanation": "The value at 0 is 5, and each step multiplies by 3."
+          }
+        },
+        {
+          "title": "When to leave it alone",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Typing takes time. If you can see the answer, take it. The calculator pays off when the algebra is long, when the numbers are ugly, or when you want to check."
+            },
+            {
+              "type": "sort",
+              "title": "Calculator, or your head?",
+              "prompt": "Choose the faster way.",
+              "bins": [
+                "Graph it",
+                "Do it by hand"
+              ],
+              "items": [
+                {
+                  "text": "3x + 6 = 21",
+                  "bin": 1,
+                  "why": "Two small steps."
+                },
+                {
+                  "text": "Solve x³ − 4x = 2x² − 8",
+                  "bin": 0,
+                  "why": "Graph both sides and read the crossings."
+                },
+                {
+                  "text": "What is 25% of 80?",
+                  "bin": 1,
+                  "why": "A quarter of 80 is 20."
+                },
+                {
+                  "text": "Find the maximum of −0.3x² + 7.2x + 11",
+                  "bin": 0,
+                  "why": "The calculator marks the top of the curve."
+                },
+                {
+                  "text": "Which form shows the vertex?",
+                  "bin": 1,
+                  "why": "The question is about the form, and there is nothing to calculate."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "The calculator says x ≈ 0.6667, and the choices are fractions. What should you do?",
+            "options": [
+              {
+                "text": "Choose 6/10, because the decimal starts with 0.6.",
+                "why": "6/10 is exactly 0.6."
+              },
+              {
+                "text": "Choose the closest fraction without checking.",
+                "why": "Two choices may be close. Test them."
+              },
+              {
+                "text": "Turn each choice into a decimal and compare.",
+                "why": null
+              }
+            ],
+            "explanation": "2/3 = 0.6667 to four places. For a typed answer, 2/3, .6667, and 0.667 are all accepted."
+          }
+        }
+      ],
+      "recap": [
+        "Graph both sides, and read where they cross.",
+        "Use a slider for a missing constant and a tilde to fit a table.",
+        "If you can do it in your head in ten seconds, do that."
+      ]
+    },
+    {
+      "id": "strategy-choices",
+      "title": "Test the choices",
+      "minutes": 7,
+      "lead": "On a multiple-choice question, the answer is already on the screen. Sometimes the fastest way to find it is to try the choices, or to try a number of your own.",
+      "parts": [
+        {
+          "title": "Work backward from the answers",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If the choices are numbers and the question asks for x, put a choice into the problem. Numbers are usually in order, so begin with one in the middle. If it is too big, you know which way to go."
+            },
+            {
+              "type": "example",
+              "title": "Start in the middle",
+              "prompt": "Tickets cost $8 for adults and $5 for children. A group of 20 paid $124. How many adults were there? (A) 6 (B) 8 (C) 10 (D) 12",
+              "steps": [
+                {
+                  "move": "Try C, 10 adults.",
+                  "why": "10 · 8 + 10 · 5 = $130. This is too much, so there were fewer adults."
+                },
+                {
+                  "move": "Try B, 8 adults.",
+                  "why": "8 · 8 + 12 · 5 = $124 ✓"
+                },
+                {
+                  "move": "Stop.",
+                  "why": "Only one choice can work. You do not need to test A."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "You test choice B, 12, and the total comes out too small. The choices are 9, 12, 15, and 18, and a larger number gives a larger total. What next?",
+            "options": [
+              {
+                "text": "Try 9.",
+                "why": "A smaller number would make the total smaller still."
+              },
+              {
+                "text": "Try 15.",
+                "why": null
+              },
+              {
+                "text": "Start over with algebra.",
+                "why": "You have already ruled out two of the four choices."
+              }
+            ],
+            "explanation": "12 is too small, so 9 is out as well. If 15 is also too small, the answer is 18, and you do not have to test it."
+          }
+        },
+        {
+          "title": "Pick a number for the letter",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If the choices have letters in them, choose an easy number for the letter. Work out the problem with it. Then put the same number into each choice and look for a match."
+            },
+            {
+              "type": "example",
+              "title": "A number in place of x",
+              "prompt": "Which is equivalent to (x² − 9)/(x − 3): x − 3, x + 3, or x² + 3?",
+              "steps": [
+                {
+                  "move": "Choose a number.",
+                  "why": "Let x = 5. Avoid 0, 1, and numbers in the problem."
+                },
+                {
+                  "move": "Work out the original.",
+                  "why": "(25 − 9)/(5 − 3) = 16/2 = 8"
+                },
+                {
+                  "move": "Try each choice.",
+                  "why": "5 − 3 = 2, 5 + 3 = 8 ✓, 25 + 3 = 28"
+                },
+                {
+                  "move": "Check for ties.",
+                  "why": "Only one gave 8. If two had, you would try another number."
+                }
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Why is x = 1 a poor number to test with?",
+            "options": [
+              {
+                "text": "Different expressions often give the same value at 1.",
+                "why": null
+              },
+              {
+                "text": "The test does not allow it.",
+                "why": "You may use any number you like."
+              },
+              {
+                "text": "1 is too small to be a real answer.",
+                "why": "It could be. The trouble is that it hides differences."
+              }
+            ],
+            "explanation": "x, x², and x³ are all 1 when x = 1, so you could not tell them apart."
+          }
+        },
+        {
+          "title": "Cross out, and always answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "There is no penalty for a wrong answer. A blank is always worth nothing, so never leave one. Each choice that you can cross out makes a guess better."
+            },
+            {
+              "type": "table",
+              "caption": "What a guess is worth",
+              "columns": [
+                "Choices left",
+                "Chance of being right"
+              ],
+              "rows": [
+                [
+                  "4",
+                  "25%"
+                ],
+                [
+                  "3",
+                  "33%"
+                ],
+                [
+                  "2",
+                  "50%"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Estimate before you work. If a price goes up, a choice below the old price is out. If an angle is less than 90° in the drawing and the drawing is to scale, a choice of 130° is out."
+            }
+          ],
+          "check": {
+            "prompt": "A shirt costs $40 after a 20% discount. The choices for the first price are $32, $48, $50, and $60. Which can you cross out at once?",
+            "options": [
+              {
+                "text": "$32",
+                "why": null
+              },
+              {
+                "text": "$50",
+                "why": "This is the answer: 0.8 · 50 = 40."
+              },
+              {
+                "text": "$60",
+                "why": "You need a quick test for this one: 0.8 · 60 = 48."
+              }
+            ],
+            "explanation": "A discount lowers the price, so the first price must be more than $40."
+          }
+        }
+      ],
+      "recap": [
+        "Numbers in the choices: try a middle one.",
+        "Letters in the choices: put in your own number.",
+        "Never leave a blank."
+      ]
+    },
+    {
+      "id": "strategy-pacing",
+      "title": "Manage your time",
+      "minutes": 7,
+      "lead": "The clock is the same for everyone. What differs is where people spend it. The aim is to see every question that you could get right.",
+      "parts": [
+        {
+          "title": "Know the numbers",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Time for each module",
+              "columns": [
+                "Section",
+                "Questions",
+                "Minutes",
+                "For each question"
+              ],
+              "rows": [
+                [
+                  "Reading and Writing",
+                  "27",
+                  "32",
+                  "about 71 seconds"
+                ],
+                [
+                  "Math",
+                  "22",
+                  "35",
+                  "about 95 seconds"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Every question counts, and you can go back to any question in the module until its time runs out. Once a module ends, you cannot return to it."
+            }
+          ],
+          "check": {
+            "prompt": "You are in the first math module with 11 questions done. About how much time should be left if you are on pace?",
+            "options": [
+              {
+                "text": "About 10 minutes",
+                "why": "You would be behind. Half the questions are left."
+              },
+              {
+                "text": "About 25 minutes",
+                "why": "You would be well ahead."
+              },
+              {
+                "text": "About 17 minutes",
+                "why": null
+              }
+            ],
+            "explanation": "11 is half of 22, and half of 35 minutes is 17 and a half."
+          }
+        },
+        {
+          "title": "Know the order",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The two sections are arranged in different ways, and this changes where you should slow down."
+            },
+            {
+              "type": "table",
+              "caption": "How each module is arranged",
+              "columns": [
+                "Section",
+                "Order"
+              ],
+              "rows": [
+                [
+                  "Reading and Writing",
+                  "By type: words in context, then other reading, then grammar, transitions, and notes. Most types go from easier to harder, and then the next type begins."
+                ],
+                [
+                  "Math",
+                  "From easier to harder, with the topics mixed"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So the last few math questions are usually the hardest. In Reading and Writing, the last questions are often quick ones. Do not let a hard reading question in the middle keep you from reaching them."
+            }
+          ],
+          "check": {
+            "prompt": "You have 6 minutes left in a Reading and Writing module, and you are stuck on question 15 of 27. What is the best plan?",
+            "options": [
+              {
+                "text": "Stay with it, since the later ones will be harder.",
+                "why": "The grammar and transition questions at the end are often faster."
+              },
+              {
+                "text": "Mark it, guess, and move on to the grammar questions.",
+                "why": null
+              },
+              {
+                "text": "Jump to question 27 and work back.",
+                "why": "This wastes time finding your place, and nothing makes 27 the easiest."
+              }
+            ],
+            "explanation": "Twelve questions are left, and many of them take under a minute."
+          }
+        },
+        {
+          "title": "Go through twice",
+          "blocks": [
+            {
+              "type": "order",
+              "title": "Two passes",
+              "prompt": "Put the steps in order.",
+              "steps": [
+                "Answer every question that you can see how to do.",
+                "Guess on the others, and mark them for review.",
+                "Return to the marked ones, starting with those that you nearly had.",
+                "In the last minute, check that nothing is blank."
+              ],
+              "why": "The first pass collects the points that you are sure of. A guess goes in at once, so a marked question is never left empty."
+            },
+            {
+              "type": "callout",
+              "title": "A limit for one question",
+              "text": "If you have spent a minute and do not know what to do next, mark it and go on. Knowing what to do and needing more time is different: finish it."
+            }
+          ],
+          "check": {
+            "prompt": "Why put in a guess before you move on?",
+            "options": [
+              {
+                "text": "A guess is easier to change than a blank.",
+                "why": "They are equally easy to change."
+              },
+              {
+                "text": "The review page hides questions that have an answer.",
+                "why": "It shows all of them, and it shows your marks."
+              },
+              {
+                "text": "If time runs out, a guess may be right, and a blank cannot be.",
+                "why": null
+              }
+            ],
+            "explanation": "Wrong answers cost nothing, so a guess can only help."
+          }
+        }
+      ],
+      "recap": [
+        "About 71 seconds for reading and writing, and 95 for math.",
+        "Answer, guess and mark, return, and check for blanks.",
+        "Grammar questions near the end of a module are often the fastest."
+      ]
+    },
+    {
+      "id": "strategy-wrong-answers",
+      "title": "Know the wrong answers",
+      "minutes": 7,
+      "lead": "Every wrong choice was written to look right to someone. There are only a few ways to do that, and once you can name them, they lose their power.",
+      "parts": [
+        {
+          "title": "The usual suspects",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Read this short text. Then see how wrong choices could be made from it."
+            },
+            {
+              "type": "reading",
+              "text": "In a two-year study of one forest, researchers found that owls hunted closer to roads in winter than in summer. The researchers suggest that snow makes mice easier to find along cleared ground, though they note that they did not count the mice."
+            },
+            {
+              "type": "table",
+              "caption": "Five ways to be wrong",
+              "columns": [
+                "Kind",
+                "What it might say about the owls"
+              ],
+              "rows": [
+                [
+                  "Too strong",
+                  "Owls always hunt near roads in winter."
+                ],
+                [
+                  "Half right",
+                  "Owls hunted closer to roads in winter because cars scare up mice."
+                ],
+                [
+                  "New fact",
+                  "Mice are more common near roads than in the forest."
+                ],
+                [
+                  "Wrong size",
+                  "Winter changes how all birds find food."
+                ],
+                [
+                  "Cause from a link",
+                  "Roads cause owls to change the season in which they hunt."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "“Owls hunted nearer to roads in winter, and the researchers proved that this was because of mice.” What is wrong with it?",
+            "options": [
+              {
+                "text": "It is too broad. It talks about all birds.",
+                "why": "It talks only about owls."
+              },
+              {
+                "text": "The first half is right, and the second half goes too far.",
+                "why": null
+              },
+              {
+                "text": "Nothing is wrong with it.",
+                "why": "Look at “proved.” The researchers only suggest a reason."
+              }
+            ],
+            "explanation": "This is the most tempting kind. Read to the end of every choice, because the mistake is often in the last few words."
+          }
+        },
+        {
+          "title": "Familiar words are bait",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A wrong choice often borrows the exact words of the text and changes what they say. The right one often says the same thing in new words."
+            },
+            {
+              "type": "pair",
+              "wrong": {
+                "text": "“Researchers counted the mice along cleared ground.”",
+                "why": "It uses “mice” and “cleared ground,” but the text says that no one counted them."
+              },
+              "right": {
+                "text": "“The team offered an explanation that it had not tested directly.”",
+                "why": "No word is borrowed, and it matches the last sentence."
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "So when a choice sounds just like the text, slow down. Put your finger on the sentence and compare the meaning, not the words."
+            }
+          ],
+          "check": {
+            "prompt": "Which choice about the owl study is best supported?",
+            "options": [
+              {
+                "text": "Snow on cleared ground kept owls away from roads in winter.",
+                "why": "The words are familiar, but the owls came closer."
+              },
+              {
+                "text": "The mice hunted by owls moved closer to roads in summer.",
+                "why": "The text says nothing about where mice moved."
+              },
+              {
+                "text": "The season affected where the owls looked for food.",
+                "why": null
+              }
+            ],
+            "explanation": "“Hunted closer to roads in winter than in summer” means that the place changed with the season."
+          }
+        },
+        {
+          "title": "Traps in math",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In math, a wrong choice is usually a right answer to another question, or the result of one common slip."
+            },
+            {
+              "type": "table",
+              "caption": "Where the wrong numbers come from",
+              "columns": [
+                "Trap",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "The step before the last",
+                  "You found x, and the question asked for 2x."
+                ],
+                [
+                  "The other value",
+                  "You found the number of children, and it asked for adults."
+                ],
+                [
+                  "A lost sign",
+                  "−(x − 4) written as −x − 4"
+                ],
+                [
+                  "The wrong whole",
+                  "20% of the new price in place of the old one"
+                ],
+                [
+                  "The wrong unit",
+                  "Minutes when the question asked for hours"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Before you choose, read the last line of the question again. It takes three seconds, and it is the cheapest point on the test."
+            }
+          ],
+          "check": {
+            "prompt": "If 3x − 4 = 11, what is the value of 6x? The choices are 5, 15, 22, and 30. Who would choose 5?",
+            "options": [
+              {
+                "text": "Someone who found x and stopped",
+                "why": null
+              },
+              {
+                "text": "Someone who made a mistake with a sign",
+                "why": "A lost sign gives 3x = 7, which is not one of the choices."
+              },
+              {
+                "text": "Someone who answered the question correctly",
+                "why": "x is 5, so 6x is 30."
+              }
+            ],
+            "explanation": "x = 5 is true, but it is not what was asked. The answer is 30."
+          }
+        }
+      ],
+      "recap": [
+        "Read every choice to its last word.",
+        "Match the meaning and not the words.",
+        "In math, read the last line of the question again."
+      ]
+    }
+  ]
+}

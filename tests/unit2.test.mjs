@@ -292,7 +292,7 @@ test("blocked DBQ routes do not expose a writable document packet", async () => 
   // Exercise the release gate with a blocked copy of the real packet.
   const data = { ...generated, quiz: { ...generated.quiz, availability: "blocked" } };
   const html = writingPage(data, null);
-  assert.match(html, /document packet is not released/i);
+  assert.match(html, /documents are not ready yet/i);
   assert.equal(html.includes("<textarea"), false);
   assert.equal(html.includes("Review my response"), false);
 });

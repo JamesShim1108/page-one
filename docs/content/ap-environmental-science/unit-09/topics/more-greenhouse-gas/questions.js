@@ -1,0 +1,151 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const sea = stimulus(
+  table(
+    "Causes of sea level rise at one coast, 1993–2018 (rounded, and made up for practice)",
+    ["Cause", "Rise (mm)"],
+    [
+      ["Warm water expands", "33"],
+      ["Glaciers melt", "17"],
+      ["Ice sheets melt", "24"],
+      ["Other changes in water on land", "6"],
+    ],
+  ),
+);
+
+export const bank = build("9.4", [
+  question(
+    "sea",
+    1,
+    "easy",
+    "Which two processes cause most of the rise in sea level?",
+    [
+      ["More rain and more whales", "Neither one raises the sea in this way."],
+      ["Melting land ice and the expansion of warm water", null],
+      [
+        "Stronger tides and larger waves",
+        "These change the level for hours and not for years.",
+      ],
+      [
+        "Melting sea ice and falling temperatures",
+        "Sea ice already floats, and temperatures are rising.",
+      ],
+    ],
+    "C",
+    "One adds water, and the other makes the same water take up more space.",
+    "What happens to water as it warms?",
+  ),
+  question(
+    "people",
+    1,
+    "easy",
+    "Why are diseases such as malaria spreading toward the poles?",
+    [
+      ["Cold air makes people weaker.", "The poles are becoming warmer."],
+      ["Doctors have moved to the tropics.", "This is not the reason either."],
+      ["The poles have more people than before.", "Few people live there."],
+      ["Mosquitoes can live in more places.", null],
+    ],
+    "A",
+    "As places become warmer, the insects that carry the parasite survive there.",
+    "What carries malaria?",
+  ),
+  question(
+    "sea",
+    1,
+    "medium",
+    "Why does melting sea ice hardly raise the sea?",
+    [
+      ["It already floats in the water.", null],
+      ["Sea ice melts too slowly to matter.", "Speed is not the reason."],
+      ["Sea ice contains no water.", "It is frozen water."],
+      ["It turns into gas and not into water.", "It melts into water."],
+    ],
+    "C",
+    "Floating ice has already pushed aside its own weight of water, like an ice cube in a glass.",
+    "What happens to a full glass when the ice in it melts?",
+  ),
+  question(
+    "people",
+    1,
+    "medium",
+    "How can a rise in sea level reduce the supply of drinking water on a low island?",
+    [
+      ["Rain stops falling on the island.", "Sea level does not stop the rain."],
+      ["Fresh water becomes too cold to drink.", "Temperature is not the problem."],
+      ["Salt water enters the groundwater.", null],
+      ["The sea takes the oxygen out of the wells.", "This is not what happens."],
+    ],
+    "D",
+    "The sea pushes into the aquifer. This is saltwater intrusion, from Topic 5.10.",
+    "What lies under the island besides fresh water?",
+  ),
+  question(
+    "sea",
+    6,
+    "medium",
+    "What percent of the total rise came from the expansion of water?",
+    [
+      ["33%", "This is the number of millimeters. Divide it by the total."],
+      ["59%", "This is the share of all the other causes."],
+      [
+        "70%",
+        "This leaves out the melting of ice sheets and other causes from the total.",
+      ],
+      ["41%", null],
+    ],
+    "A",
+    "Total: 33 + 17 + 24 + 6 = 80 mm. 33 ÷ 80 ≈ 41%.",
+    "Add the four causes first.",
+    sea,
+  ),
+  question(
+    "sea",
+    5,
+    "medium",
+    "Which statement do the data support?",
+    [
+      ["Glaciers added more than ice sheets did.", "17 mm is less than 24."],
+      ["Melting ice added more than expansion did.", null],
+      ["Other changes were the largest cause.", "They were the smallest."],
+      ["Expansion added more than all of the ice did.", "Ice added 17 + 24 = 41 mm."],
+    ],
+    "A",
+    "Glaciers and ice sheets together added 41 mm, and expansion added 33.",
+    "Add the two rows about ice.",
+    sea,
+  ),
+  question(
+    "people",
+    1,
+    "medium",
+    "What is a likely effect of climate change on human populations?",
+    [
+      ["All cities will become smaller.", "Some inland cities may grow."],
+      ["People will stop moving between countries.", "Movement is likely to increase."],
+      ["Some people on low coasts will have to move.", null],
+      ["Birth rates will rise in every country.", "There is no reason to expect this."],
+    ],
+    "A",
+    "Floods, storms, and salty wells can make low places impossible to live in.",
+    "Who lives closest to the rising sea?",
+  ),
+  question(
+    "people",
+    7,
+    "hard",
+    "A coastal city can spend money on a higher sea wall or on cutting its emissions. Which statement compares them fairly?",
+    [
+      ["The wall protects the city sooner, and the cuts deal with the cause.", null],
+      ["Both would stop the rise within a year.", "Neither one could."],
+      ["The cuts would protect the city by next winter.", "They act over decades."],
+      [
+        "The wall removes the cause, and the cuts do not help.",
+        "The wall does nothing about the cause.",
+      ],
+    ],
+    "C",
+    "One is adaptation, and the other is mitigation. Cities will need both.",
+    "Which one acts quickly, and which one acts on the cause?",
+  ),
+]);

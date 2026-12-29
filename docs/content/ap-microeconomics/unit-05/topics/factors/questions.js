@@ -1,0 +1,156 @@
+import { bank as build, question, stimulus, table } from "../../../kit.js";
+
+const crew = stimulus(
+  table(
+    "A bike repair shop that charges $30 for each repair (invented numbers)",
+    ["Workers", "Repairs a day"],
+    [
+      ["0", "0"],
+      ["1", "6"],
+      ["2", "14"],
+      ["3", "20"],
+      ["4", "24"],
+      ["5", "26"],
+    ],
+  ),
+);
+
+export const bank = build("5.1", [
+  question(
+    "flip",
+    1,
+    "easy",
+    "Why does a carmaker’s demand for steel fall when people buy fewer cars?",
+    [
+      ["Steel is an inferior good.", "Incomes are not mentioned."],
+      ["Demand for steel is derived from demand for cars.", null],
+      ["Cars and steel are substitutes.", "Nobody buys steel in place of a car."],
+      [
+        "Steel becomes more expensive to make.",
+        "Fewer cars do not raise the cost of steel.",
+      ],
+    ],
+    "A",
+    "A factor is wanted for the product that it helps to make.",
+    "Why does the carmaker want steel at all?",
+  ),
+  question(
+    "flip",
+    1,
+    "easy",
+    "In the market for labor, who is on the supply side?",
+    [
+      ["Firms that hire workers", "They are on the demand side."],
+      ["The government, which sets the wage", "The market sets the wage in most jobs."],
+      ["Customers who buy the product", "They are in another market."],
+      ["People who offer their time", null],
+    ],
+    "B",
+    "Households sell labor, and firms buy it.",
+    "Who has labor to sell?",
+  ),
+  question(
+    "mrp",
+    2,
+    "medium",
+    "What is the marginal revenue product of the third worker?",
+    [
+      ["$180", null],
+      ["$240", "This is for the second worker."],
+      ["$6", "This is the marginal product. Turn it into dollars."],
+      ["$600", "This is the total revenue with three workers."],
+    ],
+    "D",
+    "The third worker adds 20 − 14 = 6 repairs, and 6 × 30 = $180.",
+    "Marginal product first, and then dollars.",
+    crew,
+  ),
+  question(
+    "mrp",
+    1,
+    "medium",
+    "Why does the marginal revenue product of labor fall as a competitive firm hires more people?",
+    [
+      [
+        "The price of the product falls as the firm sells more.",
+        "A competitive firm can sell any amount at one price.",
+      ],
+      ["The wage rises as the firm hires more.", "The wage is not a part of MRP."],
+      ["The marginal product of labor falls.", null],
+      ["New workers always have less skill.", "MRP falls even if all workers are equal."],
+    ],
+    "B",
+    "With fixed inputs, each additional worker adds less output.",
+    "MRP = MP × P. Which one changes?",
+  ),
+  question(
+    "mrc",
+    2,
+    "medium",
+    "A firm hires any number of drivers at $150 a day. What is the marginal resource cost of the tenth driver?",
+    [
+      ["$15", "Do not divide by 10."],
+      ["$1,500", "This is the total cost of ten drivers."],
+      [
+        "It depends on how much the driver delivers.",
+        "This matters for MRP and not for the cost.",
+      ],
+      ["$150", null],
+    ],
+    "C",
+    "Each additional driver adds one wage to the firm’s cost.",
+    "How much does total cost rise?",
+  ),
+  question(
+    "mrp",
+    2,
+    "medium",
+    "A firm with market power sells 100 units at $8. With one more worker, it makes 110 units and must cut the price to $7.50. What is this worker’s marginal revenue product?",
+    [
+      ["$75", "This is 10 × $7.50, but the other 100 units now sell for less."],
+      ["$25", null],
+      ["$825", "This is the new total revenue."],
+      ["$80", "This uses the old price for the new units."],
+    ],
+    "A",
+    "110 × 7.50 − 100 × 8 = 825 − 800 = $25.",
+    "Compare total revenue before and after.",
+  ),
+  question(
+    "flip",
+    3,
+    "medium",
+    "The demand for houses falls sharply. What is the first effect in the market for carpenters?",
+    [
+      ["The supply of carpenters shifts right.", "No new carpenters have appeared."],
+      [
+        "The supply of carpenters shifts left.",
+        "Some may leave later, but this is not the first effect.",
+      ],
+      ["The demand for carpenters shifts left.", null],
+      ["The demand for carpenters shifts right.", "Fewer houses are built."],
+    ],
+    "D",
+    "The product that carpenters make is worth less, so their MRP falls.",
+    "Who wants carpenters, and why?",
+  ),
+  question(
+    "mrc",
+    3,
+    "hard",
+    "Each worker costs the shop $150 a day. A sixth worker would raise the number of repairs from 26 to 27. A manager says, “A sixth worker still adds revenue, so we should hire one.” What is wrong?",
+    [
+      ["The worker adds less revenue than he or she costs.", null],
+      ["The marginal product of a sixth worker is negative.", "It is 1 repair."],
+      [
+        "The shop should compare revenue with its fixed cost.",
+        "Fixed costs do not change with one more worker.",
+      ],
+      ["A sixth worker would lower total revenue.", "It would rise by $30."],
+    ],
+    "B",
+    "The marginal revenue product is 1 × 30 = $30, and the marginal resource cost is $150.",
+    "Is adding revenue enough?",
+    crew,
+  ),
+]);

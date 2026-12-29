@@ -76,6 +76,11 @@ export function scoreSearchRecord(record, query) {
   if (fields.title === phrase || fields.heading === phrase)
     return { score: 10, match: "Exact title" };
   if (fields.aliases.includes(phrase)) return { score: 20, match: "Alias" };
+  // The words of a name count for more than words in the text under it.
+  const name = ["topic", "unit", "course"].includes(record.type)
+    ? record.title
+    : record.heading;
+  if (allWordsPresent(words, name)) return { score: 25, match: "Title match" };
   if (allWordsPresent(words, recordText(record)))
     return { score: 30, match: "Reading match" };
   if (partialWordsPresent(words, recordText(record)))
@@ -145,8 +150,29 @@ export function highlightSearchText(value, query) {
   return output + escapeHtml(text.slice(cursor));
 }
 
-export function excerptForSearch(record) {
-  const text = String(record.excerpt || record.text || record.title || "").trim();
-  if (text.length <= 280) return text;
-  return `${text.slice(0, 277).trimEnd()}…`;
+const LONGEST = 220;
+function around(line, at) {
+  if (line.length <= LONGEST) return line;
+  const from = at < LONGEST - 40 ? 0 : line.lastIndexOf(" ", at - 80) + 1;
+  const to =
+    line.length - from <= LONGEST ? line.length : line.lastIndexOf(" ", from + LONGEST);
+  return `${from ? "…" : ""}${line.slice(from, to).trim()}${to < line.length ? "…" : ""}`;
+}
+
+// The sentence that a reader searched for, or else the summary of the record.
+export function excerptForSearch(record, query = "") {
+  const summary = String(record.excerpt || record.text || record.title || "").trim();
+  const words = uniqueWords(query);
+  if (words.length) {
+    const expression = new RegExp(
+      `(?<![\\p{L}\\p{N}])(?:${words.map(regexEscape).join("|")})`,
+      "iu",
+    );
+    const lines = [summary, ...String(record.text || "").split("\n")];
+    for (const line of lines) {
+      const found = line.length > 40 ? line.search(expression) : -1;
+      if (found >= 0) return around(line, found);
+    }
+  }
+  return around(summary, 0);
 }

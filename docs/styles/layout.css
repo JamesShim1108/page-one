@@ -68,7 +68,11 @@
 main {
   min-height: 70vh;
 }
-main:focus {
+/* A link to a section moves focus there for screen readers. Nothing on it can be
+   pressed, so a ring around the whole section would only be noise. */
+main:focus,
+[data-reading-section][tabindex="-1"]:focus,
+[data-reading-block][tabindex="-1"]:focus {
   outline: none;
 }
 .breadcrumbs {
@@ -118,6 +122,19 @@ main:focus {
 .empty-state p {
   color: var(--muted);
   margin-bottom: 2rem;
+}
+/* Under a page title, an empty list is a short note at the left margin. */
+.empty-state:has(> h2:first-child) {
+  margin: 2rem 0 0;
+  padding: 1.5rem 0 3rem;
+  text-align: left;
+}
+.empty-state > h2:first-child {
+  margin: 0;
+  font-size: 1.35rem;
+}
+.empty-state > h2:first-child + p {
+  margin: 0.4rem 0 1.5rem;
 }
 .site-footer {
   margin: auto;

@@ -1,0 +1,195 @@
+import { bank as build, question, stimulus, table, image } from "../../../kit.js";
+
+const clado = stimulus(
+  image(
+    "cladogram-vertebrates",
+    "A cladogram with five animals at the tips. The lamprey branches off first. Then a mark for jaws, and the salmon branches off. Then a mark for four limbs, and the frog branches off. Then a mark for an amniotic egg, and the line splits into the lizard and the mouse. A mark for hair is on the mouse’s own branch.",
+    "A cladogram of five animals. A mark shows where a trait first appeared. Original drawing by Page One.",
+  ),
+);
+const matrix = stimulus(
+  table(
+    "Derived traits in an outgroup and three species (+ means present)",
+    ["Species", "Trait A", "Trait B", "Trait C"],
+    [
+      ["Outgroup", "−", "−", "−"],
+      ["1", "+", "−", "−"],
+      ["2", "+", "+", "−"],
+      ["3", "+", "+", "+"],
+    ],
+  ),
+);
+
+export const bank = build("7.9", [
+  question(
+    "read",
+    2,
+    "easy",
+    "What does a node on a phylogenetic tree stand for?",
+    [
+      ["The oldest living species", "Living species are at the tips."],
+      ["A common ancestor", null],
+      ["A species that will evolve in the future", "Trees show the past."],
+      ["A place where two species mixed", "A node shows one lineage splitting."],
+    ],
+    "A",
+    "At each node, one lineage splits into two. The node is their most recent common ancestor.",
+    "Follow two branches back until they meet.",
+  ),
+  question(
+    "build",
+    1,
+    "easy",
+    "What is an outgroup?",
+    [
+      ["The group with the most species", "The number of species does not matter."],
+      ["A group that has died out", "It may be living."],
+      [
+        "The two most closely related groups on the tree",
+        "It is the least closely related.",
+      ],
+      ["The lineage least closely related to the others", null],
+    ],
+    "B",
+    "It is used for comparison. Traits that it shares with the others are probably ancestral.",
+    "“Out” means outside the group that you are studying.",
+  ),
+  question(
+    "kinds",
+    1,
+    "easy",
+    "How does a phylogenetic tree differ from a cladogram?",
+    [
+      ["A tree shows the amount of change or time.", null],
+      ["A tree has no nodes, and a cladogram has many.", "Both have nodes."],
+      ["A tree cannot be changed.", "Both are hypotheses and can be revised."],
+      ["A tree shows only plants.", "Trees can be made for any group."],
+    ],
+    "C",
+    "In a phylogenetic tree, the length of a branch has a meaning. In a cladogram, only the order of branching does.",
+    "In which one do the lengths of the lines matter?",
+  ),
+  question(
+    "read",
+    2,
+    "medium",
+    "According to the cladogram, which animal is most closely related to the lizard?",
+    [
+      ["The frog", "It shares an older ancestor with the lizard."],
+      ["The salmon", "It branched off earlier."],
+      ["The mouse", null],
+      ["The lamprey", "It is the outgroup."],
+    ],
+    "A",
+    "The lizard and the mouse share the most recent node.",
+    "Go back from the lizard to the first node. Who else comes from it?",
+    clado,
+  ),
+  question(
+    "read",
+    2,
+    "medium",
+    "Which traits does the frog have, according to the cladogram?",
+    [
+      ["An amniotic egg only", "This arose on the line after the frog branched off."],
+      ["Four limbs only", "The frog also has traits that arose earlier on its line."],
+      ["Jaws, four limbs, and an amniotic egg", "The last of these came later."],
+      ["Jaws and four limbs", null],
+    ],
+    "B",
+    "An animal has every trait that arose on the path from the root to its tip.",
+    "Travel from the bottom of the tree to the frog, and collect the traits that you pass.",
+    clado,
+  ),
+  question(
+    "kinds",
+    6,
+    "medium",
+    "A student says that two species are close relatives because they are next to each other at the tips of a tree. What is wrong with this?",
+    [
+      ["Species at the tips are always extinct.", "They are usually living."],
+      ["Branches can be turned at a node without changing the meaning.", null],
+      ["Only the length of the names matters.", "The names have nothing to do with it."],
+      [
+        "Species that are next to each other at the tips are never related.",
+        "Sometimes they are.",
+      ],
+    ],
+    "C",
+    "Order along the tips can be changed freely. What counts is how recently the two share a node.",
+    "Think of a mobile that hangs from the ceiling. What changes when it turns, and what does not?",
+  ),
+  question(
+    "build",
+    1,
+    "medium",
+    "What is a shared derived character?",
+    [
+      [
+        "A trait that is found in every living thing",
+        "This would not help to separate groups.",
+      ],
+      ["A trait that two species gained separately", "This would mislead you."],
+      ["A new trait passed on from a common ancestor", null],
+      [
+        "A trait that is found only in the outgroup",
+        "This would not be shared by the others.",
+      ],
+    ],
+    "A",
+    "Feathers are an example. All birds have them, because their ancestor did, and other living groups do not.",
+    "“Derived” means new, compared with the older ancestors.",
+  ),
+  question(
+    "build",
+    4,
+    "hard",
+    "Build a cladogram from the table. Which species branched off first after the outgroup?",
+    [
+      ["Species 1", null],
+      ["Species 3", "It has all three of them."],
+      ["They all branched off at the same time.", "The number of shared traits differs."],
+      ["Species 2", "It has two of the derived traits."],
+    ],
+    "B",
+    "Species 1 has only trait A. Species 2 and 3 share trait B as well, so they had a common ancestor after species 1 had branched off.",
+    "Which species shares the fewest new traits with the others?",
+    matrix,
+  ),
+  question(
+    "build",
+    6,
+    "hard",
+    "Trees made from body shape and from DNA disagree about where a species belongs. Which one do scientists usually trust more, and why?",
+    [
+      [
+        "Body shape, because it can be seen directly",
+        "Similar shapes can evolve separately.",
+      ],
+      ["DNA, because it gives many more points to compare", null],
+      ["Body shape, because it never changes", "It changes when the environment does."],
+      [
+        "Neither one, because all trees are only guesses",
+        "They are hypotheses that are tested with evidence.",
+      ],
+    ],
+    "A",
+    "A sequence has hundreds or thousands of positions. Many matches are unlikely to come from chance or from a similar way of life.",
+    "Which would you trust: a few similarities or a thousand?",
+  ),
+  question(
+    "kinds",
+    6,
+    "hard",
+    "A gene changes at a steady rate of about 2 differences for every million years since two species separated. Two species differ at 24 places in this gene. When did they share an ancestor?",
+    [
+      ["48 million years ago", "Divide by the rate. Do not multiply."],
+      ["24 million years ago", "There are 2 differences for each million years."],
+      ["2 million years ago", "This is the rate and not the answer."],
+      ["12 million years ago", null],
+    ],
+    "C",
+    "24 ÷ 2 = 12. This is a molecular clock, and fossils of known age are used to set it.",
+    "How many millions of years does it take to build up 24 differences?",
+  ),
+]);

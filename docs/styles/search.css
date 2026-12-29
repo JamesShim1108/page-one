@@ -5,11 +5,10 @@
 
 .search-form {
   display: grid;
-  gap: 0.45rem;
-  max-width: 760px;
-  margin-top: 1.3rem;
-  color: var(--muted);
-  font-size: 0.86rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  max-width: 640px;
+  margin-top: 1.4rem;
 }
 
 .search-form-row {
@@ -19,48 +18,55 @@
 
 .search-form input,
 .search-form select {
-  min-height: 46px;
-  padding: 0.55rem 0.7rem;
+  min-height: 48px;
+  padding: 0.55rem 0.9rem;
   border: 1px solid var(--line);
+  border-radius: 8px;
   background: var(--white);
   color: var(--ink);
   font: inherit;
 }
 
 .search-form input {
-  flex: 1 1 20rem;
+  flex: 1 1 auto;
   min-width: 0;
 }
 
 .search-course-filter {
-  display: grid;
-  gap: 0.3rem;
-  max-width: 360px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: var(--text-md);
+}
+
+.search-course-filter select {
+  min-height: 44px;
+  max-width: 100%;
 }
 
 .search-results-heading {
-  margin: 2.3rem 0 0.85rem;
+  margin: 2.6rem 0 0;
 }
 
 .search-results-heading h2 {
   margin: 0;
+  font-size: 1.35rem;
 }
 
 .search-results-heading p {
-  margin-bottom: 0;
+  margin: 0.2rem 0 0;
+  font-size: var(--text-md);
 }
 
+/* Results are a plain list. The title is the link, and the line above says where it is. */
 .search-results {
-  display: grid;
-  gap: 0.8rem;
-  max-width: 860px;
+  max-width: 46rem;
 }
 
 .search-result {
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--green);
-  background: var(--white);
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
   scroll-margin-top: 5rem;
 }
 
@@ -70,35 +76,46 @@
 }
 
 .search-result h2 {
-  margin: 0.25rem 0;
-  font-size: 1.15rem;
+  margin: 0.15rem 0 0;
+  font-size: 1.25rem;
 }
 
 .search-result h2 a {
   color: var(--green);
+  text-decoration: none;
+}
+
+.search-result h2 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .search-result p {
   margin: 0.35rem 0 0;
+  line-height: 1.6;
+}
+
+.search-result .search-place {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-md);
 }
 
 .search-result mark {
-  padding: 0 0.1em;
-  background: var(--yellow, #f6e7a7);
+  background: none;
   color: inherit;
+  font-weight: 700;
 }
 
-.search-match {
+.search-help {
+  max-width: 640px;
   color: var(--muted);
-  font-size: 0.76rem;
-  font-weight: 650;
 }
 
 .search-more {
   margin-top: 1rem;
 }
 
-.search-help,
 .search-index-warning {
   max-width: 760px;
   margin-top: 2rem;
@@ -115,16 +132,6 @@
   margin-top: 1rem;
   color: var(--muted);
   font-size: var(--text-md);
-}
-
-@media (max-width: 480px) {
-  .search-form-row {
-    display: grid;
-  }
-
-  .search-form-row .btn {
-    width: 100%;
-  }
 }
 
 @media print {

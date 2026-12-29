@@ -1,0 +1,1811 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
+    "readyTopicCount": 60,
+    "questionCount": 544,
+    "unitStates": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "previewTopics": [
+      {
+        "id": "bio-1-1",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Structure of Water and Hydrogen Bonding",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why one small, lopsided molecule lets life work."
+      },
+      {
+        "id": "bio-1-2",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "order": 2,
+        "code": "1.2",
+        "title": "Elements of Life",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "The short list of atoms that living things are built from, and where each one goes."
+      },
+      {
+        "id": "bio-1-3",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "order": 3,
+        "code": "1.3",
+        "title": "Introduction to Macromolecules",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Two opposite reactions build and break nearly every large molecule in a cell."
+      }
+    ],
+    "firstTopic": {
+      "id": "bio-1-1",
+      "courseId": "bio",
+      "unitId": "bio-1",
+      "order": 1,
+      "code": "1.1",
+      "title": "Structure of Water and Hydrogen Bonding",
+      "period": "Unit 1",
+      "status": "ready",
+      "summary": "Why one small, lopsided molecule lets life work."
+    },
+    "indexPath": "bio/index.json",
+    "routesPath": "bio/routes.json",
+    "customPracticePath": "bio/custom-practice.json"
+  },
+  "units": [
+    {
+      "schemaVersion": 1,
+      "id": "bio-1",
+      "courseId": "bio",
+      "number": 1,
+      "title": "Chemistry of Life",
+      "period": "AP Exam weighting 8–11%",
+      "status": "ready",
+      "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+      "quizzes": [
+        {
+          "id": "bio-1-practice",
+          "courseId": "bio",
+          "unitId": "bio-1",
+          "title": "Unit 1 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-1-3",
+              "questionIds": [
+                "bio-1-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-1-1",
+              "questionIds": [
+                "bio-1-1-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-6",
+              "questionIds": [
+                "bio-1-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-1-5",
+              "questionIds": [
+                "bio-1-5-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-7",
+              "questionIds": [
+                "bio-1-7-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-2",
+              "questionIds": [
+                "bio-1-2-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-4",
+              "questionIds": [
+                "bio-1-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-1-6",
+              "questionIds": [
+                "bio-1-6-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-1",
+              "questionIds": [
+                "bio-1-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-1-7",
+              "questionIds": [
+                "bio-1-7-q07"
+              ]
+            },
+            {
+              "topicId": "bio-1-3",
+              "questionIds": [
+                "bio-1-3-q05"
+              ]
+            },
+            {
+              "topicId": "bio-1-5",
+              "questionIds": [
+                "bio-1-5-q07"
+              ]
+            },
+            {
+              "topicId": "bio-1-2",
+              "questionIds": [
+                "bio-1-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-1-4",
+              "questionIds": [
+                "bio-1-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-1-6",
+              "questionIds": [
+                "bio-1-6-q08"
+              ]
+            },
+            {
+              "topicId": "bio-1-7",
+              "questionIds": [
+                "bio-1-7-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-1-1-quiz",
+          "title": "Structure of Water and Hydrogen Bonding topic quiz"
+        },
+        {
+          "id": "bio-1-2-quiz",
+          "title": "Elements of Life topic quiz"
+        },
+        {
+          "id": "bio-1-3-quiz",
+          "title": "Introduction to Macromolecules topic quiz"
+        },
+        {
+          "id": "bio-1-4-quiz",
+          "title": "Carbohydrates topic quiz"
+        },
+        {
+          "id": "bio-1-5-quiz",
+          "title": "Lipids topic quiz"
+        },
+        {
+          "id": "bio-1-6-quiz",
+          "title": "Nucleic Acids topic quiz"
+        },
+        {
+          "id": "bio-1-7-quiz",
+          "title": "Proteins topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "bio-1-1",
+        "courseId": "bio",
+        "unitId": "bio-1",
+        "order": 1,
+        "code": "1.1",
+        "title": "Structure of Water and Hydrogen Bonding",
+        "period": "Unit 1",
+        "status": "ready",
+        "summary": "Why one small, lopsided molecule lets life work."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-1-frq-1",
+          "title": "Oils in cold water",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-1-frq-2",
+          "title": "One change in a long chain",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-2",
+      "courseId": "bio",
+      "number": 2,
+      "title": "Cells",
+      "period": "AP Exam weighting 10–13%",
+      "status": "ready",
+      "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+      "quizzes": [
+        {
+          "id": "bio-2-practice",
+          "courseId": "bio",
+          "unitId": "bio-2",
+          "title": "Unit 2 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-2",
+              "questionIds": [
+                "bio-2-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-5",
+              "questionIds": [
+                "bio-2-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-1",
+              "questionIds": [
+                "bio-2-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-3",
+              "questionIds": [
+                "bio-2-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-6",
+              "questionIds": [
+                "bio-2-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-2-4",
+              "questionIds": [
+                "bio-2-4-q05"
+              ]
+            },
+            {
+              "topicId": "bio-2-9",
+              "questionIds": [
+                "bio-2-9-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-8",
+              "questionIds": [
+                "bio-2-8-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-10",
+              "questionIds": [
+                "bio-2-10-q05"
+              ]
+            },
+            {
+              "topicId": "bio-2-2",
+              "questionIds": [
+                "bio-2-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q06"
+              ]
+            },
+            {
+              "topicId": "bio-2-3",
+              "questionIds": [
+                "bio-2-3-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-1",
+              "questionIds": [
+                "bio-2-1-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-6",
+              "questionIds": [
+                "bio-2-6-q07"
+              ]
+            },
+            {
+              "topicId": "bio-2-10",
+              "questionIds": [
+                "bio-2-10-q08"
+              ]
+            },
+            {
+              "topicId": "bio-2-7",
+              "questionIds": [
+                "bio-2-7-q08"
+              ]
+            },
+            {
+              "topicId": "bio-2-8",
+              "questionIds": [
+                "bio-2-8-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-2-1-quiz",
+          "title": "Cell Structure and Function topic quiz"
+        },
+        {
+          "id": "bio-2-2-quiz",
+          "title": "Cell Size topic quiz"
+        },
+        {
+          "id": "bio-2-3-quiz",
+          "title": "Plasma Membrane topic quiz"
+        },
+        {
+          "id": "bio-2-4-quiz",
+          "title": "Membrane Permeability topic quiz"
+        },
+        {
+          "id": "bio-2-5-quiz",
+          "title": "Membrane Transport topic quiz"
+        },
+        {
+          "id": "bio-2-6-quiz",
+          "title": "Facilitated Diffusion topic quiz"
+        },
+        {
+          "id": "bio-2-7-quiz",
+          "title": "Tonicity and Osmoregulation topic quiz"
+        },
+        {
+          "id": "bio-2-8-quiz",
+          "title": "Mechanisms of Transport topic quiz"
+        },
+        {
+          "id": "bio-2-9-quiz",
+          "title": "Cell Compartmentalization topic quiz"
+        },
+        {
+          "id": "bio-2-10-quiz",
+          "title": "Origins of Cell Compartmentalization topic quiz"
+        }
+      ],
+      "topicCount": 10,
+      "firstTopic": {
+        "id": "bio-2-1",
+        "courseId": "bio",
+        "unitId": "bio-2",
+        "order": 1,
+        "code": "2.1",
+        "title": "Cell Structure and Function",
+        "period": "Unit 2",
+        "status": "ready",
+        "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-2-frq-1",
+          "title": "Potatoes in sugar water",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-2-frq-2",
+          "title": "A cell that cannot ship",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-3",
+      "courseId": "bio",
+      "number": 3,
+      "title": "Cellular Energetics",
+      "period": "AP Exam weighting 12–16%",
+      "status": "ready",
+      "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+      "quizzes": [
+        {
+          "id": "bio-3-practice",
+          "courseId": "bio",
+          "unitId": "bio-3",
+          "title": "Unit 3 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-3-1",
+              "questionIds": [
+                "bio-3-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-1",
+              "questionIds": [
+                "bio-3-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q05"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-3-2",
+              "questionIds": [
+                "bio-3-2-q07"
+              ]
+            },
+            {
+              "topicId": "bio-3-3",
+              "questionIds": [
+                "bio-3-3-q08"
+              ]
+            },
+            {
+              "topicId": "bio-3-4",
+              "questionIds": [
+                "bio-3-4-q08"
+              ]
+            },
+            {
+              "topicId": "bio-3-5",
+              "questionIds": [
+                "bio-3-5-q08"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-3-1-quiz",
+          "title": "Enzymes topic quiz"
+        },
+        {
+          "id": "bio-3-2-quiz",
+          "title": "Environmental Impacts on Enzyme Function topic quiz"
+        },
+        {
+          "id": "bio-3-3-quiz",
+          "title": "Cellular Energy topic quiz"
+        },
+        {
+          "id": "bio-3-4-quiz",
+          "title": "Photosynthesis topic quiz"
+        },
+        {
+          "id": "bio-3-5-quiz",
+          "title": "Cellular Respiration topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "bio-3-1",
+        "courseId": "bio",
+        "unitId": "bio-3",
+        "order": 1,
+        "code": "3.1",
+        "title": "Enzymes",
+        "period": "Unit 3",
+        "status": "ready",
+        "summary": "Your cells do in a thousandth of a second what would take years without help."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-3-frq-1",
+          "title": "An enzyme from a stomach",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-3-frq-2",
+          "title": "A leaky membrane",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-4",
+      "courseId": "bio",
+      "number": 4,
+      "title": "Cell Communication and Cell Cycle",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+      "quizzes": [
+        {
+          "id": "bio-4-practice",
+          "courseId": "bio",
+          "unitId": "bio-4",
+          "title": "Unit 4 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-4-1",
+              "questionIds": [
+                "bio-4-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-5",
+              "questionIds": [
+                "bio-4-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-2",
+              "questionIds": [
+                "bio-4-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-4",
+              "questionIds": [
+                "bio-4-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-6",
+              "questionIds": [
+                "bio-4-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-3",
+              "questionIds": [
+                "bio-4-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-4-5",
+              "questionIds": [
+                "bio-4-5-q05"
+              ]
+            },
+            {
+              "topicId": "bio-4-1",
+              "questionIds": [
+                "bio-4-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-4-4",
+              "questionIds": [
+                "bio-4-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-4-2",
+              "questionIds": [
+                "bio-4-2-q05"
+              ]
+            },
+            {
+              "topicId": "bio-4-6",
+              "questionIds": [
+                "bio-4-6-q06"
+              ]
+            },
+            {
+              "topicId": "bio-4-3",
+              "questionIds": [
+                "bio-4-3-q06"
+              ]
+            },
+            {
+              "topicId": "bio-4-5",
+              "questionIds": [
+                "bio-4-5-q08"
+              ]
+            },
+            {
+              "topicId": "bio-4-2",
+              "questionIds": [
+                "bio-4-2-q07"
+              ]
+            },
+            {
+              "topicId": "bio-4-4",
+              "questionIds": [
+                "bio-4-4-q08"
+              ]
+            },
+            {
+              "topicId": "bio-4-1",
+              "questionIds": [
+                "bio-4-1-q08"
+              ]
+            },
+            {
+              "topicId": "bio-4-3",
+              "questionIds": [
+                "bio-4-3-q08"
+              ]
+            },
+            {
+              "topicId": "bio-4-6",
+              "questionIds": [
+                "bio-4-6-q07"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-4-1-quiz",
+          "title": "Cell Communication topic quiz"
+        },
+        {
+          "id": "bio-4-2-quiz",
+          "title": "Introduction to Signal Transduction topic quiz"
+        },
+        {
+          "id": "bio-4-3-quiz",
+          "title": "Signal Transduction Pathways topic quiz"
+        },
+        {
+          "id": "bio-4-4-quiz",
+          "title": "Feedback topic quiz"
+        },
+        {
+          "id": "bio-4-5-quiz",
+          "title": "Cell Cycle topic quiz"
+        },
+        {
+          "id": "bio-4-6-quiz",
+          "title": "Regulation of Cell Cycle topic quiz"
+        }
+      ],
+      "topicCount": 6,
+      "firstTopic": {
+        "id": "bio-4-1",
+        "courseId": "bio",
+        "unitId": "bio-4",
+        "order": 1,
+        "code": "4.1",
+        "title": "Cell Communication",
+        "period": "Unit 4",
+        "status": "ready",
+        "summary": "Your cells cannot talk, and they gossip all day long."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-4-frq-1",
+          "title": "A signal, a drug, and a mutant",
+          "partCount": 6,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-4-frq-2",
+          "title": "Cells that will not wait",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-5",
+      "courseId": "bio",
+      "number": 5,
+      "title": "Heredity",
+      "period": "AP Exam weighting 8–11%",
+      "status": "ready",
+      "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+      "quizzes": [
+        {
+          "id": "bio-5-practice",
+          "courseId": "bio",
+          "unitId": "bio-5",
+          "title": "Unit 5 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-5-1",
+              "questionIds": [
+                "bio-5-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-5-2",
+              "questionIds": [
+                "bio-5-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-5-3",
+              "questionIds": [
+                "bio-5-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-5-4",
+              "questionIds": [
+                "bio-5-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-5-5",
+              "questionIds": [
+                "bio-5-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-5-1",
+              "questionIds": [
+                "bio-5-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-5-2",
+              "questionIds": [
+                "bio-5-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-5-3",
+              "questionIds": [
+                "bio-5-3-q06"
+              ]
+            },
+            {
+              "topicId": "bio-5-4",
+              "questionIds": [
+                "bio-5-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-5-5",
+              "questionIds": [
+                "bio-5-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-5-1",
+              "questionIds": [
+                "bio-5-1-q08"
+              ]
+            },
+            {
+              "topicId": "bio-5-2",
+              "questionIds": [
+                "bio-5-2-q08"
+              ]
+            },
+            {
+              "topicId": "bio-5-3",
+              "questionIds": [
+                "bio-5-3-q08"
+              ]
+            },
+            {
+              "topicId": "bio-5-4",
+              "questionIds": [
+                "bio-5-4-q08"
+              ]
+            },
+            {
+              "topicId": "bio-5-5",
+              "questionIds": [
+                "bio-5-5-q08"
+              ]
+            },
+            {
+              "topicId": "bio-5-1",
+              "questionIds": [
+                "bio-5-1-q10"
+              ]
+            },
+            {
+              "topicId": "bio-5-2",
+              "questionIds": [
+                "bio-5-2-q10"
+              ]
+            },
+            {
+              "topicId": "bio-5-3",
+              "questionIds": [
+                "bio-5-3-q10"
+              ]
+            },
+            {
+              "topicId": "bio-5-4",
+              "questionIds": [
+                "bio-5-4-q10"
+              ]
+            },
+            {
+              "topicId": "bio-5-5",
+              "questionIds": [
+                "bio-5-5-q10"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-5-1-quiz",
+          "title": "Meiosis topic quiz"
+        },
+        {
+          "id": "bio-5-2-quiz",
+          "title": "Meiosis and Genetic Diversity topic quiz"
+        },
+        {
+          "id": "bio-5-3-quiz",
+          "title": "Mendelian Genetics topic quiz"
+        },
+        {
+          "id": "bio-5-4-quiz",
+          "title": "Non-Mendelian Genetics topic quiz"
+        },
+        {
+          "id": "bio-5-5-quiz",
+          "title": "Environmental Effects on Phenotype topic quiz"
+        }
+      ],
+      "topicCount": 5,
+      "firstTopic": {
+        "id": "bio-5-1",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "order": 1,
+        "code": "5.1",
+        "title": "Meiosis",
+        "period": "Unit 5",
+        "status": "ready",
+        "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-5-frq-1",
+          "title": "Two genes in tomatoes",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-5-frq-2",
+          "title": "An extra chromosome",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-6",
+      "courseId": "bio",
+      "number": 6,
+      "title": "Gene Expression and Regulation",
+      "period": "AP Exam weighting 12–16%",
+      "status": "ready",
+      "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+      "quizzes": [
+        {
+          "id": "bio-6-practice",
+          "courseId": "bio",
+          "unitId": "bio-6",
+          "title": "Unit 6 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-6-1",
+              "questionIds": [
+                "bio-6-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-2",
+              "questionIds": [
+                "bio-6-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-3",
+              "questionIds": [
+                "bio-6-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-4",
+              "questionIds": [
+                "bio-6-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-5",
+              "questionIds": [
+                "bio-6-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-6",
+              "questionIds": [
+                "bio-6-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-7",
+              "questionIds": [
+                "bio-6-7-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-8",
+              "questionIds": [
+                "bio-6-8-q04"
+              ]
+            },
+            {
+              "topicId": "bio-6-1",
+              "questionIds": [
+                "bio-6-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-2",
+              "questionIds": [
+                "bio-6-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-3",
+              "questionIds": [
+                "bio-6-3-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-4",
+              "questionIds": [
+                "bio-6-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-5",
+              "questionIds": [
+                "bio-6-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-6",
+              "questionIds": [
+                "bio-6-6-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-7",
+              "questionIds": [
+                "bio-6-7-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-8",
+              "questionIds": [
+                "bio-6-8-q06"
+              ]
+            },
+            {
+              "topicId": "bio-6-1",
+              "questionIds": [
+                "bio-6-1-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-2",
+              "questionIds": [
+                "bio-6-2-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-3",
+              "questionIds": [
+                "bio-6-3-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-4",
+              "questionIds": [
+                "bio-6-4-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-5",
+              "questionIds": [
+                "bio-6-5-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-6",
+              "questionIds": [
+                "bio-6-6-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-7",
+              "questionIds": [
+                "bio-6-7-q09"
+              ]
+            },
+            {
+              "topicId": "bio-6-8",
+              "questionIds": [
+                "bio-6-8-q09"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-6-1-quiz",
+          "title": "DNA and RNA Structure topic quiz"
+        },
+        {
+          "id": "bio-6-2-quiz",
+          "title": "DNA Replication topic quiz"
+        },
+        {
+          "id": "bio-6-3-quiz",
+          "title": "Transcription and RNA Processing topic quiz"
+        },
+        {
+          "id": "bio-6-4-quiz",
+          "title": "Translation topic quiz"
+        },
+        {
+          "id": "bio-6-5-quiz",
+          "title": "Regulation of Gene Expression topic quiz"
+        },
+        {
+          "id": "bio-6-6-quiz",
+          "title": "Gene Expression and Cell Specialization topic quiz"
+        },
+        {
+          "id": "bio-6-7-quiz",
+          "title": "Mutations topic quiz"
+        },
+        {
+          "id": "bio-6-8-quiz",
+          "title": "Biotechnology topic quiz"
+        }
+      ],
+      "topicCount": 8,
+      "firstTopic": {
+        "id": "bio-6-1",
+        "courseId": "bio",
+        "unitId": "bio-6",
+        "order": 1,
+        "code": "6.1",
+        "title": "DNA and RNA Structure",
+        "period": "Unit 6",
+        "status": "ready",
+        "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-6-frq-1",
+          "title": "A switch that is stuck",
+          "partCount": 6,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-6-frq-2",
+          "title": "A gene from a jellyfish",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-7",
+      "courseId": "bio",
+      "number": 7,
+      "title": "Natural Selection",
+      "period": "AP Exam weighting 13–20%",
+      "status": "ready",
+      "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+      "quizzes": [
+        {
+          "id": "bio-7-practice",
+          "courseId": "bio",
+          "unitId": "bio-7",
+          "title": "Unit 7 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-7-1",
+              "questionIds": [
+                "bio-7-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-2",
+              "questionIds": [
+                "bio-7-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-3",
+              "questionIds": [
+                "bio-7-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-4",
+              "questionIds": [
+                "bio-7-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-5",
+              "questionIds": [
+                "bio-7-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-6",
+              "questionIds": [
+                "bio-7-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-7",
+              "questionIds": [
+                "bio-7-7-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-8",
+              "questionIds": [
+                "bio-7-8-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-9",
+              "questionIds": [
+                "bio-7-9-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-10",
+              "questionIds": [
+                "bio-7-10-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-11",
+              "questionIds": [
+                "bio-7-11-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-12",
+              "questionIds": [
+                "bio-7-12-q04"
+              ]
+            },
+            {
+              "topicId": "bio-7-1",
+              "questionIds": [
+                "bio-7-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-2",
+              "questionIds": [
+                "bio-7-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-3",
+              "questionIds": [
+                "bio-7-3-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-4",
+              "questionIds": [
+                "bio-7-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-5",
+              "questionIds": [
+                "bio-7-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-6",
+              "questionIds": [
+                "bio-7-6-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-7",
+              "questionIds": [
+                "bio-7-7-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-8",
+              "questionIds": [
+                "bio-7-8-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-9",
+              "questionIds": [
+                "bio-7-9-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-10",
+              "questionIds": [
+                "bio-7-10-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-11",
+              "questionIds": [
+                "bio-7-11-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-12",
+              "questionIds": [
+                "bio-7-12-q06"
+              ]
+            },
+            {
+              "topicId": "bio-7-1",
+              "questionIds": [
+                "bio-7-1-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-2",
+              "questionIds": [
+                "bio-7-2-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-3",
+              "questionIds": [
+                "bio-7-3-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-4",
+              "questionIds": [
+                "bio-7-4-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-5",
+              "questionIds": [
+                "bio-7-5-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-6",
+              "questionIds": [
+                "bio-7-6-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-7",
+              "questionIds": [
+                "bio-7-7-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-8",
+              "questionIds": [
+                "bio-7-8-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-9",
+              "questionIds": [
+                "bio-7-9-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-10",
+              "questionIds": [
+                "bio-7-10-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-11",
+              "questionIds": [
+                "bio-7-11-q09"
+              ]
+            },
+            {
+              "topicId": "bio-7-12",
+              "questionIds": [
+                "bio-7-12-q09"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-7-1-quiz",
+          "title": "Introduction to Natural Selection topic quiz"
+        },
+        {
+          "id": "bio-7-2-quiz",
+          "title": "Natural Selection topic quiz"
+        },
+        {
+          "id": "bio-7-3-quiz",
+          "title": "Artificial Selection topic quiz"
+        },
+        {
+          "id": "bio-7-4-quiz",
+          "title": "Population Genetics topic quiz"
+        },
+        {
+          "id": "bio-7-5-quiz",
+          "title": "Hardy–Weinberg Equilibrium topic quiz"
+        },
+        {
+          "id": "bio-7-6-quiz",
+          "title": "Evidence of Evolution topic quiz"
+        },
+        {
+          "id": "bio-7-7-quiz",
+          "title": "Common Ancestry topic quiz"
+        },
+        {
+          "id": "bio-7-8-quiz",
+          "title": "Continuing Evolution topic quiz"
+        },
+        {
+          "id": "bio-7-9-quiz",
+          "title": "Phylogeny topic quiz"
+        },
+        {
+          "id": "bio-7-10-quiz",
+          "title": "Speciation topic quiz"
+        },
+        {
+          "id": "bio-7-11-quiz",
+          "title": "Variations in Populations topic quiz"
+        },
+        {
+          "id": "bio-7-12-quiz",
+          "title": "Origins of Life on Earth topic quiz"
+        }
+      ],
+      "topicCount": 12,
+      "firstTopic": {
+        "id": "bio-7-1",
+        "courseId": "bio",
+        "unitId": "bio-7",
+        "order": 1,
+        "code": "7.1",
+        "title": "Introduction to Natural Selection",
+        "period": "Unit 7",
+        "status": "ready",
+        "summary": "More are born than can live. They are not all alike. The rest follows."
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-7-frq-1",
+          "title": "Light mice on a dark flow",
+          "partCount": 7,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-7-frq-2",
+          "title": "Three lizards and a gecko",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "bio-8",
+      "courseId": "bio",
+      "number": 8,
+      "title": "Ecology",
+      "period": "AP Exam weighting 10–15%",
+      "status": "ready",
+      "description": "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+      "quizzes": [
+        {
+          "id": "bio-8-practice",
+          "courseId": "bio",
+          "unitId": "bio-8",
+          "title": "Unit 8 mixed practice",
+          "quizType": "unit",
+          "selections": [
+            {
+              "topicId": "bio-8-1",
+              "questionIds": [
+                "bio-8-1-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-2",
+              "questionIds": [
+                "bio-8-2-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-3",
+              "questionIds": [
+                "bio-8-3-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-4",
+              "questionIds": [
+                "bio-8-4-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-5",
+              "questionIds": [
+                "bio-8-5-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-6",
+              "questionIds": [
+                "bio-8-6-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-7",
+              "questionIds": [
+                "bio-8-7-q04"
+              ]
+            },
+            {
+              "topicId": "bio-8-1",
+              "questionIds": [
+                "bio-8-1-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-2",
+              "questionIds": [
+                "bio-8-2-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-3",
+              "questionIds": [
+                "bio-8-3-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-4",
+              "questionIds": [
+                "bio-8-4-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-5",
+              "questionIds": [
+                "bio-8-5-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-6",
+              "questionIds": [
+                "bio-8-6-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-7",
+              "questionIds": [
+                "bio-8-7-q06"
+              ]
+            },
+            {
+              "topicId": "bio-8-1",
+              "questionIds": [
+                "bio-8-1-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-2",
+              "questionIds": [
+                "bio-8-2-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-3",
+              "questionIds": [
+                "bio-8-3-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-4",
+              "questionIds": [
+                "bio-8-4-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-5",
+              "questionIds": [
+                "bio-8-5-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-6",
+              "questionIds": [
+                "bio-8-6-q09"
+              ]
+            },
+            {
+              "topicId": "bio-8-7",
+              "questionIds": [
+                "bio-8-7-q09"
+              ]
+            }
+          ]
+        }
+      ],
+      "mcq": {
+        "unitQuizzes": [],
+        "topicSets": []
+      },
+      "practiceTest": null,
+      "termSets": [],
+      "topicQuizzes": [
+        {
+          "id": "bio-8-1-quiz",
+          "title": "Responses to the Environment topic quiz"
+        },
+        {
+          "id": "bio-8-2-quiz",
+          "title": "Energy Flow Through Ecosystems topic quiz"
+        },
+        {
+          "id": "bio-8-3-quiz",
+          "title": "Population Ecology topic quiz"
+        },
+        {
+          "id": "bio-8-4-quiz",
+          "title": "Effect of Density on Populations topic quiz"
+        },
+        {
+          "id": "bio-8-5-quiz",
+          "title": "Community Ecology topic quiz"
+        },
+        {
+          "id": "bio-8-6-quiz",
+          "title": "Biodiversity topic quiz"
+        },
+        {
+          "id": "bio-8-7-quiz",
+          "title": "Disruptions in Ecosystems topic quiz"
+        }
+      ],
+      "topicCount": 7,
+      "firstTopic": {
+        "id": "bio-8-1",
+        "courseId": "bio",
+        "unitId": "bio-8",
+        "order": 1,
+        "code": "8.1",
+        "title": "Responses to the Environment",
+        "period": "Unit 8",
+        "status": "ready",
+        "summary": "Bees dance, squirrels scream, and acacia trees call for help. Ask of each one: who gains, and how?"
+      },
+      "hasGuide": false,
+      "writingQuizzes": [
+        {
+          "id": "bio-8-frq-1",
+          "title": "Fewer frogs in the pond",
+          "partCount": 6,
+          "points": 9,
+          "exerciseType": "frq",
+          "availability": "available"
+        },
+        {
+          "id": "bio-8-frq-2",
+          "title": "Two meadows",
+          "partCount": 4,
+          "points": 4,
+          "exerciseType": "frq",
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}

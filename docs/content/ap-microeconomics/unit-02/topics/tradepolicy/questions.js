@@ -1,0 +1,158 @@
+import { bank as build, question, stimulus, market } from "../../../kit.js";
+
+const toys = stimulus(
+  market(
+    "The market for toys in a small country (invented numbers)",
+    "Demand falls from $18, and supply rises from $2. They cross at 8 toys and $10. A flat line shows the world price, $5.",
+    {
+      demand: [18, 1],
+      supply: [2, 1],
+      window: [16, 20],
+      ticks: [2, 2],
+      flat: [["World price", 5, { labelAt: 5.6, labelPosition: "s" }]],
+    },
+  ),
+);
+
+export const bank = build("2.9", [
+  question(
+    "open",
+    1,
+    "easy",
+    "A country is in autarky, and its price of steel is higher than the world price. What happens when it opens to trade?",
+    [
+      ["It exports steel, and its price rises.", "This would need a higher world price."],
+      ["It imports steel, and its price falls.", null],
+      [
+        "Nothing, because its own market was in equilibrium.",
+        "Buyers can now choose the cheaper steel.",
+      ],
+      ["It exports steel, and its price falls.", "Who would buy its expensive steel?"],
+    ],
+    "A",
+    "Buyers turn to the world market, and the home price falls to the world price.",
+    "Where would a buyer rather shop?",
+  ),
+  question(
+    "tariff",
+    1,
+    "easy",
+    "What is a tariff?",
+    [
+      ["A limit on the number of imported goods", "This is a quota."],
+      ["A payment to firms that sell abroad", "This is an export subsidy."],
+      ["An agreement to end all trade barriers", "This is a free trade agreement."],
+      ["A tax on imported goods", null],
+    ],
+    "B",
+    "It raises the price of foreign goods at home and brings in revenue.",
+    "The government collects it at the border.",
+  ),
+  question(
+    "open",
+    2,
+    "medium",
+    "How many toys does this country import with free trade?",
+    [
+      ["10", null],
+      ["13", "This is the number bought."],
+      ["8", "This is the number without trade."],
+      ["3", "This is the number made at home."],
+    ],
+    "C",
+    "At $5, buyers want 13 toys, home firms make 3, and 13 − 3 = 10.",
+    "Read both curves at the world price.",
+    toys,
+  ),
+  question(
+    "open",
+    3,
+    "medium",
+    "Who is worse off after this country opens to trade?",
+    [
+      [
+        "Home buyers, because foreign toys push out home toys",
+        "They pay $5 in place of $10.",
+      ],
+      ["The whole country, because money goes abroad", "Total surplus rises."],
+      ["Home toy makers, because the price falls", null],
+      [
+        "Nobody, because trade is good for a country",
+        "The total rises, but not everyone’s share.",
+      ],
+    ],
+    "A",
+    "Their price falls from $10 to $5, and their output falls from 8 to 3.",
+    "Whose triangle gets smaller?",
+    toys,
+  ),
+  question(
+    "tariff",
+    2,
+    "medium",
+    "The country sets a tariff of $2 on each toy. How much revenue does the tariff bring in?",
+    [
+      ["$22", "This counts every toy that is bought."],
+      ["$20", "This uses the imports from before the tariff."],
+      ["$10", "This counts the toys that are made at home."],
+      ["$12", null],
+    ],
+    "B",
+    "The price is $7. Buyers want 11, home firms make 5, 6 are imported, and 6 × $2 = $12.",
+    "The tariff is paid on imports only. How many are left?",
+    toys,
+  ),
+  question(
+    "tariff",
+    2,
+    "medium",
+    "What is the deadweight loss of a $2 tariff?",
+    [
+      ["$2", "There are two triangles."],
+      ["$4", null],
+      ["$24", "This is the fall in consumer surplus."],
+      ["$12", "This is the revenue."],
+    ],
+    "C",
+    "Each triangle has a base of 2 toys and a height of $2, and 2 × ½ × 2 × 2 = 4.",
+    "How many more toys are made at home, and how many fewer are bought?",
+    toys,
+  ),
+  question(
+    "quota",
+    1,
+    "medium",
+    "A tariff and an import quota lead to the same number of imports. What differs?",
+    [
+      [
+        "Home buyers pay more under the quota.",
+        "The same imports lead to the same price.",
+      ],
+      [
+        "Home firms make more under the quota.",
+        "The same price leads to the same home output.",
+      ],
+      ["Only the tariff brings in revenue for the government.", null],
+      ["Total purchases are larger under the quota.", "They are the same."],
+    ],
+    "A",
+    "With a quota, the holders of the import licenses keep the gain.",
+    "Follow the money at the border.",
+  ),
+  question(
+    "tariff",
+    3,
+    "hard",
+    "The government wants to end imports of toys completely. What is the smallest tariff that does this?",
+    [
+      ["$5", null],
+      ["$10", "A tariff of $10 would do it, but it is larger than needed."],
+      ["$13", "This is the number of toys bought at the world price."],
+      ["$2", "Six toys would still come in."],
+    ],
+    "D",
+    "At a price of 5 + 5 = $10, home buyers want just what home firms make.",
+    "How far is the world price from the price without trade?",
+    toys,
+  ),
+]);

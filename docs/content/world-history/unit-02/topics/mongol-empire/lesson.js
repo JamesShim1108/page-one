@@ -1,3 +1,5 @@
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-2-2",
@@ -72,6 +74,17 @@ export const lesson = {
           type: "paragraph",
           text: "Kublai Khan’s Yuan government adopted many Chinese administrative practices while maintaining a Mongol ruling identity. The Yuan example shows that conquest could produce institutional borrowing, hierarchy, and resistance at the same time.",
         },
+        order(
+          "The growth of Mongol rule",
+          "Tap the events in the order they happened.",
+          [
+            "Temüjin defeats his rivals and is named Chinggis Khan",
+            "Chinggis Khan dies, and his heirs keep expanding the empire",
+            "Mongol armies sack Baghdad",
+            "Kublai Khan founds the Yuan dynasty in China",
+          ],
+          "The dates are 1206, 1227, 1258, and 1271. Conquest came first, and rule through separate khanates grew out of it.",
+        ),
       ],
       takeaway:
         "The empire divided into khanates, but political division and interregional connection could coexist.",

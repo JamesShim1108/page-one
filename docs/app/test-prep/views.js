@@ -1,10 +1,27 @@
 // PSAT/SAT prep HTML: the test-selection page, one page per test, and the item
 // renderer shared by every future practice mode. Views return strings and
 // escape all authored text.
+import { keepShortMath } from "../math/typeset.js";
+import { curlQuotes, dashes } from "../typography.js";
 import { escapeHtml as esc, link, arrow, badge, breadcrumbs } from "../ui.js";
 import { CHOICE_IDS, GRID_IN, NOT_AFFILIATED, scaleLabel } from "./engine.js";
+import {
+  LEVELS,
+  daysUntilTest,
+  dueIds,
+  emptyProgress,
+  missedIds,
+  missReasonCounts,
+  skillLevel,
+  usualPace,
+  week,
+} from "./progress.js";
+import { targetPace } from "./practice.js";
+import { lessonStatus, readLessons } from "./lesson-progress.js";
+import { icon } from "../icons.js";
+import { mountTransfer, transferPanel } from "./transfer.js";
 
-const FORMAT_LABELS = {
+export const FORMAT_LABELS = {
   "single-select": "Multiple choice",
   "grid-in": "Student-produced response",
 };
@@ -20,16 +37,10 @@ function sectionLine(section) {
   return `${section.questions} questions · ${section.minutes} min · ${section.modules} modules`;
 }
 
-function itemStatus(count) {
-  return count > 0
-    ? badge("ready", `${count} practice ${count === 1 ? "item" : "items"}`)
-    : badge("soon", "Items in preparation");
-}
-
 function scaleNote(test) {
   return test.scale.family === "psat89"
-    ? "PSAT 8/9 has its own scale. Page One never shows a PSAT 8/9 estimate as equal to a PSAT 10, PSAT/NMSQT, or SAT score."
-    : "Page One reports practice estimates on this scale only.";
+    ? "PSAT 8/9 has its own scale, so do not compare a PSAT 8/9 score with a PSAT 10, PSAT/NMSQT, or SAT score."
+    : "Scores on this site are estimates.";
 }
 
 function sourcesList(index, ids) {
@@ -45,9 +56,14 @@ function sourcesList(index, ids) {
     .join("")}</ul>`;
 }
 
-function notice(index, ids) {
+function notice(index, ids, extra = "") {
   return `<aside class="tp-notice" aria-label="About this practice">
-    <p>${esc(index.notice || NOT_AFFILIATED)}</p>
+    <p>${esc(index.notice || NOT_AFFILIATED)}</p>${
+      extra
+        ? `
+    <p>${esc(extra)}</p>`
+        : ""
+    }
     <p class="muted">Test formats, timing, score ranges, and skill names follow these official descriptions:</p>
     ${sourcesList(index, ids)}
   </aside>`;
@@ -56,42 +72,74 @@ function notice(index, ids) {
 function testCard(test) {
   const scale = scaleLabel(test);
   const titleId = `tp-${esc(test.id)}-title`;
-  return `<article class="tp-test-card" aria-labelledby="${titleId}">
-    <p class="eyebrow">${esc(test.audience)}</p>
-    <h2 id="${titleId}">${esc(test.title)}</h2>
-    <p class="tp-test-description">${esc(test.description)}</p>
-    <dl class="tp-facts">
-      <div><dt>Score scale</dt><dd>${esc(scale.total)} <span class="muted">(sections ${esc(scale.section)})</span></dd></div>
-      ${test.sections.map((section) => `<div><dt>${esc(section.title)}</dt><dd>${esc(sectionLine(section))}</dd></div>`).join("")}
-    </dl>
-    ${test.scale.family === "psat89" ? `<p class="tp-scale-note">${esc(scaleNote(test))}</p>` : ""}
-    <div class="tp-card-foot">${itemStatus(test.itemCount)}<span class="tp-card-actions">${fullReady(test) ? link(`/test-practice/${test.id}?mode=full`, `Full test ${arrow}`, "btn") : ""}${link(`/test-prep/${test.id}`, `View skills ${arrow}`, "btn secondary")}</span></div>
-  </article>`;
+  return `<li><a class="tp-test-row" href="#/test-prep/${esc(test.id)}" aria-labelledby="${titleId}">
+    <strong id="${titleId}">${esc(test.title)}</strong>
+    <span class="tp-test-row-text">${esc(test.description)}</span>
+    <span class="tp-test-row-facts">${esc(test.audience)}.<br> Scored ${esc(scale.total)}.<br> ${test.itemCount} questions.</span></a></li>`;
+}
+
+// The four tests share one format, so it is drawn once. Blocks are as wide as their time.
+const BREAK_MINUTES = 10;
+function testDay(tests) {
+  const shape = (test) =>
+    JSON.stringify(
+      test.sections.map(({ questions, minutes, modules }) => [
+        questions,
+        minutes,
+        modules,
+      ]),
+    );
+  if (new Set(tests.map(shape)).size !== 1) return "";
+  const { sections } = tests[0];
+  const minutes = sections.reduce((sum, section) => sum + section.minutes, 0);
+  const blocks = sections.map((section, index) => {
+    const each = section.minutes / section.modules;
+    const modules = Array.from(
+      { length: section.modules },
+      (
+        _,
+        module,
+      ) => `<li class="tp-day-block" data-section="${esc(section.id)}" style="--minutes:${each}">
+        <span class="tp-day-name">${esc(section.title)} <span class="tp-day-module">Module ${module + 1}</span></span>
+        <span class="tp-day-facts">${section.questions / section.modules} questions<br>${each} minutes</span></li>`,
+    ).join("");
+    const pause =
+      index < sections.length - 1
+        ? `<li class="tp-day-block is-break" style="--minutes:${BREAK_MINUTES}"><span class="tp-day-name">Break</span><span class="tp-day-facts">${BREAK_MINUTES} min</span></li>`
+        : "";
+    return modules + pause;
+  });
+  return `<section class="tp-day" aria-labelledby="tp-day-title">
+    <h2 id="tp-day-title">What test day looks like</h2>
+    <p>All four tests use the same format: ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes of questions, plus a break.</p>
+    <ol class="tp-day-line">${blocks.join("")}</ol>
+    <p class="muted">Each section adapts. How you do in module 1 decides whether module 2 is easier or harder, so take your time with the first one.</p>
+  </section>`;
 }
 
 export function testPrepIndexPage({ testPrep }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
-    <div class="page-intro"><p class="eyebrow">PSAT / SAT prep</p><h1>Choose your test.</h1>
-      <p>Each test lists its sections, skill domains, and timing. Practice items are written by Page One to match official question types.</p></div>
-    <div class="tp-test-grid">${testPrep.tests.map(testCard).join("")}</div>
-    ${notice(testPrep, allSourceIds)}
+    <div class="page-intro"><h1>PSAT and SAT</h1>
+      <p>Pick the test that you are taking. Each has lessons, random problems, practice sets, and a full test.</p></div>
+    <ul class="tp-test-rows">${testPrep.tests.map(testCard).join("")}</ul>
+    ${testDay(testPrep.tests)}
+    ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
   </div>`;
 }
 
 const practicePath = (test, query) => `/test-practice/${test.id}?${query}`;
+const skillPath = (test, skill) => `/test-skill/${test.id}?skill=${skill.id}`;
 
-function skillRow(test, skill) {
-  const variants = skill.variants?.length
-    ? `<span class="muted"> (${esc(skill.variants.map((variant) => variant.title).join(", "))})</span>`
-    : "";
-  const title = skill.itemCount
-    ? `<a href="#${esc(practicePath(test, `skill=${skill.id}`))}" class="tp-skill-link">${esc(skill.title)}</a>`
-    : esc(skill.title);
-  const count = skill.itemCount
-    ? `${skill.itemCount}<span class="visually-hidden"> ${skill.itemCount === 1 ? "item" : "items"}</span>`
-    : '<span class="visually-hidden">No items yet</span>–';
-  return `<li class="tp-skill"><span>${title}${variants}</span><span class="tp-skill-count">${count}</span></li>`;
+// Three filled steps show a level without relying on color.
+export function levelMeter(level) {
+  const { rank, label } = LEVELS[level];
+  return `<span class="tp-level" data-level="${esc(level)}"><span class="tp-level-bars" aria-hidden="true">${[1, 2, 3].map((step) => `<i class="${step <= rank ? "is-on" : ""}"></i>`).join("")}</span><span class="tp-level-text">${esc(label)}</span></span>`;
+}
+
+function skillTile(test, skill, progress) {
+  return `<li><a class="tp-skill-tile" href="#${esc(skillPath(test, skill))}">
+    <span class="tp-skill-name">${esc(skill.title)}</span>${levelMeter(skillLevel(progress, skill.id))}</a></li>`;
 }
 
 function sectionActions(test, section) {
@@ -99,53 +147,225 @@ function sectionActions(test, section) {
   const module = section.moduleReady
     ? link(
         practicePath(test, `section=${section.id}&mode=module`),
-        `Timed module · ${section.moduleSize} questions, ${section.moduleMinutes} min ${arrow}`,
-        "btn",
+        `Timed module: ${section.moduleSize} questions, ${section.moduleMinutes} minutes`,
+        "btn secondary",
       )
     : `<span class="btn disabled" aria-disabled="true">Timed module · needs more items</span>`;
-  return `<div class="actions tp-section-actions">${module}${link(practicePath(test, `section=${section.id}`), `Practice all ${section.itemCount} ${arrow}`, "btn secondary")}</div>`;
+  return `<div class="actions tp-section-actions">${link(practicePath(test, `mode=smart&section=${section.id}`), "Mixed set of 10", "btn secondary")}${module}${link(practicePath(test, `section=${section.id}`), `All ${section.itemCount} questions`, "text-link")}</div>`;
 }
 
-function sectionBlock(test, section) {
+function sectionBlock(test, section, progress) {
   return `<section class="tp-section" aria-labelledby="tp-section-${esc(section.id)}">
     <div class="section-heading"><div><h2 id="tp-section-${esc(section.id)}">${esc(section.title)}</h2>
-      <p class="muted">${esc(sectionLine(section))} · ${esc(section.formats.map((format, index) => (index ? FORMAT_LABELS[format].toLowerCase() : FORMAT_LABELS[format])).join(" and "))}</p></div>${itemStatus(section.itemCount)}</div>
+      <p class="muted">${esc(sectionLine(section))}</p></div></div>
     ${sectionActions(test, section)}
+    ${quickDrillCard(test, section)}
     <div class="tp-domain-grid">${section.domains
       .map(
         (
           domain,
         ) => `<article class="tp-domain"><div class="tp-domain-head"><h3>${esc(domain.title)}</h3>${domain.itemCount ? link(practicePath(test, `domain=${domain.id}`), `Practice ${arrow}`, "text-link") : ""}</div>
-        <ul class="tp-skill-list" aria-label="${esc(domain.title)} skills">${domain.skills.map((skill) => skillRow(test, skill)).join("")}</ul></article>`,
+        <ul class="tp-skill-tiles" aria-label="${esc(domain.title)} skills">${domain.skills.map((skill) => skillTile(test, skill, progress)).join("")}</ul></article>`,
       )
       .join("")}</div>
   </section>`;
 }
 
+// One short drill for each section, for a few spare minutes.
+const QUICK_DRILLS = {
+  rw: [
+    "test-words",
+    "Word gym",
+    "Eight words in context, about three minutes. Words come back until you know them.",
+  ],
+  math: [
+    "test-kinds",
+    "What kind is it?",
+    "Ten questions to recognize and not to solve, about two minutes.",
+  ],
+};
+function quickDrillCard(test, section) {
+  if (!QUICK_DRILLS[section.id] || !section.itemCount) return "";
+  const [route, title, text] = QUICK_DRILLS[section.id];
+  return `<a class="tp-gym-card" href="#/${route}/${esc(test.id)}"><strong>${esc(title)}</strong> ${esc(text)}</a>`;
+}
+
 const fullReady = (test) => test.sections.every((section) => section.fullReady);
 
-function fullTestCard(test) {
-  if (!fullReady(test)) return "";
-  const questions = test.sections.reduce((sum, section) => sum + section.questions, 0);
-  const minutes = test.sections.reduce((sum, section) => sum + section.minutes, 0);
-  return `<section class="tp-full-card" aria-labelledby="tp-full-card-title">
-    <div><p class="eyebrow">Full-length practice test</p><h2 id="tp-full-card-title">Take the whole test, start to finish</h2>
-    <p>${questions} original questions in two adaptive sections, ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes plus a 10-minute break, with a practice estimate at the end. Progress is saved in this browser.</p></div>
-    ${link(`/test-practice/${test.id}?mode=full`, `Start practice test ${arrow}`, "btn")}
+function weekChart(activity) {
+  const most = Math.max(10, ...activity.map((day) => day.count));
+  const height = (count) => (count ? Math.max(12, Math.round((count / most) * 100)) : 4);
+  return `<div class="tp-week" role="img" aria-label="Questions answered in the last seven days: ${activity.map((day) => day.count).join(", ")}">${activity
+    .map(
+      (day) =>
+        `<span class="tp-week-day"><i style="height:${height(day.count)}%" class="${day.count ? "is-on" : ""}"></i><b>${"SMTWTFS"[new Date(day.time).getDay()]}</b></span>`,
+    )
+    .join("")}</div>`;
+}
+
+// The first thing on a test's page: one set to do now, and why it was chosen.
+function todayCard(test, items, progress, now) {
+  const known = new Set(items.map((item) => item.id));
+  const due = dueIds(progress, now).filter((id) => known.has(id)).length;
+  const missed = missedIds(progress).filter((id) => known.has(id)).length;
+  const started = Object.keys(progress.skills).length > 0;
+  const days = daysUntilTest(progress, now);
+  const activity = week(progress, now);
+  const lead = !started
+    ? "Start with a mixed set. It samples skills from both sections, and your skill map fills in as you answer."
+    : due
+      ? `${due} ${due === 1 ? "question is" : "questions are"} due for review. Your set mixes them with skills you are still building.`
+      : "Nothing is due yet, so this set works on your newest and weakest skills.";
+  return `<section class="tp-today" aria-labelledby="tp-today-title">
+      <h2 id="tp-today-title">${started ? "Today’s set" : "Start here"}</h2>
+      <p>${esc(lead)}</p>
+      <div class="actions">${link(practicePath(test, "mode=smart"), "Start 10 questions", "btn")}${link(practicePath(test, "mode=smart&size=5"), "Only 5", "btn secondary")}${missed ? link(practicePath(test, "mode=missed"), `Redo ${missed} missed`, "btn secondary") : ""}</div>
+      ${started ? weekChart(activity) : ""}
+      <div class="tp-date-row"><label class="tp-date">Test date <input type="date" data-tp-test-date value="${esc(progress.testDate)}"></label>
+      <p class="muted" data-tp-date-note>${days === null ? "Reviews are spaced to end before it." : days === 0 ? "Today is the day. Good luck!" : `${days} ${days === 1 ? "day" : "days"} to go.`}</p></div>
   </section>`;
 }
 
-export function testPrepTestPage({ testPrep, test }) {
+// Learn a skill step by step, or answer whatever comes up.
+function waysIn(test, lessons) {
+  const skills = test.sections.flatMap((section) =>
+    section.domains.flatMap((domain) => domain.skills),
+  );
+  const done = skills.filter(
+    (skill) => lessonStatus(lessons, skill).state === "done",
+  ).length;
+  const full = fullReady(test);
+  const minutes = test.sections.reduce((sum, section) => sum + section.minutes, 0);
+  const rows = [
+    [
+      `/test-learn/${test.id}`,
+      "Lessons",
+      done
+        ? `${done} of ${skills.length} finished`
+        : `${skills.length} short ones, one for each skill`,
+    ],
+    [
+      practicePath(test, "mode=random"),
+      "Random problem",
+      "Answer one, see why, and get another",
+    ],
+    ...(full
+      ? [
+          [
+            practicePath(test, "mode=full"),
+            "Full practice test",
+            `${Math.floor(minutes / 60)} hours ${minutes % 60} minutes, with a break and a score estimate`,
+          ],
+        ]
+      : []),
+  ];
+  return `<ul class="link-rows tp-ways">${rows.map(([path, title, text]) => `<li><a href="#${esc(path)}"><strong>${title}</strong><span>${text}</span></a></li>`).join("")}</ul>`;
+}
+
+// What the student's own misses and times show. It appears once there is enough to say.
+function patternsCard(test, progress) {
+  const reasons = missReasonCounts(progress);
+  const total = reasons.reduce((sum, reason) => sum + reason.count, 0);
+  const paces = test.sections
+    .map((section) => ({ section, usual: usualPace(progress, section.id) }))
+    .filter((entry) => entry.usual !== null);
+  if (total < 3 && !paces.length) return "";
+  const top = reasons[0];
+  const misses =
+    total < 3
+      ? ""
+      : `<div class="tp-pattern"><h3>Why you miss questions</h3>
+      <ul class="tp-pattern-bars">${reasons.map((reason) => `<li><span>${esc(reason.label)}</span><i style="width:${Math.round((reason.count / top.count) * 100)}%" aria-hidden="true"></i><b>${reason.count}</b></li>`).join("")}</ul>
+      <p><strong>Work on this first:</strong> ${esc(top.plan)}</p></div>`;
+  const pace = paces.length
+    ? `<div class="tp-pattern"><h3>Your usual pace</h3>
+      <dl class="tp-pattern-pace">${paces
+        .map(({ section, usual }) => {
+          const target = targetPace(section);
+          const word =
+            usual <= target
+              ? "Within test-day time"
+              : `${usual - target} s over test-day time`;
+          return `<div><dt>${esc(section.title)}</dt><dd><strong>${usual} s</strong> a question <span class="muted">${word} (${target} s)</span></dd></div>`;
+        })
+        .join("")}</dl>
+      <p class="muted">Based on up to ${PACE_SAMPLE} recent questions. Get them right first, and then try a timed module.</p></div>`
+    : "";
+  return `<section class="tp-patterns" aria-labelledby="tp-patterns-title"><h2 id="tp-patterns-title">What your practice shows</h2><div class="tp-patterns-grid">${misses}${pace}</div></section>`;
+}
+const PACE_SAMPLE = 40;
+
+export function testPrepTestPage({
+  testPrep,
+  test,
+  items = [],
+  progress = emptyProgress(),
+  lessons = readLessons(null),
+  now = Date.now(),
+  transfer = {},
+}) {
   const scale = scaleLabel(test);
   const others = testPrep.tests.filter((item) => item.id !== test.id);
   return `<div class="container tp-page">${crumbs(test.title)}
-    <div class="page-intro"><p class="eyebrow">${esc(test.audience)}</p><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p></div>
-    <div class="tp-scale" role="note"><p><strong>Score scale:</strong> ${esc(scale.total)} total, ${esc(scale.section)} per section.</p><p class="muted">${esc(scaleNote(test))}</p></div>
-    ${fullTestCard(test)}
-    ${test.sections.map((section) => sectionBlock(test, section)).join("")}
-    <nav class="tp-other-tests" aria-label="Other tests"><p class="eyebrow">Other tests</p>${others.map((item) => link(`/test-prep/${item.id}`, esc(item.title), "text-link")).join("")}</nav>
+    <div class="page-intro tp-test-intro"><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
+      <p class="tp-scale" role="note">${esc(test.audience)}. Scored ${esc(scale.total)}, or ${esc(scale.section)} for each section. ${esc(scaleNote(test))}</p></div>
+    <div class="tp-top">${todayCard(test, items, progress, now)}${waysIn(test, lessons)}</div>
+    ${patternsCard(test, progress)}
+    ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
+    ${howItWorks()}
+    ${transferPanel(transfer)}
+    <nav class="tp-other-tests" aria-label="Other tests"><span>Other tests:</span>${others.map((item) => link(`/test-prep/${item.id}`, esc(item.title), "text-link")).join("")}</nav>
     ${notice(testPrep, test.sourceIds)}
   </div>`;
+}
+
+export function enhanceTestPage(root, store, repaint, setTransfer = () => {}) {
+  const stopTransfer = mountTransfer(root, (state) => {
+    store.reload();
+    setTransfer(state);
+    repaint();
+  });
+  const onChange = (event) => {
+    if (!event.target.matches?.("[data-tp-test-date]")) return;
+    store.setTestDate(event.target.value);
+    repaint();
+  };
+  root.addEventListener("change", onChange);
+  return () => {
+    stopTransfer();
+    root.removeEventListener("change", onChange);
+  };
+}
+
+const RESEARCH = [
+  [
+    "Answer first, read second.",
+    "Pulling an answer out of memory builds stronger memory than rereading does.",
+    "Dunlosky and others, 2013",
+    "https://scholars.duke.edu/publication/954654",
+  ],
+  [
+    "Spread it out.",
+    "Questions you get right come back after longer and longer gaps, sized to your test date.",
+    "Cepeda and others, 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+  ],
+  [
+    "Mix the skills.",
+    "Neighboring questions need different methods, so you practice choosing one, as you must on test day.",
+    "Rohrer and others, 2020",
+    "https://ies.ed.gov/ncee/wwc/Study/88770",
+  ],
+  [
+    "Study a worked example, then try one.",
+    "Skill guides walk you through the choices an expert makes before you go alone.",
+    "MIT Open Learning",
+    "https://openlearning.mit.edu/mit-faculty/research-based-learning-findings/worked-and-faded-examples",
+  ],
+];
+
+function howItWorks() {
+  return `<details class="tp-how"><summary>Why practice works this way</summary><ul>${RESEARCH.map(([title, text, label, url]) => `<li><strong>${esc(title)}</strong> ${esc(text)} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`).join("")}</ul></details>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -164,7 +384,7 @@ export function testPrepTestPage({ testPrep, test }) {
 
 const itemDomId = (item) => `tp-item-${item.id}`;
 const BLANK =
-  '<span class="tp-blank"><span class="visually-hidden">blank</span><span aria-hidden="true">______</span></span>';
+  '<span class="tp-blank"><span class="visually-hidden">blank</span><span aria-hidden="true">&nbsp;</span></span>';
 
 function citation(source) {
   return `${esc(source.author)}, <cite>${esc(source.title)}</cite> (${esc(source.publication)}, ${esc(source.year)})`;
@@ -175,14 +395,27 @@ function markLine(line, marks) {
   for (const { text, html } of marks) {
     if (!text || !line.includes(text)) continue;
     const [before, after] = line.split(text);
-    return `${markLine(before, marks)}${html(text)}${markLine(after, marks)}`;
+    // A mark after the blank stays on its line.
+    const tail = html(text) === BLANK ? after.match(/^[.,;:!?”’)]+/)?.[0] || "" : "";
+    const marked = tail
+      ? `<span class="tp-blank-end">${html(text)}${esc(tail)}</span>`
+      : html(text);
+    return `${markLine(before, marks)}${marked}${markLine(after.slice(tail.length), marks)}`;
   }
   return esc(line);
 }
 
 // Paragraphs split on blank lines; single line breaks are kept, for verse and
 // for bulleted notes.
-function paragraphs(text, { blank, underline } = {}) {
+function paragraphs(source, found = {}) {
+  const stored = String(source ?? "");
+  const curled = curlQuotes(stored);
+  const text = dashes(curled);
+  // The marked words are looked up in the stored text and then cut from the shown one.
+  const shown = (words) =>
+    words && dashes(curled.slice(stored.indexOf(words)).slice(0, words.length));
+  const blank = shown(found.blank);
+  const underline = shown(found.underline);
   const marks = [
     blank && { text: blank, html: () => BLANK },
     underline && {
@@ -397,7 +630,8 @@ function shapesSvg(figure) {
     .join("");
   const marks = (figure.rightAngles || [])
     .map((mark) => {
-      const size = 0.35;
+      // 13 units of the 360-unit drawing, whatever the figure’s own scale is.
+      const size = 13 / scale;
       const unit = (to) => {
         const dx = to[0] - mark.at[0];
         const dy = to[1] - mark.at[1];
@@ -469,7 +703,7 @@ function choicesView(item, state, locked, { eliminator = false, eliminated = [] 
         return `<div class="choice-row ${out ? "is-eliminated" : ""}"><label class="choice ${correct ? "correct" : wrong ? "incorrect" : ""}">
         <input type="radio" name="${esc(name)}" value="${esc(choice.id)}" data-tp-choice ${selected ? "checked" : ""} ${locked ? "disabled" : ""}>
         <span class="choice-letter" aria-hidden="true">${esc(choice.id)}</span>
-        <span><span class="visually-hidden">${esc(choice.id)}. ${out ? "Crossed out. " : ""}</span>${esc(choice.text)}</span>
+        <span><span class="visually-hidden">${esc(choice.id)}. ${out ? "Crossed out. " : ""}</span>${esc(keepShortMath(choice.text))}</span>
         ${mark ? `<span class="answer-mark">${mark}</span>` : ""}
       </label>${control}</div>`;
       })
@@ -538,6 +772,10 @@ export function itemView(
     total = null,
     eliminator = false,
     eliminated = [],
+    tag = "",
+    before = "",
+    after = "",
+    instant = false,
   } = {},
 ) {
   const checked = state.checked === true;
@@ -563,20 +801,27 @@ export function itemView(
         ? "Read the explanation, then continue."
         : item.format === "grid-in"
           ? "Type your answer, then check it."
-          : "Choose an answer, then check it.";
+          : instant
+            ? "Tap an answer to check it."
+            : "Choose an answer, then check it.";
+  // A tap already checks a choice. The button is for the keyboard and for typed answers.
+  const checkButton =
+    instant && item.format !== "grid-in" && !canCheck
+      ? ""
+      : `<button type="submit" class="btn" ${canCheck ? "" : "disabled"}>Check answer</button>`;
   const buttons =
     mode === "practice" && !checked
-      ? `<button type="submit" class="btn" ${canCheck ? "" : "disabled"}>Check answer</button>${footer || ""}`
+      ? `${checkButton}${footer || ""}`
       : (footer ??
         (mode === "practice"
           ? `<button type="button" class="btn secondary" data-tp-action="retry">Try again</button>`
           : ""));
-  return `<form class="question-card tp-item" id="${esc(itemDomId(item))}" data-tp-item="${esc(item.id)}" data-tp-mode="${esc(mode)}" novalidate>
-    <p class="question-meta">${esc(meta)}</p>
+  return `<form class="question-card tp-item" id="${esc(itemDomId(item))}" data-tp-item="${esc(item.id)}" data-tp-mode="${esc(mode)}" data-tp-section="${esc(item.sectionId || "")}" novalidate>
+    <p class="question-meta">${esc(meta)}${tag ? ` <span class="tp-tag">${esc(tag)}</span>` : ""}</p>
     ${passageView(item)}${tableView(item.table)}${figureView(item.figure)}
-    <${heading} id="${esc(itemDomId(item))}-stem" class="tp-stem">${esc(item.stem)}</${heading}>
+    <${heading} id="${esc(itemDomId(item))}-stem" class="tp-stem">${esc(keepShortMath(item.stem))}</${heading}>
     ${item.format === "grid-in" ? gridInView(item, state, locked, mode) : choicesView(item, state, locked, { eliminator, eliminated })}
-    ${mode === "test" ? "" : feedbackView(item, state)}
+    ${mode === "test" ? "" : feedbackView(item, state)}${checked ? after : before}
     <div class="question-actions"><p>${instruction}</p>
       <div class="question-action-buttons">${buttons}</div></div>
   </form>`;

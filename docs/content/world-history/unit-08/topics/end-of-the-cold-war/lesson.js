@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 8.8.
 
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-8-8",
@@ -62,6 +64,18 @@ export const lesson = {
           title: "Common trap",
           text: "The Cold War did not end only because of US pressure. Soviet economic problems, Gorbachev's choices, and protests in Eastern Europe were all essential.",
         },
+        order(
+          "The end of the Cold War",
+          "Tap the events in the order they happened.",
+          [
+            "Mikhail Gorbachev becomes the Soviet leader",
+            "Solidarity wins elections in Poland",
+            "The Berlin Wall opens",
+            "Germany is reunified",
+            "The Soviet Union dissolves",
+          ],
+          "The dates are 1985, June 1989, November 1989, 1990, and 1991. Reform at the center came first, and change in Eastern Europe came before the Soviet Union itself broke up.",
+        ),
       ],
       takeaway:
         "Popular revolutions and Soviet restraint ended communist rule in Eastern Europe.",

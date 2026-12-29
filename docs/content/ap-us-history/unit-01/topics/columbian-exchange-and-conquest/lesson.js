@@ -1,4 +1,5 @@
 // Original Page One lesson for CED Topic 1.4.
+import { sort } from "../../../../activities.js";
 import { section, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("1.4", {
@@ -26,6 +27,22 @@ export const lesson = topicLesson("1.4", {
           "Cause and effect",
           "Voyages carried crops to Europe, and Europe's food supply and population grew. Voyages also carried diseases to the Americas, and Native populations fell sharply.",
         ],
+        sort(
+          "Which way did it travel?",
+          "Each item crossed the Atlantic after 1492. Decide where it started.",
+          ["Began in the Americas", "Began in Afro-Eurasia"],
+          [
+            ["Maize", 0, "It became a major food source in Europe and Africa."],
+            ["Horses", 1, "They changed hunting and warfare on the Great Plains."],
+            ["Potatoes", 0, "They supported population growth in Europe."],
+            ["Wheat", 1, "Europeans brought it to the Americas."],
+            [
+              "Smallpox",
+              1,
+              "It killed huge numbers of Native people, who had no immunity.",
+            ],
+          ],
+        ),
       ],
       "The Exchange changed both hemispheres, but it did not affect them equally.",
     ),

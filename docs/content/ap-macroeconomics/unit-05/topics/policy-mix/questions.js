@@ -1,0 +1,151 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("5.1", [
+  question(
+    "same",
+    3,
+    "easy",
+    "An economy has a recessionary gap. Which pair of policies would both help to close it?",
+    [
+      [
+        "Lower taxes and higher interest rates",
+        "Higher interest rates shift AD to the left.",
+      ],
+      ["Lower taxes and lower interest rates", null],
+      [
+        "Lower government purchases and higher interest rates",
+        "Both shift AD to the left.",
+      ],
+      ["Higher taxes and lower interest rates", "Higher taxes shift AD to the left."],
+    ],
+    "A",
+    "Each one raises spending, so AD shifts right.",
+    "Both have to shift AD the same way.",
+  ),
+  question(
+    "rates",
+    2,
+    "easy",
+    "Why does a larger government deficit tend to raise interest rates?",
+    [
+      [
+        "The government prints money to pay for it.",
+        "Printing money would tend to lower rates at first.",
+      ],
+      ["The central bank is required to raise them.", "No such rule exists."],
+      ["People save more when taxes are cut.", "This would push rates down."],
+      ["The government borrows, so the demand for loans rises.", null],
+    ],
+    "B",
+    "More borrowing competes for the same savings.",
+    "How is a deficit paid for?",
+  ),
+  question(
+    "rates",
+    3,
+    "easy",
+    "The central bank lowers interest rates, and the government does nothing. What happens to interest rates and AD?",
+    [
+      ["Rates fall, and AD rises.", null],
+      ["Both fall.", "Lower rates raise spending."],
+      ["Rates rise, and AD falls.", "This is what a policy against inflation does."],
+      ["Both rise.", "The policy lowers rates."],
+    ],
+    "D",
+    "Cheaper borrowing raises investment and consumption.",
+    "How does monetary policy work?",
+  ),
+  question(
+    "rates",
+    3,
+    "medium",
+    "The government raises its purchases, and the central bank lowers interest rates. What happens to interest rates?",
+    [
+      [
+        "They rise, because of the purchases.",
+        "The central bank pushes them the other way.",
+      ],
+      [
+        "They fall, because of the central bank.",
+        "The purchases push them the other way.",
+      ],
+      ["The change cannot be known from this information.", null],
+      [
+        "They do not change, because the policies cancel.",
+        "They would cancel only if the two effects were equal.",
+      ],
+    ],
+    "A",
+    "Fiscal policy raises rates here, and monetary policy lowers them. The size of each is not given.",
+    "Do the two policies push rates in the same direction?",
+  ),
+  question(
+    "rates",
+    3,
+    "medium",
+    "The government cuts taxes while the central bank raises interest rates. What surely happens?",
+    [
+      ["AD shifts right.", "The higher rates push AD to the left."],
+      ["Unemployment falls.", "This depends on AD, which is unclear."],
+      ["The price level falls.", "This depends on AD too."],
+      ["Interest rates rise.", null],
+    ],
+    "B",
+    "The tax cut adds to borrowing, and the central bank raises rates. Both push rates up. The two policies push AD in opposite directions.",
+    "Find the variable on which the two policies agree.",
+  ),
+  question(
+    "mix",
+    2,
+    "medium",
+    "Two countries have the same real GDP. Country A has low taxes and high interest rates. Country B has high taxes and low interest rates. Which is likely to have more investment, and why?",
+    [
+      [
+        "A, because low taxes leave firms more money",
+        "High interest rates work against borrowing to invest.",
+      ],
+      ["B, because borrowing costs firms less", null],
+      [
+        "Neither, because real GDP is the same",
+        "The same total can be made of different parts.",
+      ],
+      ["A, because its AD is higher", "The two have the same real GDP."],
+    ],
+    "A",
+    "With low interest rates, more projects pay for themselves.",
+    "What do firms look at before they borrow?",
+  ),
+  question(
+    "same",
+    3,
+    "medium",
+    "Unemployment is below its natural rate, and prices are rising quickly. Which mix fits?",
+    [
+      [
+        "A tax cut and a purchase of bonds",
+        "Both raise AD, which would make inflation worse.",
+      ],
+      ["Higher transfers and a lower discount rate", "Both raise AD."],
+      ["A tax increase and higher interest rates", null],
+      ["More government purchases and lower interest on reserves", "Both raise AD."],
+    ],
+    "D",
+    "There is an inflationary gap, so both policies should shift AD to the left.",
+    "What kind of gap is this?",
+  ),
+  question(
+    "mix",
+    3,
+    "hard",
+    "The government cuts its spending and wants real GDP to stay the same. What should the central bank do, and what happens to investment?",
+    [
+      ["Lower rates, and investment rises", null],
+      ["Raise rates, and investment rises", "Higher rates do not raise investment."],
+      ["Lower rates, and investment falls", "Lower rates make firms invest more."],
+      ["Raise rates, and investment falls", "This would lower real GDP even more."],
+    ],
+    "D",
+    "The cut shifts AD left. Lower rates raise investment and shift AD back, so the mix of spending moves from G to I.",
+    "G has fallen. Which letter can take its place?",
+  ),
+]);

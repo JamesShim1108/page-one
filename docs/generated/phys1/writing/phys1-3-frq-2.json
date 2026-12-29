@@ -1,0 +1,448 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "phys1",
+    "title": "AP Physics 1",
+    "shortTitle": "AP Physics 1",
+    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "status": "ready",
+    "period": "Motion, forces, and energy",
+    "subject": "Science",
+    "order": 17,
+    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "phys1-3",
+    "courseId": "phys1",
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "period": "AP Exam weighting 18–23%",
+    "status": "ready",
+    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "quizzes": [
+      {
+        "id": "phys1-3-practice",
+        "courseId": "phys1",
+        "unitId": "phys1-3",
+        "title": "Unit 3 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q04"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q06"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q07"
+            ]
+          },
+          {
+            "topicId": "phys1-3-1",
+            "questionIds": [
+              "phys1-3-1-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-2",
+            "questionIds": [
+              "phys1-3-2-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-3",
+            "questionIds": [
+              "phys1-3-3-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-4",
+            "questionIds": [
+              "phys1-3-4-q08"
+            ]
+          },
+          {
+            "topicId": "phys1-3-5",
+            "questionIds": [
+              "phys1-3-5-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "phys1-3-1-quiz",
+        "title": "Translational Kinetic Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-2-quiz",
+        "title": "Work topic quiz"
+      },
+      {
+        "id": "phys1-3-3-quiz",
+        "title": "Potential Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-4-quiz",
+        "title": "Conservation of Energy topic quiz"
+      },
+      {
+        "id": "phys1-3-5-quiz",
+        "title": "Power topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "phys1-3-1",
+      "courseId": "phys1",
+      "unitId": "phys1-3",
+      "order": 1,
+      "code": "3.1",
+      "title": "Translational Kinetic Energy",
+      "period": "Unit 3",
+      "status": "ready",
+      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "phys1-3-frq-1",
+        "title": "Launched by a spring",
+        "partCount": 5,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "phys1-3-frq-2",
+        "title": "How rough is the board?",
+        "partCount": 6,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "phys1-3-frq-2",
+    "version": 1,
+    "courseId": "phys1",
+    "unitId": "phys1-3",
+    "exerciseType": "frq",
+    "promptTitle": "Experimental design and analysis, 10 points",
+    "instructions": "The exam gives you 95 minutes for four questions. Allow about 24 minutes for each one. A calculator and the equation sheet are allowed. Use g = 10 m/s². Draw on paper, and describe your drawing here.",
+    "note": "Original practice question in the AP Physics 1 free-response format (10 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Data for part (c)",
+        "columns": [
+          "Starting height h (m)",
+          "Sliding distance d (m)"
+        ],
+        "rows": [
+          [
+            "0.10",
+            "0.24"
+          ],
+          [
+            "0.20",
+            "0.51"
+          ],
+          [
+            "0.30",
+            "0.76"
+          ],
+          [
+            "0.40",
+            "0.99"
+          ],
+          [
+            "0.50",
+            "1.26"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Start from a principle",
+        "text": "Name the law or definition that you use, or begin with an equation from the sheet."
+      },
+      {
+        "label": "Keep the symbols",
+        "text": "Solve with letters first, and put in the numbers at the end."
+      },
+      {
+        "label": "Say why",
+        "text": "A claim earns little by itself. Link it to an equation, a graph, or a law."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a1",
+        "label": "Part (a) (i)",
+        "prompt": "(a) (i) Describe a procedure to collect data for this purpose. Name the quantities that you measure and the tools that you use.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "friction",
+            "label": "When friction acts"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": "Part (a) (ii)",
+        "prompt": "(a) (ii) Give one step that makes the result less uncertain, and say why it helps.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "friction",
+            "label": "When friction acts"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Use energy to show how d is related to h.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "friction",
+            "label": "When friction acts"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Plot d against h, and draw a line of best fit. Give the slope of your line.",
+        "required": true,
+        "rows": 8,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-2",
+            "sectionId": "theorem",
+            "label": "The work–energy theorem"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Part (c) (ii)",
+        "prompt": "(c) (ii) Use your slope to calculate μ_k.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-2-7",
+            "sectionId": "kinetic",
+            "label": "Kinetic friction"
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": "Part (d) (i)",
+        "prompt": "(d) (i) The students repeat the experiment with a heavier block of the same material. Will the slope of the graph change? Justify your answer.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Show your steps with units, or explain in one or two sentences.",
+        "review": [
+          {
+            "topicId": "phys1-3-4",
+            "sectionId": "friction",
+            "label": "When friction acts"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a1-p1",
+        "field": "a1",
+        "label": "(a) (i) Measurements",
+        "points": 1,
+        "guidance": "Earn the point for measuring the starting height and the sliding distance with a meterstick."
+      },
+      {
+        "id": "a1-p2",
+        "field": "a1",
+        "label": "(a) (i) Several heights",
+        "points": 1,
+        "guidance": "Earn the point for using several different starting heights."
+      },
+      {
+        "id": "a2-p1",
+        "field": "a2",
+        "label": "(a) (ii) Step with a reason",
+        "points": 1,
+        "guidance": "Earn the point for a sensible step, such as repeating each height and averaging, with a reason, such as that random differences between trials partly cancel."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Energy equation",
+        "points": 1,
+        "guidance": "Earn the point for mgh = μ_k mgd, or an equal statement."
+      },
+      {
+        "id": "b1-p2",
+        "field": "b1",
+        "label": "(b) (i) Relation",
+        "points": 1,
+        "guidance": "Earn the point for d = h/μ_k."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Graph",
+        "points": 1,
+        "guidance": "Earn the point for axes with labels, units, and an even scale, and all five points in the right places."
+      },
+      {
+        "id": "c1-p2",
+        "field": "c1",
+        "label": "(c) (i) Line",
+        "points": 1,
+        "guidance": "Earn the point for a straight line that follows the trend of the points."
+      },
+      {
+        "id": "c1-p3",
+        "field": "c1",
+        "label": "(c) (i) Slope",
+        "points": 1,
+        "guidance": "Earn the point for a slope of about 2.5, found from two points on the line."
+      },
+      {
+        "id": "c2-p1",
+        "field": "c2",
+        "label": "(c) (ii) Coefficient",
+        "points": 1,
+        "guidance": "Earn the point for the inverse of the slope, about 0.40."
+      },
+      {
+        "id": "d1-p1",
+        "field": "d1",
+        "label": "(d) (i) No change, with a reason",
+        "points": 1,
+        "guidance": "Earn the point for saying that the slope stays the same because the mass cancels in mgh = μ_k mgd."
+      }
+    ],
+    "modelResponse": "(a) (i) Hold the block at rest at a height h above the board, and measure h with a meterstick. Let it go, and measure the distance d from the start of the board to the place where the block stops. Repeat with at least five heights.\n\n(a) (ii) Repeat each height three times and use the average of d. Random differences between the trials partly cancel.\n\n(b) (i) All of the potential energy at the start is dissipated by friction: mgh = μ_k mgd. The mass and g cancel, so d = h/μ_k.\n\n(c) (i) The points lie close to a straight line through the origin. From the points (0, 0) and (0.50, 1.25) on the line, the slope is 1.25 ÷ 0.50 = 2.5.\n\n(c) (ii) The slope is 1/μ_k, so μ_k = 1 ÷ 2.5 = 0.40.\n\n(d) (i) The slope will not change. The heavier block starts with more energy, and the friction on it is larger by the same factor. The mass cancels.",
+    "alternateModel": "You may plot h against d. Then the slope is μ_k itself, about 0.40.",
+    "commonErrors": [
+      "Taking the slope itself as μ_k when d is on the vertical axis.",
+      "Changing the mass and the height at the same time.",
+      "Using two of the measured points for the slope when they are not on the line."
+    ],
+    "title": "How rough is the board?",
+    "headline": "Use energy to plan an experiment that measures friction.",
+    "prompt": "A block slides down a curved, smooth track from a height h and then moves onto a level, rough board. It slides a distance d along the board before it stops. Students want to find the coefficient of kinetic friction μ_k between the block and the board."
+  }
+}

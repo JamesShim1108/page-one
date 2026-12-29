@@ -1,5 +1,7 @@
 // Original Page One lesson for CED Topic 7.6.
 
+import { order } from "../../../../activities.js";
+
 export const lesson = {
   schemaVersion: 1,
   id: "world-7-6",
@@ -61,6 +63,18 @@ export const lesson = {
           title: "Common trap",
           text: "World War II began in Asia before 1939. Japan's war in China started in 1937.",
         },
+        order(
+          "The road to World War II",
+          "Tap the events in the order they happened.",
+          [
+            "Japan seizes Manchuria",
+            "Hitler becomes chancellor of Germany",
+            "Japan invades China",
+            "Britain and France give in to Hitler at Munich",
+            "Germany invades Poland",
+          ],
+          "The dates are 1931, 1933, 1937, 1938, and 1939. Aggression that went unchecked made the next act more likely.",
+        ),
       ],
       takeaway: "Unchecked aggression in Europe and Asia produced a global war.",
       sourceIds: ["ced-topic-7-6"],

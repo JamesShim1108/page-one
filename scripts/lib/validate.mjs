@@ -244,6 +244,11 @@ export function validateBlocks(
         requireValue(assets.has(block.assetId), at, `unknown image ${block.assetId}`);
         requireText(block.alt, at);
         requireText(block.caption, at);
+        // "Look closer": a question to answer from the picture before reading on.
+        if (block.look !== undefined) {
+          requireText(block.look.ask, at);
+          requireText(block.look.answer, at);
+        }
         break;
       case "source":
         // A quoted or written passage used as stimulus. Primary and secondary
@@ -255,7 +260,23 @@ export function validateBlocks(
           `source block sourceType must be one of ${[...SOURCE_BLOCK_TYPES].join(", ")}`,
         );
         requireText(block.attribution, at);
+        // "kind" replaces the label "Primary source" where that would read oddly, as
+        // for a short story. A Page One passage still has to say who wrote it.
+        if (block.kind !== undefined) {
+          requireText(block.kind, at);
+          requireValue(
+            block.sourceType !== "original" || block.kind.includes("Written by Page One"),
+            at,
+            "an original passage's kind must say Written by Page One",
+          );
+        }
         validateSourceMedium(block, assets, at);
+        requireValue(
+          block.verse === undefined ||
+            (block.verse === true && block.text.includes("\n")),
+          at,
+          "verse must be true and mark a text with line breaks",
+        );
         if (block.sourceType !== "original") requireText(block.citation, at);
         if (block.note !== undefined) requireText(block.note, at);
         // Provenance: a source record ID for quotations, or the CED key concept
@@ -277,12 +298,57 @@ export function validateBlocks(
           );
         }
         break;
+      case "sort":
+        [block.title, block.prompt].forEach((text) => requireText(text, at));
+        requireValue(block.bins?.length >= 2, at, "a sort needs two or more groups");
+        requireValue(block.items?.length >= 4, at, "a sort needs four or more examples");
+        for (const item of block.items) {
+          requireText(item.text, at);
+          requireText(item.why, at);
+          requireValue(Boolean(block.bins[item.bin]), at, `no group for "${item.text}"`);
+        }
+        requireValue(
+          block.bins.every((_, index) => block.items.some((item) => item.bin === index)),
+          at,
+          "every group needs an example",
+        );
+        break;
+      case "order":
+        [block.title, block.prompt, block.why].forEach((text) => requireText(text, at));
+        requireValue(block.steps?.length >= 3, at, "an order activity needs three steps");
+        block.steps.forEach((step) => requireText(step, at));
+        break;
+      case "map":
+        validateMap(block, at);
+        break;
       case "graph":
         validateGraph(block, at);
         break;
       default:
         throw new Error(`${at}: unsupported block type ${block.type}`);
     }
+  }
+}
+
+// Route maps come from routeMap() in docs/content/maps. The quiz shows a place's
+// clue as the question, so a clue must not give the name away.
+export function validateMap(block, at) {
+  for (const field of ["title", "caption", "alt", "land"]) requireText(block[field], at);
+  requireValue(block.routes?.length > 0, at, "a map needs routes");
+  requireValue(block.places?.length >= 4, at, "a map quiz needs at least four places");
+  for (const place of block.places) {
+    requireText(place.name, at);
+    requireText(place.clue, at);
+    requireValue(
+      !place.clue.toLowerCase().includes(place.name.toLowerCase()),
+      at,
+      `the clue for ${place.name} contains its name`,
+    );
+    requireValue(
+      place.x >= 0 && place.x <= block.width && place.y >= 0 && place.y <= block.height,
+      at,
+      `${place.name} is outside the map`,
+    );
   }
 }
 
@@ -789,15 +855,17 @@ export function validateWriting(
       new Set(),
       options,
     );
-    // Free-response math questions give tables and definitions instead of excerpts.
+    // Free-response questions can also give tables, graphs, and definitions.
     for (const block of quiz.stimulusBlocks)
       requireValue(
         quiz.exerciseType === "frq"
-          ? ["paragraph", "table", "list", "callout", "graph"].includes(block.type)
+          ? ["paragraph", "table", "list", "callout", "graph", "source"].includes(
+              block.type,
+            )
           : block.type === "source",
         location,
         quiz.exerciseType === "frq"
-          ? "FRQ stimulusBlocks must be paragraphs, tables, lists, callouts, or graphs"
+          ? "FRQ stimulusBlocks must be passages, paragraphs, tables, lists, callouts, or graphs"
           : "writing stimulusBlocks must be source excerpts",
       );
   }
@@ -842,6 +910,25 @@ export function validateWriting(
     }
   }
 }
+
+// Points for one free-response question on each AP Exam, from College Board exam pages.
+const FRQ_POINTS = {
+  precalculus: [6],
+  calcab: [9],
+  calcbc: [9],
+  chem: [10, 4],
+  apes: [10],
+  psych: [7],
+  macro: [10, 5],
+  micro: [10, 5],
+  phys1: [10, 12, 8],
+  bio: [9, 4],
+  gov: [3, 4, 6],
+  stats: [10],
+  hug: [7],
+  lang: [6],
+  lit: [6],
+};
 
 function validateTypedWriting(
   quiz,
@@ -987,9 +1074,14 @@ function validateTypedWriting(
       );
   }
   if (quiz.exerciseType === "frq") {
-    // AP Precalculus free-response questions are each worth 6 points.
     const total = quiz.rubric.reduce((sum, criterion) => sum + criterion.points, 0);
-    requireValue(total === 6, location, `an FRQ rubric totals 6 points, not ${total}`);
+    const allowed = FRQ_POINTS[quiz.courseId];
+    requireValue(allowed, location, `add ${quiz.courseId} to FRQ_POINTS`);
+    requireValue(
+      allowed.includes(total),
+      location,
+      `an FRQ rubric totals ${allowed.join(" or ")} points here, not ${total}`,
+    );
     quiz.rubric.forEach((criterion) =>
       requireValue(
         quiz.responseFields.some((field) => field.id === criterion.field),

@@ -1,0 +1,549 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-6",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Nuclear Power",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Split one atom, and it sets free the particles that split the next."
+  },
+  "framework": null,
+  "contentRevision": "a98edfa24543fbbd",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "apes-6-6",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Nuclear Power",
+    "period": "Unit 6",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the science.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "apes-6-6-nuclear-fission",
+        "topicId": "apes-6-6",
+        "term": "Nuclear fission",
+        "definition": "The splitting of the nucleus of an atom, which releases a great deal of heat."
+      },
+      {
+        "id": "apes-6-6-uranium-235",
+        "topicId": "apes-6-6",
+        "term": "Uranium-235",
+        "definition": "The form of uranium that is split in most nuclear power plants."
+      },
+      {
+        "id": "apes-6-6-control-rod",
+        "topicId": "apes-6-6",
+        "term": "Control rod",
+        "definition": "A rod that absorbs neutrons to slow a nuclear reaction."
+      },
+      {
+        "id": "apes-6-6-half-life",
+        "topicId": "apes-6-6",
+        "term": "Half-life",
+        "definition": "The time that it takes for half of a radioactive sample to decay."
+      },
+      {
+        "id": "apes-6-6-radioactive-waste",
+        "topicId": "apes-6-6",
+        "term": "Radioactive waste",
+        "definition": "Used fuel and other material that gives off radiation."
+      }
+    ],
+    "sections": [
+      {
+        "id": "fission",
+        "title": "How it works",
+        "conceptTitle": "How it works",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Inside a nuclear plant",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "A neutron strikes an atom of uranium-235.",
+              "The atom splits and releases heat and more neutrons.",
+              "Those neutrons split more atoms.",
+              "The heat turns water into steam.",
+              "The steam spins a turbine, which turns a generator."
+            ],
+            "why": "From the fourth step on, this is the same as a coal plant."
+          },
+          {
+            "type": "table",
+            "caption": "Parts of a reactor",
+            "columns": [
+              "Part",
+              "Job"
+            ],
+            "rows": [
+              [
+                "Fuel rods",
+                "hold the uranium-235"
+              ],
+              [
+                "Control rods",
+                "absorb neutrons to slow or stop the reaction"
+              ],
+              [
+                "Coolant, often water",
+                "carries heat away from the core"
+              ],
+              [
+                "Containment building",
+                "keeps radiation in if something goes wrong"
+              ]
+            ]
+          }
+        ],
+        "takeaway": "Fission makes the heat. Steam does the work."
+      },
+      {
+        "id": "halflife",
+        "title": "Half-life",
+        "conceptTitle": "Half-life",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "What is left of 100 g after each half-life",
+            "alt": "A curve that falls quickly and then slowly. It passes through 100 g at 0, 50 at 1 half-life, 25 at 2, 12.5 at 3, and about 6 at 4.",
+            "window": {
+              "x": [
+                0,
+                5
+              ],
+              "y": [
+                0,
+                110
+              ]
+            },
+            "axisLabels": {
+              "x": "half-lives",
+              "y": "grams left"
+            },
+            "ticks": {
+              "x": 1,
+              "y": 25
+            },
+            "functions": [
+              {
+                "expr": "100*0.5^x"
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  50
+                ],
+                "label": "50",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  2,
+                  25
+                ],
+                "label": "25",
+                "position": "ne"
+              },
+              {
+                "at": [
+                  3,
+                  12.5
+                ],
+                "label": "12.5",
+                "position": "ne"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A radioactive element gives off radiation as its nuclei change. Its half-life is the time that it takes for half of it to decay. After each half-life, half of what is left remains."
+          },
+          {
+            "type": "paragraph",
+            "text": "Suppose that a sample of 80 g has a half-life of 5 years. After 15 years, 15 ÷ 5 = 3 half-lives have passed: 80 → 40 → 20 → 10 g."
+          },
+          {
+            "type": "callout",
+            "title": "It never “runs out” in two half-lives",
+            "text": "After one half-life, half is left. After two, a quarter is left, and not zero."
+          }
+        ],
+        "takeaway": "Halve what is left, and not what you started with."
+      },
+      {
+        "id": "judge",
+        "title": "Clean air, dangerous waste",
+        "conceptTitle": "Clean air, dangerous waste",
+        "blocks": [
+          {
+            "type": "sort",
+            "title": "Benefit or problem?",
+            "prompt": "Sort each fact about nuclear power.",
+            "bins": [
+              "Benefit",
+              "Problem"
+            ],
+            "items": [
+              {
+                "text": "It releases no air pollutants while it runs.",
+                "bin": 0,
+                "why": "Fission does not burn anything."
+              },
+              {
+                "text": "Used fuel stays radioactive for thousands of years.",
+                "bin": 1,
+                "why": "It has to be stored safely for longer than any country has existed."
+              },
+              {
+                "text": "It returns warm water to a river.",
+                "bin": 1,
+                "why": "This is thermal pollution, as in a coal plant."
+              },
+              {
+                "text": "A small amount of fuel makes a great deal of electricity.",
+                "bin": 0,
+                "why": "Fission releases far more energy than burning does."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Three accidents to know",
+            "columns": [
+              "Place and year",
+              "What happened"
+            ],
+            "rows": [
+              [
+                "Three Mile Island, Pennsylvania, 1979",
+                "part of the core melted, and a small amount of radiation was released"
+              ],
+              [
+                "Chernobyl, Ukraine, 1986",
+                "an explosion and fire spread radiation over much of Europe"
+              ],
+              [
+                "Fukushima, Japan, 2011",
+                "a tsunami cut off the power that cooled the reactors"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Uranium is mined and limited, so nuclear power is nonrenewable."
+          }
+        ],
+        "takeaway": "Low carbon, long-lived waste, rare but serious accidents."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "Work backward",
+        "body": "A sample of waste gives off 1/32 of the radiation that it once did. Its half-life is 30 years.",
+        "transferQuestion": "How long has it been stored?",
+        "feedback": "1/32 is 1/2 multiplied by itself five times, so five half-lives have passed. 5 × 30 = 150 years."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-6",
+      "albert-6",
+      "princeton-8"
+    ],
+    "summary": "Split one atom, and it sets free the particles that split the next.",
+    "minutes": 8,
+    "learningGoals": [
+      "ENG-3.G Describe the use of nuclear energy in power generation.",
+      "ENG-3.H Describe the effects of the use of nuclear energy on the environment."
+    ],
+    "bigIdea": "A nuclear plant boils water with heat from splitting uranium. It adds little carbon to the air and leaves waste that must be guarded for thousands of years.",
+    "context": "Free-response questions on this topic often ask about the parts of a reactor, its waste, and its warm water. This lesson covers all three."
+  },
+  "bankPath": "apes/banks/apes-6-6.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Environmental Science Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-environmental-science-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, and essential knowledge."
+    },
+    {
+      "id": "fiveable-6",
+      "label": "Fiveable: AP Environmental Science Unit 6 review",
+      "url": "https://fiveable.me/apes/unit-6",
+      "note": "Checked for common mistakes and for the topics that students miss most, such as hydrogen fuel cells and fuel types."
+    },
+    {
+      "id": "albert-6",
+      "label": "Albert: AP Environmental Science Unit 6 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-environmental-science-unit-6-cheat-sheet/",
+      "note": "Checked for coverage of the unit’s 13 topics, for shares of world energy use, and for energy calculations."
+    },
+    {
+      "id": "princeton-8",
+      "label": "The Princeton Review: AP Environmental Science, energy drill",
+      "url": "https://content.randomhouse.com/assets/9780525568629/pdfs/Chapter_8_Drill.pdf",
+      "note": "Checked for the terms and skills that its practice questions test. No questions are reproduced."
+    }
+  ],
+  "assets": {}
+}

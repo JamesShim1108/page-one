@@ -1,5 +1,5 @@
-// Checks every quoted run in each course's excerpts.js (World History and
-// AP U.S. History) against the full text of its edition. The source texts are not stored in this
+// Checks every quoted run in each course's excerpts.js (World History, AP U.S.
+// History, AP English Language, and AP English Literature) against the full text of its edition. The source texts are not stored in this
 // repository; pass a folder containing the files listed in
 // scripts/lib/excerpt-sources.mjs.
 // Project Gutenberg texts can be downloaded from gutenberg.org (or the
@@ -12,6 +12,8 @@ import { access, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { excerpts as worldExcerpts } from "../docs/content/world-history/excerpts.js";
 import { excerpts as apushExcerpts } from "../docs/content/ap-us-history/excerpts.js";
+import { excerpts as langExcerpts } from "../docs/content/ap-english-language/excerpts.js";
+import { excerpts as litExcerpts } from "../docs/content/ap-english-literature/excerpts.js";
 import { excerptSourceFor } from "./lib/excerpt-sources.mjs";
 
 const folder = process.argv[2];
@@ -77,8 +79,16 @@ const royOcrCorrections = [
   ["the Govern- ment, it will", "the Government, it will"],
 ];
 const mexicoOcrCorrections = [["¬ ", ""]];
+// The edition sets the first word of each poem in capitals.
+const frostCapitals = [
+  ["WHEN the wind works against us", "When the wind works against us"],
+];
+
+const hardyCapitals = [["HAD he and I but met", "Had he and I but met"]];
 
 const corrections = {
+  "hardy-man-killed": hardyCapitals,
+  "frost-storm-": frostCapitals,
   "battuta-": gibbOcrCorrections,
   "zhao-": zhaoOcrCorrections,
   "barani-": baraniOcrCorrections,
@@ -89,6 +99,8 @@ const corrections = {
 
 function normalize(text) {
   return text
+    .replace(/ {3,}_?\d+(?=\r?\n)/g, "") // Line numbers beside a poem
+    .replace(/\n\s*\d\.\s*\n/g, "\n") // Stanza numbers
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')
     .replace(/\s+/g, " ")
@@ -134,9 +146,12 @@ let runs = 0;
 const skipped = [];
 // Images and data tables have no quoted text to check; their provenance is the
 // asset manifest or the table's citation.
-const quoted = [...Object.values(worldExcerpts), ...Object.values(apushExcerpts)].filter(
-  (excerpt) => excerpt.sourceType !== "original" && (excerpt.medium || "text") === "text",
-);
+const quoted = [worldExcerpts, apushExcerpts, langExcerpts, litExcerpts]
+  .flatMap(Object.values)
+  .filter(
+    (excerpt) =>
+      excerpt.sourceType !== "original" && (excerpt.medium || "text") === "text",
+  );
 for (const excerpt of quoted) {
   let restored = excerpt.text;
   for (const edit of excerpt.edits || []) {

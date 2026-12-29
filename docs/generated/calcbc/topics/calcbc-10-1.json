@@ -1,0 +1,692 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 1,
+    "code": "10.1",
+    "title": "Defining Convergent and Divergent Infinite Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+  },
+  "framework": null,
+  "contentRevision": "4afd6c80a879b5d7",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-1",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 1,
+    "code": "10.1",
+    "title": "Defining Convergent and Divergent Infinite Series",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-1-infinite-series",
+        "topicId": "calcbc-10-1",
+        "term": "Infinite series",
+        "definition": "A sum of infinitely many terms, written Σ[n = 1, ∞] aₙ."
+      },
+      {
+        "id": "calcbc-10-1-partial-sum",
+        "topicId": "calcbc-10-1",
+        "term": "Partial sum",
+        "definition": "Sₙ, the sum of the first n terms."
+      },
+      {
+        "id": "calcbc-10-1-converge",
+        "topicId": "calcbc-10-1",
+        "term": "Converge",
+        "definition": "To approach a finite limit. A series converges when its partial sums do."
+      },
+      {
+        "id": "calcbc-10-1-diverge",
+        "topicId": "calcbc-10-1",
+        "term": "Diverge",
+        "definition": "To fail to converge, by growing without limit or by never settling."
+      }
+    ],
+    "sections": [
+      {
+        "id": "partial",
+        "title": "Keep a running total",
+        "conceptTitle": "Keep a running total",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Eat half of a pizza. Then eat half of what is left, and half of what is left after that. The pieces are 1/2, 1/4, 1/8, and so on. You never finish, but you never eat more than one pizza."
+          },
+          {
+            "type": "table",
+            "caption": "The running total of 1/2 + 1/4 + 1/8 + ⋯",
+            "columns": [
+              "n",
+              "Term aₙ",
+              "Partial sum Sₙ"
+            ],
+            "rows": [
+              [
+                "1",
+                "1/2",
+                "1/2"
+              ],
+              [
+                "2",
+                "1/4",
+                "3/4"
+              ],
+              [
+                "3",
+                "1/8",
+                "7/8"
+              ],
+              [
+                "4",
+                "1/16",
+                "15/16"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The partial sum Sₙ is the sum of the first n terms. Here Sₙ = 1 − 1/2ⁿ, and its limit is 1. So the series converges, and its sum is 1."
+          }
+        ],
+        "takeaway": "Sₙ is the total after n terms."
+      },
+      {
+        "id": "meaning",
+        "title": "Converge or diverge?",
+        "conceptTitle": "Converge or diverge?",
+        "blocks": [
+          {
+            "type": "graph",
+            "caption": "Partial sums of three series",
+            "alt": "Dots show partial sums for n from 1 to 8. One set rises quickly toward the dashed line y = 1. A second set keeps climbing slowly past 2.7. A third set jumps back and forth between −1 and 0.",
+            "window": {
+              "x": [
+                0,
+                9
+              ],
+              "y": [
+                -1.6,
+                3.4
+              ]
+            },
+            "height": 300,
+            "ticks": {
+              "x": 1,
+              "y": 1
+            },
+            "axisLabels": {
+              "x": "n",
+              "y": "Sₙ"
+            },
+            "interactive": false,
+            "asymptotes": [
+              {
+                "y": 1
+              }
+            ],
+            "points": [
+              {
+                "at": [
+                  1,
+                  0.5
+                ]
+              },
+              {
+                "at": [
+                  2,
+                  0.75
+                ]
+              },
+              {
+                "at": [
+                  3,
+                  0.875
+                ]
+              },
+              {
+                "at": [
+                  4,
+                  0.9375
+                ]
+              },
+              {
+                "at": [
+                  5,
+                  0.969
+                ]
+              },
+              {
+                "at": [
+                  6,
+                  0.984
+                ]
+              },
+              {
+                "at": [
+                  7,
+                  0.992
+                ]
+              },
+              {
+                "at": [
+                  8,
+                  0.996
+                ],
+                "label": "Σ 1/2ⁿ",
+                "position": "s"
+              },
+              {
+                "at": [
+                  2,
+                  1.5
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  3,
+                  1.833
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  4,
+                  2.083
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  5,
+                  2.283
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  6,
+                  2.45
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  7,
+                  2.593
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  8,
+                  2.718
+                ],
+                "open": true,
+                "label": "Σ 1/n",
+                "position": "n"
+              },
+              {
+                "at": [
+                  1,
+                  -1
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  3,
+                  -1
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  5,
+                  -1
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  6,
+                  0
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  7,
+                  -1
+                ],
+                "open": true
+              },
+              {
+                "at": [
+                  8,
+                  0
+                ],
+                "open": true
+              },
+              {
+                "mark": false,
+                "at": [
+                  7,
+                  -1
+                ],
+                "label": "Σ (−1)ⁿ",
+                "position": "s"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The first series settles down to 1. The second grows without limit, although slowly. The third never settles. Only the first one converges."
+          },
+          {
+            "type": "sort",
+            "title": "Does the series converge?",
+            "prompt": "You are given a formula for the partial sums.",
+            "bins": [
+              "Converges",
+              "Diverges"
+            ],
+            "items": [
+              {
+                "text": "Sₙ = 5 − 2/n",
+                "bin": 0,
+                "why": "The limit is 5."
+              },
+              {
+                "text": "Sₙ = n/4",
+                "bin": 1,
+                "why": "It grows without limit."
+              },
+              {
+                "text": "Sₙ = 3 + (−1)ⁿ",
+                "bin": 1,
+                "why": "It jumps between 2 and 4."
+              },
+              {
+                "text": "Sₙ = (6n + 1)/(2n)",
+                "bin": 0,
+                "why": "The limit is 3."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "Two lists, two limits",
+            "text": "Do not mix up aₙ, the terms, with Sₙ, the totals. For the pizza, aₙ goes to 0, and Sₙ goes to 1. The sum is the limit of Sₙ."
+          }
+        ],
+        "takeaway": "The sum is the limit of the totals."
+      },
+      {
+        "id": "telescoping",
+        "title": "A sum that folds up",
+        "conceptTitle": "A sum that folds up",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a few series, almost everything cancels. Write out 1/n − 1/(n + 1): (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) + ⋯. After n terms, only 1 − 1/(n + 1) is left. The limit is 1."
+          },
+          {
+            "type": "order",
+            "title": "Find the sum of Σ[n = 1, ∞] (1/n − 1/(n + 1))",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Write out the first few terms.",
+              "Cancel the parts that add up to 0.",
+              "Write what is left: Sₙ = 1 − 1/(n + 1).",
+              "Take the limit as n → ∞: the sum is 1."
+            ],
+            "why": "This is one of the few times that you can find a formula for Sₙ."
+          }
+        ],
+        "takeaway": "Write it out, and cancel."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Exam skill",
+        "title": "From totals back to terms",
+        "body": "Suppose that Sₙ = 4 − 1/n.",
+        "transferQuestion": "How would you find the third term, a₃?",
+        "feedback": "Subtract two totals: a₃ = S₃ − S₂ = (4 − 1/3) − (4 − 1/2) = 1/6. In general, aₙ = Sₙ − Sₙ₋₁."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total.",
+    "minutes": 7,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "A series converges to S when its partial sums have the limit S.",
+    "context": "An improper integral adds up infinitely many slices. A series adds up infinitely many numbers, one after another, and the idea is the same: stop early, and then take a limit."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-1.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

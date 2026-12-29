@@ -1,5 +1,12 @@
-// Unit metadata. The number, title, and period match the CED (see ../ced.js);
-// the build checks them. Add topic folders under topics/ as content is written.
+// Unit metadata and unit-level question selections. The number, title, and
+// period match the CED (see ../ced.js); the build checks them. Topic order comes
+// from each lesson's order field.
+import { practiceSet, practiceTest } from "../kit.js";
+
+const mixed = (code, ids) => ({
+  topicId: `apush-${code.replace(".", "-")}`,
+  questionIds: ids.map((id) => `apush-${code.replace(".", "-")}-${id}`),
+});
 
 export const unit = {
   schemaVersion: 1,
@@ -8,5 +15,33 @@ export const unit = {
   number: 9,
   title: "Period 9",
   period: "1980–present",
-  status: "soon",
+  status: "ready",
+  description:
+    "Reagan, the end of the Cold War, the internet, and September 11: a conservative turn at home and a search for a new role abroad.",
+  quizzes: [
+    {
+      id: "apush-9-practice",
+      courseId: "apush",
+      unitId: "apush-9",
+      title: "Unit 9 practice",
+      quizType: "unit",
+      selections: [
+        mixed("9.2", ["q01", "q03", "q05"]),
+        mixed("9.3", ["q02", "q03", "q05"]),
+        mixed("9.4", ["q03", "q04"]),
+        mixed("9.5", ["q01", "q04", "q07"]),
+        mixed("9.6", ["q02", "q03", "q05"]),
+        mixed("9.1", ["q03", "q04"]),
+        mixed("9.7", ["q02", "q05"]),
+      ],
+    },
+    // The Practice Test mirrors the AP multiple-choice section: one selection
+    // per stimulus set, in exam order.
+    practiceTest(9, [
+      practiceSet("9.2", ["t01", "t02", "t03"]),
+      practiceSet("9.3", ["t01", "t02", "t03"]),
+      practiceSet("9.5", ["t01", "t02", "t03"]),
+      practiceSet("9.6", ["t01", "t02", "t03"]),
+    ]),
+  ],
 };

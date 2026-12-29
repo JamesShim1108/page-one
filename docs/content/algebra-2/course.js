@@ -10,6 +10,7 @@ export const course = {
     "A future Advanced Algebra 2 course space for lessons, review, and practice.",
   status: "soon",
   period: "Mathematics",
+  subject: "Math",
   order: 2,
   emptyShell: true,
 };

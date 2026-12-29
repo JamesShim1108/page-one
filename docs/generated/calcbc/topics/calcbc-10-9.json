@@ -1,0 +1,475 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcbc",
+    "includes": "calcab",
+    "title": "AP Calculus BC",
+    "shortTitle": "AP Calculus BC",
+    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "status": "ready",
+    "period": "Limits, derivatives, integrals, and series",
+    "subject": "Math",
+    "order": 6,
+    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcbc-10",
+    "courseId": "calcbc",
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "period": "AP Exam weighting 15–20%",
+    "status": "ready",
+    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "quizzes": [
+      {
+        "id": "calcbc-10-practice",
+        "courseId": "calcbc",
+        "unitId": "calcbc-10",
+        "title": "Unit 10 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-2",
+            "questionIds": [
+              "calcbc-10-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-4",
+            "questionIds": [
+              "calcbc-10-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-6",
+            "questionIds": [
+              "calcbc-10-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-8",
+            "questionIds": [
+              "calcbc-10-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-10",
+            "questionIds": [
+              "calcbc-10-10-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-12",
+            "questionIds": [
+              "calcbc-10-12-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-14",
+            "questionIds": [
+              "calcbc-10-14-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q06"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-1",
+            "questionIds": [
+              "calcbc-10-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-3",
+            "questionIds": [
+              "calcbc-10-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-5",
+            "questionIds": [
+              "calcbc-10-5-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-7",
+            "questionIds": [
+              "calcbc-10-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-9",
+            "questionIds": [
+              "calcbc-10-9-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-11",
+            "questionIds": [
+              "calcbc-10-11-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-13",
+            "questionIds": [
+              "calcbc-10-13-q04"
+            ]
+          },
+          {
+            "topicId": "calcbc-10-15",
+            "questionIds": [
+              "calcbc-10-15-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcbc-10-1-quiz",
+        "title": "Defining Convergent and Divergent Infinite Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-2-quiz",
+        "title": "Working with Geometric Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-3-quiz",
+        "title": "The nth Term Test for Divergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-4-quiz",
+        "title": "Integral Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-5-quiz",
+        "title": "Harmonic Series and p-Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-6-quiz",
+        "title": "Comparison Tests for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-7-quiz",
+        "title": "Alternating Series Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-8-quiz",
+        "title": "Ratio Test for Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-9-quiz",
+        "title": "Determining Absolute or Conditional Convergence topic quiz"
+      },
+      {
+        "id": "calcbc-10-10-quiz",
+        "title": "Alternating Series Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-11-quiz",
+        "title": "Finding Taylor Polynomial Approximations of Functions topic quiz"
+      },
+      {
+        "id": "calcbc-10-12-quiz",
+        "title": "Lagrange Error Bound topic quiz"
+      },
+      {
+        "id": "calcbc-10-13-quiz",
+        "title": "Radius and Interval of Convergence of Power Series topic quiz"
+      },
+      {
+        "id": "calcbc-10-14-quiz",
+        "title": "Finding Taylor or Maclaurin Series for a Function topic quiz"
+      },
+      {
+        "id": "calcbc-10-15-quiz",
+        "title": "Representing Functions as Power Series topic quiz"
+      }
+    ],
+    "topicCount": 15,
+    "firstTopic": {
+      "id": "calcbc-10-1",
+      "courseId": "calcbc",
+      "unitId": "calcbc-10",
+      "order": 1,
+      "code": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "period": "Unit 10",
+      "status": "ready",
+      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcbc-10-frq-1",
+        "title": "A series and its derivative",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcbc-10-frq-2",
+        "title": "What four derivatives can tell you",
+        "partCount": 5,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "calcbc-10-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 9,
+    "code": "10.9",
+    "title": "Determining Absolute or Conditional Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "summary": "Some series converge on their own strength. Others converge only because their signs cancel."
+  },
+  "framework": null,
+  "contentRevision": "fb6466c0c5327d65",
+  "lesson": {
+    "schemaVersion": 1,
+    "id": "calcbc-10-9",
+    "courseId": "calcbc",
+    "unitId": "calcbc-10",
+    "order": 9,
+    "code": "10.9",
+    "title": "Determining Absolute or Conditional Convergence",
+    "period": "Unit 10",
+    "status": "ready",
+    "labels": {
+      "goals": "AP learning objectives",
+      "learn": "Understand the mathematics.",
+      "context": "Where this fits."
+    },
+    "vocabulary": [
+      {
+        "id": "calcbc-10-9-absolute-convergence",
+        "topicId": "calcbc-10-9",
+        "term": "Absolute convergence",
+        "definition": "When Σ |aₙ| converges. Then Σ aₙ converges too."
+      },
+      {
+        "id": "calcbc-10-9-conditional-convergence",
+        "topicId": "calcbc-10-9",
+        "term": "Conditional convergence",
+        "definition": "When Σ aₙ converges but Σ |aₙ| diverges."
+      }
+    ],
+    "sections": [
+      {
+        "id": "three",
+        "title": "Three possible answers",
+        "conceptTitle": "Three possible answers",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Three kinds of series",
+            "columns": [
+              "Kind",
+              "Σ |aₙ|",
+              "Σ aₙ"
+            ],
+            "rows": [
+              [
+                "Absolutely convergent",
+                "converges",
+                "converges"
+              ],
+              [
+                "Conditionally convergent",
+                "diverges",
+                "converges"
+              ],
+              [
+                "Divergent",
+                "diverges",
+                "diverges"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If Σ |aₙ| converges, then Σ aₙ must converge too, because the signs can only make the total smaller. The other direction does not work."
+          }
+        ],
+        "takeaway": "Absolute is the stronger one."
+      },
+      {
+        "id": "steps",
+        "title": "Two questions, in order",
+        "conceptTitle": "Two questions, in order",
+        "blocks": [
+          {
+            "type": "order",
+            "title": "Classify Σ (−1)ⁿ/√n",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Take away the signs: Σ 1/√n.",
+              "It is a p-series with p = 1/2, so it diverges.",
+              "So the series does not converge absolutely.",
+              "Go back to the signs: 1/√n decreases to 0, so Σ (−1)ⁿ/√n converges.",
+              "Conclude: it converges conditionally."
+            ],
+            "why": "If the first series had converged, you could have stopped at once."
+          },
+          {
+            "type": "sort",
+            "title": "Which kind is it?",
+            "prompt": "Test the series without its signs first.",
+            "bins": [
+              "Absolutely convergent",
+              "Conditionally convergent",
+              "Divergent"
+            ],
+            "items": [
+              {
+                "text": "Σ (−1)ⁿ/n³",
+                "bin": 0,
+                "why": "Σ 1/n³ converges."
+              },
+              {
+                "text": "Σ (−1)ⁿ/(n + 1)",
+                "bin": 1,
+                "why": "Σ 1/(n + 1) diverges, but the alternating series converges."
+              },
+              {
+                "text": "Σ (−1)ⁿ · n/(n + 2)",
+                "bin": 2,
+                "why": "The sizes of the terms go to 1."
+              },
+              {
+                "text": "Σ (−2/5)ⁿ",
+                "bin": 0,
+                "why": "Σ (2/5)ⁿ is geometric and converges."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "The word is on the exam",
+            "text": "If a question says “converges absolutely, converges conditionally, or diverges,” one test is usually not enough. Say what both series do."
+          }
+        ],
+        "takeaway": "Without signs first, and then with them."
+      },
+      {
+        "id": "rearrange",
+        "title": "Can you change the order?",
+        "conceptTitle": "Can you change the order?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You can add three numbers in any order. With infinitely many, be careful. If a series converges absolutely, you can regroup or rearrange its terms, and the sum stays the same."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a conditionally convergent series, this is not true. Its sum depends on the order, because it depends on how the signs cancel."
+          }
+        ],
+        "takeaway": "Absolute convergence lets you rearrange."
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "type": "Connection",
+        "title": "The ratio test already knows",
+        "body": "The ratio test uses |aₙ₊₁/aₙ|, so it never sees the signs.",
+        "transferQuestion": "If the ratio test says that a series converges, which kind of convergence is it?",
+        "feedback": "Absolute. The ratio test gives the same answer for Σ aₙ and Σ |aₙ|, so both converge."
+      }
+    ],
+    "sourceIds": [
+      "ced",
+      "fiveable-10",
+      "albert-10"
+    ],
+    "summary": "Some series converge on their own strength. Others converge only because their signs cancel.",
+    "minutes": 6,
+    "learningGoals": [
+      "LIM-7.A Determine whether a series converges or diverges."
+    ],
+    "bigIdea": "Test Σ |aₙ| first. If it converges, so does Σ aₙ, absolutely.",
+    "context": "The alternating harmonic series converges, but take away its minus signs, and it diverges. This topic gives that a name."
+  },
+  "bankPath": "calcbc/banks/calcbc-10-9.json",
+  "glossary": [],
+  "sources": [
+    {
+      "id": "ced",
+      "label": "College Board: AP Calculus AB and BC Course and Exam Description",
+      "url": "https://apcentral.collegeboard.org/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+      "note": "Units, topics, learning objectives, essential knowledge, and content that is not assessed."
+    },
+    {
+      "id": "fiveable-10",
+      "label": "Fiveable: AP Calculus Unit 10 review",
+      "url": "https://fiveable.me/ap-calc/unit-10-infinite-sequences-and-series-bc-only",
+      "note": "Checked for the conditions of each test and for common mistakes."
+    },
+    {
+      "id": "albert-10",
+      "label": "Albert: AP Calculus BC Unit 10 cheat sheet",
+      "url": "https://www.albert.io/blog/ap-calculus-bc-unit-10-cheat-sheet/",
+      "note": "Checked for coverage of the fifteen BC topics and for exam tips."
+    }
+  ],
+  "assets": {}
+}

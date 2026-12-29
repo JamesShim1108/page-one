@@ -1,5 +1,6 @@
 import { escapeHtml as esc } from "../ui.js";
-import { renderBlocks } from "../blocks.js";
+import { renderBlocks, verse } from "../blocks.js";
+import { bookText } from "../typography.js";
 import { renderGraph } from "../graph/render.js";
 import { formatWritingExport } from "../writing/export.js";
 import { qrSvg } from "../share/qr.js";
@@ -66,7 +67,7 @@ function renderConnections(lesson) {
 export function printUrlBlock(path, { includeQr = true, note = "" } = {}) {
   const url = publicUrl(path);
   const qr = includeQr ? qrSvg(url, { title: "Public Page One activity link" }) : null;
-  return `<aside class="print-link-card"><p class="eyebrow">OPEN THIS ACTIVITY</p><p class="print-public-url">${esc(url)}</p>${
+  return `<aside class="print-link-card"><p class="eyebrow">Open this activity</p><p class="print-public-url">${esc(url)}</p>${
     qr?.ok
       ? `<div class="print-qr"><p>Scan to open the public activity.</p>${qr.svg}</div>`
       : `<p class="muted">The QR code is unavailable for this URL length. Use the readable link above.</p>`
@@ -102,7 +103,7 @@ function renderQuestion(question, index, { key = false, responseSpace = false } 
   const stimulusBlocks = (question.stimulusBlocks || [])
     .map((block) => {
       if (block.type === "callout")
-        return `<aside class="note"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
+        return `<aside class="note note--aside"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
       if (block.type === "list") {
         const tag = block.ordered ? "ol" : "ul";
         return `<${tag}>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</${tag}>`;
@@ -112,15 +113,7 @@ function renderQuestion(question, index, { key = false, responseSpace = false } 
       if (block.type === "image")
         return block.alt ? `<p class="muted">[Image: ${esc(block.alt)}]</p>` : "";
       if (block.type === "graph") return renderGraph(block);
-      if (block.type === "source")
-        return `<figure class="print-source"><figcaption><strong>${esc(block.sourceType === "original" ? "Practice passage written by Page One" : block.sourceType === "secondary" ? "Secondary source" : "Primary source")}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
-          block.text || "",
-        )
-          .split(/\n{2,}/)
-          .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-          .join(
-            "",
-          )}</blockquote>${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
+      if (block.type === "source") return printSourceBlock(block);
       return block.text ? `<p>${esc(block.text)}</p>` : "";
     })
     .join("");
@@ -171,7 +164,7 @@ export function renderPracticeDocument({
     ? selection?.answerKey || []
     : selection?.studentQuestions || [];
   const heading = answerKey ? `${title}: answer key` : title;
-  return `<article class="print-document__body print-practice-document" data-print-document="${answerKey ? "answer-key" : "student"}"><header class="print-document__heading"><p class="eyebrow">${answerKey ? "ANSWER KEY · SEPARATE DOCUMENT" : "PRACTICE WORKSHEET"}</p><h1>${esc(heading)}</h1><p>${questions.length} question${questions.length === 1 ? "" : "s"} · ${esc(selection?.source || "existing activity")}</p>${customNote ? `<p class="note">${esc(customNote)}</p>` : ""}</header>${questions.length ? questions.map((question, index) => renderQuestion(question, index, { key: answerKey, responseSpace: includeResponseSpace && !answerKey })).join("") : '<p class="print-empty">No complete existing practice questions are available for this selection.</p>'}${printUrlBlock(publicPath, { includeQr, note: customNote })}</article>`;
+  return `<article class="print-document__body print-practice-document" data-print-document="${answerKey ? "answer-key" : "student"}"><header class="print-document__heading"><p class="eyebrow">${answerKey ? "Answer key" : "Practice worksheet"}</p><h1>${esc(heading)}</h1><p>${questions.length} question${questions.length === 1 ? "" : "s"} · ${esc(selection?.source || "existing activity")}</p>${customNote ? `<p class="note">${esc(customNote)}</p>` : ""}</header>${questions.length ? questions.map((question, index) => renderQuestion(question, index, { key: answerKey, responseSpace: includeResponseSpace && !answerKey })).join("") : '<p class="print-empty">No complete existing practice questions are available for this selection.</p>'}${printUrlBlock(publicPath, { includeQr, note: customNote })}</article>`;
 }
 
 export function renderTermsDocument({
@@ -180,7 +173,7 @@ export function renderTermsDocument({
   publicPath = "/",
   title = "Terms reference",
 } = {}) {
-  return `<article class="print-document__body print-terms-document"><header class="print-document__heading"><p class="eyebrow">OFFICIAL TERMS TEXT</p><h1>${esc(title)}</h1><p>Wording is preserved from the existing class set: ${esc(set?.source || "")}</p></header><dl class="print-terms">${(
+  return `<article class="print-document__body print-terms-document"><header class="print-document__heading"><p class="eyebrow">Class terms</p><h1>${esc(title)}</h1><p>Wording is preserved from the existing class set: ${esc(set?.source || "")}</p></header><dl class="print-terms">${(
     set?.cards || []
   )
     .map(
@@ -192,19 +185,19 @@ export function renderTermsDocument({
 
 function printSourceBlock(block, heading = "") {
   const kind =
-    block.sourceType === "original"
+    block.kind ||
+    (block.sourceType === "original"
       ? "Practice passage written by Page One"
       : block.sourceType === "secondary"
         ? "Secondary source"
-        : "Primary source";
-  return `<figure class="print-source">${heading ? `<h3>${esc(heading)}</h3>` : ""}<figcaption><strong>${esc(kind)}.</strong> ${esc(block.attribution || "")}</figcaption><blockquote>${String(
-    block.text || "",
-  )
-    .split(/\n{2,}/)
-    .map((paragraph) => `<p>${esc(paragraph)}</p>`)
-    .join(
-      "",
-    )}</blockquote>${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
+        : "Primary source");
+  const quoted = block.verse
+    ? verse(block.text)
+    : `<blockquote>${bookText(block.text)
+        .split(/\n{2,}/)
+        .map((paragraph) => `<p>${esc(paragraph)}</p>`)
+        .join("")}</blockquote>`;
+  return `<figure class="print-source">${heading ? `<h3>${esc(heading)}</h3>` : ""}<figcaption><strong>${esc(kind)}.</strong> ${esc(block.attribution || "")}</figcaption>${quoted}${block.citation ? `<p class="muted">${esc(block.citation)}</p>` : ""}</figure>`;
 }
 
 // Stimulus excerpts and released DBQ documents print with the prompt.
@@ -213,7 +206,7 @@ function printGivenBlock(block) {
   if (block.type === "paragraph") return `<p>${esc(block.text)}</p>`;
   if (block.type === "graph") return renderGraph(block);
   if (block.type === "callout")
-    return `<aside class="note"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
+    return `<aside class="note note--aside"><strong>${esc(block.title)}</strong> ${esc(block.text)}</aside>`;
   if (block.type === "list")
     return `<ul>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
   if (block.type === "table")
@@ -262,7 +255,7 @@ export function renderWritingDocument({
     responses,
     includePrompt: false,
   });
-  return `<article class="print-document__body print-writing-document"><header class="print-document__heading"><p class="eyebrow">WRITING PRACTICE</p><h1>${esc(quiz?.headline || quiz?.title || "Writing response")}</h1></header>${includePrompt ? `<section class="print-writing-prompt"><h2>${esc(quiz?.promptTitle || "Prompt")}</h2><p>${esc(quiz?.prompt || "")}</p><p>${esc(quiz?.instructions || "")}</p>${printWritingSources(quiz)}</section>` : ""}${quiz?.availability === "blocked" ? '<p class="print-empty">This activity is unavailable pending source verification and cannot be printed as a completed document packet.</p>' : fields.map((field) => `<section class="print-writing-field"><h2>${esc(field.label)}</h2><p>${esc(field.prompt)}</p>${includeResponse && responses[field.id] ? `<pre class="print-response-text">${esc(responses[field.id])}</pre>` : `<div class="print-response-lines" aria-hidden="true"></div>`}</section>`).join("")}${includeResponse ? `<details class="print-export-text"><summary>Included response text</summary><pre>${esc(responseText)}</pre></details>` : ""}${printUrlBlock(publicPath, { includeQr })}</article>`;
+  return `<article class="print-document__body print-writing-document"><header class="print-document__heading"><p class="eyebrow">Writing practice</p><h1>${esc(quiz?.headline || quiz?.title || "Writing response")}</h1></header>${includePrompt ? `<section class="print-writing-prompt"><h2>${esc(quiz?.promptTitle || "Prompt")}</h2><p>${esc(quiz?.prompt || "")}</p><p>${esc(quiz?.instructions || "")}</p>${printWritingSources(quiz)}</section>` : ""}${quiz?.availability === "blocked" ? '<p class="print-empty">This activity is unavailable pending source verification and cannot be printed as a completed document packet.</p>' : fields.map((field) => `<section class="print-writing-field"><h2>${esc(field.label)}</h2><p>${esc(field.prompt)}</p>${includeResponse && responses[field.id] ? `<pre class="print-response-text">${esc(responses[field.id])}</pre>` : `<div class="print-response-lines" aria-hidden="true"></div>`}</section>`).join("")}${includeResponse ? `<details class="print-export-text"><summary>Included response text</summary><pre>${esc(responseText)}</pre></details>` : ""}${printUrlBlock(publicPath, { includeQr })}</article>`;
 }
 
 export function optionsSummary(options = {}) {

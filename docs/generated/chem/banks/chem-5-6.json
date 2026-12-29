@@ -1,0 +1,629 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "chem",
+    "title": "AP Chemistry",
+    "shortTitle": "AP Chemistry",
+    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "status": "ready",
+    "period": "Matter, particles, and energy",
+    "subject": "Science",
+    "order": 8,
+    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "chem-5",
+    "courseId": "chem",
+    "number": 5,
+    "title": "Kinetics",
+    "period": "AP Exam weighting 7–9%",
+    "status": "ready",
+    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "quizzes": [
+      {
+        "id": "chem-5-practice",
+        "courseId": "chem",
+        "unitId": "chem-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q06"
+            ]
+          },
+          {
+            "topicId": "chem-5-1",
+            "questionIds": [
+              "chem-5-1-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-2",
+            "questionIds": [
+              "chem-5-2-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-3",
+            "questionIds": [
+              "chem-5-3-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-4",
+            "questionIds": [
+              "chem-5-4-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-5",
+            "questionIds": [
+              "chem-5-5-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-6",
+            "questionIds": [
+              "chem-5-6-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-7",
+            "questionIds": [
+              "chem-5-7-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-8",
+            "questionIds": [
+              "chem-5-8-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-9",
+            "questionIds": [
+              "chem-5-9-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-10",
+            "questionIds": [
+              "chem-5-10-q07"
+            ]
+          },
+          {
+            "topicId": "chem-5-11",
+            "questionIds": [
+              "chem-5-11-q07"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "chem-5-1-quiz",
+        "title": "Reaction Rates topic quiz"
+      },
+      {
+        "id": "chem-5-2-quiz",
+        "title": "Introduction to Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-3-quiz",
+        "title": "Concentration Changes Over Time topic quiz"
+      },
+      {
+        "id": "chem-5-4-quiz",
+        "title": "Elementary Reactions topic quiz"
+      },
+      {
+        "id": "chem-5-5-quiz",
+        "title": "Collision Model topic quiz"
+      },
+      {
+        "id": "chem-5-6-quiz",
+        "title": "Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-7-quiz",
+        "title": "Introduction to Reaction Mechanisms topic quiz"
+      },
+      {
+        "id": "chem-5-8-quiz",
+        "title": "Reaction Mechanism and Rate Law topic quiz"
+      },
+      {
+        "id": "chem-5-9-quiz",
+        "title": "Pre-Equilibrium Approximation topic quiz"
+      },
+      {
+        "id": "chem-5-10-quiz",
+        "title": "Multistep Reaction Energy Profile topic quiz"
+      },
+      {
+        "id": "chem-5-11-quiz",
+        "title": "Catalysis topic quiz"
+      }
+    ],
+    "topicCount": 11,
+    "firstTopic": {
+      "id": "chem-5-1",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Reaction Rates",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "chem-5-frq-1",
+        "title": "Bleach and a purple dye",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "chem-5-frq-2",
+        "title": "Ozone in two steps",
+        "partCount": 3,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "chem-5-6",
+    "courseId": "chem",
+    "unitId": "chem-5",
+    "order": 6,
+    "code": "5.6",
+    "title": "Reaction Energy Profile",
+    "period": "Unit 5",
+    "status": "ready",
+    "summary": "A reaction is a hike over a hill. The height of the hill sets the speed, and the drop on the other side sets the energy released."
+  },
+  "framework": null,
+  "contentRevision": "73240daea2668686",
+  "questions": [
+    {
+      "id": "chem-5-6-q01",
+      "topicId": "chem-5-6",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the activation energy of the forward reaction?",
+      "choices": [
+        "115 kJ/mol",
+        "85 kJ/mol",
+        "25 kJ/mol",
+        "60 kJ/mol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "115 − 30 = 85 kJ/mol.",
+      "choiceExplanations": [
+        "Subtract the energy of the reactants.",
+        "115 − 30 = 85 kJ/mol.",
+        "This is the overall change.",
+        "This is for the reverse reaction."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Top minus start.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies for an elementary reaction (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "30"
+            ],
+            [
+              "Transition state",
+              "115"
+            ],
+            [
+              "Products",
+              "55"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-6-q02",
+      "topicId": "chem-5-6",
+      "concept": "parts",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "What is the overall energy change, and what does its sign mean?",
+      "choices": [
+        "−25 kJ/mol, and energy is released",
+        "+85 kJ/mol, and energy is absorbed",
+        "−60 kJ/mol, and energy is released",
+        "+25 kJ/mol, and energy is absorbed"
+      ],
+      "correctAnswer": 3,
+      "explanation": "55 − 30 = +25 kJ/mol. The products have more energy.",
+      "choiceExplanations": [
+        "The products are higher than the reactants.",
+        "This is the activation energy.",
+        "This compares the wrong points.",
+        "55 − 30 = +25 kJ/mol. The products have more energy."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Products minus reactants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies for an elementary reaction (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "30"
+            ],
+            [
+              "Transition state",
+              "115"
+            ],
+            [
+              "Products",
+              "55"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-6-q03",
+      "topicId": "chem-5-6",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the activation energy of the reverse reaction?",
+      "choices": [
+        "60 kJ/mol",
+        "25 kJ/mol",
+        "140 kJ/mol",
+        "85 kJ/mol"
+      ],
+      "correctAnswer": 0,
+      "explanation": "115 − 55 = 60 kJ/mol. The reverse reaction starts at the products.",
+      "choiceExplanations": [
+        "115 − 55 = 60 kJ/mol. The reverse reaction starts at the products.",
+        "This is the overall change.",
+        "Subtract. Do not add.",
+        "This is for the forward reaction."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Where does the reverse reaction start?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "Energies for an elementary reaction (made up for practice)",
+          "columns": [
+            "Point",
+            "Energy (kJ/mol)"
+          ],
+          "rows": [
+            [
+              "Reactants",
+              "30"
+            ],
+            [
+              "Transition state",
+              "115"
+            ],
+            [
+              "Products",
+              "55"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-6-q04",
+      "topicId": "chem-5-6",
+      "concept": "transition",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "What is true of the transition state?",
+      "choices": [
+        "It is a stable product that you can collect.",
+        "It has the lowest energy on the path.",
+        "Its bonds are partly broken and partly formed.",
+        "Every collision reaches it."
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is the arrangement at the top of the energy profile.",
+      "choiceExplanations": [
+        "It lasts for only an instant.",
+        "It has the highest.",
+        "It is the arrangement at the top of the energy profile.",
+        "Most do not have enough energy."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "What is happening to the bonds at the top of the hill?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "chem-5-6-q05",
+      "topicId": "chem-5-6",
+      "concept": "speed",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Reaction P releases 300 kJ/mol and has Eₐ = 150 kJ/mol. Reaction Q releases 20 kJ/mol and has Eₐ = 40 kJ/mol. At the same temperature, which is probably faster?",
+      "choices": [
+        "P, because it releases more energy",
+        "P, because its Eₐ is larger",
+        "Neither, because the temperature is the same",
+        "Q, because its Eₐ is smaller"
+      ],
+      "correctAnswer": 3,
+      "explanation": "More collisions have at least 40 kJ/mol than 150 kJ/mol.",
+      "choiceExplanations": [
+        "The energy released does not set the speed.",
+        "A larger Eₐ makes a reaction slower.",
+        "The activation energies differ.",
+        "More collisions have at least 40 kJ/mol than 150 kJ/mol."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Which number is about speed?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-6-q06",
+      "topicId": "chem-5-6",
+      "concept": "speed",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "What does a higher temperature change on a reaction energy profile?",
+      "choices": [
+        "It lowers the peak.",
+        "Nothing. More collisions can get over the peak.",
+        "It raises the reactants to the top.",
+        "It raises the products."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Temperature changes the energies of the collisions and not the height of the hill.",
+      "choiceExplanations": [
+        "A catalyst gives a lower peak. Heat does not.",
+        "Temperature changes the energies of the collisions and not the height of the hill.",
+        "The profile shows potential energy.",
+        "The profile stays the same."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Does heat change the hill or the hikers?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-5-6-q07",
+      "topicId": "chem-5-6",
+      "concept": "parts",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A reaction has Eₐ(forward) = 50 kJ/mol and ΔE = −120 kJ/mol. What is Eₐ(reverse)?",
+      "choices": [
+        "70 kJ/mol",
+        "120 kJ/mol",
+        "170 kJ/mol",
+        "−50 kJ/mol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "50 − Eₐ(reverse) = −120, so Eₐ(reverse) = 170 kJ/mol.",
+      "choiceExplanations": [
+        "The reverse reaction starts below the reactants, so its climb is longer.",
+        "This is only the size of ΔE.",
+        "50 − Eₐ(reverse) = −120, so Eₐ(reverse) = 170 kJ/mol.",
+        "An activation energy here is positive."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Sketch the profile, and climb from the right side.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
+    },
+    {
+      "id": "chem-5-6-q08",
+      "topicId": "chem-5-6",
+      "concept": "speed",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Two reactions have the same rate at 300 K. Both are heated to 320 K, and reaction R speeds up more than reaction S. What does this show?",
+      "choices": [
+        "R has a larger Eₐ than S.",
+        "R releases more energy than S.",
+        "R has a catalyst, and S does not.",
+        "R has a smaller Eₐ than S."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The larger the activation energy, the more a rise in temperature helps.",
+      "choiceExplanations": [
+        "The larger the activation energy, the more a rise in temperature helps.",
+        "ΔE does not decide this.",
+        "The data do not show this.",
+        "A small Eₐ makes the rate less sensitive to temperature."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The Arrhenius equation links k, Eₐ, and temperature.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chem-5-6-quick",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-6",
+      "title": "Topic 5.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "chem-5-6-q01",
+        "chem-5-6-q02",
+        "chem-5-6-q03"
+      ]
+    },
+    {
+      "id": "chem-5-6-quiz",
+      "courseId": "chem",
+      "unitId": "chem-5",
+      "topicId": "chem-5-6",
+      "title": "Reaction Energy Profile topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "chem-5-6-q04",
+        "chem-5-6-q05",
+        "chem-5-6-q06",
+        "chem-5-6-q07",
+        "chem-5-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "parts": {
+      "id": "parts",
+      "title": "Read the hill",
+      "section": "parts",
+      "topicId": "chem-5-6"
+    },
+    "transition": {
+      "id": "transition",
+      "title": "At the top of the hill",
+      "section": "transition",
+      "topicId": "chem-5-6"
+    },
+    "speed": {
+      "id": "speed",
+      "title": "Height sets the speed",
+      "section": "speed",
+      "topicId": "chem-5-6"
+    }
+  },
+  "assets": {}
+}

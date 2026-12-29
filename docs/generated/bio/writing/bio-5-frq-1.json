@@ -1,0 +1,457 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "bio",
+    "title": "AP Biology",
+    "shortTitle": "AP Biology",
+    "description": "See how the shape of a molecule decides what a cell can do.",
+    "status": "ready",
+    "period": "Molecules, cells, and living systems",
+    "subject": "Science",
+    "order": 10,
+    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "bio-5",
+    "courseId": "bio",
+    "number": 5,
+    "title": "Heredity",
+    "period": "AP Exam weighting 8–11%",
+    "status": "ready",
+    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "quizzes": [
+      {
+        "id": "bio-5-practice",
+        "courseId": "bio",
+        "unitId": "bio-5",
+        "title": "Unit 5 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q04"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q06"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q08"
+            ]
+          },
+          {
+            "topicId": "bio-5-1",
+            "questionIds": [
+              "bio-5-1-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-2",
+            "questionIds": [
+              "bio-5-2-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-3",
+            "questionIds": [
+              "bio-5-3-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-4",
+            "questionIds": [
+              "bio-5-4-q10"
+            ]
+          },
+          {
+            "topicId": "bio-5-5",
+            "questionIds": [
+              "bio-5-5-q10"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "bio-5-1-quiz",
+        "title": "Meiosis topic quiz"
+      },
+      {
+        "id": "bio-5-2-quiz",
+        "title": "Meiosis and Genetic Diversity topic quiz"
+      },
+      {
+        "id": "bio-5-3-quiz",
+        "title": "Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-4-quiz",
+        "title": "Non-Mendelian Genetics topic quiz"
+      },
+      {
+        "id": "bio-5-5-quiz",
+        "title": "Environmental Effects on Phenotype topic quiz"
+      }
+    ],
+    "topicCount": 5,
+    "firstTopic": {
+      "id": "bio-5-1",
+      "courseId": "bio",
+      "unitId": "bio-5",
+      "order": 1,
+      "code": "5.1",
+      "title": "Meiosis",
+      "period": "Unit 5",
+      "status": "ready",
+      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "bio-5-frq-1",
+        "title": "Two genes in tomatoes",
+        "partCount": 7,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "bio-5-frq-2",
+        "title": "An extra chromosome",
+        "partCount": 4,
+        "points": 4,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "bio-5-frq-1",
+    "version": 1,
+    "courseId": "bio",
+    "unitId": "bio-5",
+    "exerciseType": "frq",
+    "promptTitle": "Long question, 9 points",
+    "instructions": "A calculator is allowed. Allow about 25 minutes for a long question and 10 for a short one. Write in complete sentences.",
+    "note": "Original practice question in the AP Biology free-response format (9 points). You score it yourself with the point-by-point rubric. It is not an official AP question or an official AP score.",
+    "sourceIds": [
+      "ced"
+    ],
+    "stimulusBlocks": [
+      {
+        "type": "table",
+        "caption": "Offspring of TtRr × ttrr",
+        "columns": [
+          "Phenotype",
+          "Observed"
+        ],
+        "rows": [
+          [
+            "Tall, red",
+            "150"
+          ],
+          [
+            "Short, yellow",
+            "142"
+          ],
+          [
+            "Tall, yellow",
+            "56"
+          ],
+          [
+            "Short, red",
+            "52"
+          ],
+          [
+            "Total",
+            "400"
+          ]
+        ]
+      }
+    ],
+    "scaffold": [
+      {
+        "label": "Read the verb",
+        "text": "Identify needs a short answer. Describe needs details. Explain needs a reason. Justify needs evidence and reasoning."
+      },
+      {
+        "label": "Name it",
+        "text": "Say which bond, part, or molecule you mean. “It breaks down” is too vague to score."
+      },
+      {
+        "label": "Go from structure to function",
+        "text": "Link each change in structure to what the molecule or cell can no longer do."
+      }
+    ],
+    "responseFields": [
+      {
+        "id": "a",
+        "label": "Part (a)",
+        "prompt": "(a) Describe what the law of independent assortment says about the alleles of two genes.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-3",
+            "sectionId": "odds",
+            "label": "Two genes, two rules"
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": "Part (b) (i)",
+        "prompt": "(b) (i) Calculate the expected number of offspring in each group if the null hypothesis is true.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-3",
+            "sectionId": "chi",
+            "label": "Do the numbers fit?"
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": "Part (b) (ii)",
+        "prompt": "(b) (ii) Calculate chi-square for the data. Show your work.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-3",
+            "sectionId": "chi",
+            "label": "Do the numbers fit?"
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "label": "Part (b) (iii)",
+        "prompt": "(b) (iii) State whether the null hypothesis should be rejected, and support your answer with the critical value.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-3",
+            "sectionId": "chi",
+            "label": "Do the numbers fit?"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Part (c) (i)",
+        "prompt": "(c) (i) Calculate the map distance between the two genes.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-4",
+            "sectionId": "linked",
+            "label": "Genes that travel together"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Part (c) (ii)",
+        "prompt": "(c) (ii) Explain how some offspring came to be tall with yellow fruit.",
+        "required": true,
+        "rows": 6,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-2",
+            "sectionId": "cross",
+            "label": "Trading pieces"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Part (d)",
+        "prompt": "(d) A second pair of genes in tomatoes is only 3 map units apart. Predict how the numbers in the same kind of cross would differ from those in the table.",
+        "required": true,
+        "rows": 4,
+        "placeholder": "Answer the verb in the question, and name the structure or bond.",
+        "review": [
+          {
+            "topicId": "bio-5-4",
+            "sectionId": "linked",
+            "label": "Genes that travel together"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "id": "a-p1",
+        "field": "a",
+        "label": "(a) Law",
+        "points": 1,
+        "guidance": "Earn the point for saying that alleles of genes on different chromosomes are sorted into gametes independently of each other."
+      },
+      {
+        "id": "b1-p1",
+        "field": "b1",
+        "label": "(b) (i) Expected numbers",
+        "points": 1,
+        "guidance": "Earn the point for 100 in each of the four groups."
+      },
+      {
+        "id": "b2-p1",
+        "field": "b2",
+        "label": "(b) (ii) Setup",
+        "points": 1,
+        "guidance": "Earn the point for showing (O − E)² ÷ E for the four groups, or for a correct sum with your own expected numbers."
+      },
+      {
+        "id": "b2-p2",
+        "field": "b2",
+        "label": "(b) (ii) Value",
+        "points": 1,
+        "guidance": "Earn the point for 85.04, or a value between 85 and 85.1."
+      },
+      {
+        "id": "b3-p1",
+        "field": "b3",
+        "label": "(b) (iii) Decision",
+        "points": 1,
+        "guidance": "Earn the point for rejecting the null hypothesis because 85.04 is greater than 7.81."
+      },
+      {
+        "id": "c1-p1",
+        "field": "c1",
+        "label": "(c) (i) Distance",
+        "points": 1,
+        "guidance": "Earn the point for 27 map units, from (56 + 52) ÷ 400 × 100."
+      },
+      {
+        "id": "c2-p1",
+        "field": "c2",
+        "label": "(c) (ii) Mechanism",
+        "points": 1,
+        "guidance": "Earn the point for saying that crossing over took place between the two genes in the TtRr parent, in prophase I."
+      },
+      {
+        "id": "c2-p2",
+        "field": "c2",
+        "label": "(c) (ii) Result",
+        "points": 1,
+        "guidance": "Earn the point for saying that this put T and r on the same chromosome, so that a gamete could carry both."
+      },
+      {
+        "id": "d-p1",
+        "field": "d",
+        "label": "(d) Prediction",
+        "points": 1,
+        "guidance": "Earn the point for saying that there would be fewer recombinants, about 12 of 400, and more of the parental types."
+      }
+    ],
+    "modelResponse": "(a) The alleles of one gene are sorted into gametes without regard to the alleles of the other, when the genes are on different chromosomes.\n\n(b) (i) The TtRr plant makes four kinds of gametes in equal numbers, and the other plant makes only tr. So we expect a ratio of 1:1:1:1, which is 100 in each group.\n\n(b) (ii) (150 − 100)² ÷ 100 = 25.00. (142 − 100)² ÷ 100 = 17.64. (56 − 100)² ÷ 100 = 19.36. (52 − 100)² ÷ 100 = 23.04. The sum is 85.04.\n\n(b) (iii) Reject the null hypothesis. 85.04 is far greater than 7.81, so the difference is very unlikely to be due to chance.\n\n(c) (i) The recombinants are the two small groups. (56 + 52) ÷ 400 = 0.27, so the genes are 27 map units apart.\n\n(c) (ii) In the TtRr parent, T and R were on one chromosome, and t and r were on the other. In prophase I of meiosis, some non-sister chromatids crossed over between the two genes. This made chromosomes that carry T and r together, and some gametes received them.\n\n(d) There would be far fewer recombinants, about 3% of 400, or 12 plants. The two parental groups would make up nearly all of the rest.",
+    "alternateModel": "In (c1), you may give the answer as 27% recombination or as 27 centimorgans. In (b1), you can show a Punnett square in place of a sentence.",
+    "commonErrors": [
+      "Expecting 9:3:3:1. That ratio comes from TtRr × TtRr. This is a test cross.",
+      "Using percentages in chi-square. Use the counts.",
+      "Writing that the test proves that the genes are linked. It lets you reject independent assortment.",
+      "Adding the two large groups to find the map distance."
+    ],
+    "title": "Two genes in tomatoes",
+    "headline": "Use chi-square to test a hypothesis, and then find the distance between two genes.",
+    "prompt": "In tomato plants, tall (T) is dominant to short (t), and red fruit (R) is dominant to yellow fruit (r). A researcher crosses a plant with the genotype TtRr with a plant with the genotype ttrr and grows 400 offspring. Her null hypothesis is that the two genes assort independently. The critical value of chi-square at p = 0.05 is 7.81 for 3 degrees of freedom. (The data are made up for practice.)"
+  }
+}

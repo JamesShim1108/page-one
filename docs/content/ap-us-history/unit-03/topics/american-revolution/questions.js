@@ -239,6 +239,7 @@ export const bank = topicBank("3.5", [
     ],
     why: "The table shows the surrender at Saratoga in 1777 followed by the Franco-American alliance in 1778.",
     d: "The recognition choice is close because the table lists the treaty, but the treaty is dated after Yorktown.",
+    near: 1,
     stim: excerpts.originalRevolutionTable,
   },
   {

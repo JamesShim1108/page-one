@@ -1,0 +1,153 @@
+import { bank as build, question, stimulus, graph } from "../../../kit.js";
+
+const curve = stimulus(
+  graph(
+    "Deaths of water fleas at different doses (made up for practice)",
+    "An S-shaped curve that is near 0 percent up to a dose of 10 mg/L, crosses 50 percent at 30, and is near 100 percent at 50.",
+    [0, 60],
+    [0, 110],
+    {
+      axisLabels: { x: "dose (mg/L)", y: "% that die" },
+      ticks: { x: 10, y: 25 },
+      functions: [{ expr: "100/(1 + exp(-0.25*(x - 30)))" }],
+    },
+  ),
+);
+
+export const bank = build("8.13", [
+  question(
+    "read",
+    1,
+    "easy",
+    "What does a dose-response curve show?",
+    [
+      ["How the price of a drug changes over time", "It is not about price."],
+      ["How an effect changes with the dose", null],
+      ["How fast a pollutant moves down a river", "This is another kind of graph."],
+      ["How the mass of an animal changes with age", "This is a growth curve."],
+    ],
+    "A",
+    "The dose is on the horizontal axis, and the effect is on the vertical axis.",
+    "Read the two words in the name.",
+  ),
+  question(
+    "read",
+    2,
+    "medium",
+    "What is the LD₅₀ on this graph?",
+    [
+      ["10 mg/L", "At this dose, almost none die."],
+      ["50 mg/L", "The 50 refers to percent and not to the dose."],
+      ["60 mg/L", "At this dose, all of them die."],
+      ["30 mg/L", null],
+    ],
+    "A",
+    "Go across from 50% to the curve and then down to the axis.",
+    "Start at 50% on the vertical axis.",
+    curve,
+  ),
+  question(
+    "parts",
+    1,
+    "easy",
+    "What is the threshold dose?",
+    [
+      ["The lowest dose with a visible effect", null],
+      ["The dose that kills half of the population", "This is the LD₅₀."],
+      [
+        "The largest dose that can be sold in a store",
+        "This is a rule and not a feature of the curve.",
+      ],
+      ["The dose that kills all of the population", "This is at the top of the curve."],
+    ],
+    "B",
+    "Below the threshold, the body can deal with the substance.",
+    "A threshold is a place where something begins.",
+  ),
+  question(
+    "parts",
+    2,
+    "medium",
+    "Which dose is closest to the threshold for these water fleas?",
+    [
+      ["40 mg/L", "Most of them die at this dose."],
+      ["30 mg/L", "Half of them die at this dose."],
+      ["10 mg/L", null],
+      ["60 mg/L", "All of them die at this dose."],
+    ],
+    "D",
+    "The curve is flat at first and begins to rise at about 10 mg/L.",
+    "Where does the curve leave the bottom?",
+    curve,
+  ),
+  question(
+    "read",
+    1,
+    "medium",
+    "Curve A reaches 50% at 15 mg/kg, and curve B reaches it at 80 mg/kg. What does this mean?",
+    [
+      [
+        "B is more toxic, because its number is larger.",
+        "A larger LD₅₀ means a weaker poison.",
+      ],
+      [
+        "Neither is toxic, because half of the animals live.",
+        "Killing half is a severe effect.",
+      ],
+      [
+        "They are equally toxic, because both reach 50%.",
+        "Compare the doses and not the percent.",
+      ],
+      ["A is more toxic, because a smaller dose kills half.", null],
+    ],
+    "C",
+    "The curve that lies farther to the left belongs to the stronger poison.",
+    "Which one needs less to kill half?",
+  ),
+  question(
+    "parts",
+    1,
+    "medium",
+    "Why is a substance with a very steep curve hard to use safely?",
+    [
+      ["It has no effect at any dose.", "It has a strong effect."],
+      ["A small increase in dose does far more harm.", null],
+      ["It takes years to have an effect.", "The curve is about dose and not time."],
+      ["It works only on large animals.", "Steepness does not show this."],
+    ],
+    "A",
+    "There is little room between a dose that does nothing and a dose that kills.",
+    "What happens if you take slightly too much?",
+  ),
+  question(
+    "parts",
+    2,
+    "medium",
+    "The vertical axis of a curve shows “% of patients whose headache stopped.” What is the dose at 50% called?",
+    [
+      ["LD₅₀", "No one has died, so it is not a lethal dose."],
+      ["Threshold", "This is where the effect begins."],
+      ["ED₅₀", null],
+      ["Half-life", "This is about radioactive decay."],
+    ],
+    "D",
+    "ED stands for effective dose. The curve shows an effect other than death.",
+    "Is the effect death?",
+  ),
+  question(
+    "read",
+    4,
+    "hard",
+    "Students want to check the LD₅₀ more exactly. Which doses should they test next?",
+    [
+      ["26, 28, 30, 32, and 34 mg/L", null],
+      ["0, 5, and 10 mg/L", "Almost none die at these doses."],
+      ["50, 60, and 70 mg/L", "Almost all die at these doses."],
+      ["30 mg/L only", "One dose cannot show where the curve crosses 50%."],
+    ],
+    "B",
+    "The curve is steep near 30, so several doses close to it will show the crossing point better.",
+    "Where on the curve is more detail needed?",
+    curve,
+  ),
+]);

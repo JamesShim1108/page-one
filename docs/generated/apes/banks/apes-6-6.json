@@ -1,0 +1,609 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "apes",
+    "title": "AP Environmental Science",
+    "shortTitle": "AP Environmental Science",
+    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "status": "ready",
+    "period": "Ecosystems, resources, and people",
+    "subject": "Science",
+    "order": 9,
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "apes-6",
+    "courseId": "apes",
+    "number": 6,
+    "title": "Energy Resources and Consumption",
+    "period": "AP Exam weighting 10–15%",
+    "status": "ready",
+    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "quizzes": [
+      {
+        "id": "apes-6-practice",
+        "courseId": "apes",
+        "unitId": "apes-6",
+        "title": "Unit 6 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-2",
+            "questionIds": [
+              "apes-6-2-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-4",
+            "questionIds": [
+              "apes-6-4-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-6",
+            "questionIds": [
+              "apes-6-6-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-8",
+            "questionIds": [
+              "apes-6-8-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-10",
+            "questionIds": [
+              "apes-6-10-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-12",
+            "questionIds": [
+              "apes-6-12-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q06"
+            ]
+          },
+          {
+            "topicId": "apes-6-1",
+            "questionIds": [
+              "apes-6-1-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-3",
+            "questionIds": [
+              "apes-6-3-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-5",
+            "questionIds": [
+              "apes-6-5-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-7",
+            "questionIds": [
+              "apes-6-7-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-9",
+            "questionIds": [
+              "apes-6-9-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-11",
+            "questionIds": [
+              "apes-6-11-q04"
+            ]
+          },
+          {
+            "topicId": "apes-6-13",
+            "questionIds": [
+              "apes-6-13-q04"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "apes-6-1-quiz",
+        "title": "Renewable and Nonrenewable Resources topic quiz"
+      },
+      {
+        "id": "apes-6-2-quiz",
+        "title": "Global Energy Consumption topic quiz"
+      },
+      {
+        "id": "apes-6-3-quiz",
+        "title": "Fuel Types and Uses topic quiz"
+      },
+      {
+        "id": "apes-6-4-quiz",
+        "title": "Distribution of Natural Energy Resources topic quiz"
+      },
+      {
+        "id": "apes-6-5-quiz",
+        "title": "Fossil Fuels topic quiz"
+      },
+      {
+        "id": "apes-6-6-quiz",
+        "title": "Nuclear Power topic quiz"
+      },
+      {
+        "id": "apes-6-7-quiz",
+        "title": "Energy from Biomass topic quiz"
+      },
+      {
+        "id": "apes-6-8-quiz",
+        "title": "Solar Energy topic quiz"
+      },
+      {
+        "id": "apes-6-9-quiz",
+        "title": "Hydroelectric Power topic quiz"
+      },
+      {
+        "id": "apes-6-10-quiz",
+        "title": "Geothermal Energy topic quiz"
+      },
+      {
+        "id": "apes-6-11-quiz",
+        "title": "Hydrogen Fuel Cell topic quiz"
+      },
+      {
+        "id": "apes-6-12-quiz",
+        "title": "Wind Energy topic quiz"
+      },
+      {
+        "id": "apes-6-13-quiz",
+        "title": "Energy Conservation topic quiz"
+      }
+    ],
+    "topicCount": 13,
+    "firstTopic": {
+      "id": "apes-6-1",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "order": 1,
+      "code": "6.1",
+      "title": "Renewable and Nonrenewable Resources",
+      "period": "Unit 6",
+      "status": "ready",
+      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "apes-6-frq-1",
+        "title": "Heating a town",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "apes-6-frq-2",
+        "title": "A nuclear plant and its river",
+        "partCount": 8,
+        "points": 10,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "topic": {
+    "id": "apes-6-6",
+    "courseId": "apes",
+    "unitId": "apes-6",
+    "order": 6,
+    "code": "6.6",
+    "title": "Nuclear Power",
+    "period": "Unit 6",
+    "status": "ready",
+    "summary": "Split one atom, and it sets free the particles that split the next."
+  },
+  "framework": null,
+  "contentRevision": "a98edfa24543fbbd",
+  "questions": [
+    {
+      "id": "apes-6-6-q01",
+      "topicId": "apes-6-6",
+      "concept": "fission",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What happens in nuclear fission?",
+      "choices": [
+        "Two small atoms join to make a larger one.",
+        "A large atom splits and releases heat.",
+        "Uranium burns with oxygen.",
+        "Water breaks into hydrogen and oxygen."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A neutron strikes uranium-235. The atom splits and releases heat and more neutrons.",
+      "choiceExplanations": [
+        "This is fusion, which happens in the sun.",
+        "A neutron strikes uranium-235. The atom splits and releases heat and more neutrons.",
+        "Nothing is burned in a reactor.",
+        "This is electrolysis."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think of the word “fissure,” a split or crack.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-6-q02",
+      "topicId": "apes-6-6",
+      "concept": "fission",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "What do control rods do in a reactor?",
+      "choices": [
+        "They hold the uranium fuel.",
+        "They carry heat to the turbine.",
+        "They store radioactive waste.",
+        "They absorb neutrons and slow the reaction."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With fewer free neutrons, fewer atoms split.",
+      "choiceExplanations": [
+        "Fuel rods do this.",
+        "The coolant carries heat.",
+        "Waste is stored elsewhere.",
+        "With fewer free neutrons, fewer atoms split."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What keeps the chain reaction going?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-6-q03",
+      "topicId": "apes-6-6",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which is an environmental advantage of nuclear power over coal?",
+      "choices": [
+        "It releases no air pollutants while it runs.",
+        "It produces no waste.",
+        "It uses a renewable fuel.",
+        "It releases no heat into rivers."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fission burns nothing, so no carbon dioxide, sulfur dioxide, or particulates are released.",
+      "choiceExplanations": [
+        "Fission burns nothing, so no carbon dioxide, sulfur dioxide, or particulates are released.",
+        "It produces radioactive waste.",
+        "Uranium is nonrenewable.",
+        "It causes thermal pollution, as coal plants do."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What does burning coal put into the air?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-6-q04",
+      "topicId": "apes-6-6",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Why is the waste from nuclear plants hard to dispose of?",
+      "choices": [
+        "It turns into a gas at room temperature.",
+        "It weighs more than all of the coal ash in the world.",
+        "It stays radioactive for thousands of years.",
+        "It can be used as fertilizer only once."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Storage sites must keep people and groundwater safe for a very long time.",
+      "choiceExplanations": [
+        "Used fuel is solid.",
+        "Its mass is small.",
+        "Storage sites must keep people and groundwater safe for a very long time.",
+        "It must never be used in this way."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Think about how long it stays dangerous.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-6-q05",
+      "topicId": "apes-6-6",
+      "concept": "halflife",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "What is the half-life of the sample?",
+      "choices": [
+        "80 years",
+        "24 years",
+        "36 years",
+        "12 years"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The mass falls from 160 g to 80 g in 12 years, and it halves again in the next 12.",
+      "choiceExplanations": [
+        "80 is a mass in grams.",
+        "After 24 years, a quarter is left, so two half-lives have passed.",
+        "This is three half-lives.",
+        "The mass falls from 160 g to 80 g in 12 years, and it halves again in the next 12."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "How long does it take for half of the mass to decay?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A radioactive sample (made up for practice)",
+          "columns": [
+            "Time (years)",
+            "Mass left (g)"
+          ],
+          "rows": [
+            [
+              "0",
+              "160"
+            ],
+            [
+              "12",
+              "80"
+            ],
+            [
+              "24",
+              "40"
+            ],
+            [
+              "36",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-6-q06",
+      "topicId": "apes-6-6",
+      "concept": "halflife",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "How much of the sample will be left after 60 years?",
+      "choices": [
+        "0 g",
+        "5 g",
+        "10 g",
+        "32 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "60 ÷ 12 = 5 half-lives. 160 → 80 → 40 → 20 → 10 → 5 g.",
+      "choiceExplanations": [
+        "The mass is halved each time and does not reach zero.",
+        "60 ÷ 12 = 5 half-lives. 160 → 80 → 40 → 20 → 10 → 5 g.",
+        "This is the mass after 48 years.",
+        "This is 160 ÷ 5. Halve the mass five times."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "How many half-lives are there in 60 years?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "stimulusBlocks": [
+        {
+          "type": "table",
+          "caption": "A radioactive sample (made up for practice)",
+          "columns": [
+            "Time (years)",
+            "Mass left (g)"
+          ],
+          "rows": [
+            [
+              "0",
+              "160"
+            ],
+            [
+              "12",
+              "80"
+            ],
+            [
+              "24",
+              "40"
+            ],
+            [
+              "36",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    },
+    {
+      "id": "apes-6-6-q07",
+      "topicId": "apes-6-6",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What caused the release of radiation at Fukushima in 2011?",
+      "choices": [
+        "A mistake during a test of the reactor",
+        "A fire in a coal mine",
+        "A tsunami that cut off power for cooling",
+        "A leak from a ship that carried uranium"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Without cooling, the fuel overheated, and explosions damaged the buildings.",
+      "choiceExplanations": [
+        "This was part of the cause at Chernobyl.",
+        "No coal was involved.",
+        "Without cooling, the fuel overheated, and explosions damaged the buildings.",
+        "This did not happen there."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "What natural disaster struck Japan that year?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-6-6-q08",
+      "topicId": "apes-6-6",
+      "concept": "halflife",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "Waste from a hospital must fall to 1/8 of its first level of radioactivity before it can be thrown away. Its half-life is 6 hours. How long must it be stored?",
+      "choices": [
+        "18 hours",
+        "12 hours",
+        "24 hours",
+        "48 hours"
+      ],
+      "correctAnswer": 0,
+      "explanation": "1/8 = 1/2 × 1/2 × 1/2, so three half-lives must pass. 3 × 6 = 18 hours.",
+      "choiceExplanations": [
+        "1/8 = 1/2 × 1/2 × 1/2, so three half-lives must pass. 3 × 6 = 18 hours.",
+        "After 12 hours, 1/4 is left.",
+        "After 24 hours, 1/16 is left.",
+        "This multiplies 6 by 8. Count the half-lives."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "How many times must you halve 1 to get 1/8?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "6"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "apes-6-6-quick",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-6",
+      "title": "Topic 6.6 quick check",
+      "quizType": "quick",
+      "questionIds": [
+        "apes-6-6-q01",
+        "apes-6-6-q02",
+        "apes-6-6-q03"
+      ]
+    },
+    {
+      "id": "apes-6-6-quiz",
+      "courseId": "apes",
+      "unitId": "apes-6",
+      "topicId": "apes-6-6",
+      "title": "Nuclear Power topic quiz",
+      "quizType": "topic",
+      "customPractice": true,
+      "questionIds": [
+        "apes-6-6-q04",
+        "apes-6-6-q05",
+        "apes-6-6-q06",
+        "apes-6-6-q07",
+        "apes-6-6-q08"
+      ]
+    }
+  ],
+  "concepts": {
+    "fission": {
+      "id": "fission",
+      "title": "How it works",
+      "section": "fission",
+      "topicId": "apes-6-6"
+    },
+    "halflife": {
+      "id": "halflife",
+      "title": "Half-life",
+      "section": "halflife",
+      "topicId": "apes-6-6"
+    },
+    "judge": {
+      "id": "judge",
+      "title": "Clean air, dangerous waste",
+      "section": "judge",
+      "topicId": "apes-6-6"
+    }
+  },
+  "assets": {}
+}

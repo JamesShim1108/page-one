@@ -1,0 +1,148 @@
+import { bank as build, question } from "../../../kit.js";
+
+export const bank = build("4.1", [
+  question(
+    "define",
+    2,
+    "easy",
+    "What is the momentum of a 60 kg skater who moves at 5 m/s to the east?",
+    [
+      ["750 kg·m/s to the east", "This is ½mv², the kinetic energy in joules."],
+      ["300 kg·m/s to the east", null],
+      ["300 kg·m/s, with no direction", "Momentum has the direction of the velocity."],
+      ["12 kg·m/s to the east", "This divides the mass by the speed."],
+    ],
+    "A",
+    "p = mv = 60(5) = 300 kg·m/s, in the direction of the velocity.",
+    "Multiply, and keep the direction.",
+  ),
+  question(
+    "define",
+    2,
+    "easy",
+    "Right is positive. A 3 kg cart moves at +4 m/s, and a 2 kg cart moves at −5 m/s. What is the total momentum?",
+    [
+      ["+22 kg·m/s", "This ignores the direction of the second cart."],
+      ["−1 kg·m/s", "This adds the velocities without the masses."],
+      ["−2 kg·m/s", "Check the subtraction: 12 − 10."],
+      ["+2 kg·m/s", null],
+    ],
+    "B",
+    "3(4) + 2(−5) = 12 − 10 = +2 kg·m/s.",
+    "Give each momentum its sign before you add.",
+  ),
+  question(
+    "define",
+    3,
+    "medium",
+    "The speed of a car doubles. What happens to the sizes of its momentum and its kinetic energy?",
+    [
+      ["The momentum becomes 2 times and the energy 4 times as large.", null],
+      [
+        "Both become 4 times as large.",
+        "The momentum is proportional to the speed itself.",
+      ],
+      [
+        "The momentum becomes 4 times and the energy 2 times as large.",
+        "The two factors are switched.",
+      ],
+      ["Both become 2 times as large.", "The speed is squared in the kinetic energy."],
+    ],
+    "D",
+    "p = mv doubles, and K = ½mv² grows by a factor of 2² = 4.",
+    "Which of the two formulas has a square in it?",
+  ),
+  question(
+    "models",
+    3,
+    "easy",
+    "Which event fits the model of an explosion?",
+    [
+      ["A ball of clay hits a wall and sticks.", "Here the parts come together."],
+      ["Two billiard balls bounce off each other.", "This is a collision."],
+      ["A swimmer pushes off from a small raft that floats at rest.", null],
+      ["A book slides to a stop on a table.", "Friction from outside stops the book."],
+    ],
+    "D",
+    "Internal forces push the swimmer and the raft away from each other.",
+    "In which event do parts of one system push each other apart?",
+  ),
+  question(
+    "define",
+    2,
+    "medium",
+    "A 0.050 kg arrow has the same momentum as a 5.0 kg bowling ball that rolls at 0.60 m/s. How fast is the arrow?",
+    [
+      ["0.0060 m/s", "This divides the wrong way. The lighter object has to be faster."],
+      ["6.0 m/s", "The masses differ by a factor of 100, not 10."],
+      ["30 m/s", "This divides 0.60 by 0.020 or so. Use p = 3.0 kg·m/s."],
+      ["60 m/s", null],
+    ],
+    "B",
+    "p = 5.0(0.60) = 3.0 kg·m/s, and v = 3.0/0.050 = 60 m/s.",
+    "Find the momentum of the ball first.",
+  ),
+  question(
+    "define",
+    3,
+    "medium",
+    "Can a system of two moving objects have zero total momentum and also zero total kinetic energy?",
+    [
+      [
+        "Yes, if their masses are equal",
+        "Equal masses can cancel in momentum. Their kinetic energies still add.",
+      ],
+      ["No, because the momenta can cancel, but the energies cannot", null],
+      [
+        "No, because neither total can ever be zero while something moves",
+        "The total momentum can be zero.",
+      ],
+      [
+        "Yes, if they move in opposite directions",
+        "The momenta can cancel, but energies cannot.",
+      ],
+    ],
+    "C",
+    "Momentum has a sign, and kinetic energy does not. If anything moves, the total kinetic energy is more than zero.",
+    "Which of the two is a vector?",
+  ),
+  question(
+    "models",
+    3,
+    "medium",
+    "Why can you usually ignore friction during a collision between two cars?",
+    [
+      [
+        "Friction does not act on cars that are moving.",
+        "It does. It is just small compared with the crash forces.",
+      ],
+      [
+        "Friction acts only after the cars have stopped.",
+        "Friction acts while they skid.",
+      ],
+      ["The forces between the cars are much larger during that short time.", null],
+      [
+        "Friction is an internal force of the two cars.",
+        "The road is outside the system of the two cars.",
+      ],
+    ],
+    "A",
+    "In a very short time, friction has almost no effect on the total momentum.",
+    "Compare the size of the forces, and think about how long the collision lasts.",
+  ),
+  question(
+    "define",
+    2,
+    "hard",
+    "Two objects have the same kinetic energy. Object A has 4 times the mass of object B. How does the size of A’s momentum compare with B’s?",
+    [
+      ["2 times as large", null],
+      ["Half as large", "A is half as fast, and it has 4 times the mass."],
+      ["Equal", "Equal kinetic energies do not mean equal momenta."],
+      ["4 times as large", "Then A would have to be as fast as B, but it is slower."],
+    ],
+    "D",
+    "The same K with 4 times the mass means half the speed. So p_A = (4m)(v/2) = 2mv.",
+    "Find the ratio of the speeds first.",
+  ),
+]);

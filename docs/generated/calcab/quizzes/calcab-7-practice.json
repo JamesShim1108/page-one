@@ -1,0 +1,396 @@
+{
+  "course": {
+    "schemaVersion": 1,
+    "id": "calcab",
+    "title": "AP Calculus AB",
+    "shortTitle": "AP Calculus AB",
+    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "status": "ready",
+    "period": "Limits, derivatives, and integrals",
+    "subject": "Math",
+    "order": 5,
+    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+  },
+  "unit": {
+    "schemaVersion": 1,
+    "id": "calcab-7",
+    "courseId": "calcab",
+    "number": 7,
+    "title": "Differential Equations",
+    "period": "AP Exam weighting 5–10%",
+    "status": "ready",
+    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "quizzes": [
+      {
+        "id": "calcab-7-practice",
+        "courseId": "calcab",
+        "unitId": "calcab-7",
+        "title": "Unit 7 mixed practice",
+        "quizType": "unit",
+        "selections": [
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q04"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q06"
+            ]
+          },
+          {
+            "topicId": "calcab-7-1",
+            "questionIds": [
+              "calcab-7-1-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-2",
+            "questionIds": [
+              "calcab-7-2-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-3",
+            "questionIds": [
+              "calcab-7-3-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-4",
+            "questionIds": [
+              "calcab-7-4-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-6",
+            "questionIds": [
+              "calcab-7-6-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-7",
+            "questionIds": [
+              "calcab-7-7-q08"
+            ]
+          },
+          {
+            "topicId": "calcab-7-8",
+            "questionIds": [
+              "calcab-7-8-q08"
+            ]
+          }
+        ]
+      }
+    ],
+    "mcq": {
+      "unitQuizzes": [],
+      "topicSets": []
+    },
+    "practiceTest": null,
+    "termSets": [],
+    "topicQuizzes": [
+      {
+        "id": "calcab-7-1-quiz",
+        "title": "Modeling Situations with Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-2-quiz",
+        "title": "Verifying Solutions for Differential Equations topic quiz"
+      },
+      {
+        "id": "calcab-7-3-quiz",
+        "title": "Sketching Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-4-quiz",
+        "title": "Reasoning Using Slope Fields topic quiz"
+      },
+      {
+        "id": "calcab-7-6-quiz",
+        "title": "Finding General Solutions Using Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-7-quiz",
+        "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables topic quiz"
+      },
+      {
+        "id": "calcab-7-8-quiz",
+        "title": "Exponential Models with Differential Equations topic quiz"
+      }
+    ],
+    "topicCount": 7,
+    "firstTopic": {
+      "id": "calcab-7-1",
+      "courseId": "calcab",
+      "unitId": "calcab-7",
+      "order": 1,
+      "code": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "period": "Unit 7",
+      "status": "ready",
+      "summary": "An equation that does not tell you where something is, but only how it is changing."
+    },
+    "hasGuide": false,
+    "writingQuizzes": [
+      {
+        "id": "calcab-7-frq-1",
+        "title": "Slopes, then the curve",
+        "partCount": 3,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      },
+      {
+        "id": "calcab-7-frq-2",
+        "title": "A cup of tea",
+        "partCount": 4,
+        "points": 9,
+        "exerciseType": "frq",
+        "availability": "available"
+      }
+    ]
+  },
+  "framework": null,
+  "quiz": {
+    "id": "calcab-7-practice",
+    "courseId": "calcab",
+    "unitId": "calcab-7",
+    "title": "Unit 7 mixed practice",
+    "quizType": "unit",
+    "selections": [
+      {
+        "topicId": "calcab-7-1",
+        "questionIds": [
+          "calcab-7-1-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-2",
+        "questionIds": [
+          "calcab-7-2-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-3",
+        "questionIds": [
+          "calcab-7-3-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-4",
+        "questionIds": [
+          "calcab-7-4-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-6",
+        "questionIds": [
+          "calcab-7-6-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-7",
+        "questionIds": [
+          "calcab-7-7-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-8",
+        "questionIds": [
+          "calcab-7-8-q04"
+        ]
+      },
+      {
+        "topicId": "calcab-7-1",
+        "questionIds": [
+          "calcab-7-1-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-2",
+        "questionIds": [
+          "calcab-7-2-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-3",
+        "questionIds": [
+          "calcab-7-3-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-4",
+        "questionIds": [
+          "calcab-7-4-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-6",
+        "questionIds": [
+          "calcab-7-6-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-7",
+        "questionIds": [
+          "calcab-7-7-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-8",
+        "questionIds": [
+          "calcab-7-8-q06"
+        ]
+      },
+      {
+        "topicId": "calcab-7-1",
+        "questionIds": [
+          "calcab-7-1-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-2",
+        "questionIds": [
+          "calcab-7-2-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-3",
+        "questionIds": [
+          "calcab-7-3-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-4",
+        "questionIds": [
+          "calcab-7-4-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-6",
+        "questionIds": [
+          "calcab-7-6-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-7",
+        "questionIds": [
+          "calcab-7-7-q08"
+        ]
+      },
+      {
+        "topicId": "calcab-7-8",
+        "questionIds": [
+          "calcab-7-8-q08"
+        ]
+      }
+    ],
+    "questionIds": [
+      "calcab-7-1-q04",
+      "calcab-7-2-q04",
+      "calcab-7-3-q04",
+      "calcab-7-4-q04",
+      "calcab-7-6-q04",
+      "calcab-7-7-q04",
+      "calcab-7-8-q04",
+      "calcab-7-1-q06",
+      "calcab-7-2-q06",
+      "calcab-7-3-q06",
+      "calcab-7-4-q06",
+      "calcab-7-6-q06",
+      "calcab-7-7-q06",
+      "calcab-7-8-q06",
+      "calcab-7-1-q08",
+      "calcab-7-2-q08",
+      "calcab-7-3-q08",
+      "calcab-7-4-q08",
+      "calcab-7-6-q08",
+      "calcab-7-7-q08",
+      "calcab-7-8-q08"
+    ]
+  },
+  "bankPaths": [
+    "calcab/banks/calcab-7-1.json",
+    "calcab/banks/calcab-7-2.json",
+    "calcab/banks/calcab-7-3.json",
+    "calcab/banks/calcab-7-4.json",
+    "calcab/banks/calcab-7-6.json",
+    "calcab/banks/calcab-7-7.json",
+    "calcab/banks/calcab-7-8.json"
+  ]
+}
