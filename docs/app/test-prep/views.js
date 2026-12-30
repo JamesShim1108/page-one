@@ -249,6 +249,11 @@ function waysIn(test, lessons) {
       "Random problem",
       "Answer one, see why, and get another",
     ],
+    [
+      `/weak-spots?course=${test.id}`,
+      "Weak spots",
+      "The skills to work on most, and a test of what you missed",
+    ],
     ...(full
       ? [
           [

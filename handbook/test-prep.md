@@ -15,6 +15,7 @@ A separate section at `#/test-prep` for PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT. 
 | `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                              |
 | `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)          |
 | `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                             |
+| `#/test-practice/<test>?mode=retest`              | Untimed test of the questions missed most (optional `domain`)   |
 | `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                          |
 | `#/test-practice/<test>?mode=random`              | Random problems, checked on tap (`section`, `skill`, `level`)   |
 | `#/test-learn/<test>`                             | Learn: a lesson for every skill, with what is finished          |

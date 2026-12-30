@@ -1,4 +1,6 @@
 import { escapeHtml as esc, link, breadcrumbs } from "./ui.js";
+import { sessionPath } from "./session/config.js";
+import { weakSpotsPath } from "./weak-spots/views.js";
 
 function dateLabel(value) {
   if (!value) return "Date not recorded";
@@ -12,6 +14,20 @@ function attemptState(attempt) {
   if (attempt.status === "complete" || attempt.complete) return "Complete";
   if (attempt.status === "abandoned") return "Abandoned";
   return "In progress";
+}
+
+// Short sessions and weak-spot tests have no quiz page of their own.
+export function attemptPath(attempt) {
+  const quiz = attempt.quizId || attempt.activityId || "activity";
+  const attemptId = attempt.attemptId || quiz;
+  const done = attempt.status === "complete" || attempt.complete;
+  const view = done ? "results" : "quiz";
+  const { kind, sessionConfig, scopeId, topicId } = attempt.provenance || {};
+  if (kind === "weak-spots" && scopeId)
+    return weakSpotsPath(scopeId, topicId, { attempt: attemptId, view });
+  if (kind === "custom-session" && sessionConfig)
+    return sessionPath(sessionConfig, { attemptId, view });
+  return `/${view}/${quiz}?attempt=${encodeURIComponent(attemptId)}`;
 }
 
 function provenanceLabel(attempt, index, groupSize) {
@@ -161,10 +177,7 @@ export function historyPage({ courses = [], attempts = [], courseId = "", quizId
         ? `<div class="history-list" role="list">${rows
             .map(({ attempt, index, groupSize }) => {
               const quiz = attempt.quizId || attempt.activityId || "activity";
-              const href =
-                attempt.status === "complete" || attempt.complete
-                  ? `/results/${quiz}?attempt=${encodeURIComponent(attempt.attemptId || quiz)}`
-                  : `/quiz/${quiz}?attempt=${encodeURIComponent(attempt.attemptId || quiz)}`;
+              const href = attemptPath(attempt);
               const action =
                 attempt.status === "complete" || attempt.complete
                   ? "View results"

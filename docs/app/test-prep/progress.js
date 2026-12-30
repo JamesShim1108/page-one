@@ -105,6 +105,10 @@ export function reviewDelay(streak, daysLeft = null) {
   return Math.min(days, cap) * DAY;
 }
 
+// Records saved before misses were counted only say whether the last answer was wrong.
+export const missCount = (record) =>
+  Number.isInteger(record?.misses) ? record.misses : record?.correct === false ? 1 : 0;
+
 const DIFFICULTY_WEIGHT = { easy: 0.8, medium: 1, hard: 1.25 };
 
 // Records one checked answer. Generated questions count toward their skill but
@@ -126,6 +130,7 @@ export function recordAnswer(
         [item.id]: {
           skill: item.skillId,
           tries: (previous?.tries || 0) + 1,
+          misses: missCount(previous) + (correct ? 0 : 1),
           streak,
           correct,
           last: now,

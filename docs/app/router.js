@@ -9,6 +9,7 @@ export function parseRoute(hash) {
     "history",
     "search",
     "review",
+    "weak-spots",
     "session",
     "print",
     "calculator",

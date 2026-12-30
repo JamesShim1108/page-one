@@ -37,6 +37,7 @@ All paths start at the repository root. The current course folder is `docs/conte
 | Catalog, lesson, and guide HTML                   | `docs/app/views/`                                                                                 |
 | Quiz rules, saving, HTML, interactions            | `docs/app/quiz/`                                                                                  |
 | Writing rules, saving, HTML, interactions         | `docs/app/writing/`                                                                               |
+| Weak spots page ([guide](weak-spots.md))          | `docs/app/weak-spots/`                                                                            |
 | Paragraphs, tables, and figures                   | `docs/app/blocks.js`                                                                              |
 | Graph drawing and expressions                     | `docs/app/graph/`, guide in `handbook/graphs.md`                                                  |
 | Calculator, math engine, and math keys            | `docs/app/calculator/`, `docs/app/math/`, `docs/app/mathkeys/`, guide in `handbook/math-tools.md` |
