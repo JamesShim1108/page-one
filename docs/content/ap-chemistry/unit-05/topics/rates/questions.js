@@ -39,7 +39,7 @@ export const bank = build("5.1", [
     "In 2 H₂O₂ → 2 H₂O + O₂, H₂O₂ disappears at 0.040 M/s. How fast does O₂ form?",
     [
       ["0.040 M/s", "Two H₂O₂ are used for each O₂."],
-      ["0.080 M/s", "Multiply by 1/2 and not by 2."],
+      ["0.080 M/s", "Multiply by 1/2 rather than by 2."],
       ["0.010 M/s", "Divide by 2 only once."],
       ["0.020 M/s", null],
     ],
@@ -61,7 +61,7 @@ export const bank = build("5.1", [
       ["The powder is hotter than the lump.", "They are at the same temperature."],
       [
         "The powder has more moles of CaCO₃.",
-        "The masses are the same, so the moles are too.",
+        "The masses are the same, so the moles are as well.",
       ],
     ],
     "D",
@@ -96,8 +96,8 @@ export const bank = build("5.1", [
       ],
       ["The products have cooled the mixture to 0 K.", "This cannot happen."],
       [
-        "The rate constant gets smaller as time passes.",
-        "At a constant temperature, k stays the same.",
+        "The rate constant becomes smaller as time passes.",
+        "At a constant temperature, k remains the same.",
       ],
       ["There are fewer particles of A left to collide.", null],
     ],
@@ -114,7 +114,7 @@ export const bank = build("5.1", [
     [
       ["0.40 M/min", "The ratio is 3 H₂ to 2 NH₃. Turn it over."],
       ["0.90 M/min", null],
-      ["1.8 M/min", "Multiply by 3/2 and not by 3."],
+      ["1.8 M/min", "Multiply by 3/2 rather than by 3."],
       ["0.30 M/min", "This is the rate for N₂."],
     ],
     "D",
@@ -125,7 +125,7 @@ export const bank = build("5.1", [
     "measure",
     3,
     "medium",
-    "On a graph of the concentration of a reactant against time, how do you find the rate at one moment?",
+    "On a graph of the concentration of a reactant against time, how is the instantaneous rate determined?",
     [
       ["Read the height of the curve.", "This is the concentration."],
       ["Find the area under the curve.", "This does not give a rate."],
@@ -134,7 +134,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "The rate of disappearance is −Δ[A]/Δt, the steepness of the curve.",
-    "What tells you how steep a curve is?",
+    "What indicates how steep a curve is?",
   ),
   question(
     "coefficients",

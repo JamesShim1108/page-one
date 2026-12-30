@@ -38,7 +38,7 @@ export const items = [
     [
       [
         "41% of the water was left under bark, compared with 22% in uncovered pots.",
-        "These figures are correct, but the statement is about straw.",
+        "These figures are correct, but the statement concerns straw.",
       ],
       [
         "48% of the water was left under straw, compared with 41% under bark.",
@@ -78,7 +78,7 @@ export const items = [
       ["it received 34 visits in the evening and only 9 at noon.", null],
       [
         "it received fewer visits in the morning than the clover did.",
-        "This compares the two flowers in the morning, but the pattern is about noon.",
+        "This compares the two flowers in the morning, but the pattern concerns noon.",
       ],
       [
         "its visits rose from 9 at noon to 52 in the evening.",
@@ -86,7 +86,7 @@ export const items = [
       ],
       [
         "it received 12 visits in the morning and 9 at noon.",
-        "This is true and shows more visits in the morning than at noon, but it leaves out the time with by far the most visits.",
+        "This is true and shows more visits in the morning than at noon, but it omits the time with by far the most visits.",
       ],
     ],
     "The expected pattern is the most visits at noon. The primrose had its fewest visits at noon, 9, and its most in the evening, 34.",
@@ -155,7 +155,7 @@ export const items = [
       ],
       [
         "Children in the “long pauses” group learned about as many words as children in the “text only” group.",
-        "This suggests that time alone does little, but it leaves out the children who said the words.",
+        "This suggests that time alone does little, but it omits the children who said the words.",
       ],
       [
         "Children learned the most words when the story took the longest to finish.",
@@ -187,7 +187,7 @@ export const items = [
       ],
       [
         "In Easton, trips took 32 minutes after the lanes opened, longer than in any other neighborhood.",
-        "This compares the length of trips and not the time gained.",
+        "This compares the length of trips rather than the time gained.",
       ],
       [
         "Trips became 16 minutes shorter in Easton, the farthest, but only 2 minutes shorter in Harbor, the nearest.",
@@ -220,7 +220,7 @@ export const items = [
     [
       [
         "they spent only 6 seconds reading the short labels.",
-        "This is about reading and does not address looking.",
+        "This concerns reading and does not address looking.",
       ],
       [
         "they spent less time looking at paintings with short labels than reading the long labels.",
@@ -228,7 +228,7 @@ export const items = [
       ],
       [
         "they remembered 61% of the paintings with long labels.",
-        "Memory was measured, but the worry is about how long visitors look.",
+        "Memory was measured, but the worry concerns how long visitors look.",
       ],
       [
         "they also spent more time looking at the paintings, 27 seconds compared with 15.",
@@ -267,7 +267,7 @@ export const items = [
       ],
       [
         "The wool cup was colder than the cork cup after one hour and after four hours.",
-        "This is true, but the order of wool and cork stays the same, so it does not support the claim.",
+        "This is true, but the order of wool and cork remains the same, so it does not support the claim.",
       ],
       [
         "The foil cup was colder than the cork cup and the wool cup after four hours.",
@@ -297,7 +297,7 @@ export const items = [
     [
       [
         "The number of letters about business fell from 140 in the first decade to 35 in the third.",
-        "This shows that the letters became fewer, but it gives no sign of another kind of record.",
+        "This shows that the letters became fewer, but it gives no sign of another type of record.",
       ],
       [
         "Letters about business fell from 140 to 35, while pages in the account books rose from 60 to 410.",

@@ -59,7 +59,7 @@ export const bank = build("7.2", [
     ],
     "B",
     "A crane can lift a whole box from a ship to a truck in a minute or two. Before, workers carried the goods by hand.",
-    "Think of how long it once took to empty a ship.",
+    "Consider how long it once took to empty a ship.",
   ),
   question(
     "weber",
@@ -70,7 +70,7 @@ export const bank = build("7.2", [
       ["Near its customers", "This suits a product that gains weight."],
       ["Halfway around the world", "This would raise the cost of transport."],
       ["Near the raw materials", null],
-      ["In the capital city", "The theory is about cost and not politics."],
+      ["In the capital city", "The theory concerns cost rather than politics."],
     ],
     "A",
     "Copper ore is a common case. Most of it is waste rock, so it is processed near the mine.",
@@ -100,12 +100,12 @@ export const bank = build("7.2", [
     "medium",
     "What happens at a break-of-bulk point?",
     [
-      ["A product is broken and thrown away", "“Break” does not mean damage."],
-      ["Goods move from one kind of transport to another", null],
-      ["A company divides into two smaller ones", "This is about business."],
+      ["A product is broken and discarded", "“Break” does not mean damage."],
+      ["Goods move from one type of transport to another", null],
+      ["A company divides into two smaller ones", "This concerns business."],
       [
         "Workers stop for a meal and then return to the factory",
-        "The term is about freight.",
+        "The term concerns freight.",
       ],
     ],
     "D",
@@ -125,7 +125,7 @@ export const bank = build("7.2", [
     ],
     "A",
     "In Country C, 68 percent of workers are in the primary sector, which is typical of poorer countries.",
-    "Look for the country with the most farmers.",
+    "Identify the country with the most farmers.",
     jobs,
   ),
   question(

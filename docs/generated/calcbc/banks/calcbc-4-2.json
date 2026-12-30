@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcbc-4-practice",
@@ -257,7 +257,7 @@
       "explanation": "At rest means v(t) = 0. 3t² = 12 gives t² = 4, and t ≥ 0 leaves t = 2.",
       "choiceExplanations": [
         "v(0) = −12. The acceleration is 0 at this time.",
-        "This solves 3t = 12 and leaves out the square.",
+        "This solves 3t = 12 and omits the square.",
         "This is not a zero of v(t).",
         "At rest means v(t) = 0. 3t² = 12 gives t² = 4, and t ≥ 0 leaves t = 2."
       ],
@@ -352,7 +352,7 @@
         "This is the position at t = 2."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "A velocity of 0 at one instant says nothing about how fast the velocity is changing.",
+      "distinguisher": "A velocity of 0 at one instant does not address how fast the velocity is changing.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -487,7 +487,7 @@
       "concept": "three-functions",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "The table gives values of the differentiable velocity function v of a particle. Which statement justifies that the particle is at rest at some time between t = 5 and t = 7?",
+      "prompt": "The table gives values of the differentiable velocity function v of a particle. Which of the following statements justifies that the particle is at rest at some time between t = 5 and t = 7?",
       "choices": [
         "v is continuous, and 0 is between v(5) and v(7).",
         "v is decreasing, and the particle must stop before turning.",

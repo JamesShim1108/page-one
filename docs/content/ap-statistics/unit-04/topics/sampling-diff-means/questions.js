@@ -20,7 +20,7 @@ export const bank = build("4.6", [
     "spread",
     3,
     "easy",
-    "To find the standard deviation of x̄₁ − x̄₂ for independent samples, what do you do with σ₁²/n₁ and σ₂²/n₂?",
+    "To find the standard deviation of x̄₁ − x̄₂ for independent samples, how should σ₁²/n₁ and σ₂²/n₂ be combined?",
     [
       [
         "Subtract them, and then take the square root",
@@ -43,7 +43,7 @@ export const bank = build("4.6", [
       ["40 and 35", null],
       ["15 and 15", "Neither one is large enough."],
       ["29 and 5", "Neither one reaches 30."],
-      ["10 and 200", "Both have to be large."],
+      ["10 and 200", "Both must be large."],
     ],
     "B",
     "If the populations are not normal, each sample should have at least 30 values.",

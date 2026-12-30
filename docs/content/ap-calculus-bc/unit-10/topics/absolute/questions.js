@@ -77,7 +77,7 @@ export const bank = build("10.9", [
     ],
     "A",
     "Absolute convergence implies convergence.",
-    "Which kind of convergence is stronger?",
+    "Which type of convergence is stronger?",
   ),
   question(
     "steps",
@@ -98,7 +98,7 @@ export const bank = build("10.9", [
     "rearrange",
     3,
     "medium",
-    "A series converges absolutely, and its sum is 5. You add up the same terms in a different order. What happens?",
+    "A series converges absolutely, and its sum is 5. The same terms are added in a different order. What is the result?",
     [
       ["The new sum may be any number.", "This is possible for conditional convergence."],
       ["The new series may diverge.", "Absolute convergence rules this out."],

@@ -22,7 +22,7 @@ export const bank = build("9.1", [
     "easy",
     "What is the sign of ΔS for CO₂(g) → CO₂(s)?",
     [
-      ["Positive, because energy is released", "Entropy is about spreading out."],
+      ["Positive, because energy is released", "Entropy concerns spreading out."],
       ["Zero, because the substance is the same", "Its arrangement changes."],
       ["Positive, because the solid is colder", "A solid has less entropy than a gas."],
       ["Negative, because a gas becomes a solid", null],
@@ -40,7 +40,7 @@ export const bank = build("9.1", [
       ["Negative, because 3 mol of gas become 2 mol", null],
       ["Zero, because every substance is a gas", "The number of moles changes."],
       [
-        "Positive, because there are fewer kinds of molecules",
+        "Positive, because there are fewer types of molecules",
         "The number of moles of gas is what matters.",
       ],
       ["Positive, because a compound forms", "Compare 3 mol of gas with 2 mol."],
@@ -77,7 +77,7 @@ export const bank = build("9.1", [
     ],
     "A",
     "There are 2 mol of gas on each side, so ΔS° is small.",
-    "Look for equal moles of gas.",
+    "Identify equal moles of gas.",
   ),
   question(
     "matter",
@@ -90,8 +90,8 @@ export const bank = build("9.1", [
         "Pressure is not the point. The particles have more room.",
       ],
       ["It increases, because the particles have more space.", null],
-      ["It becomes zero.", "This happens only in a perfect crystal at 0 K."],
-      ["It stays the same, because the temperature does.", "Volume matters too."],
+      ["It becomes zero.", "This occurs only in a perfect crystal at 0 K."],
+      ["It remains the same, because the temperature does.", "Volume matters as well."],
     ],
     "A",
     "There are more places where each particle can be.",

@@ -52,7 +52,7 @@ export const bank = topicBank("6.7", [
     [
       ["Congress passed a law for an eight-hour day", "No such law was passed."],
       ["The AFL joined with the Knights of Labor", "The two remained rivals."],
-      ["The governor closed the factories of Chicago", "Factories stayed open."],
+      ["The governor closed the factories of Chicago", "Factories remained open."],
     ],
     "Newspapers blamed unions and immigrants for the bomb, and many members left.",
     "The eight-hour choice is close because the rally was part of the movement for an eight-hour day, but the bomb set it back.",
@@ -74,7 +74,7 @@ export const bank = topicBank("6.7", [
         "asked the union to take control of the railroads",
         "It worked to break the union.",
       ],
-      ["stayed out of the conflict completely", "President Cleveland sent soldiers."],
+      ["remained out of the conflict completely", "President Cleveland sent soldiers."],
     ],
     "Officials said that the strike blocked the mail and trade between the states.",
     "The rents choice is close because high rents were a cause of the strike, but the government did nothing about them.",
@@ -138,7 +138,7 @@ export const bank = topicBank("6.7", [
       ],
       [
         "Railroads hired thousands of new workers",
-        "This shows growth and not inequality.",
+        "This shows growth rather than inequality.",
       ],
       ["The price of flour fell between 1870 and 1890", "This helped most families."],
     ],
@@ -157,10 +157,7 @@ export const bank = topicBank("6.7", [
         "was led by the Knights of Labor and ended in victory",
         "Different groups led them, and all three failed.",
       ],
-      [
-        "took place in the cotton mills of the South",
-        "They were in railroads and steel.",
-      ],
+      ["occurred in the cotton mills of the South", "They were in railroads and steel."],
       [
         "led Congress to pass new laws to protect unions",
         "Such laws came decades later.",

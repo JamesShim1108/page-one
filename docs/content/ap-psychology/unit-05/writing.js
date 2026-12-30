@@ -64,7 +64,7 @@ export const writingQuizzes = [
         ],
         answer:
           "The students were randomly assigned, so the lower scores can be linked to the jogging. Exercise did not remove the exams, which were the stressor. It worked as emotion-focused coping, which reduces the feelings that a stressor causes. This supports the claim that exercise helps students handle stress.",
-        review: ["5.1", "coping", "Kinds of coping"],
+        review: ["5.1", "coping", "Types of coping"],
       },
       {
         id: "c1",

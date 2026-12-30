@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -330,7 +330,7 @@
       "explanation": "The speeds of the rims are equal: 6(5) = 2ω, so ω = 15 rad/s.",
       "choiceExplanations": [
         "The speeds of the rims are equal: 6(5) = 2ω, so ω = 15 rad/s.",
-        "The smaller gear has to turn faster, not slower.",
+        "The smaller gear must turn faster, not slower.",
         "The ratio of the radii is not squared.",
         "The rims have the same speed, not the same angular velocity."
       ],
@@ -360,9 +360,9 @@
       "explanation": "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
       "choiceExplanations": [
         "This multiplies by 1,200 without changing the units.",
-        "This leaves out the 2π.",
+        "This omits the 2π.",
         "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
-        "This leaves out the change from minutes to seconds."
+        "This omits the change from minutes to seconds."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Change revolutions per minute into radians per second.",
@@ -439,10 +439,10 @@
       "concept": "link",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity stays constant. What happens to the bug’s speed around the center?",
+      "prompt": "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity remains constant. What happens to the bug’s speed around the center?",
       "choices": [
-        "It stays the same, because ω is constant.",
-        "It falls, because the bug’s circle gets larger.",
+        "It remains the same, because ω is constant.",
+        "It falls, because the bug’s circle becomes larger.",
         "It grows, because the bug is farther from the axis.",
         "It becomes zero at the edge."
       ],

@@ -18,7 +18,7 @@ export const bank = build("4.3", [
         "The number of molecules",
         "Molecules can join or split, so their number can change.",
       ],
-      ["The kinds of molecules", "A reaction makes new substances."],
+      ["The types of molecules", "A reaction makes new substances."],
       ["The number of atoms of each element", null],
       [
         "The distance between the particles",
@@ -27,7 +27,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "Atoms are rearranged in a reaction. None are made or destroyed.",
-    "Count atoms and not molecules.",
+    "Count atoms rather than molecules.",
   ),
   question(
     "drawing-one",
@@ -37,7 +37,7 @@ export const bank = build("4.3", [
     [
       ["6", null],
       ["3", "This is the number of O₂ molecules that are used."],
-      ["12", "The ratio of H₂ to H₂O is 2 to 2 and not 1 to 2."],
+      ["12", "The ratio of H₂ to H₂O is 2 to 2 rather than 1 to 2."],
       ["2", "This is the coefficient. The actual number depends on how much reacts."],
     ],
     "B",
@@ -90,7 +90,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
-    "Look at what is left at the end and not at which one there was more of at the start.",
+    "Consider what is left at the end rather than at which one there was more of at the start.",
     box,
   ),
   question(
@@ -134,7 +134,7 @@ export const bank = build("4.3", [
     [
       [
         "AgCl units at the bottom, and NaNO₃ units at the bottom",
-        "NaNO₃ is soluble, so its ions stay in the solution.",
+        "NaNO₃ is soluble, so its ions remain in the solution.",
       ],
       [
         "Separate Ag⁺, Cl⁻, Na⁺, and NO₃⁻ ions spread through the water",
@@ -157,7 +157,7 @@ export const bank = build("4.3", [
     "reading-a-diagram",
     6,
     "hard",
-    "A student draws 3 CH₄ and 4 O₂ in a “before” box and 3 CO₂ and 6 H₂O in an “after” box, for CH₄ + 2O₂ → CO₂ + 2H₂O. What is wrong with the drawing?",
+    "A student draws 3 CH₄ and 4 O₂ in a “before” box and 3 CO₂ and 6 H₂O in an “after” box, for CH₄ + 2O₂ → CO₂ + 2H₂O. What is the error in the drawing?",
     [
       [
         "Carbon is not conserved, because CH₄ was in excess.",

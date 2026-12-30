@@ -303,12 +303,12 @@ export const items = [
       ["are", null],
       [
         "has been",
-        "This is singular, but three kinds of instruments make a plural subject.",
+        "This is singular, but three types of instruments make a plural subject.",
       ],
       ["being", "“Being” is not a complete verb, so the sentence would be a fragment."],
       [
         "is",
-        "“Is” agrees only with “viola,” the first item, but the subject is the whole list.",
+        "“Is” agrees only with “viola,” the first item, but the subject is the entire list.",
       ],
     ],
     "The subject comes after the verb: “a viola…, two ivory flutes, and a keyboard… are among the instruments.” A list joined by “and” is plural.",
@@ -621,7 +621,7 @@ export const items = [
       ],
       [
         "Great tits live both in European cities and in the forests nearby.",
-        "This is background about the birds and says nothing about the study.",
+        "This is background about the birds and does not address the study.",
       ],
     ],
     "The aim is the question the researchers wanted to answer. “Set out to learn whether” states that question.",
@@ -704,7 +704,7 @@ export const items = [
     [
       [
         "Galileo used a refracting telescope, which gathers light with a lens, in 1609.",
-        "This mentions only one kind of telescope.",
+        "This mentions only one type of telescope.",
       ],
       [
         "Refracting and reflecting telescopes are both tools that gather light.",
@@ -838,7 +838,7 @@ export const items = [
       ],
       [
         "Garden 2 has the most kinds of flowers and the most bee species of the four.",
-        "This links flowers to bees but leaves out size, so it cannot show that size matters less.",
+        "This links flowers to bees but omits size, so it cannot show that size matters less.",
       ],
       [
         "Gardens 3 and 4 are close in size and were visited by 12 and 8 bee species.",
@@ -875,11 +875,11 @@ export const items = [
     [
       [
         "After one week, the quizzing group remembered 22 words, and the rereading group remembered 11.",
-        "This shows that quizzing was better later but leaves out how rereading looked at first.",
+        "This shows that quizzing was better later but omits how rereading looked at first.",
       ],
       [
         "The quizzing group remembered 26 words after five minutes and 22 words after one week.",
-        "This describes only the quizzing group, and the conclusion is about rereading.",
+        "This describes only the quizzing group, and the conclusion concerns rereading.",
       ],
       [
         "After five minutes, the rereading group remembered 29 words, 3 more than the quizzing group did.",
@@ -929,7 +929,7 @@ export const items = [
       ],
       [
         "morning visits stayed at 210 per week, higher than evening visits.",
-        "Morning visits did not change, so they say nothing about the effect of evening hours.",
+        "Morning visits did not change, so they do not address the effect of evening hours.",
       ],
     ],
     "If visits had only moved, afternoons would have dropped by about as much as evenings rose. Afternoons fell by 15 and evenings rose by 150, so the total grew.",

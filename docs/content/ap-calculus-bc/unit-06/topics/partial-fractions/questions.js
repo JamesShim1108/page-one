@@ -5,7 +5,7 @@ export const bank = build("6.12", [
     "split",
     1,
     "easy",
-    "Which form should you use to split (3x + 1)/((x − 2)(x + 5))?",
+    "Which form is appropriate for the partial fraction decomposition of (3x + 1)/((x − 2)(x + 5))?",
     [
       ["A/(x − 2) + B/(x + 5)", null],
       [

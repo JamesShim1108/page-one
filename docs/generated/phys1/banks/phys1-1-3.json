@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -344,7 +344,7 @@
       "correctAnswer": 3,
       "explanation": "Add the areas: ½(2)(6) + (3)(6) + ½(3)(6) = 6 + 18 + 9 = 33 m.",
       "choiceExplanations": [
-        "This is 6 × 8, as if it moved at 6 m/s the whole time.",
+        "This is 6 × 8, as if it moved at 6 m/s the entire time.",
         "This is only the part with the steady velocity.",
         "This uses an average of 3 m/s, but the velocity is 6 m/s for 3 s.",
         "Add the areas: ½(2)(6) + (3)(6) + ½(3)(6) = 6 + 18 + 9 = 33 m."
@@ -517,7 +517,7 @@
       "concept": "equations",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A car brakes from 24 m/s to a stop over 48 m, with constant acceleration. What is the size of the acceleration?",
+      "prompt": "A car brakes from 24 m/s to a stop over 48 m, with constant acceleration. What is the magnitude of the acceleration?",
       "choices": [
         "0.50 m/s²",
         "12 m/s²",
@@ -528,9 +528,9 @@
       "explanation": "Time is not given, so use v² = v₀² + 2aΔx: 0 = 576 + 2a(48), and a = −6.0 m/s².",
       "choiceExplanations": [
         "This divides the velocity by the distance.",
-        "Do not leave out the 2 in v² = v₀² + 2aΔx.",
+        "Do not omit the 2 in v² = v₀² + 2aΔx.",
         "Time is not given, so use v² = v₀² + 2aΔx: 0 = 576 + 2a(48), and a = −6.0 m/s².",
-        "48 ÷ 24 is the time that the trip would take at a steady 24 m/s."
+        "48 ÷ 24 is the time that the trip would take at a constant 24 m/s."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Which equation has no time in it?",
@@ -577,7 +577,7 @@
       "concept": "dots",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "A motion diagram marks the position of a cart once every second. From left to right, the gaps between the dots get smaller and smaller. The cart moves to the right. What can you conclude?",
+      "prompt": "A motion diagram marks the position of a cart once every second. From left to right, the gaps between the dots become smaller and smaller. The cart moves to the right. What can be concluded?",
       "choices": [
         "It moves at a constant velocity.",
         "It slows down.",
@@ -607,7 +607,7 @@
       "concept": "equations",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "For which motion can you use v = v₀ + at for the whole trip?",
+      "prompt": "For which motion can v = v₀ + at be applied to the entire trip?",
       "choices": [
         "A car whose acceleration rises steadily from 0 to 4 m/s²",
         "A skydiver whose acceleration shrinks as the air pushes back",

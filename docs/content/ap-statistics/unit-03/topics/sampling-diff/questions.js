@@ -20,7 +20,7 @@ export const bank = build("3.9", [
     "mean-sd",
     3,
     "easy",
-    "What do you do with the two variances to find the standard deviation of p̂₁ − p̂₂?",
+    "How are the two variances combined to find the standard deviation of p̂₁ − p̂₂?",
     [
       [
         "Subtract them, and take the square root",
@@ -128,7 +128,7 @@ export const bank = build("3.9", [
     "mean-sd",
     2,
     "hard",
-    "You can afford to survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
+    "A researcher can survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
     [
       [
         "300 from the first and 100 from the second",

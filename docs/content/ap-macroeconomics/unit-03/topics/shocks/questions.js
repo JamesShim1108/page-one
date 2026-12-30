@@ -104,7 +104,7 @@ export const bank = build("3.6", [
     "supply",
     2,
     "medium",
-    "Why is a negative supply shock hard for policymakers?",
+    "Why does a negative supply shock present a dilemma for policymakers?",
     [
       ["It changes output but not prices.", "It changes both."],
       ["It cannot be seen on a graph.", "It is a leftward shift of SRAS."],
@@ -119,7 +119,7 @@ export const bank = build("3.6", [
     "headline",
     3,
     "hard",
-    "A trade partner falls into a recession in the same month in which the price of oil jumps. What can you say about the short run?",
+    "A trading partner enters a recession in the same month that the price of oil rises sharply. What can be concluded about the short run?",
     [
       ["Output falls, and the change in the price level is unclear.", null],
       ["Both output and the price level surely fall.", "The oil shock pushes prices up."],

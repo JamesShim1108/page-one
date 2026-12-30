@@ -66,12 +66,12 @@ export const bank = build("1.9", [
     [
       [
         "The value is 1.5 units below the mean.",
-        "A z-score counts standard deviations and not units.",
+        "A z-score counts standard deviations rather than units.",
       ],
       ["The value is negative.", "The value itself can be positive."],
       [
         "The value is about 1.5 times smaller than the mean is.",
-        "A z-score is a distance and not a ratio.",
+        "A z-score is a distance rather than a ratio.",
       ],
       ["The value is 1.5 standard deviations below the mean.", null],
     ],
@@ -96,7 +96,7 @@ export const bank = build("1.9", [
       ],
       [
         "Brand P, because its box is longer",
-        "A longer box means more variation and not longer life.",
+        "A longer box means more variation rather than longer life.",
       ],
     ],
     "C",
@@ -162,18 +162,18 @@ export const bank = build("1.9", [
     ],
     "D",
     "Two separate facts are not a comparison. “Brand P varies more” would be.",
-    "Look for a word such as greater, less, more, or same.",
+    "Identify a word such as greater, less, more, or same.",
     batteries,
   ),
   question(
     "z-scores",
     3,
     "hard",
-    "The heights of a kind of plant have a mean of 40 cm. A plant that is 52 cm tall has a z-score of 1.5. How tall is a plant with a z-score of −2?",
+    "The heights of a type of plant have a mean of 40 cm. A plant that is 52 cm tall has a z-score of 1.5. How tall is a plant with a z-score of −2?",
     [
-      ["28 cm", "This goes down by 12, which is 1.5 standard deviations and not 2."],
+      ["28 cm", "This decreases by 12, which is 1.5 standard deviations rather than 2."],
       ["38 cm", "This subtracts 2 cm instead of 2 standard deviations."],
-      ["32 cm", "This goes down by one standard deviation, 8 cm."],
+      ["32 cm", "This decreases by one standard deviation, 8 cm."],
       ["24 cm", null],
     ],
     "A",

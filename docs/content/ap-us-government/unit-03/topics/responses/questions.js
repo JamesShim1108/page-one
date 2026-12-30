@@ -27,10 +27,10 @@ export const bank = build("3.11", [
     "easy",
     "Which law bans discrimination by sex in schools that get federal money?",
     [
-      ["The Voting Rights Act of 1965", "This is about voting."],
+      ["The Voting Rights Act of 1965", "This concerns voting."],
       ["Title IX of 1972", null],
       ["The Civil Rights Act of 1866", "This was about race, after the Civil War."],
-      ["The USA PATRIOT Act of 2001", "This is about national security."],
+      ["The USA PATRIOT Act of 2001", "This concerns national security."],
     ],
     "A",
     "It is well known for its effect on college sports, but it covers all of education.",
@@ -63,7 +63,7 @@ export const bank = build("3.11", [
       ],
       [
         "It leaves each state to decide whether its schools are equal.",
-        "The Court decided for the whole nation.",
+        "The Court decided for the entire nation.",
       ],
       [
         "It means that separation itself is unequal, whatever the buildings are like.",
@@ -80,7 +80,7 @@ export const bank = build("3.11", [
     "who-responds",
     1,
     "medium",
-    "In 1957, President Eisenhower sent soldiers to Little Rock, Arkansas. What does this show about the branches?",
+    "In 1957, President Eisenhower sent soldiers to Little Rock, Arkansas. What does this demonstrate about the branches?",
     [
       [
         "The president may overturn a ruling that he does not like.",
@@ -132,7 +132,7 @@ export const bank = build("3.11", [
     [
       [
         "The vote in Brown was unanimous.",
-        "This shows agreement on the Court and not what happened afterward.",
+        "This shows agreement on the Court rather than what happened afterward.",
       ],
       [
         "Ten years after Brown, about 1 percent of Black children in the South were in school with white children.",
@@ -144,12 +144,12 @@ export const bank = build("3.11", [
       ],
       [
         "Brown overturned a case that had been decided in 1896.",
-        "This shows how the law changed and not how schools did.",
+        "This shows how the law changed rather than how schools did.",
       ],
     ],
     "D",
     "The law had changed, and the schools had hardly changed at all.",
-    "Look for a result in real life.",
+    "Identify a result in real life.",
   ),
   question(
     "brown",

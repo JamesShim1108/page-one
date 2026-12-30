@@ -24,11 +24,11 @@ export const bank = build("5.8", [
       ],
       ["The slowest step", null],
       ["The step with the most products", "This does not matter."],
-      ["The fastest step", "The fast steps have to wait."],
+      ["The fastest step", "The fast steps must wait."],
     ],
     "A",
     "The reaction as a whole cannot go faster than its slowest step.",
-    "Think of a line of workers.",
+    "Consider a line of workers.",
   ),
   question(
     "predict",

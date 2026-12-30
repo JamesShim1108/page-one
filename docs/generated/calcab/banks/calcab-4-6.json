@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcab-4-practice",
@@ -225,8 +225,8 @@
       "correctAnswer": 2,
       "explanation": "f(2.1) ≈ f(2) + f′(2)(0.1) = 5 + 0.3 = 5.3.",
       "choiceExplanations": [
-        "This adds the whole slope. Multiply it by the distance, 0.1.",
-        "This adds the distance, but leaves out the slope.",
+        "This adds the entire slope. Multiply it by the distance, 0.1.",
+        "This adds the distance, but omits the slope.",
         "f(2.1) ≈ f(2) + f′(2)(0.1) = 5 + 0.3 = 5.3.",
         "This uses 3(2.1). The distance is 2.1 − 2 = 0.1."
       ],
@@ -257,8 +257,8 @@
       "choiceExplanations": [
         "f(0) = 1 and f′(0) = 1, so L(x) = 1 + 1(x − 0) = 1 + x.",
         "The line must pass through (0, 1).",
-        "The slope is the number f′(0) = 1 and not a function.",
-        "e⁰ is 1 and not e."
+        "The slope is the number f′(0) = 1 rather than a function.",
+        "e⁰ is 1 rather than e."
       ],
       "nearMissIndex": 2,
       "distinguisher": "A linearization is a line, so its slope must be a constant.",
@@ -283,10 +283,10 @@
         "It is exact, because the slopes are equal."
       ],
       "correctAnswer": 1,
-      "explanation": "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+      "explanation": "When f″ > 0 the graph bends upward, away from its tangent lines. Therefore, the lines are below the graph.",
       "choiceExplanations": [
-        "f″ says nothing about whether f is increasing.",
-        "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+        "f″ does not address whether f is increasing.",
+        "When f″ > 0 the graph bends upward, away from its tangent lines. Therefore, the lines are below the graph.",
         "This would be true if f″ were negative.",
         "The slopes are equal only at the point of tangency."
       ],
@@ -316,8 +316,8 @@
       "explanation": "L(9.06) = 3 + (1/6)(0.06) = 3.01.",
       "choiceExplanations": [
         "This adds the distance without multiplying by the slope.",
-        "The slope is 1/(2√9) = 1/6 and not 1/2.",
-        "The slope is 1/(2√9) = 1/6 and not 1/3.",
+        "The slope is 1/(2√9) = 1/6 rather than 1/2.",
+        "The slope is 1/(2√9) = 1/6 rather than 1/3.",
         "L(9.06) = 3 + (1/6)(0.06) = 3.01."
       ],
       "nearMissIndex": 2,
@@ -365,7 +365,7 @@
       "concept": "high-or-low",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which statement is true?",
+      "prompt": "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which of the following statements is true?",
       "choices": [
         "The estimate is 1.2, and it is too high.",
         "The estimate is 0.2, and it is too low.",
@@ -407,8 +407,8 @@
       "choiceExplanations": [
         "This moves up by the distance 0.1. The slope is not 1.",
         "2y · dy/dx = 3x², so the slope at (2, 3) is 12/6 = 2. Then y ≈ 3 + 2(0.1) = 3.2.",
-        "This multiplies the slope by 0.6 and not by 0.1.",
-        "This adds the whole slope, 2."
+        "This multiplies the slope by 0.6 rather than by 0.1.",
+        "This adds the entire slope, 2."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Use implicit differentiation to find the slope, and then multiply it by 0.1.",

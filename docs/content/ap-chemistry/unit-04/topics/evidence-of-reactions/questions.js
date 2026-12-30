@@ -81,7 +81,7 @@ export const bank = build("4.1", [
     "the-clues",
     6,
     "medium",
-    "Based on the table, in which trial did a chemical change most likely take place?",
+    "Based on the table, in which trial did a chemical change most likely occur?",
     [
       ["Trial 1", "Water was boiling, so the bubbles were water vapor."],
       ["Trial 2", null],
@@ -89,7 +89,7 @@ export const bank = build("4.1", [
       ["Trial 4", "The solid melted, which is a change of state."],
     ],
     "A",
-    "A solid formed when two clear solutions were mixed, and the temperature stayed at 22°C, so nothing froze.",
+    "A solid formed when two clear solutions were mixed, and the temperature remained at 22°C, so nothing froze.",
     "For the bubbles in trial 1, ask what the gas was.",
     observations,
   ),
@@ -97,7 +97,7 @@ export const bank = build("4.1", [
     "two-changes",
     1,
     "medium",
-    "A piece of dry ice (solid CO₂) is dropped into warm water, and thick white fog pours out. What kind of change happens to the CO₂?",
+    "A piece of dry ice (solid CO₂) is dropped into warm water, and thick white fog pours out. What type of change happens to the CO₂?",
     [
       [
         "A chemical change, because fog is a new substance",
@@ -121,11 +121,11 @@ export const bank = build("4.1", [
     "the-clues",
     2,
     "medium",
-    "A student sees bubbles when a tablet is dropped into water at 20°C. Which test would best show that a chemical change took place?",
+    "A student sees bubbles when a tablet is dropped into water at 20°C. Which test would best show that a chemical change occurred?",
     [
       [
         "Measure how long the bubbles last.",
-        "This tells how fast the gas forms and not what it is.",
+        "This tells how fast the gas forms rather than what it is.",
       ],
       [
         "Drop the tablet into a larger amount of water.",
@@ -135,7 +135,7 @@ export const bank = build("4.1", [
         "Weigh the tablet before it is dropped into the water.",
         "One mass does not show that a new substance formed.",
       ],
-      ["Collect the gas and find out which substance it is.", null],
+      ["Collect the gas and determine which substance it is.", null],
     ],
     "A",
     "If the gas is not water vapor or air, a new substance has formed.",
@@ -163,16 +163,16 @@ export const bank = build("4.1", [
     ],
     "D",
     "Getting the same salt back shows that it did not turn into another substance.",
-    "“Disappear” means only that you cannot see it. Look for proof that it is still there and unchanged.",
+    "“Disappear” means only that you cannot see it. Identify proof that it is still there and unchanged.",
   ),
   question(
     "the-clues",
     6,
     "hard",
-    "A copper wire glows red when a current passes through it. When the current stops, the wire cools and looks and weighs the same as before. A second wire, heated in a flame, turns black and gains mass. Which conclusion is best supported?",
+    "A copper wire glows red when a current passes through it. When the current stops, the wire cools, and its appearance and mass are unchanged. A second wire, heated in a flame, turns black and gains mass. Which of the following conclusions is best supported?",
     [
       [
-        "Both wires changed chemically, because both gave off light or changed color.",
+        "Both wires changed chemically, because both released light or changed color.",
         "Light and color are clues, but the first wire returned to its first state.",
       ],
       [
@@ -180,7 +180,7 @@ export const bank = build("4.1", [
         null,
       ],
       [
-        "Only the first wire changed chemically, because light was given off.",
+        "Only the first wire changed chemically, because light was released.",
         "The light came from the hot metal, which was still copper afterward.",
       ],
       [

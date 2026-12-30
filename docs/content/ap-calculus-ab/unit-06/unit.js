@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–20%",
   status: "ready",
   description:
-    "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.",
   quizzes: [
     {
       id: "calcab-6-practice",

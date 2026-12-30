@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Basic Economic Concepts",
     "period": "AP Exam weighting 12–15%",
     "status": "ready",
-    "description": "Start with scarcity, and learn to think in opportunity costs and in one more.",
+    "description": "Examine scarcity, opportunity cost, and marginal analysis as the foundations of economic decision-making.",
     "quizzes": [
       {
         "id": "micro-1-practice",
@@ -259,7 +259,7 @@
       "concept": "costs",
       "difficulty": "easy",
       "skill": "principles-and-models",
-      "prompt": "Which of these is an implicit cost of going to college for a year?",
+      "prompt": "Which of the following is an implicit cost of going to college for a year?",
       "choices": [
         "Tuition",
         "Wages from a job that you turned down",
@@ -289,7 +289,7 @@
       "concept": "choose",
       "difficulty": "easy",
       "skill": "principles-and-models",
-      "prompt": "A choice cannot be divided into small steps. How should you decide?",
+      "prompt": "A decision cannot be divided into small increments. How should it be made?",
       "choices": [
         "Take the option with the largest total benefit.",
         "Take the option with the smallest total cost.",
@@ -387,10 +387,10 @@
       "correctAnswer": 2,
       "explanation": "The explicit costs, $60,000, and the implicit cost, $24,000, are both given up.",
       "choiceExplanations": [
-        "This leaves out the bills.",
+        "This omits the bills.",
         "Do not subtract the rent. She gives it up.",
         "The explicit costs, $60,000, and the implicit cost, $24,000, are both given up.",
-        "This leaves out the rent that she could have."
+        "This omits the rent that she could have."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What could the building earn without the shop?",
@@ -407,7 +407,7 @@
       "concept": "count",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "Kai wants to spend an evening at a concert. Which amount should he leave out when he works out the cost?",
+      "prompt": "Kai wants to spend an evening at a concert. Which amount should he omit when he works out the cost?",
       "choices": [
         "The $25 fare for a taxi to the concert hall",
         "The $40 that he could earn at work that evening",
@@ -423,7 +423,7 @@
         "He owes the bill either way, so it does not affect the choice."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which one stays the same if he stays home?",
+      "distinguisher": "Which one remains the same if he stays home?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -437,7 +437,7 @@
       "concept": "costs",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "A friend offers you a free ticket to a game. You would have worked that evening for $80. The bus costs $6. What is the opportunity cost of going?",
+      "prompt": "Lee is offered a free ticket to a game but would otherwise have earned $80 by working that evening. The bus costs $6. What is the opportunity cost of going?",
       "choices": [
         "$0",
         "$86",
@@ -449,8 +449,8 @@
       "choiceExplanations": [
         "The ticket is free, but the evening is not.",
         "You give up $80 of pay and $6 for the bus.",
-        "This leaves out the bus.",
-        "This leaves out the pay."
+        "This omits the bus.",
+        "This omits the pay."
       ],
       "nearMissIndex": 0,
       "distinguisher": "List everything that changes if you go.",
@@ -497,7 +497,7 @@
       "concept": "count",
       "difficulty": "hard",
       "skill": "principles-and-models",
-      "prompt": "A student writes: “Lunch costs $12 at the museum, so the visit costs me the $20 ticket plus $12.” At home, she would eat a lunch that costs $5. What is wrong?",
+      "prompt": "A student writes: “Lunch costs $12 at the museum, so the visit costs me the $20 ticket plus $12.” At home, she would eat a lunch that costs $5. What is the error?",
       "choices": [
         "Only the additional $7 for lunch is caused by the visit.",
         "The ticket should be left out, because it will soon be a sunk cost.",

@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -223,7 +223,7 @@
       "concept": "why-retrieval-fails",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Tara moved in June. In August she still gives people her old address by mistake. Which concept explains this?",
+      "prompt": "Tara moved in June. In August, she still mistakenly gives people her old address. Which concept explains this?",
       "choices": [
         "Retroactive interference",
         "Encoding failure",
@@ -283,7 +283,7 @@
       "concept": "why-retrieval-fails",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is best?",
+      "prompt": "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is most accurate?",
       "choices": [
         "Repression",
         "Retroactive interference",
@@ -373,7 +373,7 @@
       "concept": "false-memories",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Which conclusion do the results in the table support?",
+      "prompt": "Which of the following conclusions do the results in the table support?",
       "choices": [
         "The cars in the three films were traveling at different speeds.",
         "People who heard “smashed” had better memories than the others did.",
@@ -443,7 +443,7 @@
         "This is the size of the sample."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what differed between the groups before anything was measured.",
+      "distinguisher": "Determine what differed between the groups before anything was measured.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -483,7 +483,7 @@
       "skill": "concept-application",
       "prompt": "According to psychodynamic theorists, why might a person have no memory of a distressing event?",
       "choices": [
-        "The event took place too recently to be stored",
+        "The event occurred too recently to be stored",
         "The memory was pushed out of awareness to protect the ego",
         "The person was given false information about the event",
         "The person learned something similar soon afterward"
@@ -497,7 +497,7 @@
         "This describes retroactive interference."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The key words are “distressing” and “protect.” Interference has nothing to do with emotion.",
+      "distinguisher": "The key words are “distressing” and “protect.” Interference is unrelated to emotion.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -523,8 +523,8 @@
       "choiceExplanations": [
         "The misinformation effect shows that people can be sure of details that never happened, so confidence does not prove accuracy.",
         "This shows that people forget and does not concern confidence.",
-        "This is about chunking or organization.",
-        "This is about procedural memory."
+        "This concerns chunking or organization.",
+        "This concerns procedural memory."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The lawyer’s claim links confidence with accuracy. The best evidence separates the two.",
@@ -557,7 +557,7 @@
         "Imagining an event makes it feel more familiar, and people can take that feeling as a sign that it is a memory."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The confidence came from picturing the event and not from confusing two sources.",
+      "distinguisher": "The confidence came from picturing the event rather than from confusing two sources.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

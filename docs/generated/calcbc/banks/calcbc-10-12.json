@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -330,9 +330,9 @@
       "correctAnswer": 3,
       "explanation": "For degree 3, use the fourth derivative at its largest.",
       "choiceExplanations": [
-        "Go one degree higher, and look at the whole interval.",
+        "Go one degree higher, and look at the entire interval.",
         "Use a derivative of f.",
-        "The bound has to cover the worst case.",
+        "The bound must cover the worst case.",
         "For degree 3, use the fourth derivative at its largest."
       ],
       "nearMissIndex": 0,
@@ -440,7 +440,7 @@
       "concept": "use",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "P₃(1) = 2.4 is an estimate of f(1), and the Lagrange error bound is 0.05. What can you conclude?",
+      "prompt": "P₃(1) = 2.4 is an estimate of f(1), and the Lagrange error bound is 0.05. What can be concluded?",
       "choices": [
         "f(1) = 2.45",
         "2.35 ≤ f(1) ≤ 2.45",
@@ -450,7 +450,7 @@
       "correctAnswer": 1,
       "explanation": "|f(1) − 2.4| ≤ 0.05.",
       "choiceExplanations": [
-        "The bound is the largest possible error and not the real one.",
+        "The bound is the largest possible error rather than the real one.",
         "|f(1) − 2.4| ≤ 0.05.",
         "It is at most that far away.",
         "The error could go in either direction."
@@ -481,7 +481,7 @@
       "explanation": "3 · 1⁴/4! = 3/24 = 1/8.",
       "choiceExplanations": [
         "This is 3/3!. Go one degree higher.",
-        "The denominator is 4! and not 4.",
+        "The denominator is 4! rather than 4.",
         "3 · 1⁴/4! = 3/24 = 1/8.",
         "This uses M = 1, but eˣ is larger than 1 there."
       ],

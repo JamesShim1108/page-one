@@ -38,7 +38,7 @@ export const bank = topicBank("9.2", [
       ["Social Security was ended", "It went on."],
       [
         "The government bought most of the nation’s railroads and factories",
-        "These stayed in private hands.",
+        "These remained in private hands.",
       ],
       [
         "Congress had refused to let the president spend any money at all on the armed forces",
@@ -68,7 +68,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "These programs were popular with voters of both parties.",
-    "The top rate choice is close because it is a real result of the period, but it is about taxes and not about the size of programs.",
+    "The top rate choice is close because it is a real result of the period, but it is about taxes rather than about the size of programs.",
     { kc: ["KC-9.1.I.B"] },
   ),
   mc(
@@ -105,7 +105,7 @@ export const bank = topicBank("9.2", [
       ["ended Medicare and Medicaid", "It built on them."],
       [
         "put all hospitals under the ownership of the federal government, as in Britain",
-        "Most hospitals stayed private.",
+        "Most hospitals remained private.",
       ],
     ],
     "Democrats had tried to widen health coverage since the time of Truman.",

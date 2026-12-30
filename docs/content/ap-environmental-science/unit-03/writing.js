@@ -11,7 +11,7 @@ export const writingQuizzes = [
       "The table compares two countries that have about the same area. Assume that no one moves into or out of either country.",
     blocks: [
       table(
-        "Population data (made up for practice)",
+        "Population data (hypothetical data)",
         ["Measure", "Country F", "Country G"],
         [
           ["Population", "12 million", "12 million"],
@@ -109,7 +109,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The government could make secondary school free for girls and help families with the cost of books and travel. Women who stay in school longer usually start work and have their first child later. This leaves fewer years for having children, so the total fertility rate falls.",
+          "The government could make secondary school free for girls and help families with the cost of books and travel. Women who remain in school longer usually start work and have their first child later. This leaves fewer years for having children, so the total fertility rate falls.",
         review: ["3.7", "what-changes-it", "What changes TFR"],
       },
       {

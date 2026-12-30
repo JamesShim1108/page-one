@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 18–23%",
   status: "ready",
   description:
-    "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "Trace energy as it is transferred and transformed among its forms, and calculate power.",
   quizzes: [
     {
       id: "phys1-3-practice",

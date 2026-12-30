@@ -13,7 +13,7 @@ export const bank = build("3.5", [
       ["The one-word stage", "The child puts two words together."],
     ],
     "D",
-    "Telegraphic speech uses the most important words and leaves out small ones.",
+    "Telegraphic speech uses the most important words and omits small ones.",
     "Count the words. One word alone would be the stage before this.",
   ),
   question(
@@ -35,7 +35,7 @@ export const bank = build("3.5", [
     "stages",
     1,
     "easy",
-    "A child says, “We goed to the park.” What is this an example of?",
+    "A child says, “We goed to the park.” Of which concept is this an example?",
     [
       ["Babbling", "The child is using words with meaning."],
       ["Telegraphic speech", "The sentence includes small words such as “to” and “the.”"],
@@ -59,7 +59,7 @@ export const bank = build("3.5", [
     ],
     "C",
     "The parts are un-, lock, and -ed, and each one adds meaning.",
-    "Look for beginnings and endings that change the meaning. This word has one of each.",
+    "Identify beginnings and endings that change the meaning. This word has one of each.",
   ),
   question(
     "building-blocks",
@@ -73,7 +73,7 @@ export const bank = build("3.5", [
         "Each word has a clear meaning. The problem is how they are arranged.",
       ],
       ["Syntax", null],
-      ["Babbling", "This is a stage of development and not a part of language."],
+      ["Babbling", "This is a stage of development rather than a part of language."],
     ],
     "B",
     "Syntax is the set of rules for the order of words.",
@@ -83,7 +83,7 @@ export const bank = build("3.5", [
     "building-blocks",
     1,
     "medium",
-    "You have probably never read the sentence “The purple turtle borrowed my calculator,” but you understand it. Which property of language does this show?",
+    "Most people have never encountered the sentence “The purple turtle borrowed my calculator,” yet they understand it. Which property of language does this show?",
     [
       ["Language is generative.", null],
       ["Language is inherited.", "The example does not involve genes."],
@@ -92,15 +92,15 @@ export const bank = build("3.5", [
     ],
     "C",
     "A limited set of words and rules can make an unlimited number of new sentences.",
-    "Look for the clue “never read before.” New sentences are the point.",
+    "Identify the clue “never read before.” New sentences are the point.",
   ),
   question(
     "building-blocks",
     1,
     "medium",
-    "The same animal is a “dog” in English, a “perro” in Spanish, and a “gae” in Korean. What does this show about the symbols in language?",
+    "The same animal is a “dog” in English, a “perro” in Spanish, and a “gae” in Korean. What does this demonstrate about the symbols in language?",
     [
-      ["They are generative.", "This is about making new sentences."],
+      ["They are generative.", "This concerns making new sentences."],
       ["They are arbitrary.", null],
       ["They are overgeneralized.", "This is an error that learners make with rules."],
       ["They are telegraphic.", "This describes early speech with few words."],
@@ -152,13 +152,13 @@ export const bank = build("3.5", [
     ],
     "A",
     "A child who has never heard “mouses” cannot be copying it. The child has worked out a rule.",
-    "Look for something that children say and adults do not.",
+    "Identify something that children say and adults do not.",
   ),
   question(
     "stages",
     2,
     "hard",
-    "A researcher wants to know whether hearing more words at home helps vocabulary. She records the number of words that 50 toddlers hear in a week and tests their vocabulary a year later. Which statement is true?",
+    "A researcher wants to know whether hearing more words at home helps vocabulary. She records the number of words that 50 toddlers hear in a week and tests their vocabulary a year later. Which of the following statements is true?",
     [
       [
         "This is an experiment, because vocabulary is measured.",

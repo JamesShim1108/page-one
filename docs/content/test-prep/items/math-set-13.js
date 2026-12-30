@@ -42,9 +42,9 @@ export const items = [
     },
     options: [
       ["2x + y = 4", null],
-      ["y = 2x + 4", "At x = 5, this gives 14 and not −6."],
+      ["y = 2x + 4", "At x = 5, this gives 14 rather than −6."],
 
-      ["x + 2y = 8", "At x = −3, this gives 5.5 and not 10."],
+      ["x + 2y = 8", "At x = −3, this gives 5.5 rather than 10."],
       ["2x − y = −4", "This is the same as y = 2x + 4, with a slope of the wrong sign."],
     ],
     near: "B",
@@ -77,7 +77,7 @@ export const items = [
     acceptedAnswers: ["17"],
     compute: "22 / 2 + 3 * 2",
     explanation:
-      "The second equation has to be 2 times the first. So b = 2(3) = 6 and 2a = 22, or a = 11. The sum is 17.",
+      "The second equation must be 2 times the first. So b = 2(3) = 6 and 2a = 22, or a = 11. The sum is 17.",
   }),
   typed("008", "linear-systems", "medium", {
     stem: "A parking lot holds only cars and motorcycles. There are 34 vehicles, and together they have 112 wheels. Each car has 4 wheels, and each motorcycle has 2. How many motorcycles are in the lot?",
@@ -154,10 +154,10 @@ export const items = [
   choice("014", "percentages", "medium", {
     stem: "The number of members of a club rose from 64 to 80. By what percent did the number rise?",
     options: [
-      ["16%", "This is the number of new members and not the percent."],
+      ["16%", "This is the number of new members rather than the percent."],
       ["20%", "This compares the 16 new members with 80, the number at the end."],
       ["25%", null],
-      ["125%", "This compares the new number, and not the rise, with the old one."],
+      ["125%", "This compares the new number, not the rise, with the old one."],
     ],
     near: "B",
     values: ["100 * (80 - 64) / 64", ["16", "20", "25", "125"]],
@@ -210,7 +210,7 @@ export const items = [
       choicePoints: { A: [0], B: [0], C: [0], D: [-0.3] },
     },
     explanation:
-      "The new number is equal to the mean, so it adds a value with no distance from the center. The typical distance from the mean gets smaller, and so does the standard deviation.",
+      "The new number is equal to the mean, so it adds a value with no distance from the center. The typical distance from the mean becomes smaller, and so does the standard deviation.",
   }),
   typed("017", "probability", "hard", {
     stem: "Each of the 150 people at a meeting is a teacher or a parent, and some are both. There are 90 teachers and 84 parents. If one of the teachers is selected at random, what is the probability that he or she is also a parent?",
@@ -245,7 +245,7 @@ export const items = [
       ],
       [
         "He did not choose the pots at random from all lettuce in the world.",
-        "This would limit where the result applies and not what caused it.",
+        "This would limit where the result applies rather than what caused it.",
       ],
       ["The two groups differed in temperature as well as in light.", null],
       [
@@ -340,7 +340,7 @@ export const items = [
       ["The ball landed 1.5 feet away.", "The 1.5 is a time."],
       [
         "The ball was thrown at 36 feet per second.",
-        "The graph shows height and not speed.",
+        "The graph shows height rather than speed.",
       ],
       ["The ball was 36 feet high after 1.5 seconds.", null],
     ],

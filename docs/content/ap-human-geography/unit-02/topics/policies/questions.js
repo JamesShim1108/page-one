@@ -25,7 +25,7 @@ export const bank = build("2.7", [
       ["Long paid leave for new parents", "This makes it easier to have children."],
       ["Free child care for every family", "This makes it easier to have children."],
       ["Free birth control and fines for a third child", null],
-      ["Special visas for foreign engineers", "This is about immigration."],
+      ["Special visas for foreign engineers", "This concerns immigration."],
     ],
     "A",
     "It makes births less likely and larger families more costly.",
@@ -40,7 +40,7 @@ export const bank = build("2.7", [
       ["Fewer births in the cities", "This was the goal."],
       ["A shortage of women", null],
       ["Slower population growth", "This was the goal."],
-      ["More births in rural areas than before 1980", "Births fell there too."],
+      ["More births in rural areas than before 1980", "Births fell there as well."],
     ],
     "C",
     "Many families wanted their only child to be a boy.",
@@ -74,7 +74,7 @@ export const bank = build("2.7", [
     "china",
     3,
     "medium",
-    "China allowed two children in 2016, but births went on falling. What is the best explanation?",
+    "China allowed two children in 2016, but the number of births continued to fall. What is the best explanation?",
     [
       ["Couples had already come to want small families, partly because of cost.", null],
       [
@@ -92,7 +92,7 @@ export const bank = build("2.7", [
     ],
     "B",
     "City life, high costs, and habit now keep families small without a rule.",
-    "Ask what else affects how many children people have.",
+    "Determine what else affects how many children people have.",
   ),
   question(
     "write-it",
@@ -113,7 +113,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "The migrants add young adults, and many of them will have children.",
-    "Think about size and age separately.",
+    "Consider size and age separately.",
   ),
   question(
     "write-it",
@@ -140,7 +140,7 @@ export const bank = build("2.7", [
     ],
     "D",
     "It gives a result that the leaders did not plan: births fell too far.",
-    "Look for a specific result that went against the plan.",
+    "Identify a specific result that went against the plan.",
   ),
   question(
     "china",
@@ -164,6 +164,6 @@ export const bank = build("2.7", [
     ],
     "B",
     "The need for labor, the wish for a son, and how strictly officials enforced the rule all varied from place to place.",
-    "Ask how life in a village differs from life in a city.",
+    "Determine how life in a village differs from life in a city.",
   ),
 ]);

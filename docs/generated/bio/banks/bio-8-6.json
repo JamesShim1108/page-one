@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Ecology",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+    "description": "Trace energy and matter through ecosystems, model population growth, and evaluate the effects of adding or losing a species.",
     "quizzes": [
       {
         "id": "bio-8-practice",
@@ -237,7 +237,7 @@
     "summary": "Some species can disappear and hardly be missed. Others take the whole community with them."
   },
   "framework": null,
-  "contentRevision": "fb6948de883e43db",
+  "contentRevision": "51d467d6ab0103bd",
   "questions": [
     {
       "id": "bio-8-6-q01",
@@ -253,10 +253,10 @@
         "The largest animal in an ecosystem"
       ],
       "correctAnswer": 1,
-      "explanation": "Remove it, and the whole community changes, though it may be only a small part of the total.",
+      "explanation": "Remove it, and the entire community changes, though it may be only a small part of the total.",
       "choiceExplanations": [
         "Many keystone species are rare.",
-        "Remove it, and the whole community changes, though it may be only a small part of the total.",
+        "Remove it, and the entire community changes, though it may be only a small part of the total.",
         "This is an introduced species.",
         "Size is not what defines it."
       ],
@@ -277,10 +277,10 @@
       "skill": "concept-explanation",
       "prompt": "Which ecosystem is likely to recover best from a new disease of plants?",
       "choices": [
-        "A field with one kind of corn",
-        "A lawn with one kind of grass",
-        "An orchard with one kind of apple",
-        "A meadow with 60 kinds of plants"
+        "A field with one type of corn",
+        "A lawn with one type of grass",
+        "An orchard with one type of apple",
+        "A meadow with 60 types of plants"
       ],
       "correctAnswer": 3,
       "explanation": "When one kind is lost, others can take over its role.",
@@ -310,7 +310,7 @@
         "The loss of most of the algae",
         "The arrival of one more duck",
         "A slight change in the color of a fish",
-        "The loss of one of five kinds of small snail"
+        "The loss of one of five types of small snail"
       ],
       "correctAnswer": 0,
       "explanation": "Algae are the main producers. Nearly all of the energy in the lake enters through them.",
@@ -321,7 +321,7 @@
         "Others could take its place."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which one holds up the whole food web?",
+      "distinguisher": "Which one holds up the entire food web?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -481,7 +481,7 @@
       "concept": "parts",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Why do corals matter so much to the diversity of a reef?",
+      "prompt": "Why are corals essential to the diversity of a reef?",
       "choices": [
         "They are the top predators.",
         "They produce the salt in the sea.",
@@ -489,11 +489,11 @@
         "They keep new species from arriving."
       ],
       "correctAnswer": 2,
-      "explanation": "Thousands of species find shelter and food on a reef. When corals die, their homes go too.",
+      "explanation": "Thousands of species find shelter and food on a reef. When corals die, their homes go as well.",
       "choiceExplanations": [
         "They are not.",
         "Salt comes mostly from rock that has worn away on land.",
-        "Thousands of species find shelter and food on a reef. When corals die, their homes go too.",
+        "Thousands of species find shelter and food on a reef. When corals die, their homes go as well.",
         "They make room for many species."
       ],
       "nearMissIndex": 0,
@@ -516,7 +516,7 @@
         "A similar area where the sea stars are left alone",
         "An area where all of the animals are removed",
         "The same area ten years later",
-        "An area with a different kind of rock"
+        "An area with a different type of rock"
       ],
       "correctAnswer": 0,
       "explanation": "The two areas should differ only in the sea stars. Then any difference in the number of species can be linked to them.",
@@ -622,15 +622,15 @@
         "Fish cannot live in ponds.",
         "Mosquitoes are the main producers in a pond.",
         "Adding a species always raises diversity for good.",
-        "The fish may eat or crowd out other species too."
+        "The fish may eat or crowd out other species as well."
       ],
       "correctAnswer": 3,
-      "explanation": "Adding a part to an ecosystem can change it as much as taking one away. The effects are hard to predict.",
+      "explanation": "Adding a part to an ecosystem can change it as much as taking one away. The effects are difficult to predict.",
       "choiceExplanations": [
         "Many can.",
         "They are consumers.",
         "It may lower it.",
-        "Adding a part to an ecosystem can change it as much as taking one away. The effects are hard to predict."
+        "Adding a part to an ecosystem can change it as much as taking one away. The effects are difficult to predict."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Will the fish eat only mosquitoes?",

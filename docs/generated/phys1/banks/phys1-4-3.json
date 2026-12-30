@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "description": "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
     "quizzes": [
       {
         "id": "phys1-4-practice",
@@ -237,16 +237,16 @@
       "choices": [
         "She moves at 3 m/s to the right.",
         "She moves at 4.5 m/s to the right.",
-        "She stays at rest, because she is heavier.",
+        "She remains at rest, because she is heavier.",
         "She moves at 2 m/s to the right."
       ],
       "correctAnswer": 3,
-      "explanation": "The total stays zero: 50(−3) + 75v = 0, so v = +2 m/s.",
+      "explanation": "The total remains zero: 50(−3) + 75v = 0, so v = +2 m/s.",
       "choiceExplanations": [
         "Equal speeds would need equal masses.",
         "The heavier skater must be slower.",
         "She gets an impulse of the same size.",
-        "The total stays zero: 50(−3) + 75v = 0, so v = +2 m/s."
+        "The total remains zero: 50(−3) + 75v = 0, so v = +2 m/s."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The two momenta have the same size and opposite signs.",
@@ -306,7 +306,7 @@
         "The carts turn around, but the center of mass does not.",
         "The total momentum is not zero, so the center of mass keeps moving.",
         "No external force acts along the track, so the velocity of the center of mass does not change.",
-        "The kind of collision changes the kinetic energy, not the total momentum."
+        "The type of collision changes the kinetic energy, not the total momentum."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What would it take to change the velocity of the center of mass?",
@@ -327,19 +327,19 @@
       "choices": [
         "It moves straight to the south.",
         "It moves to the northeast as well.",
-        "It stays at rest.",
+        "It remains at rest.",
         "Its momentum has a part that points south."
       ],
       "correctAnswer": 3,
-      "explanation": "Before the collision there was no north–south momentum. So the south part of puck 2’s momentum balances the north part of puck 1’s.",
+      "explanation": "Before the collision there was no north–south momentum. Therefore, the south part of puck 2’s momentum balances the north part of puck 1’s.",
       "choiceExplanations": [
         "This would balance the north part only if the east part also worked out, which it need not.",
         "Then the total would have a north part that was not there before.",
         "Then nothing would balance the northward momentum of puck 1.",
-        "Before the collision there was no north–south momentum. So the south part of puck 2’s momentum balances the north part of puck 1’s."
+        "Before the collision there was no north–south momentum. Therefore, the south part of puck 2’s momentum balances the north part of puck 1’s."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the north–south direction by itself.",
+      "distinguisher": "Consider the north–south direction by itself.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -363,10 +363,10 @@
       "correctAnswer": 1,
       "explanation": "Before: 20 − 12 = +8 kg·m/s. After: −4 + 6v = 8, so v = +2 m/s.",
       "choiceExplanations": [
-        "This leaves out the momentum that the 4 kg cart has afterward.",
+        "This omits the momentum that the 4 kg cart has afterward.",
         "Before: 20 − 12 = +8 kg·m/s. After: −4 + 6v = 8, so v = +2 m/s.",
-        "The 4 kg cart changed its velocity, so the 6 kg cart did too.",
-        "This leaves out the minus sign on the first velocity of the 6 kg cart."
+        "The 4 kg cart changed its velocity, so the 6 kg cart did as well.",
+        "This omits the minus sign on the first velocity of the 6 kg cart."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Write the total before with signs.",
@@ -391,11 +391,11 @@
         "The cart alone"
       ],
       "correctAnswer": 2,
-      "explanation": "With all three in the system, every horizontal force is internal, so the total stays at zero.",
+      "explanation": "With all three in the system, every horizontal force is internal, so the total remains at zero.",
       "choiceExplanations": [
         "The child pushes the ball from outside this system.",
         "The ball pushes back on the child from outside this system.",
-        "With all three in the system, every horizontal force is internal, so the total stays at zero.",
+        "With all three in the system, every horizontal force is internal, so the total remains at zero.",
         "The child’s feet push the cart from outside this system."
       ],
       "nearMissIndex": 0,

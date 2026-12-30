@@ -41,7 +41,7 @@ export const bank = build("2.1", [
     ],
     "C",
     "The Senate gives advice and consent on nominees.",
-    "Think about who approves people, and who begins tax bills.",
+    "Consider who approves people, and who begins tax bills.",
   ),
   question(
     "two-houses",
@@ -65,13 +65,13 @@ export const bank = build("2.1", [
     ],
     "D",
     "Two thirds of the senators stay on after each election.",
-    "Ask how many members could be new after one election.",
+    "Determine how many members could be new after one election.",
   ),
   question(
     "two-houses",
     3,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       [
         "A voter in Large has more influence in the Senate than a voter in Small.",
@@ -105,7 +105,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "A representative who ignores voters will soon hear from them.",
-    "Think about how often voters get a say.",
+    "Consider how often voters get a say.",
   ),
   question(
     "powers",
@@ -115,12 +115,12 @@ export const bank = build("2.1", [
     [
       ["The power to declare war", "This has no direct link to a bank."],
       ["The Tenth Amendment", "This reserves powers to the states."],
-      ["The power to impeach officials and judges", "This is about removing officials."],
+      ["The power to impeach officials and judges", "This concerns removing officials."],
       ["The necessary and proper clause", null],
     ],
     "B",
     "A bank helps Congress to tax, borrow, and coin money. McCulloch v. Maryland (1819) upheld this idea.",
-    "Ask which part of Article I gives powers that are not listed.",
+    "Determine which part of Article I gives powers that are not listed.",
   ),
   question(
     "powers",
@@ -147,7 +147,7 @@ export const bank = build("2.1", [
     "two-houses",
     5,
     "hard",
-    "Which claim about the design of Congress could best be supported by Federalist No. 51?",
+    "Which of the following claims about the design of Congress could best be supported by Federalist No. 51?",
     [
       [
         "Two chambers with different rules make it harder for one group to control lawmaking.",

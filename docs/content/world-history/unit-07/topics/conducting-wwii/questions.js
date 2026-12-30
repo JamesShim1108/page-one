@@ -89,7 +89,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "argumentation",
       prompt:
-        "Which statement best reflects the historical debate about the atomic bombs?",
+        "Which of the following statements best reflects the historical debate about the atomic bombs?",
       choices: [
         "All historians agree the bombs were unnecessary",
         "The bombs had no effect on Japan's surrender",
@@ -181,7 +181,7 @@ export const bank = {
         "The passage says about 27 million.",
         "The figure is ten times higher.",
         "The figure is far higher.",
-        "That is the total for the whole war.",
+        "That is the total for the entire war.",
       ],
       nearMissIndex: 3,
       distinguisher: "70 to 85 million is the estimate for all deaths in the war.",
@@ -312,7 +312,7 @@ export const bank = {
         "Governments ended rationing to raise morale",
         "Civilians were kept away from the fighting",
         "Governments redirected industry and labor to war production",
-        "Industry stayed in private hands with little state direction",
+        "Industry remained in private hands with little state direction",
       ],
       correctAnswer: 2,
       explanation:
@@ -326,7 +326,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "American industry stayed privately owned, but the government directed what it made, so the state was far from hands-off.",
+        "American industry remained privately owned, but the government directed what it made, so the state was far from hands-off.",
       stimulusId: "mock1-mobilization-wwii",
       stimulusBlocks: [excerpts.m1TotalWar2],
     },
@@ -338,7 +338,7 @@ export const bank = {
       skill: "connections",
       reasoning: "comparison",
       prompt:
-        "Which statement best compares Soviet and American wartime economies as described in the passage?",
+        "Which of the following statements best compares Soviet and American wartime economies as described in the passage?",
       choices: [
         "Both relied on factories relocated beyond the Ural Mountains",
         "Both shifted to war production, but the Soviet state relocated whole industries",

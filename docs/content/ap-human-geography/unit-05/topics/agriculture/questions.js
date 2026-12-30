@@ -27,7 +27,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "Both have deep roots that find water in a dry summer. Southern Europe, California, and central Chile share this climate.",
-    "Think of the foods of Italy and Greece.",
+    "Consider the foods of Italy and Greece.",
   ),
   question(
     "inputs",
@@ -41,14 +41,14 @@ export const bank = build("5.1", [
       ["Each acre gets much labor or money", null],
     ],
     "C",
-    "The question is how much goes into each unit of land, and not how large the farm is.",
-    "Look at one acre. How much work or money is put into it?",
+    "The question is how much goes into each unit of land, not how large the farm is.",
+    "Consider one acre. How much work or money is put into it?",
   ),
   question(
     "types",
     1,
     "easy",
-    "Which kind of farming is extensive?",
+    "Which type of farming is extensive?",
     [
       ["Nomadic herding", null],
       ["Plantation agriculture", "This uses many workers and other inputs."],
@@ -72,7 +72,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "The ash feeds the soil for a short time. The land then needs years of rest.",
-    "What moves from place to place in this kind of farming?",
+    "What moves from place to place in this type of farming?",
   ),
   question(
     "inputs",
@@ -84,7 +84,7 @@ export const bank = build("5.1", [
       ["Intensive, because it sells its wheat", "Selling makes it commercial."],
       [
         "Subsistence, because few people work there",
-        "It grows wheat to sell and not to eat.",
+        "It grows wheat to sell rather than to eat.",
       ],
       ["Extensive, because it uses little per acre", null],
     ],
@@ -127,7 +127,7 @@ export const bank = build("5.1", [
     "climate",
     5,
     "hard",
-    "Two valleys have the same climate and soil. One grows grapes for wine, and the other grows none, because its people do not drink alcohol. What does this show?",
+    "Two valleys have the same climate and soil. One grows grapes for wine, and the other grows none, because its people do not drink alcohol. What does this demonstrate?",
     [
       ["Culture also affects what people choose to grow", null],
       ["Soil matters more to farmers than climate", "The two soils are the same."],

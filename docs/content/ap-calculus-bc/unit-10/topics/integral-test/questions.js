@@ -5,9 +5,9 @@ export const bank = build("10.4", [
     "conditions",
     3,
     "easy",
-    "What must be true of f before you use the integral test for x ≥ 1?",
+    "Which conditions must f satisfy for x ≥ 1 in order to apply the integral test?",
     [
-      ["It is positive, increasing, and continuous.", "The terms have to decrease."],
+      ["It is positive, increasing, and continuous.", "The terms must decrease."],
       ["It is positive, decreasing, and continuous.", null],
       [
         "It has an antiderivative that goes to 0.",
@@ -20,7 +20,7 @@ export const bank = build("10.4", [
     ],
     "A",
     "These conditions let you compare rectangles with the area under the curve.",
-    "Think of the staircase and the ramp.",
+    "Consider the staircase and the ramp.",
   ),
   question(
     "conditions",
@@ -41,13 +41,13 @@ export const bank = build("10.4", [
     ],
     "C",
     "A finite integral means that the series converges. The two values are not equal in general.",
-    "Does the test tell you the sum?",
+    "Does the test indicate the sum?",
   ),
   question(
     "when",
     1,
     "medium",
-    "Which statement about Σ[n = 2, ∞] 1/(n ln n) is true?",
+    "Which of the following statements about Σ[n = 2, ∞] 1/(n ln n) is true?",
     [
       ["It diverges, because ln(ln x) grows without limit.", null],
       [

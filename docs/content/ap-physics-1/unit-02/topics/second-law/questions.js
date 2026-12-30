@@ -22,7 +22,7 @@ export const bank = build("2.5", [
     "medium",
     "A 5 kg box is pulled to the right with 40 N. Friction on it is 15 N. What is its acceleration?",
     [
-      ["8 m/s²", "This leaves out friction."],
+      ["8 m/s²", "This omits friction."],
       ["11 m/s²", "This adds friction to the pull."],
       ["3 m/s²", "This is friction divided by the mass."],
       ["5 m/s²", null],
@@ -35,7 +35,7 @@ export const bank = build("2.5", [
     "steps",
     2,
     "medium",
-    "A 10 kg box is on a level floor. You push down on it with 30 N, and it stays at rest. What is the normal force on the box?",
+    "A 10 kg box is on a level floor. A downward force of 30 N is applied to it, and it remains at rest. What is the normal force on the box?",
     [
       ["130 N", null],
       ["70 N", "This would be right if you pulled up with 30 N."],
@@ -50,7 +50,7 @@ export const bank = build("2.5", [
     "connected",
     2,
     "medium",
-    "A 2 kg block and a 6 kg block touch each other on a smooth table. You push the 2 kg block with 16 N toward the 6 kg block, and both move. How hard does the 2 kg block push on the 6 kg block?",
+    "A 2 kg block and a 6 kg block touch each other on a smooth table. A 16 N force pushes the 2 kg block toward the 6 kg block, and both move. What force does the 2 kg block exert on the 6 kg block?",
     [
       ["16 N", "Part of your push goes into speeding up the 2 kg block."],
       ["4 N", "This is the net force on the 2 kg block."],
@@ -91,7 +91,7 @@ export const bank = build("2.5", [
       ["10 m/s²", "This is free fall. The hanging block also has to pull the other one."],
       ["2 m/s²", null],
       ["8 m/s²", "The weight of the block on the table does not pull along the motion."],
-      ["2.5 m/s²", "This divides 10 N by 4 kg. The hanging block has to speed up too."],
+      ["2.5 m/s²", "This divides 10 N by 4 kg. The hanging block must speed up as well."],
     ],
     "A",
     "The weight of the hanging block, 10 N, speeds up a total of 5 kg: 10/5 = 2 m/s².",

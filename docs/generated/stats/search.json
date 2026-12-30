@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "courseId": "stats",
-  "revision": "605ae839477f4cd0",
+  "revision": "a0ca153f70a9edea",
   "records": [
     {
       "id": "stats",
       "type": "course",
       "courseId": "stats",
       "title": "AP Statistics",
-      "text": "AP Statistics\nAP Statistics\nTurn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.\nData, chance, and inference",
-      "excerpt": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+      "text": "AP Statistics\nAP Statistics\nDraw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.\nData, chance, and inference",
+      "excerpt": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
       "route": "/course/stats"
     },
     {
@@ -18,8 +18,8 @@
       "courseId": "stats",
       "unitId": "stats-1",
       "title": "Exploring One-Variable Data and Collecting Data",
-      "text": "Exploring One-Variable Data and Collecting Data\nDescribe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.\nAP Exam weighting 20–30%",
-      "excerpt": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+      "text": "Exploring One-Variable Data and Collecting Data\nDescribe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.\nAP Exam weighting 20–30%",
+      "excerpt": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
       "route": "/unit/stats-1"
     },
     {
@@ -354,7 +354,7 @@
       "aliases": [],
       "sectionId": "two-tables",
       "heading": "Count, then divide.",
-      "text": "Count, then divide.\nRelative frequency = count ÷ total.\nA frequency table shows how many units are in each category. A relative frequency table shows the proportion in each one, which is the count divided by the total.\nHow 80 students get to school (made up for practice)\nMethod\nFrequency\nRelative frequency\nBus\n36\n0.45\nCar\n24\n0.30\nWalk\n12\n0.15\nBicycle\n8\n0.10\nTotal\n80\n1.00\nCheck two sums. The frequencies add to the number of units, and the relative frequencies add to 1. Rounding can make the second sum a little off, such as 0.99 or 1.01.",
+      "text": "Count, then divide.\nRelative frequency = count ÷ total.\nA frequency table shows how many units are in each category. A relative frequency table shows the proportion in each one, which is the count divided by the total.\nHow 80 students get to school (hypothetical data)\nMethod\nFrequency\nRelative frequency\nBus\n36\n0.45\nCar\n24\n0.30\nWalk\n12\n0.15\nBicycle\n8\n0.10\nTotal\n80\n1.00\nCheck two sums. The frequencies add to the number of units, and the relative frequencies add to 1. Rounding can make the second sum a little off, such as 0.99 or 1.01.",
       "excerpt": "Relative frequency = count ÷ total.",
       "route": "/topic/stats-1-3?section=two-tables"
     },
@@ -646,7 +646,7 @@
       "aliases": [],
       "sectionId": "every-value",
       "heading": "Graphs that keep every value.",
-      "text": "Graphs that keep every value.\nDotplots and stemplots show every value, so they suit small data sets.\nA dotplot puts one dot above the number line for each value. Equal values stack up.\nNumber of pets owned by 15 families (made up for practice)\nA stem-and-leaf plot splits each number. The stem is the first part, and the leaf is the last digit. It needs a key, because 2 | 4 could mean 24 or 2.4.\nAges of 11 people in a chess club. Key: 2 | 4 means 24 years\nStem\nLeaves\n1\n6 7 7 9\n2\n1 4 8\n3\n0 5\n4\nnone\n5\n2 8\nKeep a stem that has no leaves, such as the 4 here. The empty row shows a gap.",
+      "text": "Graphs that keep every value.\nDotplots and stemplots show every value, so they suit small data sets.\nA dotplot puts one dot above the number line for each value. Equal values stack up.\nNumber of pets owned by 15 families (hypothetical data)\nA stem-and-leaf plot splits each number. The stem is the first part, and the leaf is the last digit. It needs a key, because 2 | 4 could mean 24 or 2.4.\nAges of 11 people in a chess club. Key: 2 | 4 means 24 years\nStem\nLeaves\n1\n6 7 7 9\n2\n1 4 8\n3\n0 5\n4\nnone\n5\n2 8\nKeep a stem that has no leaves, such as the 4 here. The empty row shows a gap.",
       "excerpt": "Dotplots and stemplots show every value, so they suit small data sets.",
       "route": "/topic/stats-1-5?section=every-value"
     },
@@ -709,7 +709,7 @@
       "aliases": [],
       "sectionId": "histograms",
       "heading": "Histograms group the values.",
-      "text": "Histograms group the values.\nHistograms suit large data sets and trade detail for the big picture.\nA histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do.\nMinutes that 30 customers waited (made up for practice)\nYou lose the exact values. This graph tells you that 9 customers waited from 10 up to 15 minutes, but not who waited 11 and who waited 14.\nUsually the bin on its right. So a wait of exactly 15 minutes is counted in the bin from 15 to 20.",
+      "text": "Histograms group the values.\nHistograms suit large data sets and trade detail for the big picture.\nA histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do.\nMinutes that 30 customers waited (hypothetical data)\nYou lose the exact values. This graph tells you that 9 customers waited from 10 up to 15 minutes, but not who waited 11 and who waited 14.\nUsually the bin on its right. So a wait of exactly 15 minutes is counted in the bin from 15 to 20.",
       "excerpt": "Histograms suit large data sets and trade detail for the big picture.",
       "route": "/topic/stats-1-5?section=histograms"
     },
@@ -816,7 +816,7 @@
       "aliases": [],
       "sectionId": "shape",
       "heading": "Shape: follow the tail.",
-      "text": "Shape: follow the tail.\nThe tail names the skew.\nA distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images.\nSkewed right: prices of 40 used bikes (made up for practice)\nThe name comes from the tail and not from the peak. In this graph, the tall bars are on the left, and the distribution is skewed right.\nThen count the peaks. One clear peak is unimodal, and two are bimodal. If all of the bars are about the same height, the distribution is approximately uniform.",
+      "text": "Shape: follow the tail.\nThe tail names the skew.\nA distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images.\nSkewed right: prices of 40 used bikes (hypothetical data)\nThe name comes from the tail and not from the peak. In this graph, the tall bars are on the left, and the distribution is skewed right.\nThen count the peaks. One clear peak is unimodal, and two are bimodal. If all of the bars are about the same height, the distribution is approximately uniform.",
       "excerpt": "The tail names the skew.",
       "route": "/topic/stats-1-6?section=shape"
     },
@@ -1341,7 +1341,7 @@
       "aliases": [],
       "sectionId": "two-groups",
       "heading": "Two groups, side by side.",
-      "text": "Two groups, side by side.\nName both groups, use a comparing word, and stay in context.\nMinutes to get to work for people in two offices (made up for practice)\nCompare the same four things that you use to describe one distribution: shape, center, spread, and unusual features. Use words such as “greater than,” “less than,” or “about the same as.”\nNot a comparison, and a comparison\nNot yet\nBetter\n“Office A has a median of 25. Office B has a median of 38.”\n“The median commute is longer at office B (38 minutes) than at office A (25 minutes).”\n“B has an outlier.”\n“Office B has an outlier at 85 minutes, but office A has none.”",
+      "text": "Two groups, side by side.\nName both groups, use a comparing word, and stay in context.\nMinutes to get to work for people in two offices (hypothetical data)\nCompare the same four things that you use to describe one distribution: shape, center, spread, and unusual features. Use words such as “greater than,” “less than,” or “about the same as.”\nNot a comparison, and a comparison\nNot yet\nBetter\n“Office A has a median of 25. Office B has a median of 38.”\n“The median commute is longer at office B (38 minutes) than at office A (25 minutes).”\n“B has an outlier.”\n“Office B has an outlier at 85 minutes, but office A has none.”",
       "excerpt": "Name both groups, use a comparing word, and stay in context.",
       "route": "/topic/stats-1-9?section=two-groups"
     },
@@ -2187,8 +2187,8 @@
       "courseId": "stats",
       "unitId": "stats-2",
       "title": "Probability, Random Variables, and Probability Distributions",
-      "text": "Probability, Random Variables, and Probability Distributions\nFind links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.\nAP Exam weighting 15–25%",
-      "excerpt": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+      "text": "Probability, Random Variables, and Probability Distributions\nExamine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.\nAP Exam weighting 15–25%",
+      "excerpt": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
       "route": "/unit/stats-2"
     },
     {
@@ -2215,7 +2215,7 @@
       "aliases": [],
       "sectionId": "tables",
       "heading": "One table for two variables.",
-      "text": "One table for two variables.\nEach cell answers two questions at once.\nA two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell.\nGrade and favorite lunch of 200 students (made up for practice)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\n“84 students are in 9th grade and chose pizza.” Say both facts. If you say only one of them, you are reading a total.",
+      "text": "One table for two variables.\nEach cell answers two questions at once.\nA two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell.\nGrade and favorite lunch of 200 students (hypothetical data)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\n“84 students are in 9th grade and chose pizza.” Say both facts. If you say only one of them, you are reading a total.",
       "excerpt": "Each cell answers two questions at once.",
       "route": "/topic/stats-2-1?section=tables"
     },
@@ -2353,7 +2353,7 @@
       "aliases": [],
       "sectionId": "three-kinds",
       "heading": "Three kinds of relative frequency.",
-      "text": "Three kinds of relative frequency.\nJoint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.\nGrade and favorite lunch of 200 students (made up for practice)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\nWhat do you divide by?\nKind\nDivide\nExample\nJoint\nA cell by the grand total\n9th grade and pizza: 84/200 = 0.42\nMarginal\nA row or column total by the grand total\nPizza: 124/200 = 0.62\nConditional\nA cell by its row or column total\nPizza among 9th graders: 84/120 = 0.70\nThe totals are in the margins of the table. That is where the name comes from.",
+      "text": "Three kinds of relative frequency.\nJoint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.\nGrade and favorite lunch of 200 students (hypothetical data)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\nWhat do you divide by?\nKind\nDivide\nExample\nJoint\nA cell by the grand total\n9th grade and pizza: 84/200 = 0.42\nMarginal\nA row or column total by the grand total\nPizza: 124/200 = 0.62\nConditional\nA cell by its row or column total\nPizza among 9th graders: 84/120 = 0.70\nThe totals are in the margins of the table. That is where the name comes from.",
       "excerpt": "Joint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.",
       "route": "/topic/stats-2-2?section=three-kinds"
     },
@@ -2585,7 +2585,7 @@
       "aliases": [],
       "sectionId": "estimate",
       "heading": "Read the results.",
-      "text": "Read the results.\nEstimated probability = trials in which it happened ÷ all trials.\nFree throws made in 10 tries by a player who makes 70%, in 500 simulated games (made up for practice)\nMade\nGames\nRelative frequency\n4 or fewer\n24\n0.048\n5\n52\n0.104\n6\n99\n0.198\n7\n134\n0.268\n8 or more\n191\n0.382\nBased on the simulation, the probability that this player makes 5 or fewer is about 0.048 + 0.104 = 0.152. More trials would give a better estimate.\nSuppose that she makes only 3 of 10. In the simulation, results that low were rare. That would be some evidence that she is not making 70% any more.",
+      "text": "Read the results.\nEstimated probability = trials in which it happened ÷ all trials.\nFree throws made in 10 tries by a player who makes 70%, in 500 simulated games (hypothetical data)\nMade\nGames\nRelative frequency\n4 or fewer\n24\n0.048\n5\n52\n0.104\n6\n99\n0.198\n7\n134\n0.268\n8 or more\n191\n0.382\nBased on the simulation, the probability that this player makes 5 or fewer is about 0.048 + 0.104 = 0.152. More trials would give a better estimate.\nSuppose that she makes only 3 of 10. In the simulation, results that low were rare. That would be some evidence that she is not making 70% any more.",
       "excerpt": "Estimated probability = trials in which it happened ÷ all trials.",
       "route": "/topic/stats-2-3?section=estimate"
     },
@@ -2830,7 +2830,7 @@
       "aliases": [],
       "sectionId": "justify",
       "heading": "Prove it with a number.",
-      "text": "Prove it with a number.\nFind P(A ∩ B). Is it 0?\nTravel to school of 100 students (made up for practice)\nGrade\nBus\nBicycle\nTotal\n9th\n50\n0\n50\n10th\n35\n15\n50\nTotal\n85\n15\n100\nAre “9th grade” and “bicycle” mutually exclusive? Find the cell where they meet. It is 0, so P(9th and bicycle) = 0/100 = 0. Yes, they are.\nAre “10th grade” and “bicycle” mutually exclusive? P(10th and bicycle) = 15/100, which is not 0. No, they are not.\nOn the exam, “they can’t both happen” is a start. Add “because P(A ∩ B) = 0,” and show where the 0 comes from.",
+      "text": "Prove it with a number.\nFind P(A ∩ B). Is it 0?\nTravel to school of 100 students (hypothetical data)\nGrade\nBus\nBicycle\nTotal\n9th\n50\n0\n50\n10th\n35\n15\n50\nTotal\n85\n15\n100\nAre “9th grade” and “bicycle” mutually exclusive? Find the cell where they meet. It is 0, so P(9th and bicycle) = 0/100 = 0. Yes, they are.\nAre “10th grade” and “bicycle” mutually exclusive? P(10th and bicycle) = 15/100, which is not 0. No, they are not.\nOn the exam, “they can’t both happen” is a start. Add “because P(A ∩ B) = 0,” and show where the 0 comes from.",
       "excerpt": "Find P(A ∩ B). Is it 0?",
       "route": "/topic/stats-2-5?section=justify"
     },
@@ -2953,7 +2953,7 @@
       "aliases": [],
       "sectionId": "shrink",
       "heading": "Shrink the group.",
-      "text": "Shrink the group.\nWhat comes after the bar goes on the bottom.\nP(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.\nP(A | B) = P(A ∩ B) ÷ P(B)\nAge and phone of 300 customers (made up for practice)\nAge\nPhone X\nPhone Y\nTotal\nUnder 30\n90\n30\n120\n30 or over\n60\n120\n180\nTotal\n150\n150\n300\nP(phone X) = 150/300 = 0.50. But P(phone X | under 30) = 90/120 = 0.75. Knowing the age changed the probability.\nP(X | under 30) = 90/120 = 0.75, but P(under 30 | X) = 90/150 = 0.60. The one after the bar is the group.",
+      "text": "Shrink the group.\nWhat comes after the bar goes on the bottom.\nP(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.\nP(A | B) = P(A ∩ B) ÷ P(B)\nAge and phone of 300 customers (hypothetical data)\nAge\nPhone X\nPhone Y\nTotal\nUnder 30\n90\n30\n120\n30 or over\n60\n120\n180\nTotal\n150\n150\n300\nP(phone X) = 150/300 = 0.50. But P(phone X | under 30) = 90/120 = 0.75. Knowing the age changed the probability.\nP(X | under 30) = 90/120 = 0.75, but P(under 30 | X) = 90/150 = 0.60. The one after the bar is the group.",
       "excerpt": "What comes after the bar goes on the bottom.",
       "route": "/topic/stats-2-6?section=shrink"
     },
@@ -3123,7 +3123,7 @@
       "aliases": [],
       "sectionId": "independent",
       "heading": "Independent: no news.",
-      "text": "Independent: no news.\nIs P(A | B) equal to P(A)?\nA and B are independent if P(A | B) = P(A). Learning that B happened does not change the probability of A. Then the multiplication rule becomes simpler: P(A ∩ B) = P(A) × P(B).\nEye color and hand of 200 people (made up for practice)\nHand\nBrown eyes\nOther\nTotal\nLeft\n12\n8\n20\nRight\n108\n72\n180\nTotal\n120\n80\n200\nP(left) = 20/200 = 0.10. P(left | brown) = 12/120 = 0.10. These are equal, so in this group the events are independent.\nOn the exam, show two numbers and compare them. “Eyes have nothing to do with hands” earns no points.",
+      "text": "Independent: no news.\nIs P(A | B) equal to P(A)?\nA and B are independent if P(A | B) = P(A). Learning that B happened does not change the probability of A. Then the multiplication rule becomes simpler: P(A ∩ B) = P(A) × P(B).\nEye color and hand of 200 people (hypothetical data)\nHand\nBrown eyes\nOther\nTotal\nLeft\n12\n8\n20\nRight\n108\n72\n180\nTotal\n120\n80\n200\nP(left) = 20/200 = 0.10. P(left | brown) = 12/120 = 0.10. These are equal, so in this group the events are independent.\nOn the exam, show two numbers and compare them. “Eyes have nothing to do with hands” earns no points.",
       "excerpt": "Is P(A | B) equal to P(A)?",
       "route": "/topic/stats-2-7?section=independent"
     },
@@ -3355,7 +3355,7 @@
       "aliases": [],
       "sectionId": "distribution",
       "heading": "Show every value and its chance.",
-      "text": "Show every value and its chance.\nEvery value, every probability, and a sum of 1.\nX = number of siblings of a random student at a school (made up for practice)\nx\nP(X = x)\n0\n0.20\n1\n0.40\n2\n0.25\n3\n0.10\n4\n0.05\nThe same distribution as a graph\nThe probabilities must add to 1. If one is missing, subtract the others from 1 to find it.\nX is the random variable, a number that you do not know yet. The small x is one value that it might have. P(X = 2) is read “the probability that X is 2.”",
+      "text": "Show every value and its chance.\nEvery value, every probability, and a sum of 1.\nX = number of siblings of a random student at a school (hypothetical data)\nx\nP(X = x)\n0\n0.20\n1\n0.40\n2\n0.25\n3\n0.10\n4\n0.05\nThe same distribution as a graph\nThe probabilities must add to 1. If one is missing, subtract the others from 1 to find it.\nX is the random variable, a number that you do not know yet. The small x is one value that it might have. P(X = 2) is read “the probability that X is 2.”",
       "excerpt": "Every value, every probability, and a sum of 1.",
       "route": "/topic/stats-2-8?section=distribution"
     },
@@ -4059,8 +4059,8 @@
       "courseId": "stats",
       "unitId": "stats-3",
       "title": "Inference for Categorical Data: Proportions",
-      "text": "Inference for Categorical Data: Proportions\nUse a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.\nAP Exam weighting 15–25%",
-      "excerpt": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+      "text": "Inference for Categorical Data: Proportions\nDraw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.\nAP Exam weighting 15–25%",
+      "excerpt": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
       "route": "/unit/stats-3"
     },
     {
@@ -5668,7 +5668,7 @@
       "aliases": [],
       "sectionId": "expected",
       "heading": "Expected counts.",
-      "text": "Expected counts.\nRow total × column total ÷ table total.\nA researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.\nObserved counts (made up for practice)\nCollege\nSocial media\nTelevision\nWebsites\nTotal\nEast\n40\n30\n30\n100\nWest\n20\n30\n50\n100\nTotal\n60\n60\n80\n200\nIf the two distributions are the same, each college should have the same share of the 60 who chose social media. The expected count for a cell is (row total × column total)/table total. For East and social media, it is 100 × 60/200 = 30.\nExpected counts\nCollege\nSocial media\nTelevision\nWebsites\nEast\n30\n30\n40\nWest\n30\n30\n40",
+      "text": "Expected counts.\nRow total × column total ÷ table total.\nA researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.\nObserved counts (hypothetical data)\nCollege\nSocial media\nTelevision\nWebsites\nTotal\nEast\n40\n30\n30\n100\nWest\n20\n30\n50\n100\nTotal\n60\n60\n80\n200\nIf the two distributions are the same, each college should have the same share of the 60 who chose social media. The expected count for a cell is (row total × column total)/table total. For East and social media, it is 100 × 60/200 = 30.\nExpected counts\nCollege\nSocial media\nTelevision\nWebsites\nEast\n30\n30\n40\nWest\n30\n30\n40",
       "excerpt": "Row total × column total ÷ table total.",
       "route": "/topic/stats-3-15?section=expected"
     },
@@ -5804,8 +5804,8 @@
       "courseId": "stats",
       "unitId": "stats-4",
       "title": "Inference for Quantitative Data: Means",
-      "text": "Inference for Quantitative Data: Means\nEstimate and test means: one group, matched pairs, and two groups.\nAP Exam weighting 10–20%",
-      "excerpt": "Estimate and test means: one group, matched pairs, and two groups.",
+      "text": "Inference for Quantitative Data: Means\nEstimate and test means for one sample, matched pairs, and two independent samples.\nAP Exam weighting 10–20%",
+      "excerpt": "Estimate and test means for one sample, matched pairs, and two independent samples.",
       "route": "/unit/stats-4"
     },
     {
@@ -7273,7 +7273,7 @@
       "aliases": [],
       "sectionId": "output",
       "heading": "Read a printout",
-      "text": "Read a printout\nt, df, p, and the direction.\nTwo-sample t-test (made up for practice)\nMeasure\nGroup 1\nGroup 2\nTest\nMean\n48.2\n45.1\n—\nStandard deviation\n7.9\n8.6\n—\nn\n40\n44\n—\nt\n—\n—\n1.72\ndf\n—\n—\n82.0\np-value\n—\n—\n0.089\nFind three things: t, df, and the p-value. Check whether the p-value is for the same alternative as yours. If the computer gives a two-sided value and your test is one-sided, cut it in half, as long as the difference is in the direction that you expected.",
+      "text": "Read a printout\nt, df, p, and the direction.\nTwo-sample t-test (hypothetical data)\nMeasure\nGroup 1\nGroup 2\nTest\nMean\n48.2\n45.1\n—\nStandard deviation\n7.9\n8.6\n—\nn\n40\n44\n—\nt\n—\n—\n1.72\ndf\n—\n—\n82.0\np-value\n—\n—\n0.089\nFind three things: t, df, and the p-value. Check whether the p-value is for the same alternative as yours. If the computer gives a two-sided value and your test is one-sided, cut it in half, as long as the difference is in the direction that you expected.",
       "excerpt": "t, df, p, and the direction.",
       "route": "/topic/stats-4-10?section=output"
     },
@@ -7377,8 +7377,8 @@
       "courseId": "stats",
       "unitId": "stats-5",
       "title": "Regression Analysis",
-      "text": "Regression Analysis\nTwo numbers for each person: scatterplots, correlation, and the line that fits best.\nAP Exam weighting 10–20%",
-      "excerpt": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+      "text": "Regression Analysis\nAnalyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.\nAP Exam weighting 10–20%",
+      "excerpt": "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
       "route": "/unit/stats-5"
     },
     {
@@ -7467,7 +7467,7 @@
       "aliases": [],
       "sectionId": "reading",
       "heading": "Read one",
-      "text": "Read one\nDescribe the pattern, and then the exception.\nHours of study and test scores for 17 students (made up for practice)\nHere is a description that would earn full credit. “There is a strong, positive, linear association between hours of study and test score. One student, who studied for 8 hours and scored 61, is far below the pattern.”",
+      "text": "Read one\nDescribe the pattern, and then the exception.\nHours of study and test scores for 17 students (hypothetical data)\nHere is a description that would earn full credit. “There is a strong, positive, linear association between hours of study and test score. One student, who studied for 8 hours and scored 61, is far below the pattern.”",
       "excerpt": "Describe the pattern, and then the exception.",
       "route": "/topic/stats-5-1?section=reading"
     },
@@ -8176,7 +8176,7 @@
       "aliases": [],
       "sectionId": "output",
       "heading": "Read a printout",
-      "text": "Read a printout\nConstant: intercept. Variable name: slope.\nComputer output: score and hours of study (made up for practice)\nPredictor\nCoefficient\nConstant\n41.6\nHours\n3.2\nr²\n0.81\n“Constant” is the y-intercept. The number beside the name of the variable is the slope. So the line is: predicted score = 41.6 + 3.2(hours).",
+      "text": "Read a printout\nConstant: intercept. Variable name: slope.\nComputer output: score and hours of study (hypothetical data)\nPredictor\nCoefficient\nConstant\n41.6\nHours\n3.2\nr²\n0.81\n“Constant” is the y-intercept. The number beside the name of the variable is the slope. So the line is: predicted score = 41.6 + 3.2(hours).",
       "excerpt": "Constant: intercept. Variable name: slope.",
       "route": "/topic/stats-5-5?section=output"
     },

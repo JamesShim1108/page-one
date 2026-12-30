@@ -27,7 +27,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Long-term changes in who could vote and how Americans earned a living created the conditions for mass parties.",
-    d: "The nomination choice is close because it affected parties directly, but it was a single event and not a long-term cause.",
+    d: "The nomination choice is close because it affected parties directly, but it was a single event rather than a long-term cause.",
   },
   {
     id: "q02",
@@ -128,7 +128,7 @@ export const bank = topicBank("4.14", [
       ],
       [
         "It gave the federal government direct control of every farm and factory in the nation",
-        "Production stayed in private hands.",
+        "Production remained in private hands.",
       ],
     ],
     why: "Canals, railroads, and cotton exports linked Americans, but the Northern and Southern economies developed in different directions.",

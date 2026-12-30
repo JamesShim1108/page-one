@@ -11,7 +11,7 @@ export const unit = {
   ...base,
   period: "AP Exam weighting 15–20%",
   description:
-    "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
   quizzes: [
     {
       ...quiz,

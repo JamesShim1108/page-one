@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
   quizzes: [
     {
       id: "apes-5-practice",

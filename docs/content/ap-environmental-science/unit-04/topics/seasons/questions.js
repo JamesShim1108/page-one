@@ -54,7 +54,7 @@ export const bank = build("4.7", [
     ],
     "A",
     "Direct light is concentrated on a small area. At the poles, the same light is spread out.",
-    "Think of a flashlight that points straight down and one that is tilted.",
+    "Consider a flashlight that points straight down and one that is tilted.",
   ),
   question(
     "tilt",
@@ -135,7 +135,7 @@ export const bank = build("4.7", [
       ],
       [
         "Day and night would no longer happen.",
-        "Day and night come from rotation and not from tilt.",
+        "Day and night come from rotation rather than from tilt.",
       ],
     ],
     "B",

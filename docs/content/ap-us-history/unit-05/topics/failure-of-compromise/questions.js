@@ -96,11 +96,11 @@ export const bank = topicBank("5.6", [
       ],
       [
         "A revolt by farmers against the tax on the railroad that crossed the territory",
-        "No tax revolt took place.",
+        "No tax revolt occurred.",
       ],
       [
         "A boundary dispute between Missouri and Kansas over the course of a river",
-        "The dispute concerned slavery and not a river.",
+        "The dispute concerned slavery rather than a river.",
       ],
     ],
     why: "Popular sovereignty invited both sides to send settlers, and the contest for control turned violent.",
@@ -151,7 +151,7 @@ export const bank = topicBank("5.6", [
       ],
       [
         "It led Congress to repeal the Fugitive Slave Act in the same year",
-        "The Act stayed in force until 1864.",
+        "The Act remained in force until 1864.",
       ],
     ],
     why: "The ruling denied the Republican goal of banning slavery in the territories and convinced many Northerners that a “slave power” controlled the government.",
@@ -208,7 +208,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Southerners wanted slavery protected in the territories, and Douglas's answer allowed settlers to defeat it in practice.",
-    d: "The Congress ban choice is close because Douglas's answer limited slavery, but he relied on settlers and not Congress.",
+    d: "The Congress ban choice is close because Douglas's answer limited slavery, but he relied on settlers rather than Congress.",
   },
   {
     id: "t01",
@@ -229,7 +229,7 @@ export const bank = topicBank("5.6", [
       ],
       [
         "Slavery's critics had caused the conflict by attacking it",
-        "Lincoln blames slavery and not its critics.",
+        "Lincoln blames slavery rather than its critics.",
       ],
     ],
     why: "Lincoln says that slavery has “always failed to be a bond of union” and has been “an element of division in the house.”",
@@ -279,7 +279,7 @@ export const bank = topicBank("5.6", [
       ],
       [
         "Slavery would end at once in the states where it already existed",
-        "The excerpt speaks of stopping the spread of slavery and not of ending it at once.",
+        "The excerpt speaks of stopping the spread of slavery rather than of ending it at once.",
       ],
       [
         "The Supreme Court would overturn the Dred Scott decision on slavery",

@@ -40,7 +40,7 @@ export const bank = build("8.11", [
     "steps",
     1,
     "easy",
-    "What kind of process is secondary treatment?",
+    "What type of process is secondary treatment?",
     [
       ["Physical", "This describes primary treatment."],
       ["Geological", "No step uses this."],
@@ -70,7 +70,7 @@ export const bank = build("8.11", [
     "match",
     1,
     "medium",
-    "What is the main purpose of tertiary treatment?",
+    "What is the primary purpose of tertiary treatment?",
     [
       ["To remove rags, sticks, and plastic bottles", "Primary treatment does this."],
       ["To add bacteria that eat organic matter", "Secondary treatment does this."],

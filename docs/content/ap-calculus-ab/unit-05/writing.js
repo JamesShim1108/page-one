@@ -95,7 +95,7 @@ export const writingQuizzes = [
       "Reading the graph as if it showed f, and giving x = 4 as the only minimum in part (a).",
       "Writing “it changes from negative to positive” without saying that f′ is what changes.",
       "Giving 0 < x < 2 in part (b). f is increasing on part of that interval.",
-      "Leaving out the factor f′(x) in part (d).",
+      "Omitting the factor f′(x) in part (d).",
     ],
   }),
   frq(5, 2, {

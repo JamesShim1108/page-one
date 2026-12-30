@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -339,7 +339,7 @@
           {
             "topicId": "bio-3-2",
             "sectionId": "inhibitors",
-            "label": "Two kinds of inhibitors"
+            "label": "Two types of inhibitors"
           }
         ]
       },
@@ -354,7 +354,7 @@
           {
             "topicId": "bio-3-2",
             "sectionId": "inhibitors",
-            "label": "Two kinds of inhibitors"
+            "label": "Two types of inhibitors"
           }
         ]
       }
@@ -424,7 +424,7 @@
         "guidance": "Earn the point for saying that the inhibitor binds to the active site, so the protein cannot bind there."
       }
     ],
-    "modelResponse": "(a) The substrate binds to the active site of the enzyme, and this lowers the activation energy, so more molecules react each second.\n\n(b) (i) The independent variable is pH. The students kept the temperature constant at 37 °C.\n\n(b) (ii) Set up a tube with the same amount of egg white at pH 2 and 37 °C but with no pepsin. If little protein is broken down, the acid alone was not responsible.\n\n(c) (i) Pepsin was most active at pH 2. It broke down 30 mg of protein, more than at any other pH, and the error bars do not overlap with those at pH 1 or pH 4.\n\n(c) (ii) At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction takes place.\n\n(d) (i) Less than 30 mg of protein will be broken down in 10 minutes.\n\n(d) (ii) A competitive inhibitor binds to the active site. While it is there, the egg white protein cannot bind, so fewer molecules of pepsin are at work at any moment.",
+    "modelResponse": "(a) The substrate binds to the active site of the enzyme, and this lowers the activation energy, so more molecules react each second.\n\n(b) (i) The independent variable is pH. The students kept the temperature constant at 37 °C.\n\n(b) (ii) Set up a tube with the same amount of egg white at pH 2 and 37 °C but with no pepsin. If little protein is broken down, the acid alone was not responsible.\n\n(c) (i) Pepsin was most active at pH 2. It broke down 30 mg of protein, more than at any other pH, and the error bars do not overlap with those at pH 1 or pH 4.\n\n(c) (ii) At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction occurs.\n\n(d) (i) Less than 30 mg of protein will be broken down in 10 minutes.\n\n(d) (ii) A competitive inhibitor binds to the active site. While it is there, the egg white protein cannot bind, so fewer molecules of pepsin are at work at any moment.",
     "alternateModel": "In (b2), boiled pepsin at pH 2 also works as a control. It has the same molecules as the working enzyme but not the shape.",
     "commonErrors": [
       "Saying that the enzyme “dies” at pH 8. Enzymes are not alive. Write that it is denatured.",
@@ -434,6 +434,6 @@
     ],
     "title": "An enzyme from a stomach",
     "headline": "Read a pH experiment, explain a result, and predict the effect of an inhibitor.",
-    "prompt": "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are made up for practice.)"
+    "prompt": "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are hypothetical.)"
   }
 }

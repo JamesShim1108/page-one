@@ -27,7 +27,7 @@ export const bank = build("5.2", [
     "easy",
     "The function f is defined at x = c. When is there a critical point of f at x = c?",
     [
-      ["When f(c) = 0", "This is a zero of f and not of its derivative."],
+      ["When f(c) = 0", "This is a zero of f rather than of its derivative."],
       ["When f″(c) = 0", "This is a possible point of inflection."],
       [
         "When f(c) is the greatest value of f",
@@ -52,7 +52,7 @@ export const bank = build("5.2", [
     ],
     "C",
     "f′(x) = 3x² − 12, which is 0 when x² = 4.",
-    "Set the derivative equal to 0 and not the function.",
+    "Set the derivative equal to 0 rather than the function.",
   ),
   question(
     "the-theorem",
@@ -71,7 +71,7 @@ export const bank = build("5.2", [
       ],
       [
         "f takes every value between 1 and 5 on the interval.",
-        "The theorem is about extreme values of f, and 1 and 5 are inputs.",
+        "The theorem concerns extreme values of f, and 1 and 5 are inputs.",
       ],
     ],
     "A",
@@ -121,7 +121,7 @@ export const bank = build("5.2", [
     "the-theorem",
     2,
     "medium",
-    "The graph of g is shown. Which statement is true on the interval [−2, 4]?",
+    "The graph of g is shown. Which of the following statements is true on the interval [−2, 4]?",
     [
       [
         "The absolute maximum value of g is 3.",
@@ -143,7 +143,7 @@ export const bank = build("5.2", [
     "critical-points",
     3,
     "medium",
-    "For f(x) = x³, f′(0) = 0. What does this tell you about f at x = 0?",
+    "For f(x) = x³, f′(0) = 0. What does this indicate about f at x = 0?",
     [
       [
         "f has a relative minimum at x = 0.",
@@ -157,14 +157,14 @@ export const bank = build("5.2", [
       ["f is not differentiable at x = 0.", "f′(0) exists and equals 0."],
     ],
     "C",
-    "f′(0) = 0 makes 0 a critical point. But x³ is less than 0 on the left and greater than 0 on the right.",
+    "f′(0) = 0 makes 0 a critical point. However, x³ is less than 0 on the left and greater than 0 on the right.",
     "A horizontal tangent alone does not make a maximum or a minimum.",
   ),
   question(
     "critical-points",
     3,
     "hard",
-    "The function f is continuous on [0, 6], and its absolute maximum on this interval is at x = 2. Which statement must be true?",
+    "The function f is continuous on [0, 6], and its absolute maximum on this interval is at x = 2. Which of the following statements must be true?",
     [
       ["f′(2) = 0", "f could have a corner at 2, where the derivative does not exist."],
       ["f is differentiable at x = 2.", "f is only known to be continuous."],

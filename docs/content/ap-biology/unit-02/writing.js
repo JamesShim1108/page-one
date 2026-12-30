@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Read an osmosis experiment, calculate a water potential, and justify a prediction.",
     kind: "Long question",
     prompt:
-      "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are made up for practice.)",
+      "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are hypothetical.)",
     blocks: [
       table(
         "Change in mass of potato pieces",
@@ -116,7 +116,7 @@ export const writingQuizzes = [
     errors: [
       "Saying that water moves “to where there is more water.” It moves toward the lower water potential.",
       "Using 27 for the temperature. The equation needs kelvins.",
-      "Leaving out the negative sign, or using i = 2 for sucrose.",
+      "Omitting the negative sign, or using i = 2 for sucrose.",
       "Writing “hypertonic” without saying what is compared with what.",
     ],
   }),
@@ -150,7 +150,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Vesicles normally carry the finished enzymes from the Golgi complex to the plasma membrane, where they are released by exocytosis. Without these vesicles, the enzymes stay in the cell and are not released.",
+          "Vesicles normally carry the finished enzymes from the Golgi complex to the plasma membrane, where they are released by exocytosis. Without these vesicles, the enzymes remain in the cell and are not released.",
         review: ["2.5", "bulk", "Moving large cargo"],
       },
       {

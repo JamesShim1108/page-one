@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "description": "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
     "quizzes": [
       {
         "id": "phys1-8-practice",
@@ -387,7 +387,7 @@
       "choices": [
         "The ship sinks a little deeper, because sea water is denser.",
         "The buoyant force on the ship grows, and the ship rises.",
-        "The ship rises a little, and the buoyant force stays the same.",
+        "The ship rises a little, and the buoyant force remains the same.",
         "Nothing changes, because the weight of the ship is the same."
       ],
       "correctAnswer": 2,
@@ -399,7 +399,7 @@
         "The buoyant force is the same, but the volume under water is not."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Which quantity has to stay the same for a floating ship?",
+      "distinguisher": "Which quantity has to remain the same for a floating ship?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -29,7 +29,7 @@ export const bank = topicBank("8.9", [
     "q02",
     "the-program",
     "1.B",
-    "Which statement best describes the thinking behind the Great Society?",
+    "Which of the following statements best describes the thinking behind the Great Society?",
     0,
     "A rich nation could use government to end poverty and discrimination",
     [
@@ -145,7 +145,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "A program that is still in use after sixty years is strong evidence of a lasting effect.",
-    "The election choice is close because the victory made the laws possible, but it is a cause and not an effect.",
+    "The election choice is close because the victory made the laws possible, but it is a cause rather than an effect.",
     { kc: ["KC-8.2.II.C"] },
   ),
   mc(
@@ -189,7 +189,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "He wants people to be “more concerned with the quality of their goals than the quantity of their goods.”",
-    "The number of goods choice is close because he does mention abundance, but he treats it as a base and not as the goal.",
+    "The number of goods choice is close because he does mention abundance, but he treats it as a base rather than as the goal.",
     { ...T, kc: ["KC-8.2.III.B.i"] },
   ),
   mc(

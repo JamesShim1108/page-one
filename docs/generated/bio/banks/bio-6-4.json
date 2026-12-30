@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -277,7 +277,7 @@
       "correctAnswer": 1,
       "explanation": "Read three bases at a time from the 5′ end. AUG is Met, GCU is Ala, UUC is Phe, and UAA ends the chain.",
       "choiceExplanations": [
-        "Stop is a signal and not an amino acid.",
+        "Stop is a signal rather than an amino acid.",
         "Read three bases at a time from the 5′ end. AUG is Met, GCU is Ala, UUC is Phe, and UAA ends the chain.",
         "AUG codes for an amino acid as well as being the start.",
         "Read from the 5′ end."
@@ -349,7 +349,7 @@
         "The mRNA is read in triplets. 4 × 4 × 4 = 64 codons, more than enough for 20 amino acids."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think of the word “triplet.”",
+      "distinguisher": "Consider the word “triplet.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -371,9 +371,9 @@
         "DNA polymerase"
       ],
       "correctAnswer": 0,
-      "explanation": "Each tRNA carries one kind of amino acid and has an anticodon that pairs with a codon.",
+      "explanation": "Each tRNA carries one type of amino acid and has an anticodon that pairs with a codon.",
       "choiceExplanations": [
-        "Each tRNA carries one kind of amino acid and has an anticodon that pairs with a codon.",
+        "Each tRNA carries one type of amino acid and has an anticodon that pairs with a codon.",
         "This carries the code.",
         "This is part of the ribosome.",
         "This copies DNA."
@@ -403,10 +403,10 @@
       "correctAnswer": 2,
       "explanation": "If a mutation changes GCU to GCC, the amino acid is still alanine.",
       "choiceExplanations": [
-        "It is the other way around.",
+        "It is the reverse.",
         "It begins at AUG.",
         "If a mutation changes GCU to GCC, the amino acid is still alanine.",
-        "The ribosome has to have a message to read."
+        "The ribosome must have a message to read."
       ],
       "nearMissIndex": 0,
       "distinguisher": "If two codons mean the same thing, what happens when one becomes the other?",
@@ -433,7 +433,7 @@
       "correctAnswer": 3,
       "explanation": "In a eukaryote, the mRNA is made and processed in the nucleus and then leaves it. Bacteria have no nucleus.",
       "choiceExplanations": [
-        "They do, and this is where translation takes place.",
+        "They do, and this is where translation occurs.",
         "It has one.",
         "The code is nearly the same in all living things.",
         "In a eukaryote, the mRNA is made and processed in the nucleus and then leaves it. Bacteria have no nucleus."
@@ -587,10 +587,10 @@
         "When its proteins are made on the ribosomes of the host"
       ],
       "correctAnswer": 1,
-      "explanation": "The RNA of the virus has to be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
+      "explanation": "The RNA of the virus must be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
       "choiceExplanations": [
         "This depends on proteins on the outside.",
-        "The RNA of the virus has to be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
+        "The RNA of the virus must be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
         "The host uses DNA polymerase for this.",
         "The infection stops before this."
       ],

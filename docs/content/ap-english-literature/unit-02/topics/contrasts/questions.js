@@ -18,8 +18,8 @@ export const bank = build("2.3", [
       ["Of", "This links two nouns."],
     ],
     "C",
-    "“Yet” tells you that what follows goes against what came before.",
-    "Look for a word that turns.",
+    "“Yet” indicates that what follows goes against what came before.",
+    "Identify a word that turns.",
   ),
   question(
     "road",
@@ -37,7 +37,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "He calls them “about the same” and says that they “equally lay” in leaves.",
-    "Look for words that compare.",
+    "Identify words that compare.",
     road,
   ),
   question(
@@ -71,7 +71,7 @@ export const bank = build("2.3", [
     ],
     "D",
     "“I shall be telling this . . . ages and ages hence” moves from the woods to the far future.",
-    "Look at the verb tense.",
+    "Consider the verb tense.",
     road,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("2.3", [
       ["What is safe and dull with what is splendid", null],
       [
         "What is rich with what is poor",
-        "The word “ugly” is about looks, and nothing is said of money.",
+        "The word “ugly” concerns looks, and nothing is said of money.",
       ],
       ["What is past with what is future", "Both houses stand now."],
       [
@@ -147,7 +147,7 @@ export const bank = build("2.3", [
     "road",
     3,
     "hard",
-    "Which reading of the last three lines takes account of the whole poem?",
+    "Which reading of the last three lines takes account of the entire poem?",
     [
       [
         "He is proud, because he chose the hard road when everybody else chose the easy one.",

@@ -23,7 +23,7 @@ export const bank = build("1.6", [
       ["Living things do not need phosphorus.", "All cells need it for DNA and ATP."],
       ["It has no significant atmospheric component.", null],
       [
-        "It takes place only in the ocean and in its sediments.",
+        "It occurs only in the ocean and in its sediments.",
         "It also includes rock, soil, and organisms on land.",
       ],
       [
@@ -33,7 +33,7 @@ export const bank = build("1.6", [
     ],
     "D",
     "Phosphorus moves through rock, soil, water, and organisms, but not as a gas.",
-    "With no gas phase, phosphorus moves slowly and not quickly.",
+    "With no gas phase, phosphorus moves slowly rather than quickly.",
   ),
   question(
     "from-rock",
@@ -42,13 +42,13 @@ export const bank = build("1.6", [
     "What is the main natural source of new phosphorus for ecosystems on land?",
     [
       ["Lightning", "Lightning fixes a little nitrogen."],
-      ["Photosynthesis", "Photosynthesis takes in carbon."],
-      ["Nitrogen-fixing bacteria", "These convert N₂ and not phosphorus."],
+      ["Photosynthesis", "Photosynthesis absorbs carbon."],
+      ["Nitrogen-fixing bacteria", "These convert N₂ rather than phosphorus."],
       ["Weathering of rock", null],
     ],
     "C",
     "As rock breaks down, it releases phosphate into the soil.",
-    "Bacteria supply new nitrogen from the air. New phosphorus has to come from rock.",
+    "Bacteria supply new nitrogen from the air. New phosphorus must come from rock.",
   ),
   question(
     "too-much",
@@ -86,7 +86,7 @@ export const bank = build("1.6", [
       ["It is a control, for comparison with the other tanks.", null],
       [
         "It makes the results more accurate by adding a fourth measurement.",
-        "Its purpose is comparison and not repetition.",
+        "Its purpose is comparison rather than repetition.",
       ],
     ],
     "B",
@@ -115,7 +115,7 @@ export const bank = build("1.6", [
       ["New phosphorus comes mainly from the slow weathering of rock.", null],
     ],
     "A",
-    "Without a gas phase, the soil has to wait for rock to break down.",
+    "Without a gas phase, the soil must wait for rock to break down.",
     "Fixation from the air is part of the nitrogen cycle.",
   ),
   question(
@@ -126,7 +126,7 @@ export const bank = build("1.6", [
     [
       [
         "Removing algae with nets each August",
-        "This treats the result and not the cause.",
+        "This treats the result rather than the cause.",
       ],
       ["Reducing the phosphorus fertilizer used on farms that drain into the lake", null],
       [
@@ -140,7 +140,7 @@ export const bank = build("1.6", [
     ],
     "C",
     "Phosphorus often limits algae in freshwater, so cutting its supply reduces blooms.",
-    "Ask whether the action stops the nutrient or only deals with the effects.",
+    "Determine whether the action stops the nutrient or only deals with the effects.",
   ),
   question(
     "from-rock",

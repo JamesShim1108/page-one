@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemical Reactions",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "description": "Represent chemical reactions with balanced equations, and use stoichiometry to calculate the amounts of reactants and products.",
     "quizzes": [
       {
         "id": "chem-4-practice",
@@ -235,7 +235,7 @@
       "concept": "three-kinds",
       "difficulty": "easy",
       "skill": "models",
-      "prompt": "What kind of reaction is Ag⁺(aq) + Br⁻(aq) → AgBr(s)?",
+      "prompt": "What type of reaction is Ag⁺(aq) + Br⁻(aq) → AgBr(s)?",
       "choices": [
         "Precipitation",
         "Combustion",
@@ -305,7 +305,7 @@
       "correctAnswer": 2,
       "explanation": "Mg goes from 0 to +2, so it loses two electrons. Loss is oxidation.",
       "choiceExplanations": [
-        "This happens to chlorine.",
+        "This occurs to chlorine.",
         "Oxidation is a loss of electrons.",
         "Mg goes from 0 to +2, so it loses two electrons. Loss is oxidation.",
         "Reduction is a gain of electrons."
@@ -368,7 +368,7 @@
         "2(Cr) + 7(−2) = −2, so 2(Cr) = +12 and each Cr is +6.",
         "This makes the total 0. The ion has a charge of 2−.",
         "This is the total for two Cr atoms.",
-        "Cr is +3 in Cr³⁺ and not in this ion."
+        "Cr is +3 in Cr³⁺ rather than in this ion."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The numbers must add up to the charge of the ion. Then divide by the number of atoms.",
@@ -415,19 +415,19 @@
       "concept": "oxidation-numbers",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A student says that CH₄ + 2O₂ → CO₂ + 2H₂O is a redox reaction. Which statement best justifies this?",
+      "prompt": "A student says that CH₄ + 2O₂ → CO₂ + 2H₂O is a redox reaction. Which of the following statements best justifies this?",
       "choices": [
         "Oxygen is present on both sides of the equation.",
         "The number of molecules is the same on both sides.",
-        "Heat is given off when methane burns in air.",
+        "Heat is released when methane burns in air.",
         "The oxidation number of carbon goes from −4 in CH₄ to +4 in CO₂."
       ],
       "correctAnswer": 3,
       "explanation": "In CH₄, C is −4. In CO₂, C is +4. A change in oxidation number means that electrons are transferred.",
       "choiceExplanations": [
         "This is true of many reactions that are not redox.",
-        "The number of molecules has nothing to do with electrons.",
-        "Acid-base reactions also give off heat.",
+        "The number of molecules is unrelated to electrons.",
+        "Acid-base reactions also release heat.",
         "In CH₄, C is −4. In CO₂, C is +4. A change in oxidation number means that electrons are transferred."
       ],
       "nearMissIndex": 2,
@@ -458,10 +458,10 @@
         "Some acid-base reactions do, such as HCl with NaHCO₃.",
         "Mg goes from 0 to +2, and H goes from +1 to 0. Electrons move, and no proton is accepted by a base.",
         "Strong acids also react with bases.",
-        "This rules out precipitation and not an acid-base reaction."
+        "This rules out precipitation rather than an acid-base reaction."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Classify by what is transferred and not by which substances are present.",
+      "distinguisher": "Classify by what is transferred rather than by which substances are present.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -272,7 +272,7 @@
         "This is a change in area.",
         "Each slice has a volume of about A(x) dx, and the integral adds them up.",
         "This would square an area.",
-        "This works only if every cross section is the same."
+        "This is valid only if every cross section is the same."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Area times thickness is volume.",
@@ -360,9 +360,9 @@
       "explanation": "A(x) = (√x)² = x. The integral of x from 0 to 4 is 8.",
       "choiceExplanations": [
         "This is the area of the base.",
-        "The slices are squares and not circles.",
+        "The slices are squares rather than circles.",
         "A(x) = (√x)² = x. The integral of x from 0 to 4 is 8.",
-        "This squares x and not √x."
+        "This squares x rather than √x."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Square the side before you integrate.",
@@ -389,13 +389,13 @@
       "correctAnswer": 3,
       "explanation": "The side of each square is 2x − x², from the parabola up to the line.",
       "choiceExplanations": [
-        "This adds up the sides of the squares and not their areas.",
+        "This adds up the sides of the squares rather than their areas.",
         "This subtracts squares. The side is a difference, and then you square it.",
         "The slices are not circles.",
         "The side of each square is 2x − x², from the parabola up to the line."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Find the side first. Then square the whole side.",
+      "distinguisher": "Find the side first. Then square the entire side.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -421,8 +421,8 @@
       "choiceExplanations": [
         "This is the height of the rectangle.",
         "The side in the base is 4 − x², and the height is half of this. Their product is (4 − x²)²/2.",
-        "The height is half of the side and not twice as long.",
-        "This is the side in the base and not an area."
+        "The height is half of the side rather than twice as long.",
+        "This is the side in the base rather than an area."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Write both sides of the rectangle, and multiply them.",
@@ -452,7 +452,7 @@
         "This is for squares perpendicular to the x-axis.",
         "This adds up the sides, √y, and does not square them.",
         "At height y, the side goes from x = 0 to x = √y. The area is y, and the integral of y from 0 to 4 is 8.",
-        "The side of each square is √y and not 2√y."
+        "The side of each square is √y rather than 2√y."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Perpendicular to the y-axis means that the slices are at heights y.",
@@ -482,7 +482,7 @@
         "The side is 2√(9 − x²), so A(x) = 4(9 − x²). The integral from −3 to 3 is 4(36) = 144.",
         "This is the volume of a sphere of radius 3.",
         "This integrates only from 0 to 3.",
-        "The side is 2√(9 − x²), and its square has to be integrated."
+        "The side is 2√(9 − x²), and its square must be integrated."
       ],
       "nearMissIndex": 2,
       "distinguisher": "The side runs from the bottom of the circle to the top.",

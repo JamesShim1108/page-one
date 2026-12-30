@@ -47,7 +47,7 @@ export const bank = build("5.7", [
     ],
     "A",
     "Less land for the animals and faster growth lower the cost of each kilogram.",
-    "Think about land and time.",
+    "Consider land and time.",
   ),
   question(
     "systems",
@@ -92,7 +92,7 @@ export const bank = build("5.7", [
     "energy",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       ["Chicken uses more land than beef does.", "It uses 7 m², and beef uses 160."],
       ["Beans use no water.", "They use 200 L."],
@@ -121,7 +121,7 @@ export const bank = build("5.7", [
       ],
       [
         "1,060,000 L",
-        "Check the units. The table is for each 100 g and not for each gram.",
+        "Check the units. The table is for each 100 g rather than for each gram.",
       ],
     ],
     "C",
@@ -158,7 +158,7 @@ export const bank = build("5.7", [
     [
       ["Moving the herd between pastures", null],
       ["Removing the grass and planting nothing", "Bare soil would erode."],
-      ["Giving the whole herd antibiotics", "This affects disease and not grass."],
+      ["Giving the entire herd antibiotics", "This affects disease rather than grass."],
       [
         "Letting the herd graze on one field all year",
         "The grass would have no time to recover.",

@@ -20,7 +20,7 @@ export const lesson = build("3.15", {
       [
         "A researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.",
         table(
-          "Observed counts (made up for practice)",
+          "Observed counts (hypothetical data)",
           ["College", "Social media", "Television", "Websites", "Total"],
           [
             ["East", "40", "30", "30", "100"],

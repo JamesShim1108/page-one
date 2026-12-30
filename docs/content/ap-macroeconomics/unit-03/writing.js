@@ -39,7 +39,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Higher. Output is below full employment, so there is cyclical unemployment as well as the natural rate.",
-        review: ["3.5", "gaps", "Two kinds of gap"],
+        review: ["3.5", "gaps", "Two types of gap"],
       },
       {
         id: "c1",

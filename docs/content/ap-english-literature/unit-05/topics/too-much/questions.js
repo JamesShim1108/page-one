@@ -51,13 +51,13 @@ export const bank = build("5.2", [
     "Which words does the soldier use to describe war at the end of the poem?",
     [
       ["“quaint and curious”", null],
-      ["“right many a nipperkin”", "This is about drinks."],
-      ["“clear enough”", "This is about his reason for shooting."],
+      ["“right many a nipperkin”", "This concerns drinks."],
+      ["“clear enough”", "This concerns his reason for shooting."],
       ["“face to face”", "This tells where the men stood."],
     ],
     "D",
     "These are words for an old teacup or a strange custom. They are far too small for what he has just told us.",
-    "Look at the first line of the last stanza.",
+    "Consider the first line of the last stanza.",
     mk,
   ),
   question(
@@ -92,7 +92,7 @@ export const bank = build("5.2", [
     "over",
     5,
     "medium",
-    "The speaker compares his love first to a rose and then to seas and rocks. Why might he need the second kind of comparison?",
+    "The speaker compares his love first to a rose and then to seas and rocks. Why might he need the second type of comparison?",
     [
       [
         "because roses do not grow near the sea or among the rocks",
@@ -104,7 +104,7 @@ export const bank = build("5.2", [
       ],
       [
         "because he wants to show how much he knows about nature",
-        "The poem is about love and not about knowledge.",
+        "The poem concerns love rather than knowledge.",
       ],
       ["because a rose that is “newly sprung in June” will be gone by August", null],
     ],
@@ -146,7 +146,7 @@ export const bank = build("5.2", [
     [
       [
         "She is a poor gardener, since nothing that she plants will grow.",
-        "The word does not tell us this.",
+        "The word does not indicate this.",
       ],
       [
         "She has hidden stolen money in the garden and has come to find it.",
@@ -220,7 +220,7 @@ export const bank = build("5.2", [
     [
       [
         "Burns uses hyperbole, which is an exaggeration that is not meant to be taken literally.",
-        "This defines the term and says nothing about the poem.",
+        "This defines the term and does not address the poem.",
       ],
       [
         "Burns says that he will love her until the seas go dry, which is a very long time.",
@@ -237,7 +237,7 @@ export const bank = build("5.2", [
     ],
     "A",
     "It asks why anyone would need to say such a thing. People promise “forever” when they know about “a while.”",
-    "Which one tells you something about love, and not only about the word “hyperbole”?",
+    "Which one indicates something about love, and not only about the word “hyperbole”?",
     ro,
   ),
 ]);

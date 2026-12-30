@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -349,12 +349,12 @@
         "H₀: μ = 500 and Hₐ: μ < 500"
       ],
       "correctAnswer": 3,
-      "explanation": "The null has the equal sign. The alternative shows what the company wants to find out.",
+      "explanation": "The null has the equal sign. The alternative shows what the company wants to determine.",
       "choiceExplanations": [
         "The equal sign belongs in the null.",
         "Hypotheses are about the population and use μ.",
         "The company asks only whether it is less.",
-        "The null has the equal sign. The alternative shows what the company wants to find out."
+        "The null has the equal sign. The alternative shows what the company wants to determine."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Which symbol stands for the population mean? Which direction is the question about?",
@@ -443,7 +443,7 @@
       "choiceExplanations": [
         "A small sample is allowed if its graph shows no strong skew or outliers.",
         "This is why a t-test is used.",
-        "This has nothing to do with it.",
+        "This is unrelated to it.",
         "The sample is random, 12 is less than 10% of 5,000, and the data have no strong skew or outliers."
       ],
       "nearMissIndex": 2,
@@ -529,9 +529,9 @@
         "Means are always smaller than proportions"
       ],
       "correctAnswer": 0,
-      "explanation": "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ says nothing about σ.",
+      "explanation": "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ does not address σ.",
       "choiceExplanations": [
-        "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ says nothing about σ.",
+        "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ does not address σ.",
         "They can be large.",
         "Sample proportions can be approximately normal.",
         "The size of the value does not matter."

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Populations",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "description": "Explain why some populations fluctuate while others remain stable, and use birth rates, death rates, and age structure to project human population change.",
     "quizzes": [
       {
         "id": "apes-3-practice",
@@ -259,7 +259,7 @@
       "skill": "concept-explanation",
       "prompt": "Why does the population grow so quickly in stage 2?",
       "choices": [
-        "The death rate falls while the birth rate stays high.",
+        "The death rate falls while the birth rate remains high.",
         "The birth rate rises to a new high.",
         "Both rates fall at the same time.",
         "Families decide to have fewer children."
@@ -268,12 +268,12 @@
       "explanation": "Growth depends on the gap between births and deaths, and the gap widens when deaths fall.",
       "choiceExplanations": [
         "Growth depends on the gap between births and deaths, and the gap widens when deaths fall.",
-        "The birth rate stays about the same as in stage 1.",
+        "The birth rate remains about the same as in stage 1.",
         "Then the gap between them would not grow.",
-        "This happens in stage 3, and it slows growth."
+        "This occurs in stage 3, and it slows growth."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "It is a change in deaths, and not in births, that starts the rapid growth.",
+      "distinguisher": "It is a change in deaths, not in births, that starts the rapid growth.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -303,7 +303,7 @@
         "Fewer people die of infections and hunger, especially children."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what keeps people alive. Later marriage affects births.",
+      "distinguisher": "Determine what keeps people alive. Later marriage affects births.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -435,7 +435,7 @@
       "concept": "four-stages",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "Which age structure diagram would you expect for a country in stage 2?",
+      "prompt": "Which age structure diagram is characteristic of a country in stage 2?",
       "choices": [
         "A narrow base and a wide top",
         "Sides that are nearly straight",
@@ -495,7 +495,7 @@
       "concept": "using-the-model",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "A student claims, “In stage 4, birth rates always stay above death rates.” Which evidence would show that this claim is wrong?",
+      "prompt": "A student claims, “In stage 4, birth rates always stay above death rates.” Which evidence would refute this claim?",
       "choices": [
         "A stage 4 country with 12 births and 9 deaths per 1,000",
         "A stage 2 country with 39 births and 14 deaths per 1,000",
@@ -506,9 +506,9 @@
       "explanation": "Here deaths are greater than births in a stage 4 country, so the population shrinks without immigration.",
       "choiceExplanations": [
         "This fits the claim.",
-        "The claim is about stage 4.",
+        "The claim concerns stage 4.",
         "Here deaths are greater than births in a stage 4 country, so the population shrinks without immigration.",
-        "The claim is about stage 4."
+        "The claim concerns stage 4."
       ],
       "nearMissIndex": 0,
       "distinguisher": "One example that breaks the rule is enough, but it must be from stage 4.",

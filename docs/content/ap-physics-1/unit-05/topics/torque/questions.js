@@ -5,7 +5,7 @@ export const bank = build("5.3", [
     "define",
     2,
     "easy",
-    "You push on a door at a right angle with 20 N, 0.80 m from the hinges. What is the torque?",
+    "A 20 N force is applied to a door at a right angle, 0.80 m from the hinges. What is the torque?",
     [
       ["25 N·m", "This divides the force by the distance."],
       ["16 N·m", null],
@@ -62,7 +62,7 @@ export const bank = build("5.3", [
         "The distance from the axis to the center of mass",
         "This distance matters for the weight only.",
       ],
-      ["The length of the whole object", "A force can act anywhere on the object."],
+      ["The length of the entire object", "A force can act anywhere on the object."],
       ["The shortest distance from the axis to the force’s line", null],
       [
         "The distance from one end of the object to the force",
@@ -71,7 +71,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "The lever arm is measured at a right angle to the line along which the force acts. It equals r sin θ.",
-    "Think of the word “shortest.”",
+    "Consider the word “shortest.”",
   ),
   question(
     "lever",
@@ -109,7 +109,7 @@ export const bank = build("5.3", [
       ["Forces on a beam are not vectors.", "Every force is a vector."],
     ],
     "C",
-    "The same force gives a different torque at a different place, so the drawing has to show the place.",
+    "The same force gives a different torque at a different place, so the drawing must show the place.",
     "Which part of τ = rF sin θ cannot be seen with a dot?",
   ),
   question(
@@ -145,7 +145,7 @@ export const bank = build("5.3", [
       ["20 N·m counterclockwise", null],
       ["100 N·m counterclockwise", "The two torques have opposite directions."],
       ["20 N·m clockwise", "Check which of the two torques is larger."],
-      ["10 N·m clockwise", "This subtracts the forces and leaves out the distances."],
+      ["10 N·m clockwise", "This subtracts the forces and omits the distances."],
     ],
     "B",
     "Up at the end: 2(30) = 60 N·m counterclockwise. Down at the middle: 1(40) = 40 N·m clockwise. The net is 20 N·m counterclockwise.",

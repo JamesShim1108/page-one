@@ -78,7 +78,7 @@ export const bank = build("8.5", [
       ["It has less oxygen near the bottom.", "It has more."],
     ],
     "D",
-    "“Oligo-” means few. With few nutrients, there are few algae, and the water stays clear.",
+    "“Oligo-” means few. With few nutrients, there are few algae, and the water remains clear.",
     "What does “oligo-” mean?",
   ),
   question(
@@ -95,12 +95,15 @@ export const bank = build("8.5", [
         "Pond P, because it has little phosphorus",
         "Little phosphorus means few nutrients.",
       ],
-      ["Pond Q, because its bottom water has a lot of oxygen", "It has only 1.2 mg/L."],
+      [
+        "Pond Q, because its bottom water has a large amount of oxygen",
+        "It has only 1.2 mg/L.",
+      ],
       ["Pond Q, because its phosphorus and algae are high", null],
     ],
     "B",
     "Pond Q has 15 times as much phosphorus and far more algae.",
-    "Look for high nutrients and high algae.",
+    "Identify high nutrients and high algae.",
     ponds2,
   ),
   question(
@@ -113,7 +116,7 @@ export const bank = build("8.5", [
       ["Farm runoff and wastewater", null],
       [
         "Heat from power plants and salt from roads",
-        "These are other kinds of pollution.",
+        "These are other types of pollution.",
       ],
       ["Smoke from fires and dust from roads", "These are small sources at most."],
     ],

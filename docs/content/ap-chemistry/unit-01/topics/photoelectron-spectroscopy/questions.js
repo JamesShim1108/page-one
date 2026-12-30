@@ -43,7 +43,7 @@ export const bank = build("1.6", [
       ],
       [
         "The distance of the electron from the nucleus",
-        "Distance affects the position of a peak and not its height.",
+        "Distance affects the position of a peak rather than its height.",
       ],
     ],
     "A",

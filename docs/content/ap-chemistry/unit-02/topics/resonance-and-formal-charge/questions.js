@@ -13,11 +13,11 @@ export const bank = build("2.6", [
     "resonance",
     3,
     "easy",
-    "Which statement about the bonds in the nitrate ion is correct?",
+    "Which of the following statements about the bonds in the nitrate ion is correct?",
     [
       [
         "One N–O bond is shorter than the other two.",
-        "This would be true of a single diagram and not of the real ion.",
+        "This would be true of a single diagram rather than of the real ion.",
       ],
       [
         "The double bond moves quickly from one oxygen to another.",
@@ -78,17 +78,17 @@ export const bank = build("2.6", [
     ],
     "D",
     "6 valence electrons − 6 dots − 1 line = −1.",
-    "Count dots and not pairs: three lone pairs are six dots.",
+    "Count dots rather than pairs: three lone pairs are six dots.",
   ),
   question(
     "formal-charge",
     6,
     "medium",
-    "The table gives the formal charges in two valid diagrams of the same molecule. Which diagram is better, and why?",
+    "The table gives the formal charges in two valid diagrams of the same molecule. Which diagram is preferred, and why?",
     [
       ["Diagram 2, because its charges add up to 0", "Both sets add up to 0."],
       [
-        "Diagram 2, because it has more kinds of charge",
+        "Diagram 2, because it has more types of charge",
         "Formal charges should be as close to 0 as possible.",
       ],
       [

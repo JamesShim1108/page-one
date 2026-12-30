@@ -17,7 +17,7 @@ export const bank = build("6.10", [
     ],
     "B",
     "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction.",
-    "Compare degrees. When the top is at least as big, division comes first.",
+    "Compare degrees. When the top is at least as large, division comes first.",
   ),
   question(
     "divide",

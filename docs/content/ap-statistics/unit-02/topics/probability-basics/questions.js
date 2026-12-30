@@ -42,7 +42,7 @@ export const bank = build("2.4", [
       ],
       ["1/2", null],
       ["1/6", "There is more than one A."],
-      ["1/26", "The letter is chosen from the word and not from the alphabet."],
+      ["1/26", "The letter is chosen from the word rather than from the alphabet."],
     ],
     "A",
     "Three of the six letters are A: 3/6 = 1/2.",
@@ -54,8 +54,8 @@ export const bank = build("2.4", [
     "easy",
     "Which number could NOT be a probability?",
     [
-      ["0", "This is an event that never happens."],
-      ["1", "This is an event that always happens."],
+      ["0", "This is an event that never occurs."],
+      ["1", "This is an event that always occurs."],
       ["0.003", "This is small but allowed."],
       ["1.2", null],
     ],
@@ -91,7 +91,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "There are 3 ways to get 10, 2 ways to get 11, and 1 way to get 12: 6/36 = 1/6.",
-    "Count pairs of dice and not sums.",
+    "Count pairs of dice rather than sums.",
   ),
   question(
     "rules",
@@ -101,7 +101,7 @@ export const bank = build("2.4", [
     [
       ["0.83", "This is the probability of having one of them."],
       ["0.17", null],
-      ["0.12", "This leaves out type AB."],
+      ["0.12", "This omits type AB."],
       ["0.55", "This is the probability of not having type O."],
     ],
     "C",

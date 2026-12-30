@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Equilibrium",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "description": "Examine how reactions reach equilibrium, calculate equilibrium constants, and predict the response of a system to a disturbance.",
     "quizzes": [
       {
         "id": "chem-7-practice",
@@ -288,7 +288,7 @@
       "explanation": "3.0² = 9.0.",
       "choiceExplanations": [
         "Square K. Do not double it.",
-        "K gets larger here.",
+        "K becomes larger here.",
         "The equation has changed.",
         "3.0² = 9.0."
       ],
@@ -347,13 +347,13 @@
       "correctAnswer": 2,
       "explanation": "Reverse (2): K = 1/2.0. Then 8.0 × 0.50 = 4.0.",
       "choiceExplanations": [
-        "Equation 2 has to be reversed.",
+        "Equation 2 must be reversed.",
         "Do not subtract constants.",
         "Reverse (2): K = 1/2.0. Then 8.0 × 0.50 = 4.0.",
-        "Reverse equation 2 and not equation 1."
+        "Reverse equation 2 rather than equation 1."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "C has to be on the right.",
+      "distinguisher": "C must be on the right.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -410,7 +410,7 @@
         "Take the square root. Do not divide by 2.",
         "Multiplying by ½ means raising K to the power ½: √400 = 20.",
         "The equation is not reversed.",
-        "The coefficients are halved and not doubled."
+        "The coefficients are halved rather than doubled."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What does the power ½ mean?",
@@ -427,7 +427,7 @@
       "concept": "combine",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Step 1 of a process has K₁ = 10⁻⁴, and step 2 has K₂ = 10⁹. What can you say about the overall process?",
+      "prompt": "Step 1 of a process has K₁ = 10⁻⁴, and step 2 has K₂ = 10⁹. What can be concluded about the overall process?",
       "choices": [
         "It favors reactants, because step 1 does.",
         "Its K is about 10⁹, because step 2 is larger.",
@@ -437,7 +437,7 @@
       "correctAnswer": 2,
       "explanation": "10⁻⁴ × 10⁹ = 10⁵.",
       "choiceExplanations": [
-        "Look at the product of the two.",
+        "Consider the product of the two.",
         "Multiply the constants.",
         "10⁻⁴ × 10⁹ = 10⁵.",
         "Step 2 pulls it forward."
@@ -468,7 +468,7 @@
       "explanation": "Reverse (1) and add (2): K = 10⁻⁶/(4 × 10⁻⁴) = 0.0025 for 2 NO + O₂ ⇌ 2 NO₂. Half of this equation: √0.0025 = 0.05.",
       "choiceExplanations": [
         "Reverse (1) and add (2): K = 10⁻⁶/(4 × 10⁻⁴) = 0.0025 for 2 NO + O₂ ⇌ 2 NO₂. Half of this equation: √0.0025 = 0.05.",
-        "The ratio is upside down.",
+        "The ratio is inverted.",
         "Reverse equation 1 before you multiply.",
         "This is for 2 NO + O₂ ⇌ 2 NO₂. Take the square root."
       ],

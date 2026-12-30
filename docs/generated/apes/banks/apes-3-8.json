@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Populations",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "description": "Explain why some populations fluctuate while others remain stable, and use birth rates, death rates, and age structure to project human population change.",
     "quizzes": [
       {
         "id": "apes-3-practice",
@@ -243,7 +243,7 @@
         "This is not 70 ÷ 1.4."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The rule of 70 always divides, and it uses the percent and not the decimal.",
+      "distinguisher": "The rule of 70 always divides, and it uses the percent rather than the decimal.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -269,7 +269,7 @@
       "choiceExplanations": [
         "15 per 1,000 is 1.5 per 100.",
         "This adds births and deaths.",
-        "Divide 15 by 10 and not by 100.",
+        "Divide 15 by 10 rather than by 100.",
         "(24 − 9) ÷ 10 = 1.5% per year."
       ],
       "nearMissIndex": 0,
@@ -327,7 +327,7 @@
       "correctAnswer": 2,
       "explanation": "((11 + 6) − (9 + 1)) ÷ 10 = (17 − 10) ÷ 10 = 0.7%.",
       "choiceExplanations": [
-        "This leaves out migration.",
+        "This omits migration.",
         "This adds all four numbers.",
         "((11 + 6) − (9 + 1)) ÷ 10 = (17 − 10) ÷ 10 = 0.7%.",
         "7 per 1,000 is 0.7 per 100."
@@ -386,9 +386,9 @@
       "correctAnswer": 1,
       "explanation": "(38 − 10 − 3) ÷ 10 = 2.5%, and 70 ÷ 2.5 = 28 years.",
       "choiceExplanations": [
-        "This leaves out emigration.",
+        "This omits emigration.",
         "(38 − 10 − 3) ÷ 10 = 2.5%, and 70 ÷ 2.5 = 28 years.",
-        "The growth rate is 2.5% and not 25%.",
+        "The growth rate is 2.5% rather than 25%.",
         "This multiplies 70 by 2.5."
       ],
       "nearMissIndex": 0,
@@ -435,7 +435,7 @@
       "concept": "limits-on-people",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which of these is a density-dependent limit on a human population?",
+      "prompt": "Which of the following is a density-dependent limit on a human population?",
       "choices": [
         "An earthquake",
         "A drought that affects a whole region",
@@ -495,10 +495,10 @@
       "concept": "growth-rate",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "Between 1950 and 1970, a country’s birth rate stayed at 40 per 1,000, and its death rate fell from 28 to 12. What happened to its growth rate?",
+      "prompt": "Between 1950 and 1970, a country’s birth rate remained at 40 per 1,000, and its death rate fell from 28 to 12. What happened to its growth rate?",
       "choices": [
         "It fell from 2.8% to 1.2%.",
-        "It stayed the same, because the birth rate did not change.",
+        "It remained the same, because the birth rate did not change.",
         "It rose from 1.2% to 2.8%.",
         "It rose from 4.0% to 5.2%."
       ],

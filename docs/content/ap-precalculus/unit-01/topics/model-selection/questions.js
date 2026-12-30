@@ -260,7 +260,7 @@ export const bank = {
         "The height of a plant, in centimeters, is modeled by H(t) = 2t + 10, where t is the number of days after the first measurement. Which of the following is an assumption of this model?",
       choices: [
         "The plant grows faster and faster as the days pass.",
-        "The plant stops growing after day 10 and then stays the same height.",
+        "The plant stops growing after day 10 and then remains the same height.",
         "The plant is exactly 10 centimeters tall on day 10.",
         "The plant grows by the same number of centimeters each day.",
       ],

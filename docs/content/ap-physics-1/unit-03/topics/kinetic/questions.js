@@ -9,8 +9,8 @@ export const bank = build("3.1", [
     [
       ["20 J", "This is mv, the momentum. Square the speed and take half."],
       ["50 J", null],
-      ["10 J", "This takes half of mv. The speed has to be squared."],
-      ["100 J", "This leaves out the ½."],
+      ["10 J", "This takes half of mv. The speed must be squared."],
+      ["100 J", "This omits the ½."],
     ],
     "A",
     "K = ½(4)(5²) = 50 J.",
@@ -129,7 +129,7 @@ export const bank = build("3.1", [
       ["The square of the speed, with a slope equal to half of the mass", null],
       [
         "The square of the speed, with a slope equal to the mass",
-        "The axis is right. Look at the ½ in the equation.",
+        "The axis is right. Consider the ½ in the equation.",
       ],
     ],
     "A",

@@ -93,7 +93,7 @@ export const bank = build("5.7", [
     [
       [
         "A donor gives a large sum of money to a senator’s campaign for reelection.",
-        "This works through money and not through pressure from the public.",
+        "This works through money rather than through pressure from the public.",
       ],
       [
         "Students sit in at a lunch counter that will not serve them until the owner agrees to talk.",
@@ -110,7 +110,7 @@ export const bank = build("5.7", [
     ],
     "A",
     "The sit-in makes the problem impossible to ignore, so the owner must negotiate.",
-    "Look for direct action that leads to talk.",
+    "Identify direct action that leads to talk.",
     quote(
       "… create a situation so crisis-packed that it will inevitably open the door to negotiation",
       "Martin Luther King Jr., Letter from a Birmingham Jail (1963), on the aim of direct action",
@@ -120,7 +120,7 @@ export const bank = build("5.7", [
     "elections",
     1,
     "medium",
-    "Which condition makes a major change in policy most likely?",
+    "Under which condition is a major change in policy most likely?",
     [
       [
         "Each house of Congress is controlled by a different party.",
@@ -169,7 +169,7 @@ export const bank = build("5.7", [
     [
       [
         "Leaders of the movement disagreed in public about tactics and about how fast to move.",
-        "This is about the movement itself.",
+        "This concerns the movement itself.",
       ],
       [
         "The Fourteenth Amendment, which promises equal protection of the laws, was ratified in 1868.",
@@ -181,7 +181,7 @@ export const bank = build("5.7", [
       ],
       [
         "Several Southern governors promised in public speeches that they would never accept a national law on civil rights.",
-        "This shows resistance, and not a change in opinion.",
+        "This shows resistance, not a change in opinion.",
       ],
     ],
     "D",

@@ -4,12 +4,12 @@
     "id": "macro",
     "title": "AP Macroeconomics",
     "shortTitle": "AP Macroeconomics",
-    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "description": "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
     "status": "ready",
     "period": "Markets, money, and policy",
     "subject": "Social sciences",
     "order": 16,
-    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+    "previewDescription": "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Financial Sector",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Banks, bonds, and interest rates: how money is made and how a central bank steers the economy.",
+    "description": "Examine banks, bonds, and interest rates, including how money is created and how a central bank influences the economy.",
     "quizzes": [
       {
         "id": "macro-4-practice",
@@ -291,7 +291,7 @@
         "Nominal rate = expected real rate + expected inflation = 2 + 3 = 5%."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The bank has to cover inflation and still earn 2%.",
+      "distinguisher": "The bank must cover inflation and still earn 2%.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -395,12 +395,12 @@
       "concept": "expect",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want stays the same. What happens to nominal interest rates?",
+      "prompt": "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want remains the same. What happens to nominal interest rates?",
       "choices": [
         "They fall by about 4 points.",
         "They rise by about 4 points.",
         "They rise by about 7 points.",
-        "They stay the same until inflation rises."
+        "They remain the same until inflation rises."
       ],
       "correctAnswer": 1,
       "explanation": "Expected inflation is added to the real rate, so a rise of 4 points in one raises the other by 4 points.",
@@ -425,7 +425,7 @@
       "concept": "two",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "Your savings account pays 1%, and inflation is 3%. What is happening to your savings?",
+      "prompt": "A savings account pays 1% interest, and inflation is 3%. What is happening to the purchasing power of the savings?",
       "choices": [
         "They buy 1% more each year.",
         "They buy 4% more each year.",

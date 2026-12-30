@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Use chi-square to test a hypothesis, and then find the distance between two genes.",
     kind: "Long question",
     prompt:
-      "In tomato plants, tall (T) is dominant to short (t), and red fruit (R) is dominant to yellow fruit (r). A researcher crosses a plant with the genotype TtRr with a plant with the genotype ttrr and grows 400 offspring. Her null hypothesis is that the two genes assort independently. The critical value of chi-square at p = 0.05 is 7.81 for 3 degrees of freedom. (The data are made up for practice.)",
+      "In tomato plants, tall (T) is dominant to short (t), and red fruit (R) is dominant to yellow fruit (r). A researcher crosses a plant with the genotype TtRr with a plant with the genotype ttrr and grows 400 offspring. Her null hypothesis is that the two genes assort independently. The critical value of chi-square at p = 0.05 is 7.81 for 3 degrees of freedom. (The data are hypothetical.)",
     blocks: [
       table(
         "Offspring of TtRr × ttrr",
@@ -44,7 +44,7 @@ export const writingQuizzes = [
           ["Expected numbers", "Earn the point for 100 in each of the four groups."],
         ],
         answer:
-          "The TtRr plant makes four kinds of gametes in equal numbers, and the other plant makes only tr. So we expect a ratio of 1:1:1:1, which is 100 in each group.",
+          "The TtRr plant makes four types of gametes in equal numbers, and the other plant makes only tr. So we expect a ratio of 1:1:1:1, which is 100 in each group.",
         review: ["5.3", "chi", "Do the numbers fit?"],
       },
       {
@@ -90,7 +90,7 @@ export const writingQuizzes = [
         points: [
           [
             "Mechanism",
-            "Earn the point for saying that crossing over took place between the two genes in the TtRr parent, in prophase I.",
+            "Earn the point for saying that crossing over occurred between the two genes in the TtRr parent, in prophase I.",
           ],
           [
             "Result",
@@ -103,7 +103,7 @@ export const writingQuizzes = [
       },
       {
         id: "d",
-        ask: "A second pair of genes in tomatoes is only 3 map units apart. Predict how the numbers in the same kind of cross would differ from those in the table.",
+        ask: "A second pair of genes in tomatoes is only 3 map units apart. Predict how the numbers in the same type of cross would differ from those in the table.",
         points: [
           [
             "Prediction",
@@ -137,7 +137,7 @@ export const writingQuizzes = [
         points: [
           [
             "Anaphase I",
-            "Earn the point for saying that homologous chromosomes separate and move to opposite poles, while sister chromatids stay together.",
+            "Earn the point for saying that homologous chromosomes separate and move to opposite poles, while sister chromatids remain together.",
           ],
         ],
         answer:
@@ -146,7 +146,7 @@ export const writingQuizzes = [
       },
       {
         id: "b",
-        ask: "Identify the division in which the error took place.",
+        ask: "Identify the division in which the error occurred.",
         points: [["Division", "Earn the point for meiosis II."]],
         answer: "Meiosis II.",
         review: ["5.2", "error", "When they do not separate"],

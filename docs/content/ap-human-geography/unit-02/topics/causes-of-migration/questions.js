@@ -17,13 +17,13 @@ export const bank = build("2.10", [
     ],
     "B",
     "It is a reason to leave.",
-    "Ask which end of the trip it describes.",
+    "Determine which end of the trip it describes.",
   ),
   question(
     "in-between",
     1,
     "easy",
-    "A family sets out for a large city but settles in a town along the way, because the father finds work there. What is the job?",
+    "A family sets out for a large city but settles in a town along the way, because the father finds work there. Which migration concept does the job represent?",
     [
       [
         "An intervening obstacle",
@@ -41,7 +41,7 @@ export const bank = build("2.10", [
     "push-pull",
     1,
     "easy",
-    "People leave a country because its government has banned their religion. What kind of push factor is this?",
+    "People leave a country because its government has banned their religion. What type of push factor is this?",
     [
       ["Cultural and political", null],
       ["Economic and demographic", "The reason is not money or numbers of people."],
@@ -68,7 +68,7 @@ export const bank = build("2.10", [
     ],
     "D",
     "It stands between the person and the place that he or she wants to reach.",
-    "Look for something that blocks the way.",
+    "Identify something that blocks the way.",
   ),
   question(
     "explain",
@@ -78,7 +78,7 @@ export const bank = build("2.10", [
     [
       [
         "Push: cold winters in the cities. Pull: factory work in the villages",
-        "The places are reversed, and climate is not the main cause.",
+        "The places are reversed, and climate is not the primary cause.",
       ],
       ["Push: low farm incomes. Pull: factory work in the cities", null],
       [
@@ -102,7 +102,7 @@ export const bank = build("2.10", [
     [
       [
         "An economic and social pull factor",
-        "The flood is at the origin and not at the destination.",
+        "The flood is at the origin rather than at the destination.",
       ],
       ["A cultural push factor", "The cause is not a way of life or a belief."],
       ["A political pull factor", "No government is involved."],
@@ -110,7 +110,7 @@ export const bank = build("2.10", [
     ],
     "A",
     "A change in the natural world drives people away from their homes.",
-    "Find the kind of cause, and then the direction.",
+    "Find the type of cause, and then the direction.",
   ),
   question(
     "explain",
@@ -137,13 +137,13 @@ export const bank = build("2.10", [
     ],
     "C",
     "It names a push, says how it led people to leave, and gives a pull.",
-    "Look for a specific cause and a clear link to the move.",
+    "Identify a specific cause and a clear link to the move.",
   ),
   question(
     "in-between",
     5,
     "hard",
-    "Wages are ten times higher in a rich country than in a poor one, but most people in the poor country never move there. Which explanation is best?",
+    "Wages are ten times higher in a rich country than in a poor one, but most people in the poor country never move there. Which explanation is most accurate?",
     [
       [
         "Obstacles such as cost, visas, and family ties outweigh the pull for most people.",
@@ -158,12 +158,12 @@ export const bank = build("2.10", [
         "They are a pull factor at the destination.",
       ],
       [
-        "Migration takes place only inside countries and never between two of them.",
+        "Migration occurs only inside countries and never between two of them.",
         "Both kinds are common.",
       ],
     ],
     "B",
     "A strong pull is not enough. A person must also be able to go and be willing to leave.",
-    "Think about everything that lies between wanting to move and moving.",
+    "Consider everything that lies between wanting to move and moving.",
   ),
 ]);

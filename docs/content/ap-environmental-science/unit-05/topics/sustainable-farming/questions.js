@@ -62,7 +62,7 @@ export const bank = build("5.15", [
     ],
     "C",
     "The remains of the last crop protect the soil from rain and wind.",
-    "What stays in the field if no one plows it under?",
+    "What remains in the field if no one plows it under?",
   ),
   question(
     "feed",
@@ -105,7 +105,7 @@ export const bank = build("5.15", [
     [
       ["12.5%", "This is 3 ÷ 24, the share that is still lost."],
       ["87.5%", null],
-      ["21%", "This is the difference in tons and not a percent."],
+      ["21%", "This is the difference in tons rather than a percent."],
       ["75%", "This compares it with contour plowing alone, (12 − 3) ÷ 12."],
     ],
     "A",
@@ -121,7 +121,7 @@ export const bank = build("5.15", [
     [
       [
         "It doubles the yield of the crop.",
-        "The yield is slightly lower, 6.8 and not 7.0 tons.",
+        "The yield is slightly lower, 6.8 rather than 7.0 tons.",
       ],
       [
         "It ends erosion on the slope.",
@@ -132,7 +132,7 @@ export const bank = build("5.15", [
     ],
     "A",
     "Soil loss falls from 24 to 3 tons per hectare. Yield falls only from 7.0 to 6.8.",
-    "Look at both columns.",
+    "Consider both columns.",
     fields,
   ),
   question(
@@ -144,9 +144,9 @@ export const bank = build("5.15", [
       ["Each pasture has time to grow back.", null],
       [
         "Animals are kept indoors for most of the year.",
-        "This describes a feedlot and not a pasture.",
+        "This describes a feedlot rather than a pasture.",
       ],
-      ["The grass is replaced with rows of corn.", "The pasture stays a pasture."],
+      ["The grass is replaced with rows of corn.", "The pasture remains a pasture."],
       ["Animals eat only the roots of the grass.", "This would kill the grass."],
     ],
     "D",

@@ -56,7 +56,7 @@ export const writingQuizzes = [
     alternate:
       "In (a), you can test the endpoints in either order, and you may call Σ 1/n a p-series with p = 1.",
     errors: [
-      "Leaving out the absolute value signs in the ratio.",
+      "Omitting the absolute value signs in the ratio.",
       "Stopping at 1 < x < 5. The endpoints are worth two points.",
       "Writing “converges at x = 1” with no test and no reason.",
       "Using a = 1 in part (c). The first term is 1/2.",

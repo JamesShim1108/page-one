@@ -7,7 +7,7 @@ export const bank = build("1.6", [
     "easy",
     "What is lim x→5 (x² − 25)/(x − 5)?",
     [
-      ["0", "The numerator approaches 0, but the denominator does too."],
+      ["0", "The numerator approaches 0, but the denominator does as well."],
       ["5", "This substitutes into x instead of x + 5."],
       ["10", null],
       [
@@ -46,7 +46,7 @@ export const bank = build("1.6", [
       ["1", "This compares the leading terms, which works for x→∞ but not for x→2."],
       ["5/4", null],
       ["3/2", "This divides the constants −6 and −4."],
-      ["5", "This substitutes into the numerator but leaves out the denominator, x + 2."],
+      ["5", "This substitutes into the numerator but omits the denominator, x + 2."],
     ],
     "D",
     "((x − 2)(x + 3))/((x − 2)(x + 2)) = (x + 3)/(x + 2), which approaches 5/4.",
@@ -65,7 +65,7 @@ export const bank = build("1.6", [
     ],
     "B",
     "Multiplying by √(x + 2) + 3 turns the numerator into x − 7, which cancels. That leaves 1/(√9 + 3) = 1/6.",
-    "After the cancellation, both terms of the conjugate stay in the denominator.",
+    "After the cancellation, both terms of the conjugate remain in the denominator.",
   ),
   question(
     "other-rewrites",
@@ -74,13 +74,13 @@ export const bank = build("1.6", [
     "What is lim x→0 (1/(x + 3) − 1/3)/x?",
     [
       ["1/9", "This loses the negative sign that comes from 3 − (x + 3)."],
-      ["−1/3", "This leaves out one factor of 3 in the denominator."],
+      ["−1/3", "This omits one factor of 3 in the denominator."],
       ["−1/9", null],
       ["0", "Both 1/(x + 3) − 1/3 and x approach 0, so the form is 0/0."],
     ],
     "A",
     "The numerator is (3 − (x + 3))/(3(x + 3)) = −x/(3(x + 3)). Dividing by x gives −1/(3(x + 3)), which approaches −1/9.",
-    "Subtract the whole quantity x + 3, so that the x is negative.",
+    "Subtract the entire quantity x + 3, so that the x is negative.",
   ),
   question(
     "factor-and-cancel",
@@ -90,7 +90,7 @@ export const bank = build("1.6", [
     [
       [
         "Because x − 4 equals 1 near x = 4",
-        "Near x = 4 the factor x − 4 is close to 0 and not 1.",
+        "Near x = 4 the factor x − 4 is close to 0 rather than 1.",
       ],
       ["Because 0/0 equals 1", "0/0 is undefined."],
       [

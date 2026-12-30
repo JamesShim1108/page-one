@@ -370,7 +370,8 @@ export const bank = {
       concept: "ideologies",
       difficulty: "Core",
       skill: "claims-evidence",
-      prompt: "Which claim does Mill make about liberty in the passage?",
+      prompt:
+        "Which of the following claims does Mill make about liberty in the passage?",
       choices: [
         "It applies equally to every society, regardless of its stage of development",
         "It applies only to societies capable of improvement by free discussion",

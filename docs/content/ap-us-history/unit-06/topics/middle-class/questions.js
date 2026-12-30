@@ -30,7 +30,7 @@ export const bank = topicBank("6.10", [
     "More women worked as clerks, typists, and sales staff",
     [
       [
-        "Most women left paid work in order to stay at home with children",
+        "Most women left paid work in order to remain at home with children",
         "The number of women in paid work rose.",
       ],
       [
@@ -39,7 +39,7 @@ export const bank = topicBank("6.10", [
       ],
       ["Women gained equal pay with men by law", "They were paid less."],
     ],
-    "The typewriter and the department store opened new kinds of jobs.",
+    "The typewriter and the department store opened new types of jobs.",
     "The equal pay choice is close because women did enter new fields, but at lower wages than men.",
   ),
   mc(
@@ -88,7 +88,7 @@ export const bank = topicBank("6.10", [
     "more free time and cheap city transport",
     [
       ["a decline in the population of New York City", "The city grew quickly."],
-      ["a law that closed theaters on weekends", "Theaters were popular too."],
+      ["a law that closed theaters on weekends", "Theaters were popular as well."],
       ["the wish of most workers to move to farms", "The movement was toward cities."],
     ],
     "Streetcars and trains carried crowds to the beach for a small fare.",

@@ -87,7 +87,7 @@ export const writingQuizzes = [
       "Differentiating xy as dy/dx, without the product rule.",
       "Forgetting to distribute the minus sign to both terms from xy.",
       "Stopping at x = 2 and x = −2 in part (c), without the y-coordinates.",
-      "Leaving out the factor f′(x) in part (d).",
+      "Omitting the factor f′(x) in part (d).",
     ],
   }),
 ];

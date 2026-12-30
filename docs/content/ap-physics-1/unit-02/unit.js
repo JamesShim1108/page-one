@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 18–23%",
   status: "ready",
   description:
-    "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
   quizzes: [
     {
       id: "phys1-2-practice",

@@ -37,7 +37,7 @@ export const bank = topicBank("9.5", [
       ["The Senate gave more seats to large states", "Each state has two."],
       [
         "The number of members in the House of Representatives was raised to more than six hundred",
-        "It has stayed at 435.",
+        "It has remained at 435.",
       ],
     ],
     "Seats in the House move with the census every ten years.",
@@ -48,7 +48,7 @@ export const bank = topicBank("9.5", [
     "q03",
     "newcomers",
     "5.B",
-    "Which statement best describes the part that immigrants played in the economy after 1980?",
+    "Which of the following statements best describes the part that immigrants played in the economy after 1980?",
     3,
     "They filled jobs at both ends, from farms and building sites to hospitals and software firms",
     [
@@ -97,7 +97,7 @@ export const bank = topicBank("9.5", [
       ],
       [
         "The number of people who had been born in Asia grew faster than any other group in the decade",
-        "This is about population.",
+        "This concerns population.",
       ],
     ],
     "President Reagan signed the act in 1986 with votes from both parties.",
@@ -162,7 +162,7 @@ export const bank = topicBank("9.5", [
       ],
       [
         "the end of the Cold War, which had caused most people to leave Mexico and Central America",
-        "This was not the main cause.",
+        "This was not the primary cause.",
       ],
     ],
     "By then, about 11 million people were living in the country without legal status.",
@@ -173,7 +173,7 @@ export const bank = topicBank("9.5", [
     "t01",
     "newcomers",
     "3.A",
-    "Which statement does the table support?",
+    "Which of the following statements does the table support?",
     3,
     "The foreign-born share of the population almost tripled between 1970 and 2022",
     [

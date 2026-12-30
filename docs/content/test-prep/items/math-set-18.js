@@ -13,8 +13,8 @@ export const items = [
     options: [
       ["12", "This sets the two angles equal, but they add up to 180°."],
       ["28", null],
-      ["98", "This is the measure of the first angle and not x."],
-      ["36", "This leaves out the 14 and the 26."],
+      ["98", "This is the measure of the first angle rather than x."],
+      ["36", "This omits the 14 and the 26."],
     ],
     near: "A",
     values: ["(180 - 14 - 26) / 5", ["12", "28", "98", "36"]],
@@ -127,7 +127,7 @@ export const items = [
     near: "D",
     values: ["((27 * 3) ** 0.5)", ["81", "9 * ((2) ** 0.5)", "9", "18"]],
     explanation:
-      "2π/3 is one third of 2π, so the sector is one third of the circle. The whole area is 81π = πr², and r = 9.",
+      "2π/3 is one third of 2π, so the sector is one third of the circle. The entire area is 81π = πr², and r = 9.",
   }),
   typed("012", "area-volume", "medium", {
     stem: "A rectangular box has a square base with sides of 8 inches and a volume of 1,472 cubic inches. What is the height, in inches, of the box?",
@@ -157,7 +157,7 @@ export const items = [
     acceptedAnswers: ["500"],
     compute: "32 * (15 / 6) ** 3",
     explanation:
-      "The scale from small to large is 15/6 = 5/2. Volumes grow by the cube of the scale: (5/2)³ = 125/8. So the volume is 32(125/8) = 500.",
+      "The scale from small to large is 15/6 = 5/2. Volumes grow by the cube of the scale: (5/2)³ = 125/8. Therefore, the volume is 32(125/8) = 500.",
   }),
 
   // ---------- Problem solving and data analysis ----------
@@ -195,7 +195,7 @@ export const items = [
     near: "B",
     values: ["40 - 40 * 0.15 / 0.24", ["9", "25", "15", "3.6"]],
     explanation:
-      "The salt stays at 0.15(40) = 6 liters. If this is 24% of the new volume, the new volume is 6/0.24 = 25 liters. So 40 − 25 = 15 liters evaporate.",
+      "The salt remains at 0.15(40) = 6 liters. If this is 24% of the new volume, the new volume is 6/0.24 = 25 liters. So 40 − 25 = 15 liters evaporate.",
   }),
   typed("018", "ratios-rates", "medium", {
     stem: "The ratio of red tiles to blue tiles in a floor is 4 to 7. There are 81 more blue tiles than red tiles. How many red tiles are there?",
@@ -218,7 +218,7 @@ export const items = [
     near: "C",
     values: ["1 / (1 / 6 + 1 / 10)", ["8", "16", "4", "3.75"]],
     explanation:
-      "In one hour, the pumps fill 1/6 + 1/10 = 16/60 = 4/15 of the tank. The whole tank takes 15/4 = 3.75 hours.",
+      "In one hour, the pumps fill 1/6 + 1/10 = 16/60 = 4/15 of the tank. The entire tank takes 15/4 = 3.75 hours.",
   }),
   typed("020", "ratios-rates", "hard", {
     stem: "On a map, 3 centimeters represent 45 kilometers. A park on the map has an area of 4 square centimeters. What is the actual area, in square kilometers, of the park?",
@@ -238,7 +238,7 @@ export const items = [
       ],
       [
         "The value falls by about $2,400 over the life of a tractor.",
-        "The slope is the change for each year and not for the whole life.",
+        "The slope is the change for each year rather than for the entire life.",
       ],
     ],
     near: "D",
@@ -249,7 +249,7 @@ export const items = [
       choicePoints: { A: [0], B: [1], C: [0], D: [0] },
     },
     explanation:
-      "The slope is the change in y when x goes up by 1. Here, it is the change in the value, in dollars, for each additional year.",
+      "The slope is the change in y when x increases by 1. Here, it is the change in the value, in dollars, for each additional year.",
   }),
   typed("022", "two-variable-data", "medium", {
     stem: "The line of best fit for a scatterplot is ŷ = 4.5x + 12. One of the data points is (8, 53). How much greater is the actual y-value of this point than the y-value that the line predicts?",
@@ -278,12 +278,12 @@ export const items = [
       ],
       [
         "Exponential growth, because the changes are getting smaller",
-        "The mass is falling and not growing.",
+        "The mass is falling rather than growing.",
       ],
       ["Exponential decay, because each mass is 75% of the one before", null],
       [
         "Linear, because the mass falls every hour",
-        "A linear model needs equal changes and not just changes in one direction.",
+        "A linear model needs equal changes rather than just changes in one direction.",
       ],
     ],
     near: "A",
@@ -309,7 +309,7 @@ export const items = [
       ["The mean and the range of Y are both greater than those of X.", null],
       [
         "The median of Y is more than twice the median of X.",
-        "The median moves by at most half of the distance to the next value, so it stays from 40 to 60.",
+        "The median moves by at most half of the distance to the next value, so it remains from 40 to 60.",
       ],
       [
         "The range of Y is less than 150.",
@@ -372,7 +372,7 @@ export const items = [
     options: [
       [
         "Every bulb from the factory lasts from 1,175 to 1,245 hours.",
-        "The margin of error is about the mean and not about each bulb.",
+        "The margin of error concerns the mean rather than each bulb.",
       ],
       [
         "The 400 bulbs in the sample lasted from 1,175 to 1,245 hours.",
@@ -395,7 +395,7 @@ export const items = [
       choicePoints: { A: [0], B: [0], C: [1], D: [0] },
     },
     explanation:
-      "A margin of error gives a likely range for the mean of the whole population: 1,210 − 35 to 1,210 + 35.",
+      "A margin of error gives a likely range for the mean of the entire population: 1,210 − 35 to 1,210 + 35.",
   }),
   choice("030", "statistical-claims", "hard", {
     stem: "A researcher asked 500 adults, chosen at random from one state, how many cups of tea they drink and how many hours they sleep. Those who drank more tea slept more, on average. Which conclusion is best supported?",
@@ -449,7 +449,7 @@ export const items = [
       choicePoints: { A: [1], B: [0], C: [0], D: [0] },
     },
     explanation:
-      "When each member has the same chance of being chosen, the sample is likely to look like the whole membership.",
+      "When each member has the same chance of being chosen, the sample is likely to look like the entire membership.",
   }),
 
   // ---------- Algebra ----------
@@ -463,7 +463,7 @@ export const items = [
   choice("033", "linear-equations-two", "hard", {
     stem: "In the xy-plane, the graph of ax + 4y = 24, where a is a constant, passes through the point (6, −3). What is the x-intercept of the graph?",
     options: [
-      ["(6, 0)", "This is the value of a and not the x-intercept."],
+      ["(6, 0)", "This is the value of a rather than the x-intercept."],
       ["(0, 6)", "This is the y-intercept."],
       ["(4, 0)", null],
       ["(−3, 0)", "This uses the y-coordinate of the given point."],
@@ -534,7 +534,7 @@ export const items = [
     options: [
       [
         "4",
-        "This leaves out the sign, since the first equation is multiplied by a negative number.",
+        "This omits the sign, since the first equation is multiplied by a negative number.",
       ],
       ["−9", "This divides where it should multiply."],
       ["−6", "The coefficients of x are not simply opposites."],
@@ -543,7 +543,7 @@ export const items = [
     near: "A",
     values: ["6 * (-2 / 3)", ["4", "-9", "-6", "-4"]],
     explanation:
-      "The second equation has to be a multiple of the first. −9 times −2/3 is 6, and 21 times −2/3 is −14. So k = 6(−2/3) = −4.",
+      "The second equation must be a multiple of the first. −9 times −2/3 is 6, and 21 times −2/3 is −14. So k = 6(−2/3) = −4.",
   }),
   typed("039", "linear-systems", "hard", {
     stem: "A theater sold 420 tickets for a total of $5,040. Adult tickets cost $15, and student tickets cost $9. How many adult tickets were sold?",

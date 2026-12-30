@@ -17,7 +17,7 @@ export const bank = build("1.10", [
     ],
     "D",
     "The researcher decides which study guide each student gets.",
-    "Look for who makes the choice: the researcher, or the people.",
+    "Identify who makes the choice: the researcher, or the people.",
   ),
   question(
     "words",
@@ -32,7 +32,7 @@ export const bank = build("1.10", [
     ],
     "A",
     "The response is what is measured after the treatment.",
-    "Ask what the researchers wrote down at the end.",
+    "Determine what the researchers wrote down at the end.",
   ),
   question(
     "watch-or-assign",
@@ -46,7 +46,7 @@ export const bank = build("1.10", [
       ["A retrospective study", "This looks back at past data for chosen units."],
     ],
     "C",
-    "A census collects data from the whole population.",
+    "A census collects data from the entire population.",
     "The word “every” is the clue.",
   ),
   question(
@@ -56,7 +56,7 @@ export const bank = build("1.10", [
     "Students who own a dog have lower stress scores than students who do not. Which is the best explanation of how family income could be a confounding variable?",
     [
       [
-        "Family income is hard to measure, so it was left out.",
+        "Family income is difficult to measure, so it was left out.",
         "Being hard to measure does not make a variable confounding.",
       ],
       [
@@ -94,7 +94,7 @@ export const bank = build("1.10", [
       ],
     ],
     "A",
-    "Random selection allows a claim about the state. Without random assignment, the claim is about a link and not a cause.",
+    "Random selection allows a claim about the state. Without random assignment, the claim is about a link rather than a cause.",
     "Answer two questions: about whom, and may I say “caused”?",
   ),
   question(

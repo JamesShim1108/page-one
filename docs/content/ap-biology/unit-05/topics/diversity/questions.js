@@ -18,7 +18,7 @@ export const bank = build("5.2", [
     "cross",
     1,
     "easy",
-    "When does crossing over take place?",
+    "When does crossing over occur?",
     [
       ["Anaphase II", "The chromatids are being pulled apart by then."],
       ["Prophase I", null],
@@ -30,7 +30,7 @@ export const bank = build("5.2", [
     ],
     "C",
     "Homologous chromosomes pair up in prophase I. While they are side by side, they can trade pieces.",
-    "They have to be next to each other in order to trade.",
+    "They must be next to each other in order to trade.",
   ),
   question(
     "cross",
@@ -77,7 +77,7 @@ export const bank = build("5.2", [
     "medium",
     "An organism has 2n = 6. Because of independent assortment alone, how many different combinations of chromosomes can its gametes have?",
     [
-      ["6", "This is the number of chromosomes and not the number of combinations."],
+      ["6", "This is the number of chromosomes rather than the number of combinations."],
       ["9", "This is 3², but each pair has two ways to line up."],
       ["8", null],
       ["64", "This is 2⁶. Use the number of pairs, which is 3."],
@@ -102,13 +102,13 @@ export const bank = build("5.2", [
     ],
     "A",
     "In metaphase I, the mother’s chromosome may face either pole. The way that one pair faces does not affect the next pair.",
-    "Think about how the pairs stand in metaphase I.",
+    "Consider how the pairs stand in metaphase I.",
   ),
   question(
     "error",
     2,
     "medium",
-    "Look at the table. In which division did the error happen, and how do you know?",
+    "Based on the table, in which division did the error occur, and what evidence supports this conclusion?",
     [
       [
         "Meiosis II, because no gamete is normal",
@@ -117,7 +117,7 @@ export const bank = build("5.2", [
       ["Meiosis I, because all four gametes are affected", null],
       [
         "Meiosis II, because two gametes have an extra chromosome",
-        "This is true of an error in meiosis I. Look at all four.",
+        "This is true of an error in meiosis I. Consider all four.",
       ],
       [
         "Meiosis I, because two gametes are normal",
@@ -125,7 +125,7 @@ export const bank = build("5.2", [
       ],
     ],
     "C",
-    "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong too.",
+    "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong as well.",
     "If only one of the second divisions had gone wrong, how many gametes would be normal?",
     error,
   ),
@@ -152,12 +152,12 @@ export const bank = build("5.2", [
     "A scientist breeds yeast cells that cannot form chiasmata. She compares their spores with the spores of normal yeast. Which difference should she expect?",
     [
       [
-        "Alleles on the same chromosome will stay together more often in the mutant.",
+        "Alleles on the same chromosome will remain together more often in the mutant.",
         null,
       ],
       [
         "The mutant’s spores will be diploid.",
-        "The question does not say that the divisions fail to take place.",
+        "The question does not say that the divisions fail to occur.",
       ],
       [
         "The mutant’s spores will show more new combinations of alleles.",
@@ -182,19 +182,19 @@ export const bank = build("5.2", [
         "Do mice with more offspring live longer?",
         "This would take many mice, followed over their lives.",
       ],
-      ["Does heat change how often crossing over takes place?", null],
+      ["Does heat change how often crossing over occurs?", null],
       [
         "Is sexual reproduction better than asexual reproduction?",
         "“Better” would have to be defined, and one mouse could not settle it.",
       ],
       [
         "Which female will choose this mouse as a mate?",
-        "Sperm cells would not tell you this.",
+        "Sperm cells would not indicate this.",
       ],
     ],
     "A",
     "You could compare the share of recombinant sperm made at two temperatures. This has one factor to change and one thing to measure.",
-    "Look for a factor that you can change and a result that you can count in sperm.",
+    "Identify a factor that you can change and a result that you can count in sperm.",
   ),
   question(
     "error",
@@ -217,7 +217,7 @@ export const bank = build("5.2", [
       ["It usually comes from having an extra copy of chromosome 21.", null],
     ],
     "C",
-    "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes and not 46.",
+    "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes rather than 46.",
     "The test counts. What would make the count come out differently?",
   ),
 ]);

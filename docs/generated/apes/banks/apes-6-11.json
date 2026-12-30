@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -263,7 +263,7 @@
       "concept": "cell",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "What comes out of a hydrogen fuel cell as it makes electricity?",
+      "prompt": "What does a hydrogen fuel cell emit as it generates electricity?",
       "choices": [
         "Carbon dioxide",
         "Water",
@@ -276,7 +276,7 @@
         "No carbon goes into the cell.",
         "Hydrogen joins with oxygen from the air to form water.",
         "This comes from burning coal and oil.",
-        "This is a fuel and not a product of the cell."
+        "This is a fuel rather than a product of the cell."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What do H₂ and O₂ make?",
@@ -331,9 +331,9 @@
         "It is found in large wells near the surface."
       ],
       "correctAnswer": 0,
-      "explanation": "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+      "explanation": "The hydrogen returns energy that someone put in to separate it from water or methane.",
       "choiceExplanations": [
-        "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+        "The hydrogen returns energy that someone put in to separate it from water or methane.",
         "It releases energy in a fuel cell.",
         "It is the lightest gas.",
         "Hydrogen on Earth is mostly locked up in compounds."
@@ -391,12 +391,12 @@
         "Few stations sell hydrogen."
       ],
       "correctAnswer": 3,
-      "explanation": "The technology costs a great deal, and hydrogen is hard to store and move.",
+      "explanation": "The technology costs a great deal, and hydrogen is difficult to store and move.",
       "choiceExplanations": [
         "They release only water.",
         "Weather is not the issue.",
         "It can, with electricity.",
-        "The technology costs a great deal, and hydrogen is hard to store and move."
+        "The technology costs a great deal, and hydrogen is difficult to store and move."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Think about cost and about where you would fill the tank.",
@@ -429,7 +429,7 @@
         "It releases 900 g for each kilometer."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at both columns.",
+      "distinguisher": "Consider both columns.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

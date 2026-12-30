@@ -33,7 +33,7 @@ export const bank = topicBank("8.4", [
     0,
     "large number of births between 1946 and 1964",
     [
-      ["rise in the sale of toys in the 1920s", "The term is about people."],
+      ["rise in the sale of toys in the 1920s", "The term concerns people."],
       ["growth in the number of immigrants after 1965", "This was a different change."],
       [
         "increase in the number of young people who left high school to work in factories",
@@ -80,7 +80,7 @@ export const bank = topicBank("8.4", [
       ["railroads to carry more passengers", "Railroads lost passengers."],
       ["farmers to return to the use of horses", "Trucks took over farm transport."],
       [
-        "city neighborhoods to stay as they were, since the roads went around them",
+        "city neighborhoods to remain as they were, since the roads went around them",
         "Many roads cut through them.",
       ],
     ],
@@ -172,15 +172,15 @@ export const bank = topicBank("8.4", [
         "It was made to sell the houses first.",
       ],
     ],
-    "An advertisement shows hopes and ideals, and who is missing from it can be evidence too.",
-    "The residents choice is close because it is about life in the suburb, but the source was made by a seller and not by a resident.",
+    "An advertisement shows hopes and ideals, and who is missing from it can be evidence as well.",
+    "The residents choice is close because it is about life in the suburb, but the source was made by a seller rather than by a resident.",
     { lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
     "t01",
     "boom",
     "3.A",
-    "Which statement does the table support?",
+    "Which of the following statements does the table support?",
     0,
     "Births rose from 1945 to 1955, and televisions spread even faster",
     [

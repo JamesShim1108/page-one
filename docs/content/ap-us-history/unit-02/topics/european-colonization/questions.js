@@ -81,7 +81,7 @@ export const bank = topicBank("2.2", [
       ],
     ],
     why: "England sent many families who farmed and took land, while France built small colonies around the fur trade.",
-    d: "The near miss swaps the two colonial patterns.",
+    d: "The near miss interchanges the two colonial patterns.",
   },
   {
     id: "q04",
@@ -126,7 +126,7 @@ export const bank = topicBank("2.2", [
       ],
       [
         "a royal army that conquered Native nations throughout New England on behalf of the Dutch crown",
-        "It was a trading company and not a royal army.",
+        "It was a trading company rather than a royal army.",
       ],
       [
         "a Spanish agency that supplied enslaved labor for plantations in the West Indies",

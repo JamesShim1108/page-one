@@ -47,7 +47,7 @@ export const bank = build("7.1", [
     ],
     "B",
     "A qualified claim is a careful claim. It says “in most cases” or “unless,” and it means it.",
-    "Think of drawing a border around the claim.",
+    "Consider drawing a border around the claim.",
   ),
   question(
     "accept",
@@ -68,7 +68,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "“I do not at present approve,” he says, “but I am not sure I shall never approve them.” Each half limits the other.",
-    "Look at the words “at present.”",
+    "Consider the words “at present.”",
     f,
   ),
   question(
@@ -103,7 +103,7 @@ export const bank = build("7.1", [
       ["To praise the French for their help in the war", "The story is a gentle joke."],
       [
         "To prove that the Church of England makes no mistakes",
-        "He is laughing at this idea too.",
+        "He is laughing at this idea as well.",
       ],
       ["To let the delegates laugh at a fault that they share with her", null],
     ],
@@ -203,7 +203,7 @@ export const bank = build("7.1", [
       ],
       [
         "It orders the younger men to agree with him because of his age.",
-        "He gives them an example, and not an order.",
+        "He gives them an example, not an order.",
       ],
     ],
     "A",

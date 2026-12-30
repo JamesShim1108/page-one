@@ -52,7 +52,7 @@ export const items = [
         "The stack is 5 centimeters high before any trays are added.",
         "The height before any trays are added is h(0), which is 12.",
       ],
-      ["The cart can hold at most 5 trays.", "The function says nothing about a limit."],
+      ["The cart can hold at most 5 trays.", "The function does not address a limit."],
       [
         "Every 5 added trays raise the height by 1 centimeter.",
         "This reverses the rate, because 5 trays add 25 centimeters.",
@@ -203,7 +203,7 @@ export const items = [
       choicePoints: { A: [-3, 8], B: [3, -8], C: [3, 8], D: [-24, 0] },
     },
     explanation:
-      "A product is 0 when one of its factors is 0. That happens when x = 3 and when x = −8.",
+      "A product is 0 when one of its factors is 0. That occurs when x = 3 and when x = −8.",
   }),
   typed("015", "nonlinear-functions", "easy", {
     stem: "The function g is defined by g(x) = x² − 4x + 10. What is the value of g(6)?",
@@ -249,7 +249,7 @@ export const items = [
       ["175", null],
       ["180", "This subtracts 70 from 250 instead of finding 70% of it."],
       ["75", "This is the number of empty seats."],
-      ["70", "This is the percent and not the number of seats."],
+      ["70", "This is the percent rather than the number of seats."],
     ],
     near: "C",
     values: ["250 * 7 / 10", ["175", "180", "75", "70"]],
@@ -325,7 +325,7 @@ export const items = [
       ["24/25", "This is cos A, because AC = 24 is adjacent to angle A."],
       ["7/24", "This is tan A."],
       ["7/25", null],
-      ["25/7", "This is the hypotenuse over the opposite side, which is upside down."],
+      ["25/7", "This is the hypotenuse over the opposite side, which is inverted."],
     ],
     near: "A",
     values: ["7 / 25", ["24/25", "7/24", "7/25", "25/7"]],

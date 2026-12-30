@@ -24,12 +24,12 @@ export const bank = build("10.12", [
     [
       [
         "The value of f‴ at the center",
-        "Go one degree higher, and look at the whole interval.",
+        "Go one degree higher, and look at the entire interval.",
       ],
       ["The largest value of |f(x)| between a and x", "Use a derivative of f."],
       [
         "The smallest value of |f⁽⁴⁾| between a and x",
-        "The bound has to cover the worst case.",
+        "The bound must cover the worst case.",
       ],
       ["At least as large as |f⁽⁴⁾| between a and x", null],
     ],
@@ -86,9 +86,12 @@ export const bank = build("10.12", [
     "use",
     3,
     "medium",
-    "P₃(1) = 2.4 is an estimate of f(1), and the Lagrange error bound is 0.05. What can you conclude?",
+    "P₃(1) = 2.4 is an estimate of f(1), and the Lagrange error bound is 0.05. What can be concluded?",
     [
-      ["f(1) = 2.45", "The bound is the largest possible error and not the real one."],
+      [
+        "f(1) = 2.45",
+        "The bound is the largest possible error rather than the real one.",
+      ],
       ["2.35 ≤ f(1) ≤ 2.45", null],
       ["f(1) is exactly 0.05 away from 2.4", "It is at most that far away."],
       ["f(1) ≥ 2.4", "The error could go in either direction."],
@@ -104,7 +107,7 @@ export const bank = build("10.12", [
     "The Taylor polynomial of degree 3 for eˣ about x = 0 is used to estimate e¹. Using M = 3, what is the Lagrange error bound?",
     [
       ["1/2", "This is 3/3!. Go one degree higher."],
-      ["3/4", "The denominator is 4! and not 4."],
+      ["3/4", "The denominator is 4! rather than 4."],
       ["1/8", null],
       ["1/24", "This uses M = 1, but eˣ is larger than 1 there."],
     ],

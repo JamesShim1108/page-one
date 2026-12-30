@@ -22,14 +22,14 @@ export const bank = build("1.1", [
       ],
     ],
     "A",
-    "There is never enough of everything to satisfy every want, so people have to choose.",
-    "Would the problem go away if the price went up?",
+    "There is never enough of everything to satisfy every want, so people must choose.",
+    "Would the problem go away if the price increased?",
   ),
   question(
     "resources",
     1,
     "easy",
-    "Which of these is capital, in the sense that economists use for a resource?",
+    "Which of the following is capital, in the sense that economists use for a resource?",
     [
       ["A deposit of iron ore", "This is land, because it is a natural resource."],
       ["The hours of a mechanic", "This is labor."],
@@ -53,13 +53,13 @@ export const bank = build("1.1", [
       ["How many more workers should this bakery hire?", "This is about one firm."],
       [
         "Why do buyers of coffee also tend to buy milk?",
-        "This is about the choices of one group of buyers.",
+        "This concerns the choices of one group of buyers.",
       ],
       ["Why did the price of eggs go up last month?", "This is about one market."],
     ],
     "D",
-    "Macroeconomics looks at the whole economy: total output, jobs, and the price level.",
-    "Look for the question about the whole economy.",
+    "Macroeconomics looks at the entire economy: total output, jobs, and the price level.",
+    "Identify the question about the entire economy.",
   ),
   question(
     "limits",
@@ -67,7 +67,10 @@ export const bank = build("1.1", [
     "medium",
     "A billionaire can buy nearly any good. Why does she still face scarcity?",
     [
-      ["Prices are higher for rich people.", "They pay the same prices as other people."],
+      [
+        "Prices are higher for wealthy people.",
+        "They pay the same prices as other people.",
+      ],
       [
         "Her wants are smaller than her income.",
         "If that were so, she would not need to choose.",
@@ -98,7 +101,7 @@ export const bank = build("1.1", [
     "system",
     1,
     "medium",
-    "Which statement is positive and not normative?",
+    "Which of the following statements is positive and not normative?",
     [
       ["The government should raise the minimum wage.", "“Should” gives an opinion."],
       ["A 1% rise in income taxes lowers consumer spending.", null],
@@ -130,8 +133,8 @@ export const bank = build("1.1", [
       ["Whether to grow, trade, or borrow", "An economy may do all or none of these."],
     ],
     "A",
-    "Limited resources can be used in many ways, so a society has to settle what is made, how, and who gets it.",
-    "Think of a product from the idea to the person who uses it.",
+    "Limited resources can be used in many ways, so a society must settle what is made, how, and who gets it.",
+    "Consider a product from the idea to the person who uses it.",
   ),
   question(
     "resources",

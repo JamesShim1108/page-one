@@ -46,7 +46,7 @@ export const bank = build("5.7", [
     ],
     "D",
     "The graph is flat at 1 and bends up, so 1 is the bottom of a cup.",
-    "The test starts with f′(1) = 0 and not with f(1) = 0.",
+    "The test starts with f′(1) = 0 rather than with f(1) = 0.",
   ),
   question(
     "the-test",
@@ -70,7 +70,7 @@ export const bank = build("5.7", [
     "the-test",
     3,
     "medium",
-    "The function g is twice differentiable, g′(2) = 0, and g″(2) = 0. What can you conclude about g at x = 2?",
+    "The function g is twice differentiable, g′(2) = 0, and g″(2) = 0. What can be concluded about g at x = 2?",
     [
       [
         "g has a point of inflection.",
@@ -134,7 +134,7 @@ export const bank = build("5.7", [
     ],
     "A",
     "f′(x) = 2x − 16/x² = 0 gives x³ = 8, so x = 2. f″(2) = 6 > 0, and it is the only critical point, so the minimum value is f(2) = 4 + 8 = 12.",
-    "The question asks for the value of f and not for x.",
+    "The question asks for the value of f rather than for x.",
   ),
   question(
     "the-test",

@@ -17,7 +17,7 @@ export const bank = build("8.4", [
     ],
     "C",
     "Strong acid and strong base: only the proton and OH⁻ react.",
-    "Leave out the spectators.",
+    "Omit the spectators.",
   ),
   question(
     "weak-strong",
@@ -25,9 +25,9 @@ export const bank = build("8.4", [
     "easy",
     "Which is the net ionic equation for HF with NaOH?",
     [
-      ["H⁺ + OH⁻ → H₂O", "HF is weak, so it stays whole."],
+      ["H⁺ + OH⁻ → H₂O", "HF is weak, so it remains whole."],
       ["HF + NaOH → NaF + H₂O", "Na⁺ is a spectator."],
-      ["F⁻ + OH⁻ → HF + O²⁻", "HF is a reactant and not a product."],
+      ["F⁻ + OH⁻ → HF + O²⁻", "HF is a reactant rather than a product."],
       ["HF + OH⁻ → F⁻ + H₂O", null],
     ],
     "A",
@@ -102,7 +102,7 @@ export const bank = build("8.4", [
     [
       ["The left, because both acids are weak", "Compare the two acids."],
       [
-        "Neither, because K has to be 1",
+        "Neither, because K must be 1",
         "K depends on the difference between the pKa values.",
       ],
       ["The right, because NH₄⁺ is the weaker acid", null],
@@ -116,7 +116,7 @@ export const bank = build("8.4", [
     "strong-strong",
     5,
     "hard",
-    "How many milliliters of 0.10 M NaOH must be added to 40.0 mL of 0.10 M HCl to give a solution with pH 12.00?",
+    "How many milliliters of 0.10 M NaOH must be added to 40.0 mL of 0.10 M HCl to produce a solution with a pH of 12.00?",
     [
       ["48.9 mL", null],
       ["44.0 mL", "The added base makes the volume larger."],

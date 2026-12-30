@@ -44,7 +44,7 @@ export const bank = build("8.7", [
     ],
     "D",
     "Its pKa is the closest to 8.9.",
-    "Look for a pKa near 8.9.",
+    "Identify a pKa near 8.9.",
   ),
   question(
     "compare",
@@ -87,7 +87,7 @@ export const bank = build("8.7", [
       ["It measures the concentration of Na⁺.", "It responds to H₃O⁺."],
       [
         "It neutralizes the acid.",
-        "Only a tiny amount is used, so that it does not matter.",
+        "Only a very small amount is used, so that it does not matter.",
       ],
     ],
     "A",

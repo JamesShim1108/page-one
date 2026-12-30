@@ -20,7 +20,7 @@ export const bank = build("5.12", [
     "easy",
     "Which headline is the best example of horse-race journalism?",
     [
-      ["“What the Two Candidates Would Do About High Rents”", "This is about policy."],
+      ["“What the Two Candidates Would Do About High Rents”", "This concerns policy."],
       ["“Grant Pulls Ahead of Moss With Ten Days to Go”", null],
       ["“How a Bill Becomes a Law”", "This explains a process."],
       ["“Governor Hid Report on Unsafe Bridges”", "This is watchdog reporting."],
@@ -35,8 +35,8 @@ export const bank = build("5.12", [
     "easy",
     "Reporters discover that a senator used public money to pay for a vacation. Which role is this?",
     [
-      ["Scorekeeper", "This is about who is ahead."],
-      ["Gatekeeper", "This is about which stories are chosen."],
+      ["Scorekeeper", "This concerns who is ahead."],
+      ["Gatekeeper", "This concerns which stories are chosen."],
       ["Watchdog", null],
       ["Fund-raiser", "This is not a role of the news media."],
     ],
@@ -48,7 +48,7 @@ export const bank = build("5.12", [
     "horse-race",
     3,
     "medium",
-    "Which conclusion is best supported by the table?",
+    "Which of the following conclusions is best supported by the table?",
     [
       ["Site 1 gives more of its coverage to the horse race than Site 2 does.", null],
       [
@@ -70,10 +70,10 @@ export const bank = build("5.12", [
     "roles",
     1,
     "medium",
-    "After weeks of news about lead in school water, a state legislature holds hearings on it. What does this show?",
+    "After weeks of news about lead in school water, a state legislature holds hearings on it. What does this demonstrate?",
     [
       ["Horse-race journalism", "No one is ahead or behind here."],
-      ["The bandwagon effect", "This is about support for a likely winner."],
+      ["The bandwagon effect", "This concerns support for a likely winner."],
       ["Franking", "This is free mail for members of Congress."],
       ["Agenda setting", null],
     ],
@@ -85,7 +85,7 @@ export const bank = build("5.12", [
     "forms",
     1,
     "medium",
-    "Which statement is commentary and not reporting?",
+    "Which of the following statements is commentary and not reporting?",
     [
       [
         "“The council voted 6 to 3 to close the library.”",
@@ -107,7 +107,7 @@ export const bank = build("5.12", [
     [
       [
         "Officials may ignore the press during a campaign.",
-        "The story is about donors and voters.",
+        "The story concerns donors and voters.",
       ],
       ["Coverage of standings can end a campaign before people vote.", null],
       ["Reporters may not talk about polls before a primary.", "They may."],
@@ -147,16 +147,16 @@ export const bank = build("5.12", [
       ],
       [
         "A count of the ads that each site shows to its readers in a month",
-        "This says nothing about what readers know.",
+        "This does not address what readers know.",
       ],
-      ["A poll on which site looks better and is easier to use", "This is about design."],
+      ["A poll on which site looks better and is easier to use", "This concerns design."],
       [
         "A list of the reporters who work for each site and the schools they went to",
-        "This is about the staff and not about the readers.",
+        "This concerns the staff rather than the readers.",
       ],
     ],
     "C",
-    "The claim is about knowledge, so knowledge has to be measured, among readers who are alike in other ways.",
+    "The claim is about knowledge, so knowledge must be measured, among readers who are alike in other ways.",
     "What exactly does the student claim about readers?",
     coverage,
   ),

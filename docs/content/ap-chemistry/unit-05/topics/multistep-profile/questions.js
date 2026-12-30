@@ -55,7 +55,10 @@ export const bank = build("5.10", [
       ["85 kJ/mol", null],
       ["130 kJ/mol", "Subtract the energy of the starting point."],
       ["70 kJ/mol", "This is the difference between the peaks."],
-      ["110 kJ/mol", "The second step starts in the valley and not at the reactants."],
+      [
+        "110 kJ/mol",
+        "The second step starts in the valley rather than at the reactants.",
+      ],
     ],
     "B",
     "130 − 45 = 85 kJ/mol.",
@@ -119,7 +122,7 @@ export const bank = build("5.10", [
     ],
     "A",
     "The slow step has the larger activation energy.",
-    "Slow means a big climb.",
+    "Slow means a large climb.",
   ),
   question(
     "match",

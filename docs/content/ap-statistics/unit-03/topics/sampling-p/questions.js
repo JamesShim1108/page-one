@@ -7,7 +7,7 @@ export const bank = build("3.2", [
     "easy",
     "In a population, p = 0.20. What is the mean of the sampling distribution of p̂ for random samples of 64?",
     [
-      ["0.05", "This is how much p̂ varies and not its center."],
+      ["0.05", "This is how much p̂ varies rather than its center."],
       ["0.20", null],
       ["0.80", "This is 1 − p."],
       ["12.8", "This is np, the expected number of successes."],
@@ -50,13 +50,13 @@ export const bank = build("3.2", [
     "center-spread",
     3,
     "medium",
-    "Sample size goes from 100 to 400, and p stays the same. What happens to the standard deviation of p̂?",
+    "Sample size goes from 100 to 400, and p remains the same. What happens to the standard deviation of p̂?",
     [
       [
         "It becomes one-fourth as large.",
         "n is under a square root, so the change is smaller than this.",
       ],
-      ["It stays the same.", "It depends on n."],
+      ["It remains the same.", "It depends on n."],
       ["It becomes half as large.", null],
       ["It becomes twice as large.", "Larger samples vary less."],
     ],
@@ -73,7 +73,7 @@ export const bank = build("3.2", [
       ["0.10", "This is the difference between 0.60 and 0.50."],
       ["0.02", null],
       ["0.16", "This is the area above z = 1, and here z = 2."],
-      ["0.60", "This is the value of p̂ and not a probability."],
+      ["0.60", "This is the value of p̂ rather than a probability."],
     ],
     "C",
     "The standard deviation is √(0.25/100) = 0.05, so z = 0.10/0.05 = 2. The area above 2 is about 0.023.",

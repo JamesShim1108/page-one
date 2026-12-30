@@ -48,7 +48,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "abolishing the national debt by printing paper money that states were required to accept at its face value",
-        "Hamilton proposed paying the debt and not printing money to cancel it.",
+        "Hamilton proposed paying the debt rather than printing money to cancel it.",
       ],
       [
         "dividing the war debt among the states and eliminating all national control of trade and taxation",
@@ -111,7 +111,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The parties formed around disagreements over the power of the national government, the economy, and foreign policy.",
-    d: "The reversed choice is close because it uses the same issues, but it swaps the positions of the two parties.",
+    d: "The reversed choice is close because it uses the same issues, but it interchanges the positions of the two parties.",
   },
   {
     id: "q05",
@@ -212,7 +212,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "the expulsion of British troops from Canada by a joint American and Native army in the war",
-        "The battle was fought in the Ohio country, and Britain stayed in Canada.",
+        "The battle was fought in the Ohio country, and Britain remained in Canada.",
       ],
       [
         "the creation of a Native reservation in the Ohio country that settlers were forbidden to enter",
@@ -274,7 +274,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The table lists contrasting positions on federal power, the economy, foreign policy, and the Constitution.",
-    d: "The strict-reading choice is close because it uses the same issue, but it swaps the two positions.",
+    d: "The strict-reading choice is close because it uses the same issue, but it interchanges the two positions.",
     stim: excerpts.originalPartiesTable,
   },
   {
@@ -303,7 +303,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "Federalists, led by Hamilton, favored policies that helped commerce, and Democratic-Republicans, led by Jefferson, favored an economy of small farmers.",
-    d: "The reversed choice is close because it uses the same topics, but it swaps the two positions.",
+    d: "The reversed choice is close because it uses the same topics, but it interchanges the two positions.",
     stim: excerpts.originalPartiesTable,
   },
   {

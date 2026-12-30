@@ -71,7 +71,7 @@ export const bank = build("3.11", [
     "three-regions",
     3,
     "medium",
-    "Based on the table, which statement is correct?",
+    "Based on the table, which of the following statements is correct?",
     [
       [
         "The molecules in sample 1 have electrons that change energy level.",
@@ -96,7 +96,7 @@ export const bank = build("3.11", [
     "using-spectra",
     2,
     "medium",
-    "A chemist has two pure liquids and wants to know which one contains a C=O bond. Which kind of spectroscopy is the best choice?",
+    "A chemist has two pure liquids and wants to know which one contains a C=O bond. Which type of spectroscopy is the best choice?",
     [
       ["Infrared spectroscopy", null],
       ["Microwave spectroscopy", "This gives information about rotation and shape."],
@@ -106,12 +106,12 @@ export const bank = build("3.11", [
       ],
       [
         "Mass spectrometry of the elements",
-        "This shows the masses of isotopes and not the kinds of bonds.",
+        "This shows the masses of isotopes rather than the types of bonds.",
       ],
     ],
     "B",
     "A C=O bond absorbs its own range of infrared light, so the spectrum shows whether it is there.",
-    "The question is about a kind of bond, and bonds vibrate.",
+    "The question is about a type of bond, and bonds vibrate.",
   ),
   question(
     "using-spectra",
@@ -135,7 +135,7 @@ export const bank = build("3.11", [
     "Infrared light makes the bonds in a molecule vibrate more but does not move its electrons to a higher level. Why?",
     [
       [
-        "Electrons do not absorb any kind of light.",
+        "Electrons do not absorb any type of light.",
         "Electrons absorb UV-visible light.",
       ],
       ["An infrared photon has less energy than the electronic gap.", null],
@@ -156,7 +156,7 @@ export const bank = build("3.11", [
     "using-spectra",
     6,
     "hard",
-    "A colorless solution absorbs strongly at 260 nm. What can you conclude?",
+    "A colorless solution absorbs strongly at 260 nm. What can be concluded?",
     [
       ["It does not absorb any light.", "It absorbs ultraviolet light."],
       ["It absorbs visible light only.", "If it did, it would look colored."],

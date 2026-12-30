@@ -97,7 +97,7 @@ export const bank = topicBank("3.11", [
       ],
       [
         "described the rules of the Constitutional Convention and the compromises that delegates reached",
-        "The play was a comedy and not a record of the Convention.",
+        "The play was a comedy rather than a record of the Convention.",
       ],
       [
         "argued for an end to slavery by describing the suffering of enslaved people on southern plantations",
@@ -159,7 +159,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Regional economies and societies remained different even as a national culture was developing.",
-    d: "The reversed-economy choice is close because it uses the same regions, but it swaps their economic patterns.",
+    d: "The reversed-economy choice is close because it uses the same regions, but it interchanges their economic patterns.",
   },
   {
     id: "q07",

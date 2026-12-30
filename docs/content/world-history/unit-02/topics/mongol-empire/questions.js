@@ -142,7 +142,8 @@ export const bank = {
       concept: "trade-communication",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "The passage best supports which claim about Yuan government?",
+      prompt:
+        "The passage best supports which of the following claims about Yuan government?",
       choices: [
         "The state relied on private merchants to deliver official messages for a fee",
         "The state organized communication across great distances using local resources",
@@ -166,7 +167,7 @@ export const bank = {
       choiceExplanations: [
         "The passage describes the emperor's own messengers and runners, not merchants hired for the job.",
         "Stations every twenty-five miles carried news quickly, and nearby communities had to supply the horses.",
-        "The passage is about official messengers; it says nothing about banning other travelers.",
+        "The passage concerns official messengers; it does not address banning other travelers.",
         "Polo says the horses cost the emperor nothing because nearby towns supplied them, which contradicts state payment.",
       ],
       nearMissIndex: 3,
@@ -203,7 +204,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "The system served the Mongol state; European demand had nothing to do with it.",
+        "The system served the Mongol state; European demand did not relate to it.",
         "The Yuan kept and adapted much of China's bureaucracy instead of abolishing it.",
         "Polo describes Yuan institutions under Kublai Khan, after the Song had fallen.",
         "The yam system helped rulers move orders, envoys, and information across an empire stretching across Eurasia.",
@@ -294,7 +295,7 @@ export const bank = {
       skill: "connections",
       reasoning: "comparison",
       prompt:
-        "Which statement best compares Yuan rule in China with Golden Horde rule over Rus?",
+        "Which of the following statements best compares Yuan rule in China with Golden Horde rule over Rus?",
       choices: [
         "The Golden Horde adopted Chinese administration, while the Yuan relied on Rus princes",
         "Both ruled directly, replacing local princes and officials with appointed Mongol governors in every region",
@@ -350,7 +351,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "The passage describes economic roles. It says nothing about politics, and Mongol royal women often held influence.",
+        "The passage describes economic roles. It does not address politics, and Mongol royal women often held influence.",
         "The passage says women and children traveled in the wagons with the migrating household.",
         "Polo says “the women do the buying and selling” and provide for the household.",
         "The passage directly contradicts seclusion: women did the buying and selling.",
@@ -448,7 +449,8 @@ export const bank = {
       concept: "costs-continuities",
       difficulty: "Apply",
       skill: "developments",
-      prompt: "Which statement best describes the costs of Mongol conquest?",
+      prompt:
+        "Which of the following statements best describes the costs of Mongol conquest?",
       choices: [
         "Conquest killed many people and destroyed cities such as Baghdad in 1258",
         "Conquest destroyed Baghdad in 1258, but no other major city was harmed",
@@ -472,7 +474,7 @@ export const bank = {
         "Settled societies from China to Persia to Rus bore heavy losses.",
       ],
       nearMissIndex: 1,
-      distinguisher: "Baghdad is an example, not the whole story.",
+      distinguisher: "Baghdad is an example, not the entire story.",
     },
     {
       id: "world-2-2-q14",
@@ -549,7 +551,7 @@ export const bank = {
       concept: "state-building",
       difficulty: "Challenge",
       skill: "argumentation",
-      prompt: "Which claim about Mongol rule is most defensible?",
+      prompt: "Which of the following claims about Mongol rule is most defensible?",
       choices: [
         "Mongol rule was destructive and sharply reduced long-distance exchange everywhere it reached",
         "Mongol rule was peaceful, so historians should stop calling it violent",
@@ -717,7 +719,7 @@ export const bank = {
         "Late transmission calls for caution, but the description of religious tolerance matches other evidence.",
       ],
       nearMissIndex: 3,
-      distinguisher: "Look at transmission and audience together.",
+      distinguisher: "Consider transmission and audience together.",
       stimulusId: "polo-four-prophets",
       stimulusBlocks: [excerpts.poloFourProphets],
     },
@@ -929,7 +931,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "The Mexica did keep detailed records, but the records were for tribute and not for relaying messages.",
+        "The Mexica did keep detailed records, but the records were for tribute rather than for relaying messages.",
       stimulusId: "polo-post-stations",
       stimulusBlocks: [excerpts.poloPostStations],
     },

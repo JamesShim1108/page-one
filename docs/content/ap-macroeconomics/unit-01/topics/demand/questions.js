@@ -24,11 +24,11 @@ export const bank = build("1.4", [
     "law",
     1,
     "easy",
-    "What does the law of demand say?",
+    "What does the law of demand state?",
     [
       [
         "When income rises, people buy more.",
-        "This is about income, and it is not true of every good.",
+        "This concerns income, and it is not true of every good.",
       ],
       ["When the price rises, people buy less.", null],
       ["When demand rises, the price rises.", "This describes a change in equilibrium."],
@@ -45,7 +45,7 @@ export const bank = build("1.4", [
     "Peanut butter and jelly are often eaten together. What are they?",
     [
       ["Substitutes", "You would use a substitute in place of the other good."],
-      ["Inferior goods", "This word is about how demand responds to income."],
+      ["Inferior goods", "This word concerns how demand responds to income."],
       ["Inputs", "An input is used to make another good for sale."],
       ["Complements", null],
     ],
@@ -91,7 +91,7 @@ export const bank = build("1.4", [
     "determinants",
     3,
     "medium",
-    "Incomes fall during a recession, and stores sell more instant noodles at the same price. What does this show?",
+    "Incomes fall during a recession, and stores sell more instant noodles at the same price. What does this demonstrate?",
     [
       [
         "Instant noodles are a normal good.",
@@ -103,7 +103,7 @@ export const bank = build("1.4", [
     ],
     "A",
     "When income falls, the demand for an inferior good shifts to the right.",
-    "Income went down, and demand went up.",
+    "Income decreased, and demand increased.",
   ),
   question(
     "determinants",
@@ -144,7 +144,7 @@ export const bank = build("1.4", [
       ],
     ],
     "B",
-    "Income is a determinant of demand, so it shifts the whole curve. A change in price changes only the quantity demanded.",
+    "Income is a determinant of demand, so it shifts the entire curve. A change in price changes only the quantity demanded.",
     "“Demand” is the curve, and “quantity demanded” is a point on it.",
   ),
   question(

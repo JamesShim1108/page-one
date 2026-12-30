@@ -57,11 +57,11 @@ export const bank = build("2.2", [
         "Availability heuristic",
         "They are not relying on a vivid example that comes to mind.",
       ],
-      ["Functional fixedness", "This is about seeing objects only in their usual use."],
+      ["Functional fixedness", "This concerns seeing objects only in their usual use."],
     ],
     "C",
     "Each birth is a separate event, so three daughters do not make a son more likely.",
-    "They are misreading a pattern of chance and not judging by how easily an example comes to mind.",
+    "They are misreading a pattern of chance rather than judging by how easily an example comes to mind.",
   ),
   question(
     "solving-problems",
@@ -207,6 +207,6 @@ export const bank = build("2.2", [
     ],
     "C",
     "Planning, organizing, and holding back an impulse are executive functions.",
-    "Look for goal-directed control. Nothing here involves changing a category.",
+    "Identify goal-directed control. Nothing here involves changing a category.",
   ),
 ]);

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -272,7 +272,7 @@
         "This is 6², not the limit."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "After canceling, substitute into the whole factor that remains.",
+      "distinguisher": "After canceling, substitute into the entire factor that remains.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -302,7 +302,7 @@
         "Set 1 + k = 5(1). Then k = 4."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The height 5 has to equal 1 + k, not k alone.",
+      "distinguisher": "The height 5 must equal 1 + k, not k alone.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -356,10 +356,10 @@
       "correctAnswer": 1,
       "explanation": "At x = 3: 9k = 6 + k, so 8k = 6 and k = 3/4.",
       "choiceExplanations": [
-        "This solves 9k = 6 and leaves out the k on the right.",
+        "This solves 9k = 6 and omits the k on the right.",
         "At x = 3: 9k = 6 + k, so 8k = 6 and k = 3/4.",
         "This solves 9k + k = 6, with a sign error.",
-        "This is the boundary and not the value of k."
+        "This is the boundary rather than the value of k."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The constant appears in both pieces, so keep it on both sides of the equation.",
@@ -392,7 +392,7 @@
         "Multiplying by the conjugate gives 1/(√(x + 1) + 1), which approaches 1/2."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The conjugate ends up in the denominator, so the limit is 1/2 and not 2.",
+      "distinguisher": "The conjugate ends up in the denominator, so the limit is 1/2 rather than 2.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -406,7 +406,7 @@
       "concept": "solve-for-a-parameter",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Let f(x) = x² for x < 2 and f(x) = x + 5 for x > 2. A student wants to choose f(2) so that f is continuous. Which statement is correct?",
+      "prompt": "Let f(x) = x² for x < 2 and f(x) = x + 5 for x > 2. A student wants to choose f(2) so that f is continuous. Which of the following statements is correct?",
       "choices": [
         "f(2) should be 5.5, halfway between the pieces.",
         "f(2) should be 4.",

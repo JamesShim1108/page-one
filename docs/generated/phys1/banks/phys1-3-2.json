@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Work, Energy, and Power",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "description": "Trace energy as it is transferred and transformed among its forms, and calculate power.",
     "quizzes": [
       {
         "id": "phys1-3-practice",
@@ -231,7 +231,7 @@
       "concept": "define",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "You push a crate 6 m across a floor with a horizontal force of 50 N. How much work do you do on the crate?",
+      "prompt": "A worker pushes a crate 6 m across a floor with a horizontal force of 50 N. How much work does the worker do on the crate?",
       "choices": [
         "8.3 J",
         "300 J",
@@ -263,7 +263,7 @@
       "skill": "questioning-and-argument",
       "prompt": "A waiter carries a tray across a level room at a constant velocity. How much work does the upward force of his hand do on the tray?",
       "choices": [
-        "Positive work, because he gets tired",
+        "Positive work, because he becomes tired",
         "Negative work, because gravity pulls the tray down",
         "Positive work, because the tray moves",
         "No work, because the force is at a right angle to the motion"
@@ -272,8 +272,8 @@
       "explanation": "cos 90° = 0. The upward force does not change the energy of the tray.",
       "choiceExplanations": [
         "Tired muscles do not mean that energy goes into the tray.",
-        "The question is about his hand. Its force is up, and the motion is sideways.",
-        "The force has to have a part along the motion.",
+        "The question concerns his hand. Its force is up, and the motion is sideways.",
+        "The force must have a part along the motion.",
         "cos 90° = 0. The upward force does not change the energy of the tray."
       ],
       "nearMissIndex": 1,
@@ -332,7 +332,7 @@
       "explanation": "The areas are 40 J from 0 to 4 m, 10 J from 4 to 6 m, and −10 J from 6 to 8 m. The sum is 40 J.",
       "choiceExplanations": [
         "This counts the area below the axis as positive.",
-        "This is 10 N × 8 m, but the force does not stay at 10 N.",
+        "This is 10 N × 8 m, but the force does not remain at 10 N.",
         "The areas are 40 J from 0 to 4 m, 10 J from 4 to 6 m, and −10 J from 6 to 8 m. The sum is 40 J.",
         "This stops at 6 m. The force does negative work after that."
       ],
@@ -450,7 +450,7 @@
       "concept": "theorem",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "You lift a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
+      "prompt": "A student lifts a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
       "choices": [
         "Positive, because the book gains height",
         "Zero, because the kinetic energy does not change",
@@ -491,7 +491,7 @@
       "explanation": "The child does 30(0.80)(20) = 480 J, and friction does −10(20) = −200 J. The sum is 280 J.",
       "choiceExplanations": [
         "This is the work of the child alone.",
-        "This leaves out the angle: (30 − 10)(20).",
+        "This omits the angle: (30 − 10)(20).",
         "The child does 30(0.80)(20) = 480 J, and friction does −10(20) = −200 J. The sum is 280 J.",
         "This uses the sine in place of the cosine."
       ],
@@ -526,7 +526,7 @@
         "The distance grows with the square of the speed."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Compare the kinetic energies that friction has to remove.",
+      "distinguisher": "Compare the kinetic energies that friction must remove.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

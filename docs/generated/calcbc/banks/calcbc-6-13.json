@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -313,7 +313,7 @@
         "1/x² is unbounded only near 0, which is outside [1, 4].",
         "1/(x − 2)² has a vertical asymptote at x = 2, which is inside [0, 3].",
         "The asymptote is at x = −1.",
-        "√x is defined and bounded on the whole interval."
+        "√x is defined and bounded on the entire interval."
       ],
       "nearMissIndex": 0,
       "distinguisher": "An asymptote matters only if it is in the interval.",
@@ -450,7 +450,7 @@
       "concept": "unbounded",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement about ∫[−1, 1] 1/x² dx is true?",
+      "prompt": "Which of the following statements about ∫[−1, 1] 1/x² dx is true?",
       "choices": [
         "It equals −2.",
         "It equals 0, by symmetry.",
@@ -466,7 +466,7 @@
         "This doubles a value of −1/x and ignores the asymptote."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for asymptotes inside the interval before you use the Fundamental Theorem.",
+      "distinguisher": "Identify asymptotes inside the interval before you use the Fundamental Theorem.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

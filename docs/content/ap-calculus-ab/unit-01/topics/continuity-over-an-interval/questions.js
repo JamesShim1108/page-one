@@ -98,11 +98,11 @@ export const bank = build("1.12", [
     "families",
     3,
     "medium",
-    "Which statement justifies that h(x) = eˣ cos x is continuous for all real numbers?",
+    "Which of the following statements justifies that h(x) = eˣ cos x is continuous for all real numbers?",
     [
       [
         "Its graph can be drawn on a calculator without any visible breaks.",
-        "Many functions with breaks can be graphed too.",
+        "Many functions with breaks can be graphed as well.",
       ],
       [
         "Every product of two functions is continuous for all real numbers.",
@@ -127,14 +127,14 @@ export const bank = build("1.12", [
     "hard",
     "For how many values of x in [0, 2π] is f(x) = 1/(sin x) NOT continuous?",
     [
-      ["1", "This counts only π and leaves out the endpoints."],
+      ["1", "This counts only π and omits the endpoints."],
       ["2", "This counts only the endpoints, or only one endpoint and π."],
       ["3", null],
       ["0", "sin x equals 0 at some inputs in the interval."],
     ],
     "A",
     "sin x = 0 at x = 0, π, and 2π. All three are in the closed interval, and f is undefined at each.",
-    "Brackets include the endpoints, so check them too.",
+    "Brackets include the endpoints, so check them as well.",
   ),
   question(
     "families",

@@ -18,7 +18,7 @@ export const lesson = build("1.3", {
       [
         "A frequency table shows how many units are in each category. A relative frequency table shows the proportion in each one, which is the count divided by the total.",
         table(
-          "How 80 students get to school (made up for practice)",
+          "How 80 students get to school (hypothetical data)",
           ["Method", "Frequency", "Relative frequency"],
           [
             ["Bus", "36", "0.45"],

@@ -224,7 +224,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "The order is reversed: the form stayed similar, while the purpose changed to colonial mining.",
+        "The order is reversed: the form remained similar, while the purpose changed to colonial mining.",
       stimulusId: "original-labor-systems",
       stimulusBlocks: [excerpts.originalLaborSystems],
     },
@@ -496,7 +496,7 @@ export const bank = {
       difficulty: "Core",
       skill: "claims-evidence",
       prompt:
-        "Which statement is supported by the passage's description of the silver trade?",
+        "Which of the following statements is supported by the passage's description of the silver trade?",
       choices: [
         "Chinese silver mines supplied most of the silver that Europe used",
         "Spain kept all of the silver from its colonies in its own treasury",

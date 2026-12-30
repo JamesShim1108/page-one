@@ -95,7 +95,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "Its fans, its dancing, and its Black roots all crossed lines that adults wanted to keep.",
-    "The law choice is close because some stations did ban the music, but this was a choice and not a law for all.",
+    "The law choice is close because some stations did ban the music, but this was a choice rather than a law for all.",
   ),
   mc(
     "q06",
@@ -108,7 +108,7 @@ export const bank = topicBank("8.5", [
       ["Magazines printed many pictures of modern kitchens", "This supports the image."],
       [
         "Television comedies showed mothers who stayed home",
-        "This supports the image too.",
+        "This supports the image as well.",
       ],
       [
         "The average age at which women married fell to about twenty",

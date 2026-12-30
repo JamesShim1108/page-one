@@ -230,7 +230,7 @@ export const items = [
     answer: "A",
     nearMiss: "C",
     explanation:
-      "The arc is 72/360 = 1/5 of the circumference, 2π(10) = 20π. So the arc length is 20π / 5 = 4π.",
+      "The arc is 72/360 = 1/5 of the circumference, 2π(10) = 20π. Therefore, the arc length is 20π / 5 = 4π.",
     rationales: {
       B: "This is the whole circumference, not the fraction cut off by the angle.",
       C: "This uses πr instead of 2πr for the circumference.",

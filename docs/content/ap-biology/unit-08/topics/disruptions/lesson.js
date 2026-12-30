@@ -30,7 +30,7 @@ export const lesson = build("8.7", {
       [
         "An invasive species is one that spreads in a new place and does harm. It has often left its predators, parasites, and diseases behind. Zebra mussels came to the Great Lakes in the 1980s in the water that ships carry. They cover everything, and they filter out the food that native animals need.",
         table(
-          "Lakes with and without zebra mussels (made up for practice)",
+          "Lakes with and without zebra mussels (hypothetical data)",
           ["Lakes", "Native mussels per square meter ±2 SE"],
           [
             ["With zebra mussels", "6 ±2"],

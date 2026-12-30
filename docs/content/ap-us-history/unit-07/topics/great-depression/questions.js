@@ -10,7 +10,7 @@ export const bank = topicBank("7.9", [
     "q01",
     "causes",
     "1.B",
-    "Which statement best describes the link between the stock market crash of 1929 and the Great Depression?",
+    "Which of the following statements best describes the link between the stock market crash of 1929 and the Great Depression?",
     2,
     "The crash exposed deep weaknesses that were already there",
     [
@@ -78,10 +78,7 @@ export const bank = topicBank("7.9", [
     "leading other nations to raise their own tariffs",
     [
       ["cutting the price of all goods from Europe", "It raised those prices."],
-      [
-        "giving loans to nations that then went to war",
-        "It had nothing to do with loans.",
-      ],
+      ["giving loans to nations that then went to war", "It did not relate to loans."],
       [
         "ending the income tax, which left the government with no money for relief",
         "It did not end the tax.",
@@ -100,7 +97,7 @@ export const bank = topicBank("7.9", [
     "more active than that of earlier presidents, but against direct relief",
     [
       [
-        "a complete refusal to take any kind of action at all",
+        "a complete refusal to take any type of action at all",
         "He set up loans and public works.",
       ],
       [
@@ -174,7 +171,7 @@ export const bank = topicBank("7.9", [
     "t01",
     "effects",
     "3.A",
-    "Which statement about unemployment does the table support?",
+    "Which of the following statements about unemployment does the table support?",
     1,
     "Unemployment was lower in 1937 than in 1933, but still far above the level of 1929",
     [

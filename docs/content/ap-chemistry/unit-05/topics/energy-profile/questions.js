@@ -106,10 +106,10 @@ export const bank = build("5.6", [
       ["It lowers the peak.", "A catalyst gives a lower peak. Heat does not."],
       ["Nothing. More collisions can get over the peak.", null],
       ["It raises the reactants to the top.", "The profile shows potential energy."],
-      ["It raises the products.", "The profile stays the same."],
+      ["It raises the products.", "The profile remains the same."],
     ],
     "C",
-    "Temperature changes the energies of the collisions and not the height of the hill.",
+    "Temperature changes the energies of the collisions rather than the height of the hill.",
     "Does heat change the hill or the hikers?",
   ),
   question(
@@ -134,7 +134,7 @@ export const bank = build("5.6", [
     "speed",
     6,
     "hard",
-    "Two reactions have the same rate at 300 K. Both are heated to 320 K, and reaction R speeds up more than reaction S. What does this show?",
+    "Two reactions have the same rate at 300 K. Both are heated to 320 K, and reaction R speeds up more than reaction S. What does this demonstrate?",
     [
       ["R has a larger Eₐ than S.", null],
       ["R releases more energy than S.", "ΔE does not decide this."],

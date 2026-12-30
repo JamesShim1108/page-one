@@ -14,7 +14,7 @@ export const bank = build("6.4", [
     ],
     "A",
     "6(2) = 2ω, so ω = 6 rad/s.",
-    "Iω stays the same.",
+    "Iω remains the same.",
   ),
   question(
     "shape",
@@ -23,15 +23,15 @@ export const bank = build("6.4", [
     "A skater pulls in her arms and spins faster. What happens to her rotational kinetic energy?",
     [
       [
-        "It stays the same, because her angular momentum is conserved.",
+        "It remains the same, because her angular momentum is conserved.",
         "The two are different quantities. K = L²/(2I).",
       ],
       ["It falls, because her rotational inertia falls.", "ω grows, and it is squared."],
       [
-        "It stays the same, because no torque acts on her.",
+        "It remains the same, because no torque acts on her.",
         "No torque means constant L, not constant K.",
       ],
-      ["It grows, because her muscles do work as she pulls her arms in.", null],
+      ["It increases, because her muscles do work as she pulls her arms in.", null],
     ],
     "A",
     "K = L²/(2I). With the same L and a smaller I, K is larger. The energy comes from her muscles.",
@@ -60,13 +60,13 @@ export const bank = build("6.4", [
     [
       [
         "It grows, because the platform turns faster.",
-        "The platform does turn faster, but I gets smaller.",
+        "The platform does turn faster, but I becomes smaller.",
       ],
       [
         "It falls, because the child is closer to the center.",
         "The child’s share falls, and the platform’s share grows.",
       ],
-      ["It stays the same, because no outside torque acts.", null],
+      ["It remains the same, because no outside torque acts.", null],
       ["It grows, because the child does work.", "The work changes the kinetic energy."],
     ],
     "D",
@@ -110,7 +110,7 @@ export const bank = build("6.4", [
     ],
     "D",
     "The parent is outside the system and pushes at a distance from the axis.",
-    "Look for a push from outside, away from the axis.",
+    "Identify a push from outside, away from the axis.",
   ),
   question(
     "collide",

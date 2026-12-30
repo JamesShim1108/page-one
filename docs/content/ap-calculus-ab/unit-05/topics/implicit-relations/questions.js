@@ -41,7 +41,7 @@ export const bank = build("5.12", [
     ],
     "A",
     "At (5, 0) the denominator is 0 and the numerator is 6, which is not 0.",
-    "Look for a denominator of 0 with a numerator that is not 0.",
+    "Identify a denominator of 0 with a numerator that is not 0.",
   ),
   question(
     "tangents",
@@ -59,7 +59,7 @@ export const bank = build("5.12", [
     ],
     "A",
     "The definition is the same as for functions: the first derivative is 0 or does not exist.",
-    "Critical points describe slope and not position.",
+    "Critical points describe slope rather than position.",
   ),
   question(
     "tangents",
@@ -72,7 +72,7 @@ export const bank = build("5.12", [
         "The denominator is 0 at these points, so the tangents are vertical.",
       ],
       ["(2, 0) only", "This point is not on the curve, since 4 − 8 is not 4."],
-      ["(2, −1) only", "This is the center of the circle and not a point on it."],
+      ["(2, −1) only", "This is the center of the circle rather than a point on it."],
       ["(2, 2) and (2, −4)", null],
     ],
     "A",
@@ -86,13 +86,13 @@ export const bank = build("5.12", [
     "For the curve y² − x² = 9, dy/dx = x/y. What is d²y/dx² at the point (4, 5)?",
     [
       ["9/125", null],
-      ["1/25", "This leaves out the factor dy/dx in the quotient rule."],
+      ["1/25", "This omits the factor dy/dx in the quotient rule."],
       ["4/5", "This is dy/dx at the point."],
       ["1/5", "This treats y as a constant when differentiating x/y."],
     ],
     "B",
     "d²y/dx² = (y − x · dy/dx)/y² = (5 − 4 · 4/5)/25 = (9/5)/25 = 9/125.",
-    "y depends on x, so the derivative of y in the quotient rule is dy/dx and not 1.",
+    "y depends on x, so the derivative of y in the quotient rule is dy/dx rather than 1.",
   ),
   question(
     "second-derivative",
@@ -115,7 +115,10 @@ export const bank = build("5.12", [
     "medium",
     "For the curve shown, dy/dx = (y − 2x)/(2y − x). What is the highest point on the curve?",
     [
-      ["(2, 2)", "This point is not on the curve, because 4 − 4 + 4 is 4 and not 12."],
+      [
+        "(2, 2)",
+        "This point is not on the curve, because 4 − 4 + 4 is 4 rather than 12.",
+      ],
       ["(2, 4)", null],
       ["(4, 2)", "This is the rightmost point, where the tangent is vertical."],
       ["(0, √12)", "The slope there is 1/2, so the curve is still rising."],
@@ -129,7 +132,7 @@ export const bank = build("5.12", [
     "tangents",
     3,
     "hard",
-    "For the curve xy² = 4, dy/dx = −y/(2x). Which statement about horizontal tangent lines is correct?",
+    "For the curve xy² = 4, dy/dx = −y/(2x). Which of the following statements about horizontal tangent lines is correct?",
     [
       [
         "The tangent is horizontal at (4, 0).",

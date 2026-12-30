@@ -44,7 +44,7 @@ export const bank = topicBank("3.1", [
       ],
       [
         "King Philip's War, in which Native nations in New England attacked English towns in the 1670s",
-        "King Philip's War took place in New England nearly a century earlier.",
+        "King Philip's War occurred in New England nearly a century earlier.",
       ],
       [
         "The American Revolution, in which French and British forces fought over the Ohio River Valley",
@@ -92,7 +92,7 @@ export const bank = topicBank("3.1", [
     at: 1,
     wrong: [
       [
-        "France kept its claims east of the Mississippi River, so colonists stayed dependent on British protection",
+        "France kept its claims east of the Mississippi River, so colonists remained dependent on British protection",
         "France gave up Canada and its claims east of the Mississippi in 1763.",
       ],
       [

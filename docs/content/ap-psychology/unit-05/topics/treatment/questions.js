@@ -45,13 +45,13 @@ export const bank = build("5.5", [
     ],
     "D",
     "Lithium reduces both the high and the low periods.",
-    "Bipolar disorders have two sides, so the treatment has to steady both.",
+    "Bipolar disorders have two sides, so the treatment must steady both.",
   ),
   question(
     "learning-therapies",
     1,
     "easy",
-    "In a classroom, students earn points for finishing work and trade the points for free time. What is this?",
+    "In a classroom, students earn points for finishing work and trade the points for free time. Which concept does this illustrate?",
     [
       ["Aversion therapy", "Nothing unpleasant is paired with a habit."],
       ["Systematic desensitization", "No one is facing a fear."],
@@ -60,7 +60,7 @@ export const bank = build("5.5", [
     ],
     "B",
     "Points act as tokens that can be traded for a reward. This is operant conditioning.",
-    "Look for something that is earned and then traded.",
+    "Identify something that is earned and then traded.",
   ),
   question(
     "talking-therapies",
@@ -96,7 +96,7 @@ export const bank = build("5.5", [
     "what-works",
     3,
     "medium",
-    "Based on the table, which conclusion about the treatments is best supported?",
+    "Based on the table, which of the following conclusions about the treatments is best supported?",
     [
       ["Medication alone had the most lasting effect.", "It fell from 56% to 31%."],
       [
@@ -118,7 +118,7 @@ export const bank = build("5.5", [
     "what-works",
     3,
     "medium",
-    "In the study of treatments for depression, 32% of the placebo group had no symptoms at the end. What does this show?",
+    "In the study of treatments for depression, 32% of the placebo group had no symptoms at the end. What does this demonstrate?",
     [
       ["The placebo pill contained a real drug.", "A placebo has no active ingredient."],
       ["Some people improve without an active treatment.", null],
@@ -129,7 +129,7 @@ export const bank = build("5.5", [
       ["The groups were not assigned at random.", "The table says that they were."],
     ],
     "C",
-    "Time, hope, and attention can all help. That is why researchers compare a treatment with a placebo and not with zero.",
+    "Time, hope, and attention can all help. That is why researchers compare a treatment with a placebo rather than with zero.",
     "The effect of the drug is the difference between 56% and 32%.",
     outcomes,
   ),
@@ -157,10 +157,13 @@ export const bank = build("5.5", [
     "medium",
     "A therapist learns that a treatment he planned could make a client’s symptoms worse, so he does not use it. Which ethical principle guides him most directly?",
     [
-      ["Fidelity", "This is about being faithful and trusted."],
+      ["Fidelity", "This concerns being faithful and trusted."],
       ["Nonmaleficence", null],
-      ["Integrity", "This is about honesty and accuracy."],
-      ["Deinstitutionalization", "This is a trend in care and not an ethical principle."],
+      ["Integrity", "This concerns honesty and accuracy."],
+      [
+        "Deinstitutionalization",
+        "This is a trend in care rather than an ethical principle.",
+      ],
     ],
     "A",
     "Nonmaleficence means doing no harm.",

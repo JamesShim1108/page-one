@@ -17,7 +17,7 @@ export const unit = {
   period: "1607–1754",
   status: "ready",
   description:
-    "Follow the Spanish, French, Dutch, and British colonies, the regions of British North America, Atlantic trade, slavery, and colonial society from 1607 to 1754.",
+    "Trace the Spanish, French, Dutch, and British colonies, the regions of British North America, Atlantic trade, slavery, and colonial society from 1607 to 1754.",
   quizzes: [
     {
       id: "apush-2-practice",

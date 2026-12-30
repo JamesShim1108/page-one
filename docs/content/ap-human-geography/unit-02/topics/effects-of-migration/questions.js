@@ -22,7 +22,7 @@ export const bank = build("2.12", [
     [
       [
         "Taxes that migrants pay to the new country",
-        "This money stays in the destination.",
+        "This money remains in the destination.",
       ],
       ["Laws that limit the number of migrants", "These are immigration policies."],
       ["Money that migrants send home", null],
@@ -39,9 +39,9 @@ export const bank = build("2.12", [
     "A country loses many of its engineers to jobs abroad. What is this called?",
     [
       ["Brain drain", null],
-      ["Chain migration", "This is about following family or friends."],
+      ["Chain migration", "This concerns following family or friends."],
       ["Natural decrease", "This is having more deaths than births."],
-      ["Transhumance", "This is about herders and animals."],
+      ["Transhumance", "This concerns herders and animals."],
     ],
     "B",
     "Educated people, and what was spent on training them, leave the country.",
@@ -84,7 +84,7 @@ export const bank = build("2.12", [
     ],
     "C",
     "The share aged 20 to 40 fell from 31 to 11 percent, and most homes now receive money from abroad.",
-    "Look for one loss and one gain.",
+    "Identify one loss and one gain.",
     village,
   ),
   question(
@@ -125,13 +125,13 @@ export const bank = build("2.12", [
     ],
     "A",
     "Newcomers can find help from people who have made the same move.",
-    "Think of what a person needs in the first month.",
+    "Consider what a person needs in the first month.",
   ),
   question(
     "write-it",
     5,
     "hard",
-    "Remittances raise a country’s total income, but some of its villages are emptying. Which statement best explains how both can be true?",
+    "Remittances raise a country’s total income, but some of its villages are emptying. Which of the following statements best explains how both can be true?",
     [
       [
         "Effects can differ by scale: the nation gains money while a village loses people.",
@@ -162,7 +162,7 @@ export const bank = build("2.12", [
     [
       [
         "Many people in the place of origin miss their relatives very much.",
-        "This is a feeling and not a change in the place.",
+        "This is a feeling rather than a change in the place.",
       ],
       [
         "Money from abroad paid for new houses, so the village spread along the main road.",
@@ -170,7 +170,7 @@ export const bank = build("2.12", [
       ],
       [
         "The city to which they moved now has more shops and places of worship.",
-        "This is about the destination.",
+        "This concerns the destination.",
       ],
       [
         "Migration has economic, political, and cultural effects on both of the places.",

@@ -32,7 +32,7 @@ export const bank = build("3.5", [
     ],
     "B",
     "Each collision pushes on the wall, and many collisions together make a steady pressure.",
-    "Think of motion and not of forces between particles.",
+    "Think of motion rather than of forces between particles.",
   ),
   question(
     "energy-and-speed",
@@ -59,15 +59,15 @@ export const bank = build("3.5", [
         "The peak is higher and farther right.",
         "If the peak moved right and up, the area would grow, but the number of particles is the same.",
       ],
-      ["The peak is higher and farther left.", "This happens when a gas is cooled."],
+      ["The peak is higher and farther left.", "This occurs when a gas is cooled."],
       ["The peak is lower and farther right.", null],
       [
-        "The peak stays in place, and the area grows.",
-        "The area stays the same, and the peak moves.",
+        "The peak remains in place, and the area grows.",
+        "The area remains the same, and the peak moves.",
       ],
     ],
     "A",
-    "Speeds increase and spread out, so the curve gets wider and lower as it moves right.",
+    "Speeds increase and spread out, so the curve becomes wider and lower as it moves right.",
     "Keep the area constant. A wider curve must be lower.",
   ),
   question(
@@ -92,7 +92,7 @@ export const bank = build("3.5", [
     ],
     "C",
     "The same particles are in half the space, so they reach the walls twice as often.",
-    "Ask whether the temperature changed. If it did not, speed and force stay the same.",
+    "Determine whether the temperature changed. If it did not, speed and force remain the same.",
   ),
   question(
     "energy-and-speed",
@@ -103,7 +103,7 @@ export const bank = build("3.5", [
       ["It increases by a factor of 3.", null],
       [
         "It increases by a factor of 9.",
-        "This squares the ratio. Energy is proportional to T and not to T².",
+        "This squares the ratio. Energy is proportional to T rather than to T².",
       ],
       ["It increases by a factor of √3.", "This is the change in speed."],
       ["It does not change.", "Average kinetic energy rises with temperature."],

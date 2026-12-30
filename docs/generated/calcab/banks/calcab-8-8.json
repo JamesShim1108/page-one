@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -271,8 +271,8 @@
       "choiceExplanations": [
         "The radius is half of d.",
         "The radius is d/2, so the area is (1/2)π(d/2)² = πd²/8.",
-        "This is the whole circle.",
-        "This is a length and not an area."
+        "This is the entire circle.",
+        "This is a length rather than an area."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Halve the diameter first, and halve the circle after.",
@@ -365,7 +365,7 @@
         "This uses whole circles with diameter √x."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "√x is the diameter and not the radius.",
+      "distinguisher": "√x is the diameter rather than the radius.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -390,7 +390,7 @@
       "explanation": "A(x) = (4 − x)²/2. The integral of (4 − x)² from 0 to 4 is 64/3, and half of it is 32/3.",
       "choiceExplanations": [
         "This uses squares.",
-        "This is how much floor the solid covers and not its volume.",
+        "This is how much floor the solid covers rather than its volume.",
         "This is for triangles with the hypotenuse in the base.",
         "A(x) = (4 − x)²/2. The integral of (4 − x)² from 0 to 4 is 64/3, and half of it is 32/3."
       ],
@@ -450,12 +450,12 @@
       "explanation": "A(x) = (√3/4)(2√(4 − x²))² = √3(4 − x²).",
       "choiceExplanations": [
         "The side is 2√(4 − x²), and its square is 4(4 − x²).",
-        "The side has to be squared.",
+        "The side must be squared.",
         "A(x) = (√3/4)(2√(4 − x²))² = √3(4 − x²).",
         "This is only half of the solid."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Square the whole side, including the 2.",
+      "distinguisher": "Square the entire side, including the 2.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -481,8 +481,8 @@
       "choiceExplanations": [
         "At height y, the region goes from −√y to √y, so the diameter is 2√y and the radius is √y. The area is (π/2)y.",
         "This is a whole circle.",
-        "The diameter is 2√y and not y.",
-        "The diameter is 2√y and not √y."
+        "The diameter is 2√y rather than y.",
+        "The diameter is 2√y rather than √y."
       ],
       "nearMissIndex": 2,
       "distinguisher": "How wide is the region at height y?",

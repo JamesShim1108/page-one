@@ -9,7 +9,7 @@ export const bank = build("3.6", [
     [
       ["First", "It protects expression and religion."],
       ["Second", "It protects the right to bear arms."],
-      ["Tenth", "It is about the powers of the states."],
+      ["Tenth", "It concerns the powers of the states."],
       ["Eighth", null],
     ],
     "C",
@@ -52,7 +52,7 @@ export const bank = build("3.6", [
       ],
     ],
     "A",
-    "Metadata is information about a message and not the message itself.",
+    "Metadata is information about a message rather than the message itself.",
     "“About” the call, or “in” the call?",
   ),
   question(
@@ -71,7 +71,7 @@ export const bank = build("3.6", [
     ],
     "B",
     "It cannot be used for people with an intellectual disability or for crimes committed before the age of 18.",
-    "Think of Atkins and Roper.",
+    "Consider Atkins and Roper.",
   ),
   question(
     "weigh",
@@ -98,7 +98,7 @@ export const bank = build("3.6", [
     "fourth",
     3,
     "medium",
-    "A survey finds that 63 percent of adults worry that the government collects too much data, and 58 percent say that it should do whatever it needs to stop attacks. (The numbers are made up for practice.) What do the data suggest?",
+    "A survey finds that 63 percent of adults worry that the government collects too much data, and 58 percent say that it should do whatever is necessary to prevent attacks. (The numbers are hypothetical.) What do the data suggest?",
     [
       [
         "Most adults want all collection of data to stop.",
@@ -122,7 +122,7 @@ export const bank = build("3.6", [
     "weigh",
     5,
     "hard",
-    "Which argument would best support a law that lets police use a new tracking tool without a warrant?",
+    "Which argument would best support a law that permits police to use a new tracking tool without a warrant?",
     [
       [
         "The tool is new, and so the Fourth Amendment has nothing to say about it.",
@@ -149,11 +149,11 @@ export const bank = build("3.6", [
     "eighth",
     2,
     "hard",
-    "In Roper v. Simmons, the Court pointed to the growing number of states that no longer executed people for crimes committed as minors. What does this show about how it reads the Eighth Amendment?",
+    "In Roper v. Simmons, the Court pointed to the growing number of states that no longer executed people for crimes committed as minors. What does this demonstrate about how it reads the Eighth Amendment?",
     [
       [
-        "It lets states decide what the amendment means.",
-        "It used the states as evidence but made the decision itself, for the whole country.",
+        "It allows states to decide what the amendment means.",
+        "It used the states as evidence but made the decision itself, for the entire country.",
       ],
       [
         "It believes that the meaning was fixed in 1791.",
@@ -162,7 +162,7 @@ export const bank = build("3.6", [
       ["It treats what is “cruel” as something that can change with society.", null],
       [
         "It thinks that the amendment covers only prisons and jails.",
-        "The case was about a sentence and not about a prison.",
+        "The case was about a sentence rather than about a prison.",
       ],
     ],
     "B",

@@ -113,7 +113,7 @@ export const bank = build("3.9", [
     ],
     "B",
     "Red is the most polar of the dyes. A more polar solvent attracts it more, so it carries the dye farther.",
-    "Like attracts like, and now the moving phase is polar too.",
+    "Like attracts like, and now the moving phase is polar as well.",
     dyes,
   ),
   question(
@@ -167,7 +167,7 @@ export const bank = build("3.9", [
       ],
       [
         "The one with the largest molecules, because it is heaviest",
-        "The order depends on attractions and not on weight.",
+        "The order depends on attractions rather than on weight.",
       ],
       [
         "All of them together, because water carries everything",

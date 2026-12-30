@@ -171,7 +171,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "With federal troops gone and courts unwilling to act, states were free to pass such laws.",
-    "The Supreme Court choice is close because the Court did weaken the amendment, but it stayed in the Constitution.",
+    "The Supreme Court choice is close because the Court did weaken the amendment, but it remained in the Constitution.",
     { kc: ["KC-6.3.II.C"] },
   ),
   mc(

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "Represent chemical reactions with balanced equations, and use stoichiometry to calculate the amounts of reactants and products.",
   quizzes: [
     {
       id: "chem-4-practice",

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "courseId": "calcbc",
-  "revision": "cd7df36a59939937",
+  "revision": "c55eb6fa32474b77",
   "records": [
     {
       "id": "calcbc",
       "type": "course",
       "courseId": "calcbc",
       "title": "AP Calculus BC",
-      "text": "AP Calculus BC\nAP Calculus BC\nEverything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.\nLimits, derivatives, integrals, and series",
-      "excerpt": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+      "text": "AP Calculus BC\nAP Calculus BC\nStudy all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.\nLimits, derivatives, integrals, and series",
+      "excerpt": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
       "route": "/course/calcbc"
     },
     {
@@ -18,8 +18,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-1",
       "title": "Limits and Continuity",
-      "text": "Limits and Continuity\nUse limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.\nAP Exam weighting 5–10%",
-      "excerpt": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+      "text": "Limits and Continuity\nUse limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.\nAP Exam weighting 5–10%",
+      "excerpt": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
       "route": "/unit/calcbc-1"
     },
     {
@@ -2391,8 +2391,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-2",
       "title": "Differentiation: Definition and Fundamental Properties",
-      "text": "Differentiation: Definition and Fundamental Properties\nDefine the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.\nAP Exam weighting 5–10%",
-      "excerpt": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+      "text": "Differentiation: Definition and Fundamental Properties\nDefine the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.\nAP Exam weighting 5–10%",
+      "excerpt": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
       "route": "/unit/calcbc-2"
     },
     {
@@ -3902,8 +3902,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-3",
       "title": "Differentiation: Composite, Implicit, and Inverse Functions",
-      "text": "Differentiation: Composite, Implicit, and Inverse Functions\nDifferentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.\nAP Exam weighting 5–10%",
-      "excerpt": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+      "text": "Differentiation: Composite, Implicit, and Inverse Functions\nDifferentiate composite, implicit, and inverse functions, and select the appropriate rule for each.\nAP Exam weighting 5–10%",
+      "excerpt": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
       "route": "/unit/calcbc-3"
     },
     {
@@ -4634,8 +4634,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-4",
       "title": "Contextual Applications of Differentiation",
-      "text": "Contextual Applications of Differentiation\nPut derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.\nAP Exam weighting 5–10%",
-      "excerpt": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+      "text": "Contextual Applications of Differentiation\nApply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.\nAP Exam weighting 5–10%",
+      "excerpt": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
       "route": "/unit/calcbc-4"
     },
     {
@@ -5521,8 +5521,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-5",
       "title": "Analytical Applications of Differentiation",
-      "text": "Analytical Applications of Differentiation\nUse derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.\nAP Exam weighting 10–15%",
-      "excerpt": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+      "text": "Analytical Applications of Differentiation\nUse derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.\nAP Exam weighting 10–15%",
+      "excerpt": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
       "route": "/unit/calcbc-5"
     },
     {
@@ -7007,8 +7007,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-6",
       "title": "Integration and Accumulation of Change",
-      "text": "Integration and Accumulation of Change\nAdd up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.\nAP Exam weighting 15–20%",
-      "excerpt": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+      "text": "Integration and Accumulation of Change\nInterpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.\nAP Exam weighting 15–20%",
+      "excerpt": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
       "route": "/unit/calcbc-6"
     },
     {
@@ -7174,7 +7174,7 @@
       "aliases": [],
       "sectionId": "rectangles",
       "heading": "Each rectangle takes its height from the curve.",
-      "text": "Each rectangle takes its height from the curve.\nRiemann sum = width × height, added over every subinterval.\nTo estimate the area under a graph, cut the interval into subintervals. On each one, draw a rectangle. In a left Riemann sum, the height is the value of the function at the left end of the subinterval. In a right sum, it is the value at the right end. In a midpoint sum, it is the value in the middle.\nA left Riemann sum for y = x² on [0, 3]\nThe exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5.\nThe strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height.\nSpeed of a runner (made up for practice)\nt (seconds)\n0\n2\n5\n6\nv(t) (meters per second)\n4\n6\n7\n5\nA right sum uses the widths 2, 3, and 1 and the heights 6, 7, and 5. The estimate is 2 · 6 + 3 · 7 + 1 · 5 = 38 meters.",
+      "text": "Each rectangle takes its height from the curve.\nRiemann sum = width × height, added over every subinterval.\nTo estimate the area under a graph, cut the interval into subintervals. On each one, draw a rectangle. In a left Riemann sum, the height is the value of the function at the left end of the subinterval. In a right sum, it is the value at the right end. In a midpoint sum, it is the value in the middle.\nA left Riemann sum for y = x² on [0, 3]\nThe exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5.\nThe strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height.\nSpeed of a runner (hypothetical data)\nt (seconds)\n0\n2\n5\n6\nv(t) (meters per second)\n4\n6\n7\n5\nA right sum uses the widths 2, 3, and 1 and the heights 6, 7, and 5. The estimate is 2 · 6 + 3 · 7 + 1 · 5 = 38 meters.",
       "excerpt": "Riemann sum = width × height, added over every subinterval.",
       "route": "/topic/calcbc-6-2?section=rectangles"
     },
@@ -9701,8 +9701,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-7",
       "title": "Differential Equations",
-      "text": "Differential Equations\nTurn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.\nAP Exam weighting 5–10%",
-      "excerpt": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+      "text": "Differential Equations\nTranslate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.\nAP Exam weighting 5–10%",
+      "excerpt": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
       "route": "/unit/calcbc-7"
     },
     {
@@ -11047,8 +11047,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-8",
       "title": "Applications of Integration",
-      "text": "Applications of Integration\nUse one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.\nAP Exam weighting 5–10%",
-      "excerpt": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+      "text": "Applications of Integration\nApply definite integrals to average value, distance, area, volume, and arc length.\nAP Exam weighting 5–10%",
+      "excerpt": "Apply definite integrals to average value, distance, area, volume, and arc length.",
       "route": "/unit/calcbc-8"
     },
     {
@@ -12913,8 +12913,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-9",
       "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
-      "text": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions\nFollow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.\nAP Exam weighting 10–15%",
-      "excerpt": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+      "text": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions\nAnalyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.\nAP Exam weighting 10–15%",
+      "excerpt": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
       "route": "/unit/calcbc-9"
     },
     {
@@ -14072,8 +14072,8 @@
       "courseId": "calcbc",
       "unitId": "calcbc-10",
       "title": "Infinite Sequences and Series",
-      "text": "Infinite Sequences and Series\nAdd up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.\nAP Exam weighting 15–20%",
-      "excerpt": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+      "text": "Infinite Sequences and Series\nDetermine whether infinite series converge, bound the error of partial sums, and represent functions as power series.\nAP Exam weighting 15–20%",
+      "excerpt": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
       "route": "/unit/calcbc-10"
     },
     {

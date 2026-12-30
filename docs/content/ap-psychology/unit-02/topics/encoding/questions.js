@@ -25,7 +25,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "The method of loci places each item at a spot along a familiar route.",
-    "“Loci” means places. Look for locations.",
+    "“Loci” means places. Identify locations.",
   ),
   question(
     "spacing",
@@ -58,12 +58,12 @@ export const bank = build("2.4", [
     "A teacher introduces 20 students, one after another. A minute later, a visitor remembers the first few names but not the last few. Another visitor, asked at once, remembers the last few names best. Which effect does the second visitor show?",
     [
       ["The primacy effect", "This is better memory for the first items."],
-      ["The spacing effect", "This is about spreading practice over time."],
+      ["The spacing effect", "This concerns spreading practice over time."],
       ["The method of loci", "Nobody tied the names to places."],
       ["The recency effect", null],
     ],
     "A",
-    "Asked right away, the visitor still has the last names in short-term memory.",
+    "Asked immediately, the visitor still has the last names in short-term memory.",
     "Recent means last. Primary means first.",
   ),
   question(
@@ -94,7 +94,7 @@ export const bank = build("2.4", [
     "spacing",
     3,
     "medium",
-    "Based on the table, which statement is best supported?",
+    "Based on the table, which of the following statements is best supported?",
     [
       [
         "Studying in one session produced higher scores at both times",
@@ -136,7 +136,7 @@ export const bank = build("2.4", [
       ["To rule out study time as the cause of a difference", null],
     ],
     "A",
-    "If one group had studied longer, the difference could come from time and not from spacing. Holding time constant removes that confounding variable.",
+    "If one group had studied longer, the difference could come from time rather than from spacing. Holding time constant removes that confounding variable.",
     "The point of the control is to leave only one difference between the groups.",
     spacing,
   ),
@@ -186,7 +186,7 @@ export const bank = build("2.4", [
     ],
     "C",
     "Hierarchies link items to meaningful categories, and the categories can later serve as cues.",
-    "The gain comes from meaning and organization and not from position on a list.",
+    "The gain comes from meaning and organization rather than from position on a list.",
   ),
   question(
     "spacing",
@@ -235,7 +235,7 @@ export const bank = build("2.4", [
       ],
       [
         "Anywhere, because position matters only for lists of words",
-        "Position affects many kinds of ordered information.",
+        "Position affects many types of ordered information.",
       ],
     ],
     "A",

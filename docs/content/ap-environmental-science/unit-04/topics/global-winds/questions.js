@@ -22,7 +22,7 @@ export const bank = build("4.5", [
     [
       ["It sinks, because it is dense.", "Warm air is less dense than cool air."],
       [
-        "It stays near the ground and flows toward the poles.",
+        "It remains near the ground and flows toward the poles.",
         "It rises first and flows toward the poles high up.",
       ],
       ["It rises, because it is less dense.", null],
@@ -63,7 +63,7 @@ export const bank = build("4.5", [
     ],
     "B",
     "Dry air sinks near 30°, which prevents clouds and rain.",
-    "Look for sinking air. It sinks at 30° and 90°.",
+    "Identify sinking air. It sinks at 30° and 90°.",
   ),
   question(
     "three-cells",
@@ -120,17 +120,17 @@ export const bank = build("4.5", [
         "Straight south, because it moves along the ground",
         "The effect acts on air at any height.",
       ],
-      ["Straight up, because the air is warm", "This happens at the equator."],
+      ["Straight up, because the air is warm", "This occurs at the equator."],
     ],
     "B",
-    "Facing south, right is toward the west. So the wind blows from the northeast to the southwest. These are the trade winds.",
+    "Facing south, right is toward the west. Therefore, the wind blows from the northeast to the southwest. These are the trade winds.",
     "Face the way the wind is going, and then turn to its right.",
   ),
   question(
     "coriolis",
     7,
     "medium",
-    "A city at 40° N has one factory that produces smoke. Where will the smoke most often go, and what should planners do?",
+    "A city at 40° N has one factory that produces smoke. In which direction will the smoke most often travel, and how should planners respond?",
     [
       [
         "West, so homes should be built to the east of the factory",

@@ -102,7 +102,7 @@ export const items = [
     stem: MAIN_IDEA,
     choices: choices([
       "Worms damage the smooth surface of fields, so the turf must be repaired every few years.",
-      "The beauty of a field depends mostly on the kinds of grass that grow in it.",
+      "The beauty of a field depends mostly on the types of grass that grow in it.",
       "Worms, though easily overlooked, steadily reshape the soil that forms a smooth field.",
       "The soil of a field is replaced every few years by soil carried in from elsewhere.",
     ]),

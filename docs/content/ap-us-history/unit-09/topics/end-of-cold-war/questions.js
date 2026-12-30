@@ -57,7 +57,7 @@ export const bank = topicBank("9.3", [
       ],
       [
         "The Soviet army was defeated by NATO in a war in Germany",
-        "No such war took place.",
+        "No such war occurred.",
       ],
       [
         "The United Nations voted to end it in 1985, and both sides obeyed",
@@ -87,7 +87,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "It was the first treaty that reduced the number of nuclear weapons and did not only limit their growth.",
-    "The Berlin Wall choice is close because it was addressed to Gorbachev, but it was a speech and not an agreement.",
+    "The Berlin Wall choice is close because it was addressed to Gorbachev, but it was a speech rather than an agreement.",
     { kc: ["KC-9.3.I.B"] },
   ),
   mc(

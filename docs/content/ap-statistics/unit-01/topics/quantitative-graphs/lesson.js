@@ -26,7 +26,7 @@ export const lesson = build("1.5", {
       [
         "A dotplot puts one dot above the number line for each value. Equal values stack up.",
         dotplot(
-          "Number of pets owned by 15 families (made up for practice)",
+          "Number of pets owned by 15 families (hypothetical data)",
           "A dotplot of the number of pets. There are 4 dots at 0, 5 at 1, 3 at 2, 2 at 3, and 1 at 7.",
           { counts: { 0: 4, 1: 5, 2: 3, 3: 2, 7: 1 }, from: 0, to: 8, unit: "pets" },
         ),
@@ -52,7 +52,7 @@ export const lesson = build("1.5", {
       [
         "A histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do.",
         histogram(
-          "Minutes that 30 customers waited (made up for practice)",
+          "Minutes that 30 customers waited (hypothetical data)",
           "A histogram with bins that are 5 minutes wide from 0 to 40. The counts are 3, 8, 9, 5, 3, 1, 0, and 1.",
           { start: 0, width: 5, counts: [3, 8, 9, 5, 3, 1, 0, 1], unit: "minutes" },
         ),

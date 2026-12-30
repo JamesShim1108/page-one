@@ -47,7 +47,7 @@ export const bank = build("8.1", [
     ],
     "A",
     "He “desired to have the whole of its surface as bright as the edge.” Then he finds out how much work this is.",
-    "Look at the first sentence of the story.",
+    "Consider the first sentence of the story.",
     ax,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("8.1", [
     [
       [
         "the tools that a young printer needs in order to run his shop",
-        "The subject is habits and not tools.",
+        "The subject is habits rather than tools.",
       ],
       [
         "the wealth that Franklin hoped to earn by working harder",
@@ -162,7 +162,7 @@ export const bank = build("8.1", [
       ],
       [
         "C, because it will show the bakers that she is an expert",
-        "They need to understand her, and not to admire her.",
+        "They need to understand her, not to admire her.",
       ],
       ["B, because bakers feed a starter and know what happens if they forget", null],
       [
@@ -239,7 +239,7 @@ export const bank = build("8.1", [
       ],
       [
         "It gives away the ending of the speech too early, before the audience is ready for it.",
-        "It says nothing about the ending.",
+        "It does not address the ending.",
       ],
       [
         "It may persuade the veterans that they should all open small shops of their own.",

@@ -22,12 +22,12 @@ export const bank = topicBank("5.2", [
         "The belief did not promise rights to the people already living there.",
       ],
       [
-        "American farmers should stay in the East to protect the economy of the older states",
+        "American farmers should remain in the East to protect the economy of the older states",
         "The belief urged Americans to move west.",
       ],
     ],
     why: "Supporters of expansion said that the nation's institutions and mission justified its spread to the Pacific.",
-    d: "The European colonies choice is close because both ideas concern the hemisphere, but it describes the Monroe Doctrine and not a mission to expand.",
+    d: "The European colonies choice is close because both ideas concern the hemisphere, but it describes the Monroe Doctrine rather than a mission to expand.",
   },
   {
     id: "q02",
@@ -125,7 +125,7 @@ export const bank = topicBank("5.2", [
       ],
       [
         "creating a national bank to lend money to farmers west of the Mississippi River",
-        "The law concerned railroads and not banking.",
+        "The law concerned railroads rather than banking.",
       ],
     ],
     why: "The government supported the building of a transcontinental railroad, completed in 1869, which joined East and West.",
@@ -143,7 +143,7 @@ export const bank = topicBank("5.2", [
     wrong: [
       [
         "The United States hoped to annex Japan, as it had annexed Texas in 1845",
-        "Perry sought access to ports and not territory.",
+        "Perry sought access to ports rather than territory.",
       ],
       [
         "Japan had asked the United States for help in a war against Britain",
@@ -155,7 +155,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "American merchants and the navy wanted Japanese ports open, and the Treaty of Kanagawa (1854) opened two of them.",
-    d: "The annexation choice is close because the age was one of expansion, but Perry's mission aimed at trade and not at territory.",
+    d: "The annexation choice is close because the age was one of expansion, but Perry's mission aimed at trade rather than at territory.",
   },
   {
     id: "q07",
@@ -259,7 +259,7 @@ export const bank = topicBank("5.2", [
         "The excerpt does not mention American Indians.",
       ],
     ],
-    why: "The paragraph addresses “foreign powers” and tells them that annexation was an agreement and not a conquest.",
+    why: "The paragraph addresses “foreign powers” and tells them that annexation was an agreement rather than a conquest.",
     d: "The Congress choice is close because the policy needed approval, but Congress had already voted and the paragraph speaks to foreign powers.",
     stim: excerpts.polkAnnexation,
   },

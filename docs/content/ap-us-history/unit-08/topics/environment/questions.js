@@ -56,7 +56,7 @@ export const bank = topicBank("8.13", [
     "It paid more attention to pollution and to human health",
     [
       ["It supported national parks", "Both movements did."],
-      ["It asked the federal government to act", "Both movements did this too."],
+      ["It asked the federal government to act", "Both movements did this as well."],
       [
         "It was led only by presidents and experts, with little interest from the wider public",
         "About 20 million people took part in the first Earth Day.",
@@ -81,7 +81,7 @@ export const bank = topicBank("8.13", [
         "No such cars were sold.",
       ],
     ],
-    "The price of oil went up about four times, and drivers waited in long lines.",
+    "The price of oil increased about four times, and drivers waited in long lines.",
     "The Iran choice is close because the revolution in Iran did cause a second oil shock, but this was six years later.",
   ),
   mc(
@@ -93,7 +93,7 @@ export const bank = topicBank("8.13", [
     "set rules for the mileage of cars and create a Department of Energy",
     [
       ["end all trade with western Europe", "Trade went on."],
-      ["close the interstate highways", "They stayed open, with a lower speed limit."],
+      ["close the interstate highways", "They remained open, with a lower speed limit."],
       [
         "give up its interest in the Middle East, since the region could no longer be trusted",
         "Its involvement grew.",
@@ -205,8 +205,8 @@ export const bank = topicBank("8.13", [
       ["A sharp fall in the number of cars on the road", "The number was rising."],
       ["The closing of the national parks to save money", "The parks were not closed."],
     ],
-    "The first Earth Day took place three months after the speech.",
-    "The cars choice is close because cars were a main cause of smog, but there were more of them each year.",
+    "The first Earth Day occurred three months after the speech.",
+    "The cars choice is close because cars were a primary cause of smog, but there were more of them each year.",
     { ...T, kc: ["KC-8.2.II.D"] },
   ),
   mc(

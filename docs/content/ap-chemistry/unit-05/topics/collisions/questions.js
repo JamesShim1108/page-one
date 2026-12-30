@@ -5,7 +5,7 @@ export const bank = build("5.5", [
     "three",
     1,
     "easy",
-    "Which three things does a collision need in order to lead to a reaction?",
+    "Which three conditions must a collision satisfy in order to produce a reaction?",
     [
       ["Pressure, volume, and temperature", "These describe a gas."],
       ["Contact, enough energy, and the right orientation", null],
@@ -42,17 +42,17 @@ export const bank = build("5.5", [
     [
       ["The peak moves right and becomes lower.", null],
       [
-        "The peak stays where it is and becomes higher.",
+        "The peak remains where it is and becomes higher.",
         "The number of molecules has not changed.",
       ],
       [
         "The area under the curve becomes larger.",
         "The area stands for the number of molecules.",
       ],
-      ["The peak moves left and becomes higher.", "This happens when a gas is cooled."],
+      ["The peak moves left and becomes higher.", "This occurs when a gas is cooled."],
     ],
     "C",
-    "Energies spread out toward higher values, and the area stays the same.",
+    "Energies spread out toward higher values, and the area remains the same.",
     "The average energy goes up, but the number of molecules does not.",
   ),
   question(
@@ -74,7 +74,7 @@ export const bank = build("5.5", [
     ],
     "A",
     "The tail of the energy curve grows quickly as temperature rises.",
-    "Look at the tail of the curve.",
+    "Consider the tail of the curve.",
   ),
   question(
     "three",
@@ -104,7 +104,7 @@ export const bank = build("5.5", [
       ["The molecules with enough energy to react", null],
       [
         "The molecules that have already reacted",
-        "The graph shows energies and not products.",
+        "The graph shows energies rather than products.",
       ],
       ["The time that the reaction takes", "The graph has no time axis."],
     ],
@@ -120,7 +120,7 @@ export const bank = build("5.5", [
     [
       [
         "X is faster, because its collisions release more energy.",
-        "Eₐ is energy that is needed and not released.",
+        "Eₐ is energy that is needed rather than released.",
       ],
       [
         "Both have the same rate, because the temperature is the same.",
@@ -147,7 +147,7 @@ export const bank = build("5.5", [
         "The large molecules, because they are easier to hit",
         "Most of these hits are in the wrong place.",
       ],
-      ["Neither, because Eₐ is the same", "Orientation matters too."],
+      ["Neither, because Eₐ is the same", "Orientation matters as well."],
       [
         "The large molecules, because they are heavier",
         "Mass does not make collisions succeed.",

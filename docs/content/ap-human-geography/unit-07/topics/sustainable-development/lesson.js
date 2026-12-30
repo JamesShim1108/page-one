@@ -18,7 +18,7 @@ export const lesson = build("7.8", {
       [
         "The course description names four problems that sustainable policies try to solve: the using up of natural resources, mass consumption, pollution, and climate change. All four grew with industry.",
         table(
-          "Energy used in one country (made up for practice)",
+          "Energy used in one country (hypothetical data)",
           ["Year", "Total (units)", "Coal", "Oil and gas", "Wind, sun, and water"],
           [
             ["2000", "100", "60%", "34%", "6%"],

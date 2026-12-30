@@ -18,7 +18,7 @@ export const lesson = build("7.7", {
       [
         "Deindustrialization is the loss of factory jobs in a region. In the 1950s, Detroit, Pittsburgh, and Sheffield were built around factories. Then companies found cheaper labor abroad, and machines replaced many of the workers who were left.",
         table(
-          "Jobs in one city (made up for practice)",
+          "Jobs in one city (hypothetical data)",
           ["Year", "Total jobs", "In factories", "In services", "Other"],
           [
             ["1970", "310,000", "46%", "48%", "6%"],

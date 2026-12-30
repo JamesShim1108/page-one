@@ -20,7 +20,7 @@ export const bank = build("4.2", [
     "theorem",
     2,
     "medium",
-    "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall give to the ball?",
+    "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall exert on the ball?",
     [
       ["−1 N·s", "This uses 8 − 6. The ball turned around, so the change is larger."],
       ["+7 N·s", "The size is right, but the wall pushes the ball to the left."],
@@ -64,7 +64,7 @@ export const bank = build("4.2", [
       ["30 m/s", "This is the impulse in N·s. Divide it by the mass."],
       ["20 m/s", "This uses 10 N for all 4 s. The force falls after 2 s."],
       ["15 m/s", null],
-      ["10 m/s", "This leaves out the triangle after 2 s."],
+      ["10 m/s", "This omits the triangle after 2 s."],
     ],
     "D",
     "The area is 10(2) + ½(2)(10) = 30 N·s. v = 30/2 = 15 m/s.",
@@ -93,7 +93,7 @@ export const bank = build("4.2", [
     "theorem",
     3,
     "medium",
-    "Two balls with the same mass and speed hit a wall. Ball 1 sticks, and ball 2 bounces straight back at the same speed. Which one gets the larger impulse from the wall?",
+    "Two balls with the same mass and speed hit a wall. Ball 1 sticks, and ball 2 bounces straight back at the same speed. Which ball receives the larger impulse from the wall?",
     [
       [
         "Ball 1, because it stops completely",
@@ -117,7 +117,7 @@ export const bank = build("4.2", [
     "graphs",
     3,
     "easy",
-    "What does the slope of a graph of an object’s momentum against time tell you?",
+    "What does the slope of a graph of an object’s momentum against time represent?",
     [
       ["Its velocity", "Velocity is momentum divided by mass."],
       ["The net force on it", null],
@@ -132,7 +132,7 @@ export const bank = build("4.2", [
     "theorem",
     3,
     "hard",
-    "The same net force acts on a light cart and a heavy cart, both from rest, for the same time. Which statement is correct at the end?",
+    "The same net force acts on a light cart and a heavy cart, both from rest, for the same time. Which of the following statements is correct at the end?",
     [
       [
         "The heavy cart has more momentum, because it has more mass.",

@@ -27,13 +27,10 @@ export const bank = build("6.3", [
       ["Americans who want to buy foreign goods", "They supply dollars."],
       ["Foreigners who want American goods or assets", null],
       ["Americans who want to travel abroad", "They give up dollars."],
-      [
-        "The government, to pay its workers",
-        "This has nothing to do with foreign exchange.",
-      ],
+      ["The government, to pay its workers", "This is unrelated to foreign exchange."],
     ],
     "A",
-    "They have to pay in dollars, so they buy dollars first.",
+    "They must pay in dollars, so they buy dollars first.",
     "Who has foreign money and needs dollars?",
   ),
   question(
@@ -58,7 +55,7 @@ export const bank = build("6.3", [
     ],
     "B",
     "Foreigners buy less, so they need less of the currency.",
-    "Think of a buyer in another country.",
+    "Consider a buyer in another country.",
   ),
   question(
     "adjust",
@@ -69,7 +66,7 @@ export const bank = build("6.3", [
       ["There is a surplus, and it depreciates.", null],
       ["There is a surplus, and it appreciates.", "A surplus pushes the price down."],
       ["There is a shortage, and it depreciates.", "A shortage pushes the price up."],
-      ["There is a shortage, and it appreciates.", "This happens below equilibrium."],
+      ["There is a shortage, and it appreciates.", "This occurs below equilibrium."],
     ],
     "D",
     "More of the currency is offered than wanted, so its price falls.",
@@ -107,7 +104,7 @@ export const bank = build("6.3", [
       ],
       [
         "Nothing, because the graph shows only euros",
-        "Each trade takes place in both markets.",
+        "Each trade occurs in both markets.",
       ],
       ["Supply of dollars rose, and the dollar depreciated.", null],
     ],

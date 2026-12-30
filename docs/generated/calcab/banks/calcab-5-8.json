@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -468,7 +468,7 @@
         "The slopes near 1 are 2 and −1, which are not large."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "f has a maximum at 1, but f′(1) is undefined and not 0.",
+      "distinguisher": "f has a maximum at 1, but f′(1) is undefined rather than 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

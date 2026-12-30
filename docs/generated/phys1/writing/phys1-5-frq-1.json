@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -315,7 +315,7 @@
       {
         "id": "d1",
         "label": "Part (d) (i)",
-        "prompt": "(d) (i) The sign is moved closer to the wall. Does the tension grow, fall, or stay the same? Use your expression from (b).",
+        "prompt": "(d) (i) The sign is moved closer to the wall. Does the tension grow, fall, or remain the same? Use your expression from (b).",
         "required": true,
         "rows": 4,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -415,10 +415,10 @@
         "guidance": "Earn the point for α = 3g/(2L)."
       }
     ],
-    "modelResponse": "(a) (i) The weight of the beam, Mg, points down at L/2. The sign pulls down with mg at x. The rope pulls up at the right end. The hinge pushes on the left end (up, if x is not at the very end).\n\n(b) (i) The beam is at rest, so the net torque about the hinge is zero: F_T L − Mg(L/2) − mgx = 0. So F_T = Mg/2 + mgx/L.\n\n(c) (i) F_T = 10(10)/2 + 6(10)(2.0)/3.0 = 50 + 40 = 90 N.\n\n(d) (i) It falls. The term mgx/L gets smaller as x gets smaller. The lever arm of the sign is shorter, so the rope needs less torque.\n\n(e) (i) Only the weight of the beam has a torque about the hinge: τ = MgL/2. So α = (MgL/2)/(⅓ML²) = 3g/(2L).",
+    "modelResponse": "(a) (i) The weight of the beam, Mg, points down at L/2. The sign pulls down with mg at x. The rope pulls up at the right end. The hinge pushes on the left end (up, if x is not at the very end).\n\n(b) (i) The beam is at rest, so the net torque about the hinge is zero: F_T L − Mg(L/2) − mgx = 0. So F_T = Mg/2 + mgx/L.\n\n(c) (i) F_T = 10(10)/2 + 6(10)(2.0)/3.0 = 50 + 40 = 90 N.\n\n(d) (i) It falls. The term mgx/L becomes smaller as x becomes smaller. The lever arm of the sign is shorter, so the rope needs less torque.\n\n(e) (i) Only the weight of the beam has a torque about the hinge: τ = MgL/2. So α = (MgL/2)/(⅓ML²) = 3g/(2L).",
     "alternateModel": "In (b), you may take torques about the right end first to find the force of the hinge, and then use ΣF = 0.",
     "commonErrors": [
-      "Leaving out the weight of the beam.",
+      "Omitting the weight of the beam.",
       "Putting the weight of the beam at its end.",
       "Using ΣF = 0 alone in (b). The hinge also exerts an unknown force."
     ],

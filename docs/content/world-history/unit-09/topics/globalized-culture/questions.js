@@ -63,7 +63,8 @@ export const bank = {
       concept: "global-culture",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about global culture after 1945 is most defensible?",
+      prompt:
+        "Which of the following claims about global culture after 1945 is most defensible?",
       choices: [
         "It was entirely American",
         "It flowed in many directions",
@@ -71,11 +72,11 @@ export const bank = {
         "It was limited to Europe",
       ],
       correctAnswer: 1,
-      explanation: "Indian, Jamaican, Japanese, and Korean culture spread too.",
+      explanation: "Indian, Jamaican, Japanese, and Korean culture spread as well.",
       sourceIds: ["ced-topic-9-6"],
       choiceExplanations: [
         "Non-Western culture spread widely.",
-        "Indian, Jamaican, Japanese, and Korean culture spread too.",
+        "Indian, Jamaican, Japanese, and Korean culture spread as well.",
         "Local cultures adapted.",
         "It reached every continent.",
       ],

@@ -53,7 +53,7 @@ export const lesson = build("2.5", {
       "Prove it with a number.",
       [
         table(
-          "Travel to school of 100 students (made up for practice)",
+          "Travel to school of 100 students (hypothetical data)",
           ["Grade", "Bus", "Bicycle", "Total"],
           [
             ["9th", "50", "0", "50"],

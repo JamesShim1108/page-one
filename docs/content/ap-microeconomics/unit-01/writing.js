@@ -138,7 +138,7 @@ export const writingQuizzes = [
     headline: "Spend $24 so that no dollar could do better elsewhere.",
     kind: "Short question",
     prompt:
-      "Priya has $24 for wraps, which cost $6, and salads, which cost $3. The table shows her marginal utility for each. (The numbers are made up for practice.)",
+      "Priya has $24 for wraps, which cost $6, and salads, which cost $3. The table shows her marginal utility for each. (The numbers are hypothetical.)",
     blocks: [
       table(
         "Priya’s marginal utility",
@@ -179,7 +179,7 @@ export const writingQuizzes = [
         points: [
           [
             "Best combination",
-            "Earn the point for 3 wraps and 2 salads, because the last wrap and the last salad that she can afford give the most utility per dollar and the whole budget is spent.",
+            "Earn the point for 3 wraps and 2 salads, because the last wrap and the last salad that she can afford give the most utility per dollar and the entire budget is spent.",
           ],
         ],
         answer:
@@ -188,7 +188,7 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "The price of a wrap rises. Does Priya’s marginal utility per dollar from wraps rise, fall, or stay the same? Explain.",
+        ask: "The price of a wrap rises. Does Priya’s marginal utility per dollar from wraps rise, fall, or remain the same? Explain.",
         points: [
           [
             "Change in the ratio",
@@ -217,7 +217,7 @@ export const writingQuizzes = [
     errors: [
       "Comparing 48 with 24 without dividing by the prices.",
       "Choosing a combination that costs more than $24.",
-      "Stopping at $18 because the ratios are equal there. The rule also says to spend the whole budget.",
+      "Stopping at $18 because the ratios are equal there. The rule also says to spend the entire budget.",
     ],
   }),
 ];

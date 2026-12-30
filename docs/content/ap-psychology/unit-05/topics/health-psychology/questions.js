@@ -17,22 +17,25 @@ export const bank = build("5.1", [
     "coping",
     1,
     "easy",
-    "Ravi is worried about a class project, so he makes a list of tasks and starts on the first one. What is he using?",
+    "Ravi is worried about a class project, so he makes a list of tasks and starts on the first one. Which coping strategy is he using?",
     [
-      ["Emotion-focused coping", "He is working on the project and not on his feelings."],
+      [
+        "Emotion-focused coping",
+        "He is working on the project rather than on his feelings.",
+      ],
       ["Problem-focused coping", null],
       ["Tend-and-befriend", "He is not caring for others or looking for company."],
-      ["The alarm stage", "This is a reaction of the body and not a way of coping."],
+      ["The alarm stage", "This is a reaction of the body rather than a way of coping."],
     ],
     "A",
     "He deals with the cause of the stress by working on it.",
-    "Ask what the action is aimed at. A list of tasks is aimed at the project.",
+    "Determine what the action is aimed at. A list of tasks is aimed at the project.",
   ),
   question(
     "stress",
     1,
     "easy",
-    "A singer feels nervous energy before a concert, and it helps her perform well. What is this an example of?",
+    "A singer feels nervous energy before a concert, and it helps her perform well. Of which concept is this an example?",
     [
       ["Distress", "Distress harms and does not help."],
       ["An adverse childhood experience", "This is a serious stressor early in life."],
@@ -62,7 +65,7 @@ export const bank = build("5.1", [
     "coping",
     1,
     "medium",
-    "After her grandfather’s death, Nora cannot change what happened. She talks with friends about her sadness and listens to calm music. Which statement is most accurate?",
+    "After her grandfather’s death, Nora cannot change what happened. She talks with friends about her sadness and listens to calm music. Which of the following statements is most accurate?",
     [
       [
         "She is using problem-focused coping, because talking solves the problem.",
@@ -83,17 +86,17 @@ export const bank = build("5.1", [
     ],
     "A",
     "She works on her feelings. When the stressor cannot be removed, this can be the more helpful way.",
-    "Match the kind of coping with how much control the person has.",
+    "Match the type of coping with how much control the person has.",
   ),
   question(
     "stress",
     3,
     "medium",
-    "Based on the table, which conclusion is best supported?",
+    "Based on the table, which of the following conclusions is best supported?",
     [
       [
         "Stress causes colds, because the high-stress group had the most.",
-        "Stress was reported and not assigned, so cause is not shown.",
+        "Stress was reported rather than assigned, so cause is not shown.",
       ],
       ["People with more stress were more likely to develop a cold.", null],
       [
@@ -104,7 +107,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "The percent rises from 27% to 36% to 47% as reported stress rises.",
-    "All of them received the virus, but their stress was not controlled by the researchers. So this is a relationship.",
+    "All of them received the virus, but their stress was not controlled by the researchers. Therefore, this is a relationship.",
     colds,
   ),
   question(
@@ -113,11 +116,14 @@ export const bank = build("5.1", [
     "medium",
     "A new nurse works long shifts for months. At first she felt alert and worked fast. Lately she is always tired and has had three infections. Which change does this show?",
     [
-      ["From alarm to eustress", "Eustress is a helpful kind of stress and not a stage."],
+      [
+        "From alarm to eustress",
+        "Eustress is a helpful type of stress rather than a stage.",
+      ],
       ["From exhaustion to alarm", "Alarm comes first."],
       [
         "From tend-and-befriend to fight-or-flight",
-        "Nothing here shows caring for others as a response to stress.",
+        "The information provided does not show caring for others as a response to stress.",
       ],
       ["From resistance to exhaustion", null],
     ],
@@ -150,7 +156,7 @@ export const bank = build("5.1", [
     "A researcher believes that problem-focused coping lowers stress when people have control over a stressor. Which design would test this best?",
     [
       [
-        "Ask adults which kind of coping they prefer to use.",
+        "Ask adults which type of coping they prefer to use.",
         "A preference does not show an effect on stress.",
       ],
       [
@@ -158,16 +164,16 @@ export const bank = build("5.1", [
         "One case cannot show a general effect.",
       ],
       [
-        "Randomly assign people to learn one kind of coping for a task that they can control, and measure their stress.",
+        "Randomly assign people to learn one type of coping for a task that they can control, and measure their stress.",
         null,
       ],
       [
-        "Compare the stress of people who chose different kinds of coping in past years.",
+        "Compare the stress of people who chose different types of coping in past years.",
         "People who choose different kinds may differ in other ways as well.",
       ],
     ],
     "D",
-    "Random assignment makes the groups alike, so a difference in stress can be linked to the kind of coping.",
+    "Random assignment makes the groups alike, so a difference in stress can be linked to the type of coping.",
     "The claim is about an effect, so it needs an experiment.",
   ),
   question(

@@ -56,13 +56,13 @@ export const bank = build("1.4", [
     ],
     "D",
     "Both observers are in inertial frames, so both measure 10 m/s² downward.",
-    "What stays the same when you add a constant velocity?",
+    "What remains the same when you add a constant velocity?",
   ),
   question(
     "frames",
     3,
     "easy",
-    "Which of these is an inertial frame, or very nearly one?",
+    "Which of the following is an inertial frame, or very nearly one?",
     [
       ["A car that brakes for a red light", "It slows down, so it accelerates."],
       [
@@ -122,7 +122,7 @@ export const bank = build("1.4", [
     "adding",
     2,
     "hard",
-    "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway goes from one end to the other in the direction of motion, turns, and walks back against it. How long does the whole trip take?",
+    "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway travels from one end to the other in the direction of motion, turns, and walks back against it. How long does the entire trip take?",
     [
       ["60 s", "This uses 2.0 m/s both ways, as if the walkway did not move."],
       [
@@ -140,7 +140,7 @@ export const bank = build("1.4", [
     "acceleration",
     3,
     "hard",
-    "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Ignore air resistance. What does a person beside the road see?",
+    "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Air resistance is negligible. What does a person beside the road see?",
     [
       ["The ball follows an arc and lands back in the car.", null],
       [

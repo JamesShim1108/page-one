@@ -53,7 +53,7 @@ export const bank = build("5.2", [
     "demand",
     3,
     "medium",
-    "Self-checkout machines get much cheaper. They replace cashiers. What happens to the demand for cashiers?",
+    "Self-checkout machines become much cheaper. They replace cashiers. What happens to the demand for cashiers?",
     [
       [
         "It shifts right, because stores save money.",
@@ -77,7 +77,7 @@ export const bank = build("5.2", [
     "demand",
     3,
     "medium",
-    "Delivery bikes get cheaper, and each rider needs a bike. What happens to the demand for riders?",
+    "Delivery bikes become cheaper, and each rider needs a bike. What happens to the demand for riders?",
     [
       [
         "It shifts left, because bikes replace riders.",
@@ -128,7 +128,7 @@ export const bank = build("5.2", [
       ],
       ["It falls, because more people are willing to work there.", null],
       [
-        "It stays the same, because the work is the same.",
+        "It remains the same, because the work is the same.",
         "The working conditions are different.",
       ],
     ],
@@ -145,7 +145,7 @@ export const bank = build("5.2", [
       ["The wage rises, and the number is indeterminate.", null],
       [
         "The number rises, and the wage is indeterminate.",
-        "Look at which way each shift moves the wage.",
+        "Consider which way each shift moves the wage.",
       ],
       ["The wage falls, and the number is indeterminate.", "Both shifts raise the wage."],
       [

@@ -150,11 +150,11 @@ export const writingQuizzes = [
         points: [
           [
             "Falls, with a reason",
-            "Earn the point for saying that x gets smaller, because the depth of the hole below the surface shrinks and the water leaves more slowly.",
+            "Earn the point for saying that x becomes smaller, because the depth of the hole below the surface shrinks and the water leaves more slowly.",
           ],
         ],
         answer:
-          "x gets smaller. As the surface sinks, the depth H − y shrinks, so the water leaves more slowly. The time to fall stays the same.",
+          "x becomes smaller. As the surface sinks, the depth H − y shrinks, so the water leaves more slowly. The time to fall remains the same.",
         review: ["8.4", "torricelli", "Water from a hole"],
       },
     ],

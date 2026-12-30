@@ -191,7 +191,7 @@ export const bank = {
       choices: ["3", "2.5", "300", "1000"],
       correctAnswer: 3,
       explanation:
-        "The positions differ by 3 units, and each unit is a factor of 10. So the second quantity is 10³ = 1000 times as large: 10⁵/10² = 1000.",
+        "The positions differ by 3 units, and each unit is a factor of 10. Therefore, the second quantity is 10³ = 1000 times as large: 10⁵/10² = 1000.",
       sourceIds: ["ced", "ced-topic-2-9"],
       choiceExplanations: [
         "3 is the difference in positions, not the factor between the values.",

@@ -57,7 +57,7 @@ export const bank = build("6.5", [
     ],
     "B",
     "Epigenetic changes affect how genes are used without changing the order of the bases, and they can be undone.",
-    "Look for a change that leaves the sequence as it was.",
+    "Identify a change that leaves the sequence as it was.",
   ),
   question(
     "operon",
@@ -170,7 +170,7 @@ export const bank = build("6.5", [
     "When acetyl groups are added to histones, DNA is wound around them less tightly. Which effect on nearby genes is most likely?",
     [
       ["They are lost from the chromosome.", "Loosening does not remove DNA."],
-      ["Their codons change.", "The order of bases stays the same."],
+      ["Their codons change.", "The order of bases remains the same."],
       [
         "They are transcribed less.",
         "This is what happens when DNA is wound more tightly.",

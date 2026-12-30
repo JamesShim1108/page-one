@@ -20,7 +20,7 @@ export const bank = build("3.7", [
     "the-statistic",
     3,
     "easy",
-    "What does the test statistic z = 2.5 tell you?",
+    "What does the test statistic z = 2.5 indicate?",
     [
       ["p̂ is 2.5 standard deviations above the null value.", null],
       [
@@ -30,7 +30,7 @@ export const bank = build("3.7", [
       ["The p-value is 2.5%.", "The p-value is found from z."],
       [
         "The null hypothesis is 2.5 times as likely as the alternative.",
-        "z says nothing about how likely the hypotheses are.",
+        "z does not address how likely the hypotheses are.",
       ],
     ],
     "B",
@@ -59,7 +59,7 @@ export const bank = build("3.7", [
     "A test has H₀: p = 0.50. In a random sample of 100, p̂ = 0.58. What is z?",
     [
       ["0.08", "This is the difference before it is divided."],
-      ["0.8", "Divide by 0.05 and not by 0.10."],
+      ["0.8", "Divide by 0.05 rather than by 0.10."],
       ["1.16", "This is 0.58/0.50."],
       ["1.6", null],
     ],
@@ -71,7 +71,7 @@ export const bank = build("3.7", [
     "conclude",
     4,
     "medium",
-    "A test of whether more than 60% of a town’s voters favor a park has a p-value of 0.01. With α = 0.05, which conclusion is best?",
+    "A test of whether more than 60% of a town’s voters favor a park has a p-value of 0.01. With α = 0.05, which of the following conclusions is best?",
     [
       [
         "The test proves that 60% of voters favor the park.",
@@ -119,7 +119,7 @@ export const bank = build("3.7", [
     "conclude",
     4,
     "hard",
-    "A test of H₀: p = 0.30 against Hₐ: p ≠ 0.30 fails to reject at α = 0.05. Which statement must be true?",
+    "A test of H₀: p = 0.30 against Hₐ: p ≠ 0.30 fails to reject at α = 0.05. Which of the following statements must be true?",
     [
       ["p is equal to 0.30.", "Failing to reject does not prove the null."],
       ["p̂ is equal to 0.30.", "It is close enough but probably not equal."],

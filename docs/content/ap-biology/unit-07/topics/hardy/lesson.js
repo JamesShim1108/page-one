@@ -68,7 +68,7 @@ export const lesson = build("7.5", {
       [
         "Count the genotypes. Work out the allele frequencies. Then use them to find what you would expect, and compare.",
         table(
-          "1,000 moths (made up for practice)",
+          "1,000 moths (hypothetical data)",
           ["Genotype", "Observed", "Expected"],
           [
             ["AA", "360", "0.6² × 1,000 = 360"],

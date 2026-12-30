@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -412,7 +412,7 @@
     "modelResponse": "(a) The ratio of the sizes of the terms is (|x − 3|/2) · n/(n + 1), and its limit is |x − 3|/2. This is less than 1 when |x − 3| < 2, so 1 < x < 5. At x = 5, the series is Σ 1/n, the harmonic series, which diverges. At x = 1, it is Σ (−1)ⁿ/n, which converges by the alternating series test, because 1/n decreases to 0. The interval of convergence is 1 ≤ x < 5.\n\n(b) Differentiate term by term: n(x − 3)ⁿ⁻¹/(n · 2ⁿ) = (x − 3)ⁿ⁻¹/2ⁿ. So f′(x) = 1/2 + (x − 3)/4 + (x − 3)²/8 + ⋯ + (x − 3)ⁿ⁻¹/2ⁿ + ⋯.\n\n(c) a = 1/2 and r = (x − 3)/2, so f′(x) = (1/2)/(1 − (x − 3)/2) = 1/(2 − (x − 3)) = 1/(5 − x).",
     "alternateModel": "In (a), you can test the endpoints in either order, and you may call Σ 1/n a p-series with p = 1.",
     "commonErrors": [
-      "Leaving out the absolute value signs in the ratio.",
+      "Omitting the absolute value signs in the ratio.",
       "Stopping at 1 < x < 5. The endpoints are worth two points.",
       "Writing “converges at x = 1” with no test and no reason.",
       "Using a = 1 in part (c). The first term is 1/2."

@@ -38,7 +38,7 @@ export const bank = build("1.2", [
     "where-atoms-go",
     1,
     "easy",
-    "Nitrogen is needed to build which two kinds of molecules?",
+    "Nitrogen is needed to build which two types of molecules?",
     [
       [
         "Starch and structural proteins",
@@ -74,7 +74,7 @@ export const bank = build("1.2", [
     "where-atoms-go",
     4,
     "medium",
-    "Which claim about the samples is best supported by the table?",
+    "Which of the following claims about the samples is best supported by the table?",
     [
       [
         "Sample 1 must be DNA, and sample 2 must be a protein.",
@@ -92,7 +92,7 @@ export const bank = build("1.2", [
     ],
     "A",
     "Sulfur points to protein. Nitrogen with phosphorus points to a nucleic acid.",
-    "Look for S and P first. They separate protein from DNA.",
+    "Identify S and P first. They separate protein from DNA.",
     samples,
   ),
   question(
@@ -102,7 +102,7 @@ export const bank = build("1.2", [
     "A researcher wants to follow only the DNA of a virus made of DNA and protein. Which labeled element should she use?",
     [
       ["Carbon", "Carbon is in both DNA and protein."],
-      ["Sulfur", "Sulfur is in protein and not in DNA."],
+      ["Sulfur", "Sulfur is in protein rather than in DNA."],
       ["Phosphorus", null],
       ["Nitrogen", "Nitrogen is in both DNA and protein."],
     ],
@@ -122,7 +122,7 @@ export const bank = build("1.2", [
         "Taking in water from the pond",
         "Water has no phosphorus, and there is plenty of it.",
       ],
-      ["Adding sulfur to amino acids", "This needs sulfur and not phosphorus."],
+      ["Adding sulfur to amino acids", "This needs sulfur rather than phosphorus."],
     ],
     "B",
     "Every nucleotide has a phosphate group, so DNA cannot be copied without phosphorus.",
@@ -132,7 +132,7 @@ export const bank = build("1.2", [
     "where-atoms-go",
     1,
     "medium",
-    "Which feature of carbon makes it a good frame for large molecules?",
+    "Which feature of carbon makes it well suited to forming the framework of large molecules?",
     [
       [
         "It forms weak hydrogen bonds with other carbon atoms.",
@@ -150,17 +150,17 @@ export const bank = build("1.2", [
     ],
     "C",
     "Four bonds let a carbon atom join other carbons and still hold other atoms.",
-    "Think about how many neighbors one atom can hold at once.",
+    "Consider how many neighbors one atom can hold at once.",
   ),
   question(
     "tracing",
     6,
     "hard",
-    "Cells are grown with radioactive sulfur. Later, radioactivity is found in the cell’s enzymes but not in its DNA, starch, or fats. Which conclusion is best supported?",
+    "Cells are grown with radioactive sulfur. Later, radioactivity is found in the cell’s enzymes but not in its DNA, starch, or fats. Which of the following conclusions is best supported?",
     [
       [
         "Enzymes are the only new molecules that the cells were able to make.",
-        "The cells made others too. Those just do not contain sulfur.",
+        "The cells made others as well. Those just do not contain sulfur.",
       ],
       ["Enzymes contain sulfur, and the other three molecules do not.", null],
       [

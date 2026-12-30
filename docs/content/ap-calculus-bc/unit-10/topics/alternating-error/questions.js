@@ -5,7 +5,7 @@ export const bank = build("10.10", [
     "bound",
     1,
     "easy",
-    "You estimate Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² with its first three terms. What is the alternating series error bound?",
+    "The sum Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² is approximated by its first three terms. What is the alternating series error bound?",
     [
       ["1/9", "This is the last term that you used."],
       ["1/16", null],
@@ -20,9 +20,9 @@ export const bank = build("10.10", [
     "bound",
     3,
     "easy",
-    "When can you use the alternating series error bound?",
+    "Under what conditions does the alternating series error bound apply?",
     [
-      ["Whenever a series converges", "The signs have to alternate."],
+      ["Whenever a series converges", "The signs must alternate."],
       ["Whenever the terms go to 0", "They also have to alternate and decrease in size."],
       ["Only when you know the exact sum", "Then you would not need a bound."],
       ["When the series meets the alternating series test", null],
@@ -35,11 +35,11 @@ export const bank = build("10.10", [
     "bound",
     1,
     "medium",
-    "You estimate Σ[n = 0, ∞] (−1)ⁿ/n! with the terms for n = 0, 1, 2, and 3. What is the error bound?",
+    "The sum Σ[n = 0, ∞] (−1)ⁿ/n! is approximated by the terms for n = 0, 1, 2, and 3. What is the error bound?",
     [
       ["1/24", null],
       ["1/120", "This is the term for n = 5."],
-      ["1/4", "Take 4! and not 4."],
+      ["1/4", "Take 4! rather than 4."],
       ["1/6", "This is the term for n = 3, which you used."],
     ],
     "D",
@@ -53,7 +53,7 @@ export const bank = build("10.10", [
     "The sum of 1 − 1/4 + 1/9 − 1/16 + ⋯ is estimated by S₃ = 31/36. Is the estimate too high or too low?",
     [
       [
-        "Too low, because the terms are getting smaller",
+        "Too low, because the terms are becoming smaller",
         "The size of the terms does not decide this.",
       ],
       [

@@ -29,7 +29,7 @@ export const items = [
       ["7", "This is a, which comes from matching the x terms."],
       ["1/2", "The constant terms give 21 + 2b = 20, so b is negative."],
       ["−1/2", null],
-      ["41/2", "This adds 21 to 20, but it has to be subtracted."],
+      ["41/2", "This adds 21 to 20, but it must be subtracted."],
     ],
     near: "B",
     values: ["(20 - 3 * 7) / 2", ["7", "0.5", "-0.5", "20.5"]],
@@ -89,7 +89,7 @@ export const items = [
     acceptedAnswers: ["11"],
     compute: "4 + (-1 + 15) / 2",
     explanation:
-      "f(x) falls by 6 when x goes up by 3, so the slope is −2. From −1 down to −15 is 14, which takes 7 more steps: k = 4 + 7 = 11.",
+      "f(x) falls by 6 when x increases by 3, so the slope is −2. From −1 down to −15 is 14, which takes 7 more steps: k = 4 + 7 = 11.",
   }),
   choice("006", "linear-functions", "hard", {
     stem: "A candle that is 9 inches tall burns at a constant rate and is 6.6 inches tall after 3 hours. A second candle, 7 inches tall, is lit at the same time and burns at half that rate. After how many hours are the candles the same height?",
@@ -97,7 +97,7 @@ export const items = [
       ["5", null],
       ["2.5", "This uses the rate of the first candle, 0.8, for the gap between them."],
       ["11.25", "This is the time in which the first candle burns up."],
-      ["7.8", "This is 9 − 0.4(3), a height and not a time."],
+      ["7.8", "This is 9 − 0.4(3), a height rather than a time."],
     ],
     near: "B",
     values: ["(9 - 7) / ((9 - 6.6) / 3 / 2)", ["5", "2.5", "11.25", "7.8"]],
@@ -127,9 +127,9 @@ export const items = [
   choice("009", "linear-inequalities", "medium", {
     stem: "A print shop charges $45 to set up a job and $0.60 for each flyer. A club needs at least 250 flyers and can spend at most $300. Which inequality gives all possible numbers of flyers, n, that the club can order?",
     options: [
-      ["n ≤ 425", "This leaves out that the club needs at least 250."],
+      ["n ≤ 425", "This omits that the club needs at least 250."],
       ["250 ≤ n ≤ 425", null],
-      ["250 ≤ n ≤ 500", "This leaves out the $45 for the setup."],
+      ["250 ≤ n ≤ 500", "This omits the $45 for the setup."],
       ["250 ≤ n ≤ 575", "This adds the $45 to the budget."],
     ],
     near: "C",
@@ -142,7 +142,7 @@ export const items = [
     acceptedAnswers: ["5"],
     compute: "(12 + 3) / 3",
     explanation:
-      "y has to be at least 2x − 3 and at most 12 − x. Such a y exists only if 2x − 3 ≤ 12 − x, or x ≤ 5.",
+      "y must be at least 2x − 3 and at most 12 − x. Such a y exists only if 2x − 3 ≤ 12 − x, or x ≤ 5.",
   }),
 
   // ---------- Advanced math ----------
@@ -164,7 +164,7 @@ export const items = [
     acceptedAnswers: ["10"],
     compute: "3 - 1 + 3 * 2 + 2",
     explanation:
-      "With the common denominator, the top is 3(x + 2) − (x − 2) = 2x + 8. So a = 2 and b = 8.",
+      "With the common denominator, the top is 3(x + 2) − (x − 2) = 2x + 8. Therefore, a = 2 and b = 8.",
   }),
   choice("013", "nonlinear-equations", "medium", {
     stem: "What is the product of the solutions to the equation |2x − 5| = 11?",
@@ -265,7 +265,7 @@ export const items = [
     stem: "A recipe for 12 muffins uses 2.25 cups of flour. At this rate, how many cups of flour are needed for 20 muffins?",
     options: [
       ["10.25", "This adds 8 cups because there are 8 more muffins."],
-      ["1.35", "This multiplies by 12/20 and not by 20/12."],
+      ["1.35", "This multiplies by 12/20 rather than by 20/12."],
       ["4.5", "This is the amount for 24 muffins."],
       ["3.75", null],
     ],
@@ -372,7 +372,7 @@ export const items = [
       ],
     },
     options: [
-      ["28", "This leaves out the 5 centimeters at the start."],
+      ["28", "This omits the 5 centimeters at the start."],
       ["33", null],
       [
         "29",
@@ -465,7 +465,7 @@ export const items = [
     options: [
       [
         "Group 1 will have the smaller margin of error, because it is easier to ask fewer people with care.",
-        "The margin of error comes from the size of the sample and not from the work of asking.",
+        "The margin of error comes from the size of the sample rather than from the work of asking.",
       ],
       [
         "The margins of error will be equal, because both samples are random.",
@@ -543,8 +543,8 @@ export const items = [
     options: [
       ["18π", null],
       ["36π", "This is the volume of the ball."],
-      ["54π", "This is the volume of the whole cylinder."],
-      ["9π", "This takes the height of the cylinder as 5 and not as 6."],
+      ["54π", "This is the volume of the entire cylinder."],
+      ["9π", "This takes the height of the cylinder as 5 rather than as 6."],
     ],
     near: "B",
     values: [
@@ -602,7 +602,7 @@ export const items = [
     options: [
       ["0.16", "This multiplies 2 by 0.08."],
       ["25", null],
-      ["12.5", "This is 1/0.08 and leaves out the rise of 2 feet."],
+      ["12.5", "This is 1/0.08 and omits the rise of 2 feet."],
       ["16", "Divide 2 by 0.08, and do not multiply 2 by 8."],
     ],
     near: "C",
@@ -620,7 +620,7 @@ export const items = [
   choice("041", "circles", "medium", {
     stem: "A circle in the xy-plane has its center at (4, −1) and passes through the point (7, 3). Which equation represents the circle?",
     options: [
-      ["(x − 4)² + (y + 1)² = 5", "The right side has to be the square of the radius."],
+      ["(x − 4)² + (y + 1)² = 5", "The right side must be the square of the radius."],
       ["(x + 4)² + (y − 1)² = 25", "The center of this circle is (−4, 1)."],
       ["(x − 4)² + (y + 1)² = 25", null],
       ["(x − 7)² + (y − 3)² = 25", "This circle has its center at the given point."],
@@ -633,7 +633,7 @@ export const items = [
       choicePoints: { A: [4, -1, 5], B: [-4, 1, 25], C: [4, -1, 25], D: [7, 3, 25] },
     },
     explanation:
-      "The radius is the distance from (4, −1) to (7, 3): √(3² + 4²) = 5. So the right side is 25.",
+      "The radius is the distance from (4, −1) to (7, 3): √(3² + 4²) = 5. Therefore, the right side is 25.",
   }),
   typed("042", "circles", "hard", {
     stem: "A circle has a radius of 17. A chord of the circle is 30 units long. What is the distance from the center of the circle to the chord?",

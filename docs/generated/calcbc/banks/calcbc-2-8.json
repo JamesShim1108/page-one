@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -328,7 +328,7 @@
         "The power rule does not apply when the exponent is a variable."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "After you differentiate x, switch and differentiate eˣ too.",
+      "distinguisher": "After you differentiate x, switch and differentiate eˣ as well.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -388,7 +388,7 @@
         "The derivative of cos x is −sin x, which is 0 at x = 0."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The question asks for the slope, so evaluate y′ and not y.",
+      "distinguisher": "The question asks for the slope, so evaluate y′ rather than y.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

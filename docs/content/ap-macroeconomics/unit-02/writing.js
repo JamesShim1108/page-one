@@ -47,7 +47,7 @@ export const writingQuizzes = [
         ],
         answer:
           "700 + 180 + 210 + (100 − 140) = $1,050 billion. Transfer payments are left out.",
-        review: ["2.1", "spending", "Four kinds of spending"],
+        review: ["2.1", "spending", "Four types of spending"],
       },
       {
         id: "a2",
@@ -105,7 +105,7 @@ export const writingQuizzes = [
           ],
         ],
         answer: "10% − 6% = 4%.",
-        review: ["2.3", "types", "Three kinds of unemployment"],
+        review: ["2.3", "types", "Three types of unemployment"],
       },
       {
         id: "c1",
@@ -122,7 +122,7 @@ export const writingQuizzes = [
       },
       {
         id: "d1",
-        ask: "A worker in Marlow earned $20 an hour in 2029 and earns $20.60 in 2030. Did his real wage rise, fall, or stay the same? Explain with numbers.",
+        ask: "A worker in Marlow earned $20 an hour in 2029 and earns $20.60 in 2030. Did his real wage rise, fall, or remain the same? Explain with numbers.",
         points: [
           [
             "Real wage",
@@ -162,7 +162,7 @@ export const writingQuizzes = [
     headline: "Build a price index, and say where it goes wrong.",
     kind: "Short question",
     prompt:
-      "A typical student buys 10 lunches and 2 books each month. The base year is 2028. (The numbers are made up for practice.)",
+      "A typical student buys 10 lunches and 2 books each month. The base year is 2028. (The numbers are hypothetical.)",
     blocks: [
       table(
         "Prices",

@@ -27,13 +27,13 @@ export const items = [
     options: [
       ["4", "This is the value of a."],
       ["−16", null],
-      ["16", "The left side has −4a, so b has to be negative."],
+      ["16", "The left side has −4a, so b must be negative."],
       ["−4", "This uses the −4 without multiplying it by a."],
     ],
     near: "C",
     values: ["-4 * (12 / 3)", ["4", "-16", "16", "-4"]],
     explanation:
-      "Both sides have to be the same expression. From 3a = 12, a = 4. Then b = −4a = −16.",
+      "Both sides must be the same expression. From 3a = 12, a = 4. Then b = −4a = −16.",
   }),
   typed("003", "linear-equations-two", "medium", {
     stem: "Line p passes through the points (−3, 11) and (5, −5). Line q is perpendicular to line p. What is the slope of line q?",
@@ -48,7 +48,7 @@ export const items = [
       ["(6, 0)", "This is the x-intercept of line k."],
       ["(10, 0)", "This moves the line 4 units to the right."],
       ["(22/5, 0)", null],
-      ["(38/5, 0)", "This moves the line down 4 units and not up."],
+      ["(38/5, 0)", "This moves the line down 4 units rather than up."],
     ],
     near: "D",
     verification: {
@@ -65,8 +65,8 @@ export const items = [
     options: [
       ["h(t) = 21 − 2t", "21 centimeters is its height two hours after it was lit."],
       ["h(t) = 25 − 2t", null],
-      ["h(t) = 25 − 6t", "It lost 6 centimeters in three hours and not in one."],
-      ["h(t) = 27 − 3t", "This fits the first height and not the second."],
+      ["h(t) = 25 − 6t", "It lost 6 centimeters in three hours rather than in one."],
+      ["h(t) = 27 − 3t", "This fits the first height rather than the second."],
     ],
     near: "A",
     verification: {
@@ -83,7 +83,7 @@ export const items = [
     acceptedAnswers: ["-3"],
     compute: "9 - 3 * (12 / 3)",
     explanation:
-      "From x = 6 to x = 9, f goes up by 12, so the slope is 12/3 = 4. From x = 4 back to x = 1, f goes down by 3(4) = 12, so f(1) = 9 − 12 = −3.",
+      "From x = 6 to x = 9, f increases by 12, so the slope is 12/3 = 4. From x = 4 back to x = 1, f decreases by 3(4) = 12, so f(1) = 9 − 12 = −3.",
   }),
   choice("007", "linear-systems", "medium", {
     stem: "A theater sold 340 tickets for a play. Adult tickets cost $14, and student tickets cost $8. The theater took in $3,950. How many student tickets were sold?",
@@ -103,7 +103,7 @@ export const items = [
     acceptedAnswers: ["-10"],
     compute: "6 * 15 / -9",
     explanation:
-      "The lines have to be parallel, so k/6 = 15/(−9). This gives k = −10. The constants are not in the same ratio, so the lines do not coincide.",
+      "The lines must be parallel, so k/6 = 15/(−9). This gives k = −10. The constants are not in the same ratio, so the lines do not coincide.",
   }),
   choice("009", "linear-inequalities", "medium", {
     stem: "A phone plan costs $25 a month plus $0.08 for each minute of calls. Another plan costs $40 a month with no charge for calls. For how many minutes of calls, m, does the first plan cost less than the second?",
@@ -135,7 +135,7 @@ export const items = [
     stem: "Which expression is equivalent to 12x³y − 27xy³?",
     options: [
       ["3xy(2x − 3y)²", "Squaring would give a middle term, −36x²y²."],
-      ["3xy(4x − 9y)", "This leaves out one x and one y in the parentheses."],
+      ["3xy(4x − 9y)", "This omits one x and one y in the parentheses."],
       ["3xy(2x + 3y)(2x − 3y)", null],
       ["(6xy − 9y)(2x² + 3y²)", "Multiplied out, this gives four terms."],
     ],
@@ -160,7 +160,7 @@ export const items = [
       ["x^(5/2)", "This multiplies the exponents 5/3 and 3/2."],
       ["x^(19/6)", null],
       ["x^(8/5)", "This adds the tops and adds the bottoms."],
-      ["x^(21/10)", "This turns each fraction upside down before adding."],
+      ["x^(21/10)", "This inverts each fraction before adding."],
     ],
     near: "A",
     values: ["5 / 3 + 3 / 2", ["5 / 2", "19 / 6", "8 / 5", "21 / 10"]],
@@ -214,7 +214,7 @@ export const items = [
     near: "D",
     verification: idea("C"),
     explanation:
-      "When t = 0, h(0) = 5. So the ball leaves the hand at a height of 5 feet.",
+      "When t = 0, h(0) = 5. Therefore, the ball leaves the hand at a height of 5 feet.",
   }),
   typed("017", "nonlinear-functions", "hard", {
     stem: "The function g is defined by g(x) = a · bˣ, where a and b are positive constants. If g(2) = 12 and g(5) = 324, what is the value of g(3)?",
@@ -226,7 +226,7 @@ export const items = [
   choice("018", "nonlinear-functions", "hard", {
     stem: "The function f(x) = 3(x − 2)² − 48 is graphed in the xy-plane. What is the sum of the x-coordinates of the points where the graph crosses the x-axis?",
     options: [
-      ["−4", "The graph is centered on x = 2 and not on x = −2."],
+      ["−4", "The graph is centered on x = 2 rather than on x = −2."],
       ["8", "This is the distance between the two points."],
       ["2", "This is the average of the two x-coordinates."],
       ["4", null],
@@ -276,7 +276,7 @@ export const items = [
     acceptedAnswers: ["120"],
     compute: "R(90 * 100 * 100, 125 * 60)",
     explanation:
-      "The start is multiplied by 1.25 and then by 0.60, which is 0.75 in all. So the start is 90/0.75 = 120.",
+      "The start is multiplied by 1.25 and then by 0.60, which is 0.75 in all. Therefore, the start is 90/0.75 = 120.",
   }),
   choice("023", "one-variable-data", "medium", {
     stem: "The table shows the number of books read by 15 students last month. What is the median number of books?",
@@ -296,7 +296,7 @@ export const items = [
       ["2", null],
       ["2.4", "This is the average of 0, 1, 2, 3, and 6."],
       ["3", "This is the middle of the second column."],
-      ["1", "This is one of the two most common values and not the middle one."],
+      ["1", "This is one of the two most common values rather than the middle one."],
     ],
     near: "D",
     values: ["2", ["2", "2.4", "3", "1"]],
@@ -440,7 +440,7 @@ export const items = [
     near: "B",
     verification: idea("D"),
     explanation:
-      "With a random choice from the whole list, every worker has the same chance of being asked.",
+      "With a random choice from the entire list, every worker has the same chance of being asked.",
   }),
   choice("032", "statistical-claims", "hard", {
     stem: "Researchers asked for volunteers at one hospital and assigned 200 of them at random to take a new medicine or a pill with no medicine. After a month, those who took the medicine slept longer, on average, and the difference was too large to be explained by chance. Which conclusion is best supported?",
@@ -456,7 +456,7 @@ export const items = [
       ],
       [
         "Everyone who took the medicine slept longer than everyone who did not.",
-        "The result is about averages.",
+        "The result concerns averages.",
       ],
     ],
     near: "B",
@@ -505,10 +505,10 @@ export const items = [
   choice("036", "circles", "hard", {
     stem: "In a circle with center O, minor arc AB has a length of 6π, and the measure of angle AOB is 75°. What is the area of the circle?",
     options: [
-      ["28.8π", "This is the circumference and not the area."],
+      ["28.8π", "This is the circumference rather than the area."],
       ["207.36π", null],
-      ["829.44π", "This squares the diameter and not the radius."],
-      ["43.2π", "This is the area of the sector and not of the whole circle."],
+      ["829.44π", "This squares the diameter rather than the radius."],
+      ["43.2π", "This is the area of the sector rather than of the entire circle."],
     ],
     near: "C",
     values: ["(6 * 360 / 75 / 2) ** 2", ["28.8", "207.36", "829.44", "43.2"]],

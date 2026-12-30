@@ -35,7 +35,7 @@ export const bank = build("6.1", [
     ],
     "C",
     "Coal, oil, gas, and uranium do not refill on a human time scale.",
-    "Think about supply and not about pollution.",
+    "Think about supply rather than about pollution.",
   ),
   question(
     "two",
@@ -50,7 +50,7 @@ export const bank = build("6.1", [
     ],
     "A",
     "Wind, sunlight, and heat from the Earth are refilled naturally.",
-    "Look for a source in each list that is mined or pumped.",
+    "Identify a source in each list that is mined or pumped.",
   ),
   question(
     "care",
@@ -63,14 +63,11 @@ export const bank = build("6.1", [
         "It makes electricity from steam.",
         "Geothermal plants do too, and they are renewable.",
       ],
-      [
-        "It is used in only a few countries.",
-        "This has nothing to do with being renewable.",
-      ],
+      ["It is used in only a few countries.", "This is unrelated to being renewable."],
       ["Its power plants wear out after some years.", "All power plants do."],
     ],
     "D",
-    "“Renewable” is about the supply of the source and not about its emissions.",
+    "“Renewable” is about the supply of the source rather than about its emissions.",
     "What does a nuclear plant use as fuel?",
   ),
   question(
@@ -81,7 +78,7 @@ export const bank = build("6.1", [
     [
       [
         "When it is burned in a stove and not in a fireplace",
-        "The kind of fire does not matter.",
+        "The type of fire does not matter.",
       ],
       ["When it is dried before it is burned", "Drying wood helps it to burn well."],
       ["When it is cut faster than the forest grows", null],
@@ -97,7 +94,7 @@ export const bank = build("6.1", [
     "medium",
     "What share of this state’s electricity comes from renewable sources?",
     [
-      ["21%", "This leaves out hydroelectric power."],
+      ["21%", "This omits hydroelectric power."],
       ["72%", "This is the nonrenewable share."],
       ["50%", "This counts nuclear power, which is nonrenewable."],
       ["28%", null],
@@ -111,7 +108,7 @@ export const bank = build("6.1", [
     "two",
     5,
     "medium",
-    "Which statement about the table is correct?",
+    "Which of the following statements about the table is correct?",
     [
       ["Most of the electricity comes from coal.", "Coal supplies 12%."],
       ["Half of the electricity comes from fossil fuels.", null],
@@ -142,13 +139,13 @@ export const bank = build("6.1", [
     ],
     "D",
     "However many panels we build, the same sunlight arrives. A forest shrinks if it is cut too fast.",
-    "Which supply gets smaller when people use more?",
+    "Which supply becomes smaller when people use more?",
   ),
   question(
     "care",
     7,
     "hard",
-    "A country plans to replace all of its coal plants with nuclear plants. Which claim about the plan is accurate?",
+    "A country plans to replace all of its coal plants with nuclear plants. Which of the following claims about the plan is accurate?",
     [
       ["It would cut carbon emissions.", null],
       [
@@ -156,7 +153,7 @@ export const bank = build("6.1", [
         "Nuclear plants also release warm water.",
       ],
       ["It would make the country’s electricity renewable.", "Uranium is not renewable."],
-      ["It would use no fuel from mines.", "Uranium has to be mined."],
+      ["It would use no fuel from mines.", "Uranium must be mined."],
     ],
     "C",
     "Nuclear power is low in carbon and nonrenewable. Both halves matter.",

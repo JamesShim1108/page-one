@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "description": "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
     "quizzes": [
       {
         "id": "psych-3-practice",
@@ -231,7 +231,7 @@
     "summary": "How one event comes to signal another, and why a song can make you hungry."
   },
   "framework": null,
-  "contentRevision": "f05e058f1e183c9c",
+  "contentRevision": "c721509e95bc5474",
   "questions": [
     {
       "id": "psych-3-7-q01",
@@ -239,7 +239,7 @@
       "concept": "the-four-parts",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A cat runs to the kitchen when it hears a can opener, because the sound has always come before food. What is the sound of the can opener?",
+      "prompt": "A cat runs to the kitchen when it hears a can opener because the sound has always preceded food. What is the sound of the can opener?",
       "choices": [
         "The unconditioned stimulus",
         "The conditioned stimulus",
@@ -255,7 +255,7 @@
         "This is the natural response to the food."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask whether the cat had to learn it. A kitten does not run to a can opener the first time.",
+      "distinguisher": "Determine whether the cat had to learn it. A kitten does not run to a can opener the first time.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -299,7 +299,7 @@
       "concept": "similar-signals",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "After being stung by a bee, Eli is afraid of flies, wasps, and beetles too. What does this show?",
+      "prompt": "After being stung by a bee, Eli is afraid of flies, wasps, and beetles as well. What does this demonstrate?",
       "choices": [
         "Generalization",
         "Discrimination",
@@ -312,7 +312,7 @@
         "He responds with fear to insects that are similar to a bee.",
         "Discrimination would mean that he fears only bees.",
         "His fear has spread and has not faded.",
-        "His response is not getting weaker with repetition."
+        "His response is not becoming weaker with repetition."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Generalization spreads to similar things. Discrimination tells them apart.",
@@ -359,7 +359,7 @@
       "concept": "emotion-and-biology",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Raj ate a new kind of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this show best?",
+      "prompt": "Raj ate a new type of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this demonstrate best?",
       "choices": [
         "Higher-order conditioning",
         "Biological preparedness",
@@ -405,7 +405,7 @@
         "The response grows until trial 8 and then fades, which is what happens when the food no longer follows the tone."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for the turning point. Extinction begins when the pairing stops and not when the response reaches 0.",
+      "distinguisher": "Identify the turning point. Extinction begins when the pairing stops rather than when the response reaches 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -445,7 +445,7 @@
       "concept": "emotion-and-biology",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this show?",
+      "prompt": "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this demonstrate?",
       "choices": [
         "Habituation",
         "Extinction of a conditioned response",
@@ -475,7 +475,7 @@
       "concept": "emotion-and-biology",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "A therapist helps a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room, and then a little closer each day. Which process is the therapist using?",
+      "prompt": "A therapist treats a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room and then gradually closer each day. Which process is the therapist using?",
       "choices": [
         "Acquisition of a new fear",
         "Higher-order conditioning",
@@ -505,7 +505,7 @@
       "concept": "similar-signals",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which statement is correct?",
+      "prompt": "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which of the following statements is correct?",
       "choices": [
         "The light is an unconditioned stimulus.",
         "The tone acted in place of the unconditioned stimulus.",
@@ -545,13 +545,13 @@
       "correctAnswer": 3,
       "explanation": "Spontaneous recovery could not happen if nothing of the learning were left.",
       "choiceExplanations": [
-        "This is about the speed of extinction and not about whether learning is erased.",
+        "This concerns the speed of extinction rather than whether learning is erased.",
         "This would suggest that the learning was erased.",
-        "This tells us nothing about the first animal.",
+        "This indicates nothing about the first animal.",
         "Spontaneous recovery could not happen if nothing of the learning were left."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for evidence that something remained in the same animal.",
+      "distinguisher": "Identify evidence that something remained in the same animal.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

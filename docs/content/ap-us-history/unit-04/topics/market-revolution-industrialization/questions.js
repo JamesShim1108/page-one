@@ -20,7 +20,7 @@ export const bank = topicBank("4.5", [
       ],
       [
         "a federal policy that set the prices and wages paid in each state's industries",
-        "Prices and wages were set in markets and not by federal policy.",
+        "Prices and wages were set in markets rather than by federal policy.",
       ],
       [
         "a political movement that demanded the end of all tariffs on imported manufactured goods",
@@ -229,11 +229,11 @@ export const bank = topicBank("4.5", [
       ],
       [
         "making each product unique so that craftsmen could set high prices for their goods",
-        "Interchangeable parts made products standard and not unique.",
+        "Interchangeable parts made products standard rather than unique.",
       ],
       [
         "replacing paper currency with metal coins that were accepted in every state",
-        "Interchangeable parts concerned manufacturing and had nothing to do with currency.",
+        "Interchangeable parts concerned manufacturing and did not relate to currency.",
       ],
     ],
     why: "Standardized parts made it possible to manufacture goods in quantity and to replace broken pieces.",

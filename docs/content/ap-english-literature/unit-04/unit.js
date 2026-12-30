@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 42–49% with Units 1 and 7",
   status: "ready",
   description:
-    "Read Hawthorne, Poe, Maupassant, and Woolf. Find what divides two people, how a place makes a mood, and what a narrator lets slip.",
+    "Read Hawthorne, Poe, Maupassant, and Woolf. Analyze conflict between characters, the relationship between setting and mood, and what a narrator reveals unintentionally.",
   quizzes: [
     {
       id: "lit-4-practice",

@@ -71,7 +71,7 @@ export const bank = topicBank("5.11", [
       ],
       [
         "They were paid wages that were too low to allow them to buy a farm",
-        "Sharecroppers received a share of the crop and not wages.",
+        "Sharecroppers received a share of the crop rather than wages.",
       ],
       [
         "The Freedmen's Bureau charged them high interest on money lent for seed",
@@ -232,7 +232,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Hayes calls local self-government “the imperative necessity” and says that only a government that “maintains inviolate the rights of all is a true self-government.”",
-    d: "The army choice is close because troops were still in some Southern states, but Hayes calls for self-government and not for continued military rule.",
+    d: "The army choice is close because troops were still in some Southern states, but Hayes calls for self-government rather than for continued military rule.",
     stim: excerpts.hayesInaugural,
   },
   {

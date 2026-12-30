@@ -10,7 +10,7 @@ export const bank = build("5.4", [
       ["rate = k[ClO][O₂]", "These are the products."],
       ["rate = k[Cl][O₃]", null],
       ["rate = k[Cl]²[O₃]", "Only one Cl takes part."],
-      ["rate = k[O₃]", "Both reactants have to meet."],
+      ["rate = k[O₃]", "Both reactants must meet."],
     ],
     "A",
     "In an elementary reaction, the coefficients of the reactants are the orders.",
@@ -38,9 +38,9 @@ export const bank = build("5.4", [
     "What is the rate law for the elementary reaction 2 NO₂ → NO₃ + NO?",
     [
       ["rate = k[NO₂]²", null],
-      ["rate = 2k[NO₂]", "The coefficient is an exponent and not a factor."],
+      ["rate = 2k[NO₂]", "The coefficient is an exponent rather than a factor."],
       ["rate = k[NO₃][NO]", "These are the products."],
-      ["rate = k[NO₂]", "Two molecules have to meet."],
+      ["rate = k[NO₂]", "Two molecules must meet."],
     ],
     "B",
     "The coefficient 2 becomes the order.",
@@ -54,7 +54,7 @@ export const bank = build("5.4", [
     [
       [
         "Three particles always have too little energy.",
-        "The problem is meeting and not energy.",
+        "The problem is meeting rather than energy.",
       ],
       [
         "Three particles break the law of conservation of mass.",
@@ -71,19 +71,19 @@ export const bank = build("5.4", [
     "one-step",
     4,
     "medium",
-    "For which reaction can you write the rate law without any data?",
+    "For which reaction can the rate law be written without experimental data?",
     [
       [
         "The overall reaction 2 N₂O₅ → 4 NO₂ + O₂",
         "The orders of an overall reaction come from data.",
       ],
-      ["The combustion CH₄ + 2 O₂ → CO₂ + 2 H₂O", "It happens in many steps."],
+      ["The combustion CH₄ + 2 O₂ → CO₂ + 2 H₂O", "It occurs in many steps."],
       ["Any reaction with a balanced equation", "A balanced equation is not enough."],
       ["The elementary step NO₃ + CO → NO₂ + CO₂", null],
     ],
     "A",
     "For an elementary step, the equation shows the real collision.",
-    "Which one happens in a single step?",
+    "Which one occurs in a single step?",
   ),
   question(
     "one-step",
@@ -94,7 +94,7 @@ export const bank = build("5.4", [
       ["It doubles.", "Each change doubles the rate."],
       ["It is multiplied by 4.", null],
       ["It does not change.", "The rate depends on both concentrations."],
-      ["It is multiplied by 8.", "The overall order is 2 and not 3."],
+      ["It is multiplied by 8.", "The overall order is 2 rather than 3."],
     ],
     "C",
     "rate = k[A][B], and 2 × 2 = 4.",
@@ -119,9 +119,9 @@ export const bank = build("5.4", [
     "one-step",
     6,
     "hard",
-    "An experiment shows that rate = k[A][B] for the reaction 2 A + B → C. What does this show?",
+    "An experiment shows that rate = k[A][B] for the reaction 2 A + B → C. What does this demonstrate?",
     [
-      ["The reaction happens in more than one step.", null],
+      ["The reaction occurs in more than one step.", null],
       ["The equation is not balanced.", "A rate law cannot show this."],
       ["B is a catalyst.", "B is a reactant in the equation."],
       ["The reaction is elementary.", "Then the rate would be k[A]²[B]."],

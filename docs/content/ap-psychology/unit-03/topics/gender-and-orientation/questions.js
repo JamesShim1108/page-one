@@ -31,17 +31,17 @@ export const bank = build("3.3", [
     "socialization",
     1,
     "easy",
-    "A community expects boys to play sports and girls to help in the kitchen. What is this an example of?",
+    "A community expects boys to play sports and girls to help in the kitchen. Of which concept is this an example?",
     [
       ["Sexual orientation", "This refers to attraction."],
       [
         "Biological sex",
-        "These are expectations about behavior and not biological traits.",
+        "These are expectations about behavior rather than biological traits.",
       ],
       ["Gender roles", null],
       [
         "Gender identity",
-        "Identity is a person’s own sense, and not a community’s expectation.",
+        "Identity is a person’s own sense, not a community’s expectation.",
       ],
     ],
     "D",
@@ -52,14 +52,14 @@ export const bank = build("3.3", [
     "four-terms",
     1,
     "easy",
-    "Which statement about gender identity and sexual orientation is accurate?",
+    "Which of the following statements about gender identity and sexual orientation is accurate?",
     [
       [
         "They are two different names for exactly the same thing.",
-        "One is about the self, and the other is about attraction.",
+        "One concerns the self, and the other concerns attraction.",
       ],
       [
-        "Knowing one tells you the other.",
+        "Knowing one indicates the other.",
         "They are separate, so neither can be worked out from the other.",
       ],
       [
@@ -89,12 +89,12 @@ export const bank = build("3.3", [
       ],
       [
         "Leo has reached a new stage of puberty.",
-        "Nothing here is about physical changes.",
+        "Nothing here concerns physical changes.",
       ],
     ],
     "A",
     "Praise from others makes a behavior more likely. This is one way in which children learn what people around them value.",
-    "Look at what happened after the behavior, and whether the behavior increased.",
+    "Consider what happened after the behavior, and whether the behavior increased.",
   ),
   question(
     "socialization",
@@ -118,7 +118,7 @@ export const bank = build("3.3", [
     "socialization",
     3,
     "medium",
-    "In the study shown in the table, the same baby was introduced to some parents as a girl and to others as a boy. Which statement do the data support?",
+    "In the study shown in the table, the same baby was introduced to some parents as a girl and to others as a boy. Which of the following statements do the data support?",
     [
       [
         "Babies prefer toys that match their sex.",
@@ -161,7 +161,7 @@ export const bank = build("3.3", [
     ],
     "D",
     "Keeping the baby the same holds other factors constant, so the label is the only planned difference.",
-    "Ask what could confuse the results if two different babies were used.",
+    "Determine what could confuse the results if two different babies were used.",
     toys,
   ),
   question(
@@ -172,18 +172,18 @@ export const bank = build("3.3", [
     [
       ["Gender role", "Expectations about behavior do not exist before birth."],
       ["Gender identity", "A person reports this later in life."],
-      ["Sexual orientation", "This is about attraction."],
+      ["Sexual orientation", "This concerns attraction."],
       ["Biological sex", null],
     ],
     "A",
     "Chromosomes, hormones, and anatomy are biological traits, which is how psychologists use the word “sex.”",
-    "Match the kind of evidence with the term. Hormones are biological.",
+    "Match the type of evidence with the term. Hormones are biological.",
   ),
   question(
     "socialization",
     3,
     "hard",
-    "On a spatial test, group A has a mean of 52 and group B has a mean of 50. The standard deviation in each group is 10. Which conclusion is most accurate?",
+    "On a spatial test, group A has a mean of 52 and group B has a mean of 50. The standard deviation in each group is 10. Which of the following conclusions is most accurate?",
     [
       [
         "Everyone in group A scores higher on the test than everyone in group B.",
@@ -215,7 +215,7 @@ export const bank = build("3.3", [
       ],
       [
         "Children in one culture develop language in similar stages.",
-        "This is about language and not about gender roles.",
+        "This concerns language rather than gender roles.",
       ],
       [
         "Jobs seen as men’s work in one culture are seen as women’s work in another.",

@@ -9,7 +9,7 @@ export const bank = build("8.9", [
     [
       ["∫[a, b] (f(x))² dx", "This gives square slices. Each slice here is a circle."],
       ["π ∫[a, b] (f(x))² dx", null],
-      ["π ∫[a, b] f(x) dx", "The radius has to be squared."],
+      ["π ∫[a, b] f(x) dx", "The radius must be squared."],
       ["2π ∫[a, b] f(x) dx", "This adds up distances around circles."],
     ],
     "A",
@@ -24,7 +24,7 @@ export const bank = build("8.9", [
     [
       ["9π/2", "This does not square the radius."],
       ["27π", "This is a cylinder. The cone inside it has a third of the volume."],
-      ["9", "This leaves out π."],
+      ["9", "This omits π."],
       ["9π", null],
     ],
     "C",
@@ -55,7 +55,7 @@ export const bank = build("8.9", [
       ["8π", "This starts at x = 0."],
       ["14π/3", "This is π times the integral of √x, and the radius was not squared."],
       ["15π/2", null],
-      ["15/2", "This leaves out π."],
+      ["15/2", "This omits π."],
     ],
     "A",
     "The integral of πx from 1 to 4 is π(16 − 1)/2 = 15π/2.",
@@ -67,9 +67,9 @@ export const bank = build("8.9", [
     "medium",
     "For the region between y = x², the y-axis, and y = 4 (for x ≥ 0), revolved around the y-axis, what is the volume?",
     [
-      ["16π/3", "This is π times the integral of √y, and √y has to be squared."],
+      ["16π/3", "This is π times the integral of √y, and √y must be squared."],
       ["32π/5", "This is for the region under the curve revolved around the x-axis."],
-      ["64π/3", "This squares y and not √y."],
+      ["64π/3", "This squares y rather than √y."],
       ["8π", null],
     ],
     "C",
@@ -82,7 +82,7 @@ export const bank = build("8.9", [
     "medium",
     "The region under y = eˣ from x = 0 to x = 1 is revolved around the x-axis. What is the volume?",
     [
-      ["π(e − 1)", "This is π times the integral of eˣ and not of e^(2x)."],
+      ["π(e − 1)", "This is π times the integral of eˣ rather than of e^(2x)."],
       ["π(e² − 1)/2", null],
       ["πe²/2", "Subtract the value at x = 0."],
       ["π(e² − 1)", "The integral of e^(2x) is e^(2x)/2."],
@@ -113,12 +113,12 @@ export const bank = build("8.9", [
     "The region under y = k√x from x = 0 to x = 2 is revolved around the x-axis, and the volume is 18π. If k > 0, what is k?",
     [
       ["3", null],
-      ["18", "This leaves out both the square and the integral of x."],
-      ["√18", "The integral of x from 0 to 2 is 2 and not 1."],
+      ["18", "This omits both the square and the integral of x."],
+      ["√18", "The integral of x from 0 to 2 is 2 rather than 1."],
       ["9", "This is k²."],
     ],
     "C",
     "The volume is πk² times the integral of x from 0 to 2, or 2πk². So k² = 9, and k = 3.",
-    "Remember that k is squared too.",
+    "Remember that k is squared as well.",
   ),
 ]);

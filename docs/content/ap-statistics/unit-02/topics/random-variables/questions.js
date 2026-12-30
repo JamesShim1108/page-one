@@ -44,7 +44,7 @@ export const bank = build("2.8", [
     ],
     "C",
     "It is a count, so its values can be listed.",
-    "Look for something that you count.",
+    "Identify something that you count.",
   ),
   question(
     "cumulative",
@@ -97,7 +97,7 @@ export const bank = build("2.8", [
     "what-is-it",
     4,
     "medium",
-    "A game pays $5 if a die shows a 6 and nothing if it does not. Let W be the amount paid. Which statement about W is correct?",
+    "A game pays $5 if a die shows a 6 and nothing if it does not. Let W be the amount paid. Which of the following statements about W is correct?",
     [
       [
         "W has six possible values, one for each side of the die.",
@@ -106,7 +106,7 @@ export const bank = build("2.8", [
       ["W has two possible values, 0 and 5, that are not equally likely.", null],
       [
         "W is not a random variable, because the die decides the amount.",
-        "This is just what makes it random.",
+        "This is simply what makes it random.",
       ],
       [
         "W has two possible values, 0 and 5, with a probability of 1/2 each.",

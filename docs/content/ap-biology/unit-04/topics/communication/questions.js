@@ -25,7 +25,7 @@ export const bank = build("4.1", [
         "The blood carries it nearly everywhere.",
       ],
       ["Only some cells have a receptor for it.", null],
-      ["Some cells are too far from the heart.", "Blood reaches the whole body."],
+      ["Some cells are too far from the heart.", "Blood reaches the entire body."],
       [
         "It enters every cell and is destroyed in most.",
         "Many hormones never enter a cell at all.",
@@ -33,7 +33,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "A cell can respond to a signal only if it has a receptor that the signal fits.",
-    "The hormone goes to all of them. Ask what differs between the cells.",
+    "The hormone goes to all of them. Determine what differs between the cells.",
   ),
   question(
     "touch",
@@ -54,7 +54,7 @@ export const bank = build("4.1", [
     "distance",
     1,
     "easy",
-    "Insulin is made in the pancreas and acts on cells in the leg. What kind of signal is it?",
+    "Insulin is made in the pancreas and acts on cells in the leg. What type of signal is it?",
     [
       ["A hormone", null],
       ["A local regulator", "It would act only near the pancreas."],
@@ -63,7 +63,7 @@ export const bank = build("4.1", [
     ],
     "B",
     "It travels a long way through the blood to reach its target cells.",
-    "Look at the distance between the cell that sends and the cell that receives.",
+    "Consider the distance between the cell that sends and the cell that receives.",
   ),
   question(
     "distance",
@@ -110,19 +110,19 @@ export const bank = build("4.1", [
     "listeners",
     1,
     "medium",
-    "Epinephrine makes heart muscle contract harder and makes liver cells release glucose. What best explains the two responses?",
+    "Epinephrine causes heart muscle to contract more forcefully and causes liver cells to release glucose. What best explains the two responses?",
     [
       ["The hormone changes its shape in each organ.", "The same molecule reaches both."],
       ["The liver has no receptor for epinephrine.", "Then it would not respond at all."],
       [
         "The heart gets the hormone before the liver does.",
-        "Timing would not change the kind of response.",
+        "Timing would not change the type of response.",
       ],
       ["The two cells have different proteins inside.", null],
     ],
     "A",
-    "Both cells receive the signal. What happens next depends on the relay proteins and enzymes that each kind of cell contains.",
-    "Both of them hear the message. Ask what each one has to act with.",
+    "Both cells receive the signal. What happens next depends on the relay proteins and enzymes that each type of cell contains.",
+    "Both of them hear the message. Determine what each one has to act with.",
   ),
   question(
     "distance",
@@ -130,7 +130,7 @@ export const bank = build("4.1", [
     "medium",
     "Why is a neurotransmitter usually classed as a local regulator, even though a nerve cell can be a meter long?",
     [
-      ["The chemical itself crosses only a tiny gap between cells.", null],
+      ["The chemical itself crosses only a very small gap between cells.", null],
       [
         "The chemical travels in the blood to reach the next cell.",
         "It does not enter the blood on the way.",
@@ -140,13 +140,13 @@ export const bank = build("4.1", [
         "Then no chemical would have to be released.",
       ],
       [
-        "The signal gets weaker as it moves along the nerve cell.",
+        "The signal becomes weaker as it moves along the nerve cell.",
         "This is not true, and it is not about the chemical.",
       ],
     ],
     "C",
     "An electrical signal runs along the cell. The chemical is released at the end and acts on the cell next to it.",
-    "Ask how far the chemical goes, and not how long the cell is.",
+    "Determine how far the chemical goes, not how long the cell is.",
   ),
   question(
     "touch",
@@ -162,7 +162,7 @@ export const bank = build("4.1", [
         "The T cells have no receptors on their surfaces.",
         "They respond when there is no filter, so they can receive the signal.",
       ],
-      ["The signal requires the two kinds of cells to touch.", null],
+      ["The signal requires the two types of cells to touch.", null],
       [
         "The filter destroyed a molecule that the T cells release.",
         "The molecules can pass through it, and nothing suggests that they are destroyed.",

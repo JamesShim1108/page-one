@@ -45,7 +45,7 @@ export const bank = build("5.2", [
     "facts",
     4,
     "easy",
-    "Which of these could NOT be a correlation coefficient?",
+    "Which of the following could NOT be a correlation coefficient?",
     [
       ["−1", "This is a perfect negative linear association."],
       ["0", "This means that there is no linear association."],
@@ -60,7 +60,7 @@ export const bank = build("5.2", [
     "meaning",
     4,
     "easy",
-    "Two variables have r = 0. What does this tell you?",
+    "Two variables have r = 0. What does this indicate?",
     [
       ["There is no linear association between them", null],
       ["Both of them have a mean of 0", "r does not depend on the means."],
@@ -69,7 +69,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "Points in a perfect U shape can have r = 0.",
-    "What kind of association does r measure?",
+    "What type of association does r measure?",
   ),
   question(
     "facts",
@@ -117,14 +117,14 @@ export const bank = build("5.2", [
     ],
     "D",
     "Always look at the graph. A curve that bends gently can still have a large r.",
-    "Lay a ruler along the points. Do they stay close to it from end to end?",
+    "Lay a ruler along the points. Do they remain close to it from end to end?",
     curve,
   ),
   question(
     "cause",
     4,
     "hard",
-    "What kind of study would best support a claim that a new fertilizer causes plants to grow taller?",
+    "What type of study would best support a claim that a new fertilizer causes plants to grow taller?",
     [
       [
         "A scatterplot of fertilizer and height on 500 farms",
@@ -145,7 +145,7 @@ export const bank = build("5.2", [
     "shape",
     4,
     "hard",
-    "A scatterplot has r = 0.30. One point, far to the right and very high, is removed, and r becomes 0.02. What does this show?",
+    "A scatterplot has r = 0.30. One point, far to the right and very high, is removed, and r becomes 0.02. What does this demonstrate?",
     [
       ["One unusual point can have a large effect on r", null],
       ["The association is strong without the point", "It nearly disappears."],

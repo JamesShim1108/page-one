@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 8–11%",
   status: "ready",
   description:
-    "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "Trace chromosomes through meiosis, apply and test Mendelian ratios, and interpret results that depart from them.",
   quizzes: [
     {
       id: "bio-5-practice",

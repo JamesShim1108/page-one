@@ -90,7 +90,7 @@ export const bank = topicBank("7.13", [
     "q05",
     "service",
     "1.B",
-    "Which statement best describes the service of Black Americans in the armed forces during the war?",
+    "Which of the following statements best describes the service of Black Americans in the armed forces during the war?",
     1,
     "More than a million served, mostly in segregated units",
     [
@@ -120,7 +120,7 @@ export const bank = topicBank("7.13", [
       ],
       [
         "Records that show how much money had been spent on the Manhattan Project by 1945",
-        "This is about cost.",
+        "This concerns cost.",
       ],
     ],
     "Supporters said that an invasion would have killed far more people on both sides.",
@@ -164,7 +164,7 @@ export const bank = topicBank("7.13", [
       ["the passage of the Nineteenth Amendment", "This was in 1920."],
       [
         "the return of all of the land that had been taken from American Indian nations",
-        "This did not take place.",
+        "This did not occur.",
       ],
     ],
     "Veterans came home and asked why they had fought for a freedom that they did not have.",

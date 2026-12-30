@@ -59,7 +59,7 @@ export const bank = build("1.4", [
       ["Broca's area", null],
       [
         "Wernicke's area",
-        "Damage here affects understanding, while speech stays smooth.",
+        "Damage here affects understanding, while speech remains smooth.",
       ],
       [
         "The auditory area of the temporal lobe",
@@ -120,7 +120,7 @@ export const bank = build("1.4", [
     "hemispheres",
     3,
     "hard",
-    "Which statement best explains the pattern in the table?",
+    "Which of the following statements best explains the pattern in the table?",
     [
       [
         "The right hemisphere usually controls speech",
@@ -178,7 +178,7 @@ export const bank = build("1.4", [
       ],
       ["One person's case may not apply to others", null],
       [
-        "Personality has nothing to do with how the brain works",
+        "Personality is unrelated to how the brain works",
         "Personality does depend on the brain.",
       ],
     ],
@@ -227,7 +227,7 @@ export const bank = build("1.4", [
       ],
       [
         "The amygdala is located near the hippocampus in most mammals",
-        "Location alone says nothing about function.",
+        "Location alone does not address function.",
       ],
     ],
     "C",

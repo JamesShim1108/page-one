@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -305,7 +305,7 @@
         "Speed is |v(t)|, and the integral of speed is distance."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The absolute value has to be taken before anything can cancel.",
+      "distinguisher": "The absolute value must be taken before anything can cancel.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -362,7 +362,7 @@
         "This is the size of the displacement, which is −5.",
         "This is only the distance from t = 0 to t = 3.",
         "v changes sign at t = 3. The particle goes 9 units back and then 4 units forward: 9 + 4 = 13.",
-        "This leaves out the −6."
+        "This omits the −6."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find when v = 0. Integrate on each side, and add the sizes.",
@@ -449,8 +449,8 @@
       "correctAnswer": 2,
       "explanation": "When velocity and acceleration have the same sign, speed increases. The velocity is going from −3 to more negative values.",
       "choiceExplanations": [
-        "You have to compare the signs of both.",
-        "This tells you only the direction.",
+        "You must compare the signs of both.",
+        "This indicates only the direction.",
         "When velocity and acceleration have the same sign, speed increases. The velocity is going from −3 to more negative values.",
         "It can speed up in either direction."
       ],
@@ -477,9 +477,9 @@
         "At t = 2, because the velocity has its greatest value there"
       ],
       "correctAnswer": 0,
-      "explanation": "The particle moves right while v > 0, until t = 4, and then moves left. So its position has its maximum at t = 4.",
+      "explanation": "The particle moves right while v > 0, until t = 4, and then moves left. Therefore, its position has its maximum at t = 4.",
       "choiceExplanations": [
-        "The particle moves right while v > 0, until t = 4, and then moves left. So its position has its maximum at t = 4.",
+        "The particle moves right while v > 0, until t = 4, and then moves left. Therefore, its position has its maximum at t = 4.",
         "From t = 4 to t = 8, it moves left.",
         "It is moving left fastest at that time.",
         "The particle is still moving right after that."

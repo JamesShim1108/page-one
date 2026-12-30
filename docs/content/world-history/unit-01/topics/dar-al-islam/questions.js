@@ -10,7 +10,8 @@ export const bank = {
       difficulty: "Core",
       skill: "connections",
       reasoning: "continuity",
-      prompt: "Which statement best describes Dar al-Islam around 1200–1450?",
+      prompt:
+        "Which of the following statements best describes Dar al-Islam around 1200–1450?",
       choices: [
         "Political authority divided among regional states, and each developed isolated religious law and scholarly networks.",
         "Muslim political authority divided among states while religious and cultural links persisted.",
@@ -32,13 +33,13 @@ export const bank = {
       prompt: "Which development does this situation best illustrate?",
       choices: [
         "The caliph retained control of taxation while granting the sultan only ceremonial religious authority",
-        "Merchant elites replaced military rulers and caliphs as the main source of political legitimacy",
+        "Merchant elites replaced military rulers and caliphs as the primary source of political legitimacy",
         "Regional military rulers gained authority by abolishing the caliphate and rejecting all Abbasid institutions",
         "A distinction between a sultan’s political power and a caliph’s religious prestige",
       ],
       correctAnswer: 3,
       explanation:
-        "Seljuk rulers illustrate how sultans could hold practical military and political authority while Abbasid caliphs retained religious prestige. The tempting reverse arrangement assigns each figure the wrong kind of authority.",
+        "Seljuk rulers illustrate how sultans could hold practical military and political authority while Abbasid caliphs retained religious prestige. The tempting reverse arrangement assigns each figure the wrong type of authority.",
       topicId: "world-1-2",
     },
     {
@@ -65,7 +66,7 @@ export const bank = {
       skill: "claims-evidence",
       stimulus:
         "Records from a Muslim-ruled city show Jewish and Christian communities maintaining worship and participating in trade, while facing special taxes and legal restrictions.",
-      prompt: "Which conclusion accounts for all the evidence?",
+      prompt: "Which of the following conclusions accounts for all the evidence?",
       choices: [
         "Religious minorities gained legal equality because their commercial activity made special taxes unnecessary.",
         "Economic cooperation occurred only after Jewish and Christian residents abandoned public worship.",
@@ -291,7 +292,7 @@ export const bank = {
         "Polo claims there was never another caliph; the Mamluks' Abbasid caliphs in Cairo show that the office continued, though with little power.",
       sourceIds: ["ced-topic-1-2", "polo-yule-1903"],
       choiceExplanations: [
-        "Ayn Jalut checked Mongol expansion but says nothing about whether a caliph existed.",
+        "Ayn Jalut checked Mongol expansion but does not address whether a caliph existed.",
         "Polo claims there was never another caliph; the Mamluks' Abbasid caliphs in Cairo show that the office continued, though with little power.",
         "Continued scholarship is true but does not address whether there were caliphs.",
         "Silk weaving concerns Baghdad's economy, not the existence of the caliphate.",
@@ -474,7 +475,7 @@ export const bank = {
       sourceIds: ["ced-topic-1-2"],
       choiceExplanations: [
         "Copying would support preservation, not the claim that scholars did more than preserve.",
-        "Destruction in 1258 says nothing about whether scholars added new knowledge.",
+        "Destruction in 1258 does not address whether scholars added new knowledge.",
         "Later printing concerns the spread of texts, not original contributions.",
         "Corrections to Greek models show scholars going beyond what they inherited, the author's central claim.",
       ],

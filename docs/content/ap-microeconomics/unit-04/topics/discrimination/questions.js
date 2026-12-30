@@ -30,8 +30,8 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "The difference reflects what buyers will pay and not what the good costs.",
-    "Think of the student ticket.",
+    "The difference reflects what buyers will pay rather than what the good costs.",
+    "Consider the student ticket.",
   ),
   question(
     "conditions",
@@ -110,7 +110,7 @@ export const bank = build("4.3", [
       ["It is zero, because nobody pays less than the good is worth.", null],
     ],
     "B",
-    "The seller captures the whole gap between value and cost.",
+    "The seller captures the entire gap between value and cost.",
     "How much is left between a buyer’s value and the price?",
   ),
   question(
@@ -140,7 +140,7 @@ export const bank = build("4.3", [
       ],
       ["From 5 to 6", "Where does demand meet marginal cost?"],
       ["From 5 to 10", null],
-      ["It stays at 5.", "The firm can now gain from more buyers."],
+      ["It remains at 5.", "The firm can now gain from more buyers."],
     ],
     "D",
     "One price: 12 − 2Q = 2, so Q = 5. Perfect price discrimination: 12 − Q = 2, so Q = 10.",

@@ -26,13 +26,13 @@ export const bank = build("5.10", [
     ],
     "A",
     "Overgrazing, cutting trees for fuel, and drought are common causes. The Sahel in Africa is an example.",
-    "What is land “becoming” when this happens?",
+    "What is land “becoming” when This occurs?",
   ),
   question(
     "changing",
     4,
     "easy",
-    "Farmers in the mountains cut wide steps into a steep slope and plant rice on them. What is the main purpose?",
+    "Farmers in the mountains cut wide steps into a steep slope and plant rice on them. What is the primary purpose?",
     [
       [
         "To make the farm look more beautiful",
@@ -94,7 +94,7 @@ export const bank = build("5.10", [
       ["More people means less time for the land to rest", null],
     ],
     "C",
-    "When a plot is cleared again after 5 years and not 20, the soil and the forest cannot recover.",
+    "When a plot is cleared again after 5 years rather than 20, the soil and the forest cannot recover.",
     "What does the method need, apart from fire?",
   ),
   question(

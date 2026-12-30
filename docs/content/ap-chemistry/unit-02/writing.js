@@ -132,7 +132,7 @@ export const writingQuizzes = [
     alternate:
       "In (c), you can argue from the shape alone. If NF₃ were flat, like BF₃, the dipoles would cancel. The lone pair makes it a pyramid, so they do not.",
     errors: [
-      "Leaving out the lone pair on nitrogen in part (a), which changes every later answer.",
+      "Omitting the lone pair on nitrogen in part (a), which changes every later answer.",
       "Giving the electron-domain geometry, tetrahedral, as the shape in part (b).",
       "Saying that the ion “switches back and forth” between two structures in part (d).",
       "Saying that electrons move in melted NaF. The ions carry the charge.",
@@ -142,7 +142,7 @@ export const writingQuizzes = [
     title: "Three carbon–carbon bonds",
     headline: "Connect bond order, length, and energy.",
     kind: "Short question",
-    prompt: "The table gives average values for three kinds of carbon–carbon bonds.",
+    prompt: "The table gives average values for three types of carbon–carbon bonds.",
     blocks: [
       table(
         "Carbon–carbon bonds",
@@ -165,7 +165,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "As the bond gets shorter, the bond energy gets greater. More shared pairs attract both nuclei more strongly, so the nuclei are pulled closer and are harder to separate.",
+          "As the bond becomes shorter, the bond energy gets greater. More shared pairs attract both nuclei more strongly, so the nuclei are pulled closer and are harder to separate.",
         review: ["2.2", "covalent-bonds", "Bond order, length, and energy"],
       },
       {

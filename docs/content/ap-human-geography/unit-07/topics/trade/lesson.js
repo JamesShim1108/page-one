@@ -30,7 +30,7 @@ export const lesson = build("7.6", {
       [
         "Neoliberal policies favor open markets, private companies, and few limits on trade. Since the 1980s, many countries have moved in this direction. Tariffs do the reverse. A tariff is a tax on imports. It protects local producers and makes prices higher for everyone who buys the product.",
         table(
-          "One country before and after a tariff on foreign steel (made up for practice)",
+          "One country before and after a tariff on foreign steel (hypothetical data)",
           ["Measure", "Before", "After"],
           [
             ["Price of a ton of steel", "$700", "$880"],

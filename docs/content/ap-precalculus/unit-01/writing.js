@@ -405,9 +405,9 @@ export const writingQuizzes = [
       "In B (ii) you may instead compare consecutive changes in the table, 41 and then 29, as long as you say they are average rates of change over equal-length intervals and that they are decreasing. In C (i) any correct equation equivalent to V(t) = 250, such as t³ − 12t² + 230 = 0, earns the point with the value of t.",
     commonErrors: [
       "Reporting 135 gallons, the change in V, instead of dividing by 3 hours.",
-      "Interpreting 45 as the amount of water at some time, or leaving out 'on average' or the interval.",
+      "Interpreting 45 as the amount of water at some time, or omitting 'on average' or the interval.",
       "Using V(4) = 148 as the rate of change at t = 4.",
-      "Saying the amount is decreasing on 5 < t < 7 because the rates are getting smaller.",
+      "Saying the amount is decreasing on 5 < t < 7 because the rates are becoming smaller.",
       "Rounding V(3.9) and V(4.1) before dividing, which can change the third decimal place.",
     ],
   },
@@ -812,7 +812,7 @@ export const writingQuizzes = [
       "Reporting the change in average cost, −6, instead of dividing by 60 bottles.",
       "Interpreting −0.1 as the cost of one bottle.",
       "Claiming the average cost reaches $5 for a very large order.",
-      "Leaving out units or 'on average' in the interpretation.",
+      "Omitting units or 'on average' in the interpretation.",
     ],
   },
 ];

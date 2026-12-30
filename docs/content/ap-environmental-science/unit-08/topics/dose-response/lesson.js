@@ -14,7 +14,7 @@ export const lesson = build("8.13", {
       "Read the curve",
       [
         graph(
-          "Two substances (made up for practice)",
+          "Two substances (hypothetical data)",
           "Two S-shaped curves that rise from 0 to 100 percent. Curve A crosses 50 percent at a dose of 20 mg/kg. Curve B crosses 50 percent at 50 mg/kg. A dashed line marks 50 percent.",
           [0, 100],
           [0, 110],

@@ -81,7 +81,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Slavery was less central to the economy of the North, and several northern states acted on antislavery ideals, while Southern slaveholders defended the institution.",
-    d: "The reversed-pattern choice is close because both regions debated slavery, but it swaps the actions of the two regions.",
+    d: "The reversed-pattern choice is close because both regions debated slavery, but it interchanges the actions of the two regions.",
   },
   {
     id: "q04",

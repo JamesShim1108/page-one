@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -320,7 +320,7 @@
       "concept": "harmonic",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "Which statement about the harmonic series, Σ 1/n, is true?",
+      "prompt": "Which of the following statements about the harmonic series, Σ 1/n, is true?",
       "choices": [
         "It converges to 2.",
         "It converges, because 1/n goes to 0.",
@@ -380,7 +380,7 @@
       "concept": "powers",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "Which statement about Σ √n/n² is true?",
+      "prompt": "Which of the following statements about Σ √n/n² is true?",
       "choices": [
         "It diverges, because p = 1/2.",
         "It diverges, because √n grows without limit.",
@@ -420,7 +420,7 @@
       "correctAnswer": 3,
       "explanation": "2k − 1 > 1 gives k > 1.",
       "choiceExplanations": [
-        "This makes the power greater than 0. It has to be greater than 1.",
+        "This makes the power greater than 0. It must be greater than 1.",
         "At k = 1, the series is Σ 1/n.",
         "Solve 2k − 1 > 1.",
         "2k − 1 > 1 gives k > 1."
@@ -452,7 +452,7 @@
       "choiceExplanations": [
         "The harmonic series diverges.",
         "1 − 1/2 + 1/3 − ⋯ converges to ln 2, and 1 + 1/2 + 1/3 + ⋯ has no limit.",
-        "It is the other way around.",
+        "It is the reverse.",
         "With alternating signs, the totals settle down."
       ],
       "nearMissIndex": 0,
@@ -512,7 +512,7 @@
       "choiceExplanations": [
         "p > 1, and 3 − p > 1 gives p < 2.",
         "This is only the condition for the second series.",
-        "Each power has to be greater than 1 and not only positive.",
+        "Each power must be greater than 1 and not only positive.",
         "The second series also has a condition."
       ],
       "nearMissIndex": 1,

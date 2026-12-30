@@ -15,7 +15,7 @@ export const bank = topicBank("2.8", [
     wrong: [
       [
         "Describe everything known about Spanish colonies, then everything known about English colonies",
-        "Describing each subject separately is description and not comparison.",
+        "Describing each subject separately is description rather than comparison.",
       ],
       [
         "List the founding dates of colonies in each empire and arrange them in chronological order",
@@ -187,7 +187,7 @@ export const bank = topicBank("2.8", [
         "New England's small farms used relatively few enslaved laborers.",
       ],
     ],
-    why: "Fertile land and trade attracted many kinds of settlers to the middle colonies, which exported wheat and flour, while New England was more uniformly English and Puritan.",
+    why: "Fertile land and trade attracted many types of settlers to the middle colonies, which exported wheat and flour, while New England was more uniformly English and Puritan.",
     d: "The reversed statement is wrong on both diversity and exports.",
   },
   {

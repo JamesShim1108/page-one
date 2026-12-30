@@ -23,7 +23,7 @@ export const bank = build("1.3", [
       ["A group whose shared interest threatens the rights of others", null],
       [
         "A state that refuses to obey a national law",
-        "A faction is made of citizens and not of states.",
+        "A faction is made of citizens rather than of states.",
       ],
     ],
     "A",
@@ -39,7 +39,7 @@ export const bank = build("1.3", [
       ["That a strong national government would absorb the power of the states", null],
       [
         "That the national government would be too weak to raise an army",
-        "Brutus worried about a standing army and not about the lack of one.",
+        "Brutus worried about a standing army rather than about the lack of one.",
       ],
       [
         "That the states would become too strong to control",
@@ -73,16 +73,16 @@ export const bank = build("1.3", [
     "federalist-10",
     4,
     "medium",
-    "Which claim does Madison make in this passage?",
+    "Which of the following claims does Madison make in this passage?",
     [
       [
         "A larger republic removes the causes of faction.",
-        "He says elsewhere that the causes cannot be removed. This passage is about effects.",
+        "He says elsewhere that the causes cannot be removed. This passage concerns effects.",
       ],
       ["A larger republic makes a harmful majority less likely.", null],
       [
         "A larger republic lets each state protect its own citizens.",
-        "The passage is about a variety of interests and not about states.",
+        "The passage concerns a variety of interests rather than states.",
       ],
       [
         "A larger republic brings representatives closer to voters.",
@@ -91,7 +91,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "With more interests in the mix, it is less probable that a majority will unite to harm others.",
-    "“Less probable” is about controlling an effect and not removing a cause.",
+    "“Less probable” is about controlling an effect rather than removing a cause.",
     extend,
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "One lets Congress go beyond its listed powers, and the other puts national law above state law.",
-    "Think about which clauses stretch national power over the states.",
+    "Consider which clauses stretch national power over the states.",
   ),
   question(
     "side-by-side",
@@ -129,10 +129,10 @@ export const bank = build("1.3", [
         "Federalist No. 10",
         "Madison favored a large republic with a filter between people and policy.",
       ],
-      ["Federalist No. 51", "This is about checks among the branches."],
+      ["Federalist No. 51", "This concerns checks among the branches."],
       [
         "The Gettysburg Address",
-        "This is about equality and popular sovereignty, and not local control.",
+        "This concerns equality and popular sovereignty, not local control.",
       ],
     ],
     "B",
@@ -167,7 +167,7 @@ export const bank = build("1.3", [
     "side-by-side",
     5,
     "hard",
-    "Which statement describes something that Madison and Brutus agreed on?",
+    "Which of the following statements describes something that Madison and Brutus agreed on?",
     [
       [
         "A large republic is the best protection for citizens.",

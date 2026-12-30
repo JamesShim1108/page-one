@@ -125,7 +125,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "White officials used delay, new laws, and threats, a campaign called massive resistance.",
-    "The act choice is close because the law did little, but as a fact it points to change and not to delay.",
+    "The act choice is close because the law did little, but as a fact it points to change rather than to delay.",
   ),
   mc(
     "q07",
@@ -169,7 +169,7 @@ export const bank = topicBank("8.6", [
         "The boycott was nonviolent.",
       ],
     ],
-    "In the end, the movement needed both kinds of pressure.",
+    "In the end, the movement needed both types of pressure.",
     "The schools choice is close because it names the two subjects, but it has them reversed.",
     { r: "comparison", kc: ["KC-8.2.I.B.i"] },
   ),
@@ -177,7 +177,7 @@ export const bank = topicBank("8.6", [
     "t01",
     "brown",
     "3.A",
-    "What is the main reason that the Court gives for its decision in the excerpt?",
+    "What is the primary reason that the Court gives for its decision in the excerpt?",
     0,
     "Separation by race harms children, even if the buildings are the same",
     [

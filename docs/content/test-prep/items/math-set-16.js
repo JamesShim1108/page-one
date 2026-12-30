@@ -33,7 +33,7 @@ export const items = [
       choicePoints: { A: [0], B: [0], C: [1], D: [0] },
     },
     explanation:
-      "A random sample from the whole group gives each adult the same chance to be chosen, so it is the most likely to be like the group.",
+      "A random sample from the entire group gives each adult the same chance to be chosen, so it is the most likely to be like the group.",
   }),
   choice("002", "statistical-claims", "medium", {
     stem: "From the 1,900 dogs in a city’s registry, a veterinarian selected 160 at random. She assigned 80 of these dogs at random to eat food A for six months and the other 80 to eat food B. The dogs that ate food A had significantly healthier coats. Which is the most appropriate conclusion?",
@@ -64,7 +64,7 @@ export const items = [
       choicePoints: { A: [1, 2], B: [1, 1], C: [1, 3], D: [0, 2] },
     },
     explanation:
-      "Random selection lets the result apply to the whole registry. Random assignment lets it be about cause.",
+      "Random selection lets the result apply to the entire registry. Random assignment lets it be about cause.",
   }),
   choice("003", "statistical-claims", "medium", {
     stem: "A study found that towns with more ice cream shops tend to have more swimming accidents. The towns were not assigned a number of shops. Which statement is the best explanation of why this does not show that ice cream shops cause accidents?",
@@ -135,7 +135,7 @@ export const items = [
       ],
       [
         "It is justified, because the difference in fuel use was found in both kinds of buses.",
-        "A difference between two kinds of buses may have a cause other than the heaters.",
+        "A difference between two types of buses may have a cause other than the heaters.",
       ],
       [
         "It is not justified, because the buses were not assigned at random to have a heater.",
@@ -151,7 +151,7 @@ export const items = [
       choicePoints: { A: [0, 0], B: [1, 0], C: [1, 0], D: [0, 1] },
     },
     explanation:
-      "Buses with heaters may be newer or drive shorter routes. Without random assignment, the study shows a link and not a cause.",
+      "Buses with heaters may be newer or drive shorter routes. Without random assignment, the study shows a link rather than a cause.",
   }),
 
   // ---------- One-variable data ----------
@@ -222,11 +222,11 @@ export const items = [
       ["The mean of G is 50, and its standard deviation is 6.", null],
       [
         "The mean of G is 40, and its standard deviation is 16.",
-        "Each value rises by 10, so the mean rises by 10 too.",
+        "Each value rises by 10, so the mean rises by 10 as well.",
       ],
       [
         "The mean of G is 40, and its standard deviation is 6.",
-        "Each value rises by 10, so the mean rises by 10 too.",
+        "Each value rises by 10, so the mean rises by 10 as well.",
       ],
     ],
     near: "A",
@@ -237,7 +237,7 @@ export const items = [
       choicePoints: { A: [50, 16], B: [50, 6], C: [40, 16], D: [40, 6] },
     },
     explanation:
-      "Every number moves up by 10, so the mean does too. The distances between the numbers stay the same, so the standard deviation stays 6.",
+      "Every number moves up by 10, so the mean does as well. The distances between the numbers remain the same, so the standard deviation remains 6.",
   }),
   typed("010", "one-variable-data", "hard", {
     stem: "The five numbers in a data set are 7, 11, 12, 18, and n, where n is an integer. The mean of the data set is equal to its median. What is the greatest possible value of n?",
@@ -296,7 +296,7 @@ export const items = [
       ],
       ["0.29", null],
       ["0.05", "This is the rate of mistakes among people without the condition."],
-      ["0.02", "This is the share of the whole group that has the condition."],
+      ["0.02", "This is the share of the entire group that has the condition."],
     ],
     near: "A",
     // p: the probability times 100, rounded.
@@ -333,11 +333,11 @@ export const items = [
       ],
       [
         "It is certain that every one of the fish in the pond is between 20.7 and 22.3 centimeters long.",
-        "The margin of error is about the mean and not about single fish.",
+        "The margin of error concerns the mean rather than single fish.",
       ],
       [
         "The biologist measured each fish with an error of 0.8 centimeters.",
-        "The margin comes from using a sample and not from mistakes in measuring.",
+        "The margin comes from using a sample rather than from mistakes in measuring.",
       ],
       [
         "The lengths of the fish in the sample differ by at most 0.8 centimeters.",
@@ -358,7 +358,7 @@ export const items = [
       },
     },
     explanation:
-      "Subtract and add the margin of error: 21.5 − 0.8 = 20.7 and 21.5 + 0.8 = 22.3. The interval gives plausible values for the mean of the whole pond.",
+      "Subtract and add the margin of error: 21.5 − 0.8 = 20.7 and 21.5 + 0.8 = 22.3. The interval gives plausible values for the mean of the entire pond.",
   }),
   typed("018", "inference", "medium", {
     stem: "In a random sample of 250 of a city’s households, 38% have a pet. The margin of error is 6 percentage points. The city has 45,000 households. Based on the sample, what is the greatest number of the city’s households that could plausibly have a pet?",
@@ -384,7 +384,7 @@ export const items = [
       ],
       [
         "The claim is not supported, because it is plausible that every voter in the sample changed sides after the poll was taken.",
-        "The margin of error is about sampling and not about changes of mind.",
+        "The margin of error concerns sampling rather than changes of mind.",
       ],
     ],
     near: "B",
@@ -403,7 +403,7 @@ export const items = [
     options: [
       [
         "A random sample of 100 students at a university with more students",
-        "With a large population, the size of the sample matters, and not the size of the university.",
+        "With a large population, the size of the sample matters, not the size of the university.",
       ],
       [
         "A random sample of 50 students at the same university",
@@ -486,7 +486,7 @@ export const items = [
       choicePoints: { A: [1], B: [-1], C: [3], D: [0.3333] },
     },
     explanation:
-      "The mass is cut in half about every 3 hours: 800, 400, 200, 100. The exponent must go up by 1 for every 3 hours, so it is x/3.",
+      "The mass is cut in half about every 3 hours: 800, 400, 200, 100. The exponent must increase by 1 for every 3 hours, so it is x/3.",
   }),
   typed("023", "two-variable-data", "hard", {
     stem: "The line of best fit for the relationship between the age x, in years, of 20 trees and their trunk width y, in inches, is y = 0.45x + 1.8. One of the trees has a trunk that is 1.2 inches wider than the line predicts. Its trunk is 21 inches wide. What is the age of the tree, in years?",
@@ -572,7 +572,7 @@ export const items = [
     stem: "Which expression is equivalent to (x² − 4x − 12)/(x² − 36), where x > 6?",
     options: [
       ["(4x + 12)/36", "Terms such as x² cannot be canceled one by one."],
-      ["(x − 2)/(x + 6)", "The numerator has the factor x + 2 and not x − 2."],
+      ["(x − 2)/(x + 6)", "The numerator has the factor x + 2 rather than x − 2."],
       ["(x + 2)/(x + 6)", null],
       ["(x + 2)/(x − 6)", "The factor x − 6 is the one that cancels."],
     ],
@@ -630,7 +630,7 @@ export const items = [
     acceptedAnswers: ["10"],
     compute: "Math.sqrt(121 * 100) - 100",
     explanation:
-      "Rewrite the function: (1.21)^(t/2) = (√1.21)ᵗ = (1.1)ᵗ. So the number is multiplied by 1.1 each year, an increase of 10%.",
+      "Rewrite the function: (1.21)^(t/2) = (√1.21)ᵗ = (1.1)ᵗ. Therefore, the number is multiplied by 1.1 each year, an increase of 10%.",
   }),
   choice("036", "nonlinear-functions", "hard", {
     stem: "The function h(t) = −16t² + 64t + 5 gives the height, in feet, of a ball t seconds after it is thrown. Which equivalent form shows the greatest height of the ball as a constant or coefficient?",

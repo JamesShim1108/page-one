@@ -38,7 +38,7 @@ export const lesson = build("5.2", {
       "Compare two trials",
       [
         table(
-          "Initial rates for 2 NO + O₂ → 2 NO₂ (made up for practice)",
+          "Initial rates for 2 NO + O₂ → 2 NO₂ (hypothetical data)",
           ["Trial", "[NO] (M)", "[O₂] (M)", "Rate (M/s)"],
           [
             ["1", "0.10", "0.10", "0.0040"],

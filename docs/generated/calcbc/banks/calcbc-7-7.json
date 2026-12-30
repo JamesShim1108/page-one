@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -358,8 +358,8 @@
       "choiceExplanations": [
         "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). At x = 0, 4 = C.",
         "The integral of x is x²/2.",
-        "This leaves out the y.",
-        "The constant is a factor and not a term."
+        "This omits the y.",
+        "The constant is a factor rather than a term."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Separate the variables. Then find the constant with x = 0.",
@@ -386,7 +386,7 @@
       "correctAnswer": 2,
       "explanation": "y² = x² + C, and 9 = C. Since y(0) is negative, take the negative root.",
       "choiceExplanations": [
-        "At x = 0, this gives 3 and not −3.",
+        "At x = 0, this gives 3 rather than −3.",
         "This is not defined at x = 0.",
         "y² = x² + C, and 9 = C. Since y(0) is negative, take the negative root.",
         "A solution is one function, and the initial condition chooses the sign."
@@ -446,7 +446,7 @@
       "correctAnswer": 1,
       "explanation": "−1/y = x² + C. At (1, 1), −1 = 1 + C, so C = −2. At x = 0, −1/y = −2, and y = 1/2.",
       "choiceExplanations": [
-        "This is 1/y at x = 0 and not y.",
+        "This is 1/y at x = 0 rather than y.",
         "−1/y = x² + C. At (1, 1), −1 = 1 + C, so C = −2. At x = 0, −1/y = −2, and y = 1/2.",
         "The sign is lost when you take the reciprocal.",
         "y = 0 is a solution of its own and does not pass through (1, 1)."
@@ -476,7 +476,7 @@
       "correctAnswer": 2,
       "explanation": "The function has a vertical asymptote at x = 1. A solution lives on one interval, and it must contain the starting point, x = 0.",
       "choiceExplanations": [
-        "The solution has to be one unbroken piece that contains x = 0.",
+        "The solution must be one unbroken piece that contains x = 0.",
         "This piece does not contain x = 0.",
         "The function has a vertical asymptote at x = 1. A solution lives on one interval, and it must contain the starting point, x = 0.",
         "The function is not defined at x = 1."

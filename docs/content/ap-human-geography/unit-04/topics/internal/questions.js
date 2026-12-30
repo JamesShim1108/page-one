@@ -72,7 +72,7 @@ export const bank = build("4.6", [
       ["Map 1", "Each district there has 4 blue voters of 10, so blue wins none."],
       ["Map 2", "Blue wins 2 districts there, its fair share."],
       ["Map 3", null],
-      ["None of the maps", "Look at the map with the strangest shapes."],
+      ["None of the maps", "Consider the map with the strangest shapes."],
     ],
     "A",
     "Yellow voters are packed into two districts, and blue wins the other three by 6 to 4.",
@@ -89,7 +89,7 @@ export const bank = build("4.6", [
       ["The number of voters changes from map to map.", "Each map has the same 50."],
       [
         "Districts with odd shapes are against the law.",
-        "The drawing says nothing about law.",
+        "The drawing does not address law.",
       ],
       ["Where the lines go can change who wins, with the same voters.", null],
     ],
@@ -106,14 +106,14 @@ export const bank = build("4.6", [
     [
       [
         "The two main parties ask for new maps after each election.",
-        "Elections take place every two years.",
+        "Elections occur every two years.",
       ],
       ["A new census shows where people have moved.", null],
       ["The borders of the states change.", "They almost never do."],
       ["Members of the House serve for ten years.", "They serve for two."],
     ],
     "D",
-    "Districts have to have nearly equal populations. When people move, the lines have to move too.",
+    "Districts must have nearly equal populations. When people move, the lines must move as well.",
     "What does the country count every ten years?",
   ),
   question(
@@ -145,17 +145,14 @@ export const bank = build("4.6", [
         "Some rural districts are far larger in area than city districts.",
         "Rural districts are larger so that populations can be equal.",
       ],
+      ["The census occurs every ten years.", "This is needed to keep populations equal."],
       [
-        "The census takes place every ten years.",
-        "This is needed to keep populations equal.",
-      ],
-      [
-        "Districts have names that are hard to remember.",
+        "Districts have names that are difficult to remember.",
         "Names do not affect how much a vote counts.",
       ],
     ],
     "C",
     "When the result is certain, voters in the other party have little influence, and fewer people may bother to vote.",
-    "In which kind of district would you feel that your vote did not matter?",
+    "In which type of district would you feel that your vote did not matter?",
   ),
 ]);

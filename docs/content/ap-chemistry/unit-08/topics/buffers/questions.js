@@ -14,7 +14,7 @@ export const bank = build("8.8", [
     ],
     "C",
     "It is a weak acid with its conjugate base.",
-    "Look for a weak acid and its partner.",
+    "Identify a weak acid and its partner.",
   ),
   question(
     "work",

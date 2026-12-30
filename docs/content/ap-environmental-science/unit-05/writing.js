@@ -37,7 +37,7 @@ export const writingQuizzes = [
           ["Process", "Earn the point for salinization."],
           [
             "Harm",
-            "Earn the point for saying that salt in the soil becomes toxic to plants or makes it hard for roots to take up water.",
+            "Earn the point for saying that salt in the soil becomes toxic to plants or makes it difficult for roots to take up water.",
           ],
         ],
         answer:
@@ -105,7 +105,7 @@ export const writingQuizzes = [
       },
       {
         id: "e1",
-        ask: "Propose one policy, other than a change in the method of irrigation, that would protect the aquifer for the whole region.",
+        ask: "Propose one policy, other than a change in the method of irrigation, that would protect the aquifer for the entire region.",
         points: [
           [
             "Policy",
@@ -136,7 +136,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a1",
-        ask: "Calculate the volume of wood in the whole forest. Show your work.",
+        ask: "Calculate the volume of wood in the entire forest. Show your work.",
         points: [
           [
             "Setup and answer",
@@ -240,7 +240,7 @@ export const writingQuizzes = [
       "In (a4), you can also compare areas. A harvest of 60,000 m³ would clear 300 hectares a year, and the company clears 420.",
     errors: [
       "Using 2.5 in place of 0.025 in (a2).",
-      "Leaving out units.",
+      "Omitting units.",
       "Answering (a4) with “no” and no numbers.",
       "Naming the practice in (b2) without saying what it protects. That earns one point and not two.",
     ],

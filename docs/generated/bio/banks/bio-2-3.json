@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -252,10 +252,10 @@
         "Hydrophobic parts avoid water.",
         "There is water on both sides, so the tails turn inward.",
         "The cytosol is mostly water.",
-        "They stay in the middle."
+        "They remain in the middle."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The cytosol is watery too.",
+      "distinguisher": "The cytosol is watery as well.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -285,7 +285,7 @@
         "Phospholipids and many proteins move within the layer."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "It is about movement and not about water.",
+      "distinguisher": "It is about movement rather than about water.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -329,7 +329,7 @@
       "concept": "fluidity",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data best support?",
+      "prompt": "Which of the following conclusions do the data best support?",
       "choices": [
         "Fish in cold water have membranes with no cholesterol.",
         "Fish in warm water have more fluid membranes at 10 °C.",
@@ -387,7 +387,7 @@
       "concept": "bilayer",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A protein passes all the way through the membrane. Which amino acids would you expect in the part that touches the tails?",
+      "prompt": "A protein passes all the way through the membrane. Which amino acids are most likely found in the region that contacts the phospholipid tails?",
       "choices": [
         "Ones with charged R groups",
         "Ones with nonpolar R groups",
@@ -417,7 +417,7 @@
       "concept": "fluidity",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A cell is moved from 37 °C to 15 °C. Which change would best help its membrane to work normally?",
+      "prompt": "A cell is moved from 37 °C to 15 °C. Which change would best help its membrane function normally?",
       "choices": [
         "Making more of the phospholipids with saturated tails",
         "Removing all of the proteins from the membrane",
@@ -493,7 +493,7 @@
         "The molecules stay whole."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of what each end does near water.",
+      "distinguisher": "Consider what each end does near water.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

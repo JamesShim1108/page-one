@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -387,7 +387,7 @@
         "guidance": "Earn the point for saying that the time depends only on H and g, or that the vertical motions are identical."
       }
     ],
-    "modelResponse": "(a) (i) The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity stays the same.\n\n(a) (ii) The graph is a straight line that starts at the origin and rises with the slope g.\n\n(b) (i) Vertical motion: H = 0 + ½gt², so t = √(2H/g). Horizontal motion: D = v₀t = v₀√(2H/g).\n\n(c) (i) v_y² = 2(10)(20) = 400, so v_y = 20 m/s. The speed is √(15² + 20²) = 25 m/s.\n\n(d) (i) The time is the same. t = √(2H/g) does not contain v₀. Both balls start with no vertical velocity, and both have the same downward acceleration.",
+    "modelResponse": "(a) (i) The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity remains the same.\n\n(a) (ii) The graph is a straight line that starts at the origin and rises with the slope g.\n\n(b) (i) Vertical motion: H = 0 + ½gt², so t = √(2H/g). Horizontal motion: D = v₀t = v₀√(2H/g).\n\n(c) (i) v_y² = 2(10)(20) = 400, so v_y = 20 m/s. The speed is √(15² + 20²) = 25 m/s.\n\n(d) (i) The time is the same. t = √(2H/g) does not contain v₀. Both balls start with no vertical velocity, and both have the same downward acceleration.",
     "alternateModel": "In (c), you may use the time instead: t = √(2(20)/10) = 2 s, and v_y = 10(2) = 20 m/s.",
     "commonErrors": [
       "Using v₀ in the vertical equation. The ball leaves horizontally, so its first vertical velocity is zero.",

@@ -25,34 +25,34 @@ const PACE_LEAST = 3; // Faster than anyone reads: a slip or a test tap
 export const MISS_REASONS = Object.freeze([
   {
     id: "concept",
-    label: "Didn’t know how",
+    label: "Did not know the method",
     advice: "Open the skill guide first.",
     plan: "Read the skill guide before you practice, and then try two questions from it.",
   },
   {
     id: "misread",
-    label: "Misread it",
+    label: "Misread the question",
     advice: "Underline what the question asks for.",
-    plan: "Before you look at the choices, say in your own words what the question asks for.",
+    plan: "Before reading the choices, restate the question in your own words.",
   },
   {
     id: "slip",
-    label: "Careless slip",
-    advice: "Do a ten-second check before moving on.",
-    plan: "Save ten seconds at the end of each question to put your answer back into it.",
+    label: "Careless error",
+    advice: "Spend ten seconds checking your answer before continuing.",
+    plan: "Reserve ten seconds at the end of each question to check your answer against it.",
   },
   {
     id: "trap",
-    label: "Fell for a trap",
-    advice: "Name the trap before you choose next time.",
-    plan: "Before you choose, find the most tempting wrong answer and say why it is wrong.",
+    label: "Chose a distractor",
+    advice: "Identify the common error before you choose next time.",
+    plan: "Before you choose, identify the most plausible incorrect answer and explain why it is wrong.",
   },
 ]);
 
 export const LEVELS = Object.freeze({
   new: { rank: 0, label: "Not started" },
   building: { rank: 1, label: "Building" },
-  close: { rank: 2, label: "Getting there" },
+  close: { rank: 2, label: "In progress" },
   strong: { rank: 3, label: "Strong" },
 });
 

@@ -13,7 +13,7 @@ export const bank = topicBank("5.4", [
     wrong: [
       [
         "slavery be ended at once in the states where it already existed",
-        "The party sought to stop the spread of slavery and not to end it in the states.",
+        "The party sought to stop the spread of slavery rather than to end it in the states.",
       ],
       [
         "the settlers of each territory decide whether to allow slavery within its borders",
@@ -25,7 +25,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Free-Soilers wanted western land kept open to free workers and closed to slavery.",
-    d: "The immediate end choice is close because the Free-Soilers opposed slavery, but they sought to stop its spread and not to end it in the states.",
+    d: "The immediate end choice is close because the Free-Soilers opposed slavery, but they sought to stop its spread rather than to end it in the states.",
   },
   {
     id: "q02",
@@ -101,7 +101,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "The Compromise admitted California as a free state, used popular sovereignty in Utah and New Mexico, and strengthened the Fugitive Slave Act.",
-    d: "The abolished in D.C. choice is close because the Compromise did affect the capital, but it ended only the slave trade there and not slavery itself.",
+    d: "The abolished in D.C. choice is close because the Compromise did affect the capital, but it ended only the slave trade there rather than slavery itself.",
   },
   {
     id: "q05",
@@ -194,7 +194,7 @@ export const bank = topicBank("5.4", [
     wrong: [
       [
         "A dispute between South Carolina and President Andrew Jackson over the tariff",
-        "That dispute took place in 1832.",
+        "That dispute occurred in 1832.",
       ],
       [
         "A call by Northern abolitionists for the Southern states to end slavery at once",

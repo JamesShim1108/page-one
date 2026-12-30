@@ -102,7 +102,7 @@ export const bank = build("1.3", [
     "reading",
     2,
     "medium",
-    "The graph of a function f passes through the point (3, 7) with no breaks near it. Which statement is the best conclusion?",
+    "The graph of a function f passes through the point (3, 7) with no breaks near it. Which of the following statements is the best conclusion?",
     [
       ["lim x→7 f(x) = 3", "This switches the input and the output."],
       [
@@ -117,7 +117,7 @@ export const bank = build("1.3", [
     ],
     "B",
     "With no break, the curve heads to the point (3, 7) from both sides.",
-    "When a graph has no break at c, the limit is just the height of the graph.",
+    "When a graph has no break at c, the limit is simply the height of the graph.",
   ),
   question(
     "scale",
@@ -136,11 +136,11 @@ export const bank = build("1.3", [
       ],
       [
         "Calculators graph only polynomials.",
-        "Calculators can graph many kinds of functions.",
+        "Calculators can graph many types of functions.",
       ],
     ],
     "B",
-    "Scale can hide important behavior, such as a small jump or a vertical asymptote with a tiny effect.",
+    "Scale can hide important behavior, such as a small jump or a vertical asymptote with a very small effect.",
     "A graph supports an estimate. It does not prove one.",
   ),
   question(

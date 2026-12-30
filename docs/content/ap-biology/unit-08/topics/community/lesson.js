@@ -18,7 +18,7 @@ export const lesson = build("8.5", {
       [
         "Two things make a community diverse: how many species there are, and how evenly the individuals are spread among them. Simpson’s index puts both into one number. For each species, find its share of the total, and square it. Add up the squares, and subtract the sum from 1.",
         table(
-          "Two plots with four species each (made up for practice)",
+          "Two plots with four species each (hypothetical data)",
           ["Species", "Plot 1", "Share²", "Plot 2", "Share²"],
           [
             ["Clover", "25", "0.0625", "91", "0.8281"],

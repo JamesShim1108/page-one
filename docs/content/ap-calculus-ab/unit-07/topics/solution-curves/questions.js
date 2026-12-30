@@ -76,7 +76,7 @@ export const bank = build("7.4", [
       ["It falls toward 0.", "At y = 1, the slope is 4, which is positive."],
       ["It grows without bound.", "When y reaches 5, the slope is 0."],
       ["It rises toward 5.", null],
-      ["It stays at 1.", "The slope at y = 1 is not zero."],
+      ["It remains at 1.", "The slope at y = 1 is not zero."],
     ],
     "A",
     "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
@@ -94,7 +94,7 @@ export const bank = build("7.4", [
       ["y = √(25 − x²)", null],
     ],
     "C",
-    "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half.",
+    "The distance from the origin to (3, 4) is 5. Therefore, the circle is x² + y² = 25, and y > 0 gives the upper half.",
     "What is the radius of the circle through (3, 4)?",
   ),
   question(
@@ -146,7 +146,7 @@ export const bank = build("7.4", [
     "Let y = f(x) be the solution to dy/dx = xy with f(1) = 2. The tangent line at x = 1 is used to estimate f(1.1). What is the estimate, and is it too large or too small?",
     [
       ["2.2, and it is too small", null],
-      ["2.02, and it is too small", "The slope at (1, 2) is 2 and not 0.2."],
+      ["2.02, and it is too small", "The slope at (1, 2) is 2 rather than 0.2."],
       [
         "4.2, and it is too large",
         "Multiply the slope by the change in x, which is 0.1.",

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Atmospheric Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Trace what we put into the air, how it changes there, and what we can do about it.",
+    "description": "Trace the sources of air pollutants, their reactions in the atmosphere, and the methods used to reduce them.",
     "quizzes": [
       {
         "id": "apes-7-practice",
@@ -327,7 +327,7 @@
       "concept": "lid",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "On which day was there an inversion, and how can you tell?",
+      "prompt": "On which day was there an inversion, and what evidence supports this conclusion?",
       "choices": [
         "Tuesday, because the air at 400 m was warmer than at the ground",
         "Tuesday, because the ground was cold",
@@ -343,7 +343,7 @@
         "The warm layer at 400 m is what matters."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a place where it gets warmer as you go up.",
+      "distinguisher": "Identify a place where it becomes warmer as you go up.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -390,7 +390,7 @@
       "concept": "lid",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "A factory in the valley released the same amount of smoke on both days. What would you expect at the ground on Tuesday?",
+      "prompt": "A factory in the valley released the same amount of smoke on both days. What conditions are expected at ground level on Tuesday?",
       "choices": [
         "Less smoke than on Monday",
         "The same amount as on Monday",
@@ -398,11 +398,11 @@
         "No smoke at all"
       ],
       "correctAnswer": 2,
-      "explanation": "The smoke stayed under the warm layer at about 400 m.",
+      "explanation": "The smoke remained under the warm layer at about 400 m.",
       "choiceExplanations": [
         "The warm layer keeps smoke from rising.",
         "The release was the same, but the mixing was not.",
-        "The smoke stayed under the warm layer at about 400 m.",
+        "The smoke remained under the warm layer at about 400 m.",
         "The factory was running."
       ],
       "nearMissIndex": 0,
@@ -491,10 +491,10 @@
         "A stormy night with heavy rain"
       ],
       "correctAnswer": 1,
-      "explanation": "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air stays in place.",
+      "explanation": "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air remains in place.",
       "choiceExplanations": [
         "Wind mixes the layers.",
-        "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air stays in place.",
+        "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air remains in place.",
         "Clouds keep the ground warm, and wind mixes the air.",
         "Storms mix the air."
       ],

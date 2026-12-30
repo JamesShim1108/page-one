@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -207,7 +207,7 @@
       "concept": "map",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Where does glycolysis take place?",
+      "prompt": "Where does glycolysis occur?",
       "choices": [
         "In the mitochondrial matrix",
         "On the inner mitochondrial membrane",
@@ -217,7 +217,7 @@
       "correctAnswer": 2,
       "explanation": "Even cells with no mitochondria can carry it out.",
       "choiceExplanations": [
-        "The Krebs cycle takes place there.",
+        "The Krebs cycle occurs there.",
         "The electron transport chain is there.",
         "Even cells with no mitochondria can carry it out.",
         "This holds DNA."
@@ -278,7 +278,7 @@
       "explanation": "Glycolysis stops if there is no NAD⁺ to take electrons.",
       "choiceExplanations": [
         "Fermentation itself makes none.",
-        "It takes place when there is no oxygen.",
+        "It occurs when there is no oxygen.",
         "This is not its main use.",
         "Glycolysis stops if there is no NAD⁺ to take electrons."
       ],
@@ -297,7 +297,7 @@
       "concept": "map",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "Which stage makes most of the ATP in a cell that has oxygen?",
+      "prompt": "Which stage produces most of the ATP in a cell that has oxygen?",
       "choices": [
         "Glycolysis",
         "The electron transport chain",
@@ -327,7 +327,7 @@
       "concept": "fermentation",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Why did the yeast use so much more glucose without oxygen?",
+      "prompt": "Why did the yeast consume much more glucose without oxygen?",
       "choices": [
         "Fermentation makes glucose enter the cell faster.",
         "Glucose is needed to make oxygen.",
@@ -391,9 +391,9 @@
         "The Krebs cycle makes enough ATP to replace what is lost."
       ],
       "correctAnswer": 0,
-      "explanation": "When the electrons cannot leave, the whole chain backs up, and the gradient fades.",
+      "explanation": "When the electrons cannot leave, the entire chain backs up, and the gradient fades.",
       "choiceExplanations": [
-        "When the electrons cannot leave, the whole chain backs up, and the gradient fades.",
+        "When the electrons cannot leave, the entire chain backs up, and the gradient fades.",
         "Pumping depends on moving electrons.",
         "Oxygen cannot take the electrons, so it is not used.",
         "It makes little, and it soon stops because NADH cannot unload."

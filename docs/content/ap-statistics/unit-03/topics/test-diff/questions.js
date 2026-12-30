@@ -41,12 +41,12 @@ export const bank = build("3.13", [
     "test-interval",
     4,
     "easy",
-    "You want to know how large the difference between two proportions might be. What should you calculate?",
+    "A researcher wants to estimate the size of the difference between two proportions. What should be calculated?",
     [
       ["A confidence interval", null],
       ["A p-value", "It does not measure size."],
       ["A pooled proportion", "This is one estimate for both groups."],
-      ["A significance level", "This is chosen and not calculated."],
+      ["A significance level", "This is chosen rather than calculated."],
     ],
     "C",
     "An interval gives a range of plausible differences.",
@@ -63,10 +63,10 @@ export const bank = build("3.13", [
         "This is the unpooled standard error, for an interval.",
       ],
       ["√(0.4 × 0.6 × (1/100 + 1/100))", null],
-      ["√(0.4 × 0.6/100)", "This leaves out one of the samples."],
+      ["√(0.4 × 0.6/100)", "This omits one of the samples."],
       [
         "√(0.2 × 0.8 × (1/100 + 1/100))",
-        "0.2 is the difference and not the pooled proportion.",
+        "0.2 is the difference rather than the pooled proportion.",
       ],
     ],
     "A",
@@ -109,7 +109,7 @@ export const bank = build("3.13", [
       ["It would reject H₀, because 0 is not in the interval.", null],
       [
         "It would fail to reject H₀, because 0 is not in the interval.",
-        "Leaving out 0 is evidence of a difference.",
+        "Omitting 0 is evidence of a difference.",
       ],
       [
         "It would reject H₀, because 0.18 is greater than 0.05.",
@@ -128,7 +128,7 @@ export const bank = build("3.13", [
     "interpret",
     4,
     "hard",
-    "Two random samples show that a greater proportion of coffee drinkers than of other adults sleep poorly, with a p-value of 0.001. Which conclusion is justified?",
+    "Two random samples show that a greater proportion of coffee drinkers than of other adults sleep poorly, with a p-value of 0.001. Which of the following conclusions is justified?",
     [
       [
         "Coffee causes poor sleep in adults.",

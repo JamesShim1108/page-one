@@ -148,11 +148,11 @@ export const bank = topicBank("6.11", [
     3,
     "Florence Kelley helped to win a law that limited child labor in Illinois",
     [
-      ["Vassar College opened its doors to women in 1865", "This is about education."],
-      ["Many women worked as typists in city offices", "This is about work."],
+      ["Vassar College opened its doors to women in 1865", "This concerns education."],
+      ["Many women worked as typists in city offices", "This concerns work."],
       [
         "Women made up a large part of the paying audience at vaudeville shows in the cities",
-        "This is about leisure.",
+        "This concerns leisure.",
       ],
     ],
     "It shows a change in law that a woman had helped to bring about, in 1893.",

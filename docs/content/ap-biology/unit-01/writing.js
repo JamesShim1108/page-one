@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Read an experiment about fatty acids, do a calculation, and justify a prediction.",
     kind: "Long question",
     prompt:
-      "Scientists grew three groups of the same species of algae for two weeks at different temperatures. They then measured the share of unsaturated fatty acid tails in the phospholipids of the cell membranes. Each group had six samples. (The data are made up for practice.)",
+      "Scientists grew three groups of the same species of algae for two weeks at different temperatures. They then measured the share of unsaturated fatty acid tails in the phospholipids of the cell membranes. Each group had six samples. (The data are hypothetical.)",
     blocks: [
       table(
         "Unsaturated tails in the membranes of algae",
@@ -97,11 +97,11 @@ export const writingQuizzes = [
           ],
           [
             "Function",
-            "Earn the point for saying that the membrane therefore stays fluid when it is cold.",
+            "Earn the point for saying that the membrane therefore remains fluid when it is cold.",
           ],
         ],
         answer:
-          "Unsaturated tails have kinks, so they cannot pack closely together. The membrane therefore stays fluid in the cold and does not become stiff.",
+          "Unsaturated tails have kinks, so they cannot pack closely together. The membrane therefore remains fluid in the cold and does not become stiff.",
         review: ["1.5", "phospholipids", "Phospholipids"],
       },
       {

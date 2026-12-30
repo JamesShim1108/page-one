@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Find the surplus before and after a tax, and say where the difference went.",
     kind: "Long question",
     prompt:
-      "The graph shows a competitive market for phone cases with no externalities. (The numbers are made up for practice.)",
+      "The graph shows a competitive market for phone cases with no externalities. (The numbers are hypothetical.)",
     blocks: [
       market(
         "The market for phone cases",
@@ -122,7 +122,7 @@ export const writingQuizzes = [
     errors: [
       "Using the old quantity, 10, for the tax revenue.",
       "Counting the $42 of revenue as a part of the deadweight loss.",
-      "Saying that sellers carry the whole tax because they send it to the government.",
+      "Saying that sellers carry the entire tax because they send it to the government.",
       "Finding a shortage in (e). A ceiling above equilibrium does nothing.",
     ],
   }),
@@ -131,7 +131,7 @@ export const writingQuizzes = [
     headline: "Open a market, close it a little, and measure who wins.",
     kind: "Short question",
     prompt:
-      "In a small country, the domestic demand for boots is P = 60 − Q, and the domestic supply is P = 20 + Q, where P is in dollars and Q is in thousands of pairs. The world price is $30. (The numbers are made up for practice.)",
+      "In a small country, the domestic demand for boots is P = 60 − Q, and the domestic supply is P = 20 + Q, where P is in dollars and Q is in thousands of pairs. The world price is $30. (The numbers are hypothetical.)",
     parts: [
       {
         id: "a1",
@@ -148,7 +148,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Does the producer surplus of home firms rise, fall, or stay the same when the country opens to trade? Explain.",
+        ask: "Does the producer surplus of home firms rise, fall, or remain the same when the country opens to trade? Explain.",
         points: [
           [
             "Producer surplus",
@@ -203,7 +203,7 @@ export const writingQuizzes = [
       "In (c) (ii), you can also subtract: consumer surplus falls by $137.5 thousand, producer surplus rises by $62.5 thousand, and revenue is $50 thousand, which leaves a loss of $25 thousand.",
     errors: [
       "Charging the tariff on all 25 thousand pairs.",
-      "Leaving out one of the two triangles.",
+      "Omitting one of the two triangles.",
       "Using the domestic equilibrium price, $40, as the price with free trade.",
       "Forgetting that Q is in thousands.",
     ],

@@ -206,7 +206,7 @@ export const bank = build("6.2", [
     "combine",
     4,
     "hard",
-    "Three sources agree with your position, and a fourth raises a serious problem. Which plan makes the strongest essay?",
+    "Three sources support a writer’s position, and a fourth raises a serious objection. Which plan would produce the strongest essay?",
     [
       [
         "Use the three that agree with you, and trust that no reader will look at the fourth.",

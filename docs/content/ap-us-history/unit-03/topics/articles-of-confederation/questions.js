@@ -108,7 +108,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Without the power to tax or regulate commerce, Congress depended on the states and could not solve the nation's financial and trade problems.",
-    d: "The amendment choice is close because it concerns a weakness in the Articles, but the requirement was unanimity and not a majority.",
+    d: "The amendment choice is close because it concerns a weakness in the Articles, but the requirement was unanimity rather than a majority.",
     near: 2,
   },
   {
@@ -123,7 +123,7 @@ export const bank = topicBank("3.7", [
     wrong: [
       [
         "a revolt of Loyalists in New York who tried to return the state to British rule after the war",
-        "Shays' Rebellion was a protest of indebted farmers and not a Loyalist revolt.",
+        "Shays' Rebellion was a protest of indebted farmers rather than a Loyalist revolt.",
       ],
       [
         "a protest by western Pennsylvania farmers against the federal excise tax on whiskey in 1794",
@@ -135,7 +135,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The rebellion frightened many leaders because the national government could not help the state put it down, and it persuaded many that a stronger government was needed.",
-    d: "The Whiskey Rebellion choice is close because both involved farmers, but it took place in the 1790s under the Constitution.",
+    d: "The Whiskey Rebellion choice is close because both involved farmers, but it occurred in the 1790s under the Constitution.",
   },
   {
     id: "q06",
@@ -162,7 +162,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The Confederation government struggled with debt, trade, foreign relations, and disorder, and many leaders concluded that it needed more power.",
-    d: "The Northwest Ordinance choice is close because the ordinance was a Confederation action, but it was a success and not a reason for change.",
+    d: "The Northwest Ordinance choice is close because the ordinance was a Confederation action, but it was a success rather than a reason for change.",
   },
   {
     id: "q07",
@@ -261,7 +261,7 @@ export const bank = topicBank("3.7", [
       ],
       [
         "Britain kept its troops in the forts in the Northwest because the states refused to hold elections",
-        "British forts remained for other reasons and not because of state elections.",
+        "British forts remained for other reasons rather than because of state elections.",
       ],
       [
         "The state governments lost their authority over local matters, including schools and courts",

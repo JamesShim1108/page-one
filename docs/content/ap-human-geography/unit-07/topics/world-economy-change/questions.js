@@ -71,7 +71,7 @@ export const bank = build("7.7", [
     [
       ["Warehouses fill up with parts that no one uses", "It is meant to avoid this."],
       ["Workers have too many parts to choose from", "Few parts are kept."],
-      ["One late shipment can stop the whole factory", null],
+      ["One late shipment can stop the entire factory", null],
       ["Products can no longer be sold abroad", "They can."],
     ],
     "A",
@@ -91,7 +91,7 @@ export const bank = build("7.7", [
       ["Outsourcing is legal, and offshoring is not", "Both are legal."],
       [
         "Outsourcing is for farms, and offshoring is for fishing",
-        "Neither one is about this.",
+        "Neither one concerns this.",
       ],
       ["One hires another company, and the other moves work abroad", null],
     ],
@@ -105,8 +105,8 @@ export const bank = build("7.7", [
     "medium",
     "What does the new international division of labor mean?",
     [
-      ["Each family divides the work at home", "The term is about countries."],
-      ["Better-paid work stays in core countries", null],
+      ["Each family divides the work at home", "The term concerns countries."],
+      ["Better-paid work remains in core countries", null],
       ["All workers around the world earn the same wage", "Wages differ greatly."],
       ["Every country makes the same goods", "Countries do different parts of the work."],
     ],

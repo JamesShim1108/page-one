@@ -45,7 +45,8 @@ export const bank = {
         "Reflecting over y = −x does not give an inverse.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Inverses swap coordinates, which is a reflection over y = x.",
+      distinguisher:
+        "Inverses interchange coordinates, which is a reflection over y = x.",
     },
     {
       id: "precalculus-2-10-q03",
@@ -53,7 +54,7 @@ export const bank = {
       concept: "inverse-relationship",
       difficulty: "Quick check",
       skill: "describe",
-      prompt: "Which statement describes logarithmic growth?",
+      prompt: "Which of the following statements describes logarithmic growth?",
       choices: [
         "Output values change multiplicatively as input values change additively.",
         "Output values change additively as input values change additively.",
@@ -225,7 +226,7 @@ export const bank = {
       difficulty: "Core",
       skill: "describe",
       prompt:
-        "For the exponential function g(x) = 6ˣ, output values change proportionally as input values increase in equal-length intervals. Which statement is true for f(x) = log₆ x?",
+        "For the exponential function g(x) = 6ˣ, output values change proportionally as input values increase in equal-length intervals. Which of the following statements is true for f(x) = log₆ x?",
       choices: [
         "Output values change proportionally as input values increase in equal-length intervals.",
         "Output values decrease as input values increase in equal-length intervals.",

@@ -15,7 +15,7 @@ export const bank = build("3.4", [
     "easy",
     "A baby watches a toy being covered with a cloth and then pulls the cloth away to find it. What has the baby developed?",
     [
-      ["Conservation", "Conservation is about amounts that change shape."],
+      ["Conservation", "Conservation concerns amounts that change shape."],
       ["Egocentrism", "This is difficulty taking another person’s point of view."],
       ["Formal operational thought", "This is abstract thinking and comes much later."],
       ["Object permanence", null],
@@ -28,7 +28,7 @@ export const bank = build("3.4", [
     "schemas",
     1,
     "easy",
-    "A toddler who knows the word “car” points to a truck and says “car.” What is this an example of?",
+    "A toddler who knows the word “car” points to a truck and says “car.” Of which concept is this an example?",
     [
       ["Assimilation", null],
       [
@@ -40,7 +40,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "The child fits something new into a schema that already exists.",
-    "If the schema stays the same, it is assimilation. If it changes, it is accommodation.",
+    "If the schema remains the same, it is assimilation. If it changes, it is accommodation.",
   ),
   question(
     "vygotsky",
@@ -83,18 +83,18 @@ export const bank = build("3.4", [
         "Her idea of a bird changed. Assimilation would leave it the same.",
       ],
       ["Animism", "This is a belief that objects have feelings."],
-      ["Object permanence", "This is about things that are out of sight."],
+      ["Object permanence", "This concerns things that are out of sight."],
       ["Accommodation", null],
     ],
     "A",
     "She changed her schema for birds to fit new information.",
-    "Ask whether the category itself is different after the experience.",
+    "Determine whether the category itself is different after the experience.",
   ),
   question(
     "piagets-stages",
     3,
     "medium",
-    "Based on the table, which statement is best supported?",
+    "Based on the table, which of the following statements is best supported?",
     [
       [
         "No four-year-olds understand conservation.",
@@ -112,7 +112,7 @@ export const bank = build("3.4", [
     ],
     "D",
     "The percentage rises at every age in the table, from 12 to 95.",
-    "Read the numbers and not the theory. The rise is gradual, although Piaget described separate stages.",
+    "Read the numbers rather than the theory. The rise is gradual, although Piaget described separate stages.",
     clay,
   ),
   question(
@@ -144,11 +144,11 @@ export const bank = build("3.4", [
       ["reaction time.", "Reaction time slows with age."],
       [
         "remembering a list of random numbers quickly.",
-        "Tasks that need speed and new material usually get harder.",
+        "Tasks that need speed and new material usually become harder.",
       ],
     ],
     "B",
-    "Vocabulary is part of crystallized intelligence, which stays fairly stable.",
+    "Vocabulary is part of crystallized intelligence, which remains fairly stable.",
     "Crystallized means built up over years. Fluid means quick and new.",
   ),
   question(
@@ -161,7 +161,7 @@ export const bank = build("3.4", [
         "Object permanence and scaffolding",
         "She knows that the coins exist, and scaffolding is something that a helper provides.",
       ],
-      ["Animism and theory of mind", "Neither one is about number."],
+      ["Animism and theory of mind", "Neither one concerns number."],
       [
         "Assimilation and accommodation",
         "These are processes that people use at every age.",
@@ -170,7 +170,7 @@ export const bank = build("3.4", [
     ],
     "C",
     "She thinks that spreading out the row changes the number, and she does not use the fact that it can be pushed back.",
-    "Two ideas are missing: the amount stays the same, and the action can be undone.",
+    "Two ideas are missing: the amount remains the same, and the action can be undone.",
   ),
   question(
     "piagets-stages",
@@ -185,7 +185,7 @@ export const bank = build("3.4", [
       ["It suggests that he underestimated what young babies understand.", null],
       [
         "It proves that the order of his stages is reversed.",
-        "The finding is about timing and not about the order.",
+        "The finding concerns timing rather than the order.",
       ],
       [
         "It shows that babies learn only from other people.",

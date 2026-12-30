@@ -18,7 +18,7 @@ export const bank = topicBank("3.12", [
         "Native nations sought to protect their own lands and governments.",
       ],
       [
-        "They had been ordered by Britain and France to choose sides in every war that took place in North America",
+        "They had been ordered by Britain and France to choose sides in every war that occurred in North America",
         "Native nations made their own decisions based on their interests.",
       ],
       [
@@ -119,7 +119,7 @@ export const bank = topicBank("3.12", [
     at: 2,
     wrong: [
       [
-        "Settlers stayed east of the Appalachians because the Proclamation of 1763 was still enforced after independence",
+        "Settlers remained east of the Appalachians because the Proclamation of 1763 was still enforced after independence",
         "Settlers moved west in growing numbers after the Revolution.",
       ],
       [
@@ -230,11 +230,11 @@ export const bank = topicBank("3.12", [
     wrong: [
       [
         "A political party that nominated candidates for Congress and for state offices in the 1790s",
-        "The Society was a mutual aid group and not a political party.",
+        "The Society was a mutual aid group rather than a political party.",
       ],
       [
         "A colony in Africa where free Black Americans were sent to live after emancipation",
-        "The Society was in Philadelphia and not in Africa.",
+        "The Society was in Philadelphia rather than in Africa.",
       ],
       [
         "A Quaker meeting that ended the practice of slaveholding among its own members in 1787",

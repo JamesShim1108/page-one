@@ -24,7 +24,7 @@ export const bank = build("6.4", [
     ],
     "C",
     "A ring is a ring. When a character cannot take it off after a divorce, it is also something else.",
-    "Think of a wedding ring in a drawer.",
+    "Consider a wedding ring in a drawer.",
   ),
   question(
     "becomes",
@@ -39,7 +39,7 @@ export const bank = build("6.4", [
     ],
     "A",
     "It “might have been the end of a dock.” To Nick, it is hardly anything. He does not yet know whose dock it is.",
-    "Look for the only color in the passage.",
+    "Identify the only color in the passage.",
     g,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("6.4", [
     ],
     "A",
     "A symbol often begins as a gap. Someone cares too much about something too small, and the reader goes looking for the rest.",
-    "How big is the light? How big is the feeling?",
+    "How large is the light? How large is the feeling?",
     g,
   ),
   question(
@@ -221,7 +221,7 @@ export const bank = build("6.4", [
     [
       [
         "The green light is a very important symbol in the novel and is mentioned several times.",
-        "This says that it matters and not how.",
+        "This says that it matters rather than how.",
       ],
       [
         "The green light symbolizes hope, money, envy, and nature, because these are all green.",

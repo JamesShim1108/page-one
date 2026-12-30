@@ -85,7 +85,7 @@ export const bank = build("9.5", [
       ["⟨6, 5⟩", "This is not the height. The velocity at t = 2 is ⟨3, 5⟩."],
       ["⟨6, 30⟩", null],
       ["⟨6, 10⟩", "The antiderivative of −10t is −5t²."],
-      ["⟨6, 50⟩", "This leaves out the acceleration."],
+      ["⟨6, 50⟩", "This omits the acceleration."],
     ],
     "D",
     "v(t) = ⟨3, 25 − 10t⟩ and r(t) = ⟨3t, 25t − 5t²⟩. At t = 2, this is ⟨6, 30⟩.",

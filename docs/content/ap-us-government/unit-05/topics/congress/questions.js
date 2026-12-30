@@ -38,7 +38,7 @@ export const bank = build("5.9", [
     "midterms",
     3,
     "easy",
-    "Which statement is supported by the table?",
+    "Which of the following statements is supported by the table?",
     [
       [
         "The president’s party lost seats in every midterm shown.",
@@ -65,7 +65,7 @@ export const bank = build("5.9", [
     "medium",
     "A representative’s staff helps a veteran fix a mistake in his benefits. How does this work help the representative?",
     [
-      ["It counts as a vote on a bill.", "It has nothing to do with bills."],
+      ["It counts as a vote on a bill.", "It is unrelated to bills."],
       ["It raises the limit on campaign gifts.", "The limits are the same."],
       ["It makes the district larger.", "Districts are set after the census."],
       ["It builds goodwill among constituents.", null],
@@ -97,7 +97,7 @@ export const bank = build("5.9", [
     [
       ["The coattail effect", null],
       ["The franking privilege", "This is free mail."],
-      ["Gerrymandering", "This is about drawing districts."],
+      ["Gerrymandering", "This concerns drawing districts."],
       ["Retrospective voting", "This is judging a past record."],
     ],
     "D",
@@ -147,7 +147,7 @@ export const bank = build("5.9", [
     ],
     "B",
     "One case against it is enough to disprove an “only” claim, and there are three.",
-    "Look for losses under a Republican president.",
+    "Identify losses under a Republican president.",
     seats,
   ),
   question(

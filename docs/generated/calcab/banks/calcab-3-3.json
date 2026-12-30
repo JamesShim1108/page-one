@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Composite, Implicit, and Inverse Functions",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "description": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
     "quizzes": [
       {
         "id": "calcab-3-practice",
@@ -214,8 +214,8 @@
       "explanation": "Since f(2) = 5, g′(5) = 1/f′(2) = 1/3.",
       "choiceExplanations": [
         "The slopes at matching points are reciprocals.",
-        "This is the reciprocal of f(2) and not of f′(2).",
-        "An inverse changes a slope to its reciprocal and not to its opposite.",
+        "This is the reciprocal of f(2) rather than of f′(2).",
+        "An inverse changes a slope to its reciprocal rather than to its opposite.",
         "Since f(2) = 5, g′(5) = 1/f′(2) = 1/3."
       ],
       "nearMissIndex": 0,
@@ -233,7 +233,7 @@
       "concept": "reciprocal-slopes",
       "difficulty": "easy",
       "skill": "representations",
-      "prompt": "The graph of f passes through (1, 3) with slope 4. Which statement is true of the graph of f⁻¹?",
+      "prompt": "The graph of f passes through (1, 3) with slope 4. Which of the following statements is true of the graph of f⁻¹?",
       "choices": [
         "It passes through (3, 1) with slope 1/4.",
         "It passes through (1, 3) with slope 1/4.",
@@ -241,10 +241,10 @@
         "It passes through (3, 1) with slope 4."
       ],
       "correctAnswer": 0,
-      "explanation": "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+      "explanation": "An inverse interchanges inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
       "choiceExplanations": [
-        "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
-        "The coordinates of the point trade places too.",
+        "An inverse interchanges inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+        "The coordinates of the point trade places as well.",
         "This would be the slope of a perpendicular line.",
         "The slope becomes its reciprocal."
       ],
@@ -279,7 +279,7 @@
         "This is 1/f(2) and does not use a derivative."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for 3 in the f(x) row and not in the x row.",
+      "distinguisher": "Identify 3 in the f(x) row rather than in the x row.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -332,7 +332,7 @@
         "This is 1/f′(10). First find the input where f equals 10.",
         "This is f′(2). Take its reciprocal.",
         "f(2) = 10 and f′(x) = 3x² + 1, so g′(10) = 1/f′(2) = 1/13.",
-        "This is 1/f(2) and not 1/f′(2)."
+        "This is 1/f(2) rather than 1/f′(2)."
       ],
       "nearMissIndex": 0,
       "distinguisher": "10 is an output of f. Its matching input is 2.",
@@ -391,7 +391,7 @@
       "choiceExplanations": [
         "This is the tangent line to f at (1, 2).",
         "The point is right, but the slope must be the reciprocal of 3.",
-        "The slope is right, but this line passes through (0, −2) and not (2, 1).",
+        "The slope is right, but this line passes through (0, −2) rather than (2, 1).",
         "f(1) = 2, so f⁻¹(2) = 1. f′(x) = 2 + 1/x gives f′(1) = 3, so the slope is 1/3."
       ],
       "nearMissIndex": 1,
@@ -420,7 +420,7 @@
       "explanation": "The slope would be 1/0, which is undefined. Reflecting a horizontal line across y = x makes a vertical line.",
       "choiceExplanations": [
         "This describes the graph of f at (4, 9).",
-        "The slope comes from f′(4) and not from f(4).",
+        "The slope comes from f′(4) rather than from f(4).",
         "The slope would be 1/0, which is undefined. Reflecting a horizontal line across y = x makes a vertical line.",
         "A slope of 0 on f does not make a break in the inverse."
       ],

@@ -29,7 +29,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "Nominal rate = expected real rate + expected inflation = 2 + 3 = 5%.",
-    "The bank has to cover inflation and still earn 2%.",
+    "The bank must cover inflation and still earn 2%.",
   ),
   question(
     "which",
@@ -86,13 +86,13 @@ export const bank = build("4.2", [
     "expect",
     3,
     "medium",
-    "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want stays the same. What happens to nominal interest rates?",
+    "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want remains the same. What happens to nominal interest rates?",
     [
       ["They fall by about 4 points.", "Lenders would lose twice."],
       ["They rise by about 4 points.", null],
       ["They rise by about 7 points.", "Lenders were already charging for 3%."],
       [
-        "They stay the same until inflation rises.",
+        "They remain the same until inflation rises.",
         "Expectations are built into new loans at once.",
       ],
     ],
@@ -104,7 +104,7 @@ export const bank = build("4.2", [
     "two",
     3,
     "medium",
-    "Your savings account pays 1%, and inflation is 3%. What is happening to your savings?",
+    "A savings account pays 1% interest, and inflation is 3%. What is happening to the purchasing power of the savings?",
     [
       ["They buy 1% more each year.", "This is the nominal gain."],
       ["They buy 4% more each year.", "Subtract inflation, and do not add it."],

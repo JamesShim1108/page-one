@@ -9,7 +9,7 @@ export const bank = build("2.1", [
     "who",
     1,
     "easy",
-    "In an essay about a poem, why should you write “the speaker” and not “the poet”?",
+    "In an essay about a poem, why should a writer refer to “the speaker” rather than “the poet”?",
     [
       [
         "The poet’s name should never be used in an essay.",
@@ -46,7 +46,7 @@ export const bank = build("2.1", [
     "perspective",
     1,
     "easy",
-    "What kind of words does the wise man use for love?",
+    "What type of words does the wise man use for love?",
     [
       ["Words about war", "He does not mention fighting."],
       ["Words about weather", "He does not mention it."],
@@ -55,7 +55,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "He speaks of “crowns,” “pounds,” “guineas,” “paid,” and “sold.”",
-    "Look at the nouns and verbs inside the quotation marks.",
+    "Consider the nouns and verbs inside the quotation marks.",
     twenty,
   ),
   question(
@@ -115,7 +115,7 @@ export const bank = build("2.1", [
     ],
     "B",
     "She admits that the candle will burn out and then ends on “a lovely light.”",
-    "Look at the word that turns the poem in line 3.",
+    "Consider the word that turns the poem in line 3.",
     fig,
   ),
   question(
@@ -125,9 +125,9 @@ export const bank = build("2.1", [
     "Whom does the speaker address in line 3?",
     [
       ["All those with a view of her", null],
-      ["The candle that she is holding", "She talks about the candle and not to it."],
+      ["The candle that she is holding", "She talks about the candle rather than to it."],
       ["A younger version of herself", "No younger self appears."],
-      ["Only those who dislike her", "She names her friends too."],
+      ["Only those who dislike her", "She names her friends as well."],
     ],
     "D",
     "“Ah, my foes, and oh, my friends” takes in everybody who might have an opinion about her life.",
@@ -155,7 +155,7 @@ export const bank = build("2.1", [
       ["It lets the sigh in the last line tell us that he was hurt.", null],
     ],
     "C",
-    "We have to work out the story from the change in his voice, and so we feel that it is too fresh for him to tell.",
+    "We must work out the story from the change in his voice, and so we feel that it is too fresh for him to tell.",
     "What do we understand, although it is not said?",
     twenty,
   ),

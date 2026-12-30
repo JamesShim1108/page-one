@@ -7,11 +7,11 @@ export const course = {
   title: "AP Environmental Science",
   shortTitle: "AP Environmental Science",
   description:
-    "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
   status: "ready",
   period: "Ecosystems, resources, and people",
   subject: "Science",
   order: 9,
   previewDescription:
-    "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for.",
+    "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam.",
 };

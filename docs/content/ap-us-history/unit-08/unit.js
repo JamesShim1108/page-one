@@ -17,7 +17,7 @@ export const unit = {
   period: "1945–1980",
   status: "ready",
   description:
-    "The Cold War, the suburbs, the freedom movement, and Vietnam: how a confident nation came to doubt its leaders.",
+    "Examine the Cold War, suburbanization, the civil rights movement, and Vietnam, and explain why public confidence in government declined.",
   quizzes: [
     {
       id: "apush-8-practice",

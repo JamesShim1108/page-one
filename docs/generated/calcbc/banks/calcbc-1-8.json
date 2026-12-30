@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -264,11 +264,11 @@
         "It cannot be determined, because f is not given."
       ],
       "correctAnswer": 2,
-      "explanation": "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does too.",
+      "explanation": "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does as well.",
       "choiceExplanations": [
         "This is the number under “lim,” not the height where the bounds meet.",
         "This is the value of 4x − 8 at 2, not of 4x − 4.",
-        "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does too.",
+        "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does as well.",
         "The bounds are enough, since they have the same limit."
       ],
       "nearMissIndex": 3,
@@ -302,7 +302,7 @@
         "The numerator approaches 0, but so does the denominator."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The 6 is in the denominator, so it stays there.",
+      "distinguisher": "The 6 is in the denominator, so it remains there.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -332,7 +332,7 @@
         "These are unbounded near 0 and do not trap the function at one height."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The sine can be negative, so the lower bound has to be negative too.",
+      "distinguisher": "The sine can be negative, so the lower bound must be negative as well.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -357,7 +357,7 @@
       "explanation": "Rewrite as (7/2) · sin(7x)/(7x). The second factor approaches 1.",
       "choiceExplanations": [
         "The angle 7x and the denominator 2x do not match.",
-        "This turns the fraction upside down.",
+        "This inverts the fraction.",
         "This multiplies 7 and 2 instead of dividing.",
         "Rewrite as (7/2) · sin(7x)/(7x). The second factor approaches 1."
       ],
@@ -389,7 +389,7 @@
         "This uses only the lower bound.",
         "Averaging the bounds is not valid.",
         "The bounds approach 1 and 3. Since they differ, the theorem does not apply.",
-        "The limit might exist. The bounds are just not tight enough to show it."
+        "The limit might exist. The bounds are simply not tight enough to show it."
       ],
       "nearMissIndex": 3,
       "distinguisher": "“No conclusion” is different from “no limit.”",
@@ -406,7 +406,7 @@
       "concept": "conditions",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "To show lim x→0 x cos(1/x) = 0, a student writes −x ≤ x cos(1/x) ≤ x for all x near 0. What is wrong?",
+      "prompt": "To show lim x→0 x cos(1/x) = 0, a student writes −x ≤ x cos(1/x) ≤ x for all x near 0. What is the error?",
       "choices": [
         "The inequality is reversed when x is negative, so |x| should be used.",
         "The bounds −x and x have different limits as x approaches 0.",

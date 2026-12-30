@@ -16,7 +16,7 @@ export const bank = topicBank("5.3", [
     at: 3,
     wrong: [
       [
-        "A Mexican attack on the Alamo in San Antonio, which took place in 1846",
+        "A Mexican attack on the Alamo in San Antonio, which occurred in 1846",
         "The Alamo fell in 1836, during the Texas Revolution.",
       ],
       [
@@ -29,7 +29,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Mexico claimed that Texas ended at the Nueces, the United States claimed the Rio Grande, and Polk sent troops into the disputed land.",
-    d: "The Alamo choice is close because it was a famous clash between Texans and Mexico, but it took place in 1836, ten years before the war.",
+    d: "The Alamo choice is close because it was a famous clash between Texans and Mexico, but it occurred in 1836, ten years before the war.",
   },
   {
     id: "q02",
@@ -236,7 +236,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Polk accuses Mexico of “commencing an offensive war,” while Thoreau calls the war “the work of comparatively a few individuals.”",
-    d: "The people demanded choice is close because Polk wrote of a nation aroused, but the excerpt blames Mexico and not the people.",
+    d: "The people demanded choice is close because Polk wrote of a nation aroused, but the excerpt blames Mexico rather than the people.",
     stim: war,
   },
   {

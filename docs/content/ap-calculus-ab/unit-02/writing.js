@@ -10,7 +10,7 @@ export const writingQuizzes = [
       "The temperature of the water in a pot is modeled by a differentiable function H, where H(t) is measured in degrees Celsius and t is measured in minutes for 0 ≤ t ≤ 9. Selected values of H are given in the table. The water in a second pot has temperature G(t) = 20 + 24√t degrees Celsius.",
     blocks: [
       table(
-        "Temperature in the first pot (data made up for practice)",
+        "Temperature in the first pot (hypothetical data)",
         ["t (minutes)", "0", "2", "5", "9"],
         [["H(t) (°C)", "20", "34", "55", "75"]],
       ),

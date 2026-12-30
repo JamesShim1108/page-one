@@ -112,7 +112,7 @@ const MARK_NOTES = {
   conjunction:
     "“But” joins two complete sentences, and that pattern takes a comma before the conjunction.",
   "subject-verb":
-    "The left side is the subject and the right side starts with its verb. One mark must never come between them.",
+    "The left side is the subject and the right side starts with its verb. A single punctuation mark must never separate them.",
 };
 const MARKS = [
   ["comma", ",", "Comma"],
@@ -199,7 +199,7 @@ export const labs = {
         };
       if (b === target.b)
         return {
-          text: "The y-intercept is right. Now tilt the line: which way does the dashed one lean, and how steeply?",
+          text: "The y-intercept is correct. Next, adjust the slope: in which direction does the dashed line slant, and how steeply?",
         };
       return {
         text: "Start with the y-intercept: where does the dashed line cross the y-axis?",
@@ -208,7 +208,7 @@ export const labs = {
   },
   system: {
     title: "How many solutions?",
-    goal: "Make a system with no solution, then one with infinitely many.",
+    goal: "Create a system with no solution, and then one with infinitely many.",
     controls: [
       slider("m", "Slope of your line", -3, 3, -1),
       slider("b", "y-intercept of your line", -6, 6, 5),
@@ -241,7 +241,7 @@ export const labs = {
   },
   parabola: {
     title: "Move the vertex",
-    goal: "Match the dashed parabola. Watch what each number does.",
+    goal: "Match the dashed parabola. Observe the effect of each parameter.",
     controls: [
       slider("a", "a (stretch and direction)", -2, 2, 1, 0.5),
       slider("h", "h (left and right)", -6, 6, 0),
@@ -292,12 +292,12 @@ export const labs = {
           text: `Matched. The signs flip inside the parentheses, and the right side is ${r}² = ${r * r}, not ${r}.`,
         };
       if (h === target.h && k === target.k)
-        return { text: "The center is right. Now match the radius." };
+        return { text: "The center is correct. Now match the radius." };
       return { text: "Move the center first, then the radius." };
     },
   },
   triangle: {
-    title: "Sine and cosine trade places",
+    title: "Sine and cosine of complementary angles",
     goal: "Find the angle where sin A and cos A are equal.",
     controls: [slider("t", "Angle A (degrees)", 5, 85, 25, 5)],
     setup: () => ({}),
@@ -316,12 +316,12 @@ export const labs = {
         : {
             text:
               t < 45
-                ? "Cosine is bigger here: the adjacent side is the longer leg."
-                : "Sine is bigger here: the opposite side is the longer leg.",
+                ? "Cosine is greater here: the adjacent side is the longer leg."
+                : "Sine is greater here: the opposite side is the longer leg.",
           },
   },
   center: {
-    title: "Pull the mean",
+    title: "Effect of an extreme value on the mean",
     goal: "Raise the mean by at least 3 without changing the median.",
     controls: [slider("last", "Largest value", 9, 60, 9)],
     setup: () => ({ list: [3, 4, 5, 6, 7, 8] }),
@@ -335,7 +335,7 @@ export const labs = {
       return rise >= 3
         ? {
             done: true,
-            text: `The mean rose by ${n(rise)}, and the median never moved. The median only cares about position; the mean feels the size of every value.`,
+            text: `The mean rose by ${n(rise)}, and the median did not change. The median depends only on position; the mean depends on the size of every value.`,
           }
         : {
             text: `The mean has risen by ${n(rise)}. Keep pulling, and watch the median.`,
@@ -343,7 +343,7 @@ export const labs = {
     },
   },
   percent: {
-    title: "Percents stack by multiplying",
+    title: "Successive percent changes multiply",
     goal: "Raise the price by 25%, then find the cut that returns it to $100.",
     controls: [
       slider("up", "Increase (%)", 0, 100, 0, 5),
@@ -377,7 +377,7 @@ export const labs = {
     },
   },
   growth: {
-    title: "Adding against multiplying",
+    title: "Linear growth and exponential growth",
     goal: "Find the first year when the percent plan passes the fixed plan.",
     controls: [slider("t", "Year", 0, 20, 0)],
     setup: (random) => ({ add: [60, 70, 80][pickInt(random, 0, 2)], rate: 0.1 }),
@@ -398,18 +398,18 @@ export const labs = {
       if (t === first)
         return {
           done: true,
-          text: `Year ${t} is the first. Adding the same amount makes a line; multiplying by the same factor makes a curve that always wins in the end.`,
+          text: `Year ${t} is the first. Adding a constant amount produces a line; multiplying by a constant factor produces a curve that eventually exceeds it.`,
         };
       return {
         text: ahead(t)
           ? "The percent plan is already ahead. Is this the first year that happens?"
-          : "The fixed plan is still ahead or tied. Keep going.",
+          : "The fixed plan is still ahead or tied. Continue.",
       };
     },
   },
   sample: {
-    title: "Bigger samples, smaller error",
-    goal: "Set the sample size, then draw samples. Get the margin of error under 5%.",
+    title: "Larger samples, smaller error",
+    goal: "Set the sample size, then draw samples. Reduce the margin of error to less than 5%.",
     controls: [
       {
         type: "steps",
@@ -442,14 +442,14 @@ export const labs = {
       return margin < 0.05
         ? {
             done: true,
-            text: "Four times as many people cuts the margin about in half. Most intervals cover the true value, but not every one has to.",
+            text: "Sampling four times as many people reduces the margin by about half. Most intervals cover the true value, but not every one has to.",
           }
-        : { text: "The samples still scatter widely. Try more people." };
+        : { text: "The samples still vary widely. Increase the sample size." };
     },
   },
   punctuation: {
-    title: "Pick the mark",
-    goal: "Try each mark between the two parts. More than one can be right.",
+    title: "Select the punctuation",
+    goal: "Try each mark between the two parts. More than one may be correct.",
     controls: [
       {
         type: "choice",
@@ -472,16 +472,19 @@ export const labs = {
       if (!mark)
         return { text: "First ask: can the left part stand alone? Can the right part?" };
       return sentence.marks[mark]
-        ? { done: true, text: `That works. ${MARK_NOTES[sentence.second]}` }
+        ? {
+            done: true,
+            text: `Correct. This mark is acceptable. ${MARK_NOTES[sentence.second]}`,
+          }
         : {
             wrong: true,
-            text: "Not this one. Check whether each side is a complete sentence.",
+            text: "Incorrect. Determine whether each side is a complete sentence.",
           };
     },
   },
   transitions: {
     title: "Name the relationship first",
-    goal: "Decide how the second sentence relates to the first. Then see the word.",
+    goal: "Decide how the second sentence relates to the first. Then view the transition.",
     controls: [
       {
         type: "choice",
@@ -500,7 +503,8 @@ export const labs = {
     },
     check({ kind }, { index }) {
       const { kind: right } = LINKS[index];
-      if (!kind) return { text: "Cover the blank and say the link in your own words." };
+      if (!kind)
+        return { text: "Cover the blank and state the relationship in your own words." };
       if (kind === right)
         return {
           done: true,
@@ -508,7 +512,7 @@ export const labs = {
         };
       return {
         wrong: true,
-        text: "Read both sentences again. Does the second one agree, turn, or follow?",
+        text: "Read both sentences again. Does the second continue, contrast with, or result from the first?",
       };
     },
   },

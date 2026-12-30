@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–13%",
   status: "ready",
   description:
-    "Open the borders: trade, currencies, and savings that cross from one country to another.",
+    "Examine international trade, foreign exchange markets, and flows of financial capital between countries.",
   quizzes: [
     {
       id: "macro-6-practice",

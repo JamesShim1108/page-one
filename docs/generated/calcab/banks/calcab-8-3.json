@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -299,8 +299,8 @@
       "correctAnswer": 3,
       "explanation": "The amount is what was there plus the change.",
       "choiceExplanations": [
-        "This leaves out the water that was there at the start.",
-        "R(6) is a rate and not an amount.",
+        "This omits the water that was there at the start.",
+        "R(6) is a rate rather than an amount.",
         "This multiplies an amount by a rate.",
         "The amount is what was there plus the change."
       ],
@@ -409,7 +409,7 @@
       "concept": "meaning",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Oil leaks from a pipe at a rate of r(t) gallons per hour, and r is decreasing. Which statement about ∫[0, 5] r(t) dt is true?",
+      "prompt": "Oil leaks from a pipe at a rate of r(t) gallons per hour, and r is decreasing. Which of the following statements about ∫[0, 5] r(t) dt is true?",
       "choices": [
         "It is the rate at which the leak slows down.",
         "It is the amount that leaks out in the first 5 hours.",

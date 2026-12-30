@@ -24,7 +24,7 @@ export const bank = build("3.6", [
       ],
       ["Permissive", "A permissive parent sets few rules."],
       ["Authoritative", null],
-      ["Avoidant", "This is an attachment style and not a parenting style."],
+      ["Avoidant", "This is an attachment style rather than a parenting style."],
     ],
     "A",
     "Clear rules together with reasons and warmth are the signs of authoritative parenting.",
@@ -43,13 +43,13 @@ export const bank = build("3.6", [
     ],
     "C",
     "She is upset at the separation but is comforted quickly when he returns.",
-    "Look at the reunion. Crying when a parent leaves is normal for a secure child.",
+    "Consider the reunion. Crying when a parent leaves is normal for a secure child.",
   ),
   question(
     "peers",
     1,
     "easy",
-    "Dana has a small stain on her shirt and is sure that the whole school will notice. What is this an example of?",
+    "Dana has a small stain on her shirt and is sure that the entire school will notice. Of which concept is this an example?",
     [
       ["The personal fable", "This is a belief that you are unique or safe from harm."],
       ["Parallel play", "This is children playing side by side."],
@@ -74,7 +74,7 @@ export const bank = build("3.6", [
       ],
       [
         "Chronosystem",
-        "This is about time and major life changes and not about a workplace.",
+        "This concerns time and major life changes rather than a workplace.",
       ],
     ],
     "C",
@@ -115,7 +115,7 @@ export const bank = build("3.6", [
     "parenting-attachment",
     3,
     "medium",
-    "Which conclusion do the data in the table best support?",
+    "Which of the following conclusions do the data in the table best support?",
     [
       [
         "The monkeys preferred whichever mother gave milk.",
@@ -124,7 +124,7 @@ export const bank = build("3.6", [
       ["Contact comfort mattered more to the monkeys than food did.", null],
       [
         "The monkeys did not need any food from the mothers.",
-        "They still went to the mother that gave milk. The table shows time and not need.",
+        "They still went to the mother that gave milk. The table shows time rather than need.",
       ],
       [
         "Wire mothers gave less milk than cloth mothers.",
@@ -140,7 +140,7 @@ export const bank = build("3.6", [
     "peers",
     1,
     "medium",
-    "Two toddlers sit in the same sandbox. Each fills a bucket and does not talk to the other. Which kind of play is this?",
+    "Two toddlers sit in the same sandbox. Each fills a bucket and does not talk to the other. Which type of play is this?",
     [
       ["Pretend play", "They are not acting out roles."],
       ["The personal fable", "This is a belief that some adolescents have."],
@@ -179,7 +179,7 @@ export const bank = build("3.6", [
     "identity",
     4,
     "hard",
-    "A study finds that adults with four or more adverse childhood experiences are more likely to have heart disease. Which statement is the best interpretation?",
+    "A study finds that adults with four or more adverse childhood experiences are more likely to have heart disease. Which of the following statements is the best interpretation?",
     [
       [
         "Everyone with four or more such experiences will develop heart disease.",
@@ -196,7 +196,7 @@ export const bank = build("3.6", [
       ],
     ],
     "A",
-    "The finding compares groups. It shows a difference in risk and not what will happen to any one person.",
+    "The finding compares groups. It shows a difference in risk rather than what will happen to any one person.",
     "“More likely” is about a group. Avoid choices that say “everyone” or “no.”",
   ),
 ]);

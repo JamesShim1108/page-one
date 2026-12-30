@@ -14,7 +14,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "Differentiate πr² with the chain rule: 2πr times dr/dt.",
-    "Ask what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
+    "Determine what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
   ),
   question(
     "words-to-symbols",
@@ -22,7 +22,7 @@ export const bank = build("4.4", [
     "easy",
     "The radius r of a balloon is shrinking at 2 centimeters per second. Which equation says this?",
     [
-      ["r = −2", "This gives a radius and not a rate."],
+      ["r = −2", "This gives a radius rather than a rate."],
       ["dr/dt = 2", "This says that the radius is growing."],
       ["dt/dr = −2", "The changing quantity goes on top and time goes on the bottom."],
       ["dr/dt = −2", null],
@@ -105,7 +105,7 @@ export const bank = build("4.4", [
     [
       ["−4", null],
       ["4", "As the volume grows, the pressure must fall to keep the product at 100."],
-      ["−20", "This leaves out the division by V."],
+      ["−20", "This omits the division by V."],
       ["100", "The derivative of the constant 100 is 0."],
     ],
     "B",
@@ -134,6 +134,6 @@ export const bank = build("4.4", [
     ],
     "A",
     "The radius is the same at every moment, so it is a constant and can be put in at the start.",
-    "Ask whether the quantity changes. A value that holds for only one moment must wait.",
+    "Determine whether the quantity changes. A value that holds for only one moment must wait.",
   ),
 ]);

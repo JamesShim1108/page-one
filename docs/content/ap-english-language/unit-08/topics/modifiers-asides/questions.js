@@ -108,7 +108,7 @@ export const bank = build("8.3", [
       ["“The city runs only one bus across the bridge.”", null],
     ],
     "A",
-    "“Only” limits the word that comes after it. Move it, and the meaning moves too.",
+    "“Only” limits the word that comes after it. Move it, and the meaning moves as well.",
     "Which word do you want to limit?",
     d,
   ),
@@ -134,7 +134,7 @@ export const bank = build("8.3", [
     ],
     "A",
     "He puts the arrival of the verb in capital letters, as if a long-lost relative had come up the road.",
-    "Look at the words in capital letters.",
+    "Consider the words in capital letters.",
     t,
   ),
   question(

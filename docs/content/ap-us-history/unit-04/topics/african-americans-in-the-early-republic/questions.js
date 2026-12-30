@@ -125,7 +125,7 @@ export const bank = topicBank("4.12", [
       ],
       [
         "an abolitionist newspaper that demanded the immediate end of slavery",
-        "It was a church and not a newspaper.",
+        "It was a church rather than a newspaper.",
       ],
     ],
     why: "Free African Americans built churches, schools, and mutual aid societies that served as centers of community life and activism.",
@@ -271,7 +271,7 @@ export const bank = topicBank("4.12", [
     wrong: [
       [
         "provide a legal brief for a lawsuit seeking the freedom of his family from their owners",
-        "It was a published autobiography and not a legal brief.",
+        "It was a published autobiography rather than a legal brief.",
       ],
       [
         "defend the slaveholders who had taught him to read from the charges of cruelty",

@@ -33,7 +33,7 @@ export const bank = build("4.2", [
     "from-rock-to-soil",
     1,
     "easy",
-    "Water seeps into a crack in a rock, freezes, and splits the rock. What is this an example of?",
+    "Water seeps into a crack in a rock, freezes, and splits the rock. Of which concept is this an example?",
     [
       ["Erosion", "Nothing has been carried away yet."],
       ["Leaching", "This is the washing of minerals down through soil."],
@@ -63,7 +63,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "Roots bind the soil, and leaves soften the impact of raindrops.",
-    "Think of what happens to a hillside after its trees are cut.",
+    "Consider what happens to a hillside after its trees are cut.",
   ),
   question(
     "erosion",
@@ -73,7 +73,7 @@ export const bank = build("4.2", [
     [
       ["38.4", "This multiplies 48 by 0.8."],
       ["60", null],
-      ["47.2", "This is the difference and not the ratio."],
+      ["47.2", "This is the difference rather than the ratio."],
       ["240", "This compares bare soil with forest."],
     ],
     "D",
@@ -85,7 +85,7 @@ export const bank = build("4.2", [
     "erosion",
     7,
     "medium",
-    "A corn farmer wants to lose less soil but must go on growing corn. Based on the table, what should the farmer do?",
+    "A corn farmer wants to reduce soil loss but must continue growing corn. Based on the table, what should the farmer do?",
     [
       [
         "Plow the field after harvest and leave it bare until spring.",
@@ -145,7 +145,7 @@ export const bank = build("4.2", [
         "Climate and slope also affect how soil forms.",
       ],
       [
-        "Area 1 has deeper soil, because rock weathers faster and soil stays in place.",
+        "Area 1 has deeper soil, because rock weathers faster and soil remains in place.",
         null,
       ],
       [
@@ -167,7 +167,7 @@ export const bank = build("4.2", [
         "Use a different slope for each tray so that more conditions are tested.",
         "Then a difference could come from the slope.",
       ],
-      ["Use the same amount of water, slope, and kind of soil for both trays.", null],
+      ["Use the same amount of water, slope, and type of soil for both trays.", null],
       [
         "Pour more water on the tray with grass, because the grass needs it to grow.",
         "The amount of water must be the same in both.",

@@ -27,7 +27,7 @@ export const bank = build("5.9", [
     ],
     "A",
     "One producer’s coffee beans are much like another’s, so the price is set by the world market.",
-    "Think of wheat, sugar, cotton, and copper.",
+    "Consider wheat, sugar, cotton, and copper.",
   ),
   question(
     "dependence",
@@ -51,8 +51,8 @@ export const bank = build("5.9", [
     "easy",
     "What is a risk for a country that depends on one export crop?",
     [
-      ["A fall in the price can harm the whole economy", null],
-      ["It will have too many kinds of industry", "It usually has few."],
+      ["A fall in the price can harm the entire economy", null],
+      ["It will have too many types of industry", "It usually has few."],
       ["Its people will stop buying any imports", "They often need to import food."],
       ["Its farmers will learn too many skills", "They often learn few others."],
     ],
@@ -88,7 +88,7 @@ export const bank = build("5.9", [
     "networks",
     1,
     "medium",
-    "A government stops grain exports after a poor harvest. What kind of factor is affecting the food network?",
+    "A government stops grain exports after a poor harvest. What type of factor is affecting the food network?",
     [
       ["A cultural factor", "Tastes and beliefs have not changed."],
       ["A technological factor", "No new tool is involved."],
@@ -118,7 +118,7 @@ export const bank = build("5.9", [
     "dependence",
     1,
     "hard",
-    "Many exporters of cacao and coffee were once colonies. How can history help to explain this?",
+    "Many exporters of cacao and coffee were once colonies. How does history help explain this pattern?",
     [
       ["Colonizers forbade the export of any crops", "They wanted exports."],
       ["The crops were first grown in Europe", "Neither one grows well there."],
@@ -133,11 +133,11 @@ export const bank = build("5.9", [
     "dependence",
     5,
     "hard",
-    "Which statement best shows the interdependence of regions in the food system?",
+    "Which of the following statements best shows the interdependence of regions in the food system?",
     [
       ["Brazil grows soybeans that feed pigs in China", null],
       ["A town in Japan holds a festival for its rice", "This is local."],
-      ["A school in Canada plants a small garden", "This is local too."],
+      ["A school in Canada plants a small garden", "This is local as well."],
       [
         "A family in Peru eats potatoes from its own field",
         "No other region is involved.",

@@ -23,7 +23,7 @@ export const bank = build("8.9", [
     "A buffer has [A⁻] = 0.50 M, [HA] = 0.050 M, and pKa = 4.0. What is the pH?",
     [
       ["3.0", "There is more A⁻, so the pH is above pKa."],
-      ["14.0", "log 10 is 1 and not 10."],
+      ["14.0", "log 10 is 1 rather than 10."],
       ["4.0", "The two are not equal."],
       ["5.0", null],
     ],
@@ -65,7 +65,7 @@ export const bank = build("8.9", [
     "choose",
     2,
     "medium",
-    "You need a buffer at pH 7.2. Which weak acid is the best choice?",
+    "A buffer with a pH of 7.2 is needed. Which weak acid is the best choice?",
     [
       ["HNO₂, pKa = 3.4", "It would need about 6,000 times as much base as acid."],
       ["CH₃COOH, pKa = 4.7", "It is 2.5 units away."],
@@ -80,7 +80,7 @@ export const bank = build("8.9", [
     "choose",
     5,
     "medium",
-    "A buffer with pKa = 5.0 has to have pH 5.3. Which ratio [A⁻]/[HA] is needed?",
+    "A buffer with pKa = 5.0 must have pH 5.3. Which ratio [A⁻]/[HA] is needed?",
     [
       ["0.5", "The pH is above pKa, so there is more A⁻."],
       ["2.0", null],
@@ -97,7 +97,7 @@ export const bank = build("8.9", [
     "medium",
     "0.30 mol of HA (pKa = 4.80) and 0.10 mol of NaOH are mixed in water. What is the pH?",
     [
-      ["4.32", "After the reaction, 0.20 mol of HA is left and not 0.30."],
+      ["4.32", "After the reaction, 0.20 mol of HA is left rather than 0.30."],
       ["5.10", "Base over acid is 0.10/0.20."],
       ["4.50", null],
       ["4.80", "The two are not equal."],

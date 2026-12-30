@@ -69,7 +69,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The numerator dominates, and the quotient of the leading terms is x²/x = x, which is linear. So the graph has a slant asymptote parallel to y = x.",
+        "The numerator dominates, and the quotient of the leading terms is x²/x = x, which is linear. Therefore, the graph has a slant asymptote parallel to y = x.",
       sourceIds: ["ced", "ced-topic-1-7"],
       choiceExplanations: [
         "Equal leading coefficients give a horizontal asymptote only when the degrees are equal.",

@@ -171,7 +171,7 @@ export const bank = {
       choiceExplanations: [
         "p(−3) = p(5) = 0, so p must change direction at least once between them.",
         "At least one is guaranteed, but there could be more than one.",
-        "p(−3) = p(5), so p cannot be increasing on the whole interval.",
+        "p(−3) = p(5), so p cannot be increasing on the entire interval.",
         "Nothing requires a zero at the midpoint, and the problem says there are no zeros between them.",
       ],
       nearMissIndex: 1,
@@ -216,7 +216,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Increasing output values do not mean concave up. Look at how the changes change.",
+        "Increasing output values do not mean concave up. Consider how the changes change.",
     },
     {
       id: "precalculus-1-4-q08",
@@ -278,8 +278,8 @@ export const bank = {
       prompt:
         "The temperature, in degrees Fahrenheit, at a weather station is modeled by a polynomial function T, where h is the number of hours after midnight for 0 ≤ h ≤ 24. T has a relative maximum at h = 15. Which of the following statements is best supported?",
       choices: [
-        "The temperature at h = 15 is the greatest temperature for the whole interval 0 ≤ h ≤ 24.",
-        "The temperature stays constant for all times from h = 15 to h = 24.",
+        "The temperature at h = 15 is the greatest temperature for the entire interval 0 ≤ h ≤ 24.",
+        "The temperature remains constant for all times from h = 15 to h = 24.",
         "The temperature is decreasing for times just before h = 15 and increasing just after.",
         "The temperature at h = 15 is greater than at times just before and just after h = 15.",
       ],

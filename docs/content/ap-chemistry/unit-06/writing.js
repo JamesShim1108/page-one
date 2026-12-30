@@ -17,7 +17,7 @@ export const writingQuizzes = [
         points: [
           [
             "Conclusion with a reason",
-            "Earn the point for endothermic, because the temperature of the solution fell, so the system took in energy.",
+            "Earn the point for endothermic, because the temperature of the solution fell, so the system absorbed energy.",
           ],
         ],
         answer:
@@ -59,7 +59,7 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "Dissolving an ionic solid involves separating its ions and then surrounding them with water. Which of these absorbs energy, and which releases it?",
+        ask: "Dissolving an ionic solid involves separating its ions and then surrounding them with water. Which of the following absorbs energy, and which releases it?",
         points: [
           [
             "Both parts",

@@ -38,7 +38,7 @@ export const bank = build("2.9", [
     ],
     "C",
     "On questions of federal law, the Supreme Court has the last word.",
-    "Look at the pyramid of courts from the top down.",
+    "Consider the pyramid of courts from the top down.",
   ),
   question(
     "change",
@@ -69,7 +69,7 @@ export const bank = build("2.9", [
       ["Distinguished the earlier case", null],
       [
         "Granted certiorari in the earlier case",
-        "This is about agreeing to hear a case.",
+        "This concerns agreeing to hear a case.",
       ],
     ],
     "A",
@@ -92,7 +92,7 @@ export const bank = build("2.9", [
     ],
     "B",
     "Justices with a different view of the Constitution may see old cases in a new way.",
-    "Think about who is deciding.",
+    "Consider who is deciding.",
   ),
   question(
     "stare-decisis",
@@ -113,7 +113,7 @@ export const bank = build("2.9", [
     ],
     "C",
     "If similar cases end in the same way whoever the judges are, the law seems fair.",
-    "Ask what people would think if the rules changed with each new judge.",
+    "Determine what people would think if the rules changed with each new judge.",
   ),
   question(
     "same-or-different",
@@ -123,7 +123,7 @@ export const bank = build("2.9", [
     [
       [
         "Baker v. Carr, because the districts have unequal numbers of people",
-        "The problem here is race and shape and not numbers.",
+        "The problem here is race and shape rather than numbers.",
       ],
       [
         "Marbury v. Madison, because a law is being challenged",

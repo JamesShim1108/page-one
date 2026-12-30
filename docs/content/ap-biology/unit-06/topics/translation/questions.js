@@ -22,7 +22,7 @@ export const bank = build("6.4", [
     "easy",
     "Which amino acids are coded by the mRNA 5′–AUG GCU UUC UAA–3′?",
     [
-      ["Met, Ala, Phe, Stop", "Stop is a signal and not an amino acid."],
+      ["Met, Ala, Phe, Stop", "Stop is a signal rather than an amino acid."],
       ["Met, Ala, Phe", null],
       ["Ala, Phe", "AUG codes for an amino acid as well as being the start."],
       ["Phe, Ala, Met", "Read from the 5′ end."],
@@ -45,7 +45,7 @@ export const bank = build("6.4", [
     ],
     "C",
     "The mRNA is read in triplets. 4 × 4 × 4 = 64 codons, more than enough for 20 amino acids.",
-    "Think of the word “triplet.”",
+    "Consider the word “triplet.”",
   ),
   question(
     "steps",
@@ -59,7 +59,7 @@ export const bank = build("6.4", [
       ["DNA polymerase", "This copies DNA."],
     ],
     "B",
-    "Each tRNA carries one kind of amino acid and has an anticodon that pairs with a codon.",
+    "Each tRNA carries one type of amino acid and has an anticodon that pairs with a codon.",
     "The t stands for transfer.",
   ),
   question(
@@ -68,12 +68,12 @@ export const bank = build("6.4", [
     "medium",
     "Several codons code for the same amino acid. What is one effect of this?",
     [
-      ["One codon can stand for two amino acids.", "It is the other way around."],
+      ["One codon can stand for two amino acids.", "It is the reverse."],
       ["Translation can begin at any codon.", "It begins at AUG."],
       ["Some changes in DNA do not change the protein.", null],
       [
         "A protein can be made even when there is no mRNA.",
-        "The ribosome has to have a message to read.",
+        "The ribosome must have a message to read.",
       ],
     ],
     "A",
@@ -88,7 +88,7 @@ export const bank = build("6.4", [
     [
       [
         "Eukaryotic cells have no ribosomes in their cytoplasm to do it.",
-        "They do, and this is where translation takes place.",
+        "They do, and this is where translation occurs.",
       ],
       ["Eukaryotic mRNA has no start codon.", "It has one."],
       [
@@ -183,7 +183,7 @@ export const bank = build("6.4", [
       ],
     ],
     "C",
-    "The RNA of the virus has to be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
+    "The RNA of the virus must be copied into DNA before it can enter the host’s genome. Without the enzyme, this cannot happen.",
     "What does the enzyme make, and what is that used for?",
   ),
   question(

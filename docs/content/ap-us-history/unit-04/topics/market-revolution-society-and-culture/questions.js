@@ -39,7 +39,7 @@ export const bank = topicBank("4.6", [
     wrong: [
       [
         "The federal government moved its offices there to be nearer to the frontier",
-        "The capital stayed in Washington.",
+        "The capital remained in Washington.",
       ],
       [
         "Railroads from the East had replaced river travel by the time these cities were founded",
@@ -73,7 +73,7 @@ export const bank = topicBank("4.6", [
       ],
       [
         "skilled craftsmen who owned their own shops and sold cloth to the mill owners",
-        "The mills employed wage earners and not independent craftsmen.",
+        "The mills employed wage earners rather than independent craftsmen.",
       ],
     ],
     why: "Mill owners recruited young farm women, who earned cash wages and lived under supervision in boardinghouses.",
@@ -129,7 +129,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Transportation and factories reduced costs, and families who could earn cash wages or sell goods no longer depended on semi-subsistence farming.",
-    d: "The farmland choice is close because some families left farms for work elsewhere, but the main cause was the growth of markets.",
+    d: "The farmland choice is close because some families left farms for work elsewhere, but the primary cause was the growth of markets.",
   },
   {
     id: "q06",
@@ -169,7 +169,7 @@ export const bank = topicBank("4.6", [
     at: 3,
     wrong: [
       [
-        "Middle-class women worked in factories, while working-class women stayed at home to raise children",
+        "Middle-class women worked in factories, while working-class women remained at home to raise children",
         "The roles were reversed.",
       ],
       [
@@ -221,7 +221,7 @@ export const bank = topicBank("4.6", [
     wrong: [
       [
         "A campaign to open the nation's borders and grant all newcomers immediate voting rights",
-        "Most reactions were hostile and not welcoming.",
+        "Most reactions were hostile rather than welcoming.",
       ],
       [
         "Support for the Catholic Church as a leader of the reform movements of the era",

@@ -43,7 +43,10 @@ export const bank = topicBank("6.3", [
         "Settlers left the Plains because they had no meat",
         "Settlers raised cattle and crops.",
       ],
-      ["The army closed its forts in the West", "The army stayed and fought more wars."],
+      [
+        "The army closed its forts in the West",
+        "The army remained and fought more wars.",
+      ],
     ],
     "Without the bison, it was far harder to live outside of a reservation.",
     "The settlers choice is close because it links the bison with food, but it was Native peoples who depended on them.",
@@ -107,7 +110,7 @@ export const bank = topicBank("6.3", [
       ["the arrival of the Exodusters in the region", "Most Exodusters went to Kansas."],
       [
         "the high price of barbed wire for ranchers",
-        "They opposed the fences and not their price.",
+        "They opposed the fences rather than their price.",
       ],
       ["the use of reservations for American Indians", "Their own land was the issue."],
     ],
@@ -180,7 +183,7 @@ export const bank = topicBank("6.3", [
       ],
       [
         "The signing of the Treaty of Fort Laramie",
-        "This was an agreement and not a battle.",
+        "This was an agreement rather than a battle.",
       ],
     ],
     "Lakota and Cheyenne fighters won the battle in June 1876.",
@@ -216,7 +219,7 @@ export const bank = topicBank("6.3", [
     "t02",
     "assimilation",
     "4.B",
-    "The events in the excerpt took place in the context of a federal policy that",
+    "The events in the excerpt occurred in the context of a federal policy that",
     0,
     "sought to replace Native cultures with American customs",
     [

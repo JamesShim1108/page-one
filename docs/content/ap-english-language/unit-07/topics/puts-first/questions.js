@@ -7,7 +7,7 @@ export const bank = build("7.2", [
     "clauses",
     7,
     "easy",
-    "Which of these is an independent clause, one that could stand alone as a sentence?",
+    "Which of the following is an independent clause, one that could stand alone as a sentence?",
     [
       ["“because the river had risen”", "“Because” leaves us waiting."],
       ["“the bridge was closed”", null],
@@ -64,7 +64,7 @@ export const bank = build("7.2", [
     ],
     "B",
     "He begins with the country and widens to the world, and he uses the same sentence shape for both.",
-    "Look at the words just before each “ask not.”",
+    "Consider the words just before each “ask not.”",
     k,
   ),
   question(
@@ -139,7 +139,7 @@ export const bank = build("7.2", [
     "order",
     8,
     "medium",
-    "You want readers to remember that the nurses were not paid. Which sentence puts the weight there?",
+    "A writer wants to emphasize that the nurses were not paid. Which sentence best achieves this emphasis?",
     [
       [
         "The nurses, who were not paid, worked through the holiday and the storm.",
@@ -147,7 +147,7 @@ export const bank = build("7.2", [
       ],
       [
         "Although the nurses were not paid, they worked through the holiday and the storm.",
-        "The main clause is about the work.",
+        "The main clause concerns the work.",
       ],
       [
         "The nurses worked through the holiday and the storm, and they were not paid.",

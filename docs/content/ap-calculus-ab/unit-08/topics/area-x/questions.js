@@ -28,10 +28,10 @@ export const bank = build("8.4", [
     [
       ["∫[a, b] (g(x) − f(x)) dx", "This gives the negative of the area."],
       ["∫[a, b] (f(x) − g(x)) dx", null],
-      ["∫[a, b] f(x) dx − g(x)", "g has to be inside an integral as well."],
+      ["∫[a, b] f(x) dx − g(x)", "g must be inside an integral as well."],
       [
         "∫[a, b] f(x)g(x) dx",
-        "The height of the region is a difference and not a product.",
+        "The height of the region is a difference rather than a product.",
       ],
     ],
     "A",
@@ -125,7 +125,7 @@ export const bank = build("8.4", [
       ["∫[1, 4] f(x) dx − ∫[1, 4] g(x) dx", null],
       [
         "∫[1, 4] f(x)g(x) dx",
-        "The height of the region is a difference and not a product.",
+        "The height of the region is a difference rather than a product.",
       ],
     ],
     "A",
@@ -141,7 +141,7 @@ export const bank = build("8.4", [
       ["6", null],
       ["12", "The area is k³/6, and 12³/6 is 288."],
       ["3", "The area would be 27/6 = 4.5."],
-      ["36", "This is the area and not k."],
+      ["36", "This is the area rather than k."],
     ],
     "C",
     "The curves meet at 0 and k. The area is k³/2 − k³/3 = k³/6. Setting this equal to 36 gives k³ = 216, and k = 6.",

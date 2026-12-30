@@ -19,7 +19,7 @@ export const bank = build("4.4", [
       ["As the use that you get out of it", "This is closer to its value."],
       [
         "As the amount of work that it took to build it",
-        "He counts the buyer’s life and not the builder’s.",
+        "He counts the buyer’s life rather than the builder’s.",
       ],
     ],
     "A",
@@ -35,7 +35,7 @@ export const bank = build("4.4", [
     [
       ["Eyebrows", "Those are the hills and cliffs."],
       ["Mirrors", "The passage does not mention a mirror."],
-      ["Fingers", "The comparison is with a face and not a hand."],
+      ["Fingers", "The comparison is with a face rather than a hand."],
       ["Eyelashes", null],
     ],
     "A",
@@ -62,7 +62,7 @@ export const bank = build("4.4", [
     ],
     "B",
     "If two people mean different things by “fair,” they cannot settle whether a rule is fair.",
-    "Ask whether the argument would change if the word meant something else.",
+    "Determine whether the argument would change if the word meant something else.",
   ),
   question(
     "redefine",
@@ -72,7 +72,7 @@ export const bank = build("4.4", [
     [
       [
         "It shows how long a well-built house will last.",
-        "It is about paying for the house.",
+        "It concerns paying for the house.",
       ],
       [
         "It proves that most laborers of the time were paid unfairly.",
@@ -81,12 +81,12 @@ export const bank = build("4.4", [
       ["It turns an idea about cost into a price that can be felt.", null],
       [
         "It explains why he needed so long to write the book.",
-        "The passage is about houses.",
+        "The passage concerns houses.",
       ],
     ],
     "D",
     "The definition is general. The arithmetic shows what it means for one laborer: a large part of a lifetime for a house.",
-    "First he says what cost is. Ask what he does with it next.",
+    "First he says what cost is. Determine what he does with it next.",
     cost,
   ),
   question(
@@ -97,7 +97,7 @@ export const bank = build("4.4", [
     [
       [
         "That a lake can be dangerous to a swimmer",
-        "Nothing in the passage is about danger.",
+        "Nothing in the passage concerns danger.",
       ],
       ["That a person who looks into nature also sees himself", null],
       ["That lakes are all the same shape and size", "Their shape is not his subject."],
@@ -108,7 +108,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "Someone who looks into earth’s eye “measures the depth of his own nature.”",
-    "Look for the words about the beholder, the person who is looking.",
+    "Identify the words about the beholder, the person who is looking.",
     lake,
   ),
   question(
@@ -130,7 +130,7 @@ export const bank = build("4.4", [
     ],
     "D",
     "He takes away the usual idea, that white is nothing, and puts a new one in its place.",
-    "Look at the shape of the sentence: “It is not … ; it is …”",
+    "Consider the shape of the sentence: “It is not … ; it is …”",
     chalk,
   ),
   question(
@@ -180,7 +180,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "It offers a definition and shows at once what follows from it.",
-    "Look for a sentence that both defines the word and uses the definition.",
+    "Identify a sentence that both defines the word and uses the definition.",
   ),
   question(
     "redefine",
@@ -194,7 +194,7 @@ export const bank = build("4.4", [
       ],
       [
         "The wage of one dollar a day for a laborer",
-        "This is part of the arithmetic too.",
+        "This is part of the arithmetic as well.",
       ],
       [
         "The number of years that it takes a laborer to save the money",
@@ -203,7 +203,7 @@ export const bank = build("4.4", [
       ["The idea that time spent working is life given away", null],
     ],
     "C",
-    "The argument stands on the definition. Someone who finds meaning in work would say that those years were lived and not spent.",
+    "The argument stands on the definition. Someone who finds meaning in work would say that those years were lived rather than spent.",
     "Three of the choices are numbers. The definition is not.",
     cost,
   ),

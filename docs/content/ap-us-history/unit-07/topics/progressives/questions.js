@@ -36,7 +36,7 @@ export const bank = topicBank("7.4", [
       ["opposed to any role for women in public life", "Many leaders were women."],
       [
         "supporters of a return to the money and banking system that had existed before 1860",
-        "They looked forward and not back.",
+        "They looked forward rather than back.",
       ],
     ],
     "Teachers, doctors, social workers, and journalists filled the movement.",
@@ -73,7 +73,7 @@ export const bank = topicBank("7.4", [
       ["Women won the right to vote in some western states", "This widened rights."],
       [
         "Several cities hired trained managers to run their services in place of elected bosses",
-        "This was a debate over experts and not over race.",
+        "This was a debate over experts rather than over race.",
       ],
     ],
     "Many Progressives supported segregation or said nothing about it.",
@@ -169,7 +169,7 @@ export const bank = topicBank("7.4", [
     [
       [
         "Low prices that ruined farmers who raised cattle",
-        "The excerpt is about the plant and not the farm.",
+        "The excerpt concerns the plant rather than the farm.",
       ],
       ["The use of children in the coal mines", "No children or mines appear."],
       ["The rise of labor unions in the cities", "Unions are not mentioned."],
@@ -214,7 +214,7 @@ export const bank = topicBank("7.4", [
       ["The breakup of the United States Steel Corporation", "It was not broken up."],
       [
         "A ban on the sale of meat across state lines",
-        "Meat was inspected and not banned.",
+        "Meat was inspected rather than banned.",
       ],
       [
         "An amendment to the Constitution that ended child labor throughout the nation",

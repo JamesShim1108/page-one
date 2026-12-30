@@ -59,7 +59,7 @@ export const bank = build("7.3", [
     ],
     "B",
     "Each clause is long, and some have commas inside them. Semicolons keep the large parts clearly apart.",
-    "Look at the mark just before each “who.”",
+    "Consider the mark just before each “who.”",
     r,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("7.3", [
       ],
     ],
     "A",
-    "The reader has to keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
+    "The reader must keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
     "How do you feel by the time you reach the end of the sentence?",
     r,
   ),

@@ -47,7 +47,7 @@ export const bank = {
       choiceExplanations: [
         "The rate is positive and is measured in gallons per minute over the stated interval.",
         "A total change of 15 gallons over 8 minutes would give an average rate of change of 15/8 gallons per minute.",
-        "A rate of change is not a volume. It says nothing about the volume at a single time.",
+        "A rate of change is not a volume. It does not address the volume at a single time.",
         "The rate is positive, so the volume increased, not decreased.",
       ],
       nearMissIndex: 1,
@@ -115,7 +115,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Comparing rates of change compares how fast output values change, not how big they are.",
+        "Comparing rates of change compares how fast output values change, not how large they are.",
     },
     {
       id: "precalculus-1-2-q05",
@@ -188,7 +188,7 @@ export const bank = {
         "When the car has been driven 120 miles, the amount of fuel is decreasing at a rate of about 0.04 gallon per mile.",
         "When the car has been driven 120 miles, the tank holds about 0.04 gallon of fuel.",
         "When the car has been driven 120 miles, the amount of fuel is increasing at a rate of about 0.04 gallon per mile.",
-        "Over the whole trip, the car used a total of about 0.04 gallon of fuel.",
+        "Over the entire trip, the car used a total of about 0.04 gallon of fuel.",
       ],
       correctAnswer: 0,
       explanation:
@@ -198,7 +198,7 @@ export const bank = {
         "A small interval around 120 estimates the rate of change there, and the negative sign means the fuel is decreasing.",
         "A rate of change is not an amount of fuel. It describes how fast the amount changes.",
         "The rate of change is negative, so the amount of fuel is decreasing as miles increase.",
-        "This rate of change describes the car near 120 miles, not a total for the whole trip.",
+        "This rate of change describes the car near 120 miles, not a total for the entire trip.",
       ],
       nearMissIndex: 2,
       distinguisher: "The sign gives the direction, and the units give gallons per mile.",
@@ -262,7 +262,7 @@ export const bank = {
         "Over 1.9 ≤ x ≤ 2.1 the average rate of change is (4.41 − 3.61)/0.2 = 4. Over 4.9 ≤ x ≤ 5.1 it is (26.01 − 24.01)/0.2 = 10. Since 10 > 4, the rate of change at x = 5 is greater.",
       sourceIds: ["ced", "ced-topic-1-2"],
       choiceExplanations: [
-        "The output values near 2 are less than those near 5, and the question is about rates of change.",
+        "The output values near 2 are less than those near 5, and the question concerns rates of change.",
         "The average rates of change over small intervals are about 4 near x = 2 and about 10 near x = 5.",
         "The intervals have equal length, but the changes in output values, 0.8 and 2, are different.",
         "Smaller input values do not mean a greater rate of change. The rate near x = 2 is the smaller one.",

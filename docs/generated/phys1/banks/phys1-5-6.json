@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -409,7 +409,7 @@
       "concept": "law",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the size of the torque of friction?",
+      "prompt": "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the magnitude of the torque of friction?",
       "choices": [
         "10 N·m",
         "1.0 N·m",
@@ -469,7 +469,7 @@
       "concept": "pulley",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is let go?",
+      "prompt": "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is released?",
       "choices": [
         "5.0 m/s²",
         "3.3 m/s²",

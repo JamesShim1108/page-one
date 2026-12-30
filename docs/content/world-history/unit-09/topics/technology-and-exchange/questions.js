@@ -90,7 +90,8 @@ export const bank = {
       concept: "food-and-medicine",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about technology after 1900 is most defensible?",
+      prompt:
+        "Which of the following claims about technology after 1900 is most defensible?",
       choices: [
         "Its benefits reached all people equally",
         "It had little effect on daily life",
@@ -152,11 +153,11 @@ export const bank = {
         "replaced the internet for sending information",
       ],
       correctAnswer: 1,
-      explanation: "Goods stayed packed from ship to train to truck.",
+      explanation: "Goods remained packed from ship to train to truck.",
       sourceIds: ["ced-topic-9-1"],
       choiceExplanations: [
         "Containers traveled by ship, train, and truck.",
-        "Goods stayed packed from ship to train to truck.",
+        "Goods remained packed from ship to train to truck.",
         "The first container ship sailed in 1956.",
         "Containers moved goods, not information.",
       ],

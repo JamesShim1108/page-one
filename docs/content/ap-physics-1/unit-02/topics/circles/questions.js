@@ -5,12 +5,12 @@ export const bank = build("2.9", [
     "center",
     2,
     "easy",
-    "A child rides on a carousel at 3 m/s, 4.5 m from the center. What is the size of the child’s acceleration?",
+    "A child rides on a carousel at 3 m/s, 4.5 m from the center. What is the magnitude of the child’s acceleration?",
     [
       ["0 m/s²", "The speed is steady, but the direction changes all the time."],
       ["2.0 m/s²", null],
       ["13.5 m/s²", "This multiplies the speed by the radius."],
-      ["0.67 m/s²", "This leaves out the square on the speed."],
+      ["0.67 m/s²", "This omits the square on the speed."],
     ],
     "A",
     "a_c = v²/r = 9/4.5 = 2.0 m/s², toward the center.",
@@ -62,7 +62,7 @@ export const bank = build("2.9", [
     "loop",
     2,
     "medium",
-    "What is the least speed at which a car can go through the top of a circular loop with a radius of 10 m and stay on the track?",
+    "What is the minimum speed at which a car can pass through the top of a circular loop with a radius of 10 m and remain on the track?",
     [
       ["100 m/s", "This is v². Take the square root."],
       ["14 m/s", "This is √(2gr), the speed after a fall of 10 m."],
@@ -114,7 +114,7 @@ export const bank = build("2.9", [
     [
       [
         "The heavier one is faster, because gravity pulls it harder.",
-        "The pull is twice as large, but so is the mass that it has to turn.",
+        "The pull is twice as large, but so is the mass that it must turn.",
       ],
       [
         "The heavier one is slower, because it is harder to move.",
@@ -134,7 +134,7 @@ export const bank = build("2.9", [
     "center",
     3,
     "hard",
-    "A car on a circular track is speeding up. Which statement describes its acceleration?",
+    "A car on a circular track is speeding up. Which of the following statements describes its acceleration?",
     [
       ["It points partly toward the center and partly forward.", null],
       [

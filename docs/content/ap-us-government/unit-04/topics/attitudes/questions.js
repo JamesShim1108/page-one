@@ -14,7 +14,7 @@ export const bank = build("4.1", [
     "four-values",
     1,
     "easy",
-    "Which statement best shows a belief in the rule of law?",
+    "Which of the following statements best shows a belief in the rule of law?",
     [
       [
         "Shops should be free to choose their own prices and hours.",
@@ -29,7 +29,7 @@ export const bank = build("4.1", [
     ],
     "D",
     "Under the rule of law, leaders must obey the same laws as other people.",
-    "Look for law that binds the powerful.",
+    "Identify law that binds the powerful.",
   ),
   question(
     "same-value",
@@ -39,7 +39,7 @@ export const bank = build("4.1", [
     [
       [
         "Paying all workers the same wage",
-        "Equal pay for all evens the finish and not the start.",
+        "Equal pay for all evens the finish rather than the start.",
       ],
       ["Giving every family the same size of house", "This makes results the same."],
       ["Letting everyone take the same test for a job", null],
@@ -50,7 +50,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "The test gives each person a chance, and it does not promise the job.",
-    "Ask whether the policy evens the start or the finish.",
+    "Determine whether the policy evens the start or the finish.",
   ),
   question(
     "smith",
@@ -99,7 +99,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "Smith warns that sellers who should compete may plan together against buyers.",
-    "Ask who is harmed in the passage, and by what.",
+    "Determine who is harmed in the passage, and by what.",
     smithTrade,
   ),
   question(
@@ -127,7 +127,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "People share core values and interpret them in different ways, which leads to different views of the government’s role.",
-    "The question says that both hold the value. Look for a reason that keeps this true.",
+    "The question says that both hold the value. Identify a reason that keeps this true.",
   ),
   question(
     "smith",
@@ -151,7 +151,7 @@ export const bank = build("4.1", [
     ],
     "C",
     "Smith listed defense, justice, and certain public works as duties of the government.",
-    "Think of a road or a bridge that helps everyone and earns its builder nothing.",
+    "Consider a road or a bridge that helps everyone and earns its builder nothing.",
   ),
   question(
     "same-value",
@@ -175,13 +175,13 @@ export const bank = build("4.1", [
     ],
     "D",
     "If firms can destroy competition, then a government that stops them is protecting free enterprise.",
-    "Look for a case in which doing nothing would harm the market itself.",
+    "Identify a case in which doing nothing would harm the market itself.",
   ),
   question(
     "four-values",
     1,
     "hard",
-    "A state requires 1,000 hours of training before a person may braid hair for pay. A group sues and says that the rule keeps poor workers out of business. Which two values does the group use most directly?",
+    "A state requires 1,000 hours of training before a person may braid hair for pay. A group sues and claims that the rule prevents low-income workers from entering the trade. Which two values does the group use most directly?",
     [
       ["Free enterprise and equality of opportunity", null],
       [
@@ -196,6 +196,6 @@ export const bank = build("4.1", [
     ],
     "B",
     "The group says that a government rule blocks trade, and that it takes away a fair chance to compete.",
-    "The group wants a chance to work, and not a promise of success.",
+    "The group wants a chance to work, not a promise of success.",
   ),
 ]);

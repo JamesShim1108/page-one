@@ -79,7 +79,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Southerners thought the high tariffs raised prices and served Northern manufacturers, and South Carolina declared them null and void.",
-    d: "The Bank choice is close because the Bank War took place at the same time, but nullification was a protest against the tariffs.",
+    d: "The Bank choice is close because the Bank War occurred at the same time, but nullification was a protest against the tariffs.",
   },
   {
     id: "q04",
@@ -228,7 +228,7 @@ export const bank = topicBank("4.8", [
       ],
       [
         "announce that the army would force the remaining nations to leave if they refused",
-        "He says nothing about the use of the army.",
+        "He does not address the use of the army.",
       ],
       [
         "defend the Supreme Court's recent decisions on the rights of the Cherokee Nation",

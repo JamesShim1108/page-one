@@ -200,7 +200,7 @@ export const bank = {
         "Arccosine is defined only on [−1, 1], so it has no end behavior and no horizontal asymptotes.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Cosine decreases on [0, π], so arccosine decreases too.",
+      distinguisher: "Cosine decreases on [0, π], so arccosine decreases as well.",
     },
     {
       id: "precalculus-3-9-q10",

@@ -15,7 +15,7 @@ export const bank = build("5.8", [
     "easy",
     "In von Thünen’s model, what matters most in deciding where each crop is grown?",
     [
-      ["The beliefs of the farmers", "The model leaves out culture."],
+      ["The beliefs of the farmers", "The model omits culture."],
       ["The cost of moving it to market", null],
       ["The amount of rain that falls", "The model assumes the same climate everywhere."],
       ["The size of each farmer’s family", "The model does not use this."],
@@ -43,7 +43,7 @@ export const bank = build("5.8", [
     "rings",
     1,
     "easy",
-    "Why did von Thünen put forests in the second ring, so close to the city?",
+    "Why did von Thünen place forests in the second ring, close to the city?",
     [
       ["Wood was heavy and was needed every day", null],
       ["Trees grow well only on land near cities", "Trees grow in many places."],
@@ -52,7 +52,7 @@ export const bank = build("5.8", [
     ],
     "B",
     "People used it for heat, cooking, and building. Hauling it by cart was expensive.",
-    "What did people burn to stay warm?",
+    "What did people burn to remain warm?",
   ),
   question(
     "rings",

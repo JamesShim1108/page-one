@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -433,12 +433,12 @@
       "concept": "light-in-water",
       "difficulty": "hard",
       "skill": "concept-explanation",
-      "prompt": "A river begins carrying a lot of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
+      "prompt": "A river begins carrying a large amount of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
       "choices": [
         "Its GPP will fall, because less light reaches it.",
         "Its GPP will rise, because sediment reflects light downward.",
         "Its respiration will stop, because the water is darker.",
-        "Its NPP will rise, because it no longer has to photosynthesize."
+        "Its NPP will rise, because it no longer must photosynthesize."
       ],
       "correctAnswer": 0,
       "explanation": "Turbid water blocks light. Photosynthesis slows, but respiration continues, so NPP falls as well.",
@@ -449,7 +449,7 @@
         "With less photosynthesis, there is less energy to store."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Darkness slows photosynthesis and not respiration.",
+      "distinguisher": "Darkness slows photosynthesis rather than respiration.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

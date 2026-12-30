@@ -124,14 +124,14 @@ export const bank = build("1.5", [
       ],
       [
         "Chromium (atomic number 24)",
-        "This counts 18 + 2 + 4 and leaves out the 3d electrons.",
+        "This counts 18 + 2 + 4 and omits the 3d electrons.",
       ],
       ["Selenium (atomic number 34)", null],
       ["Krypton (atomic number 36)", "Krypton has a full 4p subshell, 4p⁶."],
     ],
     "A",
     "18 + 2 + 10 + 4 = 34 electrons, which is a neutral selenium atom.",
-    "Same group, same number of valence electrons. The shell number tells you the row.",
+    "Same group, same number of valence electrons. The shell number indicates the row.",
   ),
   question(
     "coulombs-law",

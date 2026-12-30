@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -307,7 +307,7 @@
         "The passenger sees a straight line, and the person on the platform sees a curve."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "What stays the same when you add a constant velocity?",
+      "distinguisher": "What remains the same when you add a constant velocity?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -321,7 +321,7 @@
       "concept": "frames",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "Which of these is an inertial frame, or very nearly one?",
+      "prompt": "Which of the following is an inertial frame, or very nearly one?",
       "choices": [
         "A car that brakes for a red light",
         "A bus that turns a corner at a steady speed",
@@ -411,7 +411,7 @@
       "concept": "adding",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway goes from one end to the other in the direction of motion, turns, and walks back against it. How long does the whole trip take?",
+      "prompt": "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway travels from one end to the other in the direction of motion, turns, and walks back against it. How long does the entire trip take?",
       "choices": [
         "60 s",
         "40 s",
@@ -441,7 +441,7 @@
       "concept": "acceleration",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Ignore air resistance. What does a person beside the road see?",
+      "prompt": "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Air resistance is negligible. What does a person beside the road see?",
       "choices": [
         "The ball follows an arc and lands back in the car.",
         "The ball rises straight up and lands in front of the car.",

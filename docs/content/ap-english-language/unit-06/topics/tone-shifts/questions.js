@@ -137,7 +137,7 @@ export const bank = build("6.3", [
     ],
     "C",
     "The first half shows understanding, and the second half does not move.",
-    "Look for one half that bends and one half that does not.",
+    "Identify one half that bends and one half that does not.",
   ),
   question(
     "shift",

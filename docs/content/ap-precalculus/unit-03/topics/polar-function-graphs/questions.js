@@ -84,7 +84,7 @@ export const bank = {
       choices: ["0 ≤ θ ≤ π", "0 ≤ θ ≤ π/4", "0 ≤ θ ≤ π/2", "π/4 ≤ θ ≤ 3π/4"],
       correctAnswer: 2,
       explanation:
-        "r = 0 at θ = 0 and θ = π/2, and r > 0 between them, so 0 ≤ θ ≤ π/2 starts and ends at the origin and stays in Quadrant I.",
+        "r = 0 at θ = 0 and θ = π/2, and r > 0 between them, so 0 ≤ θ ≤ π/2 starts and ends at the origin and remains in Quadrant I.",
       sourceIds: ["ced", "ced-topic-3-14"],
       choiceExplanations: [
         "On π/2 < θ < π, r < 0, which adds a petal in Quadrant IV.",
@@ -220,7 +220,7 @@ export const bank = {
       choices: ["0 ≤ θ ≤ π", "−π/2 ≤ θ ≤ π/2", "π ≤ θ ≤ 2π", "0 ≤ θ ≤ π/2"],
       correctAnswer: 0,
       explanation:
-        "r = 2 + 2 cos θ ≥ 0 for every θ, so each point lies on its own terminal ray. The rays for 0 ≤ θ ≤ π are on or above the x-axis, and they trace the whole upper half from (4, 0) to the origin.",
+        "r = 2 + 2 cos θ ≥ 0 for every θ, so each point lies on its own terminal ray. The rays for 0 ≤ θ ≤ π are on or above the x-axis, and they trace the entire upper half from (4, 0) to the origin.",
       sourceIds: ["ced", "ced-topic-3-14"],
       choiceExplanations: [
         "r is never negative, so the rays with 0 ≤ θ ≤ π give exactly the upper half.",

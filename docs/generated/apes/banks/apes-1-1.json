@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -239,7 +239,7 @@
         "This describes competitors that divide up a resource."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Check the second species. “Weakens the tree” means harmed, and not unaffected.",
+      "distinguisher": "Check the second species. “Weakens the tree” means harmed, not unaffected.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -313,7 +313,7 @@
       "concept": "competition",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data in the table best support?",
+      "prompt": "Which of the following conclusions do the data in the table best support?",
       "choices": [
         "Species A preys on species B, which is why B’s number falls so far.",
         "Each species does worse when they share food, and B is affected more.",
@@ -323,7 +323,7 @@
       "correctAnswer": 1,
       "explanation": "A falls from 210 to 160, and B falls from 180 to 35. Both drop, which fits competition, and B drops more.",
       "choiceExplanations": [
-        "The data show numbers and not beetles eating each other.",
+        "The data show numbers rather than beetles eating each other.",
         "A falls from 210 to 160, and B falls from 180 to 35. Both drop, which fits competition, and B drops more.",
         "B falls from 180 alone to 35 with A.",
         "Both numbers change when the species are together."
@@ -374,7 +374,7 @@
       "prompt": "In the beetle experiment, why did the researchers include containers with only one species?",
       "choices": [
         "To see how each species does without the other, for comparison",
-        "To make sure that the beetles had enough food for the whole month",
+        "To make sure that the beetles had enough food for the entire month",
         "To increase the number of beetles in the study",
         "To let each species adapt before they were combined"
       ],
@@ -384,7 +384,7 @@
         "These containers are controls. Without them, no one could tell whether living together changed anything.",
         "Every container had the same amount of food.",
         "More containers add data, but these have a specific purpose.",
-        "The containers were separate treatments and not a first step."
+        "The containers were separate treatments rather than a first step."
       ],
       "nearMissIndex": 3,
       "distinguisher": "A control shows what happens without the factor being tested.",
@@ -459,7 +459,7 @@
       "concept": "ecosystems",
       "difficulty": "hard",
       "skill": "concept-explanation",
-      "prompt": "A drought kills most of the grass in an area. Which statement best describes how resource availability affects interactions there?",
+      "prompt": "A drought kills most of the grass in an area. Which of the following statements best describes how resource availability affects interactions there?",
       "choices": [
         "Competition among grazing animals decreases, because there is less to compete for.",
         "Predators are not affected, because they do not eat grass.",
@@ -491,7 +491,7 @@
       "skill": "text-analysis",
       "prompt": "An article claims: “Remoras attach to sharks and eat scraps. Since sharks do not seem to mind, the relationship is commensal.” Which finding would most weaken the claim?",
       "choices": [
-        "Remoras attach to rays, whales, and sea turtles as well as to many kinds of sharks.",
+        "Remoras attach to rays, whales, and sea turtles as well as to many types of sharks.",
         "Sharks with remoras have fewer skin parasites than sharks without them.",
         "Remoras swim poorly on their own and save energy by riding on sharks.",
         "Some sharks never carry remoras."

@@ -49,7 +49,7 @@ export const bank = build("5.8", [
     "electoral-college",
     3,
     "medium",
-    "Which statement about the election is correct?",
+    "Which of the following statements about the election is correct?",
     [
       ["Hall won more votes from the people but fewer electors.", null],
       [
@@ -85,7 +85,7 @@ export const bank = build("5.8", [
       ["Electors choose the nominee.", "Electors vote after the general election."],
     ],
     "A",
-    "In November, the candidate has to reach a wider group.",
+    "In November, the candidate must reach a wider group.",
     "Who votes in each of the two contests?",
   ),
   question(
@@ -119,7 +119,7 @@ export const bank = build("5.8", [
         "Large states that are not close get little attention.",
       ],
       [
-        "They stay in the states that they are sure to win.",
+        "They remain in the states that they are sure to win.",
         "Extra votes there earn no more electors.",
       ],
     ],
@@ -163,7 +163,7 @@ export const bank = build("5.8", [
       ],
       [
         "The president must leave office before the campaign begins.",
-        "Presidents stay in office while they run.",
+        "Presidents remain in office while they run.",
       ],
       [
         "The president gains more electors because of holding the office.",
@@ -176,6 +176,6 @@ export const bank = build("5.8", [
     ],
     "A",
     "Holding the office brings attention, and it also brings responsibility for what has happened.",
-    "Think of one advantage and one cost of holding the office.",
+    "Consider one advantage and one cost of holding the office.",
   ),
 ]);

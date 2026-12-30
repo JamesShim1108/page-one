@@ -43,7 +43,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "Most historians see several causes, and a strong essay weighs them.",
-    "The remove the name choice is close because the claim gives him too much credit, but his role should be weighed and not left out.",
+    "The remove the name choice is close because the claim gives him too much credit, but his role should be weighed rather than left out.",
     { r: "causation", kc: ["KC-9.3.I"] },
   ),
   mc(
@@ -86,7 +86,7 @@ export const bank = topicBank("9.7", [
       ],
       [
         "The North American Free Trade Agreement, which let workers move freely among three countries",
-        "It covered goods and not the movement of workers.",
+        "It covered goods rather than the movement of workers.",
       ],
     ],
     "Family ties allowed each new group to grow.",
@@ -131,7 +131,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "It was the largest change in the organization of the government since 1947.",
-    "The Constitution choice is close because the power to act is needed, but a condition that is always present does not explain why something happens at a certain time.",
+    "The Constitution choice is close because the power to act is needed, but a condition that is always present does not explain why something occurs at a certain time.",
     { r: "causation", kc: ["KC-9.3.II"] },
   ),
   mc(
@@ -144,7 +144,7 @@ export const bank = topicBank("9.7", [
     [
       [
         "Did the president who signed the agreements win the next election?",
-        "This is about politics.",
+        "This concerns politics.",
       ],
       [
         "How many pages long were the agreements, and who wrote each part of them?",

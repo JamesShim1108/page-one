@@ -38,10 +38,10 @@ export const bank = build("9.5", [
     [
       [
         "A change that has only good effects",
-        "“Positive” refers to direction and not to value.",
+        "“Positive” refers to direction rather than to value.",
       ],
       ["A change that cancels itself", "This is negative feedback."],
-      ["A change that happens only once", "A loop repeats."],
+      ["A change that occurs only once", "A loop repeats."],
       ["A change that leads to more of the same change", null],
     ],
     "C",
@@ -138,11 +138,11 @@ export const bank = build("9.5", [
     "feedback",
     4,
     "hard",
-    "A student wants to model how ice affects warming. She puts two trays under equal lamps, one lined with white paper and one with black paper, and measures the temperature. Which claim does this test?",
+    "A student wants to model how ice affects warming. She puts two trays under equal lamps, one lined with white paper and one with black paper, and measures the temperature. Which of the following claims does this test?",
     [
       ["Dark surfaces warm more than light ones.", null],
       ["Carbon dioxide traps heat.", "Both trays have the same air."],
-      ["The sun gives off more heat in summer.", "Both lamps are equal."],
+      ["The sun releases more heat in summer.", "Both lamps are equal."],
       ["Ice melts faster in salt water.", "There is no ice or salt in the model."],
     ],
     "D",

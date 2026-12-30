@@ -43,12 +43,9 @@ export const bank = build("2.4", [
     "What is a refrain?",
     [
       ["A line that returns in a poem", null],
-      ["A line that is shorter than the others", "Length does not matter here."],
-      [
-        "The first line of a poem",
-        "A refrain may begin a poem, but it has to come back.",
-      ],
-      ["A line that has no rhyme", "Rhyme does not matter here."],
+      ["A line that is shorter than the others", "Length is not relevant here."],
+      ["The first line of a poem", "A refrain may begin a poem, but it must come back."],
+      ["A line that has no rhyme", "Rhyme is not relevant here."],
     ],
     "C",
     "“We wear the mask” is one.",
@@ -108,7 +105,7 @@ export const bank = build("2.4", [
       ],
       [
         "They show that the children are following the carriage.",
-        "The children stay at school.",
+        "The children remain at school.",
       ],
       ["They make the ride feel steady and unstoppable.", null],
     ],
@@ -162,7 +159,7 @@ export const bank = build("2.4", [
     "mask",
     5,
     "hard",
-    "The house in the fourth stanza is “a swelling of the ground,” and its roof is “scarcely visible.” Which statement best explains these words?",
+    "The house in the fourth stanza is “a swelling of the ground,” and its roof is “scarcely visible.” Which of the following statements best explains these words?",
     [
       ["The house has been ruined by a storm.", "Nothing suggests a storm."],
       ["The speaker’s eyes have grown weak with age.", "Her sight is not mentioned."],
@@ -170,7 +167,7 @@ export const bank = build("2.4", [
       ["The house is really a grave.", null],
     ],
     "B",
-    "She calls it a house, calmly, as if she were visiting. The details of earth and a low roof tell us what it is.",
+    "She calls it a house, calmly, as if she were visiting. The details of earth and a low roof indicate what it is.",
     "Who is driving the carriage?",
     death,
   ),

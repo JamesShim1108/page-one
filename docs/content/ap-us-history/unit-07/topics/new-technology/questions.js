@@ -145,7 +145,7 @@ export const bank = topicBank("7.7", [
     [
       ["The cotton gin of the 1790s", "It changed farming and slavery."],
       ["The Homestead Act of 1862", "It gave out land."],
-      ["The Erie Canal, which opened in 1825", "It moved goods and not news."],
+      ["The Erie Canal, which opened in 1825", "It moved goods rather than news."],
     ],
     "Each one carried news and ideas to more people, and faster.",
     "The canal choice is close because it also joined regions, but it did so by moving goods.",

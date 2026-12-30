@@ -47,7 +47,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Yes. The firm produces where P = MR = MC, so price equals marginal cost.",
-        review: ["3.7", "efficient", "Two kinds of efficient"],
+        review: ["3.7", "efficient", "Two types of efficient"],
       },
       {
         id: "c1",
@@ -84,7 +84,7 @@ export const writingQuizzes = [
             "Earn the point for it does not change, because the fee is a fixed cost and does not affect marginal cost or marginal revenue.",
           ],
         ],
-        answer: "It stays at qf. The fee is a fixed cost, so MC and MR do not change.",
+        answer: "It remains at qf. The fee is a fixed cost, so MC and MR do not change.",
         review: ["3.5", "fixed", "What a fixed cost cannot do"],
       },
       {
@@ -128,7 +128,7 @@ export const writingQuizzes = [
     headline: "Fill in the costs, and decide how much to make at two different prices.",
     kind: "Short question",
     prompt:
-      "The table shows the daily costs of a lamp workshop that sells in a perfectly competitive market. (The numbers are made up for practice.)",
+      "The table shows the daily costs of a lamp workshop that sells in a perfectly competitive market. (The numbers are hypothetical.)",
     blocks: [
       table(
         "Daily costs of a lamp workshop",

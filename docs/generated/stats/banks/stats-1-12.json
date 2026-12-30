@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -263,7 +263,7 @@
       "concept": "four-kinds",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "A radio host asks listeners to call in and say if they like the mayor. Which kind of bias is most likely?",
+      "prompt": "A radio host asks listeners to call in and say if they like the mayor. Which type of bias is most likely?",
       "choices": [
         "Nonresponse bias",
         "Response bias",
@@ -274,12 +274,12 @@
       "explanation": "Listeners choose themselves, and those with strong feelings are more likely to call.",
       "choiceExplanations": [
         "No one was chosen and then failed to answer.",
-        "The trouble is who answers and not that the answers are untrue.",
+        "The trouble is who answers rather than that the answers are untrue.",
         "Listeners choose themselves, and those with strong feelings are more likely to call.",
-        "Nothing in the story is about age."
+        "Nothing in the story concerns age."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask who decided who would be in the sample.",
+      "distinguisher": "Determine who decided who would be in the sample.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -293,7 +293,7 @@
       "concept": "four-kinds",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "A survey about city parks is sent only by email. People without email cannot be chosen. Which kind of bias is this?",
+      "prompt": "A survey about city parks is sent only by email. People without email cannot be chosen. Which type of bias is this?",
       "choices": [
         "Undercoverage bias",
         "Nonresponse bias",
@@ -305,7 +305,7 @@
       "choiceExplanations": [
         "Part of the population has no chance of being in the sample.",
         "These people never had a chance to respond.",
-        "This is about answers that are not true.",
+        "This concerns answers that are not true.",
         "The problem described is who can be chosen."
       ],
       "nearMissIndex": 1,
@@ -331,15 +331,15 @@
         "The bias will still be there."
       ],
       "correctAnswer": 3,
-      "explanation": "Bias comes from the method and not from the size of the sample.",
+      "explanation": "Bias comes from the method rather than from the size of the sample.",
       "choiceExplanations": [
         "Size does not fix a method that leans.",
         "Size does not increase it either.",
         "The method still leans the same way.",
-        "Bias comes from the method and not from the size of the sample."
+        "Bias comes from the method rather than from the size of the sample."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Random variation gets smaller with more data. Bias does not.",
+      "distinguisher": "Random variation becomes smaller with more data. Bias does not.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -369,7 +369,7 @@
         "The questions were the same for everyone."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Ask how the people who are missing differ from those who answered.",
+      "distinguisher": "Determine how the people who are missing differ from those who answered.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -426,7 +426,7 @@
         "Students may be less honest with a teacher.",
         "A larger sample does not make answers more honest.",
         "People are more likely to tell the truth when no one can connect the answer to them.",
-        "This would leave out other students."
+        "This would omit other students."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Response bias is about honest answers, so make honesty easier.",
@@ -489,7 +489,7 @@
         "Telling people what others think pushes them to agree."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for words that carry an opinion.",
+      "distinguisher": "Identify words that carry an opinion.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

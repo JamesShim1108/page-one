@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -249,7 +249,7 @@
       "correctAnswer": 1,
       "explanation": "The solution has more solute, so water moves out toward it.",
       "choiceExplanations": [
-        "This happens in a hypotonic solution.",
+        "This occurs in a hypotonic solution.",
         "The solution has more solute, so water moves out toward it.",
         "This is what an isotonic solution does.",
         "Water moves, and the cell shrinks."
@@ -269,7 +269,7 @@
       "concept": "water-potential",
       "difficulty": "easy",
       "skill": "data-analysis",
-      "prompt": "Cell A has a water potential of −4 bars, and cell B, beside it, has −9 bars. Which way does water move?",
+      "prompt": "Cell A has a water potential of −4 bars, and cell B, beside it, has −9 bars. In which direction does water move?",
       "choices": [
         "From B to A",
         "It does not move.",
@@ -345,7 +345,7 @@
         "The potato lost the most water here."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for zero.",
+      "distinguisher": "Identify zero.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -465,7 +465,7 @@
       "choiceExplanations": [
         "This subtracts the pressure. It should be added.",
         "The sum of −8 and +3 is negative.",
-        "The two are added and not multiplied.",
+        "The two are added rather than multiplied.",
         "Ψ = Ψp + Ψs = 3 + (−8) = −5."
       ],
       "nearMissIndex": 0,
@@ -513,7 +513,7 @@
       "concept": "tonicity",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A wilted plant is watered, and an hour later it stands up. Which explanation is best?",
+      "prompt": "A wilted plant is watered, and an hour later it stands up. Which explanation is most accurate?",
       "choices": [
         "Water dissolved the cell walls, so the stems became softer and could bend up.",
         "Water left the cells by osmosis, so the cells became smaller and stronger.",

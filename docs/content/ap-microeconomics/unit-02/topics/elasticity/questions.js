@@ -37,10 +37,10 @@ export const bank = build("2.3", [
     [
       [
         "The change in dollars with the change in units",
-        "This is the slope turned over.",
+        "This is the reciprocal of the slope.",
       ],
       ["The percentage changes in quantity and price", null],
-      ["The old price with the new price", "Quantity belongs in the fraction too."],
+      ["The old price with the new price", "Quantity belongs in the fraction as well."],
       ["The change in demand with the change in supply", "It looks at one curve only."],
     ],
     "A",
@@ -71,7 +71,7 @@ export const bank = build("2.3", [
       ["1.5", null],
       ["7.5", "This divides 15 posters by 2 dollars. Use percentages."],
       ["10", "This is the percentage change in the price."],
-      ["0.67", "This puts price on top."],
+      ["0.67", "This places price in the numerator."],
     ],
     "C",
     "Quantity falls by 15%, price rises by 10%, and 15 ÷ 10 = 1.5.",
@@ -81,7 +81,7 @@ export const bank = build("2.3", [
     "revenue",
     3,
     "medium",
-    "A theater raises its price and finds that its total revenue goes up. What does this show?",
+    "A theater raises its price and finds that its total revenue increases. What does this demonstrate?",
     [
       ["Demand is elastic at the old price.", "Then revenue would fall."],
       ["Demand is unit elastic at the old price.", "Then revenue would not change."],

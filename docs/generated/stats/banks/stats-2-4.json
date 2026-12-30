@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -342,7 +342,7 @@
         "This counts each different letter once. The six positions are the equally likely outcomes.",
         "Three of the six letters are A: 3/6 = 1/2.",
         "There is more than one A.",
-        "The letter is chosen from the word and not from the alphabet."
+        "The letter is chosen from the word rather than from the alphabet."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Count the letters, repeats and all.",
@@ -369,8 +369,8 @@
       "correctAnswer": 3,
       "explanation": "No event can happen more than 100% of the time.",
       "choiceExplanations": [
-        "This is an event that never happens.",
-        "This is an event that always happens.",
+        "This is an event that never occurs.",
+        "This is an event that always occurs.",
         "This is small but allowed.",
         "No event can happen more than 100% of the time."
       ],
@@ -435,7 +435,7 @@
         "This counts 9 outcomes. There are 3 + 2 + 1."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Count pairs of dice and not sums.",
+      "distinguisher": "Count pairs of dice rather than sums.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -461,7 +461,7 @@
       "choiceExplanations": [
         "This is the probability of having one of them.",
         "1 − (0.45 + 0.38) = 0.17.",
-        "This leaves out type AB.",
+        "This omits type AB.",
         "This is the probability of not having type O."
       ],
       "nearMissIndex": 2,

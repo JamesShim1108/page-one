@@ -18,7 +18,7 @@ export const entries = [
     ],
     "B",
     "The derivative of x³ + 8 is 3x², and x² is on top. Only the constant 3 is missing.",
-    "Compare the degrees. Division is for a top that is at least as big as the bottom.",
+    "Compare the degrees. Division is for a top that is at least as large as the bottom.",
   ),
   question(
     "questions",
@@ -57,7 +57,7 @@ export const entries = [
     ],
     "B",
     "x² + 8x + 17 = (x + 4)² + 1, which gives arctan(x + 4) + C.",
-    "For an arctangent, something positive has to be left over after the square.",
+    "For an arctangent, something positive must be left over after the square.",
   ),
   question(
     "questions",
@@ -75,7 +75,7 @@ export const entries = [
     ],
     "A",
     "The top factors as x(x² + 1), so the fraction is just x.",
-    "Look for something that cancels before you choose a method.",
+    "Identify something that cancels before you choose a method.",
   ),
   question(
     "identities",
@@ -101,7 +101,7 @@ export const entries = [
       ["(eˣ + 1)³/3 + C", "The derivative of this has an extra factor of eˣ."],
       ["e^(2x) + 2eˣ + x + C", "The derivative of e^(2x) is 2e^(2x), so divide by 2."],
       ["e^(2x)/2 + 2eˣ + x + C", null],
-      ["e^(2x)/2 + x + C", "This leaves out the middle term, 2eˣ."],
+      ["e^(2x)/2 + x + C", "This omits the middle term, 2eˣ."],
     ],
     "A",
     "Expand to e^(2x) + 2eˣ + 1, and integrate each term.",

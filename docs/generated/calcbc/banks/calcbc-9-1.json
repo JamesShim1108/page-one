@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -330,7 +330,7 @@
       "correctAnswer": 3,
       "explanation": "t = x/2, so y = (x/2)² + 1 = x²/4 + 1.",
       "choiceExplanations": [
-        "t is x/2 and not 2x.",
+        "t is x/2 rather than 2x.",
         "This would need x = t.",
         "Square all of x/2.",
         "t = x/2, so y = (x/2)² + 1 = x²/4 + 1."
@@ -470,7 +470,7 @@
       "concept": "slope",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "At t = 1, a curve has dx/dt = −2 and dy/dt = 5. Which statement is true at that moment?",
+      "prompt": "At t = 1, a curve has dx/dt = −2 and dy/dt = 5. Which of the following statements is true at that moment?",
       "choices": [
         "The point moves right and up, with a slope of 5/2.",
         "The point moves left and down, with a slope of 5/2.",
@@ -483,7 +483,7 @@
         "dx/dt is negative.",
         "dy/dt is positive.",
         "A negative dx/dt means left, and a positive dy/dt means up. The slope is 5/(−2).",
-        "The slope is upside down."
+        "The slope is inverted."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Take the signs one at a time, and then divide.",

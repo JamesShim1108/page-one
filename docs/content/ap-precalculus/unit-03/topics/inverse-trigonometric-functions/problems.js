@@ -257,7 +257,7 @@ export const problems = [
         stem: "Each inverse trigonometric function returns an angle from a restricted interval.",
         parts: rows.map(({ fn, options, answer }) =>
           part(
-            `Which of these angles can be the output of y = ${ARC[fn]} x?`,
+            `Which of the following angles can be the output of y = ${ARC[fn]} x?`,
             ask.choice("Output:", options, answer),
           ),
         ),

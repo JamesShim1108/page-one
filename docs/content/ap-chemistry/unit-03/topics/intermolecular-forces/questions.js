@@ -14,7 +14,7 @@ export const bank = build("3.1", [
     ],
     "B",
     "All molecules have electrons, so all of them can form temporary dipoles.",
-    "Polar molecules have dipole-dipole forces in addition to dispersion forces, and not in place of them.",
+    "Polar molecules have dipole-dipole forces in addition to dispersion forces, not in place of them.",
   ),
   question(
     "dipoles",
@@ -29,7 +29,7 @@ export const bank = build("3.1", [
     ],
     "D",
     "In HF, the hydrogen atom is bonded directly to fluorine.",
-    "Look at what the hydrogen is bonded to. Having both H and F in the formula is not enough.",
+    "Consider what the hydrogen is bonded to. Having both H and F in the formula is not enough.",
   ),
   question(
     "dispersion",
@@ -58,7 +58,7 @@ export const bank = build("3.1", [
     "medium",
     "What is the strongest type of attraction between a K⁺ ion and a water molecule?",
     [
-      ["Dipole-dipole", "K⁺ is an ion and not a dipole."],
+      ["Dipole-dipole", "K⁺ is an ion rather than a dipole."],
       ["Ion-dipole", null],
       ["Hydrogen bonding", "K⁺ has no hydrogen, and it is not N, O, or F."],
       ["Covalent bonding", "No electrons are shared between the ion and the molecule."],
@@ -71,7 +71,7 @@ export const bank = build("3.1", [
     "dispersion",
     6,
     "medium",
-    "Pentane is a long chain, C₅H₁₂, and neopentane is a round molecule with the same formula. Pentane boils at 36°C, and neopentane at 10°C. Which statement explains the difference?",
+    "Pentane is a long chain, C₅H₁₂, and neopentane is a round molecule with the same formula. Pentane boils at 36°C, and neopentane at 10°C. Which of the following statements explains the difference?",
     [
       [
         "Pentane has more electrons.",
@@ -119,7 +119,7 @@ export const bank = build("3.1", [
     "comparing",
     6,
     "hard",
-    "HCl is polar and boils at −85°C. I₂ is nonpolar and boils at 184°C. Which statement best explains this?",
+    "HCl is polar and boils at −85°C. I₂ is nonpolar and boils at 184°C. Which of the following statements best explains this?",
     [
       ["I₂ has far more electrons, so its dispersion forces are very strong.", null],
       [

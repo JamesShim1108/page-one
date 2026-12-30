@@ -197,7 +197,7 @@ export const bank = {
         "The signs are reversed: this has zeros at −2 and 4.",
         "(x − 2)(x + 4) gives the zeros 2 and −4, and (x − 1) makes r undefined at 1.",
         "This is undefined at x = −1, not at x = 1.",
-        "The numerator and denominator are swapped.",
+        "The numerator and denominator are interchanged.",
       ],
       nearMissIndex: 0,
       distinguisher:
@@ -247,7 +247,7 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "The real zeros of the numerator are 12 and −4, but only n = 12 is in the domain n ≥ 0. So the profit per member is 0 dollars when there are 12 members.",
+        "The real zeros of the numerator are 12 and −4, but only n = 12 is in the domain n ≥ 0. Therefore, the profit per member is 0 dollars when there are 12 members.",
       sourceIds: ["ced", "ced-topic-1-8"],
       choiceExplanations: [
         "n = 12 is the only real zero with n ≥ 0.",

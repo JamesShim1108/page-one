@@ -30,7 +30,7 @@ export const bank = {
       skill: "claims-evidence",
       stimulus:
         "Two candidates hope to pass an imperial examination. One has family-funded tutors and years to study. The other must spend most days working to support his household.",
-      prompt: "Which conclusion is best supported by this situation?",
+      prompt: "Which of the following conclusions is best supported by this situation?",
       choices: [
         "Examinations offered a route to office, but resources affected a candidate’s opportunities.",
         "Only hereditary nobles could sit for the exams, so preparation did not matter.",
@@ -193,7 +193,7 @@ export const bank = {
       difficulty: "Quick check",
       skill: "developments",
       prompt:
-        "Which statement best describes the relationship between Confucianism and Buddhism in East Asia?",
+        "Which of the following statements best describes the relationship between Confucianism and Buddhism in East Asia?",
       choices: [
         "They could coexist and influence intellectual and cultural life in different ways.",
         "They were the same tradition under two names.",
@@ -454,7 +454,8 @@ export const bank = {
       concept: "governance",
       difficulty: "Core",
       skill: "claims-evidence",
-      prompt: "Which statement about Song officials is best supported by the passage?",
+      prompt:
+        "Which of the following statements about Song officials is best supported by the passage?",
       choices: [
         "Officials inherited their posts from fathers who had served the emperor",
         "Only military commanders could hold civil offices in the government",
@@ -468,7 +469,7 @@ export const bank = {
       choiceExplanations: [
         "The passage describes selection by examination, not inheritance.",
         "The passage describes civil service examinations on Confucian texts.",
-        "The passage says nothing about women taking examinations.",
+        "The passage does not address women taking examinations.",
         "The passage says candidates could rise regardless of birth but that the long years of study favored families who could afford teachers.",
       ],
       nearMissIndex: 0,

@@ -19,14 +19,14 @@ export const bank = build("2.4", [
       ["A force equal to the weight of the puck", "The ice already balances the weight."],
     ],
     "A",
-    "With zero net force, the velocity stays constant. Motion does not need a force. A change of motion does.",
+    "With zero net force, the velocity remains constant. Motion does not need a force. A change of motion does.",
     "What would a net force do to the puck?",
   ),
   question(
     "first",
     2,
     "easy",
-    "You push a 30 kg box across a level floor at a constant 1.5 m/s with a horizontal force of 90 N. How large is the friction on the box?",
+    "A worker pushes a 30 kg box across a level floor at a constant 1.5 m/s with a horizontal force of 90 N. What is the magnitude of the friction force on the box?",
     [
       ["45 N", "This multiplies mass and velocity. That is not a force."],
       ["300 N", "This is the weight of the box."],
@@ -45,7 +45,7 @@ export const bank = build("2.4", [
     [
       ["40 N", null],
       ["23 N", "This uses cos 30° in place of sin 30°."],
-      ["80 N", "This leaves out that there are two cords."],
+      ["80 N", "This omits that there are two cords."],
       [
         "20 N",
         "This would be right for two vertical cords. Here only part of each tension points up.",
@@ -59,7 +59,7 @@ export const bank = build("2.4", [
     "one",
     3,
     "medium",
-    "A ball is thrown at an angle. Ignore air resistance. Which statement about the forces on it is correct?",
+    "A ball is thrown at an angle. Air resistance is negligible. Which of the following statements about the forces on it is correct?",
     [
       [
         "They balance in both directions, because the ball moves freely.",
@@ -77,7 +77,7 @@ export const bank = build("2.4", [
     ],
     "D",
     "No force acts horizontally, so v_x is constant. Gravity acts vertically, so v_y changes.",
-    "Look at one axis at a time.",
+    "Consider one axis at a time.",
   ),
   question(
     "equilibrium",

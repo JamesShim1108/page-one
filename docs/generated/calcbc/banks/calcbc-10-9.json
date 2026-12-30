@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -426,7 +426,7 @@
         "Absolute convergence implies convergence."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Which kind of convergence is stronger?",
+      "distinguisher": "Which type of convergence is stronger?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -470,7 +470,7 @@
       "concept": "rearrange",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "A series converges absolutely, and its sum is 5. You add up the same terms in a different order. What happens?",
+      "prompt": "A series converges absolutely, and its sum is 5. The same terms are added in a different order. What is the result?",
       "choices": [
         "The new sum may be any number.",
         "The new series may diverge.",

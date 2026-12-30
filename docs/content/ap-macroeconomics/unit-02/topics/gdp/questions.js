@@ -40,13 +40,13 @@ export const bank = build("2.1", [
     ],
     "D",
     "GDP counts goods and services for their last user, made within the country during the period.",
-    "Which kind of good is counted, so that nothing is counted twice?",
+    "Which type of good is counted, so that nothing is counted twice?",
   ),
   question(
     "definition",
     3,
     "easy",
-    "Which of these is included in this year’s U.S. GDP?",
+    "Which of the following is included in this year’s U.S. GDP?",
     [
       ["A family buys a ten-year-old house.", "The house was counted when it was built."],
       [
@@ -87,7 +87,7 @@ export const bank = build("2.1", [
       ["$810 billion", "This adds the social security payments, which are transfers."],
       ["$770 billion", "This adds imports and subtracts exports."],
       ["$750 billion", null],
-      ["$740 billion", "This leaves out the change in inventories."],
+      ["$740 billion", "This omits the change in inventories."],
     ],
     "A",
     "C + I + G + Xn = 500 + (80 + 30 + 10) + 150 + (70 − 90) = 750.",
@@ -100,7 +100,7 @@ export const bank = build("2.1", [
     "medium",
     "What was investment in Dellia?",
     [
-      ["$80 billion", "New homes and inventories are part of investment too."],
+      ["$80 billion", "New homes and inventories are part of investment as well."],
       ["$110 billion", "The change in inventories is missing."],
       ["$90 billion", "New homes are missing."],
       ["$120 billion", null],
@@ -131,13 +131,13 @@ export const bank = build("2.1", [
     "medium",
     "Why are imports subtracted when GDP is calculated?",
     [
-      ["They make a country poorer.", "GDP is a count, and not a judgment about trade."],
+      ["They make a country poorer.", "GDP is a count, not a judgment about trade."],
       ["They are paid for in another currency.", "The currency is not the reason."],
       ["They are in C, I, and G already.", null],
       ["They are never used by consumers.", "Many of them are."],
     ],
     "D",
-    "Spending on imports is counted in the other parts, although they were not made in the country, so it has to be taken out to leave only domestic production.",
+    "Spending on imports is counted in the other parts, although they were not made in the country, so it must be taken out to leave only domestic production.",
     "In which part of GDP does a French cheese first appear?",
   ),
   question(

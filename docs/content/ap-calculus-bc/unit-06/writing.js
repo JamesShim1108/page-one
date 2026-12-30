@@ -60,7 +60,7 @@ export const writingQuizzes = [
     alternate:
       "In (a), you can combine the logarithms: 2 ln|(x + 1)/(x + 3)| + C. That form makes the limit in (b) easier to see.",
     errors: [
-      "Leaving out + C in part (a).",
+      "Omitting + C in part (a).",
       "Writing ln ∞ − ln ∞ = 0 in part (b). Combine the logarithms before you take the limit.",
       "Putting ∞ into the antiderivative instead of writing a limit.",
       "Losing the −(−1/4) at the lower limit in part (c).",

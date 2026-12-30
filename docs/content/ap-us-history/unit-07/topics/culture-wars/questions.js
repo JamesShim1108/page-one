@@ -115,7 +115,7 @@ export const bank = topicBank("7.8", [
     2,
     "The Ku Klux Klan had large numbers of members in Indiana and Oregon",
     [
-      ["Many Black families left Georgia and Alabama", "This is about migration."],
+      ["Many Black families left Georgia and Alabama", "This concerns migration."],
       [
         "The Klan of the 1860s had attacked freedpeople in the South",
         "This was an earlier group.",
@@ -126,7 +126,7 @@ export const bank = topicBank("7.8", [
       ],
     ],
     "The new Klan attacked Catholics, Jews, and immigrants as well as Black Americans.",
-    "The Klan of the 1860s choice is close because it has the same name, but the claim is about the 1920s and the whole nation.",
+    "The Klan of the 1860s choice is close because it has the same name, but the claim is about the 1920s and the entire nation.",
     { kc: ["KC-7.2.II.A.ii"] },
   ),
   mc(

@@ -79,7 +79,7 @@ export const bank = topicBank("7.15", [
       ],
       [
         "The United States fought in World War I and in World War II, and it was on the winning side in both",
-        "This is a fact and not an argument.",
+        "This is a fact rather than an argument.",
       ],
       [
         "World War II began in 1939, when Germany invaded Poland",
@@ -108,7 +108,7 @@ export const bank = topicBank("7.15", [
       ],
       [
         "The income tax of 1913 and the Social Security tax of 1935",
-        "These are about revenue and not about war.",
+        "These are about revenue rather than about war.",
       ],
     ],
     "Each one limited the rights of people at home in the name of safety.",
@@ -159,7 +159,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "The student has one specific fact for each era, and each fits the claim.",
-    "The NAACP choice is close because it deals with race in both eras, but it shows a response to inequality and not what the reforms did.",
+    "The NAACP choice is close because it deals with race in both eras, but it shows a response to inequality rather than what the reforms did.",
     { kc: ["KC-7.1.II", "KC-7.1.III"] },
   ),
   mc(

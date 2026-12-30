@@ -85,12 +85,12 @@ export const bank = build("1.5", [
       ["−3", null],
       [
         "The limit does not exist.",
-        "Both f and g have limits at 2, so the product does too.",
+        "Both f and g have limits at 2, so the product does as well.",
       ],
     ],
     "A",
     "lim x→2 f(x) = 3 and lim x→2 g(x) = −1, so the product has limit −3.",
-    "Read the open circle for the limit and not the filled one.",
+    "Read the open circle for the limit rather than the filled one.",
     pair,
   ),
   question(
@@ -106,7 +106,7 @@ export const bank = build("1.5", [
     ],
     "A",
     "The inside approaches 9, and f is continuous at 9, so the limit is f(9) = √9 + 1 = 4.",
-    "The outer function acts on what g approaches and not on what x approaches.",
+    "The outer function acts on what g approaches rather than on what x approaches.",
   ),
   question(
     "limit-laws",
@@ -116,11 +116,11 @@ export const bank = build("1.5", [
     [
       [
         "The limit equals 1, because the parts match.",
-        "This happens for some pairs, such as f = g, but not for all.",
+        "This occurs for some pairs, such as f = g, but not for all.",
       ],
       [
         "The limit equals 0, because the top does.",
-        "This happens for some pairs, such as f(x) = x² and g(x) = x at a = 0.",
+        "This occurs for some pairs, such as f(x) = x² and g(x) = x at a = 0.",
       ],
       ["Nothing yet, because 0/0 is indeterminate.", null],
       [
@@ -136,7 +136,7 @@ export const bank = build("1.5", [
     "limit-laws",
     3,
     "hard",
-    "Neither lim x→0 f(x) nor lim x→0 g(x) exists. Which statement about lim x→0 (f(x) + g(x)) is true?",
+    "Neither lim x→0 f(x) nor lim x→0 g(x) exists. Which of the following statements about lim x→0 (f(x) + g(x)) is true?",
     [
       [
         "It cannot exist.",
@@ -166,7 +166,7 @@ export const bank = build("1.5", [
     ],
     "B",
     "As x→0, 2 + x² approaches 2 from above without equaling it. Along the curve, f approaches 3.",
-    "Ask whether the inside ever equals 2 for x near 0. Here it does not.",
+    "Determine whether the inside ever equals 2 for x near 0. Here it does not.",
     pair,
   ),
 ]);

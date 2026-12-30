@@ -28,11 +28,11 @@ export const bank = build("5.1", [
       ["The depletion of a shared resource by users who act in their own interest", null],
       [
         "The loss of a private forest to a natural fire that no one could prevent",
-        "The resource has to be shared, and people have to use it up.",
+        "The resource must be shared, and people must use it up.",
       ],
       [
         "The rise in price of a good that few people want",
-        "This is about a market, and prices usually fall when few people want something.",
+        "This concerns a market, and prices usually fall when few people want something.",
       ],
     ],
     "A",
@@ -79,7 +79,7 @@ export const bank = build("5.1", [
     ],
     "B",
     "Boats from many countries can fish in the open ocean, and no one owner limits them.",
-    "Which of these has no owner?",
+    "Which of the following has no owner?",
   ),
   question(
     "where",
@@ -141,7 +141,7 @@ export const bank = build("5.1", [
         "In 2000, each boat caught 200 ÷ 10 = 20 tons.",
       ],
       ["It fell by 17.5 tons, from 20 to 2.5.", null],
-      ["It fell by 50 tons, from 200 to 150.", "These are totals for the whole lake."],
+      ["It fell by 50 tons, from 200 to 150.", "These are totals for the entire lake."],
       [
         "It rose by 50 boats, from 10 to 60.",
         "This is the change in the number of boats.",

@@ -31,7 +31,7 @@ export const bank = build("2.2", [
       ["By a discharge petition", "This is a tool of the House."],
     ],
     "A",
-    "Cloture limits further debate, so that a vote can take place.",
+    "Cloture limits further debate, so that a vote can occur.",
     "Match each tool to its chamber.",
   ),
   question(
@@ -44,13 +44,13 @@ export const bank = build("2.2", [
       ["They are vetoed by the president.", "Few bills ever reach the president."],
       [
         "They are struck down by the Supreme Court.",
-        "The Court reviews laws and not bills.",
+        "The Court reviews laws rather than bills.",
       ],
       ["They pass both chambers in a few weeks.", "Only a small share pass at all."],
     ],
     "B",
     "Committees choose which bills will get a hearing.",
-    "Think of the first place that a bill goes.",
+    "Consider the first place that a bill goes.",
   ),
   question(
     "money",
@@ -71,11 +71,11 @@ export const bank = build("2.2", [
     "money",
     3,
     "medium",
-    "Which statement do the data best support?",
+    "Which of the following statements do the data best support?",
     [
       [
         "Congress spent less money in 2025 than it did in 1970.",
-        "The table shows shares and not amounts.",
+        "The table shows shares rather than amounts.",
       ],
       ["Lawmakers now decide on a smaller part of the budget each year.", null],
       [
@@ -117,7 +117,7 @@ export const bank = build("2.2", [
     "committees",
     1,
     "medium",
-    "A party wins a majority in the House by three seats. Why does this matter so much?",
+    "A party wins a majority in the House by three seats. Why is this significant?",
     [
       [
         "The majority party can pass any law without the Senate.",
@@ -132,7 +132,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "Those leaders decide which bills get a hearing and a vote.",
-    "Think of who controls the agenda.",
+    "Consider who controls the agenda.",
   ),
   question(
     "money",

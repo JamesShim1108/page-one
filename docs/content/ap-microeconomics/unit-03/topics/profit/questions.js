@@ -21,7 +21,7 @@ export const bank = build("3.4", [
     "What is the difference between accounting profit and economic profit?",
     [
       [
-        "Economic profit leaves out taxes.",
+        "Economic profit omits taxes.",
         "Taxes that a firm pays are explicit costs in both.",
       ],
       ["Economic profit also subtracts implicit costs.", null],
@@ -51,7 +51,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "The owner earns just what the resources could earn elsewhere.",
-    "Which kind of profit is zero?",
+    "Which type of profit is zero?",
   ),
   question(
     "two",
@@ -75,8 +75,8 @@ export const bank = build("3.4", [
     "medium",
     "What is Omar’s economic profit?",
     [
-      ["$65,000", "This leaves out the implicit costs."],
-      ["$15,000", "This leaves out the interest."],
+      ["$65,000", "This omits the implicit costs."],
+      ["$15,000", "This omits the interest."],
       ["$12,000", null],
       ["−$3,000", "Subtract every cost from the revenue once."],
     ],
@@ -89,7 +89,7 @@ export const bank = build("3.4", [
     "normal",
     3,
     "medium",
-    "Other photographers are just like Omar and have the same choices. What do you expect in the long run?",
+    "Other photographers are just like Omar and have the same choices. What is expected in the long run?",
     [
       [
         "Photographers leave, because Omar’s costs are high.",
@@ -114,7 +114,7 @@ export const bank = build("3.4", [
     "normal",
     3,
     "medium",
-    "A farmer has an accounting profit of $40,000. She could earn $55,000 by renting out her land and taking a job. What should an economist say?",
+    "A farmer has an accounting profit of $40,000. She could earn $55,000 by renting out her land and taking a job. What would an economist conclude?",
     [
       [
         "She should stay, because she makes a profit.",
@@ -127,7 +127,7 @@ export const bank = build("3.4", [
       ],
       [
         "She should stay, because she has no loss in her books.",
-        "Her books leave out what she gives up.",
+        "Her books omit what she gives up.",
       ],
     ],
     "A",
@@ -138,7 +138,7 @@ export const bank = build("3.4", [
     "two",
     1,
     "medium",
-    "Which of these is an implicit cost for a bike shop?",
+    "Which of the following is an implicit cost for a bike shop?",
     [
       ["The wages of a mechanic", "They are paid in money."],
       ["Interest on a bank loan", "The shop pays it to the bank."],
@@ -153,9 +153,9 @@ export const bank = build("3.4", [
     "normal",
     3,
     "hard",
-    "A firm’s accounting profit is $30,000, and its economic profit is zero. Its owner gets an offer for a job that pays $5,000 more than the job that she gave up. What happens to her two profits?",
+    "A firm’s accounting profit is $30,000, and its economic profit is zero. Its owner receives a job offer that pays $5,000 more than the position she gave up. What happens to her two profits?",
     [
-      ["Accounting profit stays the same, and economic profit falls to −$5,000.", null],
+      ["Accounting profit remains the same, and economic profit falls to −$5,000.", null],
       [
         "Accounting profit falls by $5,000, and economic profit is still zero.",
         "The offer changes an implicit cost.",

@@ -5,9 +5,9 @@ export const bank = build("6.1", [
     "system",
     2,
     "easy",
-    "A solid dissolves in water, and the water gets colder. What does this show?",
+    "A solid dissolves in water, and the water becomes colder. What does this demonstrate?",
     [
-      ["The process is exothermic.", "Then the water would get warmer."],
+      ["The process is exothermic.", "Then the water would become warmer."],
       ["The process is endothermic.", null],
       ["No energy was transferred.", "The change in temperature shows a transfer."],
       ["Energy was destroyed.", "Energy is conserved."],
@@ -35,7 +35,7 @@ export const bank = build("6.1", [
     "system",
     1,
     "easy",
-    "A reaction happens in a solution in a cup. What is the system?",
+    "A reaction occurs in a solution in a cup. What is the system?",
     [
       ["The particles that react", null],
       ["The water and the air", "The water is counted with the surroundings here."],
@@ -50,7 +50,7 @@ export const bank = build("6.1", [
     "where",
     1,
     "medium",
-    "Which statement about chemical bonds is correct?",
+    "Which of the following statements about chemical bonds is correct?",
     [
       [
         "Breaking bonds releases energy.",
@@ -65,18 +65,18 @@ export const bank = build("6.1", [
     ],
     "D",
     "Atoms that attract each other lose potential energy as they come together.",
-    "Think of two magnets that snap together.",
+    "Consider two magnets that snap together.",
   ),
   question(
     "dissolving",
     6,
     "medium",
-    "When CaCl₂ dissolves, the water gets hot. What does this show?",
+    "When CaCl₂ dissolves, the temperature of the water rises. What does this demonstrate?",
     [
       ["Pulling the ions apart releases energy.", "This step costs energy."],
-      ["No attractions had to be broken at all.", "The solid has to come apart."],
+      ["No attractions had to be broken at all.", "The solid must come apart."],
       ["The solid was hotter than the water.", "They began at the same temperature."],
-      ["Hydrating the ions releases a lot of energy.", null],
+      ["Hydrating the ions releases a large amount of energy.", null],
     ],
     "B",
     "The extra energy goes into the water.",
@@ -118,7 +118,7 @@ export const bank = build("6.1", [
       ["It cannot happen at room temperature.", "Some endothermic reactions do."],
     ],
     "A",
-    "Breaking the old attractions costs more than forming the new ones gives back.",
+    "Breaking the old attractions costs more than forming the new ones returns.",
     "Compare the two amounts of energy.",
   ),
   question(

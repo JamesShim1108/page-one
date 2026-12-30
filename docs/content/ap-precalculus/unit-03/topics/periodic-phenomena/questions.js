@@ -81,7 +81,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "A repeated output is not a repeated pattern; the outputs that follow must match too.",
+        "A repeated output is not a repeated pattern; the outputs that follow must match as well.",
     },
     {
       id: "precalculus-3-1-q04",
@@ -201,11 +201,11 @@ export const bank = {
       ],
       correctAnswer: 3,
       explanation:
-        "A period requires p(x + 4) = p(x) for all x in the domain. Three matching outputs say nothing about the inputs between them; p could even be a constant function or not periodic at all.",
+        "A period requires p(x + 4) = p(x) for all x in the domain. Three matching outputs do not address the inputs between them; p could even be a constant function or not periodic at all.",
       sourceIds: ["ced", "ced-topic-3-1"],
       choiceExplanations: [
         "Only three outputs are known, not the outputs for every x.",
-        "A period can be estimated from data, but it takes the whole pattern of outputs, not three matching values.",
+        "A period can be estimated from data, but it takes the entire pattern of outputs, not three matching values.",
         "The definition needs f(x + k) = f(x) for all x, not for a few values.",
         "A period must work for every input in the domain.",
       ],
@@ -261,7 +261,7 @@ export const bank = {
         "32 < x < 35 is 2 < x < 5 shifted by 3 periods of 10, so the graph has the same concavity there.",
       sourceIds: ["ced", "ced-topic-3-1"],
       choiceExplanations: [
-        "7 < x < 10 is a shift of half a period, which tells you nothing about concavity.",
+        "7 < x < 10 is a shift of half a period, which indicates nothing about concavity.",
         "12 < x < 15 is one period later, so the graph is concave down there, not up.",
         "30 = 3(10), a whole number of periods.",
         "Concave down is known only on 22 < x < 25. Nothing is known about 25 ≤ x < 26.",

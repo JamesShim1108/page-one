@@ -286,7 +286,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "The authors support their claim with specific injuries, such as denying women the franchise and imposing laws they had no voice in forming.",
-    d: "The factory statistics choice is close because the excerpt is about women's status, but it lists rights denied and not wages.",
+    d: "The factory statistics choice is close because the excerpt is about women's status, but it lists rights denied rather than wages.",
     stim: excerpts.senecaSentiments,
   },
   {

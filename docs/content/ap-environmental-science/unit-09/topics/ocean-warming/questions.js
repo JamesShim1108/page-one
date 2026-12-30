@@ -28,7 +28,7 @@ export const bank = build("9.6", [
       ],
       ["It loses the algae that live inside it.", null],
       ["It becomes a different species of coral.", "Species do not change in this way."],
-      ["It takes in too many algae and turns green.", "It loses algae."],
+      ["It absorbs too many algae and turns green.", "It loses algae."],
     ],
     "A",
     "The algae give the coral its color and most of its food.",
@@ -38,11 +38,11 @@ export const bank = build("9.6", [
     "bleach",
     1,
     "easy",
-    "What is the main cause of coral bleaching?",
+    "What is the primary cause of coral bleaching?",
     [
       [
         "Too little salt in the water",
-        "This can stress corals but is not the main cause.",
+        "This can stress corals but is not the primary cause.",
       ],
       ["Noise from boats", "This does not cause bleaching."],
       ["Too many fish on the reef", "Fish help reefs to stay healthy."],
@@ -60,8 +60,11 @@ export const bank = build("9.6", [
     [
       ["It no longer gets enough food.", null],
       ["It becomes too heavy and breaks.", "It does not become heavier."],
-      ["It takes in too much oxygen from the sea.", "This is not the problem."],
-      ["White surfaces attract predators that eat it.", "This is not the main reason."],
+      ["It absorbs too much oxygen from the sea.", "This is not the problem."],
+      [
+        "White surfaces attract predators that eat it.",
+        "This is not the primary reason.",
+      ],
     ],
     "D",
     "The algae supply sugars from photosynthesis. Without them, the coral starves.",
@@ -95,7 +98,7 @@ export const bank = build("9.6", [
     "bleach",
     5,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       ["Bleaching is highest in cool years.", "It was highest in the warmest years."],
       ["Bleaching has no link to temperature.", "The two rise and fall together."],
@@ -119,7 +122,7 @@ export const bank = build("9.6", [
       ["29%", "This is the difference in percentage points. Divide it by 48."],
       ["60%", null],
       ["40%", "This is the share that was left, 19 ÷ 48."],
-      ["153%", "This divides by 19 and not by 48."],
+      ["153%", "This divides by 19 rather than by 48."],
     ],
     "C",
     "(48 − 19) ÷ 48 × 100 ≈ 60%.",
@@ -130,7 +133,7 @@ export const bank = build("9.6", [
     "others",
     1,
     "medium",
-    "A fish that lives in cool water finds that its bay is now 3°C warmer. What will probably happen?",
+    "The bay inhabited by a cool-water fish species has warmed by 3°C. What is most likely to happen?",
     [
       [
         "It will turn into a tropical species within a year.",
@@ -144,14 +147,14 @@ export const bank = build("9.6", [
       ["It will grow fur to keep out the heat.", "Fish do not grow fur."],
     ],
     "A",
-    "Many species of fish have shifted their ranges to stay in water that they can tolerate.",
+    "Many species of fish have shifted their ranges to remain in water that they can tolerate.",
     "Where could it find cooler water?",
   ),
   question(
     "bleach",
     7,
     "hard",
-    "A park wants to help this reef survive the next warm year. Which step could it take itself?",
+    "A park wants to help this reef survive the next warm year. Which measure could the park implement itself?",
     [
       ["Reduce other stress, such as sewage and overfishing", null],
       [

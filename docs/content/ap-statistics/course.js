@@ -7,11 +7,11 @@ export const course = {
   title: "AP Statistics",
   shortTitle: "AP Statistics",
   description:
-    "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
   status: "ready",
   period: "Data, chance, and inference",
   subject: "Math",
   order: 12,
   previewDescription:
-    "Describe data in context, design studies that can be trusted, and explain what the results do and do not show.",
+    "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate.",
 };

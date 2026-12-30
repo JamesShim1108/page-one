@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -487,7 +487,7 @@
     "alternateModel": "In (b), the region is symmetric about the y-axis, so the area is also ∫[π/6, π/2] ((2 + 2sin θ)² − 9) dθ.",
     "commonErrors": [
       "Writing (2 + 2sin θ − 3)² in part (b). Square each radius first.",
-      "Leaving out the factor of 1/2.",
+      "Omitting the factor of 1/2.",
       "Using dr/dθ = 2 as the slope in part (c).",
       "Writing “dr/dθ < 0” in part (d) without saying that r is positive."
     ],

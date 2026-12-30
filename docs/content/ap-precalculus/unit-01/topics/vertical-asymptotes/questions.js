@@ -19,7 +19,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The denominator is 0 at x = 3 and x = −2, and the numerator x + 1 is not 0 at either value. So the graph has vertical asymptotes at x = 3 and x = −2.",
+        "The denominator is 0 at x = 3 and x = −2, and the numerator x + 1 is not 0 at either value. Therefore, the graph has vertical asymptotes at x = 3 and x = −2.",
       sourceIds: ["ced", "ced-topic-1-9"],
       choiceExplanations: [
         "x = −1 is a real zero of the numerator, so r(−1) = 0 there, not an asymptote.",

@@ -116,7 +116,7 @@ export const bank = {
       concept: "armed-struggle",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about decolonization is most defensible?",
+      prompt: "Which of the following claims about decolonization is most defensible?",
       choices: [
         "All colonies had to win independence through armed struggle",
         "All colonies won independence peacefully through negotiation",
@@ -445,7 +445,7 @@ export const bank = {
         "The United Nations did not ask France to resume control.",
         "France had been occupied during the war and sought to restore its empire as part of recovering as a great power.",
         "The Atlantic Charter endorsed self-determination, which nationalists used against colonial rule.",
-        "No such vote took place; Ho Chi Minh had declared independence, and France reclaimed Indochina by force.",
+        "No such vote occurred; Ho Chi Minh had declared independence, and France reclaimed Indochina by force.",
       ],
       nearMissIndex: 0,
       distinguisher:

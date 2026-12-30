@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–20%",
   status: "ready",
   description:
-    "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
   quizzes: [
     {
       id: "calcbc-10-practice",

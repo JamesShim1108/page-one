@@ -36,7 +36,7 @@ export const bank = build("4.2", [
     "A random sample has 25 values. How many degrees of freedom are used for a one-sample t-interval?",
     [
       ["5", "This is the square root of 25."],
-      ["25", "You have to subtract 1."],
+      ["25", "You must subtract 1."],
       ["26", "You subtract 1 and do not add it."],
       ["24", null],
     ],
@@ -69,7 +69,10 @@ export const bank = build("4.2", [
     "A random sample of 16 batteries has a mean life of 50 hours and a standard deviation of 6 hours. What is the standard error of the mean?",
     [
       ["0.375 hours", "This divides 6 by 16."],
-      ["2.13 hours", "This is close to the critical value and not the standard error."],
+      [
+        "2.13 hours",
+        "This is close to the critical value rather than the standard error.",
+      ],
       ["1.5 hours", null],
       ["6 hours", "This is the standard deviation of single batteries."],
     ],

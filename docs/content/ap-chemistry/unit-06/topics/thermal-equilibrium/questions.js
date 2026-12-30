@@ -9,7 +9,7 @@ export const bank = build("6.3", [
     [
       [
         "Atoms move from the hot block to the cold one.",
-        "The atoms stay in their blocks.",
+        "The atoms remain in their blocks.",
       ],
       ["Atoms at the surface collide and pass energy on.", null],
       [
@@ -28,7 +28,7 @@ export const bank = build("6.3", [
     "easy",
     "What is always equal when two objects are at thermal equilibrium?",
     [
-      ["Their masses", "Mass has nothing to do with it."],
+      ["Their masses", "Mass is unrelated to it."],
       ["Their total energies", "A larger object can have more energy."],
       ["Their specific heats", "These depend on the substance."],
       ["Their temperatures", null],
@@ -41,11 +41,11 @@ export const bank = build("6.3", [
     "collisions",
     1,
     "easy",
-    "Which way does heat flow between ice at −10°C and ice at −30°C?",
+    "In which direction does heat flow between ice at −10°C and ice at −30°C?",
     [
       ["From −10°C to −30°C", null],
       ["From −30°C to −10°C", "Heat flows from hot to cold."],
-      ["Both ways equally", "This happens only at equal temperatures."],
+      ["Both ways equally", "This occurs only at equal temperatures."],
       ["It does not flow, because both are solid.", "The phase does not matter."],
     ],
     "D",
@@ -56,7 +56,7 @@ export const bank = build("6.3", [
     "equal",
     6,
     "medium",
-    "A cup of water and a bathtub of water are both at 40°C. Which statement is true?",
+    "A cup of water and a bathtub of water are both at 40°C. Which of the following statements is true?",
     [
       ["The bathtub has a higher temperature.", "Both are at 40°C."],
       [
@@ -108,7 +108,7 @@ export const bank = build("6.3", [
       ],
       [
         "Only the particles of the tea are still moving.",
-        "The particles of the cup vibrate too.",
+        "The particles of the cup vibrate as well.",
       ],
     ],
     "A",
@@ -119,14 +119,14 @@ export const bank = build("6.3", [
     "equal",
     3,
     "medium",
-    "On a graph of temperature against time, how can you tell when two objects have reached thermal equilibrium?",
+    "On a graph of temperature against time, what indicates that two objects have reached thermal equilibrium?",
     [
       [
         "The lines cross and continue in the same directions.",
         "Heat stops flowing when they meet.",
       ],
       ["One of the lines reaches 0°C.", "Zero has no special meaning here."],
-      ["The lines come together and stay flat.", null],
+      ["The lines come together and remain flat.", null],
       ["Both lines have their steepest slope.", "This is when heat flows fastest."],
     ],
     "A",
@@ -137,7 +137,7 @@ export const bank = build("6.3", [
     "equal",
     6,
     "hard",
-    "100 g of water at 20°C and 100 g of water at 60°C are mixed. Then 100 g of iron at 60°C is put into another 100 g of water at 20°C. How do the final temperatures compare?",
+    "100 g of water at 20°C and 100 g of water at 60°C are mixed. Then 100 g of iron at 60°C is placed in another 100 g of water at 20°C. How do the final temperatures compare?",
     [
       ["The iron and water end at the lower temperature.", null],
       [

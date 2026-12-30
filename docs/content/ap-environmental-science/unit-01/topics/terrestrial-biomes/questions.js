@@ -39,7 +39,7 @@ export const bank = build("1.2", [
     "easy",
     "Which adaptation would be most useful in a desert?",
     [
-      ["Broad, thin leaves", "Broad leaves lose a lot of water."],
+      ["Broad, thin leaves", "Broad leaves lose a large amount of water."],
       [
         "Leaves that drop before a cold, snowy winter",
         "This helps in temperate seasonal forests.",
@@ -100,14 +100,14 @@ export const bank = build("1.2", [
     ],
     "B",
     "Cold winters, warm summers, and about 100 cm of precipitation describe a temperate seasonal forest.",
-    "Look at the coldest month. It is what rules out the savanna.",
+    "Consider the coldest month. It is what rules out the savanna.",
     climates,
   ),
   question(
     "climate-sorts-land",
     1,
     "medium",
-    "As you climb a tall mountain near the equator, the plant communities change from rainforest to something like tundra. Why?",
+    "On a tall mountain near the equator, plant communities change with elevation from rainforest to vegetation that resembles tundra. What explains this pattern?",
     [
       [
         "Sunlight disappears at high altitude, so few plants can grow.",
@@ -119,7 +119,7 @@ export const bank = build("1.2", [
       ],
       [
         "Gravity is much weaker near the top, which keeps plants from growing tall.",
-        "The change in gravity is tiny and does not affect plants.",
+        "The change in gravity is very small and does not affect plants.",
       ],
       ["Temperature falls with altitude, much as it does with latitude.", null],
     ],
@@ -152,7 +152,7 @@ export const bank = build("1.2", [
     "shifting-biomes",
     5,
     "hard",
-    "Researchers find that spruce seedlings now grow 5 km north of where they grew 40 years ago, in an area that was tundra. Which conclusion is best supported?",
+    "Researchers find that spruce seedlings now grow 5 km north of where they grew 40 years ago, in an area that was tundra. Which of the following conclusions is best supported?",
     [
       ["The boundary between taiga and tundra has moved north.", null],
       [
@@ -197,6 +197,6 @@ export const bank = build("1.2", [
     ],
     "A",
     "Biomes shift uphill as the climate warms. A species near the top may run out of space.",
-    "Follow the climate that the plant needs. It moves up and not down.",
+    "Follow the climate that the plant needs. It moves up rather than down.",
   ),
 ]);

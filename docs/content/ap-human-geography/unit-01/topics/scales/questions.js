@@ -28,7 +28,7 @@ export const bank = build("1.6", [
     ],
     "A",
     "Each piece of data stands for one country.",
-    "Look at the units with colors and not at how much the map covers.",
+    "Consider the units with colors rather than at how much the map covers.",
   ),
   question(
     "four-scales",
@@ -53,21 +53,18 @@ export const bank = build("1.6", [
     [
       ["Differences among places inside the country", null],
       ["The name of the country", "This is known."],
-      [
-        "The total population of the whole country",
-        "This has nothing to do with the average.",
-      ],
+      ["The total population of the entire country", "This is unrelated to the average."],
       ["The unit in which the national data were measured", "This can still be given."],
     ],
     "C",
     "An average turns many different values into one.",
-    "Think about what is lost when numbers are averaged.",
+    "Consider what is lost when numbers are averaged.",
   ),
   question(
     "what-changes",
     3,
     "medium",
-    "Which statement do the data best support?",
+    "Which of the following statements do the data best support?",
     [
       ["Every home in the highland province lacks clean water.", "58 percent have it."],
       [
@@ -75,7 +72,7 @@ export const bank = build("1.6", [
         "The numbers are 95 and 58.",
       ],
       [
-        "The figure for the whole country hides low access in rural highland districts.",
+        "The figure for the entire country hides low access in rural highland districts.",
         null,
       ],
       [
@@ -96,7 +93,7 @@ export const bank = build("1.6", [
     [
       [
         "District data are always newer than data for provinces.",
-        "The scale does not tell you the age of the data.",
+        "The scale does not indicate the age of the data.",
       ],
       ["District data show which places inside a province need water the most.", null],
       [
@@ -110,14 +107,14 @@ export const bank = build("1.6", [
     ],
     "A",
     "The highland province includes a city with 90 percent and districts with 44 percent.",
-    "Ask what a province average would tell you about where to dig.",
+    "Determine what a province average would tell you about where to dig.",
     water,
   ),
   question(
     "four-scales",
     5,
     "medium",
-    "Which statement correctly describes the difference between map scale and scale of analysis?",
+    "Which of the following statements correctly describes the difference between map scale and scale of analysis?",
     [
       [
         "Map scale compares distances, and scale of analysis is the level of the data.",
@@ -162,7 +159,7 @@ export const bank = build("1.6", [
     ],
     "C",
     "Cities gain more than the countryside loses, so the total still goes up.",
-    "Look for a process that makes one place grow and another shrink.",
+    "Identify a process that makes one place grow and another shrink.",
   ),
   question(
     "explain-across",

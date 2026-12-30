@@ -22,11 +22,11 @@ export const bank = build("2.3", [
       ["On the outside surface, facing water", "Hydrophobic parts avoid water."],
       ["In the middle, facing each other", null],
       ["On the inside surface, facing the cytosol", "The cytosol is mostly water."],
-      ["Spread evenly through both surfaces", "They stay in the middle."],
+      ["Spread evenly through both surfaces", "They remain in the middle."],
     ],
     "C",
     "There is water on both sides, so the tails turn inward.",
-    "The cytosol is watery too.",
+    "The cytosol is watery as well.",
   ),
   question(
     "mosaic",
@@ -44,7 +44,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "Phospholipids and many proteins move within the layer.",
-    "It is about movement and not about water.",
+    "It is about movement rather than about water.",
   ),
   question(
     "mosaic",
@@ -65,7 +65,7 @@ export const bank = build("2.3", [
     "fluidity",
     5,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "Fish in cold water have membranes with no cholesterol.",
@@ -93,7 +93,7 @@ export const bank = build("2.3", [
     "bilayer",
     6,
     "medium",
-    "A protein passes all the way through the membrane. Which amino acids would you expect in the part that touches the tails?",
+    "A protein passes all the way through the membrane. Which amino acids are most likely found in the region that contacts the phospholipid tails?",
     [
       ["Ones with charged R groups", "These are drawn to water."],
       ["Ones with nonpolar R groups", null],
@@ -108,7 +108,7 @@ export const bank = build("2.3", [
     "fluidity",
     6,
     "medium",
-    "A cell is moved from 37 °C to 15 °C. Which change would best help its membrane to work normally?",
+    "A cell is moved from 37 °C to 15 °C. Which change would best help its membrane function normally?",
     [
       [
         "Making more of the phospholipids with saturated tails",
@@ -168,6 +168,6 @@ export const bank = build("2.3", [
     ],
     "B",
     "This is the arrangement in which each part is where it is most stable.",
-    "Think of what each end does near water.",
+    "Consider what each end does near water.",
   ),
 ]);

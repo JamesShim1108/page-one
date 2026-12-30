@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Work, Energy, and Power",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "description": "Trace energy as it is transferred and transformed among its forms, and calculate power.",
     "quizzes": [
       {
         "id": "phys1-3-practice",
@@ -231,7 +231,7 @@
       "concept": "mechanical",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "A ball is dropped from rest from a height of 5 m. Ignore air resistance. How fast is it just before it lands?",
+      "prompt": "A ball is dropped from rest from a height of 5 m. Air resistance is negligible. How fast is it just before it lands?",
       "choices": [
         "50 m/s",
         "10 m/s",
@@ -244,7 +244,7 @@
         "This multiplies g by the height.",
         "mgh = ½mv², so v = √(2(10)(5)) = 10 m/s.",
         "You found v². One more step gives v.",
-        "This leaves out the 2: √(gh)."
+        "This omits the 2: √(gh)."
       ],
       "nearMissIndex": 0,
       "distinguisher": "All of the potential energy turns into kinetic energy.",
@@ -291,7 +291,7 @@
       "concept": "system",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A student studies a falling rock and writes: “Gravity does work mgh on the rock, and the rock also loses potential energy mgh, so ΔK = 2mgh.” What is wrong?",
+      "prompt": "A student studies a falling rock and writes: “Gravity does work mgh on the rock, and the rock also loses potential energy mgh, so ΔK = 2mgh.” What is the error?",
       "choices": [
         "The student counts the effect of gravity twice.",
         "The rock gains potential energy as it falls.",
@@ -351,7 +351,7 @@
       "concept": "mechanical",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A 0.50 kg block is pushed against a spring with k = 200 N/m, which is squeezed by 0.10 m. The block is let go on a smooth level floor. How fast does it leave the spring?",
+      "prompt": "A 0.50 kg block is pushed against a spring with k = 200 N/m, which is squeezed by 0.10 m. The block is released on a smooth level floor. How fast does it leave the spring?",
       "choices": [
         "4.0 m/s",
         "1.4 m/s",
@@ -362,7 +362,7 @@
       "explanation": "½(200)(0.10²) = 1 J = ½(0.50)v², so v² = 4.0, and v = 2.0 m/s.",
       "choiceExplanations": [
         "This is v². Take the square root.",
-        "This leaves out one of the two factors of ½.",
+        "This omits one of the two factors of ½.",
         "This is the force of the spring at the start.",
         "½(200)(0.10²) = 1 J = ½(0.50)v², so v² = 4.0, and v = 2.0 m/s."
       ],
@@ -381,7 +381,7 @@
       "concept": "charts",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A block slides across a rough, level floor and stops. The system is the block and the floor. Which statement about the energy is correct?",
+      "prompt": "A block slides across a rough, level floor and stops. The system is the block and the floor. Which of the following statements about the energy is correct?",
       "choices": [
         "The energy of the system is destroyed by friction.",
         "The kinetic energy turns into thermal energy in the system.",
@@ -389,10 +389,10 @@
         "The kinetic energy turns into potential energy."
       ],
       "correctAnswer": 1,
-      "explanation": "Friction acts inside the system. The total stays the same, and the thermal energy grows as the kinetic energy falls.",
+      "explanation": "Friction acts inside the system. The total remains the same, and the thermal energy grows as the kinetic energy falls.",
       "choiceExplanations": [
         "Energy is never destroyed.",
-        "Friction acts inside the system. The total stays the same, and the thermal energy grows as the kinetic energy falls.",
+        "Friction acts inside the system. The total remains the same, and the thermal energy grows as the kinetic energy falls.",
         "The block and the floor now have more thermal energy.",
         "The height does not change, and friction has no potential energy."
       ],
@@ -419,11 +419,11 @@
         "No, because gravity does negative work on the system."
       ],
       "correctAnswer": 2,
-      "explanation": "K stays the same, and U grows. The additional energy comes from the crane, which is outside the system.",
+      "explanation": "K remains the same, and U grows. The additional energy comes from the crane, which is outside the system.",
       "choiceExplanations": [
         "The kinetic energy is constant, but the potential energy grows.",
         "Energy as a whole is, but this system receives energy from outside.",
-        "K stays the same, and U grows. The additional energy comes from the crane, which is outside the system.",
+        "K remains the same, and U grows. The additional energy comes from the crane, which is outside the system.",
         "Gravity is internal to the crate and Earth."
       ],
       "nearMissIndex": 3,
@@ -441,7 +441,7 @@
       "concept": "mechanical",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "A pendulum bob is pulled to the side until it is 0.45 m above its lowest point, and it is let go from rest. The cord is 1.0 m long, and the bob’s mass is 2 kg. What is the tension in the cord at the lowest point?",
+      "prompt": "A pendulum bob is pulled to the side until it is 0.45 m above its lowest point, and it is released from rest. The cord is 1.0 m long, and the bob’s mass is 2 kg. What is the tension in the cord at the lowest point?",
       "choices": [
         "38 N",
         "18 N",
@@ -454,7 +454,7 @@
         "Energy: v² = 2(10)(0.45) = 9 m²/s². Then F_T − 20 = 2(9)/1.0 = 18, so F_T = 38 N.",
         "This is mv²/r, the net force. The cord also has to balance the weight.",
         "This adds only half of the needed net force. Use v², not ½v².",
-        "This is the weight. The bob moves in a circle, so the cord has to pull harder."
+        "This is the weight. The bob moves in a circle, so the cord must pull harder."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Use energy to find v², and then use the second law for a circle.",

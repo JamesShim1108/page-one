@@ -95,12 +95,12 @@ export const bank = build("4.6", [
       ],
       [
         "19.9 mL, from trial 3, because the smallest volume is the most exact",
-        "A small volume is not more exact. The other trials are just as good.",
+        "A small volume is not more exact. The other trials are simply as good.",
       ],
     ],
     "B",
     "Trials 2, 3, and 4 are within 0.2 mL of each other. Trial 1 was a rough run to find the approximate volume.",
-    "Leave out a value only for a reason. Here the table marks trial 1 as rough.",
+    "Omit a value only for a reason. Here the table marks trial 1 as rough.",
     trials,
   ),
   question(
@@ -149,7 +149,7 @@ export const bank = build("4.6", [
     "the-calculation",
     2,
     "hard",
-    "A buret was rinsed with water but not with the NaOH solution, so some water stayed inside. How does this affect the calculated concentration of the HCl in the flask?",
+    "A buret was rinsed with water but not with the NaOH solution, so some water remained inside. How does this affect the calculated concentration of the HCl in the flask?",
     [
       [
         "It is too low, because the NaOH was diluted.",

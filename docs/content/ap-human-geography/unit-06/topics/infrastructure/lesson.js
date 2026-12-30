@@ -25,7 +25,7 @@ export const lesson = build("6.7", {
       [
         "Land near a new station or highway exit becomes more valuable. Shops, offices, and apartments follow. In 1950, few people had a reason to go to the farmland west of Washington. Then came an interstate highway and an airport, and an edge city grew there.",
         table(
-          "Three areas of one city (made up for practice)",
+          "Three areas of one city (hypothetical data)",
           ["Area", "Buses per hour", "Adults with a job", "Typical income"],
           [
             ["North", "12", "78%", "$61,000"],

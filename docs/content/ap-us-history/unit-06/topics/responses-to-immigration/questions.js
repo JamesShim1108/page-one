@@ -38,10 +38,10 @@ export const bank = topicBank("6.9", [
       ],
       [
         "They wanted to protect trade with China",
-        "Exclusion was about workers and not about trade.",
+        "Exclusion was about workers rather than about trade.",
       ],
       [
-        "They hoped to help Chinese families to stay together",
+        "They hoped to help Chinese families to remain together",
         "The law kept many families apart.",
       ],
     ],
@@ -59,7 +59,7 @@ export const bank = topicBank("6.9", [
     [
       [
         "the government should tax the rich to help the poor",
-        "They opposed this kind of aid.",
+        "They opposed this type of aid.",
       ],
       [
         "all people were born with equal chances in life",
@@ -78,7 +78,7 @@ export const bank = topicBank("6.9", [
     "q04",
     "settlement-houses",
     "1.A",
-    "The main purpose of settlement houses such as Hull House was to",
+    "The primary purpose of settlement houses such as Hull House was to",
     1,
     "help immigrants and the poor through classes and services",
     [
@@ -122,7 +122,7 @@ export const bank = topicBank("6.9", [
     [
       [
         "the Chinese Exclusion Act was unconstitutional",
-        "The act stayed in force until 1943.",
+        "The act remained in force until 1943.",
       ],
       [
         "Chinese immigrants could become citizens after they had lived here for ten years",
@@ -167,7 +167,7 @@ export const bank = topicBank("6.9", [
     "Many children were poor because of where they had been born and not because of what they had done",
     [
       [
-        "Some rich people gave money to colleges and libraries",
+        "Some wealthy people gave money to colleges and libraries",
         "Many Social Darwinists did not object to private gifts.",
       ],
       [
@@ -218,7 +218,7 @@ export const bank = topicBank("6.9", [
     [
       [
         "The Social Gospel, or help for the poor as a Christian duty",
-        "Sumner opposed this kind of reform.",
+        "Sumner opposed this type of reform.",
       ],
       [
         "Federal ownership of railroads and telegraph lines",

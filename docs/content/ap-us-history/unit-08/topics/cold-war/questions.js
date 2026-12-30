@@ -79,7 +79,7 @@ export const bank = topicBank("8.2", [
     1,
     "Korea still divided near the 38th parallel",
     [
-      ["all of Korea under a Communist government", "The South stayed separate."],
+      ["all of Korea under a Communist government", "The South remained separate."],
       [
         "all of Korea under a government allied with the United States",
         "This had been the hope in the fall of 1950.",
@@ -108,7 +108,7 @@ export const bank = topicBank("8.2", [
       ],
       [
         "The United States gave Cuba back to Spain after the failure at the Bay of Pigs",
-        "Nothing like this took place.",
+        "Nothing like this occurred.",
       ],
     ],
     "President Kennedy answered with a naval blockade, and the missiles were removed.",
@@ -124,26 +124,26 @@ export const bank = topicBank("8.2", [
     "an effort to ease tension with the Soviet Union and China",
     [
       ["a plan to win the Cold War by force", "It aimed at fewer risks."],
-      ["a return to the isolation of the 1930s", "The nation stayed active abroad."],
+      ["a return to the isolation of the 1930s", "The nation remained active abroad."],
       [
         "an agreement by the Soviet Union to give up communism in return for American wheat",
         "Its system did not change.",
       ],
     ],
     "President Nixon visited both nations in 1972 and signed a treaty to limit missiles.",
-    "The wheat choice is close because the United States did sell grain to the Soviet Union, but as trade and not in return for a new system.",
+    "The wheat choice is close because the United States did sell grain to the Soviet Union, but as trade rather than in return for a new system.",
     { kc: ["KC-8.1.I.C"] },
   ),
   mc(
     "q07",
     "detente",
     "5.B",
-    "Which statement best describes the Cold War between 1945 and 1980?",
+    "Which of the following statements best describes the Cold War between 1945 and 1980?",
     3,
-    "The goal of limiting Soviet power stayed the same, while the methods changed",
+    "The goal of limiting Soviet power remained the same, while the methods changed",
     [
       [
-        "The United States and the Soviet Union were at war with each other the whole time",
+        "The United States and the Soviet Union were at war with each other the entire time",
         "Their armies never fought each other directly.",
       ],
       [
@@ -199,7 +199,7 @@ export const bank = topicBank("8.2", [
       ["Europe and the rest of the world", "He does not divide the world by place."],
       [
         "nations that had won the war and nations that had lost it",
-        "He speaks of ways of life and not of the results of the war.",
+        "He speaks of ways of life rather than of the results of the war.",
       ],
     ],
     "He describes one way of life based on the majority and one forced on it by a minority.",

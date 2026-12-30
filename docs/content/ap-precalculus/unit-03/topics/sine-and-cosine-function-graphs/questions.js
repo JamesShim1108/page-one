@@ -161,7 +161,7 @@ export const bank = {
         "Every real number is a possible input, but the outputs are y-coordinates of points on the unit circle, which never exceed 1.",
       sourceIds: ["ced", "ced-topic-3-4"],
       choiceExplanations: [
-        "A domain of all real numbers says nothing about which outputs occur.",
+        "A domain of all real numbers does not address which outputs occur.",
         "The range of sine is −1 ≤ sin θ ≤ 1.",
         "sin(1.2) is a value of about 0.93, which is different from sin θ = 1.2.",
         "The domain is all real numbers; the problem is the range, not the domain.",

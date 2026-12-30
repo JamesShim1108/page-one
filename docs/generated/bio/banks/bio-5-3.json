@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Heredity",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "description": "Trace chromosomes through meiosis, apply and test Mendelian ratios, and interpret results that depart from them.",
     "quizzes": [
       {
         "id": "bio-5-practice",
@@ -321,7 +321,7 @@
       "concept": "pea",
       "difficulty": "medium",
       "skill": "questions-and-methods",
-      "prompt": "A gardener has a pea plant with purple flowers and wants to know whether it is PP or Pp. Which cross would tell her most clearly?",
+      "prompt": "A gardener has a pea plant with purple flowers and wants to know whether it is PP or Pp. Which cross would provide the clearest answer?",
       "choices": [
         "Cross it with a PP plant.",
         "Cross it with a plant of unknown genotype.",
@@ -363,7 +363,7 @@
       "choiceExplanations": [
         "Two parents without the trait have a child who has it.",
         "A daughter has the trait, and daughters have no Y chromosome.",
-        "The daughter who has it would need a father who has it too.",
+        "The daughter who has it would need a father who has it as well.",
         "Neither parent has the trait, so both must carry a hidden allele. A daughter has it and her father does not, so it is not X-linked."
       ],
       "nearMissIndex": 1,
@@ -494,7 +494,7 @@
         "(140 − 150)² ÷ 150 = 0.67, and (60 − 50)² ÷ 50 = 2.00. Together, they make 2.67.",
         "Square each difference, and divide by the expected number.",
         "This is only the first term. Add the second.",
-        "Divide by the expected numbers and not the observed ones."
+        "Divide by the expected numbers rather than the observed ones."
       ],
       "nearMissIndex": 1,
       "distinguisher": "For each group, square the difference and divide by what you expected.",
@@ -535,7 +535,7 @@
       "concept": "chi",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "Chi-square for these data is 2.67. With 1 degree of freedom, the critical value at p = 0.05 is 3.84. What should you conclude?",
+      "prompt": "Chi-square for these data is 2.67. With 1 degree of freedom, the critical value at p = 0.05 is 3.84. What should be concluded?",
       "choices": [
         "Reject the hypothesis, because 2.67 is not 0",
         "Do not reject the hypothesis of a 3 to 1 ratio.",
@@ -551,7 +551,7 @@
         "A test cannot prove a hypothesis. It can only fail to reject one."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Is the number bigger or smaller than the critical value?",
+      "distinguisher": "Is the number larger or smaller than the critical value?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -605,7 +605,7 @@
         "The two traits always go together, in a ratio of 3 to 1, as one gene would. The alleles are passed on as a unit."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "You expected four kinds of offspring. What would make two of them disappear?",
+      "distinguisher": "You expected four types of offspring. What would make two of them disappear?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

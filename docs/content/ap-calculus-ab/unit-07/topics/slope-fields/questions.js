@@ -35,7 +35,7 @@ export const bank = build("7.3", [
     ],
     "A",
     "Put the point into the equation: 1 + 2 = 3.",
-    "The equation tells you the slope at every point.",
+    "The equation indicates the slope at every point.",
   ),
   question(
     "draw",
@@ -81,7 +81,7 @@ export const bank = build("7.3", [
     ],
     "A",
     "The segments are flat along the y-axis, where x = 0, and at (1, 1) the slope is −1. This fits −x/y, and the segments seem to go around in circles.",
-    "Look at two easy places: the points where x = 0, and the point (1, 1).",
+    "Consider two easy places: the points where x = 0, and the point (1, 1).",
     fieldXY,
   ),
   question(
@@ -102,14 +102,14 @@ export const bank = build("7.3", [
       ["dy/dx depends only on x, and not on y at all.", null],
     ],
     "C",
-    "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y.",
+    "In a column, x remains the same and y changes. If the slope does not change, it does not depend on y.",
     "Which coordinate changes as you go up a column?",
   ),
   question(
     "draw",
     2,
     "medium",
-    "At which of these points is the slope of dy/dx = (y − 1)/x negative?",
+    "At which of the following points is the slope of dy/dx = (y − 1)/x negative?",
     [
       ["(2, 3)", "The slope is 2/2 = 1."],
       ["(−2, 5)", null],
@@ -148,6 +148,6 @@ export const bank = build("7.3", [
     ],
     "C",
     "y² is zero when y = 0, and it is positive for every other y.",
-    "The slope has to be zero on y = 0 and never negative.",
+    "The slope must be zero on y = 0 and never negative.",
   ),
 ]);

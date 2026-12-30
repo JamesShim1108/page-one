@@ -47,7 +47,7 @@ export const bank = build("4.1", [
     "two-words",
     1,
     "easy",
-    "Which of these does a place need in order to be a state?",
+    "Which of the following does a place need in order to be a state?",
     [
       [
         "One official language that everyone speaks",
@@ -71,7 +71,7 @@ export const bank = build("4.1", [
       ["A multinational state", "This is a state with several nations in it."],
       [
         "An autonomous region",
-        "Kurds in Iraq have one, but the term does not describe the whole people.",
+        "Kurds in Iraq have one, but the term does not describe the entire people.",
       ],
       ["A nation-state", "They have no state of their own."],
     ],
@@ -131,14 +131,14 @@ export const bank = build("4.1", [
     ],
     "D",
     "It is sovereign, and 98 percent of its people belong to one nation.",
-    "Look for one nation and one state with nearly the same borders.",
+    "Identify one nation and one state with nearly the same borders.",
     places,
   ),
   question(
     "in-between",
     2,
     "hard",
-    "Which conclusion does the table support about Place C?",
+    "Which of the following conclusions does the table support about Place C?",
     [
       [
         "It is an independent state with its own army.",
@@ -163,7 +163,7 @@ export const bank = build("4.1", [
     "Why do many geographers say that there are very few true nation-states?",
     [
       ["Most states include people from several nations.", null],
-      ["Most nations live on islands.", "This has nothing to do with the term."],
+      ["Most nations live on islands.", "This is unrelated to the term."],
       ["The United Nations does not allow them.", "It does not decide this."],
       [
         "Most states have no government.",

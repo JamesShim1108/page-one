@@ -35,17 +35,17 @@ export const bank = build("1.2", [
     "easy",
     "Residents of a town gather to debate and vote on the budget themselves. Which model does this show?",
     [
-      ["Elite", "Many people decide here, and not a few."],
+      ["Elite", "Many people decide here, not a few."],
       ["Pluralist", "No organized groups are mentioned."],
       ["Participatory", null],
       [
         "Federalist",
-        "This is a side in the ratification debate and not a model of democracy.",
+        "This is a side in the ratification debate rather than a model of democracy.",
       ],
     ],
     "B",
     "Many individuals take part directly in the decision.",
-    "Ask who decides. Here, it is the residents themselves.",
+    "Determine who decides. Here, it is the residents themselves.",
   ),
   question(
     "in-the-constitution",
@@ -66,7 +66,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "Voters do not choose federal judges, so participation is limited.",
-    "Look for the feature that puts distance between voters and a decision.",
+    "Identify the feature that puts distance between voters and a decision.",
   ),
   question(
     "in-the-constitution",
@@ -96,7 +96,7 @@ export const bank = build("1.2", [
     "the-debate",
     4,
     "medium",
-    "Which statement best describes the difference between Federalist No. 10 and Brutus No. 1?",
+    "Which of the following statements best describes the difference between Federalist No. 10 and Brutus No. 1?",
     [
       [
         "Madison wanted a monarchy, and Brutus wanted a republic.",
@@ -120,7 +120,7 @@ export const bank = build("1.2", [
     "three-models",
     3,
     "medium",
-    "Which conclusion about pluralist democracy does the table best support?",
+    "Which of the following conclusions about pluralist democracy does the table best support?",
     [
       [
         "Most of the adults were members of an interest group.",
@@ -129,7 +129,7 @@ export const bank = build("1.2", [
       ["More of the adults worked through groups than went to public meetings.", null],
       [
         "Interest groups decided the result of the election.",
-        "The table shows how many took part and not what effect they had.",
+        "The table shows how many took part rather than what effect they had.",
       ],
       [
         "Adults who voted in the national election did not join any interest groups.",
@@ -145,7 +145,7 @@ export const bank = build("1.2", [
     "three-models",
     1,
     "hard",
-    "Teachers, taxpayers, and textbook companies all lobby the legislature, and the final bill is a compromise that gives each some of what it wanted. A critic says, “In fact, the companies had the most money and got the most.” Which models do the event and the critic describe?",
+    "Teachers, taxpayers, and textbook companies all lobby the legislature, and the final bill is a compromise that gives each group some of what it wanted. A critic says, “In fact, the companies had the most money and gained the most.” Which models do the event and the critic describe?",
     [
       [
         "The event is elite, and the critic describes participatory democracy.",
@@ -153,7 +153,7 @@ export const bank = build("1.2", [
       ],
       [
         "The event is participatory, and the critic describes pluralist democracy.",
-        "The event is about groups that compete.",
+        "The event concerns groups that compete.",
       ],
       [
         "Both the event and the critic describe direct democracy.",

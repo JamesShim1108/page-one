@@ -78,7 +78,7 @@ export const bank = {
       skill: "developments",
       prompt: "How could Mansa Musa’s pilgrimage support his authority?",
       choices: [
-        "It allowed him to claim the throne of Egypt during his stay in Cairo",
+        "It allowed him to claim the throne of Egypt during his remain in Cairo",
         "It showed his wealth and led every Malian subject to convert to Islam",
         "It won him a title from the Abbasid caliph in Baghdad that ended local rivalries",
         "It showed his wealth and tied him to influential Muslim scholars and rulers",

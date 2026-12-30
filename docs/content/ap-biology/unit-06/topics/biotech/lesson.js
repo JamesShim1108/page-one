@@ -58,7 +58,7 @@ export const lesson = build("6.8", {
       [
         "To make bacteria produce a human protein, put the gene into a plasmid, and get the bacteria to take it up. Few of them will. So the plasmid also carries a gene for resistance to an antibiotic. Spread the cells on a plate with that antibiotic, and only the ones with the plasmid will grow.",
         table(
-          "Four plates (made up for practice)",
+          "Four plates (hypothetical data)",
           ["Plasmid", "Antibiotic", "Growth", "What it shows"],
           [
             ["no", "no", "covered", "the cells are alive"],

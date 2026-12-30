@@ -20,13 +20,13 @@ export const bank = build("4.3", [
     "in-groups",
     1,
     "easy",
-    "Four students share one grade for a project. Each does less work than he or she would do alone. What does this show?",
+    "Four students share one grade for a project. Each does less work than he or she would do alone. What does this demonstrate?",
     [
       [
         "Social facilitation",
         "This is better performance on easy tasks in front of others.",
       ],
-      ["Group polarization", "This is about opinions that become more extreme."],
+      ["Group polarization", "This concerns opinions that become more extreme."],
       ["Social loafing", null],
       [
         "Conformity",
@@ -41,13 +41,13 @@ export const bank = build("4.3", [
     "persuasion",
     1,
     "easy",
-    "A volunteer asks you to sign a short petition. A week later, she asks you to spend a Saturday helping. Which technique is she using?",
+    "A volunteer asks a neighbor to sign a short petition. A week later, she asks the neighbor to spend a Saturday helping. Which technique is she using?",
     [
       ["Foot-in-the-door", null],
       ["Door-in-the-face", "This starts with a request that is too large."],
       [
         "The central route",
-        "This is about careful thought and not about the order of requests.",
+        "This concerns careful thought rather than the order of requests.",
       ],
       [
         "The halo effect",
@@ -62,7 +62,7 @@ export const bank = build("4.3", [
     "norms-and-influence",
     1,
     "easy",
-    "At a formal dinner, Sam does not know which fork to use, so he watches the other guests and copies them. What does this show best?",
+    "At a formal dinner, Sam does not know which fork to use, so he watches the other guests and copies them. What does this demonstrate best?",
     [
       ["Obedience to authority", "No one gave him an order."],
       [
@@ -74,7 +74,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "He is unsure, and he uses the behavior of others as information about what is correct.",
-    "Ask why he copies them: to be right or to be liked?",
+    "Determine why he copies them: to be right or to be liked?",
   ),
   question(
     "helping",
@@ -102,7 +102,7 @@ export const bank = build("4.3", [
     "norms-and-influence",
     1,
     "medium",
-    "A participant hears six people give an answer that is clearly wrong. He gives the same answer aloud but writes down the correct one in private. What does this show best?",
+    "A participant hears six people give an answer that is clearly wrong. He gives the same answer aloud but writes down the correct one in private. What does this demonstrate best?",
     [
       ["Normative social influence", null],
       [
@@ -124,7 +124,7 @@ export const bank = build("4.3", [
     [
       [
         "Social loafing",
-        "This predicts less effort in shared work and not different results for experts.",
+        "This predicts less effort in shared work rather than different results for experts.",
       ],
       [
         "Deindividuation",
@@ -141,7 +141,7 @@ export const bank = build("4.3", [
     "in-groups",
     1,
     "medium",
-    "Members of a committee privately doubt a plan, but no one speaks up, because the leader is excited and the group is proud of getting along. The plan fails. What does this show?",
+    "Members of a committee privately doubt a plan, but no one speaks up, because the leader is excited and the group is proud of getting along. The plan fails. What does this demonstrate?",
     [
       [
         "Group polarization",
@@ -150,7 +150,7 @@ export const bank = build("4.3", [
       ["A social trap", "No one gained anything personally at the expense of the group."],
       [
         "Diffusion of responsibility",
-        "This is about who should act. Here the problem is silence for the sake of harmony.",
+        "This concerns who should act. Here the problem is silence for the sake of harmony.",
       ],
       ["Groupthink", null],
     ],
@@ -183,13 +183,13 @@ export const bank = build("4.3", [
     ],
     "B",
     "Test results invite careful thought, which is the central route. Change through this route usually lasts.",
-    "The model compares how people process a message and not how much they like it.",
+    "The model compares how people process a message rather than how much they like it.",
   ),
   question(
     "norms-and-influence",
     2,
     "hard",
-    "Obedience studies like Milgram’s could not be repeated today in their original form. Which ethical problem is the main reason?",
+    "Obedience studies like Milgram’s could not be repeated today in their original form. Which ethical problem is the primary reason?",
     [
       [
         "The participants were paid a small amount for their time.",
@@ -217,7 +217,7 @@ export const bank = build("4.3", [
     [
       [
         "Members of each club have friends in other schools.",
-        "This says nothing about the two clubs.",
+        "This does not address the two clubs.",
       ],
       [
         "The clubs became friendlier after they raised money for a shared bus.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 20–27%",
   status: "ready",
   description:
-    "Who votes and why, how parties and interest groups work, and what money and media do to elections.",
+    "Examine voter participation, political parties, interest groups, and the influence of money and media on elections.",
   quizzes: [
     {
       id: "gov-5-practice",

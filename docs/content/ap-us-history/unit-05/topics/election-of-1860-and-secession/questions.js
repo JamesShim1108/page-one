@@ -52,7 +52,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Lincoln carried the free states, and a divided opposition gave him a majority of the electoral vote without Southern support.",
-    d: "The popular vote choice is close because Lincoln's victory was lawful, but he won about 40 percent of the popular vote and not a majority.",
+    d: "The popular vote choice is close because Lincoln's victory was lawful, but he won about 40 percent of the popular vote rather than a majority.",
   },
   {
     id: "q03",
@@ -105,14 +105,14 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Many in the Upper South opposed secession until the president asked them to send troops against other Southern states.",
-    d: "The election of Lincoln choice is close because it caused the first states to leave, but these four stayed until Lincoln called for troops.",
+    d: "The election of Lincoln choice is close because it caused the first states to leave, but these four remained until Lincoln called for troops.",
   },
   {
     id: "q05",
     s: "fort-sumter-and-the-upper-south",
     sub: "1.A",
     kc: ["KC-5.2.II.D"],
-    q: "Which of the following were the border states that kept slavery but stayed in the Union?",
+    q: "Which of the following were the border states that kept slavery but remained in the Union?",
     right: "Delaware, Maryland, Kentucky, and Missouri",
     at: 1,
     wrong: [
@@ -126,7 +126,7 @@ export const bank = topicBank("5.7", [
       ],
       ["Ohio, Indiana, Illinois, and Iowa", "Those states had abolished slavery."],
     ],
-    why: "Four slave states stayed loyal, and Lincoln worked to keep them because of their location and resources.",
+    why: "Four slave states remained loyal, and Lincoln worked to keep them because of their location and resources.",
     d: "The Virginia, Tennessee, Arkansas, and North Carolina choice is close because they were also slave states of the Upper South, but they seceded.",
   },
   {

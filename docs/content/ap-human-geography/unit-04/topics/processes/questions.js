@@ -43,7 +43,7 @@ export const bank = build("4.2", [
     "What does self-determination mean?",
     [
       ["The right of a state to add land", "This would take land from others."],
-      ["The right of a company to open offices in any country", "This is about trade."],
+      ["The right of a company to open offices in any country", "This concerns trade."],
       ["The duty of a colony to obey its ruler", "This is the reverse."],
       ["The right of a people to choose their own government", null],
     ],
@@ -134,8 +134,8 @@ export const bank = build("4.2", [
       ["Imperialism ended before colonialism began.", "The two overlapped."],
       ["Colonialism involves settling or directly ruling a place.", null],
       [
-        "Colonialism took place only in the Americas.",
-        "It took place on several continents.",
+        "Colonialism occurred only in the Americas.",
+        "It occurred on several continents.",
       ],
     ],
     "A",
@@ -151,9 +151,12 @@ export const bank = build("4.2", [
       ["Self-determination and state sovereignty", null],
       [
         "Territoriality and cultural diffusion",
-        "Diffusion is about the spread of ideas and things.",
+        "Diffusion concerns the spread of ideas and things.",
       ],
-      ["Democracy and hereditary monarchy", "Nothing here says how the state is ruled."],
+      [
+        "Democracy and hereditary monarchy",
+        "The information provided does not indicate how the state is ruled.",
+      ],
       ["Colonialism and economic imperialism", "No outside power is involved."],
     ],
     "C",

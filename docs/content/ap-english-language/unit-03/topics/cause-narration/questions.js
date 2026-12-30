@@ -12,7 +12,7 @@ export const bank = build("3.4", [
     [
       [
         "Narration",
-        "The events are linked as causes and not told as one person’s story.",
+        "The events are linked as causes rather than told as one person’s story.",
       ],
       ["Definition", "No term is explained."],
       ["Description", "The writer does not paint a picture of one thing."],
@@ -107,7 +107,7 @@ export const bank = build("3.4", [
     "story",
     5,
     "medium",
-    "What is the main purpose of Keller’s story about the water?",
+    "What is the primary purpose of Keller’s story about the water?",
     [
       [
         "To teach readers how to spell with their hands",
@@ -169,7 +169,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "Each step leads to the next, and the last one is a harm that the city should care about.",
-    "Look for steps joined by “and then, because of this.”",
+    "Identify steps joined by “and then, because of this.”",
   ),
   question(
     "chain",
@@ -189,7 +189,7 @@ export const bank = build("3.4", [
       ["It fits the claim to the evidence.", null],
     ],
     "C",
-    "He has support for each link but has not tested the whole chain, and his words say so.",
+    "He has support for each link but has not tested the entire chain, and his words say so.",
     "Compare “might determine” with “determines.”",
     cats,
   ),

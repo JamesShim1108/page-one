@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Ecology",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+    "description": "Trace energy and matter through ecosystems, model population growth, and evaluate the effects of adding or losing a species.",
     "quizzes": [
       {
         "id": "bio-8-practice",
@@ -237,7 +237,7 @@
     "summary": "Continents drift, mussels ride in on ships, and lakes are fed until they choke. Here is how whole ecosystems change."
   },
   "framework": null,
-  "contentRevision": "09d63949d3211c51",
+  "contentRevision": "fcd91283bf954c9a",
   "questions": [
     {
       "id": "bio-8-7-q01",
@@ -285,7 +285,7 @@
       "correctAnswer": 3,
       "explanation": "The algae die, and bacteria use up the oxygen as they break them down. The fish cannot breathe.",
       "choiceExplanations": [
-        "This is about a poison that builds up along a food chain.",
+        "This concerns a poison that builds up along a food chain.",
         "This is done by bacteria and does not kill fish.",
         "No new species has formed.",
         "The algae die, and bacteria use up the oxygen as they break them down. The fish cannot breathe."
@@ -305,7 +305,7 @@
       "concept": "chance",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which statement about mutations is correct?",
+      "prompt": "Which of the following statements about mutations is correct?",
       "choices": [
         "They happen at random.",
         "They always make an organism stronger.",
@@ -313,9 +313,9 @@
         "They appear when an organism needs them."
       ],
       "correctAnswer": 0,
-      "explanation": "The environment can affect how many mutations take place, but it does not choose the helpful ones.",
+      "explanation": "The environment can affect how many mutations occur, but it does not choose the helpful ones.",
       "choiceExplanations": [
-        "The environment can affect how many mutations take place, but it does not choose the helpful ones.",
+        "The environment can affect how many mutations occur, but it does not choose the helpful ones.",
         "Many are harmful or have no effect.",
         "They happen everywhere.",
         "Need has no effect on mutation."
@@ -402,14 +402,14 @@
         "Eagles make mercury in their bodies.",
         "Eagles drink more water than fish.",
         "Eagles live nearer to the factory than the fish in the lake do.",
-        "It eats many fish, and mercury stays in the body."
+        "It eats many fish, and mercury remains in the body."
       ],
       "correctAnswer": 3,
       "explanation": "Each animal keeps most of the mercury from everything that it eats, so it becomes more concentrated at each level.",
       "choiceExplanations": [
         "Mercury is an element and cannot be made by the body.",
-        "The food and not the water is the main source.",
-        "The table is about feeding levels.",
+        "The food rather than the water is the primary source.",
+        "The table concerns feeding levels.",
         "Each animal keeps most of the mercury from everything that it eats, so it becomes more concentrated at each level."
       ],
       "nearMissIndex": 2,
@@ -467,10 +467,10 @@
         "Genetic drift"
       ],
       "correctAnswer": 1,
-      "explanation": "The heterozygote has the highest fitness, so both alleles stay in the population.",
+      "explanation": "The heterozygote has the highest fitness, so both alleles remain in the population.",
       "choiceExplanations": [
         "This would favor one extreme.",
-        "The heterozygote has the highest fitness, so both alleles stay in the population.",
+        "The heterozygote has the highest fitness, so both alleles remain in the population.",
         "No new population has been started.",
         "The difference in survival is not a matter of chance."
       ],
@@ -489,7 +489,7 @@
       "concept": "earth",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Fossils of one kind of land reptile are found in both South America and Africa. What is the best explanation?",
+      "prompt": "Fossils of one type of land reptile are found in both South America and Africa. What is the best explanation?",
       "choices": [
         "The reptile swam across the ocean.",
         "The same reptile evolved twice, once on each side.",
@@ -505,7 +505,7 @@
         "The fossils are in the rock on both sides."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the shapes of the two coasts.",
+      "distinguisher": "Consider the shapes of the two coasts.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -631,7 +631,7 @@
       "choiceExplanations": [
         "The question says that they are moving up.",
         "They live where it is cool.",
-        "This has nothing to do with it.",
+        "This is unrelated to it.",
         "A species near the bottom can move up. One at the top has nowhere cooler to go."
       ],
       "nearMissIndex": 0,

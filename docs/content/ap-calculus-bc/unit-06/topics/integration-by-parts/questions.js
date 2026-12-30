@@ -116,7 +116,7 @@ export const bank = build("6.11", [
     "more",
     1,
     "hard",
-    "Let I = ∫ eˣ sin x dx. After integrating by parts twice, you get I = −eˣ cos x + eˣ sin x − I. What is I?",
+    "Let I = ∫ eˣ sin x dx. Integrating by parts twice gives I = −eˣ cos x + eˣ sin x − I. What is I?",
     [
       ["eˣ(sin x − cos x) + C", "Add I to both sides. That makes 2I, so divide by 2."],
       ["(1/2)eˣ(cos x − sin x) + C", "This has the opposite sign on both terms."],

@@ -8,7 +8,7 @@ export const bank = build("3.3", [
     "credit",
     4,
     "easy",
-    "You put an idea from Source C into your own words. What should you do?",
+    "A writer paraphrases an idea from Source C. What must the writer do?",
     [
       ["Nothing, because the words are yours", "The idea still belongs to the source."],
       [

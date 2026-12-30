@@ -187,7 +187,7 @@ export const items = [
     options: [
       ["2", "This is the value of x at the lowest point of the graph, where f(x) = −3."],
       ["4", null],
-      ["−3", "This is the minimum value of f(x) and not a value of x with f(x) = 1."],
+      ["−3", "This is the minimum value of f(x) rather than a value of x with f(x) = 1."],
       ["5", "The graph is at a height of 6 when x = 5."],
     ],
     near: "A",
@@ -318,7 +318,7 @@ export const items = [
       ["140%", "April’s sales were 140% of March’s, so the increase was 40%."],
       [
         "About 29%",
-        "This divides the increase by April’s sales and not by March’s, the starting amount.",
+        "This divides the increase by April’s sales rather than by March’s, the starting amount.",
       ],
     ],
     near: "D",
@@ -485,7 +485,7 @@ export const items = [
     options: [
       ["15/17", "This is cos A, the side next to A divided by the hypotenuse."],
       ["8/15", "This is tan A."],
-      ["17/8", "This turns the ratio upside down."],
+      ["17/8", "This inverts the ratio."],
       ["8/17", null],
     ],
     near: "A",
@@ -673,8 +673,8 @@ export const items = [
     ),
     options: [
       ["112 − 64π", "This uses the diameter, 8, as the radius."],
-      ["112 − 8π", "This uses the circumference and not the area of the circle."],
-      ["44 − 16π", "This uses the perimeter of the rectangle and not its area."],
+      ["112 − 8π", "This uses the circumference rather than the area of the circle."],
+      ["44 − 16π", "This uses the perimeter of the rectangle rather than its area."],
       ["112 − 16π", null],
     ],
     near: "A",

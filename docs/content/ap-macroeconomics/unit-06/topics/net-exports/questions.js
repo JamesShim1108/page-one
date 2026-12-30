@@ -13,7 +13,7 @@ export const bank = build("6.5", [
       ],
       ["They fall, because its goods become more expensive abroad.", null],
       [
-        "They stay the same, because prices at home are the same.",
+        "They remain the same, because prices at home are the same.",
         "Foreign buyers pay in their own money.",
       ],
       [
@@ -22,8 +22,8 @@ export const bank = build("6.5", [
       ],
     ],
     "A",
-    "Foreigners have to pay more of their own money for the same goods.",
-    "Think of a buyer in another country.",
+    "Foreigners must pay more of their own money for the same goods.",
+    "Consider a buyer in another country.",
   ),
   question(
     "chain",
@@ -57,7 +57,7 @@ export const bank = build("6.5", [
       ],
       [
         "They rise, because Mexican goods are cheaper.",
-        "This is about Mexico’s exports.",
+        "This concerns Mexico’s exports.",
       ],
     ],
     "D",
@@ -161,7 +161,7 @@ export const bank = build("6.5", [
     "chain",
     2,
     "hard",
-    "A country’s currency appreciates, and its exports rise in the same year. How can this happen?",
+    "A country’s currency appreciates, and its exports rise in the same year. How is this possible?",
     [
       [
         "Foreign incomes rose, which raised exports and the demand for its currency.",

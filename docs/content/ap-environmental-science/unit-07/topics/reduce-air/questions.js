@@ -37,7 +37,7 @@ export const bank = build("7.6", [
     "cars",
     1,
     "easy",
-    "What does a vapor recovery nozzle keep out of the air?",
+    "What does a vapor recovery nozzle prevent from entering the air?",
     [
       ["Lead", "Gasoline for cars no longer contains lead."],
       ["Radon from soil", "Radon enters houses from the ground."],
@@ -128,7 +128,7 @@ export const bank = build("7.6", [
       ["It moves factories to other countries.", "This is not the plan."],
     ],
     "A",
-    "Companies that can cut pollution cheaply do so and sell their permits, so the total stays under the cap.",
+    "Companies that can cut pollution cheaply do so and sell their permits, so the total remains under the cap.",
     "What does “cap” mean, and what is traded?",
   ),
   question(
@@ -142,12 +142,12 @@ export const bank = build("7.6", [
       ["The owner is wrong, because particulates rose.", "They fell with both devices."],
       [
         "The owner is right, because SO₂ has fallen.",
-        "SO₂ causes acid rain and is not the main cause of warming.",
+        "SO₂ causes acid rain and is not the primary cause of warming.",
       ],
     ],
     "D",
-    "Neither device removed CO₂. It stayed at 2,000,000 tons a year.",
-    "Which gas affects the climate most? Look at its row.",
+    "Neither device removed CO₂. It remained at 2,000,000 tons a year.",
+    "Which gas affects the climate most? Consider its row.",
     plant,
   ),
 ]);

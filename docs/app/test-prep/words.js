@@ -1,4 +1,4 @@
-// Word gym: short rounds of vocabulary in context. The reader predicts a meaning from the
+// Vocabulary practice: short rounds of vocabulary in context. The reader predicts a meaning from the
 // sentence before any choice appears, which is the method that Words in Context rewards.
 // Each word comes back on the same spacing schedule as missed questions.
 import { escapeHtml as esc, link, arrow, breadcrumbs } from "../ui.js";
@@ -196,14 +196,14 @@ export function createWordGym({
       ${sentenceView(word, answered)}
       ${
         !state.shown
-          ? `<p class="tp-word-prompt">What could go in the blank? Think of your own word first.</p>
+          ? `<p class="tp-word-prompt">Which word could complete the blank? Predict a word before viewing the choices.</p>
              <button type="button" class="btn" data-tp-word-show>I have one. Show the choices</button>`
-          : `${answered ? "" : '<p class="tp-word-prompt">Which choice is closest to your word?</p>'}${options}`
+          : `${answered ? "" : '<p class="tp-word-prompt">Which choice is closest in meaning to your word?</p>'}${options}`
       }
       ${
         answered
-          ? `<div class="tp-word-result" role="status"><p><strong>${right ? "Yes." : "Not this time."}</strong> The clue is “${esc(word.clue)}.”${right ? "" : " This word will come back soon."}</p>
-             <button type="button" class="btn" data-tp-word-next>${state.index + 1 < state.round.length ? `Next word ${arrow}` : `See the round ${arrow}`}</button></div>`
+          ? `<div class="tp-word-result" role="status"><p><strong>${right ? "Correct." : "Incorrect."}</strong> The clue is “${esc(word.clue)}.”${right ? "" : " This word will reappear soon."}</p>
+             <button type="button" class="btn" data-tp-word-next>${state.index + 1 < state.round.length ? `Next word ${arrow}` : `Review this round ${arrow}`}</button></div>`
           : ""
       }
     </section>`;
@@ -213,11 +213,11 @@ export function createWordGym({
     const right = state.results.filter((result) => result.correct).length;
     const counts = wordCounts(words, store.value, store.now());
     const row = ({ word, correct }) =>
-      `<li class="${correct ? "is-right" : "is-wrong"}"><b>${esc(word.id)}</b><span>${esc(word.meaning)}</span><i>${correct ? "Got it" : "Coming back"}</i></li>`;
+      `<li class="${correct ? "is-right" : "is-wrong"}"><b>${esc(word.id)}</b><span>${esc(word.meaning)}</span><i>${correct ? "Learned" : "To review"}</i></li>`;
     return `<section class="tp-word-card" aria-labelledby="tp-word-done"><h2 id="tp-word-done" tabindex="-1">${right} of ${state.results.length}</h2>
-      <p>${right === state.results.length ? "Every one. These words will come back in a few days to make sure that they stay." : "The ones you missed come back in about ten minutes, and the rest in a few days."}</p>
+      <p>${right === state.results.length ? "All correct. These words will reappear in a few days to reinforce them." : "Missed words will reappear in about ten minutes, and the others in a few days."}</p>
       <ul class="tp-word-list">${state.results.map(row).join("")}</ul>
-      <p class="muted">You have started ${counts.started} of ${counts.total} words and know ${counts.known} well. A word counts as known after ${KNOWN_STREAK} correct answers in a row, spread over days.</p>
+      <p class="muted">You have begun ${counts.started} of ${counts.total} words and know ${counts.known} well. A word counts as known after ${KNOWN_STREAK} correct answers in a row, spread over days.</p>
       <div class="actions"><button type="button" class="btn" data-tp-word-again>Another round ${arrow}</button>${link(`/test-practice/${test.id}?skill=rw-words-in-context`, "Try test questions", "btn secondary")}</div>
     </section>`;
   }
@@ -230,10 +230,10 @@ export function createWordGym({
         ["Home", "/"],
         ["PSAT / SAT", "/test-prep"],
         [test.title, `/test-prep/${test.id}`],
-        ["Word gym"],
+        ["Vocabulary practice"],
       ])}
-      <div class="page-intro"><p class="eyebrow">Reading and Writing</p><h1>Word gym</h1>
-        <p>Read the sentence, think of a word, and then choose. The sentence always holds a clue.</p></div>
+      <div class="page-intro"><p class="eyebrow">Reading and Writing</p><h1>Vocabulary practice</h1>
+        <p>Read the sentence, predict a word, and then select an answer. Each sentence contains a context clue.</p></div>
       <div data-tp-word-stage>${body()}</div>
     </div>`;
   }
@@ -270,5 +270,5 @@ export function createWordGym({
     return () => root.removeEventListener("click", onClick);
   }
 
-  return { title: `Word gym · ${test.title}`, page, enhance, repaint };
+  return { title: `Vocabulary practice · ${test.title}`, page, enhance, repaint };
 }

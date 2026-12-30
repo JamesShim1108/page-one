@@ -78,7 +78,7 @@ export const bank = topicBank("8.7", [
     [
       [
         "Both nations wanted to found new colonies there",
-        "They wanted allies and not colonies.",
+        "They wanted allies rather than colonies.",
       ],
       ["The United Nations had divided these regions between the two", "It had not."],
       [
@@ -139,7 +139,10 @@ export const bank = topicBank("8.7", [
     1,
     "part of the contest with the Soviet Union for the friendship of new nations",
     [
-      ["a first step toward leaving the United Nations", "The nation stayed in the UN."],
+      [
+        "a first step toward leaving the United Nations",
+        "The nation remained in the UN.",
+      ],
       ["a plan to bring young workers to the United States", "It sent Americans abroad."],
       [
         "a way to punish nations that had refused to join NATO in the years after 1949",
@@ -212,7 +215,7 @@ export const bank = topicBank("8.7", [
         "This does not bear on the subject.",
       ],
     ],
-    "A warning about the army is hard to dismiss when it comes from a soldier.",
+    "A warning about the army is difficult to dismiss when it comes from a soldier.",
     "The leave office choice is close because it may have made him freer to speak, but his career in the army gives the warning its force.",
     { ...T, kc: ["KC-8.1.II.C.i"] },
   ),
@@ -226,7 +229,7 @@ export const bank = topicBank("8.7", [
     [
       [
         "The return of the United States to its small army of the 1920s",
-        "The army stayed large.",
+        "The army remained large.",
       ],
       ["The end of the Cold War", "This came thirty years later."],
       [

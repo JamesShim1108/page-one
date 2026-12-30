@@ -20,7 +20,7 @@ export const bank = topicBank("7.6", [
       ],
       [
         "give the vote to soldiers under the age of twenty-one",
-        "The laws had nothing to do with voting.",
+        "The laws did not relate to voting.",
       ],
       ["set the prices of food and fuel", "Other wartime agencies did this."],
     ],
@@ -129,7 +129,7 @@ export const bank = topicBank("7.6", [
       ],
       [
         "Southern states passed laws that separated Black and white passengers on trains",
-        "This is about the South.",
+        "This concerns the South.",
       ],
     ],
     "The violence in Chicago and other cities that year came to be called the Red Summer.",

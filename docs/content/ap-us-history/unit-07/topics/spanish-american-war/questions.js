@@ -25,7 +25,7 @@ export const bank = topicBank("7.3", [
     1,
     "Newspapers printed shocking stories of Spanish cruelty in Cuba",
     [
-      ["Spain had attacked cities on the coast of Florida", "No such attack took place."],
+      ["Spain had attacked cities on the coast of Florida", "No such attack occurred."],
       [
         "Spain had refused to sell the Philippines to American buyers who had offered to pay",
         "The Philippines were not the issue before the war.",
@@ -107,7 +107,7 @@ export const bank = topicBank("7.3", [
       ["It was fought with the help of the navy", "Both wars were."],
       [
         "It began after the treaty with Spain had been signed in Paris in December 1898",
-        "The date says nothing about size.",
+        "The date does not address size.",
       ],
       [
         "It was opposed by the Anti-Imperialist League",
@@ -157,7 +157,7 @@ export const bank = topicBank("7.3", [
         "This was not about control of a colony.",
       ],
     ],
-    "Marines stayed in Haiti until 1934, while the United States spoke of self-government.",
+    "Marines remained in Haiti until 1934, while the United States spoke of self-government.",
     "The Allies choice is close because Wilson also spoke of democracy in 1917, but the United States did not rule its allies.",
   ),
 ]);

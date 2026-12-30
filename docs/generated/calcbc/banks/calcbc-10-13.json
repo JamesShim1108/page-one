@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -331,7 +331,7 @@
       "explanation": "x + 4 = x − (−4).",
       "choiceExplanations": [
         "x + 4 is 0 at x = −4.",
-        "The powers are of (x + 4) and not of x.",
+        "The powers are of (x + 4) rather than of x.",
         "The center makes x + 4 equal to 0.",
         "x + 4 = x − (−4)."
       ],
@@ -361,8 +361,8 @@
       "explanation": "The ratio is |x|/(n + 1), which goes to 0 for every x.",
       "choiceExplanations": [
         "The ratio is |x|/(n + 1), which goes to 0 for every x.",
-        "The factorial makes the terms shrink for larger x too.",
-        "Negative values of x work too.",
+        "The factorial makes the terms shrink for larger x as well.",
+        "Negative values of x work as well.",
         "This would be Σ n!xⁿ."
       ],
       "nearMissIndex": 1,
@@ -453,10 +453,10 @@
         "Differentiating does not change the radius.",
         "Term-by-term differentiation and integration keep the radius. Only the endpoints may change.",
         "There is a rule for it.",
-        "The power of x goes down by 1, but the radius does not."
+        "The power of x decreases by 1, but the radius does not."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What stays the same when you differentiate term by term?",
+      "distinguisher": "What remains the same when you differentiate term by term?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

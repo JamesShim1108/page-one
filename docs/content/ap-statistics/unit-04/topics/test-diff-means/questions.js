@@ -58,7 +58,7 @@ export const bank = build("4.10", [
         "It may be small if the samples are large.",
       ],
       ["H₀ has now been proved to be true", "It is evidence against H₀."],
-      ["The two samples are the same size", "The p-value says nothing about this."],
+      ["The two samples are the same size", "The p-value does not address this."],
     ],
     "B",
     "The p-value is computed as if the population means were equal.",
@@ -71,7 +71,7 @@ export const bank = build("4.10", [
     "Group 1 has x̄₁ = 81, s₁ = 10, and n₁ = 50. Group 2 has x̄₂ = 76, s₂ = 10, and n₂ = 50. What is t?",
     [
       ["0.5", "This divides 5 by 10."],
-      ["0.35", "This leaves out the sample sizes."],
+      ["0.35", "This omits the sample sizes."],
       ["2.5", null],
       ["3.54", "This uses the standard error of only one group."],
     ],
@@ -137,14 +137,14 @@ export const bank = build("4.10", [
       ["It is exactly 0.02 wide", "The p-value does not give the width."],
     ],
     "A",
-    "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that leaves out 0.",
+    "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that omits 0.",
     "The test says that 0 is not plausible. What would the interval say?",
   ),
   question(
     "output",
     4,
     "hard",
-    "In an experiment, 70 students are assigned at random to study with or without music. The p-value is 0.004, and the mean score is lower with music. Which conclusion is justified?",
+    "In an experiment, 70 students are assigned at random to study with or without music. The p-value is 0.004, and the mean score is lower with music. Which of the following conclusions is justified?",
     [
       ["There is convincing evidence that music lowered the mean score", null],
       [
@@ -152,7 +152,7 @@ export const bank = build("4.10", [
         "Random assignment allows a claim about cause.",
       ],
       ["Students who like music tend to score lower", "Liking music was not measured."],
-      ["Music lowers the score of every student", "The result is about means."],
+      ["Music lowers the score of every student", "The result concerns means."],
     ],
     "C",
     "The p-value is small, and the random assignment makes music the likely cause for students like these.",

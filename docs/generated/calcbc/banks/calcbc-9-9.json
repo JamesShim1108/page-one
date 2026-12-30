@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -336,7 +336,7 @@
         "(1/2) ∫[0, π] (9 − 1) dθ = 4π. It is half of a ring."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think of half of a ring.",
+      "distinguisher": "Consider half of a ring.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -420,7 +420,7 @@
       "correctAnswer": 3,
       "explanation": "(1/2) ∫[−π/2, π/2] (8cos θ + 4cos² θ) dθ = (1/2)(16 + 2π) = 8 + π.",
       "choiceExplanations": [
-        "This is the area of the whole cardioid.",
+        "This is the area of the entire cardioid.",
         "Subtract only where the cardioid is outside the circle, from −π/2 to π/2.",
         "Do not forget the factor of 1/2.",
         "(1/2) ∫[−π/2, π/2] (8cos θ + 4cos² θ) dθ = (1/2)(16 + 2π) = 8 + π."
@@ -452,7 +452,7 @@
       "choiceExplanations": [
         "This uses the farther curve in each piece.",
         "From 0 to π/6, 4sin θ is nearer, and from π/6 to π/2, 2 is. Doubling for symmetry cancels the 1/2.",
-        "This is the whole circle r = 4sin θ.",
+        "This is the entire circle r = 4sin θ.",
         "To be inside both, do not subtract."
       ],
       "nearMissIndex": 3,
@@ -511,9 +511,9 @@
       "explanation": "They meet where cos θ = 1/2, at ±π/3. (1/2) ∫ (8cos² θ − 2cos θ − 1) dθ = (1/2)[3θ + 2sin 2θ − 2sin θ] from −π/3 to π/3 = π.",
       "choiceExplanations": [
         "They meet where cos θ = 1/2, at ±π/3. (1/2) ∫ (8cos² θ − 2cos θ − 1) dθ = (1/2)[3θ + 2sin 2θ − 2sin θ] from −π/3 to π/3 = π.",
-        "This is the area of the whole circle.",
-        "This subtracts the whole cardioid, 3π/2, from the circle, 9π/4.",
-        "The integral has to be multiplied by 1/2."
+        "This is the area of the entire circle.",
+        "This subtracts the entire cardioid, 3π/2, from the circle, 9π/4.",
+        "The integral must be multiplied by 1/2."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Set them equal, square each, and use cos² θ = (1 + cos 2θ)/2.",

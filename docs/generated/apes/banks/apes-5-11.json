@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -318,7 +318,7 @@
       "prompt": "What does an ecological footprint measure?",
       "choices": [
         "The size of the shoes that a person buys",
-        "The area needed to supply resources and take in waste",
+        "The area needed to supply resources and absorb waste",
         "The number of species that live in a country",
         "The height of a country above the sea"
       ],
@@ -331,7 +331,7 @@
         "This is elevation."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What do people take from the land, and what do they give back?",
+      "distinguisher": "What do people take from the land, and what do they return?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -421,7 +421,7 @@
         "Beef needs far more land."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for the choice that uses less energy and land.",
+      "distinguisher": "Identify the choice that uses less energy and land.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -513,7 +513,7 @@
         "One of them has a biocapacity larger than its footprint."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a row where the last number is the larger one.",
+      "distinguisher": "Identify a row where the last number is the larger one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

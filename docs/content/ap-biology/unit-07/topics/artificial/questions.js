@@ -18,7 +18,7 @@ export const bank = build("7.3", [
     "breeding",
     1,
     "easy",
-    "What makes selection “artificial”?",
+    "What distinguishes artificial selection from natural selection?",
     [
       ["The traits are not real.", "They are real and are inherited."],
       ["People choose which individuals breed.", null],
@@ -26,7 +26,7 @@ export const bank = build("7.3", [
         "The mutations are made in a laboratory.",
         "Breeders have worked for thousands of years without laboratories.",
       ],
-      ["It happens only to plants.", "Dogs, horses, and chickens were bred in this way."],
+      ["It occurs only to plants.", "Dogs, horses, and chickens were bred in this way."],
     ],
     "A",
     "The process is the same as in nature, but human choice takes the place of the environment.",
@@ -36,7 +36,7 @@ export const bank = build("7.3", [
     "breeding",
     1,
     "easy",
-    "Cabbage, broccoli, and kale all came from one wild plant. How did this happen?",
+    "Cabbage, broccoli, and kale all came from one wild plant. How did this occur?",
     [
       [
         "Each came from a different wild species.",
@@ -44,7 +44,7 @@ export const bank = build("7.3", [
       ],
       [
         "The three were mixed together by nature.",
-        "The three were separated and not mixed.",
+        "The three were separated rather than mixed.",
       ],
       [
         "The plants changed because people needed them to.",
@@ -87,7 +87,7 @@ export const bank = build("7.3", [
     "Describe the trend in the selected plants.",
     [
       ["The mean fell and then rose.", "It never fell."],
-      ["The mean stayed the same.", "It went from 11 to 27."],
+      ["The mean remained the same.", "It went from 11 to 27."],
       ["The mean rose in every generation.", null],
       [
         "The mean rose only in the last generation.",
@@ -110,11 +110,11 @@ export const bank = build("7.3", [
         "The number of seeds is not the point.",
       ],
       ["To raise the mean number of hairs", "These plants were not selected for hairs."],
-      ["To find out which soil is best", "The soil is not being tested."],
+      ["To determine which soil is best", "The soil is not being tested."],
       ["To show that the change came from the selection", null],
     ],
     "B",
-    "If the random group had also changed, something else, such as the light, could be the cause. It stayed near 11.",
+    "If the random group had also changed, something else, such as the light, could be the cause. It remained near 11.",
     "What would you wonder if there were only one group?",
     hairs,
   ),
@@ -140,7 +140,7 @@ export const bank = build("7.3", [
     "cost",
     6,
     "medium",
-    "A farmer plants one kind of corn, with nearly identical genes, in every field. What is the main risk?",
+    "A farmer plants one type of corn, with nearly identical genes, in every field. What is the main risk?",
     [
       [
         "The corn will evolve into another species in one season.",
@@ -154,14 +154,14 @@ export const bank = build("7.3", [
       ],
     ],
     "A",
-    "If one plant cannot resist a disease, neither can the others. Variation is a kind of insurance.",
+    "If one plant cannot resist a disease, neither can the others. Variation is a type of insurance.",
     "If all of the locks are the same, what happens when someone finds the key?",
   ),
   question(
     "compare",
     6,
     "hard",
-    "Wild sunflowers have many small heads. Farm sunflowers have one large head. If farm sunflowers were left alone in a wild field for hundreds of generations, what would most likely happen?",
+    "Wild sunflowers have many small heads, whereas cultivated sunflowers have one large head. If cultivated sunflowers were left to grow unattended in a wild field for hundreds of generations, what would most likely happen?",
     [
       ["Traits that help in the wild would become more common.", null],
       [
@@ -173,19 +173,19 @@ export const bank = build("7.3", [
         "The people who chose large heads are gone.",
       ],
       [
-        "They would stay the same, because breeding cannot be undone.",
+        "They would remain the same, because breeding cannot be undone.",
         "Selection goes on, now by the environment.",
       ],
     ],
     "B",
-    "The kind of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
+    "The type of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
     "Who is doing the choosing now?",
   ),
   question(
     "breeding",
     6,
     "hard",
-    "After generation 4, the mean stops rising, though the researchers go on choosing the hairiest plants. What is the best explanation?",
+    "After generation 4, the mean stops increasing, although the researchers continue to select the hairiest plants. What is the best explanation?",
     [
       ["The plants have reached the number that they need.", "Plants have no goal."],
       ["The group has run out of variation in this trait.", null],

@@ -35,12 +35,12 @@ export const bank = build("3.8", [
     "lags",
     1,
     "easy",
-    "A recession began in January. The government noticed in June, passed a law in October, and began to spend the money in March. What does this show?",
+    "A recession began in January. The government noticed in June, passed a law in October, and began to spend the money in March. What does this demonstrate?",
     [
       ["The lags of fiscal policy", null],
-      ["Crowding out", "This is about interest rates, and you will study it in Unit 5."],
+      ["Crowding out", "This concerns interest rates, and you will study it in Unit 5."],
       ["An automatic stabilizer", "This would have worked without a new law."],
-      ["The multiplier", "This is about the size of an effect and not its timing."],
+      ["The multiplier", "This concerns the size of an effect rather than its timing."],
     ],
     "C",
     "It takes time to see a problem, to decide, and to act.",
@@ -53,7 +53,7 @@ export const bank = build("3.8", [
     "The recessionary gap is $240 billion, and the MPC is 0.8. What is the smallest tax cut that could close it?",
     [
       ["$48 billion", "This uses the spending multiplier, 5."],
-      ["$240 billion", "This leaves out the multiplier."],
+      ["$240 billion", "This omits the multiplier."],
       ["$60 billion", null],
       ["$960 billion", "This multiplies by 4. Divide."],
     ],
@@ -96,7 +96,7 @@ export const bank = build("3.8", [
       ["They are equal, because the amounts are equal", "Part of the tax cut is saved."],
       [
         "The tax cut, because it reaches more people",
-        "The number of people does not matter here.",
+        "The number of people is not relevant here.",
       ],
     ],
     "D",

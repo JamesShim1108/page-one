@@ -41,7 +41,7 @@ export const bank = build("2.4", [
     "The price of desks rises from $200 to $250. A workshop raises its output from 40 to 44 desks. What is its elasticity of supply?",
     [
       ["0.4", null],
-      ["2.5", "This puts price on top."],
+      ["2.5", "This places price in the numerator."],
       ["1.1", "This is the new output divided by the old."],
       ["0.08", "This divides 4 desks by 50 dollars."],
     ],
@@ -53,11 +53,11 @@ export const bank = build("2.4", [
     "time",
     2,
     "medium",
-    "Rents in a city jump. For a year, the number of apartments hardly changes, but after ten years there are many more. What does this show?",
+    "Rents in a city jump. For a year, the number of apartments hardly changes, but after ten years there are many more. What does this demonstrate?",
     [
       [
         "Demand for apartments became inelastic.",
-        "The question is about how many apartments exist.",
+        "The question concerns how many apartments exist.",
       ],
       [
         "The supply of apartments shifted left at first.",
@@ -77,7 +77,7 @@ export const bank = build("2.4", [
     "why",
     3,
     "medium",
-    "Two firms make chairs. Firm A can buy more wood at the same price. Firm B uses a rare wood that gets much more expensive as it buys more. How do their supply curves compare?",
+    "Two firms make chairs. Firm A can buy more wood at the same price. Firm B uses a rare wood that becomes much more expensive as it buys more. How do their supply curves compare?",
     [
       [
         "B’s is more elastic, because rare wood is worth more.",

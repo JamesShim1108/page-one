@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -416,7 +416,7 @@
       "correctAnswer": 3,
       "explanation": "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C).",
       "choiceExplanations": [
-        "This leaves out the y².",
+        "This omits the y².",
         "The integral of cos x is sin x.",
         "The integral of y⁻² is −1/y.",
         "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C)."
@@ -509,7 +509,7 @@
         "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
         "The constant is added before you take the tangent.",
         "The integral of 1/x is ln x.",
-        "This leaves out the 1 + y²."
+        "This omits the 1 + y²."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Which function has the derivative 1/(1 + y²)?",

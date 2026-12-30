@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Count atoms by weighing them, read spectra, and use Coulomb’s law to explain the periodic table.",
+    "Relate mass to moles, interpret spectra, and apply Coulomb’s law to explain periodic trends.",
   quizzes: [
     {
       id: "chem-1-practice",

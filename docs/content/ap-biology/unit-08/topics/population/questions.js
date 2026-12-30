@@ -19,11 +19,11 @@ export const bank = build("8.3", [
     "count",
     1,
     "easy",
-    "Which of these makes a population grow?",
+    "Which of the following makes a population grow?",
     [
       ["More deaths than births", "The population would shrink."],
       ["More births than deaths", null],
-      ["The same number of births and deaths", "The population would stay the same."],
+      ["The same number of births and deaths", "The population would remain the same."],
       [
         "A larger area with the same number of births and deaths",
         "The number would not change.",
@@ -31,7 +31,7 @@ export const bank = build("8.3", [
     ],
     "A",
     "dN/dt = B − D. When B is larger, the change is positive.",
-    "Look at the equation B − D.",
+    "Consider the equation B − D.",
   ),
   question(
     "exponential",
@@ -97,10 +97,10 @@ export const bank = build("8.3", [
     "exponential",
     6,
     "medium",
-    "In exponential growth, rmax stays the same. Why does the population grow faster and faster?",
+    "In exponential growth, rmax remains the same. Why does the population grow faster and faster?",
     [
       [
-        "The carrying capacity goes down.",
+        "The carrying capacity decreases.",
         "There is no carrying capacity in this model.",
       ],
       ["There are more individuals to reproduce.", null],
@@ -120,7 +120,7 @@ export const bank = build("8.3", [
     "medium",
     "Which graph would best show these data?",
     [
-      ["A bar graph of the kinds of yeast", "There is only one kind."],
+      ["A bar graph of the types of yeast", "There is only one kind."],
       ["A pie chart of the hours", "Hours are not parts of a whole."],
       ["A line graph with time on the x-axis", null],
       [
@@ -140,8 +140,8 @@ export const bank = build("8.3", [
     "What was the mean rate of growth between hour 4 and hour 8?",
     [
       ["60 million cells per hour", null],
-      ["85 million cells per hour", "Use the change and not the total at hour 8."],
-      ["50 million cells per hour", "The change took place over 4 hours."],
+      ["85 million cells per hour", "Use the change rather than the total at hour 8."],
+      ["50 million cells per hour", "The change occurred over 4 hours."],
       ["240 million cells per hour", "Divide by the number of hours."],
     ],
     "C",

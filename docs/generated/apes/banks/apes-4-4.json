@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -257,7 +257,7 @@
       "concept": "layers",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "In which layer does almost all weather happen?",
+      "prompt": "In which layer does almost all weather occur?",
       "choices": [
         "The troposphere",
         "The stratosphere",
@@ -273,7 +273,7 @@
         "The air here is extremely thin."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Airplanes often fly near the bottom of the stratosphere to stay above storms.",
+      "distinguisher": "Airplanes often fly near the bottom of the stratosphere to remain above storms.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -333,7 +333,7 @@
         "The temperature had already been rising for some time."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for the height at which the trend turns.",
+      "distinguisher": "Identify the height at which the trend turns.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -383,15 +383,15 @@
         "Ozone there absorbs ultraviolet light."
       ],
       "correctAnswer": 3,
-      "explanation": "Ozone takes in the energy of UV light and releases it as heat.",
+      "explanation": "Ozone absorbs the energy of UV light and releases it as heat.",
       "choiceExplanations": [
         "A few kilometers make no difference to the distance from the sun.",
         "Rising air cools, and little of it crosses into the stratosphere.",
         "Most CO₂ and water vapor are in the troposphere.",
-        "Ozone takes in the energy of UV light and releases it as heat."
+        "Ozone absorbs the energy of UV light and releases it as heat."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "If distance from the sun were the cause, the troposphere would also get warmer with height.",
+      "distinguisher": "If distance from the sun were the cause, the troposphere would also become warmer with height.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -417,7 +417,7 @@
       "choiceExplanations": [
         "The temperature falls from 14°C to −50°C, a change of 64°C. 64 ÷ 10 = 6.4°C per km.",
         "This uses −50 + 14 = −36. The change is 14 − (−50) = 64.",
-        "This leaves out the starting temperature of 14°C.",
+        "This omits the starting temperature of 14°C.",
         "This is the total change over 10 km."
       ],
       "nearMissIndex": 1,
@@ -501,11 +501,11 @@
         "It is heated only from the top of its atmosphere."
       ],
       "correctAnswer": 1,
-      "explanation": "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only get colder with distance from the ground.",
+      "explanation": "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only become colder with distance from the ground.",
       "choiceExplanations": [
         "The graph shows the temperature of an atmosphere.",
-        "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only get colder with distance from the ground.",
-        "Ozone would make a layer that gets warmer with height.",
+        "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only become colder with distance from the ground.",
+        "Ozone would make a layer that becomes warmer with height.",
         "Then it would be warmest at the top."
       ],
       "nearMissIndex": 2,

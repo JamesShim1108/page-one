@@ -28,10 +28,10 @@ export const bank = build("3.8", [
     "two-rules",
     1,
     "easy",
-    "Police search a garage with no warrant and no good excuse. They find stolen goods. Which rule could keep the goods out of the trial?",
+    "Police search a garage without a warrant or any recognized exception and find stolen goods. Which rule could exclude the goods as evidence at trial?",
     [
       ["The exclusionary rule", null],
-      ["The Miranda rule", "This is about questions and not searches."],
+      ["The Miranda rule", "This concerns questions rather than searches."],
       ["The rule of four", "This is how the Supreme Court takes cases."],
       ["The public safety exception", "This lets police ask urgent questions."],
     ],
@@ -64,8 +64,8 @@ export const bank = build("3.8", [
     "What is Justice Black’s main point?",
     [
       [
-        "Poor people commit fewer crimes than rich people.",
-        "He says nothing about who commits crimes.",
+        "People with low incomes commit fewer crimes than wealthy people.",
+        "He does not address who commits crimes.",
       ],
       [
         "Lawyers should not charge their clients money.",
@@ -125,7 +125,7 @@ export const bank = build("3.8", [
       ["Gideon was about a serious crime, and this is a minor one.", null],
       [
         "Gideon was found guilty, and this man has not been tried.",
-        "The right is about having a lawyer at the trial.",
+        "The right concerns having a lawyer at the trial.",
       ],
       [
         "Gideon relied on the First Amendment, and this man relies on the Sixth.",
@@ -140,7 +140,7 @@ export const bank = build("3.8", [
     "two-rules",
     5,
     "hard",
-    "Which statement gives the strongest reason to keep the exclusionary rule?",
+    "Which of the following statements gives the strongest reason to keep the exclusionary rule?",
     [
       ["It takes away the reason to search illegally.", null],
       [
@@ -149,7 +149,7 @@ export const bank = build("3.8", [
       ],
       [
         "It punishes officers by making them pay a fine to the court.",
-        "It affects the evidence and not the officer’s pay.",
+        "It affects the evidence rather than the officer’s pay.",
       ],
       [
         "It makes certain that nobody who is guilty of a serious crime goes free.",

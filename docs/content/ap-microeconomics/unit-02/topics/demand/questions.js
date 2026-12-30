@@ -26,7 +26,7 @@ export const bank = build("2.1", [
         "An increase in the supply of apples",
         "Buyers have changed here, not the growers.",
       ],
-      ["Diminishing marginal utility", "This is about the value of one more orange."],
+      ["Diminishing marginal utility", "This concerns the value of one more orange."],
     ],
     "A",
     "Apples have become the better deal, so buyers switch to them.",
@@ -48,7 +48,7 @@ export const bank = build("2.1", [
     ],
     "B",
     "The good’s own price is on the axis, so a change in it is a move along the curve.",
-    "Which of these is already on the graph?",
+    "Which of the following is already on the graph?",
   ),
   question(
     "add",
@@ -115,7 +115,7 @@ export const bank = build("2.1", [
     "shift",
     3,
     "medium",
-    "When incomes fall, a store sells more store-brand cereal and less name-brand cereal. What does this say?",
+    "When incomes fall, a store sells more store-brand cereal and less name-brand cereal. What does this indicate about the two goods?",
     [
       [
         "Both cereals are normal goods.",
@@ -169,7 +169,7 @@ export const bank = build("2.1", [
       ],
       [
         "The market demand curve moves up by $2.",
-        "Add to the quantities and not to the price.",
+        "Add to the quantities rather than to the price.",
       ],
       ["The market quantity doubles at $20 only.", "It rises from 1 to 3 at $20."],
     ],

@@ -7,11 +7,11 @@ export const course = {
   title: "AP Microeconomics",
   shortTitle: "AP Microeconomics",
   description:
-    "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
   status: "ready",
   period: "Choices, firms, and markets",
   subject: "Social sciences",
   order: 18,
   previewDescription:
-    "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time.",
+    "Analyze the decisions of consumers, firms, employers, and competitors with graphical models.",
 };

@@ -150,7 +150,7 @@ export const lesson = build("1.3", {
     {
       type: "Write now",
       title: "Two sentences of reasoning",
-      body: "Here is a claim and its evidence: “Our town should plant more street trees. On a July afternoon, the shaded side of Pine Street was 11 degrees cooler than the sunny side.” The paragraph stops there. (The numbers are made up.)",
+      body: "Here is a claim and its evidence: “Our town should plant more street trees. On a July afternoon, the shaded side of Pine Street was 11 degrees cooler than the sunny side.” The paragraph stops there. (The numbers are hypothetical.)",
       transferQuestion: "Write two sentences that link the evidence to the claim.",
       feedback:
         "One answer: “A difference of 11 degrees can decide whether an older person walks to the store or stays home. If one row of trees can do that for Pine Street, more trees could make the whole town easier to live in during the summer.” The first sentence says why the number matters, and the second returns to the claim.",

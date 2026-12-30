@@ -227,7 +227,7 @@ export const bank = topicBank("2.3", [
         "The table lists tobacco only for the Chesapeake.",
       ],
       [
-        "Enslaved Africans were the main source of labor in every region listed in the table",
+        "Enslaved Africans were the primary source of labor in every region listed in the table",
         "The table lists family farms and hired workers for New England and the middle colonies.",
       ],
       [

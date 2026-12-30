@@ -16,7 +16,7 @@ export const lesson = build("2.4", {
       [
         "Ecological tolerance is the range of conditions, such as temperature, salinity, flow rate, and sunlight, that an organism can endure before injury or death.",
         graph(
-          "Tolerance curve for a fish (invented data for practice)",
+          "Tolerance curve for a fish (hypothetical data)",
           "A hump-shaped curve. The population is highest near 16 degrees, falls to low levels near 8 and 24 degrees, and reaches 0 near 5 and 27 degrees.",
           [0, 32],
           [0, 110],

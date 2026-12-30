@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "Apply definite integrals to average value, distance, area, and the volumes of solids.",
   quizzes: [
     {
       id: "calcab-8-practice",

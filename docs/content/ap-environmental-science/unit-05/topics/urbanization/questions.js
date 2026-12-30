@@ -87,7 +87,7 @@ export const bank = build("5.10", [
     "water",
     5,
     "medium",
-    "Which statement is supported by the data?",
+    "Which of the following statements is supported by the data?",
     [
       [
         "Floods became less likely after the town was built.",

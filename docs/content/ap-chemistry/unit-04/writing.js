@@ -25,9 +25,9 @@ export const writingQuizzes = [
       },
       {
         id: "a2",
-        ask: "Identify the kind of reaction, and justify your answer with oxidation numbers.",
+        ask: "Identify the type of reaction, and justify your answer with oxidation numbers.",
         points: [
-          ["Kind of reaction", "Earn the point for oxidation-reduction (redox)."],
+          ["Type of reaction", "Earn the point for oxidation-reduction (redox)."],
           [
             "Justification",
             "Earn the point for saying that Zn goes from 0 to +2 or that Cu goes from +2 to 0.",

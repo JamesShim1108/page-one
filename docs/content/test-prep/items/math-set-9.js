@@ -23,7 +23,7 @@ export const items = [
       ],
       [
         "Every pine tree in this forest would have fewer beetles if it were sprayed.",
-        "The result is about averages and not about each tree.",
+        "The result concerns averages rather than each tree.",
       ],
     ],
     near: "A",
@@ -191,7 +191,7 @@ export const items = [
     ],
     near: "A",
     explanation:
-      "The cube root of 27 is 3, and 3² = 9. For the variable, 6 × (2/3) = 4. So the expression is 9x⁴.",
+      "The cube root of 27 is 3, and 3² = 9. For the variable, 6 × (2/3) = 4. Therefore, the expression is 9x⁴.",
     verification: {
       kind: "expression",
       variables: ["x"],

@@ -37,7 +37,7 @@ export const writingQuizzes = [
         ask: "Identify the type of religion that Religion X most likely is.",
         points: [["Type", "Earn the point for a universalizing religion."]],
         answer: "Religion X is a universalizing religion.",
-        review: ["3.7", "two-kinds", "Two kinds of religion"],
+        review: ["3.7", "two-kinds", "Two types of religion"],
       },
       {
         id: "b",
@@ -82,7 +82,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Many people in India are Hindu, and for them the cow is sacred. So the company sells burgers made of spiced potato and leaves out beef.",
+          "Many people in India are Hindu, and for them the cow is sacred. So the company sells burgers made of spiced potato and omits beef.",
         review: ["3.8", "blends", "New things from old ones"],
       },
       {
@@ -91,7 +91,7 @@ export const writingQuizzes = [
         points: [
           [
             "Convergence",
-            "Earn the point for a cause and an effect, such as that people in many countries begin to eat the same fast food in the same kind of building, so that cities look and live more alike.",
+            "Earn the point for a cause and an effect, such as that people in many countries begin to eat the same fast food in the same type of building, so that cities look and live more alike.",
           ],
         ],
         answer:
@@ -108,7 +108,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "A town might hold a yearly festival of traditional cooking and teach old recipes in its schools. Children would then learn dishes that the chain does not sell, and the local food culture would stay alive.",
+          "A town might hold a yearly festival of traditional cooking and teach old recipes in its schools. Children would then learn dishes that the chain does not sell, and the local food culture would remain alive.",
         review: ["3.6", "two-results", "Two results"],
       },
     ],
@@ -116,7 +116,7 @@ export const writingQuizzes = [
       "In (c), you could add that rulers once moved workers from one part of an empire to another, as Britain did when it brought Indian workers to Trinidad.",
     errors: [
       "Calling Religion X “ethnic” because it began in one place. Every religion has a hearth.",
-      "Leaving out numbers in (b) when the table gives them.",
+      "Omitting numbers in (b) when the table gives them.",
       "Writing “missionaries” in (c). An ethnic religion spreads mainly when its members move.",
       "Saying only “the menus are different” in (e). Link the food to a belief.",
     ],
@@ -221,7 +221,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), place names work well too. Towns called San José or Santa Fe show that Spanish-speaking Catholics named them.",
+      "In (d), place names work well as well. Towns called San José or Santa Fe show that Spanish-speaking Catholics named them.",
     errors: [
       "Defining a lingua franca as “the official language.” The two can be the same, but the terms mean different things.",
       "Describing something in (d) that cannot be seen, such as a law.",

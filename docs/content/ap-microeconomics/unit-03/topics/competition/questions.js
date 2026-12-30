@@ -66,8 +66,8 @@ export const bank = build("3.7", [
     [
       ["The firm’s economic profit", null],
       ["Total variable cost", "AVC is not on this graph."],
-      ["Producer surplus of the whole market", "The graph shows one firm."],
-      ["Total revenue", "This is the whole rectangle from the axis up to P₁."],
+      ["Producer surplus of the entire market", "The graph shows one firm."],
+      ["Total revenue", "This is the entire rectangle from the axis up to P₁."],
     ],
     "B",
     "Its height is price minus ATC, and its width is the quantity.",
@@ -99,7 +99,7 @@ export const bank = build("3.7", [
     "medium",
     "What is this farm’s economic profit?",
     [
-      ["$1,000", "This uses AVC and not ATC."],
+      ["$1,000", "This uses AVC rather than ATC."],
       ["$500", "Check which is larger, the price or ATC."],
       ["$4,000", "This is its total revenue."],
       ["−$500", null],
@@ -113,7 +113,7 @@ export const bank = build("3.7", [
     "long",
     3,
     "medium",
-    "What do you expect in the short run and in the long run?",
+    "What is expected in the short run and in the long run?",
     [
       [
         "The farms shut down now and exit later.",
@@ -130,7 +130,7 @@ export const bank = build("3.7", [
       ],
     ],
     "C",
-    "$4 is above the AVC of $3, so they stay open. It is below the ATC, so some leave in the long run.",
+    "$4 is above the AVC of $3, so they remain open. It is below the ATC, so some leave in the long run.",
     "Compare the price first with AVC and then with ATC.",
     eggs,
   ),
@@ -138,7 +138,7 @@ export const bank = build("3.7", [
     "efficient",
     1,
     "medium",
-    "A market is in long-run competitive equilibrium. Which statement describes its allocative efficiency?",
+    "A market is in long-run competitive equilibrium. Which of the following statements describes its allocative efficiency?",
     [
       ["Price equals the lowest average total cost.", "This is productive efficiency."],
       ["Economic profit is zero.", "This is true, but it is a result of entry and exit."],

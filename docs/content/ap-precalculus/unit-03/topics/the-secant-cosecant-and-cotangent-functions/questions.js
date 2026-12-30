@@ -37,7 +37,7 @@ export const bank = {
       choiceExplanations: [
         "The reciprocal of sin(7π/6) = −1/2.",
         "−1/2 is sin(7π/6); cosecant is its reciprocal.",
-        "Sine is negative in Quadrant III, so cosecant is negative too.",
+        "Sine is negative in Quadrant III, so cosecant is negative as well.",
         "−2√3/3 is sec(7π/6), the reciprocal of cosine.",
       ],
       nearMissIndex: 1,
@@ -168,7 +168,7 @@ export const bank = {
       ],
       correctAnswer: 3,
       explanation:
-        "sec θ = 2 means cos θ = 1/2, which happens at π/3 and 2π − π/3 = 5π/3.",
+        "sec θ = 2 means cos θ = 1/2, which occurs at π/3 and 2π − π/3 = 5π/3.",
       sourceIds: ["ced", "ced-topic-3-11"],
       choiceExplanations: [
         "These solve sin θ = 1/2, which is csc θ = 2.",

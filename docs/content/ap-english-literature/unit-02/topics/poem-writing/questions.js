@@ -50,7 +50,7 @@ export const bank = build("2.6", [
       ["Your explanation of the evidence", null],
       [
         "Your opinion of whether the poem is good",
-        "You are asked to analyze and not to review.",
+        "You are asked to analyze rather than to review.",
       ],
       ["The words that you quote from the poem", "This is evidence."],
       ["A summary of what the poem says", "This does not explain anything."],
@@ -76,7 +76,7 @@ export const bank = build("2.6", [
       ["Millay invites us to prefer a palace that is sure to fall.", null],
       [
         "Everyone should live an exciting life, because life is short.",
-        "This is advice and not a claim about the poem.",
+        "This is advice rather than a claim about the poem.",
       ],
     ],
     "A",
@@ -97,7 +97,7 @@ export const bank = build("2.6", [
       ["“Requires sorest need”", null],
       [
         "“On whose forbidden ear”",
-        "This tells us that he may not share in the triumph. The link to understanding is less direct.",
+        "This indicates that he may not share in the triumph. The link to understanding is less direct.",
       ],
       ["“Who took the flag to-day”", "This says only that they won."],
     ],
@@ -114,7 +114,7 @@ export const bank = build("2.6", [
     [
       [
         "The speaker says that he has fifty springs left, and fifty is half of a hundred.",
-        "This is about arithmetic.",
+        "This concerns arithmetic.",
       ],
       [
         "The speaker says that he has fifty springs left, which is an example of imagery.",
@@ -131,7 +131,7 @@ export const bank = build("2.6", [
     ],
     "C",
     "It sets the number against the speaker’s surprising reaction and explains the difference.",
-    "Which one tells you something that you had not noticed?",
+    "Which one indicates something that you had not noticed?",
     cherry,
   ),
   question(
@@ -147,16 +147,16 @@ export const bank = build("2.6", [
       ],
       [
         "Show that the poem has imagery, diction, and tone",
-        "These are tools and not an attitude.",
+        "These are tools rather than an attitude.",
       ],
       [
         "Show that the poet grew up in a small town too",
-        "The question is about the speaker.",
+        "The question concerns the speaker.",
       ],
     ],
     "B",
     "“Complex” means that there is more than one feeling and that they pull against each other.",
-    "Look for two feelings.",
+    "Identify two feelings.",
   ),
   question(
     "paragraph",
@@ -194,7 +194,7 @@ export const bank = build("2.6", [
       ["The words “agonized and clear” join pain to hearing well.", null],
     ],
     "B",
-    "It explains why the two words stand together, and it connects them to the idea of the whole poem.",
+    "It explains why the two words stand together, and it connects them to the idea of the entire poem.",
     "Which one uses both words?",
     success,
   ),

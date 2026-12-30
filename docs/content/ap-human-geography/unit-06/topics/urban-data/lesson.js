@@ -45,7 +45,7 @@ export const lesson = build("6.9", {
       "Read a changing neighborhood",
       [
         table(
-          "One census tract (made up for practice)",
+          "One census tract (hypothetical data)",
           ["Measure", "2010", "2020"],
           [
             ["Typical income", "$41,000", "$74,000"],

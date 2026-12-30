@@ -58,7 +58,7 @@ export const bank = {
       difficulty: "Quick check",
       skill: "describe",
       prompt:
-        "On the interval 2 ≤ x ≤ 6, every residual of a model is negative. Which statement is true on that interval?",
+        "On the interval 2 ≤ x ≤ 6, every residual of a model is negative. Which of the following statements is true on that interval?",
       choices: [
         "The model overestimates the actual values.",
         "The model underestimates the actual values.",
@@ -73,7 +73,7 @@ export const bank = {
         "Predicted values greater than actual values means the model overestimates.",
         "Underestimates go with positive residuals.",
         "Residuals that all share a sign form a pattern.",
-        "The sign of the residuals says nothing about whether the data are decreasing.",
+        "The sign of the residuals does not address whether the data are decreasing.",
       ],
       nearMissIndex: 1,
       distinguisher: "Negative residual: predicted is too high.",
@@ -135,7 +135,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "A linear model and an exponential model are fit to the same data. The residuals of the linear model are positive, then negative, then positive as x increases. The residuals of the exponential model have no pattern. Which conclusion is best supported?",
+        "A linear model and an exponential model are fit to the same data. The residuals of the linear model are positive, then negative, then positive as x increases. The residuals of the exponential model have no pattern. Which of the following conclusions is best supported?",
       choices: [
         "The linear model is more appropriate, because some residuals are positive.",
         "Both models are equally appropriate, because both are regressions.",
@@ -163,7 +163,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "A model predicts how much fuel remains in an aircraft. Which kind of error would be preferred on the interval near the end of a flight?",
+        "A model predicts how much fuel remains in an aircraft. Which type of error would be preferred on the interval near the end of a flight?",
       choices: [
         "Overestimates, so the crew believes there is more fuel than there is",
         "Large errors of either sign, as long as they average to zero",
@@ -212,7 +212,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "A biologist models the number of cells in a dish that can hold at most 10,000 cells. The data so far fit both a linear model and an exponential model well. Which statement is best supported by contextual clues?",
+        "A biologist models the number of cells in a dish that can hold at most 10,000 cells. The data so far fit both a linear model and an exponential model well. Which of the following statements is best supported by contextual clues?",
       choices: [
         "The exponential model is appropriate for all future times, because cells reproduce.",
         "The linear model is appropriate for all future times, because it grows more slowly.",

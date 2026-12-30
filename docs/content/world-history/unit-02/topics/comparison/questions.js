@@ -20,7 +20,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "A shared category lets you set similar evidence side by side and explain why it differs.",
+        "A shared category allows you to set similar evidence side by side and explain why it differs.",
       sourceIds: ["amsco-unit-2", "ced-topic-2-7"],
       sourceLocators: [
         {
@@ -31,7 +31,7 @@ export const bank = {
       choiceExplanations: [
         "Facts are needed, but without a shared category they do not form a comparison.",
         "Deciding before looking at evidence weakens an argument.",
-        "A shared category lets you set similar evidence side by side and explain why it differs.",
+        "A shared category allows you to set similar evidence side by side and explain why it differs.",
         "Modern routes and borders distort the historical systems.",
       ],
       nearMissIndex: 0,
@@ -126,7 +126,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "This swaps the two states.",
+        "This interchanges the two states.",
         "Malacca profited from its strait; Mali profited from gold and Saharan trade.",
         "Neither state's revenue rested mainly on these exports.",
         "Neither collected tribute from Chinese dynasties.",
@@ -140,7 +140,7 @@ export const bank = {
       concept: "shared-causes",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "Which claim does the passage make?",
+      prompt: "Which of the following claims does the passage make?",
       choices: [
         "The networks were separate systems that did not exchange goods with one another",
         "The networks overlapped, but transport conditions made them work differently",
@@ -377,7 +377,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "This swaps and narrows the goods; pepper came from Malabar and salt from Taghaza.",
+        "This interchanges and narrows the goods; pepper came from Malabar and salt from Taghaza.",
         "Each network had its own dangers: corsairs at sea, and in the desert, food imported from far away.",
         "Neither passage describes such ownership.",
         "Pirates are correct, but the Taghaza passage shows hardship in the desert.",
@@ -585,7 +585,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Gold, spices, and porcelain moved on the other networks too.",
+        "Gold, spices, and porcelain moved on the other networks as well.",
         "Gold and silver also moved by sea and overland in Asia.",
         "Luxuries traveled on every network, while ships also carried bulkier cargo.",
         "Bulk grain moved mainly by sea or short distances, not across deserts.",

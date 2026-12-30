@@ -529,7 +529,7 @@ export const problems = [
           `cot(${piText(angle)}) = ${exact("cot", angle).text}, so d = ${height}(${exact("cot", angle).text}) = ${distance.text} meters.`,
           `${distance.text} = ${height} cot θ gives cot θ = ${exact("cot", angle).text}, so tan θ = ${exact("tan", angle).text} and θ = ${piText(angle)}.`,
           shadow
-            ? "As the sun gets lower, sin θ approaches 0 while cos θ approaches 1, so cot θ = cos θ / sin θ grows without bound, and the shadow gets longer and longer."
+            ? "As the sun becomes lower, sin θ approaches 0 while cos θ approaches 1, so cot θ = cos θ / sin θ grows without bound, and the shadow becomes longer and longer."
             : "As the line of sight gets closer to horizontal, sin θ approaches 0 while cos θ approaches 1, so cot θ = cos θ / sin θ grows without bound, and the boat is farther and farther away.",
         ],
         data: { height, angle, distance },

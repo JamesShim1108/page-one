@@ -11,7 +11,7 @@ export const bank = topicBank("8.1", [
     "Other great powers had been ruined by the war",
     [
       ["Congress had voted to take over the British Empire", "No such vote was held."],
-      ["The nation had stayed out of World War II", "It had fought from 1941 to 1945."],
+      ["The nation had remained out of World War II", "It had fought from 1941 to 1945."],
       [
         "Germany and Japan had asked to join the United States as new states",
         "Neither country did so.",
@@ -47,7 +47,7 @@ export const bank = topicBank("8.1", [
     "q03",
     "three-threads",
     "1.A",
-    "Which change took place in American society between 1945 and 1970?",
+    "Which change occurred in American society between 1945 and 1970?",
     0,
     "Millions of families moved to suburbs",
     [
@@ -120,7 +120,7 @@ export const bank = topicBank("8.1", [
         "Both parties supported a world role.",
       ],
       [
-        "angry about the high rate of unemployment, which stayed above 20 percent",
+        "angry about the high rate of unemployment, which remained above 20 percent",
         "It was about 5 percent for most of the decade.",
       ],
     ],

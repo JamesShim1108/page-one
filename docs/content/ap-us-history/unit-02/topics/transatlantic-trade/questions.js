@@ -290,7 +290,7 @@ export const bank = topicBank("2.4", [
       ],
       [
         "The Dominion of New England in the 1680s tried to tighten control over the colonies",
-        "This shows an effort to enforce control and not different effects on groups.",
+        "This shows an effort to enforce control rather than different effects on groups.",
       ],
     ],
     why: "The passage says merchants and shipbuilders benefited, while planters and farmers lost markets and paid more for imports.",

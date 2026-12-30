@@ -4,12 +4,12 @@
     "id": "macro",
     "title": "AP Macroeconomics",
     "shortTitle": "AP Macroeconomics",
-    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "description": "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
     "status": "ready",
     "period": "Markets, money, and policy",
     "subject": "Social sciences",
     "order": 16,
-    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+    "previewDescription": "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Long-Run Consequences of Stabilization Policies",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Policies that work today have effects tomorrow: on inflation, on debt, on investment, and on growth.",
+    "description": "Evaluate the long-run effects of stabilization policies on inflation, debt, investment, and growth.",
     "quizzes": [
       {
         "id": "macro-5-practice",
@@ -305,7 +305,7 @@
       "concept": "sources",
       "difficulty": "easy",
       "skill": "principles-and-models",
-      "prompt": "Which of these is an example of human capital?",
+      "prompt": "Which of the following is an example of human capital?",
       "choices": [
         "A pilot’s training",
         "A new highway",
@@ -316,7 +316,7 @@
       "explanation": "Human capital is the knowledge, skill, and health of workers.",
       "choiceExplanations": [
         "Human capital is the knowledge, skill, and health of workers.",
-        "This is physical capital too.",
+        "This is physical capital as well.",
         "Money is not a resource.",
         "This is physical capital."
       ],
@@ -365,10 +365,10 @@
       "concept": "graph",
       "difficulty": "medium",
       "skill": "graphing-and-visuals",
-      "prompt": "A country’s workers get more machines of the kind that they already use. What happens on the graph of the aggregate production function?",
+      "prompt": "A country’s workers receive additional machines of the type that they already use. What happens on the graph of the aggregate production function?",
       "choices": [
-        "The whole curve shifts up.",
-        "The whole curve shifts down.",
+        "The entire curve shifts up.",
+        "The entire curve shifts down.",
         "The country moves down along the curve.",
         "The country moves up along the curve."
       ],
@@ -407,11 +407,11 @@
       "choiceExplanations": [
         "This is physical capital.",
         "This is better technology: more output from the same resources.",
-        "This raises total output and not output per worker.",
+        "This raises total output rather than output per worker.",
         "This is human capital."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The tools and the skills stay the same. What is left?",
+      "distinguisher": "The tools and the skills remain the same. What is left?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -457,10 +457,10 @@
       "skill": "manipulation",
       "prompt": "A country’s real GDP grows by 3% a year, and its population grows by 4% a year. What is happening to the average person?",
       "choices": [
-        "He or she is getting poorer by about 1% a year.",
-        "He or she is getting richer by 7% a year.",
+        "He or she is becoming poorer by about 1% a year.",
+        "He or she is becoming richer by 7% a year.",
         "Nothing, because both numbers are positive.",
-        "He or she is getting richer, because output is growing."
+        "He or she is becoming richer, because output is growing."
       ],
       "correctAnswer": 0,
       "explanation": "Growth per person ≈ 3 − 4 = −1%.",
@@ -468,7 +468,7 @@
         "Growth per person ≈ 3 − 4 = −1%.",
         "Subtract the growth of the population.",
         "They are not equal.",
-        "Output has to be shared among more people."
+        "Output must be shared among more people."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Which grows faster: output, or the number of people?",

@@ -94,11 +94,11 @@ export const bank = build("5.3", [
     "medium",
     "How do the images change from the first stanza to the third?",
     [
-      ["from country to town", "The poem stays in the country."],
+      ["from country to town", "The poem remains in the country."],
       ["from sadness to joy", "The first stanza is the happiest one."],
       [
         "from this year back to the year before it",
-        "The poem moves forward and not backward.",
+        "The poem moves forward rather than backward.",
       ],
       ["from ripening to harvest to evening", null],
     ],
@@ -213,7 +213,7 @@ export const bank = build("5.3", [
     "literal",
     7,
     "hard",
-    "Which claim about “To Autumn” is best supported by its images?",
+    "Which of the following claims about “To Autumn” is best supported by its images?",
     [
       [
         "Keats wants readers to work harder on farms during the harvest.",

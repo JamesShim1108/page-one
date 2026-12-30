@@ -31,7 +31,7 @@ export const bank = build("5.5", [
       ["Domestication, irrigation, and the plow", "These are much older."],
     ],
     "A",
-    "New kinds of wheat and rice gave much larger harvests, but only with fertilizer, pesticides, and water.",
+    "New types of wheat and rice gave much larger harvests, but only with fertilizer, pesticides, and water.",
     "The new seeds needed help. What kind?",
   ),
   question(
@@ -146,13 +146,13 @@ export const bank = build("5.5", [
       ["Food supply grew, but many still cannot afford it", null],
       ["It was mainly about protecting wild plants", "It was about growing more grain."],
       [
-        "It took place before 1900, when very few people were hungry",
-        "It took place in the middle of the 1900s.",
+        "It occurred before 1900, when very few people were hungry",
+        "It occurred in the middle of the 1900s.",
       ],
       ["It lowered the world’s supply of food", "It raised it greatly."],
     ],
     "C",
-    "Hunger today comes mostly from poverty, war, and poor distribution, and not from a world shortage of food.",
+    "Hunger today comes mostly from poverty, war, and poor distribution, not from a world shortage of food.",
     "Can people go hungry in a country that has enough food?",
   ),
 ]);

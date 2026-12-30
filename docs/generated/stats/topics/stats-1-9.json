@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -255,7 +255,7 @@
     "summary": "Compare two groups with comparing words, and compare two values with z-scores."
   },
   "framework": null,
-  "contentRevision": "642d4b23ce2fbb2a",
+  "contentRevision": "f56beaf0b44912de",
   "lesson": {
     "schemaVersion": 1,
     "id": "stats-1-9",
@@ -299,7 +299,7 @@
         "blocks": [
           {
             "type": "graph",
-            "caption": "Minutes to get to work for people in two offices (made up for practice)",
+            "caption": "Minutes to get to work for people in two offices (hypothetical data)",
             "alt": "Two boxplots on one scale. Office A: whiskers at 10 and 52, box from 18 to 34, median 25. Office B: whiskers at 16 and 64, box from 30 to 45, median 38, and an outlier at 85.",
             "window": {
               "x": [

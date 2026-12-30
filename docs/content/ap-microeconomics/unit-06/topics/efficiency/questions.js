@@ -103,7 +103,7 @@ export const bank = build("6.1", [
     "failures",
     3,
     "medium",
-    "A buyer of a used laptop cannot tell a good one from a bad one, so she offers a low price for any of them. What may happen?",
+    "A buyer of a used laptop cannot distinguish high-quality from low-quality laptops, so she offers a low price for any of them. What is a likely result?",
     [
       [
         "Only good laptops are offered, because sellers want a good name.",
@@ -124,7 +124,7 @@ export const bank = build("6.1", [
     "optimum",
     1,
     "medium",
-    "Why can a rational firm produce a quantity that is bad for society?",
+    "Why can a rational firm produce a quantity that is not socially optimal?",
     [
       ["It does not know its own costs.", "Rational firms know them."],
       ["It looks only at private effects.", null],
@@ -142,7 +142,7 @@ export const bank = build("6.1", [
     "failures",
     1,
     "medium",
-    "Which of these is not a market failure?",
+    "Which of the following is not a market failure?",
     [
       ["A monopoly limits its output.", "Its price is above its marginal cost."],
       [

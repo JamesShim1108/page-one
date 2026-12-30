@@ -24,11 +24,11 @@ export const bank = build("5.5", [
       ["The hiding of one allele by another", "This is dominance."],
       [
         "The ability of a gene to move from one chromosome to another",
-        "The gene stays where it is.",
+        "The gene remains where it is.",
       ],
     ],
     "D",
-    "The genes stay the same, and the conditions change what they lead to.",
+    "The genes remain the same, and the conditions change what they lead to.",
     "“Plastic” here means that it can be shaped.",
   ),
   question(
@@ -41,7 +41,7 @@ export const bank = build("5.5", [
         "One of them has more chromosomes.",
         "Both come from one plant and are genetically the same.",
       ],
-      ["Crossing over took place in one of them.", "Cuttings grow by mitosis."],
+      ["Crossing over occurred in one of them.", "Cuttings grow by mitosis."],
       [
         "One is dominant, and the other is recessive.",
         "Alleles are dominant or recessive, and these plants have the same ones.",
@@ -59,7 +59,10 @@ export const bank = build("5.5", [
     "In many turtles, eggs kept in warm sand become females, and eggs kept in cooler sand become males. What decides the sex of these turtles?",
     [
       ["The temperature of the nest", null],
-      ["The number of eggs in the nest", "Nothing here says that the number matters."],
+      [
+        "The number of eggs in the nest",
+        "The information provided does not indicate that the number matters.",
+      ],
       ["The mitochondria in the egg", "These do not differ between warm and cool nests."],
       ["The Y chromosome of the father", "This is how it works in humans."],
     ],
@@ -114,7 +117,7 @@ export const bank = build("5.5", [
     "test",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       [
         "Plants grown at 3,000 m have different genes from the others.",
@@ -185,19 +188,19 @@ export const bank = build("5.5", [
     "same",
     6,
     "hard",
-    "A student writes, “A population of hares evolved this week, because they all turned white when it snowed.” What is wrong with this?",
+    "A student writes, “A population of hares evolved this week, because they all turned white when it snowed.” What is the error in this reasoning?",
     [
       ["Hares cannot change color.", "Some kinds do, with the season."],
       ["The frequencies of the alleles did not change.", null],
       [
-        "Evolution happens only in a single animal.",
-        "It happens in populations and not in individuals.",
+        "Evolution occurs only in a single animal.",
+        "It occurs in populations rather than in individuals.",
       ],
       ["White fur is not a phenotype.", "The color of fur can be seen, so it is one."],
     ],
     "C",
     "The same hares, with the same genes, grew a different coat. Evolution is a change in the genes of a population over generations.",
-    "What has to change for evolution to take place?",
+    "What has to change for evolution to occur?",
   ),
   question(
     "test",

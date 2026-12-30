@@ -16,8 +16,8 @@ export const bank = build("3.5", [
       ["Portuguese began in Brazil.", "It began in Portugal."],
     ],
     "D",
-    "Settlers, schools, and courts brought the language, and it stayed after independence.",
-    "Think of who ruled Brazil until 1822.",
+    "Settlers, schools, and courts brought the language, and it remained after independence.",
+    "Consider who ruled Brazil until 1822.",
   ),
   question(
     "new-languages",
@@ -58,7 +58,7 @@ export const bank = build("3.5", [
     "medium",
     "Workers from many places on a plantation used a simple mix of words. Their children grew up with it and made it a full language. What has happened?",
     [
-      ["A dialect has become extinct.", "A language has grown and not died."],
+      ["A dialect has become extinct.", "A language has grown rather than died."],
       ["A pidgin has become a creole.", null],
       ["A lingua franca has become a pidgin.", "The simple mix came first."],
       ["An official language has been banned.", "No law is mentioned."],

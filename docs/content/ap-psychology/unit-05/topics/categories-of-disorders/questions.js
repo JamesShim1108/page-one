@@ -68,7 +68,7 @@ export const bank = build("5.4", [
     "development-and-reality",
     1,
     "medium",
-    "Which of these is a negative symptom of schizophrenia?",
+    "Which of the following is a negative symptom of schizophrenia?",
     [
       [
         "Hearing voices that criticize",
@@ -80,7 +80,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "Something normal, emotional expression, is missing.",
-    "Negative means taken away and not unpleasant.",
+    "Negative means taken away rather than unpleasant.",
   ),
   question(
     "development-and-reality",
@@ -103,7 +103,7 @@ export const bank = build("5.4", [
       ],
     ],
     "C",
-    "The risk rises with shared genes, from 1% to 9% to 48%. But an identical twin shares all the genes, and the risk is far below 100%.",
+    "The risk rises with shared genes, from 1% to 9% to 48%. However, an identical twin shares all the genes, and the risk is far below 100%.",
     "Two facts must fit: higher than 1%, and lower than 100%.",
     relatives,
   ),
@@ -111,7 +111,7 @@ export const bank = build("5.4", [
     "fear-and-worry",
     1,
     "medium",
-    "For the past year, Tess has worried nearly every day about her health, her job, her children, and the weather. She is tired and tense. Which disorder fits best?",
+    "For the past year, Tess has worried nearly every day about her health, her job, her children, and the weather. She is tired and tense. Which disorder is most consistent with this description?",
     [
       ["Panic disorder", "She does not have sudden attacks."],
       ["Specific phobia", "Her worry is not about one thing."],
@@ -129,7 +129,7 @@ export const bank = build("5.4", [
     "fear-and-worry",
     1,
     "medium",
-    "After several sudden attacks of terror, Leo stops using trains and going to theaters, because it would be hard to get out if he had an attack there. What is this fear of places called?",
+    "After several sudden attacks of terror, Leo stops using trains and going to theaters, because escape would be difficult if he had an attack there. What is this disorder called?",
     [
       ["Acrophobia", "This is a fear of heights."],
       ["Social anxiety disorder", "This is a fear of being judged."],
@@ -144,7 +144,7 @@ export const bank = build("5.4", [
     "mood",
     1,
     "medium",
-    "Kira has had several periods of major depression. Twice she had a week of high energy and little sleep, which was unusual for her but did not disrupt her work. Which disorder fits best?",
+    "Kira has had several periods of major depression. Twice she had a week of high energy and little sleep, which was unusual for her but did not disrupt her work. Which disorder is most consistent with this description?",
     [
       [
         "Persistent depressive disorder",
@@ -159,13 +159,13 @@ export const bank = build("5.4", [
     ],
     "C",
     "She has major depression and hypomania, a milder form of mania.",
-    "Ask how strong the high period was. Hers did not disrupt her life.",
+    "Determine how strong the high period was. Hers did not disrupt her life.",
   ),
   question(
     "trauma-and-body",
     1,
     "medium",
-    "Months after a serious fire, a firefighter has nightmares, startles at small sounds, and sometimes feels as if the fire were happening again. Which disorder fits best?",
+    "Months after a serious fire, a firefighter has nightmares, startles at small sounds, and sometimes feels as if the fire were happening again. Which disorder is most consistent with this description?",
     [
       ["Posttraumatic stress disorder", null],
       [
@@ -188,7 +188,7 @@ export const bank = build("5.4", [
       ["Avoidant, cluster C", "This is a fear of rejection."],
       [
         "Schizoid, cluster A",
-        "This is a lack of interest in relationships and not harm to others.",
+        "This is a lack of interest in relationships rather than harm to others.",
       ],
       ["Antisocial, cluster B", null],
       ["Dependent, cluster C", "This is a strong need to be cared for."],
@@ -213,7 +213,7 @@ export const bank = build("5.4", [
       ],
       [
         "Older children always have more severe symptoms.",
-        "Symptoms can stay the same or become milder.",
+        "Symptoms can remain the same or become milder.",
       ],
       ["Attention and activity must be compared with what is normal at that age.", null],
     ],
@@ -225,7 +225,7 @@ export const bank = build("5.4", [
     "personality",
     1,
     "hard",
-    "Rui spends hours making perfect lists and will not let others help, because they would not follow his rules. He thinks that everyone should work as he does. Which fits best?",
+    "Rui spends hours making perfect lists and will not let others help, because they would not follow his rules. He thinks that everyone should work as he does. Which disorder is most consistent with this description?",
     [
       [
         "Obsessive-compulsive disorder, because he repeats an act",
@@ -246,13 +246,13 @@ export const bank = build("5.4", [
     ],
     "A",
     "A person with this personality disorder values perfection and control. A person with OCD usually wants the thoughts and acts to stop.",
-    "Ask how the person feels about the behavior: troubled by it, or proud of it?",
+    "Determine how the person feels about the behavior: troubled by it, or proud of it?",
   ),
   question(
     "development-and-reality",
     2,
     "hard",
-    "Drugs that block dopamine reduce hallucinations in many people with schizophrenia. A student concludes that this proves that high dopamine is the only cause. What is wrong with this conclusion?",
+    "Drugs that block dopamine reduce hallucinations in many people with schizophrenia. A student concludes that this proves that high dopamine is the only cause. What is the error in this conclusion?",
     [
       [
         "Dopamine has no connection with schizophrenia.",
@@ -296,7 +296,7 @@ export const bank = build("5.4", [
       ],
     ],
     "B",
-    "Being quiet is a difference in personality. A disorder needs more than that, and a trained professional has to judge it.",
+    "Being quiet is a difference in personality. A disorder needs more than that, and a trained professional must judge it.",
     "Go back to Topic 5.3: dysfunction, distress, and deviation from norms.",
   ),
 ]);

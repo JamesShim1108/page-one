@@ -7,7 +7,7 @@ export const bank = topicBank("4.1", [
     s: "democracy-and-national-culture",
     sub: "1.A",
     kc: ["KC-4.1.I"],
-    q: "Which of the following developments in voting took place in the United States between 1800 and 1848?",
+    q: "Which of the following developments in voting occurred in the United States between 1800 and 1848?",
     right:
       "Most states dropped property requirements, so nearly all adult white men could vote",
     at: 1,
@@ -92,7 +92,7 @@ export const bank = topicBank("4.1", [
     wrong: [
       [
         "They relied mainly on federal agencies that Congress created to carry out reform programs",
-        "Reformers worked mainly through private organizations and not federal agencies.",
+        "Reformers worked mainly through private organizations rather than federal agencies.",
       ],
       [
         "They withdrew from public life and avoided joining groups that tried to influence others",

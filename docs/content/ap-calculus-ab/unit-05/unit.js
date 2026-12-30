@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–20%",
   status: "ready",
   description:
-    "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
   quizzes: [
     {
       id: "calcab-5-practice",

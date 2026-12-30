@@ -65,14 +65,14 @@ export const bank = build("6.4", [
       ["Oil can form only in deserts.", "It forms under water."],
     ],
     "B",
-    "Oil comes from tiny sea organisms that were buried in mud on a sea floor.",
+    "Oil comes from very small sea organisms that were buried in mud on a sea floor.",
     "Where do the organisms that form oil live?",
   ),
   question(
     "past",
     2,
     "medium",
-    "In which region would you be most likely to find coal?",
+    "In which region is coal most likely to be found?",
     [
       ["Region R", "Bare rock had no thick plants to bury."],
       ["Region Q", "A shallow sea is a better sign of oil and gas."],
@@ -80,15 +80,15 @@ export const bank = build("6.4", [
       ["Region S", "Volcanoes are linked to metal ores."],
     ],
     "D",
-    "Coal forms from thick swamp plants, so the past matters and not the mountains of today.",
-    "Look at the column for the past.",
+    "Coal forms from thick swamp plants, so the past matters rather than the mountains of today.",
+    "Consider the column for the past.",
     regions,
   ),
   question(
     "past",
     2,
     "medium",
-    "In which region would you look first for oil and natural gas?",
+    "Which region is most likely to contain oil and natural gas?",
     [
       ["Region P", "A swamp is a better sign of coal."],
       ["Region S", "Volcanoes are not a sign of oil."],
@@ -149,7 +149,7 @@ export const bank = build("6.4", [
     "past",
     1,
     "hard",
-    "Coal has been found in Antarctica. Which explanation is best?",
+    "Coal has been found in Antarctica. Which explanation is most accurate?",
     [
       ["The land once had a climate that was warm enough for forests.", null],
       [

@@ -98,7 +98,7 @@ export const bank = topicBank("6.8", [
     1,
     "The growth of industry and of its demand for labor",
     [
-      ["The end of the Homestead Act", "The law stayed in force."],
+      ["The end of the Homestead Act", "The law remained in force."],
       [
         "The passage of state laws that paid immigrants to come",
         "Immigrants paid their own way.",
@@ -113,7 +113,7 @@ export const bank = topicBank("6.8", [
     "q06",
     "old-and-new",
     "3.A",
-    "In 1882, 788,992 immigrants arrived. In 1892, 579,663 did. Which conclusion do these two figures support?",
+    "In 1882, 788,992 immigrants arrived. In 1892, 579,663 did. Which of the following conclusions do these two figures support?",
     2,
     "More immigrants arrived in 1882 than in 1892",
     [
@@ -122,7 +122,7 @@ export const bank = topicBank("6.8", [
         "Two years cannot show what happened in between.",
       ],
       [
-        "Fewer than a million immigrants arrived in the whole decade",
+        "Fewer than a million immigrants arrived in the entire decade",
         "The two years alone add up to more.",
       ],
       [
@@ -176,7 +176,7 @@ export const bank = topicBank("6.8", [
     "3.A",
     "Which of the following best states Riis’s argument in the excerpt?",
     2,
-    "Conditions in the tenements harm the whole city, and so the city must act",
+    "Conditions in the tenements harm the entire city, and so the city must act",
     [
       [
         "Conditions in the tenements are the fault of the poor alone",

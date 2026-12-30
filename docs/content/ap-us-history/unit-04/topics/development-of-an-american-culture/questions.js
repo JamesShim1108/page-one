@@ -46,7 +46,7 @@ export const bank = topicBank("4.9", [
       ],
       [
         "battle scenes from the War of 1812 that praised the nation's military leaders",
-        "Their subject was nature and not battles.",
+        "Their subject was nature rather than battles.",
       ],
     ],
     why: "Hudson River School artists expressed the Romantic view that nature was a source of beauty and national pride.",
@@ -149,7 +149,7 @@ export const bank = topicBank("4.9", [
       ],
       [
         "The need for fireproof buildings after the burning of Washington in the War of 1812",
-        "The style reflected ideals and not fire safety.",
+        "The style reflected ideals rather than fire safety.",
       ],
     ],
     why: "Columns and pediments linked the young republic to classical models that Americans admired.",

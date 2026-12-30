@@ -20,7 +20,7 @@ export const bank = topicBank("7.1", [
       ],
       [
         "It was taken over by the federal government",
-        "Regulation grew, but most businesses stayed private.",
+        "Regulation grew, but most businesses remained private.",
       ],
     ],
     "By 1920, more Americans lived in towns and cities than in the countryside.",
@@ -65,7 +65,7 @@ export const bank = topicBank("7.1", [
       ["a military dictatorship", "Elections went on as before."],
     ],
     "Programs such as Social Security gave some Americans a basic protection against poverty.",
-    "The no private banks choice is close because banks were newly regulated, but they stayed in private hands.",
+    "The no private banks choice is close because banks were newly regulated, but they remained in private hands.",
     { kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -82,7 +82,7 @@ export const bank = topicBank("7.1", [
       ],
       [
         "Congress had ended all tariffs on goods from other countries",
-        "Tariffs stayed high.",
+        "Tariffs remained high.",
       ],
       [
         "Immigration from Europe had come to a complete stop",
@@ -102,7 +102,7 @@ export const bank = topicBank("7.1", [
     "Its economy had grown during a war that had ruined its rivals",
     [
       [
-        "It had stayed out of the war and had saved its strength",
+        "It had remained out of the war and had saved its strength",
         "It fought from December 1941.",
       ],
       [
@@ -122,7 +122,7 @@ export const bank = topicBank("7.1", [
     "q06",
     "using-context",
     "4.B",
-    "A student is writing about Progressive reform. Which statement would be the best context for the essay?",
+    "A student is writing about Progressive reform. Which of the following statements would be the best context for the essay?",
     3,
     "Fast growth of cities and corporations after 1865 had left problems that no local government could solve",
     [
@@ -140,7 +140,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "It describes a wider development that came first, and it leads into the reasons for reform.",
-    "The Pure Food choice is close because it is a true and specific fact, but it belongs inside the argument and not before it.",
+    "The Pure Food choice is close because it is a true and specific fact, but it belongs inside the argument rather than before it.",
     { kc: ["KC-7.1.II"] },
   ),
   mc(

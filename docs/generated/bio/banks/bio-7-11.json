@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -347,7 +347,7 @@
     "summary": "A population’s variety is its savings account. You find out how much is in it when something goes wrong."
   },
   "framework": null,
-  "contentRevision": "f9073df2242f1866",
+  "contentRevision": "b5652ed7552414ea",
   "questions": [
     {
       "id": "bio-7-11-q01",
@@ -401,7 +401,7 @@
         "With little variation, it is likely that no one can resist. With few members, there is little room for loss."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for two weaknesses at once.",
+      "distinguisher": "Identify two weaknesses at once.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -415,7 +415,7 @@
       "concept": "tradeoff",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "An allele helps a plant in dry soil and harms it in wet soil. What does this show?",
+      "prompt": "An allele helps a plant in dry soil and harms it in wet soil. What does this demonstrate?",
       "choices": [
         "The value of an allele depends on the environment.",
         "All alleles are harmful somewhere, so none are kept.",
@@ -475,7 +475,7 @@
       "concept": "bank",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Which field would you expect to lose the least grain if a new kind of fungus arrives, and why?",
+      "prompt": "Which field is expected to lose the least grain if a new type of fungus is introduced, and why?",
       "choices": [
         "Field 1, because all of its plants are the same",
         "Both the same, because both are wheat",
@@ -485,7 +485,7 @@
       "correctAnswer": 3,
       "explanation": "In the last outbreak, the mixed field lost 22% and the uniform one lost 81%.",
       "choiceExplanations": [
-        "If one is killed by the fungus, the others probably are too.",
+        "If one is killed by the fungus, the others probably are as well.",
         "They differ in variety.",
         "The table shows that it can.",
         "In the last outbreak, the mixed field lost 22% and the uniform one lost 81%."
@@ -528,7 +528,7 @@
       "concept": "bank",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "What does the overlap or lack of overlap in the error bars tell you?",
+      "prompt": "What does the overlap or lack of overlap in the error bars indicate?",
       "choices": [
         "The two fields had the same loss.",
         "The difference is probably not due to chance.",
@@ -581,7 +581,7 @@
       "concept": "tradeoff",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Bacteria that resist an antibiotic often grow more slowly than others when no antibiotic is present. What would you expect if a hospital stops using that antibiotic for years?",
+      "prompt": "Bacteria that resist an antibiotic often grow more slowly than others when no antibiotic is present. What is the most likely result if a hospital stops using that antibiotic for several years?",
       "choices": [
         "All of the resistant bacteria will die at once.",
         "Resistance will become more common.",
@@ -611,7 +611,7 @@
       "concept": "small",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A zoo has 40 animals of a rare species. Which breeding plan would keep the most genetic diversity?",
+      "prompt": "A zoo has 40 animals of a rare species. Which breeding plan would preserve the most genetic diversity?",
       "choices": [
         "Give every animal about the same number of young.",
         "Breed only the largest and healthiest male with all of the females.",
@@ -641,7 +641,7 @@
       "concept": "bank",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A fungus-like disease destroyed the crop. How is this linked to how potatoes are grown?",
+      "prompt": "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A fungus-like disease destroyed the crop. How is this outcome related to the way in which potatoes are propagated?",
       "choices": [
         "Potatoes grown from pieces have more alleles than others.",
         "The plants were nearly identical, so most could not resist.",
@@ -671,12 +671,12 @@
       "concept": "tradeoff",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "On an island, birds with long beaks reach nectar well, and birds with short beaks crack seeds well. Each year, flowers or seeds may be scarce. What will probably happen to the two kinds of beaks?",
+      "prompt": "On an island, birds with long beaks reach nectar well, and birds with short beaks crack seeds well. Each year, flowers or seeds may be scarce. What is most likely to happen to the two types of beaks?",
       "choices": [
         "Long beaks will be lost after one year.",
         "Short beaks will be lost after one year.",
         "Every bird will grow a beak of medium length.",
-        "Both will stay in the population."
+        "Both will remain in the population."
       ],
       "correctAnswer": 3,
       "explanation": "The direction of selection keeps changing, so neither allele is removed for good.",
@@ -687,7 +687,7 @@
         "The direction of selection keeps changing, so neither allele is removed for good."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Does the same kind of beak win every year?",
+      "distinguisher": "Does the same type of beak win every year?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

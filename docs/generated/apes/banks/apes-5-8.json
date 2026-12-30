@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -409,7 +409,7 @@
       "choices": [
         "It adds new predators to the food web.",
         "It makes the water too warm for sea plants.",
-        "Species that depend on it decline too.",
+        "Species that depend on it decline as well.",
         "It increases the number of fish of every species."
       ],
       "correctAnswer": 2,
@@ -446,8 +446,8 @@
       "explanation": "386 + 50 − 130 = 306 thousand tons.",
       "choiceExplanations": [
         "This subtracts the growth and adds nothing.",
-        "This adds the growth and leaves out the catch.",
-        "This subtracts the catch and leaves out the growth.",
+        "This adds the growth and omits the catch.",
+        "This subtracts the catch and omits the growth.",
         "386 + 50 − 130 = 306 thousand tons."
       ],
       "nearMissIndex": 0,
@@ -511,15 +511,15 @@
         "Year 4"
       ],
       "correctAnswer": 1,
-      "explanation": "In year 1, the catch equaled the growth, 60 thousand tons, so the population stayed at 500.",
+      "explanation": "In year 1, the catch equaled the growth, 60 thousand tons, so the population remained at 500.",
       "choiceExplanations": [
         "The catch was 110, and the growth was 60.",
-        "In year 1, the catch equaled the growth, 60 thousand tons, so the population stayed at 500.",
+        "In year 1, the catch equaled the growth, 60 thousand tons, so the population remained at 500.",
         "The catch was more than twice the growth.",
         "This was the largest catch, and the growth was only 50."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a year when the catch was not greater than the growth.",
+      "distinguisher": "Identify a year when the catch was not greater than the growth.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -587,7 +587,7 @@
         "This is not true of any population."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about carrying capacity from Unit 3.",
+      "distinguisher": "Consider carrying capacity from Unit 3.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -601,7 +601,7 @@
       "concept": "harm",
       "difficulty": "medium",
       "skill": "environmental-solutions",
-      "prompt": "Which policy would allow fishing to go on and also help a depleted population to recover?",
+      "prompt": "Which policy would allow fishing to continue while helping a depleted population recover?",
       "choices": [
         "Limit the catch, and close the breeding areas",
         "End all limits on catches for the next ten years",

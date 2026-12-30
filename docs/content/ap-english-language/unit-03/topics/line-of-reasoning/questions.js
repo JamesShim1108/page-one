@@ -22,7 +22,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "It is the path from the first step of an argument to the last.",
-    "Think of a path and not of one point on it.",
+    "Think of a path rather than of one point on it.",
   ),
   question(
     "commentary",
@@ -36,7 +36,7 @@ export const bank = build("3.1", [
       ],
       [
         "It gives the reader’s opinion of the writer.",
-        "Commentary is about the argument.",
+        "Commentary concerns the argument.",
       ],
       ["It lists the sources that the writer used.", "This is citation."],
       ["It says how evidence supports a claim.", null],
@@ -54,7 +54,7 @@ export const bank = build("3.1", [
       ["From evidence to thesis", null],
       [
         "From thesis to evidence",
-        "The claim comes after the three towns and not before them.",
+        "The claim comes after the three towns rather than before them.",
       ],
       ["From problem to joke", "Nothing here is meant to be funny."],
       ["From objection to answer", "Nobody’s objection is raised."],
@@ -199,7 +199,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "Each step makes the next one easier to accept: we love it, some are left out, and so let us move it.",
-    "Look for steps that need one another.",
+    "Identify steps that need one another.",
   ),
   question(
     "follow-one",
@@ -213,7 +213,7 @@ export const bank = build("3.1", [
       ],
       [
         "Not at all, because apples have nothing to do with science",
-        "The steps, and not the apples, are what matters.",
+        "The steps, not the apples, are what matters.",
       ],
       [
         "Not at all, because the shopman does not agree with the buyer",

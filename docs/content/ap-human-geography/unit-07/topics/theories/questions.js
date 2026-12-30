@@ -26,7 +26,7 @@ export const bank = build("7.5", [
     ],
     "A",
     "The stages run from a traditional society to an age of high mass consumption.",
-    "Think of a staircase.",
+    "Consider a staircase.",
   ),
   question(
     "wallerstein",
@@ -35,7 +35,7 @@ export const bank = build("7.5", [
     "In Wallerstein’s world system theory, what is the core?",
     [
       ["The center of the earth", "The word is not used in this sense."],
-      ["The oldest part of a city", "This is about cities."],
+      ["The oldest part of a city", "This concerns cities."],
       [
         "The countries that supply raw materials to factories",
         "This is mostly the periphery.",
@@ -53,7 +53,7 @@ export const bank = build("7.5", [
     "Which country is usually placed in the semiperiphery?",
     [
       ["Brazil", null],
-      ["Canada", "It is in the core too."],
+      ["Canada", "It is in the core as well."],
       ["Chad", "It is in the periphery."],
       ["Switzerland", "It is in the core."],
     ],
@@ -133,7 +133,7 @@ export const bank = build("7.5", [
         "Rostow studies cities, and Wallerstein studies farms",
         "Both write about whole countries.",
       ],
-      ["Rostow looks inside a country, and Wallerstein at the whole system", null],
+      ["Rostow looks inside a country, and Wallerstein at the entire system", null],
       [
         "They do not differ, since both of them describe the same five stages",
         "Only Rostow has stages.",

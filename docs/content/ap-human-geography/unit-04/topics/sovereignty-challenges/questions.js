@@ -40,7 +40,7 @@ export const bank = build("4.9", [
     "Which organization is mainly a military alliance?",
     [
       ["ASEAN", "It is mainly about trade and cooperation in Southeast Asia."],
-      ["The Arctic Council", "It is about the environment and people of the Arctic."],
+      ["The Arctic Council", "It concerns the environment and people of the Arctic."],
       ["The European Union", "It is mainly economic and political."],
       ["NATO", null],
     ],
@@ -52,11 +52,11 @@ export const bank = build("4.9", [
     "down",
     1,
     "easy",
-    "In 2011, the southern part of Sudan voted to leave and became South Sudan. What does this show?",
+    "In 2011, the southern part of Sudan voted to leave and became South Sudan. What does this demonstrate?",
     [
       ["The breakup of a state through devolution", null],
       ["Neocolonialism", "No outside power took economic control."],
-      ["The gerrymandering of voting districts", "This is about voting districts."],
+      ["The gerrymandering of voting districts", "This concerns voting districts."],
       ["Supranationalism", "No states joined together."],
     ],
     "B",
@@ -73,8 +73,11 @@ export const bank = build("4.9", [
         "It must give up its own language in public life.",
         "The EU has 24 official languages.",
       ],
-      ["It must have the same head of state as the others.", "Members choose their own."],
-      ["It must follow some rules made by the whole group.", null],
+      [
+        "It must have the same head of state as the other members.",
+        "Members choose their own.",
+      ],
+      ["It must follow some rules made by the entire group.", null],
       ["It may not have a parliament of its own.", "Every member has one."],
     ],
     "A",
@@ -90,10 +93,10 @@ export const bank = build("4.9", [
       ["It makes everyone in a state agree.", "It often makes disagreements louder."],
       [
         "It lets a government know nothing about protests.",
-        "Governments can watch it too.",
+        "Governments can watch it as well.",
       ],
       ["It prevents people from sharing a culture.", "It can help them to do so."],
-      ["It lets people organize and spread their message cheaply.", null],
+      ["It allows people to organize and spread their message cheaply.", null],
     ],
     "C",
     "During the Arab Spring of 2010–2012, people used it to plan protests. Separatist groups use it to reach supporters.",
@@ -115,7 +118,7 @@ export const bank = build("4.9", [
     ],
     "D",
     "With no tariffs among members, companies can sell to a market of 300 million people and produce at a lower cost.",
-    "What can a factory do when it can sell to 300 million people and not 10 million?",
+    "What can a factory do when it can sell to 300 million people rather than 10 million?",
     groups,
   ),
   question(
@@ -140,7 +143,7 @@ export const bank = build("4.9", [
     "down",
     5,
     "hard",
-    "A student says, “Devolution and supranationalism are opposites, so they cannot happen in the same state.” Which example best shows that this is wrong?",
+    "A student says, “Devolution and supranationalism are opposites, so they cannot happen in the same state.” Which example best refutes this claim?",
     [
       ["Belgium has strong regions and also belongs to the EU.", null],
       [
@@ -155,6 +158,6 @@ export const bank = build("4.9", [
     ],
     "C",
     "Both take power from the central government. One moves it down to regions, and the other moves it up to a larger group.",
-    "Look for one state in which power moves in both directions.",
+    "Identify one state in which power moves in both directions.",
   ),
 ]);

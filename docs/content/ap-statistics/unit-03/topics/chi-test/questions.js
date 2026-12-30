@@ -38,11 +38,11 @@ export const bank = build("3.15", [
       ["2", null],
       ["6", "This is the number of cells."],
       ["12", "This counts the totals."],
-      ["199", "This would be used for a mean and not for a table."],
+      ["199", "This would be used for a mean rather than for a table."],
     ],
     "B",
     "(2 − 1)(3 − 1) = 2.",
-    "Leave out the totals.",
+    "Omit the totals.",
     pets,
   ),
   question(
@@ -76,7 +76,7 @@ export const bank = build("3.15", [
       ],
       [
         "In all, 36% of families in houses have a dog.",
-        "It is a count and not a percent.",
+        "It is a count rather than a percent.",
       ],
       [
         "The next sample of 200 families will have exactly 36 families in this cell.",
@@ -92,7 +92,7 @@ export const bank = build("3.15", [
     "conclude",
     4,
     "medium",
-    "A chi-square test on this table gives a p-value of less than 0.001. Which conclusion is best, with α = 0.05?",
+    "A chi-square test on this table gives a p-value of less than 0.001. Which of the following conclusions is best, with α = 0.05?",
     [
       [
         "There is convincing evidence that living in a house causes families to get a dog.",
@@ -107,7 +107,7 @@ export const bank = build("3.15", [
         null,
       ],
       [
-        "There is convincing evidence that the distribution of pets is the same for both kinds of home.",
+        "There is convincing evidence that the distribution of pets is the same for both types of home.",
         "This is the reverse of what a small p-value shows.",
       ],
     ],
@@ -125,14 +125,14 @@ export const bank = build("3.15", [
       ["Apartment, dog", null],
       [
         "House, dog",
-        "Its difference is the same size, 14, but it is divided by 36 and not by 24.",
+        "Its difference is the same size, 14, but it is divided by 36 rather than by 24.",
       ],
       ["House, cat", "Its difference is only 4."],
       ["Apartment, no pet", "Its difference is 10, and it is divided by 40."],
     ],
     "B",
     "The expected count is 80 × 60/200 = 24, so the part is (10 − 24)²/24, or about 8.2.",
-    "Look for a large difference and a small expected count.",
+    "Identify a large difference and a small expected count.",
     pets,
   ),
   question(
@@ -163,9 +163,12 @@ export const bank = build("3.15", [
     "calculate",
     3,
     "hard",
-    "Every count in a two-way table is multiplied by 10, so that the percents stay the same. What happens to χ²?",
+    "Every count in a two-way table is multiplied by 10, so that the percents remain the same. What happens to χ²?",
     [
-      ["It stays the same, because the percents are the same.", "χ² depends on counts."],
+      [
+        "It remains the same, because the percents are the same.",
+        "χ² depends on counts.",
+      ],
       ["It is multiplied by 10.", null],
       [
         "It is multiplied by 100.",

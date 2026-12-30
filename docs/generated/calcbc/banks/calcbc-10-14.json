@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -421,8 +421,8 @@
       "explanation": "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1).",
       "choiceExplanations": [
         "Divide each derivative by n!.",
-        "(n + 1)!/n! is n + 1 and not 1.",
-        "The ratio is upside down.",
+        "(n + 1)!/n! is n + 1 rather than 1.",
+        "The ratio is inverted.",
         "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1)."
       ],
       "nearMissIndex": 0,
@@ -450,7 +450,7 @@
       "correctAnswer": 1,
       "explanation": "f⁽ⁿ⁾(1) = e for every n.",
       "choiceExplanations": [
-        "Every derivative at 1 is e and not 1.",
+        "Every derivative at 1 is e rather than 1.",
         "f⁽ⁿ⁾(1) = e for every n.",
         "The derivative at 1 is e¹ each time.",
         "The powers are of (x − 1)."

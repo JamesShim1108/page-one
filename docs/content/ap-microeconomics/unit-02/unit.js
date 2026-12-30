@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 20–25%",
   status: "ready",
   description:
-    "See how a price is made, how strongly people react to it, and what happens when a government steps in.",
+    "Examine how prices are determined, how responsive buyers and sellers are to price changes, and how government intervention affects markets.",
   quizzes: [
     {
       id: "micro-2-practice",

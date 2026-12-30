@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
   quizzes: [
     {
       id: "calcab-4-practice",

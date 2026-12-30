@@ -24,7 +24,7 @@ export const bank = build("6.2", [
       ["More than 50 million", "No city is yet this large."],
       [
         "More than half of its country",
-        "The term is about total size and not about share.",
+        "The term concerns total size rather than share.",
       ],
     ],
     "A",
@@ -85,10 +85,10 @@ export const bank = build("6.2", [
     "medium",
     "Which fact best shows that a place is a boomburb?",
     [
-      ["It has been the capital of its state since 1850", "The term is about growth."],
+      ["It has been the capital of its state since 1850", "The term concerns growth."],
       [
         "It lost a third of its people after a factory closed",
-        "It has to be growing fast.",
+        "It must be growing fast.",
       ],
       [
         "It has fewer than 2,000 people and one main street",
@@ -97,7 +97,7 @@ export const bank = build("6.2", [
       ["It is a suburb that grew past 100,000 people in a short time", null],
     ],
     "C",
-    "Mesa, Arizona, is an example. It has more people than Miami, but few would call it a big city.",
+    "Mesa, Arizona, is an example. It has more people than Miami, but few would call it a large city.",
     "Break the word into two parts.",
   ),
   question(

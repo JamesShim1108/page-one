@@ -12,7 +12,7 @@ export const unit = {
   period: "Paragraphs, transitions, and exact words",
   status: "ready",
   description:
-    "Read how Addams, Lincoln, and Muir hold a paragraph together and choose each word, and make your own paragraphs do the same.",
+    "Read how Addams, Lincoln, and Muir develop coherent paragraphs and select precise language, and apply the same techniques in your own writing.",
   quizzes: [
     {
       id: "lang-5-practice",

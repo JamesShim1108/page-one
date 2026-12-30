@@ -10,7 +10,8 @@ export const bank = {
       concept: "americas-maya",
       difficulty: "Apply",
       skill: "developments",
-      prompt: "Which statement best describes Maya political organization?",
+      prompt:
+        "Which of the following statements best describes Maya political organization?",
       choices: [
         "Rival city-states shared cultural traditions until Mayapan united them into an empire",
         "A single Maya emperor ruled all cities from Tenochtitlan after 1325",
@@ -62,7 +63,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "Using existing leaders saved the cost of direct rule, while the threat of force kept tribute flowing.",
-        "Most local rulers stayed in their own communities.",
+        "Most local rulers remained in their own communities.",
         "Tribute went to the alliance; that was its purpose.",
         "Local delivery is right, but force remained essential to the system.",
       ],
@@ -614,7 +615,8 @@ export const bank = {
       concept: "americas-inca",
       difficulty: "Core",
       skill: "claims-evidence",
-      prompt: "Which statement about Inca governance is best supported by the passage?",
+      prompt:
+        "Which of the following statements about Inca governance is best supported by the passage?",
       choices: [
         "Gold and silver coins financed the roads and storehouses of the empire",
         "Officials relied on an alphabetic script to record decisions and laws",

@@ -18,7 +18,7 @@ export const bank = build("2.2", [
     ],
     "C",
     "It turns a huge number into something that we can try to picture.",
-    "Ask what the reader understands now that he or she did not before.",
+    "Determine what the reader understands now that he or she did not before.",
   ),
   question(
     "right-fit",
@@ -26,10 +26,10 @@ export const bank = build("2.2", [
     "easy",
     "Which piece of evidence is relevant to the claim that a town’s bus service is too slow?",
     [
-      ["The buses were painted blue in 2018.", "Color has nothing to do with speed."],
+      ["The buses were painted blue in 2018.", "Color is unrelated to speed."],
       [
         "The bus drivers are friendly and helpful.",
-        "This is about service but not about speed.",
+        "This concerns service but not about speed.",
       ],
       ["A trip that takes 12 minutes by car takes 55 by bus.", null],
       [
@@ -109,7 +109,7 @@ export const bank = build("2.2", [
     ],
     "D",
     "Everyone has met a clever person who acts foolishly, so the audience can agree at once.",
-    "Ask how a listener would know that they are true.",
+    "Determine how a listener would know that they are true.",
     james,
   ),
   question(
@@ -129,7 +129,7 @@ export const bank = build("2.2", [
       ],
       [
         "It shows that people who play games are never embarrassed.",
-        "He speaks of being tired and not of being embarrassed.",
+        "He speaks of being tired rather than of being embarrassed.",
       ],
     ],
     "D",
@@ -175,7 +175,7 @@ export const bank = build("2.2", [
     ],
     "C",
     "The fish tank gives the council no reason to keep the library open on Sundays.",
-    "Ask what the council would do with the information.",
+    "Determine what the council would do with the information.",
     library,
   ),
   question(

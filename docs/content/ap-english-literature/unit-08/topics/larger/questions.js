@@ -30,7 +30,7 @@ export const bank = build("8.5", [
     [
       [
         "to change your thesis in the last paragraph, once you have thought about it more",
-        "Your thesis can stay the same.",
+        "Your thesis can remain the same.",
       ],
       [
         "to say that every interpretation is equally right",
@@ -95,7 +95,7 @@ export const bank = build("8.5", [
     ],
     "A",
     "It treats the two readings as part of the experience of the poem.",
-    "Which one tells us what it is like to read the last line?",
+    "Which one indicates what it is like to read the last line?",
     w,
   ),
   question(
@@ -110,7 +110,7 @@ export const bank = build("8.5", [
       ],
       [
         "In conclusion, Blake was one of the most important English poets of his time or of any other.",
-        "This is about his fame.",
+        "This concerns his fame.",
       ],
       [
         "In conclusion, the poem uses a tree as an extended metaphor for anger.",
@@ -134,7 +134,7 @@ export const bank = build("8.5", [
     [
       [
         "It shows the reader how much you know about other subjects.",
-        "It should serve the poem and not you.",
+        "It should serve the poem rather than you.",
       ],
       [
         "It makes an idea in the poem easier to grasp, and then gets out of the way.",
@@ -185,7 +185,7 @@ export const bank = build("8.5", [
     "other",
     7,
     "medium",
-    "You have argued that a poem is hopeful, but its last word is “ash.” What is the best thing to do?",
+    "A student has argued that a poem is hopeful, but its last word is “ash.” What is the best course of action?",
     [
       ["Bring it in yourself, and ask what kind of hope can end on such a word.", null],
       [
@@ -229,7 +229,7 @@ export const bank = build("8.5", [
       ],
     ],
     "C",
-    "“Relevant” is a promise. The student has to keep it by naming the thing that is the same.",
+    "“Relevant” is a promise. The student must keep it by naming the thing that is the same.",
     "What in the poem looks like something that people do online?",
     p,
   ),

@@ -31,7 +31,7 @@ export const bank = build("8.14", [
     ],
     "A",
     "Asbestos fibers lodge in the lining of the lungs and can cause this cancer decades later.",
-    "It is a kind of cancer.",
+    "It is a type of cancer.",
   ),
   question(
     "pairs",
@@ -67,7 +67,7 @@ export const bank = build("8.14", [
     "proof",
     1,
     "medium",
-    "Why is it hard to prove that one pollutant caused a person’s illness?",
+    "Why is it difficult to prove that one pollutant caused a person’s illness?",
     [
       ["Pollutants never cause illness.", "Many do."],
       ["Doctors are not allowed to study pollution.", "They are."],
@@ -100,7 +100,7 @@ export const bank = build("8.14", [
     "medium",
     "Why do these data not prove that the highway causes asthma?",
     [
-      ["The highway is the same length in each place.", "This does not matter here."],
+      ["The highway is the same length in each place.", "This is not relevant here."],
       ["Smoking at home also changes with distance.", null],
       ["Only adults breathe the air near a highway.", "Everyone nearby does."],
       ["Asthma cannot be measured in children.", "It can."],

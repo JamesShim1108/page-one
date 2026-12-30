@@ -17,7 +17,7 @@ export const unit = {
   period: "1800–1848",
   status: "ready",
   description:
-    "Follow the rise of party politics and a more participatory democracy, the market revolution, westward expansion and foreign policy, the Second Great Awakening and reform, and the growth of slavery from 1800 to 1848.",
+    "Trace the rise of party politics and a more participatory democracy, the market revolution, westward expansion and foreign policy, the Second Great Awakening and reform, and the growth of slavery from 1800 to 1848.",
   quizzes: [
     {
       id: "apush-4-practice",

@@ -18,7 +18,7 @@ export const bank = build("2.8", [
     "easy",
     "In one turn, what does the sodium–potassium pump move?",
     [
-      ["2 Na⁺ out and 3 K⁺ in", "This swaps the numbers."],
+      ["2 Na⁺ out and 3 K⁺ in", "This interchanges the numbers."],
       ["3 Na⁺ in and 2 K⁺ out", "This reverses the directions."],
       ["3 Na⁺ out and 2 K⁺ in", null],
       ["1 Na⁺ out and 1 K⁺ in", "The numbers are not equal."],
@@ -31,7 +31,7 @@ export const bank = build("2.8", [
     "pump",
     1,
     "easy",
-    "What does the sodium–potassium pump need in order to work?",
+    "What does the sodium–potassium pump require in order to function?",
     [
       ["ATP", null],
       ["Light", "Light powers photosynthesis."],
@@ -66,7 +66,7 @@ export const bank = build("2.8", [
       ["Na⁺ was pumped out faster.", "The pump had stopped."],
       ["Na⁺ leaked in, and K⁺ leaked out.", null],
       ["K⁺ became more concentrated inside.", "It fell from 140 to 61."],
-      ["Both ions stayed at the same levels.", "Both changed a great deal."],
+      ["Both ions remained at the same levels.", "Both changed a great deal."],
     ],
     "C",
     "Each ion moved down its gradient, and nothing pushed it back.",
@@ -82,9 +82,9 @@ export const bank = build("2.8", [
       ["Sodium and potassium are both positive ions.", "Charge alone does not show it."],
       [
         "The cell has more potassium than sodium inside.",
-        "This compares two ions and not the inside with the outside.",
+        "This compares two ions rather than the inside with the outside.",
       ],
-      ["Potassium stays far higher inside than outside.", null],
+      ["Potassium remains far higher inside than outside.", null],
       ["The concentrations are measured in mM.", "The unit is not evidence."],
     ],
     "B",
@@ -153,7 +153,7 @@ export const bank = build("2.8", [
       ["Uptake continues until the inside is much more concentrated.", null],
       [
         "Uptake happens through a protein in the membrane.",
-        "Facilitated diffusion uses proteins too.",
+        "Facilitated diffusion uses proteins as well.",
       ],
       [
         "Uptake is higher in soil with more of the mineral.",

@@ -11,7 +11,7 @@ export const writingQuizzes = [
       "A student thinks that ozone in her city is higher on hot days. She records the highest temperature and the highest ozone level at the same station on five weekdays in July.",
     blocks: [
       table(
-        "Five July days (data made up for practice)",
+        "Five July days (hypothetical data)",
         ["Day", "Highest temperature (°C)", "Highest ozone (ppb)"],
         [
           ["1", "24", "42"],
@@ -76,7 +76,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Identify the TWO kinds of primary pollutant that react to form photochemical smog.",
+        ask: "Identify the TWO types of primary pollutant that react to form photochemical smog.",
         points: [
           [
             "Pollutants",
@@ -139,7 +139,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a3), you could also say that using the same kind of day keeps other variables constant.",
+      "In (a3), you could also say that using the same type of day keeps other variables constant.",
     errors: [
       "Writing a hypothesis as a question in (a1).",
       "Naming ozone as a primary pollutant in (b1).",

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -271,7 +271,7 @@
       "choiceExplanations": [
         "This is the distance to the x-axis.",
         "The radius is the distance from the curve to the axis of revolution.",
-        "The line is above the x-axis, so the distance is smaller and not larger.",
+        "The line is above the x-axis, so the distance is smaller rather than larger.",
         "This is negative, since f(x) > 3."
       ],
       "nearMissIndex": 0,
@@ -301,7 +301,7 @@
       "choiceExplanations": [
         "The line is below the x-axis, so the distance is larger than f(x).",
         "This is the distance to the x-axis.",
-        "The 2 is added and not multiplied.",
+        "The 2 is added rather than multiplied.",
         "f(x) − (−2) = f(x) + 2."
       ],
       "nearMissIndex": 1,
@@ -331,8 +331,8 @@
       "choiceExplanations": [
         "The radius is (x² + 1) − 1 = x², and its square is x⁴.",
         "This revolves around the x-axis.",
-        "The radius is x², and it has to be squared.",
-        "The radius is measured from y = 1 and not from the x-axis."
+        "The radius is x², and it must be squared.",
+        "The radius is measured from y = 1 rather than from the x-axis."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Find the distance from the curve to y = 1. Then square it.",
@@ -359,10 +359,10 @@
       "correctAnswer": 2,
       "explanation": "The radius is 4 − (4 − x²) = x². The integral of πx⁴ from 0 to 2 is 32π/5.",
       "choiceExplanations": [
-        "This is π times the integral of x², and the radius, x², has to be squared.",
+        "This is π times the integral of x², and the radius, x², must be squared.",
         "This revolves the region under the curve around the x-axis.",
         "The radius is 4 − (4 − x²) = x². The integral of πx⁴ from 0 to 2 is 32π/5.",
-        "This adds up x⁴ but leaves out the π from the area of a circle."
+        "This adds up x⁴ but omits the π from the area of a circle."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The line is above the curve. What is the distance between them?",
@@ -391,7 +391,7 @@
       "choiceExplanations": [
         "This is the distance from the y-axis to the curve.",
         "This is negative, since the curve is to the left of the line.",
-        "The curve is x = y² and not x = y.",
+        "The curve is x = y² rather than x = y.",
         "The line is on the right, so the distance is 4 − y²."
       ],
       "nearMissIndex": 2,
@@ -422,7 +422,7 @@
         "The curve meets the line at y = −2 and y = 2.",
         "The radius is 4 − y², and y goes from −2 to 2.",
         "This is for revolving around the y-axis.",
-        "The radius has to be squared."
+        "The radius must be squared."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Where does y² equal 4?",

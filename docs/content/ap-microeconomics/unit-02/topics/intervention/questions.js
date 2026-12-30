@@ -158,7 +158,7 @@ export const bank = build("2.8", [
     "controls",
     3,
     "hard",
-    "A price ceiling of $7 is set. A student says that all buyers are better off, because pots are cheaper. What is wrong?",
+    "A price ceiling of $7 is set. A student says that all buyers are better off, because pots are cheaper. What is the error?",
     [
       ["Only 3 pots are offered, so some buyers who value them highly get none.", null],
       [

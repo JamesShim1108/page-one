@@ -93,7 +93,7 @@ export const bank = build("5.1", [
       ["$1,500", "This is the total cost of ten drivers."],
       [
         "It depends on how much the driver delivers.",
-        "This matters for MRP and not for the cost.",
+        "This matters for MRP rather than for the cost.",
       ],
       ["$150", null],
     ],
@@ -138,7 +138,7 @@ export const bank = build("5.1", [
     "mrc",
     3,
     "hard",
-    "Each worker costs the shop $150 a day. A sixth worker would raise the number of repairs from 26 to 27. A manager says, “A sixth worker still adds revenue, so we should hire one.” What is wrong?",
+    "Each worker costs the shop $150 a day. A sixth worker would raise the number of repairs from 26 to 27. A manager says, “A sixth worker still adds revenue, so we should hire one.” What is the error?",
     [
       ["The worker adds less revenue than he or she costs.", null],
       ["The marginal product of a sixth worker is negative.", "It is 1 repair."],

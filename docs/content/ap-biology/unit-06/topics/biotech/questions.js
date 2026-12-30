@@ -81,8 +81,8 @@ export const bank = build("6.8", [
       ["Cutting a protein into pieces", "PCR works on DNA."],
     ],
     "C",
-    "Even a tiny sample, such as one hair root, can give enough DNA to study.",
-    "Think of a copy machine.",
+    "Even a very small sample, such as one hair root, can give enough DNA to study.",
+    "Consider a copy machine.",
   ),
   question(
     "pcr",
@@ -103,7 +103,7 @@ export const bank = build("6.8", [
     ],
     "A",
     "Heat separates the strands. Cooling lets primers bind. Then polymerase extends them.",
-    "The strands have to be apart before anything can bind to them.",
+    "The strands must be apart before anything can bind to them.",
   ),
   question(
     "pcr",
@@ -138,7 +138,7 @@ export const bank = build("6.8", [
       ["Yes, because every person shares all bands", "The lanes differ."],
     ],
     "C",
-    "The child has one band from the mother. The other has to come from the father, and the man has it.",
+    "The child has one band from the mother. The other must come from the father, and the man has it.",
     "Cross out the band that came from the mother. Does the man have the one that is left?",
     gel,
   ),

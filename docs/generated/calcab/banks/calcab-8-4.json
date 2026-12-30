@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -271,8 +271,8 @@
       "choiceExplanations": [
         "This gives the negative of the area.",
         "At each x, the height of the region is top minus bottom.",
-        "g has to be inside an integral as well.",
-        "The height of the region is a difference and not a product."
+        "g must be inside an integral as well.",
+        "The height of the region is a difference rather than a product."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What is the height of a thin strip at x?",
@@ -515,7 +515,7 @@
         "This is negative, since g is below f.",
         "This adds two negative values.",
         "The distance between two graphs is top minus bottom, wherever the x-axis is. The integral of f − g can be split into two.",
-        "The height of the region is a difference and not a product."
+        "The height of the region is a difference rather than a product."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Does moving both graphs up by 100 change the area between them?",
@@ -545,7 +545,7 @@
         "The curves meet at 0 and k. The area is k³/2 − k³/3 = k³/6. Setting this equal to 36 gives k³ = 216, and k = 6.",
         "The area is k³/6, and 12³/6 is 288.",
         "The area would be 27/6 = 4.5.",
-        "This is the area and not k."
+        "This is the area rather than k."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Find the area in terms of k first.",

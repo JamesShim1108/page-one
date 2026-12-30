@@ -95,7 +95,7 @@ export const bank = build("9.11", [
     "backward",
     2,
     "medium",
-    "Which data do you need to find the charge of a metal ion by electrolysis?",
+    "Which data are needed to determine the charge of a metal ion by electrolysis?",
     [
       ["Only the current and the time", "These give the electrons but not the metal."],
       ["The voltage and the temperature", "These do not count electrons."],

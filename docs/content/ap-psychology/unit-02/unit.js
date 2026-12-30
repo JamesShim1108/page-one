@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
   quizzes: [
     {
       id: "psych-2-practice",

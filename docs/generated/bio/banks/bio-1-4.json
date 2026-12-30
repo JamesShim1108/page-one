@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -305,7 +305,7 @@
       "concept": "shape-and-function",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "People can digest starch but not cellulose. Which statement best explains why?",
+      "prompt": "People can digest starch but not cellulose. Which of the following statements best explains why?",
       "choices": [
         "Cellulose is made of amino acids and not of glucose.",
         "Cellulose is too small for enzymes to hold.",
@@ -321,7 +321,7 @@
         "Digesting starch means breaking covalent bonds."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The difference is in the link and not in the monomer.",
+      "distinguisher": "The difference is in the link rather than in the monomer.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -347,8 +347,8 @@
       "choiceExplanations": [
         "This would be 48 mg from polymer P.",
         "75 ÷ 24 is about 3.1.",
-        "This is the mass from Q and not a ratio.",
-        "This is the difference, 75 − 24, and not a ratio."
+        "This is the mass from Q rather than a ratio.",
+        "This is the difference, 75 − 24, not a ratio."
       ],
       "nearMissIndex": 3,
       "distinguisher": "“How many times” asks you to divide.",
@@ -398,7 +398,7 @@
       "concept": "shape-and-function",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "The enzyme removes glucose only from the ends of chains. Which claim about the two polymers do the data best support?",
+      "prompt": "The enzyme removes glucose only from the ends of chains. Which of the following claims about the two polymers do the data best support?",
       "choices": [
         "Polymer P has more branches, so it has more ends.",
         "Polymer P has fewer branches, so it is easier to reach.",
@@ -469,12 +469,12 @@
         "They have the same monomer but different functions."
       ],
       "correctAnswer": 3,
-      "explanation": "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ too.",
+      "explanation": "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ as well.",
       "choiceExplanations": [
         "The monomers are the same, and the functions differ.",
         "Both are made by plants.",
         "Both are made of glucose.",
-        "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ too."
+        "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ as well."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Check the monomer first, and then the links, and then the job.",

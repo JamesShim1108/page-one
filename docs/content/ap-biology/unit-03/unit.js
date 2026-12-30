@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–16%",
   status: "ready",
   description:
-    "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
   quizzes: [
     {
       id: "bio-3-practice",

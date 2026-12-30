@@ -54,7 +54,7 @@ export const bank = build("5.3", [
     "What does the labor supply curve look like to a small firm in a competitive labor market?",
     [
       ["Vertical", "This would mean a fixed number of workers."],
-      ["Upward-sloping", "This is the supply curve of the whole market."],
+      ["Upward-sloping", "This is the supply curve of the entire market."],
       ["Downward-sloping", "This is a demand curve."],
       ["Horizontal at the market wage", null],
     ],
@@ -120,7 +120,7 @@ export const bank = build("5.3", [
     "taker",
     3,
     "medium",
-    "The only cable company in a city hires janitors in a market with thousands of employers. Which statement is right?",
+    "The only cable company in a city hires janitors in a market with thousands of employers. Which of the following statements is right?",
     [
       [
         "It is a wage maker, because it is a monopoly.",
@@ -154,7 +154,7 @@ export const bank = build("5.3", [
       ["Hire more workers, because MRP is above the wage", null],
       [
         "Keep the number that it has, because it earns $20 on the last one",
-        "The next one may add to profit too.",
+        "The next one may add to profit as well.",
       ],
     ],
     "B",

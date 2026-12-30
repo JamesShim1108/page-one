@@ -5,7 +5,7 @@ export const bank = build("2.12", [
     "who",
     1,
     "easy",
-    "What is the main job of the federal bureaucracy?",
+    "What is the primary function of the federal bureaucracy?",
     [
       ["To pass laws", "Congress does this."],
       ["To decide if laws are constitutional", "Courts do this."],
@@ -29,7 +29,7 @@ export const bank = build("2.12", [
     ],
     "B",
     "It started to replace the spoils system with tests and qualifications.",
-    "Think about what came before it: jobs for supporters.",
+    "Consider what came before it: jobs for supporters.",
   ),
   question(
     "friends",
@@ -56,7 +56,7 @@ export const bank = build("2.12", [
     "friends",
     1,
     "medium",
-    "A senator’s committee, the Department of Agriculture, and a group of corn growers have worked together for decades. What does the committee most likely get from the growers?",
+    "A senator’s committee, the Department of Agriculture, and a group of corn growers have worked together for decades. What does the committee most likely receive from the growers?",
     [
       ["New regulations", "The agency writes these."],
       ["Support in elections", null],
@@ -65,13 +65,13 @@ export const bank = build("2.12", [
     ],
     "A",
     "Interest groups offer campaign money, votes, and information.",
-    "Ask what members of Congress need the most.",
+    "Determine what members of Congress need the most.",
   ),
   question(
     "friends",
     1,
     "medium",
-    "After an oil spill, scientists, fishing crews, reporters, and state officials join to push for new rules. A year later, they go their separate ways. What is this?",
+    "After an oil spill, scientists, fishing crews, reporters, and state officials join to advocate for new regulations. A year later, the group disbands. Which concept does this illustrate?",
     [
       ["An issue network", null],
       ["An iron triangle", "A triangle has three partners and lasts for years."],
@@ -104,7 +104,7 @@ export const bank = build("2.12", [
     "who",
     5,
     "hard",
-    "Which claim would a supporter of the merit system most likely make?",
+    "Which of the following claims would a supporter of the merit system most likely make?",
     [
       [
         "Workers should share the goals of the president who hires them.",
@@ -132,7 +132,7 @@ export const bank = build("2.12", [
     [
       [
         "It can refuse to obey any law that its workers dislike.",
-        "It has to carry out the law.",
+        "It must carry out the law.",
       ],
       ["It chooses how to apply a law, which shapes what the law does.", null],
       [
@@ -146,6 +146,6 @@ export const bank = build("2.12", [
     ],
     "A",
     "Two agencies could give the same words different effects through the rules that they write and enforce.",
-    "Think of the space between a law’s words and what happens.",
+    "Consider the space between a law’s words and what happens.",
   ),
 ]);

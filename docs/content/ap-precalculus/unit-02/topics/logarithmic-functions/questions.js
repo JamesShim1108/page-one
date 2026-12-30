@@ -89,7 +89,7 @@ export const bank = {
       concept: "monotonic",
       difficulty: "Quick check",
       skill: "describe",
-      prompt: "For h(x) = −3 log₂ x, which statement is true?",
+      prompt: "For h(x) = −3 log₂ x, which of the following statements is true?",
       choices: [
         "h is increasing, and its graph is concave down.",
         "h is decreasing, and its graph is concave up.",

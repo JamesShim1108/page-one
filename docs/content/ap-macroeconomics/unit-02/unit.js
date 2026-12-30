@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "Measure a whole economy: what it makes, who has work, how fast prices rise, and where it stands in the cycle.",
+    "Measure the performance of an economy through output, employment, inflation, and the business cycle.",
   quizzes: [
     {
       id: "macro-2-practice",

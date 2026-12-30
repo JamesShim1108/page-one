@@ -5,9 +5,9 @@ export const bank = build("3.3", [
     "height",
     2,
     "easy",
-    "You lift a 2 kg bag by 1.5 m. By how much does the potential energy of the bag–Earth system grow?",
+    "A 2 kg bag is lifted 1.5 m. By how much does the potential energy of the bag–Earth system increase?",
     [
-      ["3 J", "This leaves out g."],
+      ["3 J", "This omits g."],
       ["30 J", null],
       ["13 J", "This divides the weight by the height."],
       ["20 J", "This is the weight of the bag in newtons."],
@@ -23,8 +23,8 @@ export const bank = build("3.3", [
     "A spring with k = 400 N/m is squeezed by 0.10 m. How much energy does it store?",
     [
       ["40 J", "This is the force, kx = 40 N."],
-      ["4 J", "This leaves out the ½."],
-      ["20 J", "This leaves out the square on x."],
+      ["4 J", "This omits the ½."],
+      ["20 J", "This omits the square on x."],
       ["2 J", null],
     ],
     "B",
@@ -48,7 +48,7 @@ export const bank = build("3.3", [
       ],
       [
         "Earth has almost all of the kinetic energy.",
-        "The ball has nearly all of it, and the question is about potential energy.",
+        "The ball has nearly all of it, and the question concerns potential energy.",
       ],
     ],
     "D",
@@ -59,7 +59,7 @@ export const bank = build("3.3", [
     "store",
     3,
     "easy",
-    "Which force has a potential energy that goes with it?",
+    "Which force has an associated potential energy?",
     [
       [
         "Friction between a box and a floor",
@@ -73,8 +73,8 @@ export const bank = build("3.3", [
       ],
     ],
     "D",
-    "Only conservative forces have a potential energy. An ideal spring gives back all the energy that it stores.",
-    "Which of these forces gives back the energy that is put in?",
+    "Only conservative forces have a potential energy. An ideal spring returns all the energy that it stores.",
+    "Which of the following forces returns the energy that is put in?",
   ),
   question(
     "spring",
@@ -88,14 +88,14 @@ export const bank = build("3.3", [
       ["27 J", null],
     ],
     "A",
-    "6 cm is 3 times 2 cm, and 3² = 9. So the energy is 9 × 3 = 27 J.",
+    "6 cm is 3 times 2 cm, and 3² = 9. Therefore, the energy is 9 × 3 = 27 J.",
     "By what factor does x² grow?",
   ),
   question(
     "height",
     3,
     "medium",
-    "Student 1 takes the floor as the zero of height, and student 2 takes the tabletop. A ball falls from the table to the floor. What do the two agree on?",
+    "Student 1 takes the floor as the zero of height, and student 2 takes the tabletop. A ball falls from the table to the floor. On which quantity do the two students agree?",
     [
       [
         "The potential energy when the ball is on the table",
@@ -127,7 +127,7 @@ export const bank = build("3.3", [
       ],
       [
         "It is negative, and it becomes more negative.",
-        "That happens when the two come closer.",
+        "That occurs when the two come closer.",
       ],
       ["It is negative, and it rises toward zero.", null],
       [
@@ -136,7 +136,7 @@ export const bank = build("3.3", [
       ],
     ],
     "A",
-    "U = −Gm₁m₂/r. As r grows, the fraction gets smaller, so U comes closer to zero from below.",
+    "U = −Gm₁m₂/r. As r grows, the fraction becomes smaller, so U comes closer to zero from below.",
     "Put a larger r into U = −Gm₁m₂/r.",
   ),
   question(

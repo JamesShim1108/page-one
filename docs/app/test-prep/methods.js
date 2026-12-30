@@ -1,4 +1,4 @@
-// "What kind is it?": ten math questions to name and not to solve. On the test nobody says
+// "Identify the question type": ten math questions to name and not to solve. On the test nobody says
 // which method a question needs, so this practices only that first decision.
 import { escapeHtml as esc, link, arrow, breadcrumbs } from "../ui.js";
 import { createRandom } from "./random.js";
@@ -105,7 +105,7 @@ export function createMethodDrill({
     return `<section class="tp-word-card" aria-labelledby="tp-kind-ask">
       <p class="tp-word-count">${state.index + 1} of ${state.round.length}</p>
       <div class="tp-kind-stem" id="tp-kind-stem" tabindex="-1">${stem(item.stem)}</div>
-      <p class="tp-word-prompt" id="tp-kind-ask">What kind of question is this? Do not solve it.</p>
+      <p class="tp-word-prompt" id="tp-kind-ask">What type of question is this? Identify it without solving.</p>
       <ul class="tp-word-choices tp-kind-choices">${choices
         .map((choice, index) => {
           const mark = !answered
@@ -127,9 +127,9 @@ export function createMethodDrill({
         .join("")}</ul>
       ${
         answered
-          ? `<div class="tp-word-result" role="status"><p><strong>${right ? "Yes." : "Not this time."}</strong> It is ${esc(kindName(skill))}.</p>
-          ${guide ? `<p><strong>How to spot this kind:</strong> ${esc(guide.spot)}</p><p><strong>First move:</strong> ${esc(guide.moves[0])}</p>` : ""}
-          <button type="button" class="btn" data-tp-kind-next>${state.index + 1 < state.round.length ? `Next ${arrow}` : `See the round ${arrow}`}</button></div>`
+          ? `<div class="tp-word-result" role="status"><p><strong>${right ? "Correct." : "Incorrect."}</strong> It is ${esc(kindName(skill))}.</p>
+          ${guide ? `<p><strong>How to recognize this type:</strong> ${esc(guide.spot)}</p><p><strong>First move:</strong> ${esc(guide.moves[0])}</p>` : ""}
+          <button type="button" class="btn" data-tp-kind-next>${state.index + 1 < state.round.length ? `Next ${arrow}` : `Review this round ${arrow}`}</button></div>`
           : ""
       }</section>`;
   }
@@ -144,9 +144,9 @@ export function createMethodDrill({
       ).values(),
     ];
     return `<section class="tp-word-card"><h2 id="tp-kind-done" tabindex="-1">${right} of ${state.results.length}</h2>
-      <p>${missed.length ? "These are the kinds that hid from you. Each guide starts with how to spot one." : "You recognized every one. Now practice solving a mixed set, where you make this choice yourself."}</p>
+      <p>${missed.length ? "These are the types you did not identify. Each guide begins with how to recognize them." : "You identified every type correctly. Next, solve a mixed set, in which you must select the method yourself."}</p>
       ${missed.length ? `<ul class="tp-kind-missed">${missed.map((skill) => `<li>${link(`/test-skill/${test.id}?skill=${skill.id}`, `${esc(skill.title)} ${arrow}`, "text-link")}</li>`).join("")}</ul>` : ""}
-      <div class="actions"><button type="button" class="btn" data-tp-kind-again>Ten more ${arrow}</button>${link(`/test-practice/${test.id}?mode=smart&section=math`, "Solve a mixed set", "btn secondary")}</div></section>`;
+      <div class="actions"><button type="button" class="btn" data-tp-kind-again>Ten more questions ${arrow}</button>${link(`/test-practice/${test.id}?mode=smart&section=math`, "Solve a mixed set", "btn secondary")}</div></section>`;
   }
 
   const body = () => (state.index < state.round.length ? questionView() : summaryView());
@@ -156,10 +156,10 @@ export function createMethodDrill({
       ["Home", "/"],
       ["PSAT / SAT", "/test-prep"],
       [test.title, `/test-prep/${test.id}`],
-      ["What kind is it?"],
+      ["Identify the question type"],
     ])}
-    <div class="page-intro"><p class="eyebrow">Math</p><h1>What kind is it?</h1>
-      <p>Ten questions to recognize. On test day, nobody tells you which method to use, so practice that choice by itself.</p></div>
+    <div class="page-intro"><p class="eyebrow">Math</p><h1>Identify the question type</h1>
+      <p>Ten questions to classify. The test does not indicate which method to use, so this exercise develops that decision separately.</p></div>
     <div data-tp-kind-stage>${body()}</div></div>`;
 
   function enhance() {
@@ -194,5 +194,5 @@ export function createMethodDrill({
     return () => root.removeEventListener("click", onClick);
   }
 
-  return { title: `What kind is it? · ${test.title}`, page, enhance, repaint };
+  return { title: `Identify the question type · ${test.title}`, page, enhance, repaint };
 }

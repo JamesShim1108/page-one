@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Biological Bases of Behavior",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "description": "Examine how heredity, neurons, the brain, sleep, and sensation influence behavior and mental processes.",
     "quizzes": [
       {
         "id": "psych-1-practice",
@@ -211,11 +211,11 @@
       "choiceExplanations": [
         "Biological parents gave genes, not a home, so this points to heredity.",
         "This gives no clear support for the influence of the adoptive home.",
-        "That compares the adults and says nothing about what shaped the children.",
+        "That compares the adults and does not address what shaped the children.",
         "Adoptive parents and adopted children share a home but not genes, so similarity between them points to environment."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what each pair shares: genes with biological parents, surroundings with adoptive parents.",
+      "distinguisher": "Determine what each pair shares: genes with biological parents, surroundings with adoptive parents.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -259,7 +259,7 @@
       "concept": "twin-family-adoption",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Which conclusion do the data in the table best support?",
+      "prompt": "Which of the following conclusions do the data in the table best support?",
       "choices": [
         "Trait B is caused entirely by the environment",
         "Both traits are equally influenced by heredity",
@@ -270,12 +270,12 @@
       "explanation": "For Trait A, identical twins match far more often than fraternal twins. For Trait B, the two rates are almost the same.",
       "choiceExplanations": [
         "Similar rates suggest little genetic influence, but “entirely” and “caused” go beyond the data.",
-        "The gap between twin types is large for Trait A and tiny for Trait B.",
+        "The gap between twin types is large for Trait A and very small for Trait B.",
         "For Trait A, identical twins match far more often than fraternal twins. For Trait B, the two rates are almost the same.",
         "Identical twins matched 78 percent of the time, not 100 percent."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the gap between twin types, and avoid absolute words such as “entirely.”",
+      "distinguisher": "Consider the gap between twin types, and avoid absolute words such as “entirely.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -372,7 +372,7 @@
       "concept": "evolutionary-perspective",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Which statement is the strongest criticism of the eugenics movement?",
+      "prompt": "Which of the following statements is the strongest criticism of the eugenics movement?",
       "choices": [
         "It studied too many families to reach clear conclusions",
         "It ignored environment and was used to deny people their rights",
@@ -440,15 +440,15 @@
         "Identical twins raised apart are more alike than fraternal twins raised apart"
       ],
       "correctAnswer": 3,
-      "explanation": "Raising both kinds of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike.",
+      "explanation": "Raising both types of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike.",
       "choiceExplanations": [
         "They share a home and genes, so either could explain the match.",
         "This points to an environmental factor, family size.",
         "These parents give their children both genes and a home.",
-        "Raising both kinds of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike."
+        "Raising both types of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Strong evidence for heredity has to hold the shared home out of the comparison.",
+      "distinguisher": "Strong evidence for heredity must hold the shared home out of the comparison.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -462,7 +462,7 @@
       "concept": "nature-and-nurture",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Identical twins match on a certain disorder about half the time. Which claim about the disorder is best supported?",
+      "prompt": "Identical twins match on a certain disorder about half the time. Which of the following claims about the disorder is best supported?",
       "choices": [
         "Genes play no part in it, because the match is not perfect",
         "Something besides genes helps determine who develops it",

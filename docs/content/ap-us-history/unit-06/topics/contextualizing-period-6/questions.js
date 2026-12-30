@@ -30,7 +30,7 @@ export const bank = topicBank("6.1", [
     "q02",
     "before-1865",
     "3.A",
-    "Between 1865 and 1890, railroad mileage grew almost five times over, and steel production grew more than three hundred times. Which claim do these facts best support?",
+    "Between 1865 and 1890, railroad mileage grew almost five times over, and steel production grew more than three hundred times. Which of the following claims do these facts best support?",
     0,
     "Heavy industry and transportation grew together after the war",
     [
@@ -40,7 +40,7 @@ export const bank = topicBank("6.1", [
       ],
       [
         "Workers’ wages rose as quickly as production did",
-        "The facts say nothing about wages.",
+        "The facts do not address wages.",
       ],
       ["Most Americans had left farming by 1890", "The facts do not mention farming."],
     ],
@@ -94,7 +94,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "Farmers and workers formed groups such as the Farmers’ Alliance, the Knights of Labor, and the Populist Party.",
-    "The business leaders choice is close because Congress did pass an antitrust law, but the pressure for it came from critics and not from the companies.",
+    "The business leaders choice is close because Congress did pass an antitrust law, but the pressure for it came from critics rather than from the companies.",
     { r: "causation", kc: ["KC-6.3.II"] },
   ),
   mc(
@@ -132,7 +132,7 @@ export const bank = topicBank("6.1", [
     [
       [
         "The Knights of Labor accepted women and Black workers as members.",
-        "This is evidence about a union and not a broader development.",
+        "This is evidence about a union rather than a broader development.",
       ],
       ["Labor unions are organizations of workers.", "This is a definition."],
       [
@@ -166,7 +166,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "Both lowered the cost of transport and tied regions into larger markets.",
-    "The turnpikes choice is close because turnpikes also moved goods, but their main purpose was not military.",
+    "The turnpikes choice is close because turnpikes also moved goods, but their primary purpose was not military.",
     { r: "comparison" },
   ),
   mc(

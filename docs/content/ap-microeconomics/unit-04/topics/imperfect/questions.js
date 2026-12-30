@@ -40,17 +40,17 @@ export const bank = build("4.1", [
       ["They face a falling demand curve.", null],
     ],
     "B",
-    "To sell more, they have to cut the price.",
+    "To sell more, they must cut the price.",
     "What must they do to sell one more unit?",
   ),
   question(
     "barriers",
     1,
     "easy",
-    "A drug company holds a patent on a new medicine. What kind of barrier to entry is this?",
+    "A drug company holds a patent on a new medicine. What type of barrier to entry is this?",
     [
       ["A legal barrier", null],
-      ["Economies of scale", "This is about lower average cost at a larger size."],
+      ["Economies of scale", "This concerns lower average cost at a larger size."],
       ["High start-up costs", "These may exist as well, but a patent is something else."],
       ["Control of a key resource", "The ingredients may be easy to buy."],
     ],
@@ -82,7 +82,7 @@ export const bank = build("4.1", [
     [
       [
         "Its average total cost is always too high.",
-        "Its cost may be low. Look at the last unit.",
+        "Its cost may be low. Consider the last unit.",
       ],
       [
         "It makes more units than buyers want at its price.",
@@ -102,7 +102,7 @@ export const bank = build("4.1", [
     "barriers",
     3,
     "medium",
-    "Two markets earn economic profits this year. In the first, anyone can open a shop for a small sum. In the second, a new firm needs a $4 billion factory. What do you expect in ten years?",
+    "Two markets earn economic profits this year. In the first, a firm can enter at very low cost. In the second, a new firm needs a $4 billion factory. What is the most likely outcome in ten years?",
     [
       [
         "Profits remain in both, because demand is strong in both.",
@@ -112,7 +112,7 @@ export const bank = build("4.1", [
       ["Profits remain in the first market only.", "The first is the easy one to join."],
       [
         "Profits disappear in both, because profit always attracts entry.",
-        "Entry has to be possible.",
+        "Entry must be possible.",
       ],
     ],
     "D",
@@ -160,7 +160,7 @@ export const bank = build("4.1", [
       ],
       [
         "Yes, because the 21st ticket brings in $11 and costs $1.",
-        "The first 20 buyers pay less too.",
+        "The first 20 buyers pay less as well.",
       ],
     ],
     "B",

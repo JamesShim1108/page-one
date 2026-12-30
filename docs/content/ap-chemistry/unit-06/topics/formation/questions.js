@@ -28,7 +28,7 @@ export const bank = build("6.8", [
     ],
     "D",
     "It is an element in its standard state.",
-    "Look for an element in its usual form.",
+    "Identify an element in its usual form.",
   ),
   question(
     "meaning",

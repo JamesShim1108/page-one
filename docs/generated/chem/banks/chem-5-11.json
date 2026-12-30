@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinetics",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "description": "Measure reaction rates, determine rate laws from data, and explain rates through collisions, activation energy, and mechanisms.",
     "quizzes": [
       {
         "id": "chem-5-practice",
@@ -283,7 +283,7 @@
         "ΔE does not change."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of a lower pass over the mountains.",
+      "distinguisher": "Consider a lower pass over the mountains.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -297,7 +297,7 @@
       "concept": "path",
       "difficulty": "easy",
       "skill": "representing-data",
-      "prompt": "On an energy profile, what stays the same when a catalyst is added?",
+      "prompt": "On an energy profile, what remains the same when a catalyst is added?",
       "choices": [
         "The energy at the highest peak",
         "The number of peaks",
@@ -327,7 +327,7 @@
       "concept": "cycle",
       "difficulty": "easy",
       "skill": "models",
-      "prompt": "Why does a small amount of a catalyst go a long way?",
+      "prompt": "Why is a small amount of a catalyst effective for a large amount of reactant?",
       "choices": [
         "It can be used many times.",
         "It has a large molar mass.",
@@ -338,9 +338,9 @@
       "explanation": "A catalyst comes back in a later step.",
       "choiceExplanations": [
         "A catalyst comes back in a later step.",
-        "Mass does not matter here.",
+        "Mass is not relevant here.",
         "It is not made from the reactants.",
-        "The amount stays the same."
+        "The amount remains the same."
       ],
       "nearMissIndex": 1,
       "distinguisher": "What happens to the catalyst at the end of each cycle?",
@@ -357,7 +357,7 @@
       "concept": "kinds",
       "difficulty": "medium",
       "skill": "models",
-      "prompt": "Hydrogen gas adds to vegetable oil much faster on nickel metal. What kind of catalysis is this?",
+      "prompt": "Hydrogen gas adds to vegetable oil much faster on nickel metal. What type of catalysis is this?",
       "choices": [
         "Acid-base catalysis",
         "Enzyme catalysis",
@@ -389,17 +389,17 @@
       "skill": "argumentation",
       "prompt": "A catalyst is added to a reaction at a constant temperature. What happens to the Maxwell-Boltzmann curve and to Eₐ?",
       "choices": [
-        "The curve becomes wider, and Eₐ stays the same.",
-        "Both the curve and Eₐ stay the same.",
+        "The curve becomes wider, and Eₐ remains the same.",
+        "Both the curve and Eₐ remain the same.",
         "The curve moves right, and Eₐ becomes larger.",
-        "The curve stays the same, and Eₐ becomes smaller."
+        "The curve remains the same, and Eₐ becomes smaller."
       ],
       "correctAnswer": 3,
       "explanation": "More of the same molecules now have enough energy.",
       "choiceExplanations": [
         "This is the effect of heating.",
         "Then the rate would not change.",
-        "Neither one happens.",
+        "Neither one occurs.",
         "More of the same molecules now have enough energy."
       ],
       "nearMissIndex": 1,
@@ -427,7 +427,7 @@
       "correctAnswer": 1,
       "explanation": "A catalyst can appear in the rate law, although it is not in the overall equation.",
       "choiceExplanations": [
-        "The catalyst is in the slow step too.",
+        "The catalyst is in the slow step as well.",
         "A catalyst can appear in the rate law, although it is not in the overall equation.",
         "These are products of the step.",
         "Only one H₂O₂ is in the slow step."
@@ -447,7 +447,7 @@
       "concept": "kinds",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "An enzyme stops working after it is heated to 80°C. Which explanation fits best?",
+      "prompt": "An enzyme ceases functioning after it is heated to 80°C. Which explanation is most appropriate?",
       "choices": [
         "The enzyme was used up as a reactant.",
         "The heat raised Eₐ for every reaction.",

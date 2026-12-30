@@ -23,7 +23,7 @@ export const bank = build("2.5", [
     "costs",
     1,
     "easy",
-    "A restaurant has to print new menus every month because prices keep rising. What is this cost called?",
+    "A restaurant must print new menus every month because prices keep rising. What is this cost called?",
     [
       ["A shoe-leather cost", "This is the effort of avoiding cash."],
       ["A sunk cost", "This is a cost that cannot be recovered, whatever its cause."],
@@ -45,7 +45,10 @@ export const bank = build("2.5", [
         "It does not change anything, because the rate is fixed.",
         "The dollars that they pay are worth more.",
       ],
-      ["It lets them repay less than they borrowed.", "The number of dollars is set."],
+      [
+        "It allows them to repay less than they borrowed.",
+        "The number of dollars is set.",
+      ],
       [
         "It helps them, because goods cost less.",
         "Their debt does not shrink, and their incomes may.",
@@ -59,7 +62,7 @@ export const bank = build("2.5", [
     "surprise",
     3,
     "medium",
-    "A bank lends at 6%, expecting inflation of 2%. Inflation turns out to be 7%. What happens?",
+    "A bank lends at 6%, expecting inflation of 2%. Actual inflation is 7%. What is the result?",
     [
       [
         "The bank gains, because it receives 6%.",
@@ -107,7 +110,7 @@ export const bank = build("2.5", [
       ["A retiree whose pension goes up with the CPI", null],
       [
         "A landlord whose tenants have ten-year leases at a set rent",
-        "The rent stays the same while his costs rise.",
+        "The rent remains the same while his costs rise.",
       ],
       [
         "A man who lives on interest from old bonds",
@@ -128,7 +131,7 @@ export const bank = build("2.5", [
         "People save more than they can use.",
         "Uncertain inflation makes saving less attractive.",
       ],
-      ["Firms have to cut their prices each year.", "Prices are rising."],
+      ["Firms must cut their prices each year.", "Prices are rising."],
       ["Firms put off long-term investment.", null],
       ["Workers leave the labor force.", "This is not the usual effect."],
     ],
@@ -153,7 +156,7 @@ export const bank = build("2.5", [
       ],
       [
         "Raise it, because the government pays more for everything",
-        "Its costs rise, but the question is about the debt.",
+        "Its costs rise, but the question concerns the debt.",
       ],
     ],
     "B",

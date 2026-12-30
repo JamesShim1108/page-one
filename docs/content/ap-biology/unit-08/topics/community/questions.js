@@ -29,7 +29,7 @@ export const bank = build("8.5", [
     "pairs",
     1,
     "easy",
-    "A tick feeds on the blood of a dog. What kind of relationship is this?",
+    "A tick feeds on the blood of a dog. What type of relationship is this?",
     [
       ["Mutualism", "The dog is harmed."],
       ["Parasitism", null],
@@ -44,7 +44,7 @@ export const bank = build("8.5", [
     "pairs",
     1,
     "easy",
-    "Bees feed on the nectar of flowers and carry pollen between them. What kind of relationship is this?",
+    "Bees feed on the nectar of flowers and carry pollen between them. What type of relationship is this?",
     [
       ["Predation", "Bees do not kill the flowers."],
       ["Parasitism", "The flowers are helped."],
@@ -59,7 +59,7 @@ export const bank = build("8.5", [
     "index",
     1,
     "easy",
-    "Which two things affect the diversity of a community?",
+    "Which two factors affect the diversity of a community?",
     [
       ["The number of species and how evenly they are spread", null],
       [
@@ -80,7 +80,7 @@ export const bank = build("8.5", [
     "cascade",
     1,
     "medium",
-    "Five kinds of warblers feed in the same spruce trees, but each hunts in a different part of the tree. What is this called?",
+    "Five types of warblers feed in the same spruce trees, but each hunts in a different part of the tree. What is this called?",
     [
       ["A trophic cascade", "This is a chain of effects through feeding levels."],
       ["Mutualism", "The birds do not help each other."],
@@ -136,7 +136,7 @@ export const bank = build("8.5", [
     "cascade",
     6,
     "medium",
-    "Sea otters eat sea urchins, and sea urchins eat kelp. What would probably happen if the otters disappeared?",
+    "Sea otters eat sea urchins, and sea urchins eat kelp. What would most likely happen if the otters disappeared?",
     [
       [
         "Kelp would increase, because fewer animals disturb it.",
@@ -161,7 +161,10 @@ export const bank = build("8.5", [
     [
       ["Competition keeps it off the lower rocks.", null],
       ["It is helped by barnacle B.", "It did better without it."],
-      ["It lives only where there is no water.", "Nothing here says this."],
+      [
+        "It lives only where there is no water.",
+        "The information provided does not support this.",
+      ],
       [
         "It cannot live on the lower rocks at any time of year.",
         "It did so when barnacle B was removed.",
@@ -194,7 +197,7 @@ export const bank = build("8.5", [
     "hard",
     "A snowshoe hare population rises and falls about every ten years. The lynx, which eat them, rise and fall as well, but a little later. Why is there a delay?",
     [
-      ["Lynx are born later in the day.", "This has nothing to do with the cycle."],
+      ["Lynx are born later in the day.", "This is unrelated to the cycle."],
       ["Hares eat lynx when lynx are few.", "Hares eat plants."],
       ["Lynx and hares have the same food.", "Lynx eat hares."],
       ["It takes time for more food to become more lynx.", null],

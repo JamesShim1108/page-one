@@ -26,7 +26,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "A comparison places two things side by side in the same category, here the labor system and economy of each section.",
-    d: "The canals choice is close because it concerns the North's economy, but it explains why the North built transportation and says nothing about the South.",
+    d: "The canals choice is close because it concerns the North's economy, but it explains why the North built transportation and does not address the South.",
   },
   {
     id: "q02",
@@ -79,7 +79,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Douglas would let settlers decide, while Lincoln and the Republicans held that slavery should not expand.",
-    d: "The Union choice is close because the debates took place on the eve of secession, but both men wished to preserve the Union.",
+    d: "The Union choice is close because the debates occurred on the eve of secession, but both men wished to preserve the Union.",
   },
   {
     id: "q04",

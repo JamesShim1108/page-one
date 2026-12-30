@@ -18,11 +18,11 @@ export const writingQuizzes = [
           ["Smaller", "Earn the point for saying that it is smaller."],
           [
             "Reason",
-            "Earn the point for saying that no outside torque acts on the child and the platform, so the angular momentum stays the same while the rotational inertia grows.",
+            "Earn the point for saying that no outside torque acts on the child and the platform, so the angular momentum remains the same while the rotational inertia grows.",
           ],
         ],
         answer:
-          "It is smaller. No outside torque acts on the child and the platform, so their angular momentum stays the same. The child adds rotational inertia, so the platform has to turn more slowly.",
+          "It is smaller. No outside torque acts on the child and the platform, so their angular momentum remains the same. The child adds rotational inertia, so the platform has to turn more slowly.",
         review: ["6.4", "collide", "Rotational collisions"],
       },
       {
@@ -92,7 +92,7 @@ export const writingQuizzes = [
           ["Top", "Earn the point for only a bar for U_g at the top."],
           [
             "Bottom",
-            "Earn the point for bars for both kinds of kinetic energy and none for U_g.",
+            "Earn the point for bars for both types of kinetic energy and none for U_g.",
           ],
           [
             "Sizes",
@@ -161,7 +161,7 @@ export const writingQuizzes = [
     alternate:
       "In (b), you may use forces: a = (2/3)g sin θ on a ramp with the angle θ, and then v² = 2a(h/sin θ).",
     errors: [
-      "Leaving out the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
+      "Omitting the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
       "Saying that friction takes energy from the disk. The contact point does not slide.",
       "Saying that the heavier object wins.",
     ],

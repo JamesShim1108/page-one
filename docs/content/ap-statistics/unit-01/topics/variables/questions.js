@@ -34,7 +34,7 @@ export const bank = build("1.2", [
     "easy",
     "In a sample of 200 voters from a county, 58% plan to vote. What is 58%?",
     [
-      ["A parameter", "A parameter describes the whole population."],
+      ["A parameter", "A parameter describes the entire population."],
       ["A statistic", null],
       ["A variable", "The variable is whether a voter plans to vote."],
       ["A population", "The population is all of the county’s voters."],
@@ -87,15 +87,15 @@ export const bank = build("1.2", [
       ["It names a dog and does not measure or count anything.", null],
     ],
     "B",
-    "The average tag number would tell you nothing about the dogs.",
-    "Ask what the number is for: to name, or to measure.",
+    "The average tag number would indicate nothing about the dogs.",
+    "Determine what the number is for: to name, or to measure.",
     dogs,
   ),
   question(
     "parameter-statistic",
     2,
     "medium",
-    "A city has 212 bus drivers. The city’s records show that the mean age of all 212 is 44.6 years. A reporter asks 30 of them and finds a mean of 46.1 years. Which statement is correct?",
+    "A city has 212 bus drivers. The city’s records show that the mean age of all 212 is 44.6 years. A reporter asks 30 of them and finds a mean of 46.1 years. Which of the following statements is correct?",
     [
       ["44.6 is a parameter, and 46.1 is a statistic.", null],
       [
@@ -113,7 +113,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "All 212 drivers are the population, and the 30 are a sample.",
-    "Find out who is included in each number.",
+    "Determine who is included in each number.",
   ),
   question(
     "kinds",
@@ -134,7 +134,7 @@ export const bank = build("1.2", [
     "parameter-statistic",
     2,
     "hard",
-    "Two students each take a random sample of 25 books from the same library and find the mean number of pages. One gets 288, and the other gets 301. What is the best explanation?",
+    "Two students each take a random sample of 25 books from the same library and find the mean number of pages. One obtains 288, and the other obtains 301. What is the best explanation?",
     [
       [
         "One of the students must have made a mistake.",
@@ -145,11 +145,11 @@ export const bank = build("1.2", [
         "The books in the library are the same.",
       ],
       [
-        "A statistic varies from sample to sample, though the parameter stays the same.",
+        "A statistic varies from sample to sample, though the parameter remains the same.",
         null,
       ],
       [
-        "A parameter varies from sample to sample, though the statistic stays the same.",
+        "A parameter varies from sample to sample, though the statistic remains the same.",
         "This reverses the two.",
       ],
     ],

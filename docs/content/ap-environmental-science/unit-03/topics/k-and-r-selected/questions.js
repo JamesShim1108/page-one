@@ -25,7 +25,7 @@ export const bank = build("3.2", [
       ["Reproducing late in life", "r-selected species reproduce early."],
     ],
     "D",
-    "r-selected species put their energy into numbers and not into care.",
+    "r-selected species put their energy into numbers rather than into care.",
     "Remember that r reproduces rapidly.",
   ),
   question(
@@ -41,7 +41,7 @@ export const bank = build("3.2", [
     ],
     "B",
     "Species X has very few offspring, first reproduces at 12, and lives for 60 years.",
-    "Look for the fewest offspring together with the longest life.",
+    "Identify the fewest offspring together with the longest life.",
     species,
   ),
   question(
@@ -57,7 +57,7 @@ export const bank = build("3.2", [
     ],
     "B",
     "A blue whale has one calf every few years, nurses it, and lives for many decades.",
-    "Look for one offspring at a time and a long life.",
+    "Identify one offspring at a time and a long life.",
   ),
   question(
     "why-it-matters",
@@ -106,7 +106,7 @@ export const bank = build("3.2", [
     ],
     "C",
     "Early reproduction and many offspring let a small group spread before other species can respond.",
-    "Think about how few individuals arrive at first.",
+    "Consider how few individuals arrive at first.",
   ),
   question(
     "two-strategies",
@@ -116,7 +116,7 @@ export const bank = build("3.2", [
     [
       ["They grow so fast that they use up their resources.", null],
       [
-        "They always stay close to the carrying capacity.",
+        "They always remain close to the carrying capacity.",
         "This is typical of K-selected populations.",
       ],
       [
@@ -160,7 +160,7 @@ export const bank = build("3.2", [
     "two-strategies",
     1,
     "hard",
-    "Sea turtles live for many decades and first reproduce at about 20 to 30 years. They lay about 100 eggs in a nest and give them no care. Which statement is most accurate?",
+    "Sea turtles live for many decades and first reproduce at about 20 to 30 years. They lay about 100 eggs in a nest and give them no care. Which of the following statements is most accurate?",
     [
       [
         "They are clearly r-selected, because they lay many eggs.",

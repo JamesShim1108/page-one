@@ -91,7 +91,7 @@ export const bank = build("8.2", [
       ],
     ],
     "D",
-    "The calm list is worse than any cry. The speaker has thought about the recipe and not about the child.",
+    "The calm list is worse than any cry. The speaker has thought about the recipe rather than about the child.",
     "Where do you usually meet these words?",
     w,
   ),
@@ -111,7 +111,7 @@ export const bank = build("8.2", [
       ],
       [
         "That landlords in Ireland have better manners than their tenants",
-        "Good manners are part of the joke, and not the charge.",
+        "Good manners are part of the joke, not the charge.",
       ],
       ["That landlords have been destroying the poor for a long time", null],
     ],
@@ -168,7 +168,7 @@ export const bank = build("8.2", [
     "mask",
     8,
     "medium",
-    "You want to use irony to criticize a school rule that gives students three minutes for lunch. Which sentence works best?",
+    "A writer wants to use irony to criticize a school rule that gives students three minutes for lunch. Which sentence best accomplishes this goal?",
     [
       [
         "“Three minutes is generous; a careful student can swallow an apple whole in two.”",
@@ -215,7 +215,7 @@ export const bank = build("8.2", [
       ],
     ],
     "A",
-    "A reader can agree with a complaint and turn the page. Here, the reader is shocked by the plan, and then has to ask why the real situation did not shock him.",
+    "A reader can agree with a complaint and turn the page. Here, the reader is shocked by the plan, and then must ask why the real situation did not shock him.",
     "What does the reader have to do for himself that a plain statement would have done for him?",
     w,
   ),
@@ -235,7 +235,7 @@ export const bank = build("8.2", [
       ],
       [
         "The reader has understood it better than the author, who was hiding his true opinion.",
-        "The author’s view is just what was missed.",
+        "The author’s view is simply what was missed.",
       ],
       ["The reader missed the signs, or the writer did not give enough of them.", null],
     ],

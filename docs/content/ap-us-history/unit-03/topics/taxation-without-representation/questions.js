@@ -28,7 +28,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The Stamp Act placed a direct tax on printed materials, which led to organized protest throughout the colonies.",
-    d: "The Sugar Act choice is close because it was the previous revenue measure, but it taxed imports and not printed materials.",
+    d: "The Sugar Act choice is close because it was the previous revenue measure, but it taxed imports rather than printed materials.",
   },
   {
     id: "q02",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "British officials relied on the idea of virtual representation, and many colonists rejected it, pointing to their own assemblies.",
-    d: "The reversed-positions choice is close because both sides used the word representation, but it swaps who held each view.",
+    d: "The reversed-positions choice is close because both sides used the word representation, but it interchanges who held each view.",
   },
   {
     id: "q06",
@@ -200,7 +200,7 @@ export const bank = topicBank("3.3", [
     wrong: [
       [
         "Most colonists left the cities for the frontier and refused to take part in the conflict",
-        "Many colonists stayed and supported the movement.",
+        "Many colonists remained and supported the movement.",
       ],
       [
         "Colonial leaders ended the boycotts and asked Parliament to station more soldiers in the port cities",

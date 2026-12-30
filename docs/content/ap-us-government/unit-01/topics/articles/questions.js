@@ -38,7 +38,7 @@ export const bank = build("1.4", [
       ["It could not raise a force to put down an uprising.", null],
       [
         "It had grown too powerful and had to be broken up.",
-        "The trouble was weakness and not strength.",
+        "The trouble was weakness rather than strength.",
       ],
       [
         "It favored farmers over the states’ courts.",
@@ -48,7 +48,7 @@ export const bank = build("1.4", [
     ],
     "B",
     "With no money and no real army, Congress could not respond.",
-    "Ask what the national government did during the rebellion. The answer is almost nothing.",
+    "Determine what the national government did during the rebellion. The answer is almost nothing.",
   ),
   question(
     "the-fix",
@@ -69,7 +69,7 @@ export const bank = build("1.4", [
     "weak-by-design",
     3,
     "medium",
-    "Which conclusion does the table best support?",
+    "Which of the following conclusions does the table best support?",
     [
       [
         "Every state paid at least half of what it was asked for.",
@@ -78,7 +78,7 @@ export const bank = build("1.4", [
       ["A congress that can only ask for money cannot count on getting it.", null],
       [
         "The four states had no more money that they could give to the congress.",
-        "The table shows what they gave and not what they had.",
+        "The table shows what they gave rather than what they had.",
       ],
       [
         "Larger requests led states to pay a larger share.",
@@ -94,7 +94,7 @@ export const bank = build("1.4", [
     "weak-by-design",
     1,
     "medium",
-    "Why was it so hard to fix the weaknesses of the Articles by amending them?",
+    "Why was it difficult to correct the weaknesses of the Articles by amendment?",
     [
       [
         "The Supreme Court had to approve every amendment.",
@@ -157,7 +157,7 @@ export const bank = build("1.4", [
     ],
     "B",
     "The weakness was a choice, made by people who had just rebelled against a distant and powerful government.",
-    "Think about what these leaders had just been through.",
+    "Consider what these leaders had just been through.",
   ),
   question(
     "the-fix",

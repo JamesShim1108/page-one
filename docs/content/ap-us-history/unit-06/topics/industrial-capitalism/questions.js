@@ -21,7 +21,7 @@ export const bank = topicBank("6.6", [
       ],
       [
         "A farmer joins a cooperative to buy seed",
-        "This is a group of buyers and not a company that buys rivals.",
+        "This is a group of buyers rather than a company that buys rivals.",
       ],
     ],
     "The company takes over competitors at the same stage of production.",
@@ -41,7 +41,7 @@ export const bank = topicBank("6.6", [
       ],
       [
         "ended strikes in his mills for good",
-        "The Homestead strike took place at his company.",
+        "The Homestead strike occurred at his company.",
       ],
       ["made him a member of the United States Senate", "He did not hold this office."],
     ],
@@ -102,7 +102,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "Goods could be made in large amounts and shipped anywhere on a rail line.",
-    "The small shops choice is close because many small shops did lose business, but this was a result and not a cause.",
+    "The small shops choice is close because many small shops did lose business, but this was a result rather than a cause.",
     { kc: ["KC-6.1.I.B.ii"] },
   ),
   mc(
@@ -137,7 +137,7 @@ export const bank = topicBank("6.6", [
     [
       [
         "Standard Oil received secret rebates from railroads",
-        "This shows how it beat rivals and not what buyers paid.",
+        "This shows how it beat rivals rather than what buyers paid.",
       ],
       [
         "Standard Oil refined about 90 percent of the nation’s oil",
@@ -145,7 +145,7 @@ export const bank = topicBank("6.6", [
       ],
       [
         "Rockefeller gave large sums to churches and schools",
-        "This is about giving and not about prices.",
+        "This concerns giving rather than prices.",
       ],
     ],
     "It links the growth of the company with what customers paid.",
@@ -162,7 +162,7 @@ export const bank = topicBank("6.6", [
     [
       [
         "the Senate chamber was too small for visitors",
-        "The cartoon is about power and not about space.",
+        "The cartoon concerns power rather than space.",
       ],
       [
         "senators had asked the public for more advice",
@@ -242,7 +242,7 @@ export const bank = topicBank("6.6", [
       ],
       [
         "Directors of new universities, who hoped for large donations from the rich",
-        "They gained from this kind of giving.",
+        "They gained from this type of giving.",
       ],
     ],
     "Union members argued that the money had come from their labor and should have been paid to them.",

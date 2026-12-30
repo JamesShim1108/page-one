@@ -110,10 +110,10 @@ function testDay(tests) {
     return modules + pause;
   });
   return `<section class="tp-day" aria-labelledby="tp-day-title">
-    <h2 id="tp-day-title">What test day looks like</h2>
+    <h2 id="tp-day-title">Test format</h2>
     <p>All four tests use the same format: ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes of questions, plus a break.</p>
     <ol class="tp-day-line">${blocks.join("")}</ol>
-    <p class="muted">Each section adapts. How you do in module 1 decides whether module 2 is easier or harder, so take your time with the first one.</p>
+    <p class="muted">Each section adapts. Your performance in module 1 determines the difficulty of module 2, so work carefully in the first module.</p>
   </section>`;
 }
 
@@ -121,7 +121,7 @@ export function testPrepIndexPage({ testPrep }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
     <div class="page-intro"><h1>PSAT and SAT</h1>
-      <p>Pick the test that you are taking. Each has lessons, random problems, practice sets, and a full test.</p></div>
+      <p>Select the test you plan to take. Each has lessons, random problems, practice sets, and a full test.</p></div>
     <ul class="tp-test-rows">${testPrep.tests.map(testCard).join("")}</ul>
     ${testDay(testPrep.tests)}
     ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
@@ -175,13 +175,13 @@ function sectionBlock(test, section, progress) {
 const QUICK_DRILLS = {
   rw: [
     "test-words",
-    "Word gym",
-    "Eight words in context, about three minutes. Words come back until you know them.",
+    "Vocabulary practice",
+    "Eight words in context, about three minutes. Words reappear until you have learned them.",
   ],
   math: [
     "test-kinds",
-    "What kind is it?",
-    "Ten questions to recognize and not to solve, about two minutes.",
+    "Identify the question type",
+    "Ten questions to classify rather than solve, about two minutes.",
   ],
 };
 function quickDrillCard(test, section) {
@@ -212,17 +212,17 @@ function todayCard(test, items, progress, now) {
   const days = daysUntilTest(progress, now);
   const activity = week(progress, now);
   const lead = !started
-    ? "Start with a mixed set. It samples skills from both sections, and your skill map fills in as you answer."
+    ? "Start with a mixed set. It samples skills from both sections, and your skill map develops as you answer."
     : due
       ? `${due} ${due === 1 ? "question is" : "questions are"} due for review. Your set mixes them with skills you are still building.`
-      : "Nothing is due yet, so this set works on your newest and weakest skills.";
+      : "Nothing is due yet, so this set focuses on your newest and weakest skills.";
   return `<section class="tp-today" aria-labelledby="tp-today-title">
       <h2 id="tp-today-title">${started ? "Today’s set" : "Start here"}</h2>
       <p>${esc(lead)}</p>
       <div class="actions">${link(practicePath(test, "mode=smart"), "Start 10 questions", "btn")}${link(practicePath(test, "mode=smart&size=5"), "Only 5", "btn secondary")}${missed ? link(practicePath(test, "mode=missed"), `Redo ${missed} missed`, "btn secondary") : ""}</div>
       ${started ? weekChart(activity) : ""}
       <div class="tp-date-row"><label class="tp-date">Test date <input type="date" data-tp-test-date value="${esc(progress.testDate)}"></label>
-      <p class="muted" data-tp-date-note>${days === null ? "Reviews are spaced to end before it." : days === 0 ? "Today is the day. Good luck!" : `${days} ${days === 1 ? "day" : "days"} to go.`}</p></div>
+      <p class="muted" data-tp-date-note>${days === null ? "Reviews are scheduled to finish before that date." : days === 0 ? "Your test is today. Good luck." : `${days} ${days === 1 ? "day" : "days"} to go.`}</p></div>
   </section>`;
 }
 
@@ -242,17 +242,17 @@ function waysIn(test, lessons) {
       "Lessons",
       done
         ? `${done} of ${skills.length} finished`
-        : `${skills.length} short ones, one for each skill`,
+        : `${skills.length} short lessons, one for each skill`,
     ],
     [
       practicePath(test, "mode=random"),
       "Random problem",
-      "Answer one, see why, and get another",
+      "One question at a time, each with an explanation",
     ],
     [
       `/weak-spots?course=${test.id}`,
-      "Weak spots",
-      "The skills to work on most, and a test of what you missed",
+      "Areas to improve",
+      "Your lowest-scoring skills, with a test of missed questions",
     ],
     ...(full
       ? [
@@ -279,9 +279,9 @@ function patternsCard(test, progress) {
   const misses =
     total < 3
       ? ""
-      : `<div class="tp-pattern"><h3>Why you miss questions</h3>
+      : `<div class="tp-pattern"><h3>Causes of missed questions</h3>
       <ul class="tp-pattern-bars">${reasons.map((reason) => `<li><span>${esc(reason.label)}</span><i style="width:${Math.round((reason.count / top.count) * 100)}%" aria-hidden="true"></i><b>${reason.count}</b></li>`).join("")}</ul>
-      <p><strong>Work on this first:</strong> ${esc(top.plan)}</p></div>`;
+      <p><strong>First priority:</strong> ${esc(top.plan)}</p></div>`;
   const pace = paces.length
     ? `<div class="tp-pattern"><h3>Your usual pace</h3>
       <dl class="tp-pattern-pace">${paces
@@ -294,9 +294,9 @@ function patternsCard(test, progress) {
           return `<div><dt>${esc(section.title)}</dt><dd><strong>${usual} s</strong> a question <span class="muted">${word} (${target} s)</span></dd></div>`;
         })
         .join("")}</dl>
-      <p class="muted">Based on up to ${PACE_SAMPLE} recent questions. Get them right first, and then try a timed module.</p></div>`
+      <p class="muted">Based on up to ${PACE_SAMPLE} recent questions. Establish accuracy first, and then try a timed module.</p></div>`
     : "";
-  return `<section class="tp-patterns" aria-labelledby="tp-patterns-title"><h2 id="tp-patterns-title">What your practice shows</h2><div class="tp-patterns-grid">${misses}${pace}</div></section>`;
+  return `<section class="tp-patterns" aria-labelledby="tp-patterns-title"><h2 id="tp-patterns-title">Practice results</h2><div class="tp-patterns-grid">${misses}${pace}</div></section>`;
 }
 const PACE_SAMPLE = 40;
 
@@ -344,14 +344,14 @@ export function enhanceTestPage(root, store, repaint, setTransfer = () => {}) {
 
 const RESEARCH = [
   [
-    "Answer first, read second.",
-    "Pulling an answer out of memory builds stronger memory than rereading does.",
+    "Retrieve before rereading.",
+    "Recalling an answer strengthens memory more than rereading does.",
     "Dunlosky and others, 2013",
     "https://scholars.duke.edu/publication/954654",
   ],
   [
-    "Spread it out.",
-    "Questions you get right come back after longer and longer gaps, sized to your test date.",
+    "Space your practice.",
+    "Questions you answer correctly return at increasing intervals based on your test date.",
     "Cepeda and others, 2008",
     "https://pubmed.ncbi.nlm.nih.gov/19076480/",
   ],
@@ -363,14 +363,14 @@ const RESEARCH = [
   ],
   [
     "Study a worked example, then try one.",
-    "Skill guides walk you through the choices an expert makes before you go alone.",
+    "Skill guides present each decision an expert makes before you work independently.",
     "MIT Open Learning",
     "https://openlearning.mit.edu/mit-faculty/research-based-learning-findings/worked-and-faded-examples",
   ],
 ];
 
 function howItWorks() {
-  return `<details class="tp-how"><summary>Why practice works this way</summary><ul>${RESEARCH.map(([title, text, label, url]) => `<li><strong>${esc(title)}</strong> ${esc(text)} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`).join("")}</ul></details>`;
+  return `<details class="tp-how"><summary>The research behind this approach</summary><ul>${RESEARCH.map(([title, text, label, url]) => `<li><strong>${esc(title)}</strong> ${esc(text)} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`).join("")}</ul></details>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -751,7 +751,7 @@ function feedbackView(item, state) {
         : `<p><strong>Correct answer:</strong> ${esc(item.answer)}. ${esc(item.choices.find((choice) => choice.id === item.answer).text)}</p>`;
   const rationales =
     item.format === "single-select"
-      ? `<details class="choice-explanations" ${correct ? "" : "open"}><summary>Why the other choices miss</summary><ul>${CHOICE_IDS.filter(
+      ? `<details class="choice-explanations" ${correct ? "" : "open"}><summary>Why the other choices are incorrect</summary><ul>${CHOICE_IDS.filter(
           (id) => id !== item.answer,
         )
           .map(
@@ -800,15 +800,15 @@ export function itemView(
   const instruction =
     mode === "test"
       ? item.format === "grid-in"
-        ? "Type your answer. You can change it until you submit."
-        : "Choose an answer. You can change it until you submit."
+        ? "Enter your answer. You may change it until you submit."
+        : "Select an answer. You may change it until you submit."
       : checked
         ? "Read the explanation, then continue."
         : item.format === "grid-in"
-          ? "Type your answer, then check it."
+          ? "Enter your answer, and then check it."
           : instant
-            ? "Tap an answer to check it."
-            : "Choose an answer, then check it.";
+            ? "Select an answer to check it."
+            : "Select an answer, and then check it.";
   // A tap already checks a choice. The button is for the keyboard and for typed answers.
   const checkButton =
     instant && item.format !== "grid-in" && !canCheck

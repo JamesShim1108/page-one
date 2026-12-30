@@ -26,7 +26,7 @@ export const bank = build("1.4", [
     ],
     "B",
     "Salt water contains water molecules and dissolved ions in proportions that can vary.",
-    "A compound has two elements but only one kind of particle.",
+    "A compound has two elements but only one type of particle.",
   ),
   question(
     "mixtures-vary",
@@ -68,7 +68,7 @@ export const bank = build("1.4", [
     "between-two-values",
     4,
     "medium",
-    "Sample M contains only CuO and Cu₂O. Based on the table, which statement is correct?",
+    "Sample M contains only CuO and Cu₂O. Based on the table, which of the following statements is correct?",
     [
       [
         "It is mostly CuO by mass.",
@@ -135,7 +135,7 @@ export const bank = build("1.4", [
     ],
     "C",
     "Chlorine from MgCl₂ would be counted as if it came from NaCl.",
-    "The method measures chlorine and not sodium, so look for the impurity with chlorine.",
+    "The method measures chlorine rather than sodium, so look for the impurity with chlorine.",
   ),
   question(
     "between-two-values",
@@ -150,7 +150,7 @@ export const bank = build("1.4", [
     ],
     "B",
     "Let f be the fraction of NaCl: 60.7f + 47.6(1 − f) = 57.4. Then 13.1f = 9.8, and f = 0.75.",
-    "57.4 is closer to 60.7, so there has to be more NaCl than KCl.",
+    "57.4 is closer to 60.7, so there must be more NaCl than KCl.",
   ),
   question(
     "purity",
@@ -158,7 +158,7 @@ export const bank = build("1.4", [
     "hard",
     "A 5.00 g tablet contains some aspirin, C₉H₈O₄ (180.16 g/mol), and a filler that has no carbon. Analysis finds 1.80 g of C. What is the mass of aspirin in the tablet? (C 12.01 g/mol)",
     [
-      ["1.80 g", "This is the mass of carbon and not of aspirin."],
+      ["1.80 g", "This is the mass of carbon rather than of aspirin."],
       ["3.00 g", null],
       ["1.08 g", "This multiplies by the fraction of carbon instead of dividing by it."],
       ["4.50 g", "This is 90% of the tablet and does not follow from the data."],

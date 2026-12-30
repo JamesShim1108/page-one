@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -223,7 +223,7 @@
       "concept": "processes",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "What is the main source of energy for the water cycle?",
+      "prompt": "What is the primary source of energy for the water cycle?",
       "choices": [
         "Wind",
         "Ocean currents",
@@ -233,7 +233,7 @@
       "correctAnswer": 2,
       "explanation": "Solar energy evaporates water, which starts its movement through the cycle.",
       "choiceExplanations": [
-        "Wind moves water vapor, but the sun powers the wind too.",
+        "Wind moves water vapor, but the sun powers the wind as well.",
         "Currents move water but are not the main energy source.",
         "Solar energy evaporates water, which starts its movement through the cycle.",
         "It has no role in moving water."
@@ -283,7 +283,7 @@
       "concept": "land-use",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Based on the table, which statement is correct?",
+      "prompt": "Based on the table, which of the following statements is correct?",
       "choices": [
         "The city received less rain than the forest did, so it had less infiltration.",
         "The forest lost more water to runoff than the city did.",
@@ -466,12 +466,12 @@
       "explanation": "1,400 × 0.025 = 35 million km³ of fresh water, and 35 × 0.01 = 0.35 million km³.",
       "choiceExplanations": [
         "This is all of the fresh water.",
-        "This is 1% of all water and not 1% of the fresh water.",
+        "This is 1% of all water rather than 1% of the fresh water.",
         "This takes 10% of the fresh water instead of 1%.",
         "1,400 × 0.025 = 35 million km³ of fresh water, and 35 × 0.01 = 0.35 million km³."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The second percentage applies to the fresh water and not to the total.",
+      "distinguisher": "The second percentage applies to the fresh water rather than to the total.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -497,7 +497,7 @@
       "choiceExplanations": [
         "Removing water lowers the water table.",
         "If more water leaves than enters a reservoir, it shrinks. Groundwater can take a very long time to refill.",
-        "Water is moved to another reservoir and not destroyed.",
+        "Water is moved to another reservoir rather than destroyed.",
         "Rainfall does not respond to pumping in this way."
       ],
       "nearMissIndex": 2,

@@ -53,7 +53,7 @@ export const bank = topicBank("6.5", [
       ],
       ["Meat became more expensive for families in Eastern cities", "It became cheaper."],
     ],
-    "Dressed beef took up less space than live cattle and stayed fresh on the way.",
+    "Dressed beef took up less space than live cattle and remained fresh on the way.",
     "The local butchers choice is close because they were affected, but the change hurt them.",
     { r: "causation" },
   ),
@@ -139,11 +139,11 @@ export const bank = topicBank("6.5", [
       ],
       [
         "The first telephones were sold mostly in cities",
-        "This shows where they were used and not what they did.",
+        "This shows where they were used rather than what they did.",
       ],
       [
         "Newspapers printed stories about new inventions",
-        "This shows interest and not an effect on business.",
+        "This shows interest rather than an effect on business.",
       ],
     ],
     "Managers could follow prices and orders over long distances.",

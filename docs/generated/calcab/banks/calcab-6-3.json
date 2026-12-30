@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.",
     "quizzes": [
       {
         "id": "calcab-6-practice",
@@ -256,7 +256,7 @@
         "This is only the last term, from k = 3.",
         "This doubles 1 + 2 + 3 but adds 1 only once.",
         "The terms are 3, 5, and 7, and their sum is 15.",
-        "This leaves out the last term. The top number, 3, is included."
+        "This omits the last term. The top number, 3, is included."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The +1 is inside the parentheses, so it is added for every k.",
@@ -281,9 +281,9 @@
         "The slope of the line from (a, f(a)) to (b, f(b))"
       ],
       "correctAnswer": 0,
-      "explanation": "The definite integral is defined as this limit. For a continuous function, every kind of Riemann sum approaches it.",
+      "explanation": "The definite integral is defined as this limit. For a continuous function, every type of Riemann sum approaches it.",
       "choiceExplanations": [
-        "The definite integral is defined as this limit. For a continuous function, every kind of Riemann sum approaches it.",
+        "The definite integral is defined as this limit. For a continuous function, every type of Riemann sum approaches it.",
         "Wide strips give the poorest estimates.",
         "That is a trapezoidal sum with one trapezoid.",
         "That is the average rate of change."
@@ -345,7 +345,7 @@
       "choiceExplanations": [
         "The 5 is the length of the interval, so b = 2 + 5.",
         "The width is 5/n, so b − a = 5. The input 2 + 5k/n starts at a = 2, so b = 7, and the function cubes its input.",
-        "If the interval starts at 0, the function has to be (2 + x)³.",
+        "If the interval starts at 0, the function must be (2 + x)³.",
         "The 5 in 5/n is already used up by the width."
       ],
       "nearMissIndex": 0,
@@ -433,7 +433,7 @@
       "correctAnswer": 3,
       "explanation": "The width 2/n gives an interval of length 2. If x = 2k/n, then x runs from 0 to 2 and the function is 1/(3 + x). This equals ∫[3, 5] 1/x dx.",
       "choiceExplanations": [
-        "With x from 0 to 2, the function has to be 1/(3 + x).",
+        "With x from 0 to 2, the function must be 1/(3 + x).",
         "The right endpoint is 3 + 2, not 2.",
         "The 3 is counted twice here: in the interval and in the function.",
         "The width 2/n gives an interval of length 2. If x = 2k/n, then x runs from 0 to 2 and the function is 1/(3 + x). This equals ∫[3, 5] 1/x dx."

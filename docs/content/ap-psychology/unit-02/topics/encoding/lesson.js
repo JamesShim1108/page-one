@@ -74,7 +74,7 @@ export const lesson = build("2.4", {
         "The serial position effect is the tendency to remember the first and last items in a list better than those in the middle.",
         {
           type: "graph",
-          caption: "The serial position effect (invented data for practice)",
+          caption: "The serial position effect (hypothetical data)",
           alt: "A U-shaped curve. Recall is about 80% for the first item in a 15-item list, falls to about 30% in the middle, and rises to about 90% for the last item.",
           window: { x: [0, 16], y: [0, 100] },
           axisLabels: { x: "position", y: "% recalled" },

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -361,7 +361,7 @@
         "Less land for the animals and faster growth lower the cost of each kilogram."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about land and time.",
+      "distinguisher": "Consider land and time.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -435,7 +435,7 @@
       "concept": "energy",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement do the data support?",
+      "prompt": "Which of the following statements do the data support?",
       "choices": [
         "Chicken uses more land than beef does.",
         "Beans use no water.",
@@ -510,7 +510,7 @@
         "This is the saving for 100 g.",
         "For each 100 g, the saving is 730 − 200 = 530 L. 2,000 g is 20 × 100 g, so 20 × 530 = 10,600 L.",
         "This is the water that the beef uses. Subtract the water for the beans.",
-        "Check the units. The table is for each 100 g and not for each gram."
+        "Check the units. The table is for each 100 g rather than for each gram."
       ],
       "nearMissIndex": 2,
       "distinguisher": "How many groups of 100 g are there in 2,000 g?",
@@ -593,7 +593,7 @@
       "choices": [
         "Moving the herd between pastures",
         "Removing the grass and planting nothing",
-        "Giving the whole herd antibiotics",
+        "Giving the entire herd antibiotics",
         "Letting the herd graze on one field all year"
       ],
       "correctAnswer": 0,
@@ -601,7 +601,7 @@
       "choiceExplanations": [
         "This is rotational grazing. Each pasture has time to grow back.",
         "Bare soil would erode.",
-        "This affects disease and not grass.",
+        "This affects disease rather than grass.",
         "The grass would have no time to recover."
       ],
       "nearMissIndex": 3,

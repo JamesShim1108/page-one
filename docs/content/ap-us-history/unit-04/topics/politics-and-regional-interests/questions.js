@@ -95,7 +95,7 @@ export const bank = topicBank("4.3", [
     wrong: [
       [
         "Admitting Missouri as a free state and Maine as a slave state, with slavery banned in the entire Louisiana Purchase",
-        "Missouri entered as a slave state and Maine as a free state, and slavery stayed legal south of 36°30′.",
+        "Missouri entered as a slave state and Maine as a free state, and slavery remained legal south of 36°30′.",
       ],
       [
         "Letting the settlers of each territory vote on whether to allow slavery within their borders",
@@ -107,7 +107,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The compromise kept the Senate balanced and drew a line at 36°30′ across the rest of the Louisiana Purchase.",
-    d: "The all-free choice is close because the compromise did ban slavery in most of the northern territory, but not in Missouri and not in the south.",
+    d: "The all-free choice is close because the compromise did ban slavery in most of the northern territory, but not in Missouri rather than in the south.",
   },
   {
     id: "q05",
@@ -122,7 +122,7 @@ export const bank = topicBank("4.3", [
     wrong: [
       [
         "The sections disagreed over whether the Constitution allowed Congress to create new states in the West",
-        "The dispute concerned slavery and not the power to admit states.",
+        "The dispute concerned slavery rather than the power to admit states.",
       ],
       [
         "Missouri's settlers had refused to accept the authority of the Constitution and Congress",
@@ -227,7 +227,7 @@ export const bank = topicBank("4.3", [
     wrong: [
       [
         "Congress banned slavery throughout the whole of the Louisiana Purchase",
-        "The table says slavery stayed legal south of 36°30′ and in Missouri.",
+        "The table says slavery remained legal south of 36°30′ and in Missouri.",
       ],
       [
         "Congress admitted Missouri as a free state to please the Northern representatives",
@@ -250,7 +250,7 @@ export const bank = topicBank("4.3", [
     kc: ["KC-4.3.II.C"],
     q: "Which of the following was a short-term effect of the provisions listed in the table?",
     right:
-      "The immediate dispute ended, and the number of free and slave states stayed equal",
+      "The immediate dispute ended, and the number of free and slave states remained equal",
     at: 0,
     wrong: [
       [
@@ -282,7 +282,7 @@ export const bank = topicBank("4.3", [
     wrong: [
       [
         "The Supreme Court's decision in Gibbons v. Ogden, which strengthened federal power over commerce",
-        "That decision concerned steamboat monopolies and not slavery.",
+        "That decision concerned steamboat monopolies rather than slavery.",
       ],
       [
         "The debate over whether to renew the charter of the Second Bank of the United States",

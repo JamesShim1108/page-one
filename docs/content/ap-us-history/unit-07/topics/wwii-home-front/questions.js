@@ -14,10 +14,10 @@ export const bank = topicBank("7.12", [
     1,
     "Government spending and hiring for World War II",
     [
-      ["The return of the gold standard", "This did not take place."],
+      ["The return of the gold standard", "This did not occur."],
       [
         "The first hundred days of the New Deal",
-        "Unemployment stayed high for years after.",
+        "Unemployment remained high for years after.",
       ],
       ["The rise in stock prices during 1929", "This came before the Depression."],
     ],
@@ -36,21 +36,21 @@ export const bank = topicBank("7.12", [
         "It was the only industry in the world that made airplanes",
         "Several nations made them.",
       ],
-      ["It had been moved to Britain for safety", "It stayed at home."],
+      ["It had been moved to Britain for safety", "It remained at home."],
       [
         "It had stopped making tanks in order to make goods for families",
         "It did the opposite.",
       ],
     ],
     "The Soviet Union and Britain both received large amounts of American goods.",
-    "The airplanes choice is close because the United States did make more planes than any other nation, but others made them too.",
+    "The airplanes choice is close because the United States did make more planes than any other nation, but others made them as well.",
     { r: "causation" },
   ),
   mc(
     "q03",
     "opportunity",
     "1.B",
-    "Which statement best describes the effect of the war on women’s work?",
+    "Which of the following statements best describes the effect of the war on women’s work?",
     0,
     "Millions took factory jobs, but many were expected to leave them afterward",
     [
@@ -61,7 +61,7 @@ export const bank = topicBank("7.12", [
       ],
       [
         "Women won equal pay by law in every industry, and most kept their jobs after 1945",
-        "Pay stayed unequal, and many lost their jobs.",
+        "Pay remained unequal, and many lost their jobs.",
       ],
     ],
     "The government’s posters asked women to help “for the duration.”",
@@ -110,7 +110,7 @@ export const bank = topicBank("7.12", [
     "q06",
     "incarceration",
     "1.B",
-    "Which statement about the incarceration of Japanese Americans is most accurate?",
+    "Which of the following statements about the incarceration of Japanese Americans is most accurate?",
     3,
     "Most of those held were citizens of the United States",
     [

@@ -159,7 +159,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Lewis and Clark mapped routes, gathered information about land and peoples, and strengthened American claims in the Northwest.",
-    d: "The settlements choice is close because the expedition built winter camps, but its purpose was to explore and not to settle.",
+    d: "The settlements choice is close because the expedition built winter camps, but its purpose was to explore rather than to settle.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("4.2", [
       ],
       [
         "Both parties favored joining Britain in a war against France to protect American trade",
-        "The parties disagreed about Britain and France, and the nation stayed neutral.",
+        "The parties disagreed about Britain and France, and the nation remained neutral.",
       ],
     ],
     why: "The parties that formed in the 1790s over federal power and the French Revolution continued to debate those matters in the early 1800s.",
@@ -283,7 +283,7 @@ export const bank = topicBank("4.2", [
       ],
       [
         "The Treaty of Alliance with France that Congress had approved during the Revolution",
-        "That alliance was the kind of entanglement leaders now wished to avoid.",
+        "That alliance was the type of entanglement leaders now wished to avoid.",
       ],
       [
         "A plan to join the Holy Alliance of European monarchies in order to protect trade",

@@ -17,10 +17,10 @@ export const bank = build("3.9", [
     "observational-learning",
     1,
     "easy",
-    "Nia learns to use chopsticks by watching her friend. What is this an example of?",
+    "Nia learns to use chopsticks by watching her friend. Of which concept is this an example?",
     [
       ["Classical conditioning", "No signal is paired with another stimulus."],
-      ["Latent learning", "She uses the skill right away, and she had a model to copy."],
+      ["Latent learning", "She uses the skill immediately, and she had a model to copy."],
       ["Observational learning", null],
       ["Insight learning", "The solution did not appear suddenly in her mind."],
     ],
@@ -32,7 +32,7 @@ export const bank = build("3.9", [
     "cognitive-learning",
     1,
     "easy",
-    "After an hour without progress on a puzzle, Hal suddenly sees the whole solution. What does this show?",
+    "After an hour without progress on a puzzle, Hal suddenly sees the entire solution. What does this demonstrate?",
     [
       ["Insight learning", null],
       ["Shaping", "No one rewarded small steps toward the solution."],
@@ -62,13 +62,13 @@ export const bank = build("3.9", [
     ],
     "C",
     "It is a picture in the mind of how a place is laid out.",
-    "Cognitive means mental. The map is in the head and not on paper.",
+    "Cognitive means mental. The map is in the head rather than on paper.",
   ),
   question(
     "observational-learning",
     1,
     "medium",
-    "Jun sees his brother lose his phone for a week after lying. Jun decides to tell the truth about a broken lamp. What does this show?",
+    "Jun sees his brother lose his phone for a week after lying. Jun decides to tell the truth about a broken lamp. What does this demonstrate?",
     [
       [
         "Negative punishment of Jun",
@@ -80,7 +80,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "Jun changes his behavior because of what happened to someone else.",
-    "Ask who received the consequence. It was the brother and not Jun.",
+    "Determine who received the consequence. It was the brother rather than Jun.",
   ),
   question(
     "cognitive-learning",
@@ -104,7 +104,7 @@ export const bank = build("3.9", [
     ],
     "B",
     "Its errors dropped from 8 to 2 as soon as there was food, so it must have learned the maze earlier.",
-    "Look for a sudden drop when the reward begins.",
+    "Identify a sudden drop when the reward begins.",
     maze,
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("3.9", [
       ["It shows how rats behave when no reward is ever given.", null],
       [
         "It proves that rats cannot learn without food.",
-        "The other group shows that learning took place without food.",
+        "The other group shows that learning occurred without food.",
       ],
       [
         "It gives the food group more rats to compete with.",
@@ -129,7 +129,7 @@ export const bank = build("3.9", [
     ],
     "B",
     "It is a comparison group. Without it, the drop on day 12 might be explained by practice alone.",
-    "Ask what would be unclear if the group were missing.",
+    "Determine what would be unclear if the group were missing.",
     maze,
   ),
   question(
@@ -148,7 +148,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "A model who is similar, and whose behavior leads to something good, is more likely to be copied.",
-    "Look for two things: similarity, and a good result.",
+    "Identify two things: similarity, and a good result.",
   ),
   question(
     "cognitive-learning",
@@ -169,7 +169,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "She learned the route earlier, but the learning did not show until she needed it.",
-    "Ask when the learning happened and when it was used. A gap between the two points to latent learning.",
+    "Determine when the learning happened and when it was used. A gap between the two points to latent learning.",
   ),
   question(
     "observational-learning",
@@ -185,7 +185,7 @@ export const bank = build("3.9", [
       ["Children open a box after many tries.", "This suggests trial and error."],
       [
         "Children who are older open a box faster.",
-        "This is about age and not about how they learned.",
+        "This concerns age rather than how they learned.",
       ],
     ],
     "C",
@@ -214,6 +214,6 @@ export const bank = build("3.9", [
     ],
     "A",
     "Rats that explored without food later showed that they knew the maze, so they had learned without reinforcement.",
-    "A reward can affect whether learning is shown. The claim was about whether learning happens at all.",
+    "A reward can affect whether learning is shown. The claim was about whether learning occurs at all.",
   ),
 ]);

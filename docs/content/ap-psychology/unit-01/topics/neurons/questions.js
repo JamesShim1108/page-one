@@ -38,7 +38,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "Once threshold is reached, a neuron fires at full strength no matter how strong the stimulus was.",
-    "Intensity is coded by how many neurons fire and how often, not by bigger signals.",
+    "Intensity is coded by how many neurons fire and how often, not by larger signals.",
   ),
   question(
     "neurons-and-glia",
@@ -116,7 +116,7 @@ export const bank = build("1.3", [
     "drugs",
     3,
     "medium",
-    "Which conclusion is best supported by the data in the table?",
+    "Which of the following conclusions is best supported by the data in the table?",
     [
       [
         "Caffeine raises reaction time because it is a depressant",
@@ -127,7 +127,7 @@ export const bank = build("1.3", [
         "Averages do not describe every person in each group.",
       ],
       [
-        "Drinking any kind of coffee speeds up reactions",
+        "Drinking any type of coffee speeds up reactions",
         "Both groups drank coffee, and only one was faster.",
       ],
       ["Caffeine led to faster reactions on average", null],
@@ -180,7 +180,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "Myelin speeds messages along the axon. Damage to it, as in multiple sclerosis, slows or stops them.",
-    "Ask where the damage is: along the axon (multiple sclerosis) or at the muscle (myasthenia gravis).",
+    "Determine where the damage is: along the axon (multiple sclerosis) or at the muscle (myasthenia gravis).",
   ),
   question(
     "drugs",
@@ -199,7 +199,7 @@ export const bank = build("1.3", [
       ["Tolerance, then withdrawal", null],
       [
         "Tolerance, then reuptake",
-        "Reuptake happens in every synapse. A headache after stopping is a withdrawal symptom.",
+        "Reuptake occurs in every synapse. A headache after stopping is a withdrawal symptom.",
       ],
     ],
     "A",

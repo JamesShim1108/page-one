@@ -19,7 +19,7 @@ export const items = [
     acceptedAnswers: ["18"],
     compute: "12 / 3 - (2 - 4 * 12 / 3)",
     explanation:
-      "The left side is 3ax − 4a + 2. Matching the x-terms gives 3a = 12, so a = 4. Matching the constants gives b = −16 + 2 = −14. So a − b = 4 − (−14) = 18.",
+      "The left side is 3ax − 4a + 2. Matching the x-terms gives 3a = 12, so a = 4. Matching the constants gives b = −16 + 2 = −14. Therefore, a − b = 4 − (−14) = 18.",
   }),
   typed("003", "linear-equations-two", "easy", {
     stem: "What is the x-coordinate of the x-intercept of the graph of 4x − 3y = 24 in the xy-plane?",
@@ -56,7 +56,7 @@ export const items = [
     options: [
       [
         "The plant’s predicted height, in centimeters, on the day that it is planted",
-        "The function starts at d = 10 and not at d = 0.",
+        "The function starts at d = 10 rather than at d = 0.",
       ],
       ["The plant’s predicted height, in centimeters, 10 days after it is planted", null],
       [
@@ -65,7 +65,7 @@ export const items = [
       ],
       [
         "The number of days that it takes for the plant to begin to grow",
-        "The 15 is a height and not a number of days.",
+        "The 15 is a height rather than a number of days.",
       ],
     ],
     near: "A",
@@ -123,7 +123,7 @@ export const items = [
     acceptedAnswers: ["58.5", "117/2"],
     compute: "R(65 * 9, 10)",
     explanation:
-      "A square yard is 3 feet by 3 feet, or 9 square feet. So the area is 6.5(9) = 58.5 square feet.",
+      "A square yard is 3 feet by 3 feet, or 9 square feet. Therefore, the area is 6.5(9) = 58.5 square feet.",
   }),
   typed("012", "ratios-rates", "hard", {
     stem: "On a map, 1 centimeter represents 4 kilometers. A lake covers an area of 6 square centimeters on the map. What is the actual area of the lake, in square kilometers?",
@@ -338,7 +338,7 @@ export const items = [
     acceptedAnswers: ["6"],
     compute: "6 / (3 - 2)",
     explanation:
-      "A square root is a power of 1/2, and a cube root is a power of 1/3. To divide, subtract the exponents: 1/2 − 1/3 = 1/6. So the expression is the sixth root of x, and n = 6.",
+      "A square root is a power of 1/2, and a cube root is a power of 1/3. To divide, subtract the exponents: 1/2 − 1/3 = 1/6. Therefore, the expression is the sixth root of x, and n = 6.",
   }),
   typed("027", "equivalent-expressions", "hard", {
     stem: "The expression 2x + 5 is a factor of 6x² + kx − 10, where k is a constant. What is the value of k?",
@@ -377,7 +377,7 @@ export const items = [
     acceptedAnswers: ["-4"],
     compute: "-Math.sqrt(16)",
     explanation:
-      "Multiplying by x − 4 gives x² = 16, so x is 4 or −4. But x = 4 makes the denominators 0, so the only solution is −4.",
+      "Multiplying by x − 4 gives x² = 16, so x is 4 or −4. However, x = 4 makes the denominators 0, so the only solution is −4.",
   }),
   typed("031", "nonlinear-equations", "medium", {
     stem: "y = x² + 2\ny = 6x − 6\n\nThe graphs of the equations in the given system intersect at two points in the xy-plane. What is the greater of the y-coordinates of the two points?",
@@ -548,7 +548,7 @@ export const items = [
       ["3/4", "This is tan P, 6/8."],
       ["4/5", "This is cos P, 8/10."],
       ["3/5", null],
-      ["5/3", "This is upside down, and a sine is never greater than 1."],
+      ["5/3", "This is inverted, and a sine is never greater than 1."],
     ],
     near: "B",
     values: ["R(6, 10)", ["R(3, 4)", "R(4, 5)", "R(3, 5)", "R(5, 3)"]],

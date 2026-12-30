@@ -24,7 +24,7 @@ export const bank = build("3.3", [
       ["To keep its reactions from ever starting", "A cell depends on its reactions."],
       [
         "To turn all of its proteins into heat",
-        "Heat is given off, and it is not the aim.",
+        "Heat is released, and it is not the aim.",
       ],
       ["To make energy out of nothing", "Energy cannot be created."],
     ],
@@ -39,7 +39,7 @@ export const bank = build("3.3", [
     "What happens when ATP becomes ADP?",
     [
       ["A phosphate is added, and energy is stored.", "This is how ATP is made."],
-      ["A sugar is removed, and energy is stored.", "The sugar stays in place."],
+      ["A sugar is removed, and energy is stored.", "The sugar remains in place."],
       ["A phosphate is removed, and energy is released.", null],
       ["An amino acid is removed, and energy is released.", "ATP has no amino acids."],
     ],
@@ -63,13 +63,13 @@ export const bank = build("3.3", [
     ],
     "B",
     "The steps form a chain.",
-    "Think of an assembly line.",
+    "Consider an assembly line.",
   ),
   question(
     "coupling",
     6,
     "medium",
-    "Joining two amino acids needs energy. How can a cell make this happen?",
+    "Joining two amino acids needs energy. How can a cell accomplish this?",
     [
       [
         "By waiting until the amino acids gain energy by themselves",
@@ -87,7 +87,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "ATP breakdown releases more energy than the joining needs, so the two together can go forward.",
-    "What kind of reaction could pay for it?",
+    "What type of reaction could pay for it?",
   ),
   question(
     "pathways",
@@ -133,7 +133,7 @@ export const bank = build("3.3", [
     "pathways",
     6,
     "hard",
-    "Glycolysis takes place in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
+    "Glycolysis occurs in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
     [
       ["It arose very early, before the major groups of life split apart.", null],
       [
@@ -168,7 +168,7 @@ export const bank = build("3.3", [
         "Only 14 are needed there.",
       ],
       [
-        "17 more units have to be supplied before either can go.",
+        "17 more units must be supplied before either can go.",
         "Reaction 2 releases more than enough.",
       ],
       ["17 units are left over, and much of this is lost as heat.", null],

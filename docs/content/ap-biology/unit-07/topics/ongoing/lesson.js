@@ -75,7 +75,7 @@ export const lesson = build("7.8", {
       [
         "If you know how selection works, you can slow it down. Use antibiotics only when they are needed. Use two drugs at once, since few bacteria resist both. Leave part of a field unsprayed, so that insects without resistance go on breeding.",
         table(
-          "A question for an investigation (made up for practice)",
+          "A question for an investigation (hypothetical data)",
           ["Year", "Prescriptions per 100 patients", "Resistant infections"],
           [
             ["2000", "10", "2%"],

@@ -36,7 +36,7 @@ export const bank = {
         "No such general rule existed; converts joined Muslim worship.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Ask what else, besides religion, determined status.",
+      distinguisher: "Determine what else, besides religion, determined status.",
     },
     {
       id: "world-1-3-q2",
@@ -99,7 +99,7 @@ export const bank = {
       choiceExplanations: [
         "Sufis traveled with or after armies at times, but both spread mainly through teachers and communities.",
         "Some Bhakti teachers criticized caste, but neither movement abolished hierarchy.",
-        "Bhakti stayed within Hindu traditions and Sufism within Islam.",
+        "Bhakti remained within Hindu traditions and Sufism within Islam.",
         "Each stressed a direct, devotional relationship with the divine and reached people beyond religious specialists.",
       ],
       nearMissIndex: 1,

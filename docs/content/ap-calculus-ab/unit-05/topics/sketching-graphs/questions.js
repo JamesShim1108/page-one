@@ -151,7 +151,7 @@ export const bank = build("5.8", [
     ],
     "A",
     "f has a corner at 1. The slope is 2 on the left and −1 on the right.",
-    "f has a maximum at 1, but f′(1) is undefined and not 0.",
+    "f has a maximum at 1, but f′(1) is undefined rather than 0.",
   ),
   question(
     "from-f-to-f-prime",

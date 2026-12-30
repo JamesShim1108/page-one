@@ -141,7 +141,7 @@ export const writingQuizzes = [
     alternate:
       "In (c), you can also write A in terms of r and use dr/dt = dh/dt, because r = h at every moment.",
     errors: [
-      "Treating r as a constant in part (b), which leaves out part of the derivative.",
+      "Treating r as a constant in part (b), which omits part of the derivative.",
       "Substituting h = 2 before differentiating.",
       "Leaving the units out of part (b).",
       "Saying “overestimate because h is increasing” in part (d). What matters is that the rate is decreasing.",

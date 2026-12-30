@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -315,7 +315,7 @@
       "concept": "idea",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which statement describes sustainability?",
+      "prompt": "Which of the following statements describes sustainability?",
       "choices": [
         "Using resources as fast as possible before they run out",
         "Using resources without depleting them",
@@ -348,17 +348,17 @@
       "prompt": "What is the sustainable yield of a resource?",
       "choices": [
         "The price of the resource when it becomes scarce",
-        "The largest amount that can be taken in one year",
+        "The largest amount that can be absorbed one year",
         "The amount that is wasted during harvest",
         "The amount that can be taken without reducing the supply"
       ],
       "correctAnswer": 3,
-      "explanation": "If you take only what is added each year, the supply stays the same.",
+      "explanation": "If you take only what is added each year, the supply remains the same.",
       "choiceExplanations": [
-        "This is about markets.",
-        "This could use up the whole supply.",
+        "This concerns markets.",
+        "This could use up the entire supply.",
         "Yield is what is taken for use.",
-        "If you take only what is added each year, the supply stays the same."
+        "If you take only what is added each year, the supply remains the same."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Compare it to living on the interest from savings.",
@@ -416,12 +416,12 @@
       "explanation": "A falling water table means that people take groundwater faster than it is refilled.",
       "choiceExplanations": [
         "This is a good sign.",
-        "This is a good sign too.",
+        "This is a good sign as well.",
         "A falling water table means that people take groundwater faster than it is refilled.",
         "This means that the supply is increasing."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a supply that is shrinking.",
+      "distinguisher": "Identify a supply that is shrinking.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -509,8 +509,8 @@
       "choiceExplanations": [
         "This adds the difference and should subtract it.",
         "50,310 + 1,510 − 2,100 = 49,720 m³.",
-        "This leaves out the growth.",
-        "This leaves out the harvest."
+        "This omits the growth.",
+        "This omits the harvest."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Start with the amount for 2023, add the growth, and subtract the harvest.",
@@ -567,11 +567,11 @@
         "89,600 fish"
       ],
       "correctAnswer": 2,
-      "explanation": "80,000 × 0.12 = 9,600. If people catch this many, the population stays at 80,000.",
+      "explanation": "80,000 × 0.12 = 9,600. If people catch this many, the population remains at 80,000.",
       "choiceExplanations": [
         "Check the decimal. 12% is 0.12.",
         "This is the number that would be left if 12% were taken.",
-        "80,000 × 0.12 = 9,600. If people catch this many, the population stays at 80,000.",
+        "80,000 × 0.12 = 9,600. If people catch this many, the population remains at 80,000.",
         "This is the population after a year of growth."
       ],
       "nearMissIndex": 0,

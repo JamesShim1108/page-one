@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -528,11 +528,11 @@
     "commonErrors": [
       "Adding 40 and 45 to check for a sample of 30. Check each sample by itself.",
       "Interpreting the interval as the time of 95% of the trips.",
-      "Leaving out the order of subtraction, so that no one knows which line is slower.",
+      "Omitting the order of subtraction, so that no one knows which line is slower.",
       "Writing “twice as large” in (f). Twice the sample divides the margin of error by only √2."
     ],
     "title": "Two bus lines",
     "headline": "Estimate a difference between two means, and use it to judge a claim.",
-    "prompt": "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are made up for practice.)"
+    "prompt": "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are hypothetical.)"
   }
 }

@@ -48,7 +48,7 @@ export const bank = topicBank("8.3", [
     "q03",
     "hunting",
     "1.B",
-    "Which statement best describes the search for Communists in government before McCarthy?",
+    "Which of the following statements best describes the search for Communists in government before McCarthy?",
     0,
     "It had already begun, under a loyalty program set up by President Truman",
     [
@@ -81,7 +81,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "Ten of them, called the Hollywood Ten, also went to prison.",
-    "The Soviet Union choice is close because critics told such people to “go back to Russia,” but this was an insult and not a policy.",
+    "The Soviet Union choice is close because critics told such people to “go back to Russia,” but this was an insult rather than a policy.",
     { r: "causation" },
   ),
   mc(
@@ -116,7 +116,7 @@ export const bank = topicBank("8.3", [
         "Neither ended this way.",
       ],
       [
-        "took place while the United States and the Soviet Union were allies",
+        "occurred while the United States and the Soviet Union were allies",
         "This was the case in neither.",
       ],
     ],
@@ -154,16 +154,13 @@ export const bank = topicBank("8.3", [
     "4.B",
     "Some opponents of the civil rights movement called its leaders Communists. This shows that",
     2,
-    "the Red Scare could be used against other kinds of change",
+    "the Red Scare could be used against other types of change",
     [
       [
         "the movement was run by the Soviet government",
         "There was no evidence for this.",
       ],
-      [
-        "the two issues had nothing to do with each other",
-        "The charge itself links them.",
-      ],
+      ["the two issues did not relate to each other", "The charge itself links them."],
       [
         "most Black Americans had joined the Communist Party in the 1930s",
         "Very few had.",

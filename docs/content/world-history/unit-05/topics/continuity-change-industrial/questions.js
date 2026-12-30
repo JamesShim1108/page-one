@@ -36,7 +36,8 @@ export const bank = {
       concept: "industrial-change",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about the period 1750 to 1900 is most defensible?",
+      prompt:
+        "Which of the following claims about the period 1750 to 1900 is most defensible?",
       choices: [
         "Political rights expanded equally for everyone",
         "Political rights shrank everywhere as monarchs regained power",

@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "description": "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
     "quizzes": [
       {
         "id": "phys1-8-practice",
@@ -233,18 +233,18 @@
       "concept": "density",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "You pour half of the water out of a bottle. What happens to the density of the water that is left?",
+      "prompt": "Half of the water in a bottle is poured out. What happens to the density of the remaining water?",
       "choices": [
         "It falls to half.",
         "It doubles.",
         "It depends on the shape of the bottle.",
-        "It stays the same."
+        "It remains the same."
       ],
       "correctAnswer": 3,
       "explanation": "Half of the mass in half of the volume gives the same ratio.",
       "choiceExplanations": [
         "The volume falls to half as well.",
-        "Both the mass and the volume get smaller by the same factor.",
+        "Both the mass and the volume become smaller by the same factor.",
         "Density is mass per volume, whatever the shape.",
         "Half of the mass in half of the volume gives the same ratio."
       ],
@@ -275,7 +275,7 @@
       "choiceExplanations": [
         "In a solid, the interactions hold each particle in place. In a liquid, neighbors can change places.",
         "They do. That is why a liquid holds together.",
-        "The particles are the same kind of atoms and molecules.",
+        "The particles are the same type of atoms and molecules.",
         "In both, the particles are close together. A gas is different."
       ],
       "nearMissIndex": 2,
@@ -293,7 +293,7 @@
       "concept": "ideal",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Which statement describes an ideal fluid?",
+      "prompt": "Which of the following statements describes an ideal fluid?",
       "choices": [
         "It can be compressed, and it flows without friction.",
         "It cannot be compressed, and it is very sticky.",
@@ -369,7 +369,7 @@
         "Sand flows a little like a fluid, but each grain is a solid."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a solid in each list.",
+      "distinguisher": "Identify a solid in each list.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -463,7 +463,7 @@
       "concept": "density",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "You mix 1 liter of a liquid with a density of 800 kg/m³ with 3 liters of a liquid with a density of 1,000 kg/m³. The volumes add. What is the density of the mixture?",
+      "prompt": "One liter of a liquid with a density of 800 kg/m³ is mixed with 3 liters of a liquid with a density of 1,000 kg/m³. Assume that the volumes are additive. What is the density of the mixture?",
       "choices": [
         "950 kg/m³",
         "1,800 kg/m³",

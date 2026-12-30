@@ -29,7 +29,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Large states favored representation by population, and small states favored equal representation for each state.",
-    d: "The reversed-plans choice is close because it uses the same terms, but it swaps which plan supported which kind of representation.",
+    d: "The reversed-plans choice is close because it uses the same terms, but it interchanges which plan supported which type of representation.",
   },
   {
     id: "q02",
@@ -55,7 +55,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The compromise gave large states representation by population in the House and small states equal votes in the Senate.",
-    d: "The reversed-houses choice is close because it names the same features, but it swaps the two houses.",
+    d: "The reversed-houses choice is close because it names the same features, but it interchanges the two houses.",
   },
   {
     id: "q03",
@@ -155,7 +155,7 @@ export const bank = topicBank("3.8", [
         "Federalists did not insist on a bill of rights before ratification.",
       ],
       [
-        "republics work best in small communities where representatives stay close to the people they serve",
+        "republics work best in small communities where representatives remain close to the people they serve",
         "This describes the Anti-Federalist view.",
       ],
     ],
@@ -175,7 +175,7 @@ export const bank = topicBank("3.8", [
     wrong: [
       [
         "The Constitution gave too much power to the states and left the national government unable to tax",
-        "This was a complaint about the Articles and not the Constitution.",
+        "This was a complaint about the Articles rather than the Constitution.",
       ],
       [
         "The Constitution made Congress a single house with one vote for each state, as the Articles had done",
@@ -268,7 +268,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The author argues that a greater variety of interests makes it less likely that a majority will share a common motive to invade others' rights.",
-    d: "The forbid-parties choice is close because it addresses faction, but the author relies on variety and not prohibition.",
+    d: "The forbid-parties choice is close because it addresses faction, but the author relies on variety rather than prohibition.",
     stim: excerpts.federalistTen,
   },
   {

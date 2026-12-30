@@ -79,7 +79,7 @@ export const bank = build("7.6", [
     "medium",
     "What is the general solution to dy/dx = y² cos x, for y ≠ 0?",
     [
-      ["y = sin x + C", "This leaves out the y²."],
+      ["y = sin x + C", "This omits the y²."],
       ["y = −1/(cos x + C)", "The integral of cos x is sin x."],
       ["1/y = sin x + C", "The integral of y⁻² is −1/y."],
       ["y = −1/(sin x + C)", null],
@@ -130,7 +130,7 @@ export const bank = build("7.6", [
       ["y = tan(ln x + C)", null],
       ["y = tan(ln x) + C", "The constant is added before you take the tangent."],
       ["y = tan(1/x + C)", "The integral of 1/x is ln x."],
-      ["y = ln x + C", "This leaves out the 1 + y²."],
+      ["y = ln x + C", "This omits the 1 + y²."],
     ],
     "C",
     "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",

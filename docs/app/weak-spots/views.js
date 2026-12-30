@@ -55,9 +55,9 @@ function workRow(row, showTopic) {
 
 function testCard({ weakCount, testCount, startActions, active }) {
   return `<section class="weak-test" aria-labelledby="weak-test-title"><h3 id="weak-test-title">Practice test</h3>
-    <p>${many(testCount, "question")}, and every one is a question that you have missed.${weakCount > testCount ? ` These are the ones that you miss most, out of ${weakCount}.` : ""} A question leaves this test when you get it right ${RIGHT_TO_LEAVE === 2 ? "twice" : `${RIGHT_TO_LEAVE} times`} in a row.</p>
+    <p>${many(testCount, "question")} that you previously missed.${weakCount > testCount ? ` These are the questions you miss most often, out of ${weakCount}.` : ""} A question is removed from this test after you answer it correctly ${RIGHT_TO_LEAVE === 2 ? "twice" : `${RIGHT_TO_LEAVE} times`} in a row.</p>
     <div class="actions">${startActions}</div>
-    ${active ? `<p>You have not finished your last one. ${link(active, "Go on with it", "text-link")}</p>` : ""}
+    ${active ? `<p>Your previous test is unfinished. ${link(active, "Continue test", "text-link")}</p>` : ""}
   </section>`;
 }
 
@@ -71,12 +71,12 @@ function panel(state) {
   if (!testCount) {
     const [title, text] = answered
       ? [
-          "Nothing to work on here",
-          "You have no missed questions left. New misses will show up here.",
+          "No areas to improve",
+          "You have no remaining missed questions. Any new ones will appear here.",
         ]
       : [
           "No answers yet",
-          "Take a quiz first. The sections that you miss will be listed here, with a practice test made from those questions.",
+          "Take a quiz first. Sections with missed questions will be listed here, along with a practice test built from those questions.",
         ];
     return `<section class="weak-panel" aria-labelledby="weak-title"><h2 id="weak-title">${heading}</h2>
       <div class="empty-state"><h2>${title}</h2><p>${text}</p>${emptyAction}</div></section>`;
@@ -88,11 +88,11 @@ function panel(state) {
     ${testCard(state)}
     ${
       shown.length
-        ? `<h3>Sections to work on</h3><ol class="weak-list">${shown.map((row) => workRow(row, !topic)).join("")}</ol>
-      ${sections.work.length > shown.length ? `<p class="muted">These are the ${shown.length} that need the most work, out of ${sections.work.length}. Open a topic to see the rest.</p>` : ""}`
+        ? `<h3>Sections to review</h3><ol class="weak-list">${shown.map((row) => workRow(row, !topic)).join("")}</ol>
+      ${sections.work.length > shown.length ? `<p class="muted">These are the ${shown.length} that most need review, out of ${sections.work.length}. Open a topic to see the rest.</p>` : ""}`
         : ""
     }
-    ${topic && sections.well.length ? `<p class="weak-rest"><strong>Going well:</strong> ${titles(sections.well)}</p>` : ""}
+    ${topic && sections.well.length ? `<p class="weak-rest"><strong>Strong areas:</strong> ${titles(sections.well)}</p>` : ""}
     ${topic && sections.untried.length ? `<p class="weak-rest"><strong>No answers yet:</strong> ${titles(sections.untried)}</p>` : ""}
   </section>`;
 }
@@ -101,10 +101,10 @@ export function weakSpotsPage(state) {
   const { scope, courses, tests, topic, notice = "" } = state;
   return `<div class="container weak-page">${breadcrumbs([
     ["Home", "/"],
-    ["Weak spots", weakSpotsPath(scope.id)],
+    ["Areas to improve", weakSpotsPath(scope.id)],
     ...(topic ? [[scope.shortTitle], [topic.code || topic.title]] : [[scope.shortTitle]]),
   ])}
-    <header class="page-intro"><h1>Weak spots</h1><p>The sections to work on most, from the questions that you miss in this browser. Practice tests here have up to ${WEAK_TEST_SIZE} questions.</p></header>
+    <header class="page-intro"><h1>Areas to improve</h1><p>The sections that most need review, based on questions missed in this browser. Practice tests here have up to ${WEAK_TEST_SIZE} questions.</p></header>
     ${notice ? `<p class="session-notice" role="status">${esc(notice)}</p>` : ""}
     ${chooser(scope, courses, tests)}
     <div class="weak-layout">${menu(state)}${panel(state)}</div>
@@ -112,4 +112,4 @@ export function weakSpotsPage(state) {
 }
 
 export const startButtons = `<button type="button" class="btn" data-weak-start="test">Start practice test ${arrow}</button>
-  <button type="button" class="btn secondary" data-weak-start="practice">See answers as you go</button>`;
+  <button type="button" class="btn secondary" data-weak-start="practice">Show answers after each question</button>`;

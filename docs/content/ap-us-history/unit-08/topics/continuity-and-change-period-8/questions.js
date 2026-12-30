@@ -6,7 +6,7 @@ export const bank = topicBank("8.15", [
     "q01",
     "at-home",
     "5.B",
-    "Which statement about civil rights between 1945 and 1980 is best supported by evidence?",
+    "Which of the following statements about civil rights between 1945 and 1980 is best supported by evidence?",
     1,
     "Legal segregation ended, but large gaps in wealth and housing remained",
     [
@@ -55,7 +55,7 @@ export const bank = topicBank("8.15", [
     "fell from a high level to a low one",
     [
       ["rose in every year", "It fell sharply after 1965."],
-      ["stayed about the same", "Polls show a great change."],
+      ["remained about the same", "Polls show a great change."],
       [
         "was low at first and then grew after the end of the war in Vietnam and the resignation of Nixon",
         "These events lowered it.",
@@ -71,10 +71,10 @@ export const bank = topicBank("8.15", [
     "3.D",
     "Which of the following would be the best thesis for an essay on how far the period from 1945 to 1980 changed American society?",
     0,
-    "Although new laws ended legal segregation and opened doors to women, prosperity stayed uneven, because the laws did not reach housing and wealth",
+    "Although new laws ended legal segregation and opened doors to women, prosperity remained uneven, because the laws did not reach housing and wealth",
     [
       [
-        "Many things changed in American society between 1945 and 1980, and many other things stayed the same as before",
+        "Many things changed in American society between 1945 and 1980, and many other things remained the same as before",
         "It could be written about any period.",
       ],
       ["The baby boom lasted from 1946 to 1964", "This is a fact."],
@@ -96,7 +96,7 @@ export const bank = topicBank("8.15", [
     "led to much larger protests at home",
     [
       ["was about a war in Asia", "Both were."],
-      ["took place during the Cold War", "Both did."],
+      ["occurred during the Cold War", "Both did."],
       [
         "was fought in a country that had been divided into a Communist north and a non-Communist south",
         "This was true of both.",

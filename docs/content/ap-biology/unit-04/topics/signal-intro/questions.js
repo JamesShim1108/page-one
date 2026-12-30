@@ -9,7 +9,7 @@ export const bank = build("4.2", [
     [
       [
         "Transduction, reception, response",
-        "The signal has to be received before it can be passed on.",
+        "The signal must be received before it can be passed on.",
       ],
       ["Response, reception, transduction", "The response comes last."],
       [
@@ -20,7 +20,7 @@ export const bank = build("4.2", [
     ],
     "C",
     "The ligand binds, the signal is passed along inside the cell, and then the cell acts.",
-    "Think of a doorbell: the button, the wire, and then the person who opens.",
+    "Consider a doorbell: the button, the wire, and then the person who opens.",
   ),
   question(
     "reception",
@@ -38,7 +38,7 @@ export const bank = build("4.2", [
     ],
     "D",
     "The new shape lets the receptor act on something inside the cell, and this starts the pathway.",
-    "Ask how news can pass through a protein that does not move.",
+    "Determine how news can pass through a protein that does not move.",
   ),
   question(
     "transduction",
@@ -51,7 +51,7 @@ export const bank = build("4.2", [
         "It removes a phosphate from another molecule.",
         "This is the job of a phosphatase.",
       ],
-      ["It carries the ligand into the cell.", "The ligand usually stays outside."],
+      ["It carries the ligand into the cell.", "The ligand usually remains outside."],
       ["It builds new receptors in the membrane.", "Ribosomes make proteins."],
     ],
     "B",
@@ -82,7 +82,7 @@ export const bank = build("4.2", [
     "medium",
     "One molecule of a hormone binds to a cell, and 10,000 molecules of glucose are released. What explains the difference in number?",
     [
-      ["The hormone is broken into thousands of pieces.", "It stays whole."],
+      ["The hormone is broken into thousands of pieces.", "It remains whole."],
       ["The hormone is used again by thousands of cells.", "This happened in one cell."],
       [
         "Each glucose molecule carries a piece of the hormone.",
@@ -92,13 +92,13 @@ export const bank = build("4.2", [
     ],
     "B",
     "This is amplification. If one enzyme switches on ten of the next, four steps can turn 1 into 10,000.",
-    "Ask what happens to the number at each step.",
+    "Determine what happens to the number at each step.",
   ),
   question(
     "reception",
     1,
     "medium",
-    "A nerve cell releases a ligand that binds to a channel in a muscle cell. The channel opens, and sodium ions rush in. What kind of receptor is this?",
+    "A nerve cell releases a ligand that binds to a channel in a muscle cell. The channel opens, and sodium ions rush in. What type of receptor is this?",
     [
       [
         "A G protein-coupled receptor",
@@ -106,7 +106,7 @@ export const bank = build("4.2", [
       ],
       ["A ligand-gated channel", null],
       ["An intracellular receptor", "The ligand binds on the surface."],
-      ["A second messenger", "This is a small molecule and not a receptor."],
+      ["A second messenger", "This is a small molecule rather than a receptor."],
     ],
     "A",
     "The ligand opens the gate, and the channel itself lets the ions through.",
@@ -116,7 +116,7 @@ export const bank = build("4.2", [
     "transduction",
     6,
     "hard",
-    "Researchers inject cAMP directly into a liver cell that has no receptors for a hormone. The cell responds as if the hormone were there. What does this show?",
+    "Researchers inject cAMP directly into a liver cell that has no receptors for a hormone. The cell responds as if the hormone were there. What does this demonstrate?",
     [
       ["cAMP acts after the receptor in the pathway.", null],
       [
@@ -129,12 +129,12 @@ export const bank = build("4.2", [
       ],
       [
         "The receptor has no role in the normal pathway.",
-        "Normally something has to start the making of cAMP.",
+        "Normally something must start the making of cAMP.",
       ],
     ],
     "D",
     "The researchers skipped the first step and started in the middle. The rest of the pathway ran, so cAMP must be downstream of the receptor.",
-    "Skipping a step does not show that the step is useless. Think about where the test began.",
+    "Skipping a step does not show that the step is useless. Consider where the test began.",
   ),
   question(
     "response",

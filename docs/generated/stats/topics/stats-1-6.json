@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -255,7 +255,7 @@
     "summary": "Shape, center, spread, and anything unusual, always in context."
   },
   "framework": null,
-  "contentRevision": "6ba477bc688a3d36",
+  "contentRevision": "7430325db164faf5",
   "lesson": {
     "schemaVersion": 1,
     "id": "stats-1-6",
@@ -339,7 +339,7 @@
           },
           {
             "type": "graph",
-            "caption": "Skewed right: prices of 40 used bikes (made up for practice)",
+            "caption": "Skewed right: prices of 40 used bikes (hypothetical data)",
             "alt": "A histogram with bins that are 50 dollars wide from 0 to 400. The counts are 9, 13, 8, 4, 3, 1, 1, and 1. The tail goes to the right.",
             "window": {
               "x": [

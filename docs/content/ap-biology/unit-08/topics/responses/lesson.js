@@ -19,7 +19,7 @@ export const lesson = build("8.1", {
       [
         "Living things respond to what is around them. A plant grows toward light. A woodlouse moves until it finds somewhere damp. A bird flies south when the days become short. You sweat. You do not have to know how each response works. You do have to say how it helps.",
         table(
-          "20 woodlice, 15 minutes (made up for practice)",
+          "20 woodlice, 15 minutes (hypothetical data)",
           ["Side of the box", "Observed", "Expected if moisture does not matter"],
           [
             ["Damp", "18", "10"],

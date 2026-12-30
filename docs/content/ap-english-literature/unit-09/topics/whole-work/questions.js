@@ -8,7 +8,7 @@ export const bank = build("9.5", [
     "event",
     7,
     "easy",
-    "The third essay often asks you to connect one part of a work to “the work as a whole.” What does this mean?",
+    "The literary argument question often asks students to connect one part of a work to “the work as a whole.” What does this mean?",
     [
       [
         "You should tell the whole of the story, so that nothing will be left out.",
@@ -32,7 +32,7 @@ export const bank = build("9.5", [
     "event",
     7,
     "easy",
-    "Which kind of scene is usually the most useful in this essay?",
+    "Which type of scene is usually the most useful in this essay?",
     [
       [
         "a scene that you find easy, because nothing much happens in it",
@@ -50,13 +50,13 @@ export const bank = build("9.5", [
     ],
     "C",
     "At a turning point, values collide, and what the characters do shows what they care about most.",
-    "Think of a door that shuts.",
+    "Consider a door that shuts.",
   ),
   question(
     "timing",
     7,
     "easy",
-    "You have forty minutes for the third essay. What is the best use of the first five?",
+    "A student has forty minutes for the literary argument essay. What is the best use of the first five minutes?",
     [
       [
         "to choose the work, write a one-sentence claim, and list three or four scenes",
@@ -91,7 +91,7 @@ export const bank = build("9.5", [
       ],
       [
         "Nora leaves home because her husband has been unkind to her about some money.",
-        "This is a cause and not a meaning.",
+        "This is a cause rather than a meaning.",
       ],
       [
         "Everyone in the play has treated the house as a gift to her; by leaving, she shows us that it was a condition.",
@@ -103,7 +103,7 @@ export const bank = build("9.5", [
       ],
     ],
     "A",
-    "It takes the event and uses it to see the whole play again.",
+    "It takes the event and uses it to see the entire play again.",
     "Which one makes you think differently about the first act?",
     d,
   ),
@@ -111,7 +111,7 @@ export const bank = build("9.5", [
     "compare",
     7,
     "medium",
-    "Your essay is about Elizabeth’s change of mind. Which scene from earlier in the novel would help the most?",
+    "A student is writing an essay about Elizabeth’s change of mind. Which scene from earlier in the novel would help the most?",
     [
       [
         "the scene in which the weather keeps Jane at a neighbor’s house for several days",
@@ -139,7 +139,7 @@ export const bank = build("9.5", [
     "timing",
     7,
     "medium",
-    "You are halfway through the third essay and cannot remember the name of a minor character. What should you do?",
+    "Halfway through the literary argument essay, a student cannot recall the name of a minor character. What should the student do?",
     [
       [
         "Leave the scene out, even if it is the best evidence that you have, and find another scene in which you can remember everyone’s name.",
@@ -241,14 +241,14 @@ export const bank = build("9.5", [
       ],
     ],
     "A",
-    "“The first time” sends us back to every earlier scene. The claim is now about the whole work.",
+    "“The first time” sends us back to every earlier scene. The claim is now about the entire work.",
     "Which one can you check?",
   ),
   question(
     "timing",
     7,
     "hard",
-    "You have three minutes left, and your essay has no conclusion. What is the best thing to do?",
+    "A student has three minutes remaining, and the essay has no conclusion. What is the best course of action?",
     [
       [
         "Write “The End,” so that the reader will know that you have finished.",
@@ -268,7 +268,7 @@ export const bank = build("9.5", [
       ],
     ],
     "A",
-    "No point on the rubric is for a conclusion as such. One good sentence about the whole work can strengthen the line of reasoning.",
+    "No point on the rubric is for a conclusion as such. One good sentence about the entire work can strengthen the line of reasoning.",
     "What is the most useful sentence that you could add?",
   ),
 ]);

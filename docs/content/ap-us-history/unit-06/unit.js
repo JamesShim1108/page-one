@@ -17,7 +17,7 @@ export const unit = {
   period: "1865–1898",
   status: "ready",
   description:
-    "Railroads, trusts, tenements, strikes, and the Populists: how industry remade the country, and who paid for it.",
+    "Examine railroads, trusts, urbanization, labor conflict, and Populism to evaluate how industrialization transformed the country and who bore its costs.",
   quizzes: [
     {
       id: "apush-6-practice",

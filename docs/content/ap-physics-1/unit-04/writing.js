@@ -35,10 +35,13 @@ export const writingQuizzes = [
         id: "a2",
         ask: "Describe the graph of the total momentum of the two carts on the same axes.",
         points: [
-          ["Total", "Earn the point for one horizontal line at 2Mv₀ for the whole time."],
+          [
+            "Total",
+            "Earn the point for one horizontal line at 2Mv₀ for the entire time.",
+          ],
         ],
         answer:
-          "The total is a horizontal line at 2Mv₀ for the whole time, because no external force acts along the track.",
+          "The total is a horizontal line at 2Mv₀ for the entire time, because no external force acts along the track.",
         review: ["4.3", "choose", "Conserved for whom?"],
       },
       {
@@ -69,7 +72,7 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "During the collision, how does the size of the force on the first cart compare with the size of the force on the second? Explain.",
+        ask: "During the collision, how does the magnitude of the force on the first cart compare with the magnitude of the force on the second? Explain.",
         points: [
           [
             "Equal",
@@ -99,7 +102,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b) (i), you may use the center of mass: it moves at (2/3)v₀ the whole time, and the joined carts move with it.",
+      "In (b) (i), you may use the center of mass: it moves at (2/3)v₀ the entire time, and the joined carts move with it.",
     errors: [
       "Using conservation of kinetic energy in (b). The carts stick, so kinetic energy is not conserved.",
       "Saying that the lighter cart feels the larger force.",
@@ -133,7 +136,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the size of the impulse on the block for each ball, in terms of m and v.",
+        ask: "Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the magnitude of the impulse on the block for each ball, in terms of m and v.",
         points: [
           ["Theorem", "Earn the point for writing J = Δp, or an equal statement."],
           ["Clay", "Earn the point for mv."],

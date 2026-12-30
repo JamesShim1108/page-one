@@ -68,7 +68,7 @@ export const bank = build("9.7", [
     "What is the slope of the line tangent to the spiral r = 2θ at θ = π/2?",
     [
       ["2", "This is dr/dθ and also dy/dθ. Divide by dx/dθ."],
-      ["−π/2", "This is upside down."],
+      ["−π/2", "This is inverted."],
       ["2/π", "Check the sign of dx/dθ."],
       ["−2/π", null],
     ],

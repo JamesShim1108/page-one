@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Use a two-way table to find probabilities and to test for independence.",
     kind: "Practices 3 and 4",
     prompt:
-      "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are made up for practice.)",
+      "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are hypothetical.)",
     blocks: [
       table(
         "Streaming and rest",
@@ -26,7 +26,7 @@ export const writingQuizzes = [
         ask: "One of the students in the sample is chosen at random. Find the probability that the student streams after midnight and is not rested.",
         points: [["Joint probability", "Earn the point for 112/400 = 0.28."]],
         answer: "P(streams and not rested) = 112/400 = 0.28.",
-        review: ["2.2", "three-kinds", "Three kinds of relative frequency"],
+        review: ["2.2", "three-kinds", "Three types of relative frequency"],
       },
       {
         id: "a2",
@@ -173,7 +173,7 @@ export const writingQuizzes = [
       },
       {
         id: "d",
-        ask: "The company wants only 2.5% of bags to be light. The standard deviation will stay at 2 grams. What should the mean weight be? Show your work.",
+        ask: "The company wants only 2.5% of bags to be light. The standard deviation will remain at 2 grams. What should the mean weight be? Show your work.",
         points: [
           [
             "Boundary",

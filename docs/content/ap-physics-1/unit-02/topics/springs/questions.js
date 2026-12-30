@@ -59,7 +59,7 @@ export const bank = build("2.8", [
     "hooke",
     3,
     "medium",
-    "Which statement about the two springs is supported by the graph?",
+    "Which of the following statements about the two springs is supported by the graph?",
     [
       [
         "Spring B is stiffer, because its line goes farther to the right.",
@@ -138,17 +138,17 @@ export const bank = build("2.8", [
     "direction",
     3,
     "medium",
-    "Why can you not use v² = v₀² + 2aΔx with one value of a for a block that is pushed by a spring as the spring expands?",
+    "Why can v² = v₀² + 2aΔx not be applied with a single value of a to a block that is pushed by a spring as the spring expands?",
     [
       [
         "The block has no acceleration while it touches the spring.",
         "The spring pushes it, so it accelerates.",
       ],
       [
-        "The spring force changes as the spring expands, so the acceleration does too.",
+        "The spring force changes as the spring expands, so the acceleration does as well.",
         null,
       ],
-      ["The mass of the block changes as it moves.", "The mass stays the same."],
+      ["The mass of the block changes as it moves.", "The mass remains the same."],
       [
         "The equation works only for objects that fall.",
         "It works for any constant acceleration.",
@@ -162,7 +162,7 @@ export const bank = build("2.8", [
     "hooke",
     2,
     "medium",
-    "A force of 12 N stretches a spring by 4 cm. How far does a force of 30 N stretch it? Assume that the spring stays ideal.",
+    "A force of 12 N stretches a spring by 4 cm. How far does a force of 30 N stretch it? Assume that the spring remains ideal.",
     [
       [
         "22 cm",

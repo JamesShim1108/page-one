@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -299,7 +299,7 @@
         "This is a mistake but not one of the two errors."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of a false alarm.",
+      "distinguisher": "Consider a false alarm.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -326,7 +326,7 @@
         "This is the probability of a correct decision when the null is true.",
         "This would be right if α were 0.05.",
         "The probability of a Type I error is equal to α.",
-        "Power is about what happens when the null is false."
+        "Power concerns what happens when the null is false."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What does α measure?",
@@ -411,11 +411,11 @@
         "Taking a sample from people who volunteer"
       ],
       "correctAnswer": 2,
-      "explanation": "A larger sample makes p̂ vary less, so a real difference is easier to see, and α stays the same.",
+      "explanation": "A larger sample makes p̂ vary less, so a real difference is easier to see, and α remains the same.",
       "choiceExplanations": [
-        "This raises power, but it raises Type I errors too.",
+        "This raises power, but it raises Type I errors as well.",
         "This lowers power.",
-        "A larger sample makes p̂ vary less, so a real difference is easier to see, and α stays the same.",
+        "A larger sample makes p̂ vary less, so a real difference is easier to see, and α remains the same.",
         "This adds bias."
       ],
       "nearMissIndex": 0,
@@ -436,9 +436,9 @@
       "prompt": "A company tests a parachute strap. H₀: the straps meet the safety standard. Hₐ: they do not. Which error is more serious, and why?",
       "choices": [
         "Type II, because unsafe straps would be used",
-        "Type II, because safe straps would be thrown away",
+        "Type II, because safe straps would be discarded",
         "Type I, because unsafe straps would be used",
-        "Type I, because safe straps would be thrown away"
+        "Type I, because safe straps would be discarded"
       ],
       "correctAnswer": 0,
       "explanation": "In a Type II error, the straps are unsafe and the test does not show it.",

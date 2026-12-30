@@ -50,9 +50,9 @@ export const bank = build("1.3", [
     "easy",
     "What happens to the water molecule in hydrolysis?",
     [
-      ["It is released as a product.", "That happens in dehydration synthesis."],
+      ["It is released as a product.", "That occurs in dehydration synthesis."],
       [
-        "It stays whole, and it dissolves each of the two monomers.",
+        "It remains whole, and it dissolves each of the two monomers.",
         "The water takes part in the reaction and is split.",
       ],
       ["It joins the two monomers together.", "The bond between them breaks."],
@@ -71,11 +71,11 @@ export const bank = build("1.3", [
       ["119", null],
       ["120", "There is one fewer bond than there are amino acids."],
       ["121", "This adds 1 where you need to subtract 1."],
-      ["240", "Each bond releases one water molecule and not two."],
+      ["240", "Each bond releases one water molecule rather than two."],
     ],
     "B",
     "120 amino acids in a row have 119 bonds between them, and each bond releases one water molecule.",
-    "Count the bonds and not the beads.",
+    "Count the bonds rather than the beads.",
   ),
   question(
     "breaking",
@@ -97,7 +97,7 @@ export const bank = build("1.3", [
     "breaking",
     6,
     "medium",
-    "Based on the results, which claim about tube 3 is best supported?",
+    "Based on the results, which of the following claims about tube 3 is best supported?",
     [
       [
         "Boiling removed all of the water that hydrolysis needs.",
@@ -155,6 +155,6 @@ export const bank = build("1.3", [
     ],
     "C",
     "Only one new bond forms, so only one water molecule is released.",
-    "The question asks about this step and not about building the whole chain.",
+    "The question asks about this step rather than about building the entire chain.",
   ),
 ]);

@@ -62,7 +62,7 @@ export const items = [
     [
       [
         "Most of the rock in the middle of the continent came from volcanoes.",
-        "Both texts describe sediment and not lava.",
+        "Both texts describe sediment rather than lava.",
       ],
       [
         "The sea covered the interior only once, and for a short time.",
@@ -91,7 +91,7 @@ export const items = [
     [
       [
         "A silver spoon found at Jamestown was made in London.",
-        "The claim is about wooden, horn, and leather things.",
+        "The claim concerns wooden, horn, and leather things.",
       ],
       ["A letter from 1609 describes a meal eaten from wooden bowls.", null],
       [
@@ -100,7 +100,7 @@ export const items = [
       ],
       [
         "A list from 1660 names the pottery owned by one family.",
-        "This is about pottery, and the claim is about the early years.",
+        "This concerns pottery, and the claim concerns the early years.",
       ],
     ],
     "The authors say that settlers “probably” used wood, but no such pieces have been found. A letter from the time would support them.",
@@ -127,7 +127,7 @@ export const items = [
       ],
       [
         "The acid made the undisturbed parts of the crystal harder.",
-        "Their idea is about the disturbed parts.",
+        "Their idea concerns the disturbed parts.",
       ],
     ],
     "They reasoned that a disturbed region “should be etched more easily and deeply” than the crystal around it.",
@@ -142,7 +142,7 @@ export const items = [
     [
       [
         "bread in a paper bag stayed soft for 3 days, and bread in a tin stayed soft for 5.",
-        "These figures are right, but they leave out the refrigerator.",
+        "These figures are right, but they omit the refrigerator.",
       ],
       [
         "bread in the refrigerator stayed soft for 5 days, longer than bread in a paper bag.",
@@ -154,7 +154,7 @@ export const items = [
       ],
       [
         "bread in a tin stayed soft longer than bread that was kept in a paper bag.",
-        "This is true, but it says nothing about the worst place.",
+        "This is true, but it does not address the worst place.",
       ],
     ],
     "The statement needs the figure for the refrigerator and a comparison with the others. It was 1 day, against 3 and 5.",
@@ -238,7 +238,7 @@ export const items = [
     COMPLETES,
     "D",
     [
-      ["they learned to swim", "Nothing in the text is about water."],
+      ["they learned to swim", "Nothing in the text concerns water."],
       ["the formidable dinosaurs died out", null],
       ["they had lost their fur", "Fur is not mentioned."],
       ["the weather became much colder", "The text does not speak of the weather."],
@@ -275,8 +275,8 @@ export const items = [
     [
       ["similarities", "Two atoms can attract each other without being alike."],
       ["attractions", null],
-      ["friendships", "This is a meaning for people, and the text is about atoms."],
-      ["weights", "The text is about electrical forces and not about mass."],
+      ["friendships", "This is a meaning for people, and the text concerns atoms."],
+      ["weights", "The text concerns electrical forces rather than mass."],
     ],
     "The bond is “electrostatic,” a pull between charges. Some atoms pull more strongly than others.",
   ),
@@ -289,7 +289,7 @@ export const items = [
     "C",
     [
       ["simpler and poorer", null],
-      ["older and larger", "The text is about the early years, when no house was old."],
+      ["older and larger", "The text concerns the early years, when no house was old."],
       [
         "more modest about success",
         "This is a meaning for people, and here the word describes houses.",
@@ -322,11 +322,11 @@ export const items = [
     "D",
     [
       ["flawless", "It is joined to “crude,” so it cannot be praise."],
-      ["traditional", "The text is about what is missing and not about custom."],
+      ["traditional", "The text concerns what is missing rather than custom."],
       ["fragmentary", null],
       [
         "controversial",
-        "The text says that there are gaps and not that people disagree.",
+        "The text says that there are gaps rather than that people disagree.",
       ],
     ],
     "The text speaks of “unexplored” areas and thousands of open questions. Something that has only some of its pieces is fragmentary.",
@@ -383,7 +383,7 @@ export const items = [
         "The sentence builds on the measurement and does not question it.",
       ],
     ],
-    "A stride of more than 16 feet is hard to imagine. A highway is something that every reader has seen.",
+    "A stride of more than 16 feet is difficult to imagine. A highway is something that every reader has seen.",
   ),
   item(
     "016",
@@ -424,16 +424,16 @@ export const items = [
     [
       [
         "It explains how scientists measured time before clocks.",
-        "The hourglass is a comparison and not a tool that was used.",
+        "The hourglass is a comparison rather than a tool that was used.",
       ],
       ["It uses a familiar object to explain a balance between making and losing.", null],
       [
         "It shows that the amount of ¹⁴C above the earth has been falling steadily.",
-        "The sand is replaced as fast as it runs out, so the amount stays the same.",
+        "The sand is replaced as fast as it runs out, so the amount remains the same.",
       ],
       [
         "It describes what happened to ¹⁴C after the first atomic bomb.",
-        "The text is about the time before the bomb.",
+        "The text concerns the time before the bomb.",
       ],
     ],
     "Sand that is added as fast as it falls stands for ¹⁴C that is produced as fast as it decays.",
@@ -502,7 +502,7 @@ export const items = [
         "The text speaks of missions where “large fuel supplies are not needed.”",
       ],
     ],
-    "The text says that one kind of cell “can even provide potable water for a crew.” “Potable” means safe to drink.",
+    "The text says that one type of cell “can even provide potable water for a crew.” “Potable” means safe to drink.",
   ),
 
   // ---------- Conventions ----------
@@ -558,7 +558,7 @@ export const items = [
       ],
       [
         "the students’ alarm was set for four o’clock.",
-        "The subject here is the alarm and not the students.",
+        "The subject here is the alarm rather than the students.",
       ],
     ],
     "The opening words describe someone who was hoping. The students did that, so they have to be the subject.",
@@ -592,7 +592,7 @@ export const items = [
       ["Meanwhile,", "The sentences are not about two things that happen at one time."],
       [
         "For example,",
-        "The bones are a match for the way of life and not an example of it.",
+        "The bones are a match for the way of life rather than an example of it.",
       ],
     ],
     "Penguins dive, and heavy bones help with diving. The transition has to show that the bones suit the way of life.",

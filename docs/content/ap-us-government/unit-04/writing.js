@@ -135,7 +135,7 @@ export const writingQuizzes = [
       "Saying in (a) that the sample is too small. It is large, and it is biased.",
       "Writing “the wording is biased” in (b) and stopping. Say which words, and which way they push.",
       "Giving a reason in (c) with no link to ideology, such as that the stadium would be ugly.",
-      "Leaving out the scenario. Parts (b) and (c) ask for it.",
+      "Omitting the scenario. Parts (b) and (c) ask for it.",
     ],
   }),
   frq(4, 3, {

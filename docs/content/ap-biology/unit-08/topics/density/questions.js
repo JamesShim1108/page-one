@@ -63,10 +63,10 @@ export const bank = build("8.4", [
     "medium",
     "A population has N = 200, K = 1,000, and rmax = 0.5 per year. What is dN/dt under the logistic model?",
     [
-      ["100 per year", "This leaves out the part with K."],
+      ["100 per year", "This omits the part with K."],
       ["400 per year", "Multiply by rmax as well."],
       ["80 per year", null],
-      ["20 per year", "(K − N)/K is 0.8 and not 0.2."],
+      ["20 per year", "(K − N)/K is 0.8 rather than 0.2."],
     ],
     "A",
     "0.5 × 200 × (1,000 − 200) ÷ 1,000 = 100 × 0.8 = 80.",
@@ -78,13 +78,13 @@ export const bank = build("8.4", [
     "medium",
     "What is dN/dt when a population is at its carrying capacity?",
     [
-      ["It is at its highest.", "This happens at half of K."],
-      ["It equals K.", "K is a number of individuals and not a rate."],
+      ["It is at its highest.", "This occurs at half of K."],
+      ["It equals K.", "K is a number of individuals rather than a rate."],
       ["It is negative.", "This would be true only above K."],
       ["It is zero.", null],
     ],
     "B",
-    "When N = K, (K − N)/K = 0, so the whole expression is 0. Births and deaths are equal.",
+    "When N = K, (K − N)/K = 0, so the entire expression is 0. Births and deaths are equal.",
     "Put N = K into the equation.",
   ),
   question(
@@ -100,7 +100,7 @@ export const bank = build("8.4", [
     ],
     "C",
     "The curve is steepest halfway to the carrying capacity. There are many individuals, and there is still room.",
-    "Look for the steepest part of the curve.",
+    "Identify the steepest part of the curve.",
     curve,
   ),
   question(
@@ -125,7 +125,7 @@ export const bank = build("8.4", [
     "limits",
     6,
     "hard",
-    "Reindeer were brought to an island with no predators and thick lichen. They went from 29 to 6,000 in 19 years. Then nearly all of them died. What is the best explanation?",
+    "Reindeer were brought to an island with no predators and thick lichen. The population grew from 29 to 6,000 in 19 years, and then nearly all of the animals died. What is the best explanation?",
     [
       ["They went past the carrying capacity and used up their food.", null],
       ["The reindeer moved to another island.", "They died, according to the question."],
@@ -143,7 +143,7 @@ export const bank = build("8.4", [
     "logistic",
     5,
     "hard",
-    "Two lakes have the same kind of fish, with K = 10,000. Lake 1 has 1,000 fish, and lake 2 has 9,000. If rmax is the same, which population is growing faster?",
+    "Two lakes have the same type of fish, with K = 10,000. Lake 1 has 1,000 fish, and lake 2 has 9,000. If rmax is the same, which population is growing faster?",
     [
       ["Lake 1, because it has more room", "It has fewer fish to reproduce."],
       ["They are growing at the same rate.", null],
@@ -173,7 +173,7 @@ export const bank = build("8.4", [
       ],
       [
         "Raise tadpoles in tanks at three temperatures",
-        "This changes the heat and not the crowding.",
+        "This changes the heat rather than the crowding.",
       ],
       ["Raise 5, 20, and 50 tadpoles in tanks of the same size", null],
     ],

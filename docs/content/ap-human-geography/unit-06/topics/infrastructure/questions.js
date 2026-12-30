@@ -17,7 +17,7 @@ export const bank = build("6.7", [
     "what",
     1,
     "easy",
-    "Which of these is a part of a city’s infrastructure?",
+    "Which of the following is a part of a city’s infrastructure?",
     [
       ["A popular singer who lives there", "This is a person."],
       ["The pipes that bring clean water", null],
@@ -62,7 +62,7 @@ export const bank = build("6.7", [
     "fair",
     2,
     "medium",
-    "In some cities, wealthy areas have running water, and poor areas buy it from trucks at a higher price. What does this show?",
+    "In some cities, wealthy areas have running water, and poor areas buy it from trucks at a higher price. What does this demonstrate?",
     [
       ["Poor families use more water than rich ones do", "They usually use less."],
       ["Water is not a part of infrastructure", "It is one of the most basic parts."],
@@ -114,7 +114,7 @@ export const bank = build("6.7", [
     "A city can afford one new project: a tram in the center or sewers for a settlement at its edge. Why is this a political question?",
     [
       ["Only politicians know how to build a tram", "Engineers do this work."],
-      ["Sewers can be built only by private companies", "Cities build them too."],
+      ["Sewers can be built only by private companies", "Cities build them as well."],
       ["Each choice helps some people and leaves others out", null],
       [
         "The two projects would cost different amounts",

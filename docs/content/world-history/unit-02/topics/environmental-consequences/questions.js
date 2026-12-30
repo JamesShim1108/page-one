@@ -133,7 +133,7 @@ export const bank = {
         "The Black Sea did not dry up; this has no basis.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Look for a plausible local change in land use.",
+      distinguisher: "Identify a plausible local change in land use.",
     },
     {
       id: "world-2-6-q05",
@@ -538,7 +538,8 @@ export const bank = {
       concept: "environment-feedback",
       difficulty: "Challenge",
       skill: "argumentation",
-      prompt: "Which claim about connectivity and the environment is most defensible?",
+      prompt:
+        "Which of the following claims about connectivity and the environment is most defensible?",
       choices: [
         "Networks spread useful crops, so their environmental effects were entirely positive",
         "Networks had no environmental effects because people traveled too little",
@@ -555,7 +556,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Crops helped, but plague and deforestation show harmful effects too.",
+        "Crops helped, but plague and deforestation show harmful effects as well.",
         "Movement was large enough to carry crops and diseases across continents.",
         "Effects depended on local environments and responses.",
         "This claim recognizes benefits and harms and qualifies by region.",
@@ -569,7 +570,7 @@ export const bank = {
       concept: "crop-movement",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "Which claim does the passage make about crop diffusion?",
+      prompt: "Which of the following claims does the passage make about crop diffusion?",
       choices: [
         "New crops had the same effect wherever they were planted",
         "New crops spread only through the policies of the Song state",
@@ -639,12 +640,12 @@ export const bank = {
       skill: "connections",
       reasoning: "continuity",
       prompt:
-        "Which statement best describes change and continuity in Afro-Eurasian environments, c. 1200–1450?",
+        "Which of the following statements best describes change and continuity in Afro-Eurasian environments, c. 1200–1450?",
       choices: [
         "Farming remained the base of most economies, while crops and diseases spread farther",
         "Farming remained the base of most economies, and no new crops spread in this period",
         "Most people moved to cities, ending the importance of farming",
-        "Trade replaced agriculture as the main source of food",
+        "Trade replaced agriculture as the primary source of food",
       ],
       correctAnswer: 0,
       explanation:
@@ -749,7 +750,7 @@ export const bank = {
         "Boccaccio lived through the plague, so his account is valuable, but his literary purpose may have shaped how he described it.",
         "A literary work can still preserve eyewitness evidence.",
         "A writer's purpose can affect which details he emphasizes.",
-        "The passage describes the countryside and refers to the city too.",
+        "The passage describes the countryside and refers to the city as well.",
       ],
       nearMissIndex: 1,
       distinguisher:

@@ -137,7 +137,7 @@ export const bank = build("1.8", [
     "light-in-water",
     1,
     "hard",
-    "A river begins carrying a lot of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
+    "A river begins carrying a large amount of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
     [
       ["Its GPP will fall, because less light reaches it.", null],
       [
@@ -149,12 +149,12 @@ export const bank = build("1.8", [
         "Respiration does not need light.",
       ],
       [
-        "Its NPP will rise, because it no longer has to photosynthesize.",
+        "Its NPP will rise, because it no longer must photosynthesize.",
         "With less photosynthesis, there is less energy to store.",
       ],
     ],
     "C",
     "Turbid water blocks light. Photosynthesis slows, but respiration continues, so NPP falls as well.",
-    "Darkness slows photosynthesis and not respiration.",
+    "Darkness slows photosynthesis rather than respiration.",
   ),
 ]);

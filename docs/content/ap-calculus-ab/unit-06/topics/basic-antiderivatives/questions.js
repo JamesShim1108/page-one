@@ -9,7 +9,7 @@ export const bank = build("6.8", [
     [
       ["12x − 4 + C", "This is the derivative of the function, with + C."],
       ["2x³ − 2x² + x + C", null],
-      ["6x³ − 4x² + x + C", "Each power has to be divided by its new exponent."],
+      ["6x³ − 4x² + x + C", "Each power must be divided by its new exponent."],
       ["2x³ − 2x² + C", "The antiderivative of the constant 1 is x."],
     ],
     "C",
@@ -126,7 +126,7 @@ export const bank = build("6.8", [
     [
       [
         "It depends on the derivative",
-        "Whatever the derivative is, the difference stays the same.",
+        "Whatever the derivative is, the difference remains the same.",
       ],
       ["0", "The functions have equal slopes, and their values are different."],
       ["3", null],

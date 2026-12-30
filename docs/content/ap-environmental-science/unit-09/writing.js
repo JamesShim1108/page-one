@@ -8,10 +8,10 @@ export const writingQuizzes = [
     headline: "Read a tank experiment, and keep two ocean problems apart.",
     kind: "Design an investigation",
     prompt:
-      "Scientists kept pieces of the same kind of coral in tanks for eight weeks. They changed the temperature or the pH and measured the growth of the skeletons and the share of coral that bleached.",
+      "Scientists kept pieces of the same type of coral in tanks for eight weeks. They changed the temperature or the pH and measured the growth of the skeletons and the share of coral that bleached.",
     blocks: [
       table(
-        "Results after eight weeks (data made up for practice)",
+        "Results after eight weeks (hypothetical data)",
         ["Tank", "Temperature (°C)", "pH", "Growth of skeleton (mg)", "Bleached"],
         [
           ["1", "27", "8.1", "50", "2%"],
@@ -183,7 +183,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Identify the kind of species that the grass is, and describe one trait that helps it to spread.",
+        ask: "Identify the type of species that the grass is, and describe one trait that helps it to spread.",
         points: [
           [
             "Kind and trait",
@@ -240,7 +240,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d1), moving the highway to the edge of the forest also earns the point, because the forest would stay in one piece.",
+      "In (d1), moving the highway to the edge of the forest also earns the point, because the forest would remain in one piece.",
     errors: [
       "Writing “deforestation” in (a1). The question asks about breaking a habitat into pieces.",
       "Naming a trait in (a3) without saying why it matters.",

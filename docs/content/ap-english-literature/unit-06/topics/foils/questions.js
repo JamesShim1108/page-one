@@ -26,7 +26,7 @@ export const bank = build("6.1", [
     ],
     "A",
     "Jewelers once put a sheet of metal foil behind a gem to make it shine. A foil in a story does the same.",
-    "Think of a white cup on a black table.",
+    "Consider a white cup on a black table.",
   ),
   question(
     "foil",
@@ -129,7 +129,7 @@ export const bank = build("6.1", [
     "clash",
     1,
     "medium",
-    "Which of these does Macbeth give as a reason not to kill Duncan?",
+    "Which of the following does Macbeth give as a reason not to kill Duncan?",
     [
       [
         "He is sure that his plan will fail and that he will be caught before he can escape.",
@@ -147,7 +147,7 @@ export const bank = build("6.1", [
     ],
     "C",
     "“He’s here in double trust”: as a relative and subject, and as a guest whose host “should against his murderer shut the door.”",
-    "Look at the lines that begin “First, as I am.”",
+    "Consider the lines that begin “First, as I am.”",
     s,
   ),
   question(
@@ -232,7 +232,7 @@ export const bank = build("6.1", [
     "clash",
     7,
     "hard",
-    "Which claim makes the best use of Macbeth’s contradictions?",
+    "Which of the following claims makes the best use of Macbeth’s contradictions?",
     [
       [
         "Macbeth is a complex character because he has both good traits and bad traits.",

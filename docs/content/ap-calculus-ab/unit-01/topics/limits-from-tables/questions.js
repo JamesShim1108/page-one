@@ -55,7 +55,7 @@ export const bank = build("1.4", [
     "reading-tables",
     3,
     "medium",
-    "Based on the table, which statement about lim x→1 h(x) is best supported?",
+    "Based on the table, which of the following statements about lim x→1 h(x) is best supported?",
     [
       [
         "The limit is 0, the average of −1 and 1.",
@@ -125,7 +125,7 @@ export const bank = build("1.4", [
     "reading-tables",
     2,
     "medium",
-    "For a function p, p(6.9) = 40, p(6.99) = 400, p(6.999) = 4,000, p(7.001) = 4,000, p(7.01) = 400, and p(7.1) = 40. Which conclusion is best supported?",
+    "For a function p, p(6.9) = 40, p(6.99) = 400, p(6.999) = 4,000, p(7.001) = 4,000, p(7.01) = 400, and p(7.1) = 40. Which of the following conclusions is best supported?",
     [
       ["lim x→7 p(x) = 4,000", "The outputs keep growing and do not settle at 4,000."],
       ["p(7) = 4,000", "The list does not give a value at 7."],
@@ -137,13 +137,13 @@ export const bank = build("1.4", [
     ],
     "A",
     "Each step closer to 7 multiplies the output by about 10. The values grow without bound.",
-    "Large equal values on both sides do not make a limit. The outputs have to settle.",
+    "Large equal values on both sides do not make a limit. The outputs must settle.",
   ),
   question(
     "table-traps",
     3,
     "hard",
-    "Let g(x) = cos(2π/x). A table lists g(0.1), g(0.01), and g(0.001), and each value is 1. Which statement is correct?",
+    "Let g(x) = cos(2π/x). A table lists g(0.1), g(0.01), and g(0.001), and each value is 1. Which of the following statements is correct?",
     [
       ["lim x→0 g(x) does not exist, because g oscillates near 0", null],
       [
@@ -176,7 +176,7 @@ export const bank = build("1.4", [
     ],
     "A",
     "As x approaches 4, f(x) approaches 7, so 3f(x) − 5 approaches 3(7) − 5 = 16.",
-    "Use the value that f approaches and not the value f(4).",
+    "Use the value that f approaches rather than the value f(4).",
     f,
   ),
 ]);

@@ -24,12 +24,12 @@ export const bank = build("2.1", [
         "She would build each word from its letters, but the letters are not clear enough.",
       ],
       ["Top-down processing", null],
-      ["Retinal disparity", "This is a depth cue and has nothing to do with reading."],
+      ["Retinal disparity", "This is a depth cue and is unrelated to reading."],
       ["Change blindness", "Nothing in the note has changed without her noticing."],
     ],
     "A",
     "Lena uses her knowledge of language and the meaning of the sentence to interpret unclear marks.",
-    "Ask what is doing the work. Here it is expectation and not sensory detail.",
+    "Determine what is doing the work. Here it is expectation rather than sensory detail.",
   ),
   question(
     "depth",
@@ -113,13 +113,13 @@ export const bank = build("2.1", [
     ],
     "A",
     "When one object blocks part of another, the one that blocks looks nearer.",
-    "Look for overlap. Size is not mentioned.",
+    "Identify overlap. Size is not mentioned.",
   ),
   question(
     "constancy-and-movement",
     1,
     "medium",
-    "As a bus drives away, its image on your retina shrinks. You do not think that the bus is getting smaller. Which concept explains this?",
+    "As a bus drives away, its image on an observer’s retina shrinks, yet the observer does not perceive the bus as becoming smaller. Which concept explains this?",
     [
       [
         "Relative size",
@@ -134,13 +134,13 @@ export const bank = build("2.1", [
     ],
     "A",
     "Size constancy, a type of perceptual constancy, keeps the bus’s perceived size the same as its image shrinks.",
-    "A cue tells you how far away something is. Constancy tells you that the thing itself has not changed.",
+    "A cue indicates how far away something is. Constancy indicates that the thing itself has not changed.",
   ),
   question(
     "attention",
     3,
     "medium",
-    "Based on the table, which conclusion is best supported?",
+    "Based on the table, which of the following conclusions is best supported?",
     [
       ["Talking on a phone caused drivers in the simulator to notice fewer signs.", null],
       [
@@ -178,7 +178,7 @@ export const bank = build("2.1", [
       ["The number of 10 roadside signs that a volunteer noticed", null],
       [
         "The random assignment of volunteers to three groups",
-        "This is how the groups were formed and not how anything was measured.",
+        "This is how the groups were formed rather than how anything was measured.",
       ],
     ],
     "A",
@@ -211,7 +211,7 @@ export const bank = build("2.1", [
     ],
     "D",
     "The drawing is the same for both groups, so the difference in what they see must come from what they were told to expect. This is a perceptual set.",
-    "Look for evidence in which the stimulus stays the same and only the expectation changes.",
+    "Identify evidence in which the stimulus remains the same and only the expectation changes.",
   ),
   question(
     "gestalt",

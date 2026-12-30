@@ -294,7 +294,7 @@ export const bank = {
         "According to the passage, horses affected Indigenous peoples of the Great Plains by",
       choices: [
         "spreading smallpox across the region",
-        "replacing bison as the main source of food",
+        "replacing bison as the primary source of food",
         "ending warfare among Plains peoples",
         "transforming hunting and warfare",
       ],
@@ -351,7 +351,7 @@ export const bank = {
       difficulty: "Core",
       skill: "claims-evidence",
       prompt:
-        "Which statement about American crops in Asia is best supported by the passage?",
+        "Which of the following statements about American crops in Asia is best supported by the passage?",
       choices: [
         "New crops let farmers use land that older crops could not use",
         "American crops ended rice farming in China",
@@ -401,7 +401,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The New Laws of 1542 limited the enslavement of Indigenous people in Spanish lands, but demand for labor on sugar estates is the main cause in the passage.",
+        "The New Laws of 1542 limited the enslavement of Indigenous people in Spanish lands, but demand for labor on sugar estates is the primary cause in the passage.",
       stimulusId: "mock1-columbian-exchange-crops",
       stimulusBlocks: [excerpts.m1Crops],
     },

@@ -114,7 +114,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Orla. With all of its resources, it can make 24 boats, and Pell can make only 20.",
-        review: ["1.3", "advantage", "Two kinds of advantage"],
+        review: ["1.3", "advantage", "Two types of advantage"],
       },
       {
         id: "b1",
@@ -152,7 +152,7 @@ export const writingQuizzes = [
       },
       {
         id: "e1",
-        ask: "New tools double the number of houses that Orla can make in a day. The number of boats stays the same. Which country now has the comparative advantage in houses? Explain.",
+        ask: "New tools double the number of houses that Orla can make in a day. The number of boats remains the same. Which country now has the comparative advantage in houses? Explain.",
         points: [
           [
             "New comparison",

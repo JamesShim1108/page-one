@@ -117,7 +117,7 @@ export const bank = topicBank("4.4", [
     wrong: [
       [
         "it would form an alliance with Britain to defend the new nations of Latin America",
-        "The United States acted on its own and not in an alliance with Britain.",
+        "The United States acted on its own rather than in an alliance with Britain.",
       ],
       [
         "it would take control of the existing European colonies in the Western Hemisphere",
@@ -195,7 +195,7 @@ export const bank = topicBank("4.4", [
     wrong: [
       [
         "A commitment to join Britain or France whenever either went to war",
-        "American leaders chose neutrality and not commitments to join either power.",
+        "American leaders chose neutrality rather than commitments to join either power.",
       ],
       [
         "A refusal to claim new territory in North America or in the Caribbean",
@@ -284,7 +284,7 @@ export const bank = topicBank("4.4", [
       ],
       [
         "The Missouri Compromise, which had set the boundary between slave and free territory",
-        "That compromise concerned slavery and not European colonies.",
+        "That compromise concerned slavery rather than European colonies.",
       ],
     ],
     why: "The independence of Latin American nations and the fear of European intervention led the United States to declare its hemispheric policy.",

@@ -16,7 +16,7 @@ export const lesson = build("7.3", {
       [
         "In artificial selection, people decide which individuals breed. The rules are the same as in nature. There must be variation, and it must be inherited. Only the judge is different.",
         table(
-          "Mean hairs per leaf (made up for practice)",
+          "Mean hairs per leaf (hypothetical data)",
           ["Generation", "Hairiest 10% bred", "Parents chosen at random"],
           [
             ["1", "11", "11"],

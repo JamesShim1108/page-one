@@ -5,7 +5,7 @@ export const bank = build("1.14", [
     "notation",
     3,
     "easy",
-    "Which statement shows that x = 7 is a vertical asymptote of the graph of f?",
+    "Which of the following statements shows that x = 7 is a vertical asymptote of the graph of f?",
     [
       ["f(7) is undefined.", "This is also true at a hole."],
       ["lim x→7 f(x) = 0", "Values near 0 are not unbounded."],
@@ -37,7 +37,7 @@ export const bank = build("1.14", [
     "medium",
     "What is lim x→−2⁺ (x − 1)/(x + 2)?",
     [
-      ["∞", "This leaves out the negative sign of the numerator."],
+      ["∞", "This omits the negative sign of the numerator."],
       ["1", "This compares the leading terms, which is for x→∞."],
       ["−3", "This is the limit of the numerator alone."],
       ["−∞", null],
@@ -50,7 +50,7 @@ export const bank = build("1.14", [
     "sign-analysis",
     1,
     "medium",
-    "Which statement describes f(x) = 5/(x − 1)² near x = 1?",
+    "Which of the following statements describes f(x) = 5/(x − 1)² near x = 1?",
     [
       [
         "lim x→1⁻ f(x) = −∞ and lim x→1⁺ f(x) = ∞",
@@ -91,7 +91,7 @@ export const bank = build("1.14", [
       ["The limit exists and equals the number ∞.", "Infinity is not a real number."],
       [
         "g(3) = ∞",
-        "A function’s value cannot be ∞, and the limit says nothing about g(3).",
+        "A function’s value cannot be ∞, and the limit does not address g(3).",
       ],
       [
         "As x grows without bound, g(x) approaches 3.",

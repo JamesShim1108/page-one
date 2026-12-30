@@ -19,7 +19,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "Most goods moved in relays. Merchants traded at nodes such as Kashgar and Samarkand instead of crossing the whole network.",
+        "Most goods moved in relays. Merchants traded at nodes such as Kashgar and Samarkand instead of crossing the entire network.",
       sourceIds: ["amsco-unit-2", "ced-topic-2-1"],
       sourceLocators: [
         {
@@ -30,12 +30,12 @@ export const bank = {
       choiceExplanations: [
         "Chinese goods traveled far, but few merchants of any background covered the full distance; relay trade through intermediaries was the norm.",
         "No single road or builder existed. The name covers many routes across deserts, mountains, and valleys.",
-        "Most goods moved in relays. Merchants traded at nodes such as Kashgar and Samarkand instead of crossing the whole network.",
+        "Most goods moved in relays. Merchants traded at nodes such as Kashgar and Samarkand instead of crossing the entire network.",
         "That describes Indian Ocean exchange. The Silk Roads were overland routes across Central Asia.",
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The key word is relay: the network worked because goods passed through many hands, not because one group traveled the whole way.",
+        "The key word is relay: the network worked because goods passed through many hands, not because one group traveled the entire way.",
     },
     {
       id: "world-2-1-q02",
@@ -70,7 +70,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Ask what was worth carrying overland: high-value, low-weight goods.",
+        "Determine what was worth carrying overland: high-value, low-weight goods.",
     },
     {
       id: "world-2-1-q03",
@@ -177,7 +177,7 @@ export const bank = {
       concept: "cities-production",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "The passage best supports which claim about Cambaluc?",
+      prompt: "The passage best supports which of the following claims about Cambaluc?",
       choices: [
         "The city's prosperity came mainly from exporting silk to European markets",
         "The city's merchants were mostly Europeans who controlled trade with the court",
@@ -278,7 +278,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Polo was not a missionary, and this passage is about trade and lodging, not religion.",
+        "Polo was not a missionary, and this passage concerns trade and lodging, not religion.",
         "Polo was not a Chinese scholar and did not write within that tradition.",
         "Polo was a Venetian merchant whose book was meant to amaze European readers, which helps explain the focus on markets, silk, and scale.",
         "Polo claimed to have served Kublai Khan, but the book was a dictated travel account, not an official report drawing on records.",
@@ -350,7 +350,7 @@ export const bank = {
         "Mongol authorities regulated some trade, but relay exchange existed long before and outside Mongol rule.",
         "No one could guarantee profits; risk and uneven profits were part of the system.",
         "Local expertise made relay trade efficient, which is why goods changed hands many times.",
-        "Animals were bought, hired, and traded in many ways. Ownership of camels was not the main reason for relay trade.",
+        "Animals were bought, hired, and traded in many ways. Ownership of camels was not the primary reason for relay trade.",
       ],
       nearMissIndex: 0,
       distinguisher: "Relay trade is about knowledge spread across many places.",
@@ -387,11 +387,11 @@ export const bank = {
         "Polo calls the price better than others offered, but he never says it exceeded the goods' value.",
         "Polo says merchants accepted because the price was good, payment came without delay, and the notes were usable everywhere in the empire.",
         "The passage describes the emperor issuing the notes, with forging punished by death in the full chapter.",
-        "Polo stresses use within the Great Kaan's dominions; he says nothing about redeeming notes for gold abroad.",
+        "Polo stresses use within the Great Kaan's dominions; he does not address redeeming notes for gold abroad.",
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Look for the reasons Polo lists: price, speed, and usability inside the empire.",
+        "Identify the reasons Polo lists: price, speed, and usability inside the empire.",
       stimulusId: "polo-paper-money",
       stimulusBlocks: [excerpts.poloPaperMoney],
     },
@@ -465,7 +465,7 @@ export const bank = {
         "The passage describes the emperor's orders, the ban on refusing notes, and merchants selling precious goods only to the emperor.",
         "Polo describes official policy and merchants, not farmers' views. One foreign observer cannot show ordinary people's opinions.",
         "Polo gives no annual totals. Exact amounts would need Chinese government records.",
-        "The passage is about Yuan China, and it gives no evidence about European practice after the book appeared.",
+        "The passage concerns Yuan China, and it gives no evidence about European practice after the book appeared.",
       ],
       nearMissIndex: 1,
       distinguisher:
@@ -481,12 +481,12 @@ export const bank = {
       skill: "connections",
       reasoning: "continuity",
       prompt:
-        "Which statement best describes continuity in Silk Roads exchange across 1200–1450?",
+        "Which of the following statements best describes continuity in Silk Roads exchange across 1200–1450?",
       choices: [
         "Trade began for the first time when the Mongols conquered Central Asia",
         "Routes revived under new states, but relay trade through oasis cities persisted",
         "Trade stopped completely once the Mongol khanates divided after 1260",
-        "Routes revived under new states, and single merchants came to cover the whole road",
+        "Routes revived under new states, and single merchants came to cover the entire road",
       ],
       correctAnswer: 1,
       explanation:
@@ -584,7 +584,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "claims-evidence",
       prompt:
-        "The passage best supports which conclusion about travel across Mongol Eurasia?",
+        "The passage best supports which of the following conclusions about travel across Mongol Eurasia?",
       choices: [
         "Mongol rule made travel completely safe until the Black Death began",
         "Envoys could cross the empire only with permission from European kings",
@@ -747,7 +747,7 @@ export const bank = {
       choiceExplanations: [
         "The passage says credit let merchants avoid carrying large amounts of coin.",
         "Bills of exchange, letters of credit, and partnerships let merchants avoid carrying coin and spread risk among investors.",
-        "The passage says few merchants traveled the whole distance.",
+        "The passage says few merchants traveled the entire distance.",
         "The passage does not mention state monopolies.",
       ],
       nearMissIndex: 0,
@@ -794,7 +794,8 @@ export const bank = {
       difficulty: "Apply",
       skill: "connections",
       reasoning: "causation",
-      prompt: "Which conclusion is best supported by the final sentence of the passage?",
+      prompt:
+        "Which of the following conclusions is best supported by the final sentence of the passage?",
       choices: [
         "A common language united all of Eurasia",
         "Intermediaries were eliminated from long-distance trade",
@@ -836,7 +837,7 @@ export const bank = {
         "The Mongol conquests joined much of Eurasia under related rulers, who protected merchants and travelers.",
       sourceIds: ["ced-topic-2-1"],
       choiceExplanations: [
-        "The Ottoman capture of Constantinople took place in 1453, after the period.",
+        "The Ottoman capture of Constantinople occurred in 1453, after the period.",
         "Portuguese voyages along Africa began in the 1400s and shifted trade to sea routes.",
         "The Mongol conquests joined much of Eurasia under related rulers, who protected merchants and travelers.",
         "Tang rule ended in 907 and helped earlier trade, but it was not a development of the 1200s.",

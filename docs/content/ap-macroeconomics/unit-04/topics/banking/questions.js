@@ -99,7 +99,7 @@ export const bank = build("4.4", [
     "medium",
     "A man deposits $2,000 in cash that he had kept at home. The required reserve ratio is 10%. What is the largest possible increase in the money supply?",
     [
-      ["$20,000", "This multiplies the whole deposit. The $2,000 was already money."],
+      ["$20,000", "This multiplies the entire deposit. The $2,000 was already money."],
       ["$18,000", null],
       ["$1,800", "This is only the first loan."],
       ["$2,000", "The deposit itself is not new money."],
@@ -120,7 +120,10 @@ export const bank = build("4.4", [
       ],
       ["People deposited every loan in full.", "This is what the formula assumes."],
       ["Banks held on to some excess reserves.", null],
-      ["Banks lent all that they could.", "This is an assumption of the formula too."],
+      [
+        "Banks lent all that they could.",
+        "This is an assumption of the formula as well.",
+      ],
     ],
     "D",
     "Reserves that are not lent do not become new deposits.",
@@ -135,7 +138,7 @@ export const bank = build("4.4", [
       ["It is larger, because all $1 million is excess reserves.", null],
       [
         "It is the same, because the amounts are equal.",
-        "Part of a customer’s deposit has to be kept as required reserves.",
+        "Part of a customer’s deposit must be kept as required reserves.",
       ],
       [
         "It is zero, because no one made a deposit.",

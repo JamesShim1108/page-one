@@ -20,12 +20,12 @@ export const bank = build("9.3", [
     "What do greenhouse gases absorb?",
     [
       ["Visible light on its way down from the sun", "Most of it passes through."],
-      ["Heat that the Earth gives off", null],
+      ["Heat that the Earth releases", null],
       ["Ultraviolet light in the stratosphere", "Ozone does this."],
       ["Sound from cars and factories", "Gases do not absorb sound in this sense."],
     ],
     "A",
-    "The ground takes in sunlight and gives off infrared radiation, which the gases absorb.",
+    "The ground absorbs sunlight and emits infrared radiation, which the gases absorb.",
     "Is it energy that comes in or goes out?",
   ),
   question(
@@ -50,7 +50,7 @@ export const bank = build("9.3", [
     "how",
     1,
     "medium",
-    "What would the Earth be like without any greenhouse effect?",
+    "What would conditions on Earth be without a greenhouse effect?",
     [
       ["Too cold for most life", null],
       [
@@ -67,7 +67,7 @@ export const bank = build("9.3", [
       ],
     ],
     "B",
-    "The average temperature would be about −18°C and not 15°C.",
+    "The average temperature would be about −18°C rather than 15°C.",
     "What does the effect add to the surface?",
   ),
   question(
@@ -78,7 +78,7 @@ export const bank = build("9.3", [
     [
       ["There is almost none of it in the air.", "There is a great deal."],
       ["It does not absorb any heat.", "It does."],
-      ["It stays in the air for only a short time.", null],
+      ["It remains in the air for only a short time.", null],
       ["It destroys other greenhouse gases.", "Water vapor adds to the effect."],
     ],
     "A",
@@ -92,14 +92,14 @@ export const bank = build("9.3", [
     "What does a global warming potential of 25 mean for methane?",
     [
       [
-        "Methane stays in the air for 25 years.",
-        "The number compares heat and not time.",
+        "Methane remains in the air for 25 years.",
+        "The number compares heat rather than time.",
       ],
       [
         "Methane warms the air by 25°C for each ton that is released.",
-        "The number is a ratio and not a temperature.",
+        "The number is a ratio rather than a temperature.",
       ],
-      ["Methane makes up 25% of the air.", "It is a tiny share of the air."],
+      ["Methane makes up 25% of the air.", "It is a very small share of the air."],
       ["It traps 25 times as much heat as CO₂, ton for ton.", null],
     ],
     "A",

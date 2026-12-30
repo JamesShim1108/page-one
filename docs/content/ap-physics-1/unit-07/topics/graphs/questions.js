@@ -49,7 +49,7 @@ export const bank = build("7.3", [
     ],
     "B",
     "The velocity is the slope. At 1.5 s the graph crosses zero with its steepest upward slope.",
-    "Look for the steepest upward slope.",
+    "Identify the steepest upward slope.",
     SHM,
   ),
   question(
@@ -81,13 +81,13 @@ export const bank = build("7.3", [
     "position",
     2,
     "medium",
-    "A block is let go from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
+    "A block is released from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
     [
       [
         "x = 5 sin(4πt)",
         "The sine starts at zero. This block starts at its farthest point.",
       ],
-      ["x = 5 cos(2t)", "This leaves out the 2π."],
+      ["x = 5 cos(2t)", "This omits the 2π."],
       ["x = 5 cos(4πt)", null],
       ["x = 10 cos(4πt)", "The amplitude is 5 cm, not the full width."],
     ],
@@ -145,7 +145,7 @@ export const bank = build("7.3", [
       ["The peaks are twice as high, and just as far apart.", null],
       [
         "The peaks are twice as high and half as far apart.",
-        "The distance between the peaks is the period, which stays the same.",
+        "The distance between the peaks is the period, which remains the same.",
       ],
     ],
     "A",

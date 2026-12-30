@@ -8,10 +8,10 @@ export const writingQuizzes = [
     headline: "Use island biogeography, do the math, and propose a solution.",
     kind: "Analyze a problem, with calculations",
     prompt:
-      "A 1,200-hectare forest supplies timber and is home to many kinds of birds. Farms and roads are replacing the forest. Each year, 36 hectares are cleared. Ecologists compare the forest that remains with a group of islands that they have studied.",
+      "A 1,200-hectare forest supplies timber and is home to many types of birds. Farms and roads are replacing the forest. Each year, 36 hectares are cleared. Ecologists compare the forest that remains with a group of islands that they have studied.",
     blocks: [
       table(
-        "Bird species on three islands (data made up for practice)",
+        "Bird species on three islands (hypothetical data)",
         ["Island", "Area (km²)", "Distance from mainland (km)", "Bird species"],
         [
           ["A", "10", "5", "22"],
@@ -115,7 +115,7 @@ export const writingQuizzes = [
       "In (d), another good answer is to keep one large block of forest whole. A large block works like a large island: it supports more species than several small ones.",
     errors: [
       "Comparing islands A and C in part (b), which differ in both area and distance.",
-      "Leaving out the setup in part (c). An answer without work may not earn the point.",
+      "Omitting the setup in part (c). An answer without work may not earn the point.",
       "Proposing to “stop all clearing” or “pass a law” without saying what would be done.",
       "Describing a solution in part (d) without explaining how it helps the birds.",
     ],

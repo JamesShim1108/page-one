@@ -32,7 +32,7 @@ export const bank = build("3.5", [
     ],
     "D",
     "Until then, each unit adds more to revenue than to cost.",
-    "Think about one more unit.",
+    "Consider one more unit.",
   ),
   question(
     "rule",
@@ -75,7 +75,7 @@ export const bank = build("3.5", [
     "What is the largest profit that the jam maker can make?",
     [
       ["$36", "This is the total revenue from 4 jars."],
-      ["$15", "This leaves out the fixed cost."],
+      ["$15", "This omits the fixed cost."],
       ["$5", null],
       ["$3", "This is the profit from 5 jars."],
     ],
@@ -88,13 +88,13 @@ export const bank = build("3.5", [
     "fixed",
     3,
     "medium",
-    "A firm maximizes its profit at 80 units. Then its yearly license fee goes up. What should it do in the short run?",
+    "A firm maximizes its profit at 80 units. Then its annual license fee increases. What should it do in the short run?",
     [
       [
         "Make more, to earn back the fee",
         "The unit after 80 costs more than it brings in.",
       ],
-      ["Make less, to save on costs", "The fee does not get smaller."],
+      ["Make less, to save on costs", "The fee does not become smaller."],
       ["Raise its price by the fee divided by 80", "The fee does not change MR or MC."],
       ["Still make 80 units", null],
     ],
@@ -106,11 +106,11 @@ export const bank = build("3.5", [
     "wrong",
     3,
     "medium",
-    "A manager says, “We should make 500 units, because our cost per unit is lowest there.” The price is above the marginal cost at 500. What is wrong with this?",
+    "A manager says, “We should make 500 units, because our cost per unit is lowest there.” The price is above the marginal cost at 500. What is the error in this reasoning?",
     [
       [
         "The firm should make fewer than 500, to raise the price.",
-        "Nothing here says that it can set the price.",
+        "The information provided does not indicate that it can set the price.",
       ],
       ["The firm should make more, because the next unit still adds to profit.", null],
       [
@@ -145,7 +145,7 @@ export const bank = build("3.5", [
     "wrong",
     3,
     "hard",
-    "A tax of $2 on each jar is added, and the price stays at $9. What is the best quantity now?",
+    "A tax of $2 on each jar is added, and the price remains at $9. What is the best quantity now?",
     [
       ["3, because the fourth jar now costs $10", null],
       ["2, because the tax halves the output", "Compare each new marginal cost with $9."],

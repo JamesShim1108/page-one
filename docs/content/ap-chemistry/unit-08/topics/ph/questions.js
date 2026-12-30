@@ -69,18 +69,18 @@ export const bank = build("8.1", [
     [
       ["8.6 × 10⁻⁷ M", "Use 10 to the power −8.60."],
       ["4.0 × 10⁻⁶ M", "This is [OH⁻]."],
-      ["4.0 × 10⁸ M", "The exponent has to be negative."],
+      ["4.0 × 10⁸ M", "The exponent must be negative."],
       ["2.5 × 10⁻⁹ M", null],
     ],
     "B",
     "10^(−8.60) = 2.5 × 10⁻⁹.",
-    "It has to be between 10⁻⁸ and 10⁻⁹.",
+    "It must be between 10⁻⁸ and 10⁻⁹.",
   ),
   question(
     "temperature",
     6,
     "medium",
-    "At 60°C, the pH of pure water is 6.51. Which statement is correct?",
+    "At 60°C, the pH of pure water is 6.51. Which of the following statements is correct?",
     [
       ["The water is acidic.", "There is as much OH⁻ as H₃O⁺."],
       ["The water is neutral.", null],
@@ -95,7 +95,7 @@ export const bank = build("8.1", [
     "temperature",
     6,
     "medium",
-    "Kw is larger at 60°C than at 25°C. What does this show about the autoionization of water?",
+    "Kw is larger at 60°C than at 25°C. What does this demonstrate about the autoionization of water?",
     [
       ["It is exothermic.", "Then K would become smaller with heating."],
       ["It goes to completion.", "Kw is still very small."],

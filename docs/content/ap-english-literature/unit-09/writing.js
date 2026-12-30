@@ -15,7 +15,7 @@ export const writingQuizzes = [
         points: [
           [
             "Thesis",
-            "Earn the point for an interpretation of the whole work that you can defend. “This moment is important because it changes the plot” does not earn it.",
+            "Earn the point for an interpretation of the entire work that you can defend. “This moment is important because it changes the plot” does not earn it.",
           ],
         ],
         answer:
@@ -44,11 +44,11 @@ export const writingQuizzes = [
           ],
           [
             "Sophistication",
-            "Earn the point if the whole essay shows a deeper understanding, for example by admitting that a Hamlet who struck without thinking would not be someone whom we wanted to watch.",
+            "Earn the point if the entire essay shows a deeper understanding, for example by admitting that a Hamlet who struck without thinking would not be someone whom we wanted to watch.",
           ],
         ],
         answer:
-          "Everybody in Hamlet is trying to find out what somebody else is thinking. The King and Polonius hide behind a curtain to listen. Two old friends are sent to ask questions. Hamlet himself puts on a play so that he can watch the King’s face. He says early on that he has “that within which passeth show,” something inside him that no costume could express, and he takes it for granted that this is true of others, too. You cannot know a man by looking at him. It is the wisest thing that he believes, and in the third scene of Act 3, he forgets it.\n\nHe comes upon the King alone, on his knees. For three acts, he has needed proof, and now he has it. He has a sword, and nobody is there. “Now might I do it pat, now he is praying.” But the word “praying” stops him. If the King is killed while he prays, he will go to heaven, and this would be “hire and salary, not revenge.” So Hamlet puts up his sword to wait for a worse moment. People have called this cruel, and they have called it an excuse. What strikes me is how sure he is. He has seen a man on his knees, and he believes that he has seen into his soul.\n\nHe has not. As soon as he has gone, the King stands up and says so. “My words fly up, my thoughts remain below. / Words without thoughts never to heaven go.” It was only a posture. The man who told his mother that black clothes and tears are “actions that a man might play” has been taken in by an action that a man was playing. Shakespeare lets us hear the couplet and does not let Hamlet hear it. From this point on, we know that he could have had everything that he wanted, and he does not know it, and he never finds out.\n\nThe cost comes at once. In the very next scene, he hears a voice behind a curtain and stabs without looking. He has gone from thinking too much to not thinking at all, and Polonius is dead. Polonius’s death takes away his daughter’s mind and then her life. It brings his son back to Denmark with a poisoned sword. By the last scene, the bodies are lying about the stage, and nearly every one of them can be traced to that quiet room and the man who got up off his knees. It would be easy to conclude that Hamlet should have acted, and that thinking is a kind of weakness. The play does not quite say this. When he does act without thinking, he kills the wrong man.\n\nI think that the play is sadder than that. It puts a person of great intelligence into a world where the truth about others is always behind a curtain. He is right to doubt what he sees. He doubts his friends, his mother, the ghost, and himself. And the single time that he does not doubt, he is wrong, and it costs eight lives. There is no lesson here that anybody could use. We would all have thought that the King was praying. That is what makes the scene so hard to forgive and so hard to blame.",
+          "Everybody in Hamlet is trying to find out what somebody else is thinking. The King and Polonius hide behind a curtain to listen. Two old friends are sent to ask questions. Hamlet himself puts on a play so that he can watch the King’s face. He says early on that he has “that within which passeth show,” something inside him that no costume could express, and he takes it for granted that this is true of others, as well. You cannot know a man by looking at him. It is the wisest thing that he believes, and in the third scene of Act 3, he forgets it.\n\nHe comes upon the King alone, on his knees. For three acts, he has needed proof, and now he has it. He has a sword, and nobody is there. “Now might I do it pat, now he is praying.” But the word “praying” stops him. If the King is killed while he prays, he will go to heaven, and this would be “hire and salary, not revenge.” So Hamlet puts up his sword to wait for a worse moment. People have called this cruel, and they have called it an excuse. What strikes me is how sure he is. He has seen a man on his knees, and he believes that he has seen into his soul.\n\nHe has not. As soon as he has gone, the King stands up and says so. “My words fly up, my thoughts remain below. / Words without thoughts never to heaven go.” It was only a posture. The man who told his mother that black clothes and tears are “actions that a man might play” has been taken in by an action that a man was playing. Shakespeare lets us hear the couplet and does not let Hamlet hear it. From this point on, we know that he could have had everything that he wanted, and he does not know it, and he never finds out.\n\nThe cost comes at once. In the very next scene, he hears a voice behind a curtain and stabs without looking. He has gone from thinking too much to not thinking at all, and Polonius is dead. Polonius’s death takes away his daughter’s mind and then her life. It brings his son back to Denmark with a poisoned sword. By the last scene, the bodies are lying about the stage, and nearly every one of them can be traced to that quiet room and the man who got up off his knees. It would be easy to conclude that Hamlet should have acted, and that thinking is a type of weakness. The play does not quite say this. When he does act without thinking, he kills the wrong man.\n\nI think that the play is sadder than that. It puts a person of great intelligence into a world where the truth about others is always behind a curtain. He is right to doubt what he sees. He doubts his friends, his mother, the ghost, and himself. And the single time that he does not doubt, he is wrong, and it costs eight lives. There is no lesson here that anybody could use. We would all have thought that the King was praying. That is what makes the scene so difficult to forgive and so difficult to blame.",
         review: ["9.5", "compare", "Set one scene against another"],
       },
     ],
@@ -104,7 +104,7 @@ export const writingQuizzes = [
           ],
           [
             "Sophistication",
-            "Earn the point if the whole essay shows a deeper understanding, for example by considering what it says about a society that a kind act can be described only as a sin.",
+            "Earn the point if the entire essay shows a deeper understanding, for example by considering what it says about a society that a kind act can be described only as a sin.",
           ],
         ],
         answer:
@@ -117,7 +117,7 @@ export const writingQuizzes = [
     errors: [
       "Saying that Huck has learned that slavery is wrong. Look for the sentence. It is not there.",
       "Treating his grammar as a joke. It carries the best writing in the passage.",
-      "Leaving out what he gives up. He was happy a page ago.",
+      "Omitting what he gives up. He was happy a page ago.",
       "Turning to the history of slavery for a paragraph. One clause of context will do.",
     ],
   }),

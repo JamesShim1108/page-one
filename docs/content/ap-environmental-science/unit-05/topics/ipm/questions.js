@@ -27,7 +27,7 @@ export const bank = build("5.14", [
       ["The use of several methods together to control pests", null],
       [
         "The removal of every insect from a farm",
-        "The aim is to keep damage low and not to remove all insects.",
+        "The aim is to keep damage low rather than to remove all insects.",
       ],
       ["A ban on all chemicals that kill pests", "IPM allows limited use of them."],
     ],
@@ -43,12 +43,12 @@ export const bank = build("5.14", [
     [
       ["Covering young plants with a net", "This is physical control."],
       ["Spraying a fungicide", "This is chemical control."],
-      ["Pulling weeds by hand", "This is physical control too."],
+      ["Pulling weeds by hand", "This is physical control as well."],
       ["Releasing ladybugs that eat aphids", null],
     ],
     "A",
     "A living enemy of the pest does the work.",
-    "Look for a living thing that attacks the pest.",
+    "Identify a living thing that attacks the pest.",
   ),
   question(
     "tools",
@@ -58,7 +58,7 @@ export const bank = build("5.14", [
     [
       ["It takes away the food of the pest.", null],
       ["It adds a natural poison to the soil.", "No poison is used."],
-      ["It makes the crops taste bad.", "The crop is changed and not its taste."],
+      ["It makes the crops taste bad.", "The crop is changed rather than its taste."],
       [
         "It moves the pests to a neighbor’s farm.",
         "The pests lose their food and die, and they are not carried away.",
@@ -76,7 +76,7 @@ export const bank = build("5.14", [
     [
       ["Sprays a small amount every day as a habit", "This would select for resistance."],
       [
-        "Waits until the whole crop has been lost",
+        "Waits until the entire crop has been lost",
         "The goal is to prevent serious damage.",
       ],
       ["Counts the pests", null],
@@ -98,7 +98,7 @@ export const bank = build("5.14", [
       ["It can be complex and take more labor.", null],
     ],
     "A",
-    "Farmers have to know the pests, check the fields, and choose among several methods.",
+    "Farmers must know the pests, check the fields, and choose among several methods.",
     "What does it ask of the farmer?",
   ),
   question(
@@ -136,7 +136,7 @@ export const bank = build("5.14", [
     ],
     "B",
     "$620 − $460 = $160. The first year cost more, but the later years cost less.",
-    "Look for a figure about cost over the long term.",
+    "Identify a figure about cost over the long term.",
     orchard,
   ),
   question(

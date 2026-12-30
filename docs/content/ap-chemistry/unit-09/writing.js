@@ -70,7 +70,7 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "The student adds solid Na₂SO₄ to the lead half-cell, and PbSO₄(s) precipitates. Does the voltage increase, decrease, or stay the same? Explain with Q.",
+        ask: "The student adds solid Na₂SO₄ to the lead half-cell, and PbSO₄(s) precipitates. Does the voltage increase, decrease, or remain the same? Explain with Q.",
         points: [
           [
             "Effect on Q",
@@ -111,7 +111,7 @@ export const writingQuizzes = [
       "In (c1), you can use the Nernst equation: when Q < 1, ln Q is negative, so E > E°.",
     errors: [
       "Writing E° = 0.34 + (−0.13) = 0.21 V.",
-      "Leaving out n = 2 in part (b1).",
+      "Omitting n = 2 in part (b1).",
       "Using Le Châtelier’s principle in (c1). A working cell is not at equilibrium.",
       "Saying that electrons flow through the salt bridge.",
     ],

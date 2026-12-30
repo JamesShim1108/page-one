@@ -66,7 +66,7 @@ export const bank = build("2.9", [
     "conditions",
     5,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       ["The enzyme works only at a pH of exactly 5.", "It has some activity at each pH."],
       ["The enzyme works better as the pH rises.", "Its activity falls above pH 5."],
@@ -107,7 +107,7 @@ export const bank = build("2.9", [
     "two-reasons",
     6,
     "medium",
-    "A cell builds fatty acids in the cytosol and breaks them down in mitochondria. What would most likely happen if both took place in the same space?",
+    "A cell builds fatty acids in the cytosol and breaks them down in mitochondria. What would most likely happen if both occurred in the same space?",
     [
       ["The cell would store far more energy than before.", "It would waste energy."],
       ["The fatty acids would become proteins.", "Neither reaction makes proteins."],
@@ -116,7 +116,7 @@ export const bank = build("2.9", [
     ],
     "A",
     "The two processes would undo each other, and the cell would lose energy in the cycle.",
-    "Think of filling a bathtub with the drain open.",
+    "Consider filling a bathtub with the drain open.",
   ),
   question(
     "conditions",
@@ -134,7 +134,7 @@ export const bank = build("2.9", [
         "Their activity falls above pH 5.",
       ],
       [
-        "The pH inside stays at 5, and nothing else changes in the cell.",
+        "The pH inside remains at 5, and nothing else changes in the cell.",
         "The pumps are what keep it at 5.",
       ],
     ],
@@ -146,9 +146,9 @@ export const bank = build("2.9", [
     "two-reasons",
     1,
     "hard",
-    "Which statement best explains why large, complex cells are nearly always eukaryotic?",
+    "Which of the following statements best explains why large, complex cells are nearly always eukaryotic?",
     [
-      ["Only eukaryotic cells contain ribosomes.", "Bacteria have ribosomes too."],
+      ["Only eukaryotic cells contain ribosomes.", "Bacteria have ribosomes as well."],
       ["Only eukaryotic cells have a plasma membrane.", "Prokaryotes have one as well."],
       ["Inner membranes add surface and separate the work.", null],
       ["Eukaryotic cells do not need to exchange materials.", "All cells do."],

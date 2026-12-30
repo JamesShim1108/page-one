@@ -18,7 +18,7 @@ export const bank = build("5.3", [
     "changes",
     1,
     "easy",
-    "What was the main goal of the Green Revolution?",
+    "What was the primary goal of the Green Revolution?",
     [
       [
         "To protect wild land from farming",
@@ -51,7 +51,7 @@ export const bank = build("5.3", [
     ],
     "C",
     "The Green Revolution added machines, fertilizer, irrigation, pesticides, and new varieties.",
-    "Look for practices that add inputs to a field.",
+    "Identify practices that add inputs to a field.",
   ),
   question(
     "changes",
@@ -99,7 +99,7 @@ export const bank = build("5.3", [
     "yield",
     5,
     "medium",
-    "Which statement about the change from 2000 to 2020 is supported by the table?",
+    "Which of the following statements about the change from 2000 to 2020 is supported by the table?",
     [
       [
         "Yield rose as fast as it did from 1960 to 1980.",
@@ -162,7 +162,7 @@ export const bank = build("5.3", [
       ],
       [
         "Tractors and pumps burn a great deal of fuel.",
-        "This is an environmental cost and not evidence about hunger.",
+        "This is an environmental cost rather than evidence about hunger.",
       ],
     ],
     "B",

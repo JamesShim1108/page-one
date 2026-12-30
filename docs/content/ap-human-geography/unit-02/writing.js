@@ -65,7 +65,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Girls who stay in school longer tend to marry later and are more likely to find paid work. They have fewer years in which to have children and more reason to have a small family, so the fertility rate would fall.",
+          "Girls who remain in school longer tend to marry later and are more likely to find paid work. They have fewer years in which to have children and more reason to have a small family, so the fertility rate would fall.",
         review: ["2.8", "fertility", "Why fertility falls"],
       },
       {
@@ -92,7 +92,7 @@ export const writingQuizzes = [
         ],
         answer:
           "The government could pay for child care, so that parents could go back to work without losing much of their income.",
-        review: ["2.7", "three-kinds", "Three kinds of policies"],
+        review: ["2.7", "three-kinds", "Three types of policies"],
       },
       {
         id: "g",
@@ -199,8 +199,8 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "If a government gives free birth control and promotes small families, fewer children are born. The population grows more slowly, so the demand for food and water does too.",
-        review: ["2.7", "three-kinds", "Three kinds of policies"],
+          "If a government gives free birth control and promotes small families, fewer children are born. The population grows more slowly, so the demand for food and water does as well.",
+        review: ["2.7", "three-kinds", "Three types of policies"],
       },
       {
         id: "g",
@@ -220,9 +220,9 @@ export const writingQuizzes = [
       "In (g), you could write about aging. If births fall quickly, there will be too few young workers in 30 years to support the many people who have retired.",
     errors: [
       "Defining carrying capacity as the number of people who live in a place now.",
-      "Saying only “technology” in (b). Name a kind of technology and what it did.",
+      "Saying only “technology” in (b). Name a type of technology and what it did.",
       "Mixing up Boserup and Malthus. She thought that need leads to better farming.",
-      "Dividing by the wrong kind of land in (e). “Physiological” means arable land.",
+      "Dividing by the wrong type of land in (e). “Physiological” means arable land.",
     ],
   }),
 ];

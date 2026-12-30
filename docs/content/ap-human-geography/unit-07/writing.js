@@ -100,7 +100,7 @@ export const writingQuizzes = [
         points: [
           [
             "Degree",
-            "Earn the point for a judgment with a reason, such as that the three countries look like different stages, but that the model leaves out unequal trade or colonial history.",
+            "Earn the point for a judgment with a reason, such as that the three countries look like different stages, but that the model omits unequal trade or colonial history.",
           ],
         ],
         answer:
@@ -114,7 +114,7 @@ export const writingQuizzes = [
       "Reading a high Gender Inequality Index as good news in (b).",
       "Describing the pattern in (c) without a reason. The verb is “explain.”",
       "Defining an export-processing zone in (f) without saying why companies would come.",
-      "Leaving out a judgment in (g). “The degree to which” asks how much.",
+      "Omitting a judgment in (g). “The degree to which” asks how much.",
     ],
   }),
   frq(7, 2, {

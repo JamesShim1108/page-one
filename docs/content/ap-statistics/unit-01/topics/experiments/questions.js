@@ -5,7 +5,7 @@ export const bank = build("1.13", [
     "four-principles",
     2,
     "easy",
-    "What is the main purpose of random assignment in an experiment?",
+    "What is the primary purpose of random assignment in an experiment?",
     [
       [
         "To choose a sample that represents the population",
@@ -29,7 +29,7 @@ export const bank = build("1.13", [
     "blinding",
     2,
     "easy",
-    "In a study of a headache pill, neither the patients nor the nurses who record the pain know who got the real pill. What is this called?",
+    "In a study of a headache pill, neither the patients nor the nurses who record the pain know who received the active medication. What is this called?",
     [
       ["Double-blind", null],
       [
@@ -47,7 +47,7 @@ export const bank = build("1.13", [
     "designs",
     2,
     "easy",
-    "Each of 25 people tastes two kinds of juice, in an order chosen by a coin flip, and rates both. Which design is this?",
+    "Each of 25 people tastes two types of juice, in an order chosen by a coin flip, and rates both. Which design is this?",
     [
       [
         "Completely randomized",
@@ -59,7 +59,7 @@ export const bank = build("1.13", [
     ],
     "A",
     "Each person gets both treatments, so each person is a block of two.",
-    "Ask how many treatments one unit gets.",
+    "Determine how many treatments one unit gets.",
   ),
   question(
     "why-block",
@@ -89,7 +89,7 @@ export const bank = build("1.13", [
     "blinding",
     2,
     "medium",
-    "Fifty people with colds took a new syrup, and 41 felt better in five days. Why does this not show that the syrup works?",
+    "Fifty people with colds took a new syrup, and 41 felt better within five days. Why does this result not demonstrate that the syrup is effective?",
     [
       ["There was no group to compare with.", null],
       [
@@ -107,7 +107,7 @@ export const bank = build("1.13", [
     ],
     "B",
     "Many colds get better in five days with no treatment, and people may feel better simply because they were treated.",
-    "Ask what would have happened without the syrup.",
+    "Determine what would have happened without the syrup.",
   ),
   question(
     "four-principles",
@@ -121,7 +121,7 @@ export const bank = build("1.13", [
       ],
       [
         "A teacher is not allowed to run an experiment.",
-        "The question is about the design.",
+        "The question concerns the design.",
       ],
       [
         "There was no comparison between two methods.",
@@ -140,7 +140,7 @@ export const bank = build("1.13", [
     "why-block",
     2,
     "hard",
-    "Which statement about blocking is correct?",
+    "Which of the following statements about blocking is correct?",
     [
       [
         "Blocking replaces random assignment.",

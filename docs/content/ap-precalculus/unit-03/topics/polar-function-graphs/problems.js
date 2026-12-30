@@ -144,7 +144,7 @@ export const problems = [
         solution: [
           `${fn} θ ranges from −1 to 1, so r = ${a} ${sign < 0 ? "−" : "+"} ${a} ${fn} θ ranges from ${a} − ${a} = 0 to ${a} + ${a} = ${2 * a}. The largest value is ${2 * a}.`,
           "The smallest value is 0, so the curve touches the origin.",
-          `r = 0 when ${fn} θ = ${sg(-sign)}, which happens at θ = ${piText(zero)} for 0 ≤ θ < 2π.`,
+          `r = 0 when ${fn} θ = ${sg(-sign)}, which occurs at θ = ${piText(zero)} for 0 ≤ θ < 2π.`,
         ],
         data: { fn, sign, a, zero },
       });
@@ -227,7 +227,7 @@ export const problems = [
                 ask.number("petals =", item.petals),
               )
             : part(
-                `What kind of graph is ${item.equation}?`,
+                `What type of graph is ${item.equation}?`,
                 ask.choice("The graph is a", SHAPES, item.shape),
               ),
         ),
@@ -347,7 +347,7 @@ export const problems = [
           ),
           part("Find a and b.", ask.number("a =", a), ask.number("b =", b)),
           part(
-            "What kind of graph is this?",
+            "What type of graph is this?",
             ask.choice("The graph is a", SHAPES.slice(1), shape),
           ),
         ],
@@ -478,7 +478,7 @@ export const problems = [
           ),
         ],
         solution: [
-          `The petal starts and ends at the origin, where r = 0. That happens when sin(2θ) = 0, at θ = 0, π/2, π, 3π/2, and 2π. The petal in Quadrant ${QUADRANTS[quadrant]} is drawn when ${quarter(i)}.`,
+          `The petal starts and ends at the origin, where r = 0. That occurs when sin(2θ) = 0, at θ = 0, π/2, π, 3π/2, and 2π. The petal in Quadrant ${QUADRANTS[quadrant]} is drawn when ${quarter(i)}.`,
           `On this interval sin(2θ) is ${i % 2 === 0 ? "positive" : "negative"}, and the coefficient is ${sg(a)}, so r is ${sign > 0 ? "positive" : "negative"}. ${sign > 0 ? `The points are in the same quadrant as θ, Quadrant ${QUADRANTS[i]}.` : `The points are opposite the angles θ, which are in Quadrant ${QUADRANTS[i]}, so they are in Quadrant ${QUADRANTS[quadrant]}.`}`,
           `The tip is where |sin(2θ)| = 1, so |r| = ${R}. The tip is ${units(R)} from the origin.`,
         ],
@@ -627,7 +627,7 @@ export const problems = [
             ),
           ],
           solution: [
-            `This is a rose r = a cos(nθ) with n = ${n}, which is ${n % 2 === 1 ? "odd" : "even"}. So it has ${n % 2 === 1 ? "n" : "2n"} = ${petals} petals.`,
+            `This is a rose r = a cos(nθ) with n = ${n}, which is ${n % 2 === 1 ? "odd" : "even"}. Therefore, it has ${n % 2 === 1 ? "n" : "2n"} = ${petals} petals.`,
             `cos(${n}θ) is at most 1, so r is at most ${a}. The tips are ${a} meters from the center.`,
             `r = ${a} when cos(${n}θ) = 1, that is, ${n}θ = 0, 2π, 4π, …, so θ = 0, 2π/${n}, 4π/${n}, …. Those less than π are θ = ${tips.map(piText).join(", ")}.`,
           ],

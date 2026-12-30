@@ -35,7 +35,7 @@ export const bank = build("9.7", [
     "couple",
     1,
     "medium",
-    "What do two reactions need in order to be coupled?",
+    "What must two reactions share in order to be coupled?",
     [
       ["A substance that they share", null],
       ["The same ΔG°", "One is positive, and the other is negative."],
@@ -65,10 +65,10 @@ export const bank = build("9.7", [
     "couple",
     6,
     "medium",
-    "Why does carbon help to turn a metal oxide into a metal?",
+    "Why does carbon facilitate the reduction of a metal oxide to a metal?",
     [
       ["Carbon is a catalyst.", "It is used up."],
-      ["Carbon makes the oxide melt at once.", "This is not the main reason."],
+      ["Carbon makes the oxide melt at once.", "This is not the primary reason."],
       ["Carbon gives light to the reaction.", "No light is needed."],
       ["Carbon combines with oxygen.", null],
     ],
@@ -95,7 +95,7 @@ export const bank = build("9.7", [
     "outside",
     4,
     "medium",
-    "Which statement about a process with ΔG° > 0 is correct?",
+    "Which of the following statements about a process with ΔG° > 0 is correct?",
     [
       ["It can never happen.", "Energy from outside can drive it."],
       ["It always happens, but slowly.", "ΔG° is not about speed."],
@@ -104,7 +104,7 @@ export const bank = build("9.7", [
     ],
     "A",
     "Electrolysis and photosynthesis are examples.",
-    "Think of charging a phone.",
+    "Consider charging a phone.",
   ),
   question(
     "couple",

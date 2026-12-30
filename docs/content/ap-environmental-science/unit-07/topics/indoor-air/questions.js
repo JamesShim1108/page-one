@@ -134,7 +134,7 @@ export const bank = build("7.5", [
     "co",
     1,
     "hard",
-    "In a village, women who cook indoors over wood fires have much more lung disease than men do. Which explanation is best?",
+    "In a village, women who cook indoors over wood fires have much more lung disease than men do. Which explanation is most accurate?",
     [
       ["They breathe in more particulates from the smoke.", null],
       ["Women in the village breathe less often.", "There is no reason to think so."],

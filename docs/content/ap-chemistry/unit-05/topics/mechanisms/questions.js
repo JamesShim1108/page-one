@@ -66,7 +66,7 @@ export const bank = build("5.7", [
     "medium",
     "How is an intermediate different from a transition state?",
     [
-      ["An intermediate lasts for a shorter time.", "It is the other way around."],
+      ["An intermediate lasts for a shorter time.", "It is the reverse."],
       ["An intermediate is at the top of an energy hill.", "A transition state is."],
       ["An intermediate can exist for a time.", null],
       [
@@ -86,7 +86,7 @@ export const bank = build("5.7", [
     [
       ["N₂O₂ is left over at the end in large amounts.", "Then it would be a product."],
       ["The final mixture weighs less than the reactants.", "Mass is conserved."],
-      ["The reaction releases heat.", "This says nothing about the steps."],
+      ["The reaction releases heat.", "This does not address the steps."],
       ["A small amount of N₂O₂ is detected during the reaction.", null],
     ],
     "C",
@@ -105,14 +105,14 @@ export const bank = build("5.7", [
       ["NO₂F + F → NO₂ + F₂", "This only undoes step 1."],
     ],
     "A",
-    "The sum has to use the F atom and a second NO₂.",
+    "The sum must use the F atom and a second NO₂.",
     "What has to be used up, and what still has to be made?",
   ),
   question(
     "evidence",
     4,
     "medium",
-    "A mechanism adds up to the right overall equation, and it predicts the rate law found by experiment. What can you say?",
+    "The steps of a mechanism sum to the correct overall equation, and the mechanism predicts the experimentally determined rate law. What can be concluded?",
     [
       [
         "It is proven to be the true mechanism.",
@@ -130,7 +130,7 @@ export const bank = build("5.7", [
     "cast",
     1,
     "hard",
-    "Steps: (1) A + E → AE; (2) AE + B → C + E. Which statement is correct?",
+    "Steps: (1) A + E → AE; (2) AE + B → C + E. Which of the following statements is correct?",
     [
       ["E is a catalyst, and AE is an intermediate.", null],
       ["The overall equation is A + B + E → C + E.", "E cancels."],

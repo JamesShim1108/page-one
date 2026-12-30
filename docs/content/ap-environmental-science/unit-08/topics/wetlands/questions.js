@@ -48,7 +48,7 @@ export const bank = build("8.4", [
     ],
     "A",
     "The water is held and then let go slowly, so a river rises less after a storm.",
-    "Think of a sponge.",
+    "Consider a sponge.",
   ),
   question(
     "services",
@@ -101,7 +101,7 @@ export const bank = build("8.4", [
       ["It holds back water and sediment.", null],
     ],
     "A",
-    "A marsh needs new mud to stay above the rising water. Without it, the marsh sinks and washes away.",
+    "A marsh needs new mud to remain above the rising water. Without it, the marsh sinks and washes away.",
     "What does a reservoir trap?",
   ),
   question(
@@ -130,7 +130,7 @@ export const bank = build("8.4", [
     "Planting mangroves costs $1,100,000. If they cut the damage in Rocio to the level in Palma, how much would the village save after one such storm, less the cost?",
     [
       ["$1,840,000", "This is the damage avoided. Subtract the cost of planting."],
-      ["$800,000", "This leaves out the damage that would remain."],
+      ["$800,000", "This omits the damage that would remain."],
       ["$740,000", null],
       ["$2,940,000", "This adds the cost and should subtract it."],
     ],

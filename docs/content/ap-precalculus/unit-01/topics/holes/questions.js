@@ -142,7 +142,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Undefined does not mean asymptote. Look at where the nearby output values head.",
+        "Undefined does not mean asymptote. Consider where the nearby output values head.",
     },
     {
       id: "precalculus-1-10-q06",
@@ -163,7 +163,7 @@ export const bank = {
         "At x = 1 the multiplicities are equal, so there is a hole, and lim x→1 r(x) = (1 + 3)/(1 − 2) = −4. At x = 2 the numerator is not 0, so there is a vertical asymptote.",
       sourceIds: ["ced", "ced-topic-1-10"],
       choiceExplanations: [
-        "This swaps the roles of 1 and 2.",
+        "This interchanges the roles of 1 and 2.",
         "The hole is at x = 1, but its y-coordinate is lim x→1 r(x) = −4, not 0.",
         "The factor x − 1 has equal multiplicity in the numerator and denominator, so x = 1 is a hole.",
         "The hole is at (1, −4) and the vertical asymptote is x = 2.",
@@ -271,7 +271,7 @@ export const bank = {
       choiceExplanations: [
         "(4 + 1)/(4 + 3) = 5/7.",
         "A limit can exist where the function is undefined. Both one-sided limits are 5/7.",
-        "The output values stay near 5/7, so they do not increase without bound.",
+        "The output values remain near 5/7, so they do not increase without bound.",
         "The numerator of the simplified form is 5 at x = 4, not 0.",
       ],
       nearMissIndex: 1,

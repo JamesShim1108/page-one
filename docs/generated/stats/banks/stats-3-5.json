@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -293,13 +293,13 @@
       "correctAnswer": 2,
       "explanation": "A null hypothesis uses the parameter and an equal sign.",
       "choiceExplanations": [
-        "Hypotheses are about the population and not about the sample.",
+        "Hypotheses are about the population rather than about the sample.",
         "This has a direction, so it is an alternative.",
         "A null hypothesis uses the parameter and an equal sign.",
         "This is a two-sided alternative."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for p, with no hat, and an equal sign.",
+      "distinguisher": "Identify p, with no hat, and an equal sign.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -385,7 +385,7 @@
       "choiceExplanations": [
         "The question does not say “decreased.”",
         "The two are the wrong way around.",
-        "Hypotheses are about p and not about p̂.",
+        "Hypotheses are about p rather than about p̂.",
         "“Changed” has no direction, so the alternative is two-sided."
       ],
       "nearMissIndex": 0,
@@ -445,8 +445,8 @@
       "choiceExplanations": [
         "It names the population and the variable.",
         "This is p̂.",
-        "p is a proportion and not a count.",
-        "This is about the test and not about residents."
+        "p is a proportion rather than a count.",
+        "This concerns the test rather than residents."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Is p about the sample or about everyone?",
@@ -463,7 +463,7 @@
       "concept": "two-hypotheses",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "A student collects data, sees that p̂ is greater than p₀, and then decides to use Hₐ: p > p₀. What is wrong with this?",
+      "prompt": "A student collects data, sees that p̂ is greater than p₀, and then decides to use Hₐ: p > p₀. What is the error in this reasoning?",
       "choices": [
         "The alternative must always be two-sided.",
         "The alternative should contain p̂.",

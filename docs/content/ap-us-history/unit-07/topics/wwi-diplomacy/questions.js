@@ -32,7 +32,7 @@ export const bank = topicBank("7.5", [
     2,
     "German submarine attacks on ships",
     [
-      ["A German landing in New York", "This never took place."],
+      ["A German landing in New York", "This never occurred."],
       ["The fall of Paris to the German army", "Paris did not fall."],
       [
         "A request from the League of Nations for American troops",
@@ -65,7 +65,7 @@ export const bank = topicBank("7.5", [
     "q04",
     "tipping-the-balance",
     "1.B",
-    "Which statement best describes the part that American troops played in the war?",
+    "Which of the following statements best describes the part that American troops played in the war?",
     3,
     "They arrived late, but their numbers helped to tip the balance",
     [
@@ -77,7 +77,10 @@ export const bank = topicBank("7.5", [
         "They did most of the fighting on the Allied side",
         "The French and British armies did far more.",
       ],
-      ["They stayed at home and only sent supplies", "About two million went to France."],
+      [
+        "They remained at home and only sent supplies",
+        "About two million went to France.",
+      ],
     ],
     "Fresh soldiers arrived just as Germany was running out of them.",
     "The most of the fighting choice is close because the Americans did matter in 1918, but the CED calls their combat role “relatively limited.”",
@@ -93,7 +96,7 @@ export const bank = topicBank("7.5", [
     [
       [
         "heavy payments from Germany to the Allies",
-        "This was in the treaty, and not in his points.",
+        "This was in the treaty, not in his points.",
       ],
       ["an American colony in Africa", "He called for fairness in colonial claims."],
       [
@@ -114,7 +117,7 @@ export const bank = topicBank("7.5", [
     "take from Congress the power to decide on war",
     [
       ["be too weak to collect German payments", "This was not their main fear."],
-      ["bring back the draft of 1863", "The League had nothing to do with it."],
+      ["bring back the draft of 1863", "The League did not relate to it."],
       ["let the president serve a third term", "The treaty did not deal with this."],
     ],
     "Article X asked members to protect one another against attack.",
@@ -156,12 +159,12 @@ export const bank = topicBank("7.5", [
     [
       [
         "American troops fought in the Meuse-Argonne in the fall of 1918",
-        "This is about soldiers.",
+        "This concerns soldiers.",
       ],
-      ["About 116,000 Americans died in the war", "This is about soldiers."],
+      ["About 116,000 Americans died in the war", "This concerns soldiers."],
       [
         "General John Pershing wanted his army to fight as a separate force",
-        "This is about how the soldiers were used.",
+        "This concerns how the soldiers were used.",
       ],
     ],
     "The flow of money and goods began well before 1917.",
@@ -182,7 +185,7 @@ export const bank = topicBank("7.5", [
       ],
       [
         "punish the German people for having chosen a bad government",
-        "He speaks of principles and not of revenge.",
+        "He speaks of principles rather than of revenge.",
       ],
       ["collect the debts owed to American banks", "He does not mention debts."],
     ],
@@ -198,7 +201,7 @@ export const bank = topicBank("7.5", [
     3,
     "calls the nation to fight in Europe for the sake of ideals",
     [
-      ["asks Congress to vote on war", "Congress had voted on earlier wars too."],
+      ["asks Congress to vote on war", "Congress had voted on earlier wars as well."],
       ["says that war is a terrible thing", "Earlier leaders had said this."],
       [
         "claims that the United States should have a strong government at home and low taxes",

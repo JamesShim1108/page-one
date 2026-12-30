@@ -116,7 +116,7 @@ export const bank = topicBank("7.11", [
     3,
     "The end of oil sales to Japan",
     [
-      ["The purchase of the Philippines", "This took place in 1898."],
+      ["The purchase of the Philippines", "This occurred in 1898."],
       ["The passage of the Neutrality Act of 1935", "This was six years earlier."],
       [
         "The sale of fifty old destroyers to Britain in return for the use of bases",

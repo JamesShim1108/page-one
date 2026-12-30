@@ -76,7 +76,7 @@ export const bank = build("9.9", [
     ],
     "A",
     "E° = −0.13 − (−2.37) = +2.24 V.",
-    "The ion with the higher E° has to be the one that is reduced.",
+    "The ion with the higher E° must be the one that is reduced.",
     red,
   ),
   question(

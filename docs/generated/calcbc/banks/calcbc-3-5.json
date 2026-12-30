@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Composite, Implicit, and Inverse Functions",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "description": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
     "quizzes": [
       {
         "id": "calcbc-3-practice",
@@ -212,11 +212,11 @@
         "Implicit differentiation"
       ],
       "correctAnswer": 2,
-      "explanation": "To evaluate y, the last step is to multiply x² by e^(3x). So the product rule comes first.",
+      "explanation": "To evaluate y, the last step is to multiply x² by e^(3x). Therefore, the product rule comes first.",
       "choiceExplanations": [
         "It is needed for e^(3x), but the last operation is the multiplication.",
         "Nothing is being divided.",
-        "To evaluate y, the last step is to multiply x² by e^(3x). So the product rule comes first.",
+        "To evaluate y, the last step is to multiply x² by e^(3x). Therefore, the product rule comes first.",
         "The equation is already solved for y."
       ],
       "nearMissIndex": 0,
@@ -275,7 +275,7 @@
       "explanation": "Dividing each term by x^(1/2) leaves powers of x, and the power rule finishes the problem.",
       "choiceExplanations": [
         "This works, but it takes much more algebra.",
-        "√x is a denominator here and not an inside function.",
+        "√x is a denominator here rather than an inside function.",
         "The derivative of a quotient is not the quotient of the derivatives.",
         "Dividing each term by x^(1/2) leaves powers of x, and the power rule finishes the problem."
       ],
@@ -394,7 +394,7 @@
       "correctAnswer": 3,
       "explanation": "There are three layers: 2 cos(3x), times −sin(3x), times 3.",
       "choiceExplanations": [
-        "The inside stays 3x, and its derivative adds a factor of 3.",
+        "The inside remains 3x, and its derivative adds a factor of 3.",
         "This is only the derivative of the square.",
         "The square is the outside function, so it is differentiated first.",
         "There are three layers: 2 cos(3x), times −sin(3x), times 3."

@@ -104,7 +104,7 @@ export const items = [
     [
       [
         "the students who study the hardest.",
-        "The text is about the teachers and what they do for other people.",
+        "The text concerns the teachers and what they do for other people.",
       ],
       ["those who do the most for others.", null],
       ["people who have never had to work.", "The teachers are happy “in working.”"],
@@ -125,7 +125,7 @@ export const items = [
     [
       [
         "with a much larger farm than he had owned the day before.",
-        "The text says that the land has changed sides and not that it has grown.",
+        "The text says that the land has changed sides rather than that it has grown.",
       ],
       [
         "without a house, because the river has washed it away.",
@@ -133,11 +133,11 @@ export const items = [
       ],
       [
         "far from any town in the State of Mississippi.",
-        "Distance from a town has nothing to do with “boundary lines and jurisdictions.”",
+        "Distance from a town is unrelated to “boundary lines and jurisdictions.”",
       ],
       ["within the boundaries and subject to the laws of the State of Louisiana!", null],
     ],
-    "The example has to show how a cut-off “plays havoc with boundary lines and jurisdictions.” The river is the border, so when it moves, the man is in another state.",
+    "The example must show how a cut-off “plays havoc with boundary lines and jurisdictions.” The river is the border, so when it moves, the man is in another state.",
   ),
   item(
     "006",
@@ -161,7 +161,7 @@ export const items = [
         "This is what a person in love would do, and the word “but” sets up a contrast with it.",
       ],
     ],
-    "Affections, such as love for a sister, are “more reticent” than passions, which means that they are quieter. So she says nothing out loud.",
+    "Affections, such as love for a sister, are “more reticent” than passions, which means that they are quieter. Therefore, she says nothing out loud.",
   ),
   item(
     "007",
@@ -178,7 +178,7 @@ export const items = [
       ["was built by the river.", null],
       [
         "has the best soil for farms.",
-        "The text is about how the land formed and not about its use.",
+        "The text concerns how the land formed rather than its use.",
       ],
       [
         "is older than the hills at Baton Rouge.",
@@ -230,7 +230,7 @@ export const items = [
     [
       [
         "It explains why Bergson decided to raise animals.",
-        "The horse is only a comparison, and the text is about land.",
+        "The horse is only a comparison, and the text concerns land.",
       ],
       [
         "It gives an example of how skilled the neighbors were.",
@@ -321,7 +321,7 @@ export const items = [
     [
       [
         "floor",
-        "The phrase that begins “a geologist” is opened by a comma, so it has to be closed by one.",
+        "The phrase that begins “a geologist” is opened by a comma, so it must be closed by one.",
       ],
       ["floor;", "A semicolon would cut the subject off from its verb, “worked.”"],
       ["floor,", null],
@@ -352,7 +352,7 @@ export const items = [
     "B",
     [
       ["granted—that", null],
-      ["granted, that", "The phrase ends with a dash, so it has to begin with one."],
+      ["granted, that", "The phrase ends with a dash, so it must begin with one."],
       [
         "granted; that",
         "A semicolon needs a complete sentence on each side, and it cannot pair with the dash.",
@@ -505,8 +505,11 @@ export const items = [
         "As a result,",
         "Fleming’s failure did not cause the team’s success, which came years afterward.",
       ],
-      ["Previously,", "The team worked after Fleming and not before him."],
-      ["In other words,", "The second sentence is a new event and not a restatement."],
+      ["Previously,", "The team worked after Fleming rather than before him."],
+      [
+        "In other words,",
+        "The second sentence is a new event rather than a restatement.",
+      ],
       ["About a decade later,", null],
     ],
     "The two sentences are steps in time: a discovery, and then the solution to the problem that it left.",
@@ -519,7 +522,7 @@ export const items = [
     [
       [
         "Similarly,",
-        "“Practical” is the opposite of “careless” and not something like it.",
+        "“Practical” is the opposite of “careless” rather than something like it.",
       ],
       ["In fact,", null],
       [
@@ -554,7 +557,7 @@ export const items = [
       ],
       [
         "The Arctic fox lives in the far north, while the fennec fox lives in the Sahara and other deserts.",
-        "This contrasts where the foxes live and not their ears.",
+        "This contrasts where the foxes live rather than their ears.",
       ],
       [
         "The Arctic fox has short, rounded ears and a coat that is white in winter and brown in summer.",
@@ -626,7 +629,7 @@ export const items = [
       ],
       [
         "Acorns, which do not have wings or hooks, travel only when jays bury them and forget where they are.",
-        "This is about one kind of seed, and “only” goes beyond the notes.",
+        "This is about one type of seed, and “only” goes beyond the notes.",
       ],
     ],
     "The part before the colon is true of many seeds, and the part after it gives one case that shows it.",

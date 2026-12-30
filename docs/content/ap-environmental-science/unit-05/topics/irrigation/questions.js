@@ -19,10 +19,10 @@ export const bank = build("5.5", [
     "easy",
     "About what share of the freshwater that people use in the world goes to agriculture?",
     [
-      ["5%", "This is about the share of water that a drip system loses."],
+      ["5%", "This concerns the share of water that a drip system loses."],
       ["70%", null],
       ["40%", "Agriculture uses much more than this."],
-      ["20%", "This is about the share that flood irrigation loses."],
+      ["20%", "This concerns the share that flood irrigation loses."],
     ],
     "C",
     "The course description gives about 70%. This is why small changes in irrigation can save a great deal of water.",
@@ -64,7 +64,7 @@ export const bank = build("5.5", [
     "medium",
     "Which describes furrow irrigation?",
     [
-      ["Water covers the whole field like a shallow lake.", "This is flood irrigation."],
+      ["Water covers the entire field like a shallow lake.", "This is flood irrigation."],
       ["Water is pumped through nozzles above the plants.", "This is spray irrigation."],
       ["Water runs through ditches between the rows of the crop.", null],
       [
@@ -84,7 +84,7 @@ export const bank = build("5.5", [
     [
       ["Waterlogging", "This would leave the soil soggy, with no crust."],
       ["Saltwater intrusion", "This is seawater that enters an aquifer near a coast."],
-      ["Eutrophication", "This happens in lakes and streams with too many nutrients."],
+      ["Eutrophication", "This occurs in lakes and streams with too many nutrients."],
       ["Salinization", null],
     ],
     "A",
@@ -132,7 +132,7 @@ export const bank = build("5.5", [
     "methods",
     7,
     "hard",
-    "The three systems deliver almost the same amount of water to the crop. Which statement gives a fair reason to choose drip?",
+    "The three systems deliver almost the same amount of water to the crop. Which of the following statements provides a valid reason to choose drip irrigation?",
     [
       ["It takes 27,000 L a day less from the source than furrow does.", null],
       ["It delivers far more water to the crop.", "Each system delivers about 60,000 L."],

@@ -21,7 +21,7 @@ export const bank = build("5.3", [
     "easy",
     "A model predicts the cost of a pizza, in dollars, from x, its diameter in inches: ŷ = 2 + 0.9x. What cost does it predict for a 14-inch pizza?",
     [
-      ["$12.60", "This leaves out the 2."],
+      ["$12.60", "This omits the 2."],
       ["$14.60", null],
       ["$16.90", "This adds 14, 2, and 0.9."],
       ["$40.60", "This adds 2 and 0.9 and then multiplies by 14."],
@@ -52,7 +52,7 @@ export const bank = build("5.3", [
     "What is extrapolation?",
     [
       ["Making a prediction for an x outside the data", null],
-      ["Leaving out a point that does not fit", "This is a choice about the data."],
+      ["Omitting a point that does not fit", "This is a choice about the data."],
       ["Drawing a line through every point", "A regression line seldom does this."],
       ["Making a prediction with x equal to the mean", "This is inside the data."],
     ],
@@ -64,7 +64,7 @@ export const bank = build("5.3", [
     "range",
     4,
     "medium",
-    "A model for the height of children was made with ages from 2 to 10. It predicts a height of 11 feet for a person of 45. What went wrong?",
+    "A model for the height of children was made with ages from 2 to 10. It predicts a height of 11 feet for a 45-year-old. What explains this unreasonable prediction?",
     [
       ["The slope should have been negative", "Children do grow taller with age."],
       ["The arithmetic must be wrong", "The line really gives such a value."],
@@ -112,7 +112,7 @@ export const bank = build("5.3", [
     "hard",
     "A model is ŷ = 30 + 4x. For which x does it predict 78?",
     [
-      ["9.6", "This leaves out part of the subtraction."],
+      ["9.6", "This omits part of the subtraction."],
       ["27", "This adds 30 and 78 and divides by 4."],
       ["12", null],
       ["342", "This puts 78 in for x."],
@@ -125,12 +125,12 @@ export const bank = build("5.3", [
     "predict",
     4,
     "hard",
-    "Two students use the same model to predict a score for 5 hours of study. The model gives 81. One of them studied for 5 hours and scored 74. What does this show?",
+    "Two students use the same model to predict a score for 5 hours of study. The model gives 81. One of them studied for 5 hours and scored 74. What does this demonstrate?",
     [
       ["Real scores vary around the prediction", null],
       ["The student did not really study for 5 hours", "Nothing shows this."],
       ["The slope should be made smaller", "One point does not decide the slope."],
-      ["The model is wrong and should be thrown away", "Every model misses some points."],
+      ["The model is wrong and should be discarded", "Every model misses some points."],
     ],
     "C",
     "A model gives the predicted value for a given x. Single values are scattered above and below the line.",

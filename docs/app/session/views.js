@@ -13,7 +13,7 @@ export function sessionSummary(preview) {
   return {
     title: `${many(count, "question")} from ${many(topics.length, "topic")}`,
     detail: preview.shortage
-      ? "That is all that these topics have. Add a topic for more."
+      ? "These topics contain no additional questions. Add a topic to include more."
       : preview.repeatedCount
         ? `You have seen ${preview.repeatedCount === count ? "all" : preview.repeatedCount} of them before.`
         : "",
@@ -33,7 +33,7 @@ function unitGroup(unit, topics, selected, only) {
     .join("");
   return `<details class="session-unit" data-session-unit-group ${chosen || only ? "open" : ""}>
     <summary><span class="session-unit-name">${unit ? `${esc(String(unit.number))}. ${esc(unit.title)}` : "Topics"}</span><span class="session-unit-count" data-session-unit-count>${unitCount(chosen, topics.length)}</span></summary>
-    <label class="session-whole"><input type="checkbox" data-session-unit ${chosen === topics.length ? "checked" : ""}><span>The whole unit</span></label>
+    <label class="session-whole"><input type="checkbox" data-session-unit ${chosen === topics.length ? "checked" : ""}><span>Entire unit</span></label>
     <ul>${rows}</ul>
   </details>`;
 }
@@ -77,9 +77,9 @@ export function sessionPage({
     ...(course ? [[course.shortTitle, `/course/${course.id}`]] : []),
     ["Short session"],
   ])}
-    <header class="page-intro"><h1>Short session</h1><p>Mix questions from any topics in one course.</p></header>
+    <header class="page-intro"><h1>Short session</h1><p>Combine questions from selected topics in one course.</p></header>
     ${notice ? `<p class="session-notice" role="status">${esc(notice)}</p>` : ""}
-    ${activeAttempt ? `<aside class="session-resume"><p>You have not finished your last session.</p>${link(activeLink, "Go on with it", "btn secondary")}</aside>` : ""}
+    ${activeAttempt ? `<aside class="session-resume"><p>Your previous session is unfinished.</p>${link(activeLink, "Continue session", "btn secondary")}</aside>` : ""}
     ${
       topics.length
         ? `<form class="session-builder" data-session-builder>
@@ -97,11 +97,11 @@ export function sessionPage({
           ),
         )
         .join("")}</fieldset>
-      <fieldset class="session-mode"><legend>See the answers</legend><label><input type="radio" name="mode" value="practice" ${config.mode === "practice" ? "checked" : ""}> After each question</label><label><input type="radio" name="mode" value="test" ${config.mode === "test" ? "checked" : ""}> At the end</label></fieldset>
-      ${preview?.hasExposure ? `<label class="session-preference"><input type="checkbox" name="preferUnseen" ${config.preferUnseen ? "checked" : ""}> <span>Put questions that I have not seen first</span></label>` : ""}
+      <fieldset class="session-mode"><legend>Show answers</legend><label><input type="radio" name="mode" value="practice" ${config.mode === "practice" ? "checked" : ""}> After each question</label><label><input type="radio" name="mode" value="test" ${config.mode === "test" ? "checked" : ""}> At the end</label></fieldset>
+      ${preview?.hasExposure ? `<label class="session-preference"><input type="checkbox" name="preferUnseen" ${config.preferUnseen ? "checked" : ""}> <span>Prioritize questions I have not seen</span></label>` : ""}
       <div class="session-start"><p aria-live="polite" data-session-summary><strong>${summary.title}</strong><span>${summary.detail}</span></p><button type="submit" class="btn" data-session-submit ${preview?.questionIds?.length ? "" : "disabled"}>Start ${arrow}</button></div>
     </form>
-    <div data-session-share>${shareState.withinLimit ? sharePanel({ path: shareState.path, title: "Short practice session", label: "Send these topics to a friend. Your answers are not included." }) : ""}</div>`
+    <div data-session-share>${shareState.withinLimit ? sharePanel({ path: shareState.path, title: "Short practice session", label: "Share these topics. Your answers are not included." }) : ""}</div>`
         : `<section class="empty-state"><h2>No topics yet</h2><p>This course has no lessons yet. Choose another one.</p>${link("/courses", "Browse courses", "btn")}</section>`
     }
   </div>`;

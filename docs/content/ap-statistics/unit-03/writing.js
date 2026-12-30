@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Test a claim about one proportion, and then estimate it.",
     kind: "Practices 3 and 4",
     prompt:
-      "A city has 60,000 adults. The mayor will build a dog park only if there is convincing evidence that more than half of all adults in the city want one. In a random sample of 400 adults, 224 say that they want the park. (The data are made up for practice.)",
+      "A city has 60,000 adults. The mayor will build a dog park only if there is convincing evidence that more than half of all adults in the city want one. In a random sample of 400 adults, 224 say that they want the park. (The data are hypothetical.)",
     parts: [
       {
         id: "a",
@@ -115,7 +115,7 @@ export const writingQuizzes = [
       "Use a chi-square test on an experiment, and then compare two of the groups.",
     kind: "Practices 2, 3, and 4",
     prompt:
-      "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are made up for practice.)",
+      "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are hypothetical.)",
     blocks: [
       table(
         "Reminders and habits",

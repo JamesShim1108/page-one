@@ -24,7 +24,7 @@ export const bank = build("6.1", [
     "easy",
     "A city was built on an island in a river, where it was easy to defend. Which idea does this describe?",
     [
-      ["Situation", "This is about a place’s links to other places."],
+      ["Situation", "This concerns a place’s links to other places."],
       ["Site", null],
       ["Threshold", "This is the number of customers that a business needs."],
       ["Range", "This is how far people will travel for a good."],
@@ -37,10 +37,10 @@ export const bank = build("6.1", [
     "site",
     2,
     "easy",
-    "Which statement describes the situation of a city?",
+    "Which of the following statements describes the situation of a city?",
     [
       ["It stands on a hill with a clear view", "This is its site."],
-      ["It has deep, fresh water in its wells", "This is its site too."],
+      ["It has deep, fresh water in its wells", "This is its site as well."],
       ["Its soil is rich and easy to dig", "This is a feature of the site."],
       ["It lies where two major railways cross", null],
     ],
@@ -64,7 +64,7 @@ export const bank = build("6.1", [
     ],
     "B",
     "In 1900, about 1 person in 7 lived in a city. Today it is more than half.",
-    "Think of a percent and not of a building.",
+    "Think of a percent rather than of a building.",
   ),
   question(
     "drivers",
@@ -74,7 +74,7 @@ export const bank = build("6.1", [
     [
       [
         "It brought factories back to the countryside",
-        "Factories stayed near railways and ports.",
+        "Factories remained near railways and ports.",
       ],
       [
         "It made the center of the city lose its shops",
@@ -100,7 +100,7 @@ export const bank = build("6.1", [
     ],
     "C",
     "It is built on a swamp, but it stands where a great river meets the sea. New Orleans is a real case.",
-    "Look for a problem with the land and an advantage in the links.",
+    "Identify a problem with the land and an advantage in the links.",
     cities,
   ),
   question(
@@ -112,7 +112,7 @@ export const bank = build("6.1", [
       ["Farm machines that replace workers", "This pushes people off the land."],
       ["The hope of a better job or school", null],
       ["The division of a small farm among six children", "This is also a push factor."],
-      ["A drought that lasts for five years", "This pushes people off the land too."],
+      ["A drought that lasts for five years", "This pushes people off the land as well."],
     ],
     "D",
     "People are pushed by problems at home and pulled by hopes about the city.",
@@ -122,12 +122,15 @@ export const bank = build("6.1", [
     "site",
     5,
     "hard",
-    "How could the situation of a city change although its site stays the same?",
+    "How could the situation of a city change although its site remains the same?",
     [
       ["Its hills could become lower over time", "This would be a change in its site."],
       ["Its climate could become warmer and drier", "This is part of its site."],
       ["A new canal could put it on a major trade route", null],
-      ["Its river could flood more often than before", "This is part of its site too."],
+      [
+        "Its river could flood more often than before",
+        "This is part of its site as well.",
+      ],
     ],
     "A",
     "Singapore gained when the Suez Canal opened in 1869, thousands of miles away.",

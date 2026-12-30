@@ -129,7 +129,7 @@ export const writingQuizzes = [
     headline: "Read a monopsony graph, and test a minimum wage.",
     kind: "Short question",
     prompt:
-      "A resort is the only employer on a small island. The graph shows its labor market. (The numbers are made up for practice.)",
+      "A resort is the only employer on a small island. The graph shows its labor market. (The numbers are hypothetical.)",
     blocks: [
       market(
         "The labor market on the island",

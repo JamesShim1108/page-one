@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Heredity",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "description": "Trace chromosomes through meiosis, apply and test Mendelian ratios, and interpret results that depart from them.",
     "quizzes": [
       {
         "id": "bio-5-practice",
@@ -261,7 +261,7 @@
       "concept": "blend",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "A person with blood type AB has both A and B markers on their red blood cells. What does this show?",
+      "prompt": "A person with blood type AB has both A and B markers on their red blood cells. What does this demonstrate?",
       "choices": [
         "Incomplete dominance",
         "Pleiotropy",
@@ -331,7 +331,7 @@
       "correctAnswer": 2,
       "explanation": "A son gets his only X from his mother. Half of her eggs carry the allele.",
       "choiceExplanations": [
-        "This is the chance that any child is a color-blind son. The question is about sons only.",
+        "This is the chance that any child is a color-blind son. The question concerns sons only.",
         "He gets his X from his mother, who is a carrier.",
         "A son gets his only X from his mother. Half of her eggs carry the allele.",
         "She has one normal allele as well."
@@ -443,7 +443,7 @@
       "concept": "linked",
       "difficulty": "medium",
       "skill": "representing-data",
-      "prompt": "Which result would you expect if the two genes were on different chromosomes?",
+      "prompt": "Which result would be expected if the two genes were on different chromosomes?",
       "choices": [
         "Two groups of about 500",
         "A ratio of 9:3:3:1",
@@ -451,11 +451,11 @@
         "All 1,000 gray, with long wings"
       ],
       "correctAnswer": 2,
-      "explanation": "With independent assortment, the heterozygous parent makes four kinds of gametes in equal numbers.",
+      "explanation": "With independent assortment, the heterozygous parent makes four types of gametes in equal numbers.",
       "choiceExplanations": [
         "This would mean complete linkage.",
         "This comes from crossing two heterozygotes. Here, one parent is a homozygous recessive.",
-        "With independent assortment, the heterozygous parent makes four kinds of gametes in equal numbers.",
+        "With independent assortment, the heterozygous parent makes four types of gametes in equal numbers.",
         "The recessive parent could not give this if the other is heterozygous."
       ],
       "nearMissIndex": 0,
@@ -516,7 +516,7 @@
       "explanation": "This is pleiotropy. Since all three effects come from one gene, they cannot be separated by crossing over.",
       "choiceExplanations": [
         "This is pleiotropy. Since all three effects come from one gene, they cannot be separated by crossing over.",
-        "Nothing here says that only mothers pass them on.",
+        "The information provided does not indicate that only mothers pass them on.",
         "They follow the allele.",
         "This is possible, but the question says that one gene has changed."
       ],
@@ -548,7 +548,7 @@
         "A and C would then be 7 apart.",
         "The largest distance is between the genes on the outside. 5 + 12 = 17, so B is in the middle.",
         "A and B would then be farther apart than A and C.",
-        "They would then assort independently, and not at 5, 12, and 17."
+        "They would then assort independently, not at 5, 12, and 17."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which two are farthest apart? The other one is between them.",
@@ -565,7 +565,7 @@
       "concept": "xlinked",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "In fruit flies, red eyes are dominant to white. A white-eyed female is crossed with a red-eyed male. All of the daughters have red eyes, and all of the sons have white eyes. Which conclusion is best supported?",
+      "prompt": "In fruit flies, red eyes are dominant to white. A white-eyed female is crossed with a red-eyed male. All of the daughters have red eyes, and all of the sons have white eyes. Which of the following conclusions is best supported?",
       "choices": [
         "The gene is on an autosome.",
         "The gene is on the Y chromosome.",

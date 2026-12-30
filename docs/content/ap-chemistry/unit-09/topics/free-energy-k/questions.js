@@ -5,7 +5,7 @@ export const bank = build("9.5", [
     "link",
     1,
     "easy",
-    "A reaction has ΔG° > 0. What can you say about K?",
+    "A reaction has ΔG° > 0. What can be concluded about K?",
     [
       ["K > 1", "This goes with a negative ΔG°."],
       ["K < 1", null],
@@ -89,7 +89,7 @@ export const bank = build("9.5", [
     ],
     "A",
     "R is 8.314 J/(mol·K).",
-    "Look at the units of R.",
+    "Consider the units of R.",
   ),
   question(
     "link",
@@ -102,7 +102,7 @@ export const bank = build("9.5", [
         "It depends on the sign of ΔH°.",
       ],
       [
-        "It stays the same, because K is a constant.",
+        "It remains the same, because K is a constant.",
         "It is constant only at one temperature.",
       ],
       ["It falls, because the reaction is exothermic.", null],
@@ -119,7 +119,7 @@ export const bank = build("9.5", [
     "At 298 K, Ka of a weak acid is 1.0 × 10⁻⁵. What is ΔG° for its ionization?",
     [
       ["+28.5 kJ/mol", null],
-      ["+12.4 kJ/mol", "Use ln and not log."],
+      ["+12.4 kJ/mol", "Use ln rather than log."],
       ["+5.0 kJ/mol", "Multiply ln K by −RT."],
       ["−28.5 kJ/mol", "Ka < 1, so ΔG° is positive."],
     ],

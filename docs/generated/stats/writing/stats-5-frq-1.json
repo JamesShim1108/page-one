@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Regression Analysis",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "description": "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
     "quizzes": [
       {
         "id": "stats-5-practice",
@@ -382,7 +382,7 @@
         "field": "b",
         "label": "(b) Slope",
         "points": 1,
-        "guidance": "Earn the point for saying that the number goes down by 1.9 cups for each additional degree."
+        "guidance": "Earn the point for saying that the number decreases by 1.9 cups for each additional degree."
       },
       {
         "id": "b-p2",
@@ -441,16 +441,16 @@
         "guidance": "Earn the point for saying that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups."
       }
     ],
-    "modelResponse": "(a) Predicted number of cups = 148 − 1.9(high temperature in °F).\n\n(b) For each additional degree Fahrenheit, the predicted number of cups sold goes down by 1.9.\n\n(c) The prediction is 148 − 1.9(40) = 72 cups. The residual is 79 − 72 = 7. The café sold 7 more cups than the model predicts for a day with a high of 40°F.\n\n(d) r = −√0.81 = −0.9, since the slope is negative. There is a strong, negative, linear association between temperature and the number of cups sold.\n\n(e) 81% of the variation in the number of cups sold is explained by the linear relationship with temperature.\n\n(f) Yes. The residual plot shows no pattern, so a line has captured the form of the association.\n\n(g) 95°F is far outside the temperatures in the data, 24°F to 66°F, so this is extrapolation. The model predicts 148 − 1.9(95) = −32.5 cups, which is impossible.",
+    "modelResponse": "(a) Predicted number of cups = 148 − 1.9(high temperature in °F).\n\n(b) For each additional degree Fahrenheit, the predicted number of cups sold decreases by 1.9.\n\n(c) The prediction is 148 − 1.9(40) = 72 cups. The residual is 79 − 72 = 7. The café sold 7 more cups than the model predicts for a day with a high of 40°F.\n\n(d) r = −√0.81 = −0.9, since the slope is negative. There is a strong, negative, linear association between temperature and the number of cups sold.\n\n(e) 81% of the variation in the number of cups sold is explained by the linear relationship with temperature.\n\n(f) Yes. The residual plot shows no pattern, so a line has captured the form of the association.\n\n(g) 95°F is far outside the temperatures in the data, 24°F to 66°F, so this is extrapolation. The model predicts 148 − 1.9(95) = −32.5 cups, which is impossible.",
     "alternateModel": "In (d), you could say “fairly strong.” The sign and the word “linear” matter more.",
     "commonErrors": [
       "Giving r = 0.9. The slope is negative, so r is negative.",
-      "Leaving out “predicted” in (b).",
+      "Omitting “predicted” in (b).",
       "Subtracting in the wrong order in (c). It is observed minus predicted.",
       "Using r or r² as the reason in (f). The residual plot is the evidence for the form."
     ],
     "title": "Cold days, hot chocolate",
     "headline": "Read a regression printout, use the line, and judge it.",
-    "prompt": "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are made up for practice.)"
+    "prompt": "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are hypothetical.)"
   }
 }

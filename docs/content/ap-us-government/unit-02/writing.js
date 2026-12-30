@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Read a table on nominees, and explain it with what you know about the Senate.",
     kind: "Quantitative Analysis",
     prompt:
-      "The table shows how long the Senate took to act on a president’s nominees. (The data are made up for practice.)",
+      "The table shows how long the Senate took to act on a president’s nominees. (The data are hypothetical.)",
     blocks: [
       table(
         "Nominees, by whether one party held both the White House and the Senate",

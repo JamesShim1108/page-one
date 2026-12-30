@@ -43,8 +43,8 @@ export const bank = build("2.4", [
       ],
     ],
     "B",
-    "The valence electrons belong to the whole solid and attract all of the positive ions.",
-    "Both kinds of solids contain ions. In a metal, the negative charge is in the mobile electrons.",
+    "The valence electrons belong to the entire solid and attract all of the positive ions.",
+    "Both types of solids contain ions. In a metal, the negative charge is in the mobile electrons.",
   ),
   question(
     "electron-sea",
@@ -53,7 +53,10 @@ export const bank = build("2.4", [
     "Why do metals conduct electricity as solids?",
     [
       ["Their valence electrons can move through the solid", null],
-      ["Their positive ions can move through the solid", "The ions stay in the lattice."],
+      [
+        "Their positive ions can move through the solid",
+        "The ions remain in the lattice.",
+      ],
       ["They contain dissolved salts", "Pure metals do not contain dissolved salts."],
       [
         "They have very high melting points",
@@ -62,7 +65,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "When a voltage is applied, the delocalized electrons flow.",
-    "Something has to carry the charge. In a metal it is the electrons and not the ions.",
+    "Something must carry the charge. In a metal it is the electrons rather than the ions.",
   ),
   question(
     "alloys",
@@ -77,7 +80,7 @@ export const bank = build("2.4", [
     ],
     "C",
     "In panel D, atoms of similar size take the places of some of the original atoms.",
-    "Look at where the added atoms are: in the gaps, or in the lattice positions.",
+    "Consider where the added atoms are: in the gaps, or in the lattice positions.",
     panels,
   ),
   question(
@@ -133,7 +136,7 @@ export const bank = build("2.4", [
     "electron-sea",
     4,
     "medium",
-    "A student draws solid magnesium as a grid of Mg²⁺ ions with 12 ions and 12 free electrons. What is wrong with the drawing?",
+    "A student draws solid magnesium as a grid of Mg²⁺ ions with 12 ions and 12 free electrons. What is the error in the drawing?",
     [
       ["It should show 24 electrons, to be neutral.", null],
       [
@@ -157,7 +160,7 @@ export const bank = build("2.4", [
     "electron-sea",
     6,
     "hard",
-    "A hammer flattens a piece of copper but shatters a crystal of salt. Which explanation is best?",
+    "A hammer flattens a piece of copper but shatters a crystal of salt. Which explanation is most accurate?",
     [
       [
         "Copper atoms are softer than sodium and chloride ions.",
@@ -175,7 +178,7 @@ export const bank = build("2.4", [
     ],
     "C",
     "Both solids have layers that can be forced to shift. Only in the metal does the attraction remain afterward.",
-    "Strength of attraction is not the whole story. Salt has a higher melting point than many metals.",
+    "Strength of attraction is not the entire story. Salt has a higher melting point than many metals.",
   ),
   question(
     "alloys",
@@ -185,11 +188,11 @@ export const bank = build("2.4", [
     [
       ["70.0%", "This is the percent of copper."],
       ["30.0%", null],
-      ["15.0%", "This is the mass of zinc in grams and not a percent."],
+      ["15.0%", "This is the mass of zinc in grams rather than a percent."],
       ["42.9%", "This divides the mass of zinc by the mass of copper."],
     ],
     "D",
     "The mass of zinc is 50.0 − 35.0 = 15.0 g, and 15.0/50.0 = 30.0%.",
-    "Divide by the mass of the whole sample.",
+    "Divide by the mass of the entire sample.",
   ),
 ]);

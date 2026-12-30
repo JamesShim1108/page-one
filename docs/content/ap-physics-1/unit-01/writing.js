@@ -21,7 +21,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity stays the same.",
+          "The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity remains the same.",
         review: ["1.5", "separate", "Two motions at once"],
       },
       {

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -293,7 +293,7 @@
       "correctAnswer": 3,
       "explanation": "Plants need nitrogen as ammonium or nitrate, and few organisms can convert N₂.",
       "choiceExplanations": [
-        "Leaves have openings that take in CO₂ from the air.",
+        "Leaves have openings that absorb CO₂ from the air.",
         "N₂ is harmless to plants.",
         "Plants need nitrogen for proteins and DNA all their lives.",
         "Plants need nitrogen as ammonium or nitrate, and few organisms can convert N₂."
@@ -323,7 +323,7 @@
       "correctAnswer": 1,
       "explanation": "Ammonification is the release of ammonium from wastes and dead matter, which is the work of decomposers.",
       "choiceExplanations": [
-        "Fixing bacteria use N₂ from the air and not dead matter.",
+        "Fixing bacteria use N₂ from the air rather than dead matter.",
         "Ammonification is the release of ammonium from wastes and dead matter, which is the work of decomposers.",
         "Plants could go on taking up the nitrogen that is still in the soil for a while.",
         "Denitrifying bacteria could go on until the nitrate ran out."
@@ -343,7 +343,7 @@
       "concept": "five-steps",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Farmland that stays flooded for weeks often loses nitrate. Which explanation is best?",
+      "prompt": "Farmland that remains flooded for weeks often loses nitrate. Which explanation is most accurate?",
       "choices": [
         "Low oxygen favors denitrifying bacteria, which turn nitrate into N₂.",
         "Low oxygen favors nitrifying bacteria, which make more nitrate from ammonium.",
@@ -389,7 +389,7 @@
         "Bare soil has nothing to take up the nitrate that is left."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for the option in which something takes up the nitrate before it reaches the water.",
+      "distinguisher": "Identify the option in which something takes up the nitrate before it reaches the water.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

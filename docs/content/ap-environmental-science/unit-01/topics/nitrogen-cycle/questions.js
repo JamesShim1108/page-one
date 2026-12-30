@@ -42,7 +42,7 @@ export const bank = build("1.5", [
     [
       [
         "Leaves have no openings that let in air.",
-        "Leaves have openings that take in CO₂ from the air.",
+        "Leaves have openings that absorb CO₂ from the air.",
       ],
       ["Nitrogen gas is poisonous to plants.", "N₂ is harmless to plants."],
       [
@@ -61,7 +61,7 @@ export const bank = build("1.5", [
     "medium",
     "If all the decomposers in a soil died, which step would stop first?",
     [
-      ["Fixation of N₂", "Fixing bacteria use N₂ from the air and not dead matter."],
+      ["Fixation of N₂", "Fixing bacteria use N₂ from the air rather than dead matter."],
       ["Ammonification", null],
       [
         "Assimilation",
@@ -77,7 +77,7 @@ export const bank = build("1.5", [
     "five-steps",
     1,
     "medium",
-    "Farmland that stays flooded for weeks often loses nitrate. Which explanation is best?",
+    "Farmland that remains flooded for weeks often loses nitrate. Which explanation is most accurate?",
     [
       ["Low oxygen favors denitrifying bacteria, which turn nitrate into N₂.", null],
       [
@@ -119,7 +119,7 @@ export const bank = build("1.5", [
     ],
     "D",
     "Plants in the strip slow the runoff and assimilate some of the nitrate.",
-    "Look for the option in which something takes up the nitrate before it reaches the water.",
+    "Identify the option in which something takes up the nitrate before it reaches the water.",
   ),
   question(
     "why-fixation-matters",

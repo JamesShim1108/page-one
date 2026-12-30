@@ -19,7 +19,7 @@ export const lesson = build("7.4", {
       [
         "Toss a coin ten times, and seven heads would not surprise you. Toss it ten thousand times, and seven thousand heads would. Alleles work in the same way. In a small population, chance can change the frequencies a great deal in one generation. This is genetic drift.",
         table(
-          "Frequency of the red allele in jars of beetles. All began at 0.50 (made up for practice)",
+          "Frequency of the red allele in jars of beetles. All began at 0.50 (hypothetical data)",
           ["Size of group", "Jar 1", "Jar 2", "Jar 3", "Jar 4"],
           [
             ["10", "0.95", "0.00", "0.70", "0.25"],

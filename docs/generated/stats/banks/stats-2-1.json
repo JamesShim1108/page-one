@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -263,7 +263,7 @@
     "summary": "Two questions, one table, and three graphs that show if the answers go together."
   },
   "framework": null,
-  "contentRevision": "18de6be3f4bf1904",
+  "contentRevision": "61213baaa70a9dc1",
   "questions": [
     {
       "id": "stats-2-1-q01",
@@ -349,7 +349,7 @@
         "This is shown by heights within the bar."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "This is what a segmented bar chart leaves out.",
+      "distinguisher": "This is what a segmented bar chart omits.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -373,7 +373,7 @@
       "correctAnswer": 3,
       "explanation": "Knowing the city does not help you to guess the answer.",
       "choiceExplanations": [
-        "The bars show percents and not sizes.",
+        "The bars show percents rather than sizes.",
         "The splits would be in different places.",
         "This is a possible result of a good survey.",
         "Knowing the city does not help you to guess the answer."
@@ -393,7 +393,7 @@
       "concept": "association",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "Which statement gives the best evidence of an association between type of home and having a dog?",
+      "prompt": "Which of the following statements gives the best evidence of an association between type of home and having a dog?",
       "choices": [
         "54 families have a house and a dog, and 18 have an apartment and a dog.",
         "60% of families in houses have a dog, compared with 30% in apartments.",
@@ -471,7 +471,7 @@
         "90 families is 1.5 times 60 families, and a mosaic plot shows this in its widths."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Only one kind of graph uses width for size.",
+      "distinguisher": "Only one type of graph uses width for size.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -517,7 +517,7 @@
       "concept": "association",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "A survey finds that people who own bicycles are more likely to say that they are in good health. Which conclusion is justified?",
+      "prompt": "A survey finds that people who own bicycles are more likely to say that they are in good health. Which of the following conclusions is justified?",
       "choices": [
         "Owning a bicycle and saying that one is in good health are associated.",
         "Owning a bicycle improves a person’s health.",
@@ -533,7 +533,7 @@
         "“More likely” does not mean “most.”"
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which statement stays closest to the result?",
+      "distinguisher": "Which statement remains closest to the result?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -547,7 +547,7 @@
       "concept": "graphs",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "Two segmented bars show the answers of 40 teachers and 400 students. In each bar, the part for “yes” is 50%. Which statement must be true?",
+      "prompt": "Two segmented bars show the answers of 40 teachers and 400 students. In each bar, the part for “yes” is 50%. Which of the following statements must be true?",
       "choices": [
         "The same number of teachers and students said yes.",
         "Ten times as many students as teachers said yes.",

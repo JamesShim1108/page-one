@@ -67,7 +67,7 @@ export const bank = build("9.2", [
     "calculate",
     4,
     "medium",
-    "A student finds ΔS° = +90 J/(mol·K) for N₂(g) + 3 H₂(g) → 2 NH₃(g). How do you know that this is wrong?",
+    "A student finds ΔS° = +90 J/(mol·K) for N₂(g) + 3 H₂(g) → 2 NH₃(g). What shows that this value is incorrect?",
     [
       ["The unit should be kJ/(mol·K).", "J is the usual unit for entropy."],
       ["ΔS° is always 0 for a reaction of gases.", "It depends on the moles of gas."],

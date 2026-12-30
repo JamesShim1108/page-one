@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcbc-4-practice",
@@ -319,7 +319,7 @@
         "The derivatives are 1/x and 1, and their quotient approaches 0.",
         "ln x grows without bound, but much more slowly than x.",
         "The form is ∞/∞. The derivatives are 1/x and 1, and (1/x)/1 approaches 0.",
-        "This is where (ln x)/x has its largest value, and not the limit."
+        "This is where (ln x)/x has its largest value, not the limit."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Both parts grow, so compare how fast. ln x is far slower than x.",
@@ -407,7 +407,7 @@
       "explanation": "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
       "choiceExplanations": [
         "This is 2x/1 at x = 2. The rule does not apply, because the form is 8/4.",
-        "The top approaches 8 and not 0.",
+        "The top approaches 8 rather than 0.",
         "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
         "Neither substitution nor cancelling gives this value."
       ],
@@ -426,7 +426,7 @@
       "concept": "the-rule",
       "difficulty": "hard",
       "skill": "notation",
-      "prompt": "A student wants to use L’Hospital’s Rule to find the limit of (x³ − 1)/(ln x) as x approaches 1. Which statement best shows that the rule applies?",
+      "prompt": "A student wants to use L’Hospital’s Rule to find the limit of (x³ − 1)/(ln x) as x approaches 1. Which of the following statements best shows that the rule applies?",
       "choices": [
         "As x → 1, x³ − 1 → 0 and ln x → 0.",
         "The limit equals 0/0.",

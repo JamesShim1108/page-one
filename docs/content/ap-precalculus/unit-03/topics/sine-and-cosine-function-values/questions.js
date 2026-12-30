@@ -16,7 +16,7 @@ export const bank = {
       explanation: "P = (4 cos(2π/3), 4 sin(2π/3)) = (4(−1/2), 4(√3/2)) = (−2, 2√3).",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "This swaps the cosine and sine values; the x-coordinate is r cos θ.",
+        "This interchanges the cosine and sine values; the x-coordinate is r cos θ.",
         "The terminal ray of 2π/3 is in Quadrant II, so the x-coordinate is negative.",
         "This is the point on the unit circle; multiply by the radius 4.",
         "(r cos θ, r sin θ) = (−2, 2√3).",
@@ -101,7 +101,7 @@ export const bank = {
         "Negative cosine and positive sine put the terminal ray in Quadrant II. The values √3/2 for the x-size and 1/2 for the y-size belong to angles related to π/6, so θ = π − π/6 = 5π/6.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "cos(2π/3) = −1/2 and sin(2π/3) = √3/2, which swaps the two values.",
+        "cos(2π/3) = −1/2 and sin(2π/3) = √3/2, which interchanges the two values.",
         "sin(7π/6) = −1/2, a negative y-coordinate.",
         "Quadrant II, related to π/6.",
         "cos(11π/6) = √3/2, a positive x-coordinate.",
@@ -224,7 +224,7 @@ export const bank = {
         "Both are −√2/2, equal in size and sign.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Equal sizes are not enough; the signs must match too.",
+      distinguisher: "Equal sizes are not enough; the signs must match as well.",
     },
   ],
   quizzes: [

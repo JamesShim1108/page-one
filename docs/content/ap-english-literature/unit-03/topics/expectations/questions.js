@@ -24,7 +24,7 @@ export const bank = build("3.1", [
     ],
     "D",
     "The first paragraph lists an eye that opens, hard breathing, and moving limbs.",
-    "Look for verbs whose subject is the being and not Victor.",
+    "Identify verbs whose subject is the being rather than Victor.",
     wake,
   ),
   question(
@@ -106,7 +106,7 @@ export const bank = build("3.1", [
     [
       [
         "He wants Victor to give him a new name and a place to live.",
-        "The point is how he is treated and not what he is called.",
+        "The point is how he is treated rather than what he is called.",
       ],
       ["He believes that he should have been loved by his maker.", null],
       [
@@ -127,7 +127,7 @@ export const bank = build("3.1", [
     "whose-eyes",
     1,
     "medium",
-    "Which statement best describes the conversation in the passage?",
+    "Which of the following statements best describes the conversation in the passage?",
     [
       [
         "Both speakers want the same thing, but they use different words to ask for it.",
@@ -177,7 +177,7 @@ export const bank = build("3.1", [
     "whose-eyes",
     7,
     "hard",
-    "Which claim about the being is best supported by “I was benevolent and good; misery made me a fiend”?",
+    "Which of the following claims about the being is best supported by “I was benevolent and good; misery made me a fiend”?",
     [
       [
         "He denies that he has ever done anything wrong to anyone.",
@@ -195,7 +195,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "The sentence has two halves. The first claims a good beginning, and the second gives a cause for the change.",
-    "A claim has to fit both halves of the sentence.",
+    "A claim must fit both halves of the sentence.",
     creature,
   ),
   question(
@@ -223,7 +223,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "It uses the humming and the hidden macaroons together, and it says what the two add up to.",
-    "Ask whether the sentence explains something or only reports it.",
+    "Determine whether the sentence explains something or only reports it.",
     lark,
   ),
 ]);

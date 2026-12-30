@@ -9,7 +9,7 @@ export const bank = build("3.2", [
     [
       ["A painting of mountains or fields", "This is a landscape in art."],
       ["Land that no one has ever changed", "This is a natural landscape."],
-      ["A map of the climate of a region", "This shows weather and not people."],
+      ["A map of the climate of a region", "This shows weather rather than people."],
       ["The mark that people leave on land", null],
     ],
     "A",
@@ -24,12 +24,12 @@ export const bank = build("3.2", [
     [
       ["Cultural relativism", "This is a way of studying a culture."],
       ["Sequent occupance", null],
-      ["Time-space compression", "This is about distance and technology."],
+      ["Time-space compression", "This concerns distance and technology."],
       ["Contagious diffusion", "This is a way that ideas spread."],
     ],
     "D",
     "“Sequent” means following. “Occupance” means living in a place.",
-    "Think of a sequence of occupants.",
+    "Consider a sequence of occupants.",
   ),
   question(
     "what-you-see",
@@ -38,7 +38,7 @@ export const bank = build("3.2", [
     "What is a toponym?",
     [
       ["A place name", null],
-      ["A tall building", "This has nothing to do with names."],
+      ["A tall building", "This is unrelated to names."],
       ["A sacred river", "It may have a toponym, but the word means the name."],
       ["A map symbol", "This is part of a legend."],
     ],
@@ -93,7 +93,7 @@ export const bank = build("3.2", [
     [
       [
         "The soil is poor everywhere except on hills.",
-        "The lots run to the river and not to hills.",
+        "The lots run to the river rather than to hills.",
       ],
       ["English law required square farms.", "These lots are not square."],
       ["Modern highways were built before the farms.", "The farms came first."],
@@ -111,7 +111,7 @@ export const bank = build("3.2", [
     [
       [
         "The neighborhood has many shops with bright signs in Korean.",
-        "This says what is there and not why.",
+        "This says what is there rather than why.",
       ],
       [
         "The neighborhood is busy, colorful, and popular with visitors.",
@@ -128,13 +128,13 @@ export const bank = build("3.2", [
     ],
     "A",
     "It names the people and the process that produced what we see.",
-    "Look for “because.”",
+    "Identify “because.”",
   ),
   question(
     "layers",
     1,
     "hard",
-    "A country changes the names of streets that honored its former colonial rulers. What does this show about toponyms?",
+    "A country changes the names of streets that honored its former colonial rulers. What does this demonstrate about toponyms?",
     [
       ["They never change once they are on a map.", "These have changed."],
       ["They express who holds power and what a society wants to remember.", null],

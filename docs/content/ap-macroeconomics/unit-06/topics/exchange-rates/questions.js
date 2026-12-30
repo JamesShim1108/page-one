@@ -35,7 +35,7 @@ export const bank = build("6.2", [
     "change",
     1,
     "easy",
-    "The dollar goes from 0.90 euros to 0.85 euros. What has happened?",
+    "The value of the dollar changes from 0.90 euros to 0.85 euros. What has occurred?",
     [
       ["The dollar has depreciated.", null],
       [
@@ -68,13 +68,13 @@ export const bank = build("6.2", [
     "change",
     3,
     "medium",
-    "A phone costs $600. The rate goes from $1 = 1,200 won to $1 = 1,300 won. What happens to its price in South Korea?",
+    "A phone costs $600. The exchange rate changes from $1 = 1,200 won to $1 = 1,300 won. What happens to its price in South Korea?",
     [
       [
         "It falls from 780,000 to 720,000 won.",
         "The dollar buys more won now, so American goods cost more.",
       ],
-      ["It stays at 720,000 won.", "The price in won depends on the rate."],
+      ["It remains at 720,000 won.", "The price in won depends on the rate."],
       ["It rises from 600,000 to 700,000 won.", "Multiply $600 by each rate."],
       ["It rises from 720,000 to 780,000 won.", null],
     ],
@@ -96,12 +96,12 @@ export const bank = build("6.2", [
       ],
       [
         "The owner of a hotel that serves visitors from Europe",
-        "A stay in the United States now costs them more.",
+        "A remain in the United States now costs them more.",
       ],
     ],
     "A",
     "Her dollars buy more foreign money, so the trip costs less.",
-    "Who is a buyer abroad and not a seller?",
+    "Who is a buyer abroad rather than a seller?",
   ),
   question(
     "change",
@@ -122,11 +122,11 @@ export const bank = build("6.2", [
     "who",
     2,
     "hard",
-    "Prices in Country A rise by 10% while its currency depreciates by about 10%. Prices in Country B stay the same. What happens to the cost of A’s goods for buyers in B?",
+    "Prices in Country A rise by 10% while its currency depreciates by about 10%. Prices in Country B remain the same. What happens to the cost of A’s goods for buyers in B?",
     [
       ["They cost about the same.", null],
       ["They cost about 20% less.", "Only the currency makes them cheaper."],
-      ["They cost about 10% more.", "This leaves out the change in the currency."],
+      ["They cost about 10% more.", "This omits the change in the currency."],
       ["They cost about 20% more.", "The two changes work against each other."],
     ],
     "D",

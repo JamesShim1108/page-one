@@ -4,7 +4,7 @@
     "id": "precalculus",
     "title": "AP Precalculus",
     "shortTitle": "AP Precalculus",
-    "description": "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
+    "description": "Develop the understanding of functions that calculus requires: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
     "status": "ready",
     "period": "Functions and modeling",
     "subject": "Math",
@@ -444,7 +444,7 @@
       "choiceExplanations": [
         "Multiplying by −4 each step describes a geometric sequence, not an arithmetic one.",
         "aₙ = a₀ + dn with a₀ = 12 and d = −4.",
-        "This swaps the roles of the initial value and the common difference.",
+        "This interchanges the roles of the initial value and the common difference.",
         "The form aₖ + d(n − k) needs the kth term. Here 12 is a₀, so subtracting 1 shifts every term: this gives a₀ = 16."
       ],
       "nearMissIndex": 3,
@@ -520,7 +520,7 @@
       "skill": "describe",
       "prompt": "Which of the following best describes the graph of a sequence?",
       "choices": [
-        "A set of discrete points, because a sequence is a function from the whole numbers to the real numbers",
+        "A set of discrete points, because a sequence is a function from the entire numbers to the real numbers",
         "A smooth curve, because each term is found from a function rule",
         "A line, because consecutive terms always change by the same amount",
         "A set of discrete points, because a sequence must be either increasing or decreasing"
@@ -532,7 +532,7 @@
         "ced-topic-2-1"
       ],
       "choiceExplanations": [
-        "The domain is the whole numbers, so only separate points are plotted.",
+        "The domain is the entire numbers, so only separate points are plotted.",
         "Having a rule does not make the domain all real numbers.",
         "Only arithmetic sequences change by the same amount, and even then the graph is points.",
         "The graph is discrete points, but the reason is the whole-number domain, not whether the sequence increases."
@@ -668,7 +668,7 @@
       "concept": "geometric",
       "difficulty": "Core",
       "skill": "describe",
-      "prompt": "Sequence A is 4, 7, 10, 13, … and sequence B is 4, 8, 16, 32, …. Which statement about the change from one term to the next is true?",
+      "prompt": "Sequence A is 4, 7, 10, 13, … and sequence B is 4, 8, 16, 32, …. Which of the following statements about the change from one term to the next is true?",
       "choices": [
         "Both sequences change by a constant amount.",
         "A changes by a constant ratio, and B changes by a constant amount.",
@@ -676,7 +676,7 @@
         "Both sequences change by a larger amount with each step."
       ],
       "correctAnswer": 2,
-      "explanation": "A has a common difference of 3. B has a common ratio of 2, so its increases 4, 8, 16 get larger with each step.",
+      "explanation": "A has a common difference of 3. B has a common ratio of 2, so its increases 4, 8, 16 become larger with each step.",
       "sourceIds": [
         "ced",
         "ced-topic-2-1"

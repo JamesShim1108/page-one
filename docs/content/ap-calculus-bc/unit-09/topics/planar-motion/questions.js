@@ -27,7 +27,10 @@ export const bank = build("9.6", [
         "√((x(6) − x(0))² + (y(6) − y(0))²)",
         "This is the distance from the start to the end along a line.",
       ],
-      ["∫[0, 6] √((x(t))² + (y(t))²) dt", "Use the derivatives and not the positions."],
+      [
+        "∫[0, 6] √((x(t))² + (y(t))²) dt",
+        "Use the derivatives rather than the positions.",
+      ],
       ["∫[0, 6] √((x′(t))² + (y′(t))²) dt", null],
     ],
     "A",
@@ -85,7 +88,7 @@ export const bank = build("9.6", [
     "medium",
     "A particle has position ⟨t² − 6t, t³⟩ for t ≥ 0. During which times is it moving to the left?",
     [
-      ["0 < t < 6", "This is where x < 0. Look at x′."],
+      ["0 < t < 6", "This is where x < 0. Consider x′."],
       ["0 < t < 3", null],
       ["It never moves to the left.", "x′(1) = −4."],
       ["t > 3", "Here x′ > 0, so it moves to the right."],

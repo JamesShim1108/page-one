@@ -50,7 +50,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "The deep floor is in the aphotic zone, where light does not reach.",
-    "What changes most with depth is light and not salt.",
+    "What changes most with depth is light rather than salt.",
   ),
   question(
     "light-and-depth",
@@ -96,13 +96,13 @@ export const bank = build("1.3", [
     ],
     "A",
     "As water warms, it can hold less dissolved oxygen, which fish need.",
-    "Gases dissolve better in cold water. Think of a warm soda going flat.",
+    "Gases dissolve better in cold water. Consider a warm soda going flat.",
   ),
   question(
     "fresh-and-salt",
     1,
     "medium",
-    "Which statement about marine algae is correct?",
+    "Which of the following statements about marine algae is correct?",
     [
       ["They produce much of Earth’s oxygen and absorb carbon dioxide.", null],
       [
@@ -111,22 +111,22 @@ export const bank = build("1.3", [
       ],
       [
         "They release carbon dioxide and absorb oxygen overall.",
-        "Photosynthesis takes in carbon dioxide and releases oxygen.",
+        "Photosynthesis absorbs carbon dioxide and releases oxygen.",
       ],
       [
         "They matter little to the atmosphere, because they are so small.",
-        "Each one is tiny, but there are enormous numbers across a huge area.",
+        "Each one is very small, but there are enormous numbers across a huge area.",
       ],
     ],
     "D",
-    "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and takes in CO₂.",
+    "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and absorbs CO₂.",
     "Small organisms can have a global effect when there are enough of them.",
   ),
   question(
     "what-controls-life",
     7,
     "medium",
-    "A town wants to protect a nearby coral reef. Which action would most directly keep the water clear?",
+    "A town wants to protect a nearby coral reef. Which action would most directly maintain water clarity?",
     [
       [
         "Limiting the number of boats that can carry passengers",
@@ -143,7 +143,7 @@ export const bank = build("1.3", [
       ],
     ],
     "B",
-    "Roots reduce erosion, so less sediment reaches the reef and turbidity stays low.",
+    "Roots reduce erosion, so less sediment reaches the reef and turbidity remains low.",
     "Corals depend on algae inside them, but nutrients in the water feed other algae that block light.",
   ),
   question(

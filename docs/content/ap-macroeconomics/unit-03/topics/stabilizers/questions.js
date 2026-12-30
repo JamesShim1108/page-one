@@ -13,21 +13,21 @@ export const bank = build("3.9", [
         "A rule that keeps the budget in balance",
         "Such a rule would work against stabilizers.",
       ],
-      ["A machine that replaces workers in a slump", "This has nothing to do with it."],
+      ["A machine that replaces workers in a slump", "This is unrelated to it."],
     ],
     "D",
-    "No one has to decide anything. The rules are already there.",
+    "No one must decide anything. The rules are already there.",
     "What does “automatic” rule out?",
   ),
   question(
     "tell",
     1,
     "easy",
-    "Which of these is an automatic stabilizer?",
+    "Which of the following is an automatic stabilizer?",
     [
       ["A new highway program", "This needs a new law."],
       ["A cut in tax rates by Congress", "This is a new decision."],
-      ["A higher budget for the army", "This is a new decision too."],
+      ["A higher budget for the army", "This is a new decision as well."],
       ["Unemployment benefits", null],
     ],
     "A",
@@ -42,7 +42,7 @@ export const bank = build("3.9", [
     [
       ["It falls, because people earn less.", null],
       [
-        "It stays the same, because the rates are the same.",
+        "It remains the same, because the rates are the same.",
         "The rates apply to smaller incomes.",
       ],
       ["It falls to zero, because no one works.", "Most people still work."],
@@ -71,7 +71,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "They hold AD up when it falls and hold it back when it rises.",
-    "Think of both seasons.",
+    "Consider both seasons.",
   ),
   question(
     "limits",
@@ -104,7 +104,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "A decision was made for this recession. The payment does not follow from rules already in place.",
-    "Did someone have to vote?",
+    "Did someone must vote?",
   ),
   question(
     "how",

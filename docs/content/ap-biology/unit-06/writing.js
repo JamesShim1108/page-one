@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Work out which part of a lac operon is broken in each of two mutants.",
     kind: "Long question",
     prompt:
-      "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two kinds of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are made up for practice.)",
+      "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two types of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are hypothetical.)",
     blocks: [
       table(
         "Results",
@@ -99,7 +99,7 @@ export const writingQuizzes = [
       },
       {
         id: "d",
-        ask: "Predict what kind of mutation could explain the results for mutant 2, and justify your prediction.",
+        ask: "Predict what type of mutation could explain the results for mutant 2, and justify your prediction.",
         points: [
           [
             "Prediction",
@@ -176,7 +176,7 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that only a few cells take up the plasmid, and that without the antibiotic, cells that lack it can grow too.",
+            "Earn the point for saying that only a few cells take up the plasmid, and that without the antibiotic, cells that lack it can grow as well.",
           ],
         ],
         answer:

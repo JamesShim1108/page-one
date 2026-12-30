@@ -20,7 +20,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "It shows a rule about people and rank. That is part of the world in which the events happen.",
-    "Look for the detail that tells you how people are expected to behave.",
+    "Identify the detail that indicates how people are expected to behave.",
   ),
   question(
     "rooms",
@@ -54,7 +54,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "He says that there is “nothing here but kitchen things.”",
-    "The word “but” tells you how much he thinks kitchen things are worth.",
+    "The word “but” indicates how much he thinks kitchen things are worth.",
     kitchen,
   ),
   question(
@@ -104,7 +104,7 @@ export const bank = build("3.3", [
     ],
     "B",
     "A boast is about something that a person is proud of. What she shows Pip is her broken heart.",
-    "Ask what she is boasting about.",
+    "Determine what she is boasting about.",
     clocks,
   ),
   question(
@@ -120,7 +120,7 @@ export const bank = build("3.3", [
       ["It shows them taking a side without a word.", null],
       [
         "It shows that they are old friends.",
-        "They move because of the remark, and it does not tell us how long they have known each other.",
+        "They move because of the remark, and it does not indicate how long they have known each other.",
       ],
       [
         "It shows that they are afraid of the Sheriff.",
@@ -129,7 +129,7 @@ export const bank = build("3.3", [
     ],
     "A",
     "It comes just after “women are used to worrying over trifles.” They do not argue. They stand together.",
-    "Look at the line just before the stage direction.",
+    "Consider the line just before the stage direction.",
     kitchen,
   ),
   question(
@@ -145,7 +145,7 @@ export const bank = build("3.3", [
       ["Mrs. Wright was not to blame for all of the dirt that the men see.", null],
       [
         "Farmers ought to buy towels of a better kind.",
-        "The kind of towel is not her point.",
+        "The type of towel is not her point.",
       ],
       [
         "Someone other than Mrs. Wright killed her husband.",

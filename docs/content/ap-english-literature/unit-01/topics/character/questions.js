@@ -18,7 +18,7 @@ export const bank = build("1.1", [
     ],
     "C",
     "What he does with the coins shows that he is careful or suspicious.",
-    "Look for something that the character does.",
+    "Identify something that the character does.",
   ),
   question(
     "perspective",
@@ -46,7 +46,7 @@ export const bank = build("1.1", [
     "clues",
     1,
     "easy",
-    "Laura says “Good morning” in a copy of her mother’s voice. What does this show?",
+    "Laura says “Good morning” in a copy of her mother’s voice. What does this demonstrate?",
     [
       ["She wants to seem older and more sure of herself than she is.", null],
       [
@@ -61,7 +61,7 @@ export const bank = build("1.1", [
     ],
     "D",
     "She borrows a voice of authority, and it fails her at once.",
-    "Ask why a girl would sound like her mother at this moment.",
+    "Determine why a girl would sound like her mother at this moment.",
     laura,
   ),
   question(
@@ -72,7 +72,7 @@ export const bank = build("1.1", [
     [
       [
         "She is angry that she was sent and rude to the men.",
-        "She is embarrassed and not angry.",
+        "She is embarrassed rather than angry.",
       ],
       [
         "She is bored by the party and glad to be outside.",
@@ -86,7 +86,7 @@ export const bank = build("1.1", [
     ],
     "D",
     "She tries to “look severe,” then blushes and stammers “like a little girl.”",
-    "Look for the answer that names both sides of the conflict.",
+    "Identify the answer that names both sides of the conflict.",
     laura,
   ),
   question(
@@ -107,7 +107,7 @@ export const bank = build("1.1", [
       ],
     ],
     "A",
-    "It is hard to give orders with a snack in your hand, and she knows it.",
+    "It is difficult to give orders with a snack in your hand, and she knows it.",
     "Picture the scene, and ask how she looks to the men.",
     laura,
   ),
@@ -155,7 +155,7 @@ export const bank = build("1.1", [
     ],
     "C",
     "She gives it a voice, sad eyes, and a playful name.",
-    "Look at the words that would fit a pet.",
+    "Consider the words that would fit a pet.",
     fur,
   ),
   question(
@@ -180,14 +180,14 @@ export const bank = build("1.1", [
     ],
     "A",
     "Affection that has nowhere else to go has settled on a fox collar.",
-    "Ask what is missing from the scene. Who else is there?",
+    "Determine what is missing from the scene. Who else is there?",
     fur,
   ),
   question(
     "motive",
     1,
     "hard",
-    "Which statement about a character is the best start for an analysis?",
+    "Which of the following statements about a character is the best start for an analysis?",
     [
       [
         "Mrs. Sommers is a mother who has several children.",
@@ -195,7 +195,7 @@ export const bank = build("1.1", [
       ],
       [
         "Mrs. Sommers is a very interesting character to read about.",
-        "This says nothing about her.",
+        "This does not address her.",
       ],
       ["Mrs. Sommers is careful with money because she fears the future.", null],
       [
@@ -205,7 +205,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "It links a trait to a cause that the text supports: the “dim, gaunt monster” of the future.",
-    "Look for a claim that you could defend with quotations.",
+    "Identify a claim that you could defend with quotations.",
     silk,
   ),
 ]);

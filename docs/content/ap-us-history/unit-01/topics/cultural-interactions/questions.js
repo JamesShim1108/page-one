@@ -174,7 +174,7 @@ export const bank = topicBank("1.6", [
     wrong: [
       [
         "Las Casas argued that Native peoples should not be converted to Christianity, while Sepúlveda argued that they should be",
-        "Las Casas supported conversion, though by persuasion and not by force.",
+        "Las Casas supported conversion, though by persuasion rather than by force.",
       ],
       [
         "Las Casas argued that Spain had no right to any land in the Americas, while Sepúlveda argued that Spain should leave",
@@ -240,7 +240,7 @@ export const bank = topicBank("1.6", [
       ],
     ],
     why: 'Harriot sailed with an English colonizing expedition, and his report on the "new found land" described its resources and people to encourage investment and settlement.',
-    d: "The report does describe disease, but its author and title point to a purpose of promoting colonization and not discouraging it.",
+    d: "The report does describe disease, but its author and title point to a purpose of promoting colonization rather than discouraging it.",
     stim: excerpts.harriotDisease,
   },
   {
@@ -268,7 +268,7 @@ export const bank = topicBank("1.6", [
       ],
     ],
     why: "Harriot reports that Wingina and others were persuaded that the English God had caused the deaths.",
-    d: "The excerpt shows Native peoples reading the sickness through their own beliefs about the newcomers, and not treating or ignoring it.",
+    d: "The excerpt shows Native peoples reading the sickness through their own beliefs about the newcomers, not treating or ignoring it.",
     stim: excerpts.harriotDisease,
   },
   {
@@ -381,7 +381,7 @@ export const bank = topicBank("1.6", [
       ],
     ],
     why: "Harriot hoped to share Christian teachings with Native peoples, as Spanish missionaries did in their colonies.",
-    d: "Both Harriot and Sepúlveda saw Native peoples as inferior in religion, but Harriot's emphasis is on teaching and persuading and not on conquest.",
+    d: "Both Harriot and Sepúlveda saw Native peoples as inferior in religion, but Harriot's emphasis is on teaching and persuading rather than on conquest.",
     stim: excerpts.harriotReligion,
   },
 ]);

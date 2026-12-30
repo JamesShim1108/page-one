@@ -52,7 +52,7 @@ function confirmation(scope) {
         : scope === "preferences"
           ? "reading settings"
           : `private work in ${scope.replace(/^course:/, "the ")} `;
-  return `<div class="settings-confirm" role="alert"><p>Clear ${esc(label)}? This cannot restore the deleted work.</p><div class="actions"><button type="button" class="btn" data-settings-action="confirm-reset" data-settings-scope="${esc(scope)}">Yes, clear it</button><button type="button" class="btn secondary" data-settings-action="cancel-reset">Cancel</button></div></div>`;
+  return `<div class="settings-confirm" role="alert"><p>Clear ${esc(label)}? This cannot restore the deleted work.</p><div class="actions"><button type="button" class="btn" data-settings-action="confirm-reset" data-settings-scope="${esc(scope)}">Confirm and clear</button><button type="button" class="btn secondary" data-settings-action="cancel-reset">Cancel</button></div></div>`;
 }
 
 export function settingsPage({
@@ -72,12 +72,12 @@ export function settingsPage({
     <section class="settings-section" aria-labelledby="reading-settings-title"><h2 id="reading-settings-title">Reading</h2>${readingSettingsPanel(readingPreferences)}</section>
     ${offline?.page?.() || ""}
     ${backup?.page?.() || ""}
-    <section class="settings-section" aria-labelledby="storage-title"><h2 id="storage-title">${esc(storage.title)}</h2><p>${esc(storage.text)} It is not encrypted, and if your school resets this device, it may be lost.</p><button type="button" class="btn secondary" data-settings-action="toggle-mode">${esc(storage.action)}</button></section>
-    <section class="settings-section" aria-labelledby="clear-title"><h2 id="clear-title">Clear saved work</h2><p>You cannot undo these. To keep a copy first, download a file under “Move your work.” Clearing deletes work from this browser only, and not from any backups that a school keeps.</p>
+    <section class="settings-section" aria-labelledby="storage-title"><h2 id="storage-title">${esc(storage.title)}</h2><p>${esc(storage.text)} It is not encrypted and may be lost if this device is reset.</p><button type="button" class="btn secondary" data-settings-action="toggle-mode">${esc(storage.action)}</button></section>
+    <section class="settings-section" aria-labelledby="clear-title"><h2 id="clear-title">Clear saved work</h2><p>These actions cannot be undone. To keep a copy, first download a file under “Move your work.” Clearing removes work from this browser only, not from any backups maintained by a school.</p>
       ${resetScope ? confirmation(resetScope) : ""}
       <div class="settings-actions">
-        ${resetButton("preferences", "Reading settings", "Go back to the usual text size and spacing. Your progress stays.", records)}
-        ${resetButton("recent", "Recent pages", "Empty the “Recently opened” list. Drafts and quiz attempts stay.", records)}
+        ${resetButton("preferences", "Reading settings", "Restore the default text size and spacing. Your progress is not affected.", records)}
+        ${resetButton("recent", "Recent pages", "Clear the “Recently opened” list. Drafts and quiz attempts are not affected.", records)}
         ${courses
           .filter(
             (course) =>
@@ -93,7 +93,7 @@ export function settingsPage({
             ),
           )
           .join("")}
-        ${resetButton("all", "Everything", "Delete all drafts, attempts, term progress, PSAT and SAT progress, and calculator history in this browser. Your reading settings stay.", records)}
+        ${resetButton("all", "Everything", "Delete all drafts, attempts, term progress, PSAT and SAT progress, and calculator history in this browser. Your reading settings are not affected.", records)}
       </div>
     </section>
   </div>`;

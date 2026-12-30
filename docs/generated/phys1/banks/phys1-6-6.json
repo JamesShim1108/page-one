@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy and Momentum of Rotating Systems",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "description": "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
     "quizzes": [
       {
         "id": "phys1-6-practice",
@@ -259,7 +259,7 @@
       "concept": "circle",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "A satellite moves in a circular orbit. Which of these quantities changes as it moves around the planet?",
+      "prompt": "A satellite moves in a circular orbit. Which of the following quantities changes as it moves around the planet?",
       "choices": [
         "Its kinetic energy",
         "The direction of its velocity",
@@ -267,10 +267,10 @@
         "The potential energy of the satellite and the planet"
       ],
       "correctAnswer": 1,
-      "explanation": "The speed and the distance stay the same. The velocity keeps turning toward the planet.",
+      "explanation": "The speed and the distance remain the same. The velocity keeps turning toward the planet.",
       "choiceExplanations": [
         "The speed is constant in a circular orbit.",
-        "The speed and the distance stay the same. The velocity keeps turning toward the planet.",
+        "The speed and the distance remain the same. The velocity keeps turning toward the planet.",
         "Gravity has no torque about the planet.",
         "The distance is constant."
       ],
@@ -297,12 +297,12 @@
         "The kinetic energy grows, and the potential energy falls."
       ],
       "correctAnswer": 3,
-      "explanation": "The distance shrinks, so U becomes more negative. The total stays constant, so K grows.",
+      "explanation": "The distance shrinks, so U becomes more negative. The total remains constant, so K grows.",
       "choiceExplanations": [
-        "The total has to stay the same.",
-        "This happens on the way out.",
+        "The total must remain the same.",
+        "This occurs on the way out.",
         "That is true only for a circular orbit.",
-        "The distance shrinks, so U becomes more negative. The total stays constant, so K grows."
+        "The distance shrinks, so U becomes more negative. The total remains constant, so K grows."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Does the comet speed up or slow down as it falls toward the Sun?",
@@ -391,7 +391,7 @@
       "choiceExplanations": [
         "A negative total means that the object is bound and comes back.",
         "Then it would still have some speed at an infinite distance.",
-        "Only gravity acts, so the total stays the same.",
+        "Only gravity acts, so the total remains the same.",
         "The object just reaches an infinite distance with zero speed. There K = 0 and U = 0."
       ],
       "nearMissIndex": 0,
@@ -444,18 +444,18 @@
         "Its speed grows, and the total energy grows.",
         "Its speed falls, and the total energy falls.",
         "Its speed falls, and the total energy grows.",
-        "Its speed and the total energy stay the same."
+        "Its speed and the total energy remain the same."
       ],
       "correctAnswer": 2,
-      "explanation": "v = √(GM/r) gets smaller, and E = −GMm/(2r) becomes less negative. The engines have to add energy.",
+      "explanation": "v = √(GM/r) becomes smaller, and E = −GMm/(2r) becomes less negative. The engines must add energy.",
       "choiceExplanations": [
         "Higher orbits are slower: v = √(GM/r).",
         "E = −GMm/(2r) comes closer to zero, so it grows.",
-        "v = √(GM/r) gets smaller, and E = −GMm/(2r) becomes less negative. The engines have to add energy.",
+        "v = √(GM/r) becomes smaller, and E = −GMm/(2r) becomes less negative. The engines must add energy.",
         "Both depend on r."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at v and E as functions of r.",
+      "distinguisher": "Consider v and E as functions of r.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

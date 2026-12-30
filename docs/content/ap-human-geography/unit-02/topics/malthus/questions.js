@@ -68,7 +68,7 @@ export const bank = build("2.6", [
     [
       ["A famine", null],
       ["Later marriage", "This is a preventive check, because it lowers births."],
-      ["A new kind of wheat", "This increases the food supply."],
+      ["A new type of wheat", "This increases the food supply."],
       ["A payment to new parents", "This would raise the birth rate."],
     ],
     "B",
@@ -83,7 +83,7 @@ export const bank = build("2.6", [
     [
       [
         "Yes, because the population of the country more than doubled.",
-        "Growth alone does not support him. Food has to fall behind.",
+        "Growth alone does not support him. Food must fall behind.",
       ],
       [
         "Yes, because the land in grain hardly changed.",
@@ -150,7 +150,7 @@ export const bank = build("2.6", [
     ],
     "B",
     "The basic idea is the same, but the list of limits is longer.",
-    "“Neo” means new. Ask what was added.",
+    "“Neo” means new. Determine what was added.",
   ),
   question(
     "today",
@@ -168,7 +168,7 @@ export const bank = build("2.6", [
       ],
       [
         "Boserup, who said that people improve their farming when they need to",
-        "The case is about who gets the food and not about how it is grown.",
+        "The case concerns who gets the food rather than how it is grown.",
       ],
       [
         "Neo-Malthusians, who say that the planet will soon run short of resources",

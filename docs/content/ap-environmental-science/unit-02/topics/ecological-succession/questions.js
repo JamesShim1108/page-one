@@ -36,7 +36,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "Primary succession begins where there is no soil, such as on new rock.",
-    "Ask what is left on the ground and not how much was destroyed.",
+    "Determine what is left on the ground rather than how much was destroyed.",
   ),
   question(
     "stages",
@@ -60,7 +60,7 @@ export const bank = build("2.7", [
     "stages",
     5,
     "medium",
-    "Which conclusion do the data in the table support?",
+    "Which of the following conclusions do the data in the table support?",
     [
       [
         "Species richness fell as biomass increased.",
@@ -85,11 +85,11 @@ export const bank = build("2.7", [
     "two-types",
     1,
     "medium",
-    "Which type of succession does the table show, and how do you know?",
+    "Which type of succession does the table show, and what evidence supports this conclusion?",
     [
       [
         "Primary, because the land had no trees at the start",
-        "The type depends on soil and not on trees.",
+        "The type depends on soil rather than on trees.",
       ],
       ["Secondary, because the field had soil when farming stopped", null],
       [
@@ -118,7 +118,7 @@ export const bank = build("2.7", [
       ["An invasive species", "They are native, and other species benefit from them."],
     ],
     "A",
-    "Their activities shape the whole community, so losing them affects many other species.",
+    "Their activities shape the entire community, so losing them affects many other species.",
     "An indicator shows a change. A keystone species causes one when it is removed.",
   ),
   question(
@@ -130,7 +130,7 @@ export const bank = build("2.7", [
       ["The stream probably has good water quality.", null],
       [
         "Mayflies are the only species in the stream.",
-        "Finding one kind of larva does not rule out others.",
+        "Finding one type of larva does not rule out others.",
       ],
       [
         "The stream has recently been polluted.",
@@ -138,7 +138,7 @@ export const bank = build("2.7", [
       ],
       [
         "The stream is going through primary succession.",
-        "The larvae show the condition of the water and not a stage of succession.",
+        "The larvae show the condition of the water rather than a stage of succession.",
       ],
     ],
     "C",
@@ -153,7 +153,7 @@ export const bank = build("2.7", [
     [
       [
         "Sun-loving trees use up all of the soil",
-        "Soil usually gets deeper during succession.",
+        "Soil usually becomes deeper during succession.",
       ],
       [
         "Shade-tolerant trees release acids that break down rock",
@@ -170,7 +170,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "The first trees shade the ground. Their own seedlings do poorly there, and shade-tolerant seedlings do well.",
-    "Think about the seedlings. Each stage changes the conditions for the next generation.",
+    "Consider the seedlings. Each stage changes the conditions for the next generation.",
   ),
   question(
     "keystone-and-indicator",

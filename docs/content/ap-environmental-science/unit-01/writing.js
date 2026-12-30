@@ -11,7 +11,7 @@ export const writingQuizzes = [
       "Students want to know how phosphorus from fertilizer affects a pond. They fill 12 identical jars with 1 liter of water from the same pond and place them under the same light at 22°C. They add different amounts of phosphate, with three jars for each amount. After 14 days, they measure the algae in each jar at noon and the dissolved oxygen just before the lights come on in the morning.",
     blocks: [
       table(
-        "Mean results after 14 days (data made up for practice)",
+        "Mean results after 14 days (hypothetical data)",
         [
           "Phosphorus added (mg/L)",
           "Algae (µg chlorophyll/L)",
@@ -129,7 +129,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Organisms use most of the energy they take in for respiration, and it leaves as heat. Some of what is left is never eaten or digested, so it does not reach the next level.",
+          "Organisms use most of the energy they absorb for respiration, and it leaves as heat. Some of what is left is never eaten or digested, so it does not reach the next level.",
         review: ["1.10", "where-it-goes", "Where the energy goes"],
       },
     ],

@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy and Momentum of Rotating Systems",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "description": "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
     "quizzes": [
       {
         "id": "phys1-6-practice",
@@ -356,7 +356,7 @@
         "field": "a1",
         "label": "(a) (i) Bottom",
         "points": 1,
-        "guidance": "Earn the point for bars for both kinds of kinetic energy and none for U_g."
+        "guidance": "Earn the point for bars for both types of kinetic energy and none for U_g."
       },
       {
         "id": "a1-p3",
@@ -432,7 +432,7 @@
     "modelResponse": "(a) (i) At the top there is only U_g = Mgh. At the bottom U_g is zero. K_trans is (2/3)Mgh, and K_rot is (1/3)Mgh. The total is the same.\n\n(b) (i) The mechanical energy is conserved: Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². So v = √(4gh/3).\n\n(c) (i) The graph is a straight line that starts at the origin. The forces are constant, so the angular acceleration is constant, and it is the slope.\n\n(d) (i) It is higher.\n\n(d) (ii) All of the hoop’s mass is at the edge, so its rotational inertia is larger, and one half of its energy goes into the spin, compared with one third for the disk. Less is left for the motion of the center, so the hoop is slower at the bottom.",
     "alternateModel": "In (b), you may use forces: a = (2/3)g sin θ on a ramp with the angle θ, and then v² = 2a(h/sin θ).",
     "commonErrors": [
-      "Leaving out the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
+      "Omitting the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
       "Saying that friction takes energy from the disk. The contact point does not slide.",
       "Saying that the heavier object wins."
     ],

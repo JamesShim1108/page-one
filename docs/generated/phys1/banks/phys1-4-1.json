@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "description": "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
     "quizzes": [
       {
         "id": "phys1-4-practice",
@@ -333,7 +333,7 @@
       "correctAnswer": 3,
       "explanation": "p = 5.0(0.60) = 3.0 kg·m/s, and v = 3.0/0.050 = 60 m/s.",
       "choiceExplanations": [
-        "This divides the wrong way. The lighter object has to be faster.",
+        "This divides the wrong way. The lighter object must be faster.",
         "The masses differ by a factor of 100, not 10.",
         "This divides 0.60 by 0.020 or so. Use p = 3.0 kg·m/s.",
         "p = 5.0(0.60) = 3.0 kg·m/s, and v = 3.0/0.050 = 60 m/s."
@@ -383,7 +383,7 @@
       "concept": "models",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Why can you usually ignore friction during a collision between two cars?",
+      "prompt": "Why can friction usually be neglected during a collision between two cars?",
       "choices": [
         "Friction does not act on cars that are moving.",
         "Friction acts only after the cars have stopped.",
@@ -399,7 +399,7 @@
         "The road is outside the system of the two cars."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Compare the size of the forces, and think about how long the collision lasts.",
+      "distinguisher": "Compare the magnitude of the forces, and think about how long the collision lasts.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

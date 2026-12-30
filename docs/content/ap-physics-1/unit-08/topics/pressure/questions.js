@@ -29,7 +29,7 @@ export const bank = build("8.2", [
     ],
     "B",
     "ρgh = 1,000(10)(5) = 50,000 Pa.",
-    "Gauge pressure leaves out the pressure of the air.",
+    "Gauge pressure omits the pressure of the air.",
   ),
   question(
     "shape",
@@ -77,7 +77,7 @@ export const bank = build("8.2", [
     "Why does a sharp knife cut better than a dull one with the same push?",
     [
       ["The sharp edge makes the force larger.", "The push is the same."],
-      ["The sharp edge has more mass behind it.", "The mass does not matter here."],
+      ["The sharp edge has more mass behind it.", "The mass is not relevant here."],
       [
         "The sharp edge lowers the pressure.",
         "A smaller area makes the pressure larger.",
@@ -92,7 +92,7 @@ export const bank = build("8.2", [
     "define",
     3,
     "medium",
-    "Which statement about pressure in a fluid at rest is correct?",
+    "Which of the following statements about pressure in a fluid at rest is correct?",
     [
       [
         "It is a vector that always points down.",
@@ -136,7 +136,7 @@ export const bank = build("8.2", [
       ["14,000 Pa", null],
       ["15,000 Pa", "This uses the density of water for both layers."],
       ["12,000 Pa", "This uses the density of oil for both layers."],
-      ["10,000 Pa", "This leaves out the oil."],
+      ["10,000 Pa", "This omits the oil."],
     ],
     "D",
     "800(10)(0.50) + 1,000(10)(1.0) = 4,000 + 10,000 = 14,000 Pa.",

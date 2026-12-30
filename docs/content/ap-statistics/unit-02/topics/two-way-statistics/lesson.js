@@ -19,7 +19,7 @@ export const lesson = build("2.2", {
       "Three kinds of relative frequency.",
       [
         table(
-          "Grade and favorite lunch of 200 students (made up for practice)",
+          "Grade and favorite lunch of 200 students (hypothetical data)",
           ["Grade", "Pizza", "Salad", "Total"],
           [
             ["9th", "84", "36", "120"],

@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Social Psychology and Personality",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "description": "Examine social influence, theories of personality, motivation, and emotion.",
     "quizzes": [
       {
         "id": "psych-4-practice",
@@ -231,7 +231,7 @@
       "concept": "attributions",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Mr. Ortiz sees a student asleep in class and thinks, “He must have worked a late shift.” What kind of attribution is this?",
+      "prompt": "Mr. Ortiz sees a student asleep in class and thinks, “He must have worked a late shift.” What type of attribution is this?",
       "choices": [
         "Dispositional",
         "Situational",
@@ -243,11 +243,11 @@
       "choiceExplanations": [
         "This would explain the sleep by a personal quality, such as laziness.",
         "A late shift is a circumstance outside the student.",
-        "He is explaining the behavior of another person and not his own.",
+        "He is explaining the behavior of another person rather than his own.",
         "This describes a style of explaining bad events as lasting."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask where the cause is. A work schedule is not part of his personality.",
+      "distinguisher": "Determine where the cause is. A work schedule is not part of his personality.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -261,7 +261,7 @@
       "concept": "locus-of-control",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Dana believes that her grades depend mostly on luck and on which teacher she gets. What does this show?",
+      "prompt": "Dana believes that her grades depend mostly on luck and on which teacher she gets. What does this demonstrate?",
       "choices": [
         "An internal locus of control",
         "The mere exposure effect",
@@ -272,7 +272,7 @@
       "explanation": "She believes that forces outside herself decide what happens.",
       "choiceExplanations": [
         "With an internal locus, she would believe that her own effort decides.",
-        "This is about liking what is familiar.",
+        "This concerns liking what is familiar.",
         "She is not comparing herself with anyone.",
         "She believes that forces outside herself decide what happens."
       ],
@@ -332,12 +332,12 @@
       "explanation": "The player takes credit for the win and blames the situation for the loss.",
       "choiceExplanations": [
         "This compares explanations of one’s own behavior with those of other people.",
-        "This is about explaining the behavior of others.",
+        "This concerns explaining the behavior of others.",
         "The player takes credit for the win and blames the situation for the loss.",
         "With a pessimistic style, the loss would be seen as personal and lasting."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The comparison is between success and failure and not between self and others.",
+      "distinguisher": "The comparison is between success and failure rather than between self and others.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -351,7 +351,7 @@
       "concept": "biases",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "A waiter brings the wrong order, and a customer decides that he is not very bright. She does not notice that he is serving twelve tables alone. What does this show?",
+      "prompt": "A waiter brings the wrong order, and a customer decides that he is not very bright. She does not notice that he is serving twelve tables alone. What does this demonstrate?",
       "choices": [
         "The fundamental attribution error",
         "The actor/observer bias",
@@ -363,7 +363,7 @@
       "choiceExplanations": [
         "She gives too much weight to a personal quality and too little to the situation.",
         "The customer does not explain any behavior of her own.",
-        "She is explaining his behavior and not measuring herself against him.",
+        "She is explaining his behavior rather than measuring herself against him.",
         "She ignores the situation, which is the twelve tables."
       ],
       "nearMissIndex": 1,
@@ -392,7 +392,7 @@
       "explanation": "The groups differed only in what the teachers believed. This fits a self-fulfilling prophecy.",
       "choiceExplanations": [
         "They were chosen at random, so the groups should have been alike.",
-        "The teachers were told, and not the students.",
+        "The teachers were told, not the students.",
         "The mean gain was 14 points compared with 8.",
         "The groups differed only in what the teachers believed. This fits a self-fulfilling prophecy."
       ],
@@ -441,7 +441,7 @@
       "correctAnswer": 1,
       "explanation": "The amount did not change. She now feels that she has less than she deserves compared with others.",
       "choiceExplanations": [
-        "This is about growing to like something familiar.",
+        "This concerns growing to like something familiar.",
         "The amount did not change. She now feels that she has less than she deserves compared with others.",
         "Her teammates received more, so the comparison is upward.",
         "She is not explaining the cause of an event."
@@ -473,11 +473,11 @@
       "choiceExplanations": [
         "The hypothesis compares explanations of one’s own behavior with explanations of other people’s behavior. The measure must capture both.",
         "Liking is not an attribution, and there is no comparison with the self.",
-        "This measures lateness and not explanations of it.",
-        "This measures a belief about how often, and not about why."
+        "This measures lateness rather than explanations of it.",
+        "This measures a belief about how often, not about why."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The dependent variable is the kind of explanation.",
+      "distinguisher": "The dependent variable is the type of explanation.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -491,7 +491,7 @@
       "concept": "locus-of-control",
       "difficulty": "hard",
       "skill": "data-interpretation",
-      "prompt": "A study of 300 adults finds a correlation of r = +0.45 between internal locus of control and hours of exercise each week. Which conclusion is supported?",
+      "prompt": "A study of 300 adults finds a correlation of r = +0.45 between internal locus of control and hours of exercise each week. Which of the following conclusions is supported?",
       "choices": [
         "An internal locus of control causes people to exercise more.",
         "People with a more internal locus tended to exercise more.",

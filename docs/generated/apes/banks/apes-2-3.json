@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Biodiversity",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "description": "Examine how biodiversity supports resilience, what services ecosystems provide, and how communities change through succession.",
     "quizzes": [
       {
         "id": "apes-2-practice",
@@ -207,7 +207,7 @@
       "concept": "size-and-distance",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which island would you expect to have the most species?",
+      "prompt": "Which island is expected to have the most species?",
       "choices": [
         "Small and far from the mainland",
         "Small and near the mainland",
@@ -240,7 +240,7 @@
       "prompt": "Why are many island species specialists?",
       "choices": [
         "With few resources, using one of them well helps",
-        "Islands have more kinds of food than continents do",
+        "Islands have more types of food than continents do",
         "Generalists cannot survive in warm climates",
         "Specialists are the only species that can cross the ocean"
       ],
@@ -248,7 +248,7 @@
       "explanation": "When resources are limited, species that use a particular one very well can avoid competition.",
       "choiceExplanations": [
         "When resources are limited, species that use a particular one very well can avoid competition.",
-        "Islands usually have fewer kinds of food.",
+        "Islands usually have fewer types of food.",
         "Generalists live in all climates.",
         "Species that arrive may be generalists. They become specialized later."
       ],
@@ -335,7 +335,7 @@
       "concept": "size-and-distance",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion is supported by the table?",
+      "prompt": "Which of the following conclusions is supported by the table?",
       "choices": [
         "Distance has no effect on the number of species.",
         "At equal distances, larger islands have more.",
@@ -416,7 +416,7 @@
         "Rats are generalists that eat many things.",
         "Many island birds cannot fly far or have nowhere to go.",
         "Birds that nested safely on the ground for thousands of years have no behavior that protects their eggs from rats.",
-        "The problem is what the rats eat and not what they bring."
+        "The problem is what the rats eat rather than what they bring."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The danger comes from a generalist meeting species that have never faced one.",
@@ -444,7 +444,7 @@
       "explanation": "Keeping invasive species out is easier and cheaper than removing them later.",
       "choiceExplanations": [
         "Keeping invasive species out is easier and cheaper than removing them later.",
-        "A new predator could attack the endemic species too.",
+        "A new predator could attack the endemic species as well.",
         "The species would lose their habitat.",
         "New species could compete with the endemic ones."
       ],
@@ -473,7 +473,7 @@
       "correctAnswer": 3,
       "explanation": "Farmland works like water around an island. Few new species reach the reserve, and small populations die out.",
       "choiceExplanations": [
-        "The farms are a barrier and not extra habitat.",
+        "The farms are a barrier rather than extra habitat.",
         "Nothing suggests volcanic soil.",
         "Farmland tends to favor generalists.",
         "Farmland works like water around an island. Few new species reach the reserve, and small populations die out."
@@ -505,8 +505,8 @@
       "choiceExplanations": [
         "The number fell by 3 species, which is not 3%.",
         "48 − 9 + 6 = 45. The change is −3/48 = −0.0625, or −6.25%.",
-        "This leaves out the 6 species that arrived.",
-        "This leaves out the 9 species that died out."
+        "This omits the 6 species that arrived.",
+        "This omits the 9 species that died out."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find the net change, and then divide by the starting number.",

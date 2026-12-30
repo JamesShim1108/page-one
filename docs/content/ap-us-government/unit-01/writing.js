@@ -12,10 +12,10 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Describe the kind of grant in the scenario.",
+        ask: "Describe the type of grant in the scenario.",
         points: [
           [
-            "Kind of grant",
+            "Type of grant",
             "Earn the point for describing a categorical grant, or a grant with conditions: national money for a specific purpose that comes with rules the state must follow.",
           ],
         ],
@@ -34,7 +34,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Setting speed limits is usually a reserved power of the states. By tying bridge money to lower limits, Congress gets states to adopt the policy that it wants. Its influence grows in an area where it did not simply give an order.",
-        review: ["1.7", "kinds-of-power", "Kinds of power"],
+        review: ["1.7", "kinds-of-power", "Types of power"],
       },
       {
         id: "c",

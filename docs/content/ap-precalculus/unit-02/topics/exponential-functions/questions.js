@@ -87,7 +87,7 @@ export const bank = {
       difficulty: "Quick check",
       skill: "identify-information",
       prompt:
-        "For the exponential function f(x) = 4(1.25)ˣ, which statement gives the initial value and the base?",
+        "For the exponential function f(x) = 4(1.25)ˣ, which of the following statements gives the initial value and the base?",
       choices: [
         "The initial value is 1.25 and the base is 4.",
         "The initial value is 5 and the base is 1.25.",

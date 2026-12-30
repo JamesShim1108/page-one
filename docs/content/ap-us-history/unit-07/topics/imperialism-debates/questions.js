@@ -73,7 +73,7 @@ export const bank = topicBank("7.2", [
         "bring too few new markets to pay for the navy’s growing fleet of steel ships",
         "Cost was mentioned, but principle came first.",
       ],
-      ["give Spain a reason to stay in Cuba", "Spain had already lost Cuba."],
+      ["give Spain a reason to remain in Cuba", "Spain had already lost Cuba."],
     ],
     "They pointed out that the United States itself had been born in a revolt against an empire.",
     "The markets choice is close because some opponents did doubt the profit, but their main argument was about liberty.",
@@ -91,7 +91,7 @@ export const bank = topicBank("7.2", [
         "Some gave money to the American Anti-Imperialist League",
         "This shows only that they opposed empire.",
       ],
-      ["Some were writers, such as Mark Twain", "This says nothing about race."],
+      ["Some were writers, such as Mark Twain", "This does not address race."],
       [
         "Some quoted the Declaration of Independence in their speeches",
         "This would point to a belief in equality.",
@@ -170,7 +170,7 @@ export const bank = topicBank("7.2", [
     [
       [
         "The war in the Philippines costs more than the islands are worth",
-        "The platform speaks of principle and not of cost.",
+        "The platform speaks of principle rather than of cost.",
       ],
       [
         "The Philippines should be returned to Spain, which had governed the islands well",
@@ -206,7 +206,7 @@ export const bank = topicBank("7.2", [
         "This is not the subject of the platform.",
       ],
     ],
-    "The phrase comes from the nation’s own founding document, which made it hard to answer.",
+    "The phrase comes from the nation’s own founding document, which made it difficult to answer.",
     "The voted choice is close because consent can mean a vote, but the authors say that the Filipinos were being ruled by force.",
     { ...T, kc: ["KC-7.3.I.B"] },
   ),

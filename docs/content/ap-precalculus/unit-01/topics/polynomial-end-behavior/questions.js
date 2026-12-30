@@ -256,7 +256,7 @@ export const bank = {
         "For x > 1000, x⁴ = x · x³ is greater than 1000x³.",
         "The functions are equal only at x = 0 and x = 1000.",
         "x⁴ − 1000x³ = x³(x − 1000) > 0 when x > 1000.",
-        "Steepness near x = 1 says nothing about large input values.",
+        "Steepness near x = 1 does not address large input values.",
       ],
       nearMissIndex: 0,
       distinguisher:

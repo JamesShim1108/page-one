@@ -14,7 +14,7 @@ export const lesson = build("2.6", {
         "P(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.",
         "P(A | B) = P(A ∩ B) ÷ P(B)",
         table(
-          "Age and phone of 300 customers (made up for practice)",
+          "Age and phone of 300 customers (hypothetical data)",
           ["Age", "Phone X", "Phone Y", "Total"],
           [
             ["Under 30", "90", "30", "120"],

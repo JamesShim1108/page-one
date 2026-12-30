@@ -33,20 +33,20 @@ export const bank = build("3.9", [
     "easy",
     "Why does the population grow so quickly in stage 2?",
     [
-      ["The death rate falls while the birth rate stays high.", null],
+      ["The death rate falls while the birth rate remains high.", null],
       [
         "The birth rate rises to a new high.",
-        "The birth rate stays about the same as in stage 1.",
+        "The birth rate remains about the same as in stage 1.",
       ],
       ["Both rates fall at the same time.", "Then the gap between them would not grow."],
       [
         "Families decide to have fewer children.",
-        "This happens in stage 3, and it slows growth.",
+        "This occurs in stage 3, and it slows growth.",
       ],
     ],
     "B",
     "Growth depends on the gap between births and deaths, and the gap widens when deaths fall.",
-    "It is a change in deaths, and not in births, that starts the rapid growth.",
+    "It is a change in deaths, not in births, that starts the rapid growth.",
   ),
   question(
     "four-stages",
@@ -70,7 +70,7 @@ export const bank = build("3.9", [
     ],
     "A",
     "Fewer people die of infections and hunger, especially children.",
-    "Ask what keeps people alive. Later marriage affects births.",
+    "Determine what keeps people alive. Later marriage affects births.",
   ),
   question(
     "using-the-model",
@@ -108,7 +108,7 @@ export const bank = build("3.9", [
     "four-stages",
     2,
     "medium",
-    "Which age structure diagram would you expect for a country in stage 2?",
+    "Which age structure diagram is characteristic of a country in stage 2?",
     [
       [
         "A narrow base and a wide top",
@@ -150,17 +150,17 @@ export const bank = build("3.9", [
     "using-the-model",
     5,
     "hard",
-    "A student claims, “In stage 4, birth rates always stay above death rates.” Which evidence would show that this claim is wrong?",
+    "A student claims, “In stage 4, birth rates always stay above death rates.” Which evidence would refute this claim?",
     [
       ["A stage 4 country with 12 births and 9 deaths per 1,000", "This fits the claim."],
       [
         "A stage 2 country with 39 births and 14 deaths per 1,000",
-        "The claim is about stage 4.",
+        "The claim concerns stage 4.",
       ],
       ["A stage 4 country with 7 births and 12 deaths per 1,000", null],
       [
         "A stage 1 country with 40 births and 41 deaths per 1,000",
-        "The claim is about stage 4.",
+        "The claim concerns stage 4.",
       ],
     ],
     "A",

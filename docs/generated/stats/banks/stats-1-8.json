@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -955,12 +955,12 @@
       "explanation": "Both parts hold about 20 rides, and those in the right part cover more minutes.",
       "choiceExplanations": [
         "Each part holds about a quarter of the rides.",
-        "The graph says nothing about this.",
+        "The graph does not address this.",
         "A boxplot does not show the mean.",
         "Both parts hold about 20 rides, and those in the right part cover more minutes."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Length shows spread and not how many.",
+      "distinguisher": "Length shows spread rather than how many.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -1177,7 +1177,7 @@
         "Compare the lengths of the two sides."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think about which details are lost when the data become five numbers.",
+      "distinguisher": "Consider which details are lost when the data become five numbers.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -1221,12 +1221,12 @@
       "concept": "five-numbers",
       "difficulty": "hard",
       "skill": "analyze-data",
-      "prompt": "The five-number summary of a data set is 10, 24, 30, 36, 60. Which statement is correct?",
+      "prompt": "The five-number summary of a data set is 10, 24, 30, 36, 60. Which of the following statements is correct?",
       "choices": [
         "There are no outliers, because 10 and 60 are the minimum and maximum.",
         "Only the maximum is known to be an outlier.",
         "Both the minimum and the maximum are outliers.",
-        "Outliers cannot be found without the whole data set."
+        "Outliers cannot be found without the entire data set."
       ],
       "correctAnswer": 1,
       "explanation": "IQR = 12, so the fences are 24 − 18 = 6 and 36 + 18 = 54. The value 60 is above 54, and 10 is not below 6.",

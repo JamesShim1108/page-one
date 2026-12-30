@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -323,7 +323,7 @@
       "choiceExplanations": [
         "The plots are not paired.",
         "There are two independent groups and one quantitative variable.",
-        "Harvest is a number and not a yes or no.",
+        "Harvest is a number rather than a yes or no.",
         "This is for categorical data."
       ],
       "nearMissIndex": 0,
@@ -353,7 +353,7 @@
       "choiceExplanations": [
         "Hypotheses are about population means.",
         "This is an alternative.",
-        "This is an alternative too.",
+        "This is an alternative as well.",
         "It says that there is no difference between the population means. You may also write μ₁ = μ₂."
       ],
       "nearMissIndex": 2,
@@ -435,7 +435,7 @@
       "choices": [
         "Do more than half of all teens own a bicycle?",
         "Is there an association between grade level and favorite sport?",
-        "Did the same 30 runners get faster after a month of training?",
+        "Did the same 30 runners become faster after a month of training?",
         "Do nurses sleep fewer hours on average than teachers do?"
       ],
       "correctAnswer": 3,
@@ -447,7 +447,7 @@
         "It compares the means of a quantitative variable for two separate populations."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for two separate groups and a number.",
+      "distinguisher": "Identify two separate groups and a number.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -537,7 +537,7 @@
         "The volunteers were not a random sample of them."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Which two kinds of randomness are there, and which one was used?",
+      "distinguisher": "Which two types of randomness are there, and which one was used?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

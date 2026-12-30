@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -290,7 +290,7 @@
       "concept": "conditions",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "What must be true of f before you use the integral test for x ≥ 1?",
+      "prompt": "Which conditions must f satisfy for x ≥ 1 in order to apply the integral test?",
       "choices": [
         "It is positive, increasing, and continuous.",
         "It is positive, decreasing, and continuous.",
@@ -300,13 +300,13 @@
       "correctAnswer": 1,
       "explanation": "These conditions let you compare rectangles with the area under the curve.",
       "choiceExplanations": [
-        "The terms have to decrease.",
+        "The terms must decrease.",
         "These conditions let you compare rectangles with the area under the curve.",
         "This is not a condition of the test.",
         "Then it would increase."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of the staircase and the ramp.",
+      "distinguisher": "Consider the staircase and the ramp.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -336,7 +336,7 @@
         "A finite integral means that the series converges. The two values are not equal in general."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Does the test tell you the sum?",
+      "distinguisher": "Does the test indicate the sum?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -350,7 +350,7 @@
       "concept": "when",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "Which statement about Σ[n = 2, ∞] 1/(n ln n) is true?",
+      "prompt": "Which of the following statements about Σ[n = 2, ∞] 1/(n ln n) is true?",
       "choices": [
         "It diverges, because ln(ln x) grows without limit.",
         "It converges, because 1/(n ln n) is smaller than 1/n.",

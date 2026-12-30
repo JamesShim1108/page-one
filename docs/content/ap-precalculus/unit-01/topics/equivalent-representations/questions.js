@@ -121,7 +121,7 @@ export const bank = {
         "15 is the remainder.",
       ],
       nearMissIndex: 2,
-      distinguisher: "The whole quotient, constant included, is the asymptote.",
+      distinguisher: "The entire quotient, constant included, is the asymptote.",
     },
     {
       id: "precalculus-1-11-q06",
@@ -147,7 +147,7 @@ export const bank = {
         "Row 3 with a = 2x and b = −1 gives 8x³ − 12x² + 6x − 1.",
       ],
       nearMissIndex: 1,
-      distinguisher: "Raise the whole term 2x to each power, and keep the sign of b.",
+      distinguisher: "Raise the entire term 2x to each power, and keep the sign of b.",
     },
     {
       id: "precalculus-1-11-q07",

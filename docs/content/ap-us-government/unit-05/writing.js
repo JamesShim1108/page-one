@@ -73,9 +73,9 @@ export const writingQuizzes = [
     alternate:
       "In (c), you could use the time that voting takes. Many young workers have jobs with changing hours and cannot leave to stand in line, while most people over 65 are retired.",
     errors: [
-      "Saying in (b) that more old people voted. The table shows shares of each group, and not numbers of people.",
+      "Saying in (b) that more older adults voted. The table shows shares of each group, and not numbers of people.",
       "Giving a reason in (c) that is not structural, such as that young people do not care. The question asks for a barrier.",
-      "Leaving out the link to reelection in (d). Say why the votes matter to a member of Congress.",
+      "Omitting the link to reelection in (d). Say why the votes matter to a member of Congress.",
       "Explaining in (d) why young people do not vote. That is part (c).",
     ],
   }),
@@ -84,7 +84,7 @@ export const writingQuizzes = [
     headline: "Compare an earlier case about corporate speech with Citizens United.",
     kind: "SCOTUS Comparison",
     prompt:
-      "Massachusetts had a law that barred banks and other corporations from spending money to influence the vote on most ballot questions. In 1976, voters were to decide whether the state could adopt a new kind of income tax. The First National Bank of Boston wanted to pay for ads against it. The state’s attorney general said that he would enforce the law, and the bank sued. In First National Bank of Boston v. Bellotti (1978), the Supreme Court ruled 5 to 4 for the bank. The majority said that the value of speech in informing the public does not depend on who the speaker is.",
+      "Massachusetts had a law that barred banks and other corporations from spending money to influence the vote on most ballot questions. In 1976, voters were to decide whether the state could adopt a new type of income tax. The First National Bank of Boston wanted to pay for ads against it. The state’s attorney general said that he would enforce the law, and the bank sued. In First National Bank of Boston v. Bellotti (1978), the Supreme Court ruled 5 to 4 for the bank. The majority said that the value of speech in informing the public does not depend on who the speaker is.",
     parts: [
       {
         id: "a",
@@ -143,7 +143,7 @@ export const writingQuizzes = [
     errors: [
       "Writing only “the First Amendment” in (a). Name the clause: free speech.",
       "Saying that Citizens United lets corporations give unlimited money to candidates. It is about independent spending.",
-      "Leaving out the difference between a ballot question and a race between candidates, if you use it. It is a fair point, but it does not explain why the rulings were alike.",
+      "Omitting the difference between a ballot question and a race between candidates, if you use it. It is a fair point, but it does not explain why the rulings were alike.",
       "Saying in (c) that Congress can overturn the ruling with an ordinary law.",
     ],
   }),

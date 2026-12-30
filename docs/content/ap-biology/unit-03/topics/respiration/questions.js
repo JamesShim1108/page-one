@@ -16,9 +16,9 @@ export const bank = build("3.5", [
     "map",
     1,
     "easy",
-    "Where does glycolysis take place?",
+    "Where does glycolysis occur?",
     [
-      ["In the mitochondrial matrix", "The Krebs cycle takes place there."],
+      ["In the mitochondrial matrix", "The Krebs cycle occurs there."],
       ["On the inner mitochondrial membrane", "The electron transport chain is there."],
       ["In the cytosol", null],
       ["In the nucleus", "This holds DNA."],
@@ -52,10 +52,7 @@ export const bank = build("3.5", [
     "What is the main use of fermentation to a cell?",
     [
       ["It makes a large amount of ATP.", "Fermentation itself makes none."],
-      [
-        "It supplies oxygen to the mitochondria.",
-        "It takes place when there is no oxygen.",
-      ],
+      ["It supplies oxygen to the mitochondria.", "It occurs when there is no oxygen."],
       ["It releases energy as heat to warm the cell.", "This is not its main use."],
       ["It frees NAD⁺ so glycolysis can go on.", null],
     ],
@@ -67,7 +64,7 @@ export const bank = build("3.5", [
     "map",
     2,
     "medium",
-    "Which stage makes most of the ATP in a cell that has oxygen?",
+    "Which stage produces most of the ATP in a cell that has oxygen?",
     [
       ["Glycolysis", "It makes a net gain of 2 for each glucose."],
       ["The electron transport chain", null],
@@ -85,7 +82,7 @@ export const bank = build("3.5", [
     "fermentation",
     5,
     "medium",
-    "Why did the yeast use so much more glucose without oxygen?",
+    "Why did the yeast consume much more glucose without oxygen?",
     [
       [
         "Fermentation makes glucose enter the cell faster.",
@@ -121,7 +118,7 @@ export const bank = build("3.5", [
       ],
     ],
     "B",
-    "When the electrons cannot leave, the whole chain backs up, and the gradient fades.",
+    "When the electrons cannot leave, the entire chain backs up, and the gradient fades.",
     "What happens to a line when nobody can get out at the end?",
   ),
   question(

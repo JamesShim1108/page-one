@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -321,9 +321,9 @@
       "correctAnswer": 1,
       "explanation": "σ/√n = 24/√36 = 24/6 = 4 grams.",
       "choiceExplanations": [
-        "This divides 24 by 36 and leaves out the square root.",
+        "This divides 24 by 36 and omits the square root.",
         "σ/√n = 24/√36 = 24/6 = 4 grams.",
-        "This describes single apples and not means.",
+        "This describes single apples rather than means.",
         "This multiplies by the square root of 36."
       ],
       "nearMissIndex": 0,
@@ -491,7 +491,7 @@
       "concept": "shape",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "A student says, “The central limit theorem says that if I take a large sample, my data will look normal.” What is wrong with this?",
+      "prompt": "A student says, “The central limit theorem says that if I take a large sample, my data will look normal.” What is the error in this reasoning?",
       "choices": [
         "It works only when the population is normal",
         "It works only for samples of less than 30",
@@ -499,11 +499,11 @@
         "It is about proportions and not means"
       ],
       "correctAnswer": 2,
-      "explanation": "A large sample looks like the population. If the population is skewed, the sample is skewed too.",
+      "explanation": "A large sample looks like the population. If the population is skewed, the sample is skewed as well.",
       "choiceExplanations": [
         "The theorem matters most when it is not.",
         "It needs larger samples.",
-        "A large sample looks like the population. If the population is skewed, the sample is skewed too.",
+        "A large sample looks like the population. If the population is skewed, the sample is skewed as well.",
         "It applies to means."
       ],
       "nearMissIndex": 0,

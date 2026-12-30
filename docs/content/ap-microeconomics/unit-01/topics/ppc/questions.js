@@ -49,13 +49,13 @@ export const bank = build("1.3", [
     [
       [
         "Both goods use the same amount of labor.",
-        "They may use different amounts. The rate of exchange is what stays the same.",
+        "They may use different amounts. The rate of exchange is what remains the same.",
       ],
       ["The opportunity cost is constant.", null],
       ["The producer has no trade-off.", "Any line that slopes down shows a trade-off."],
       [
         "No resources are left unused.",
-        "That depends on the point and not on the shape.",
+        "That depends on the point rather than on the shape.",
       ],
     ],
     "A",
@@ -70,7 +70,7 @@ export const bank = build("1.3", [
     [
       [
         "The potter works with better tools than at J.",
-        "Better tools would move the curve and not the point.",
+        "Better tools would move the curve rather than the point.",
       ],
       [
         "The potter has reached the limit of what is possible.",
@@ -120,10 +120,10 @@ export const bank = build("1.3", [
     "bend",
     2,
     "medium",
-    "What do the numbers say about the shipyard’s resources?",
+    "What do the numbers indicate about the shipyard’s resources?",
     [
       [
-        "They are equally good at both kinds of boat.",
+        "They are equally good at both types of boat.",
         "Then each step would cost the same.",
       ],
       ["They are wasted at points B, C, and D.", "These points are on the curve."],
@@ -159,7 +159,7 @@ export const bank = build("1.3", [
       ],
     ],
     "A",
-    "The largest number of vases doubles, and the largest number of bowls stays the same.",
+    "The largest number of vases doubles, and the largest number of bowls remains the same.",
     "What are the new end points?",
   ),
   question(

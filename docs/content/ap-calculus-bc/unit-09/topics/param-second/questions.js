@@ -101,7 +101,7 @@ export const bank = build("9.2", [
     "formula",
     3,
     "medium",
-    "For x = t² and y = t⁴, a student writes d²y/dx² = 12t²/2 = 6t². Which statement is true?",
+    "For x = t² and y = t⁴, a student writes d²y/dx² = 12t²/2 = 6t². Which of the following statements is true?",
     [
       ["The student is right.", "Check with y = x²."],
       [

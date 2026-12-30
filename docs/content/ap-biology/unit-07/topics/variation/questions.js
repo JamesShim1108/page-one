@@ -46,13 +46,13 @@ export const bank = build("7.11", [
     ],
     "B",
     "With little variation, it is likely that no one can resist. With few members, there is little room for loss.",
-    "Look for two weaknesses at once.",
+    "Identify two weaknesses at once.",
   ),
   question(
     "tradeoff",
     1,
     "easy",
-    "An allele helps a plant in dry soil and harms it in wet soil. What does this show?",
+    "An allele helps a plant in dry soil and harms it in wet soil. What does this demonstrate?",
     [
       ["The value of an allele depends on the environment.", null],
       [
@@ -88,11 +88,11 @@ export const bank = build("7.11", [
     "bank",
     6,
     "medium",
-    "Which field would you expect to lose the least grain if a new kind of fungus arrives, and why?",
+    "Which field is expected to lose the least grain if a new type of fungus is introduced, and why?",
     [
       [
         "Field 1, because all of its plants are the same",
-        "If one is killed by the fungus, the others probably are too.",
+        "If one is killed by the fungus, the others probably are as well.",
       ],
       ["Both the same, because both are wheat", "They differ in variety."],
       ["Neither, because wheat cannot get a fungus", "The table shows that it can."],
@@ -107,7 +107,7 @@ export const bank = build("7.11", [
     "bank",
     5,
     "medium",
-    "What does the overlap or lack of overlap in the error bars tell you?",
+    "What does the overlap or lack of overlap in the error bars indicate?",
     [
       ["The two fields had the same loss.", "The means are far apart."],
       ["The difference is probably not due to chance.", null],
@@ -123,7 +123,7 @@ export const bank = build("7.11", [
     "tradeoff",
     6,
     "medium",
-    "Bacteria that resist an antibiotic often grow more slowly than others when no antibiotic is present. What would you expect if a hospital stops using that antibiotic for years?",
+    "Bacteria that resist an antibiotic often grow more slowly than others when no antibiotic is present. What is the most likely result if a hospital stops using that antibiotic for several years?",
     [
       [
         "All of the resistant bacteria will die at once.",
@@ -141,7 +141,7 @@ export const bank = build("7.11", [
     "small",
     6,
     "hard",
-    "A zoo has 40 animals of a rare species. Which breeding plan would keep the most genetic diversity?",
+    "A zoo has 40 animals of a rare species. Which breeding plan would preserve the most genetic diversity?",
     [
       ["Give every animal about the same number of young.", null],
       [
@@ -165,7 +165,7 @@ export const bank = build("7.11", [
     "bank",
     6,
     "hard",
-    "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A fungus-like disease destroyed the crop. How is this linked to how potatoes are grown?",
+    "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A fungus-like disease destroyed the crop. How is this outcome related to the way in which potatoes are propagated?",
     [
       [
         "Potatoes grown from pieces have more alleles than others.",
@@ -186,7 +186,7 @@ export const bank = build("7.11", [
     "tradeoff",
     6,
     "hard",
-    "On an island, birds with long beaks reach nectar well, and birds with short beaks crack seeds well. Each year, flowers or seeds may be scarce. What will probably happen to the two kinds of beaks?",
+    "On an island, birds with long beaks reach nectar well, and birds with short beaks crack seeds well. Each year, flowers or seeds may be scarce. What is most likely to happen to the two types of beaks?",
     [
       [
         "Long beaks will be lost after one year.",
@@ -200,10 +200,10 @@ export const bank = build("7.11", [
         "Every bird will grow a beak of medium length.",
         "Beaks do not change to suit the year.",
       ],
-      ["Both will stay in the population.", null],
+      ["Both will remain in the population.", null],
     ],
     "A",
     "The direction of selection keeps changing, so neither allele is removed for good.",
-    "Does the same kind of beak win every year?",
+    "Does the same type of beak win every year?",
   ),
 ]);

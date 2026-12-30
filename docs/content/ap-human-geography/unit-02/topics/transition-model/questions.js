@@ -28,7 +28,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "The death rate has dropped, and the birth rate is still high.",
-    "Look for the widest gap between births and deaths.",
+    "Identify the widest gap between births and deaths.",
   ),
   question(
     "five-stages",
@@ -49,7 +49,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "Fewer people die of infection and hunger.",
-    "Look for something that keeps people alive.",
+    "Identify something that keeps people alive.",
   ),
   question(
     "epidemiological",
@@ -64,7 +64,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "People live long enough to develop the diseases of old age.",
-    "Ask what is left when infections are under control.",
+    "Determine what is left when infections are under control.",
   ),
   question(
     "which-stage",
@@ -96,7 +96,7 @@ export const bank = build("2.5", [
         "The country went back from stage 2 to stage 1.",
         "Both rates fell, so it moved forward.",
       ],
-      ["The birth rate stayed the same.", "It fell from 40 to 24."],
+      ["The birth rate remained the same.", "It fell from 40 to 24."],
       ["The country moved from stage 2 to stage 3.", null],
     ],
     "B",
@@ -116,7 +116,7 @@ export const bank = build("2.5", [
         "It shrank by about 3 percent.",
         "The rates are per 1,000. Divide by 10 to get a percent.",
       ],
-      ["It stayed the same.", "The two rates were not equal."],
+      ["It remained the same.", "The two rates were not equal."],
     ],
     "C",
     "(8 − 11) ÷ 10 = −0.3.",
@@ -137,7 +137,7 @@ export const bank = build("2.5", [
         "It cannot be used to describe any country in Europe.",
         "It was built from Europe’s history.",
       ],
-      ["It is based on Europe and leaves out migration.", null],
+      ["It is based on Europe and omits migration.", null],
       [
         "It shows that population growth always speeds up over time.",
         "It shows growth that slows.",
@@ -145,7 +145,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "Countries elsewhere have developed at other speeds, and people who move can change a population quickly.",
-    "Think about where the model came from and what it does not count.",
+    "Consider where the model came from and what it does not count.",
   ),
   question(
     "five-stages",
@@ -154,7 +154,7 @@ export const bank = build("2.5", [
     "Which explanation best accounts for the falling birth rate in stage 3?",
     [
       [
-        "Epidemics make it hard for couples to raise children.",
+        "Epidemics make it difficult for couples to raise children.",
         "Epidemics have become rare by stage 3.",
       ],
       ["In cities, children cost more and work less, and women have more choices.", null],

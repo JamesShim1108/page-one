@@ -20,7 +20,7 @@ export const bank = topicBank("5.8", [
       ],
       [
         "Both fought almost entirely on the territory of the Confederate states",
-        "Battles took place in the North as well.",
+        "Battles occurred in the North as well.",
       ],
       [
         "Both paid for the war entirely through taxes and avoided paper money",
@@ -41,7 +41,7 @@ export const bank = topicBank("5.8", [
     wrong: [
       [
         "a Confederate attack on New York harbor that threatened the city's trade",
-        "No such attack took place.",
+        "No such attack occurred.",
       ],
       [
         "a tax on imported goods that had raised prices in the city's stores",

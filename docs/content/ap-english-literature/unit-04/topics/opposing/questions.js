@@ -8,7 +8,7 @@ export const bank = build("4.1", [
     "who",
     1,
     "easy",
-    "Which of these could be the antagonist of a story?",
+    "Which of the following could be the antagonist of a story?",
     [
       [
         "only a human being who wants to hurt the main character",
@@ -41,12 +41,12 @@ export const bank = build("4.1", [
       ],
       [
         "to take his wife back to the house of her mother",
-        "She brings up her mother and not he.",
+        "She brings up her mother rather than he.",
       ],
       ["to remove the mark from his wife’s cheek", null],
     ],
     "A",
-    "His first question is whether “the mark upon your cheek might be removed.” His choice of what to say first tells us what he cares about.",
+    "His first question is whether “the mark upon your cheek might be removed.” His choice of what to say first indicates what he cares about.",
     "Read his first question.",
     ask,
   ),
@@ -76,11 +76,11 @@ export const bank = build("4.1", [
     "values",
     1,
     "medium",
-    "Aylmer calls the mark “the visible mark of earthly imperfection.” What does this show about what he values?",
+    "Aylmer calls the mark “the visible mark of earthly imperfection.” What does this demonstrate about what he values?",
     [
       [
         "He values honesty more than politeness, even when it causes pain.",
-        "He is honest, but the phrase is about the mark.",
+        "He is honest, but the phrase concerns the mark.",
       ],
       [
         "He values his wife’s happiness above his own work and ideas.",
@@ -109,11 +109,11 @@ export const bank = build("4.1", [
       ],
       [
         "She trusts in science and in doctors, and he trusts only in his own feelings.",
-        "It is closer to the other way around.",
+        "It is closer to the reverse.",
       ],
       [
         "She wants to travel, and he wants to stay at home.",
-        "Nothing in the passage is about travel.",
+        "Nothing in the passage concerns travel.",
       ],
       ["She wants to be loved as she is, and he wants her to be flawless.", null],
     ],
@@ -196,7 +196,7 @@ export const bank = build("4.1", [
       ],
     ],
     "D",
-    "In one speech she praises his aim and names what he has thrown away. She sees more than he does.",
+    "In one speech she praises his aim and names what he has discarded. She sees more than he does.",
     "How can she praise him and blame him at the same time?",
     fin,
   ),
@@ -236,7 +236,7 @@ export const bank = build("4.1", [
     [
       [
         "Aylmer is the antagonist, and Georgiana is the protagonist, which creates conflict.",
-        "This gives labels and says nothing about the passage.",
+        "This gives labels and does not address the passage.",
       ],
       [
         "Aylmer is a scientist who asks his wife about a mark, and then she starts to cry.",

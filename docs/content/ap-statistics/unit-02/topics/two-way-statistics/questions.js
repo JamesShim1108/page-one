@@ -21,7 +21,7 @@ export const bank = build("2.2", [
     [
       [
         "0.40",
-        "This divides by the 100 who work at night. The question is about all of the adults.",
+        "This divides by the 100 who work at night. The question concerns all of the adults.",
       ],
       ["0.25", "This divides by the 160 who sleep 7 hours or more."],
       ["0.16", null],
@@ -29,7 +29,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "This is a joint relative frequency: 40/250 = 0.16.",
-    "“Of all of the adults” tells you what goes on the bottom.",
+    "“Of all of the adults” indicates what goes on the bottom.",
     sleep,
   ),
   question(
@@ -45,7 +45,7 @@ export const bank = build("2.2", [
     ],
     "B",
     "It is a row total divided by the total for the table.",
-    "Look for a number from the edge on top.",
+    "Identify a number from the edge on top.",
     sleep,
   ),
   question(
@@ -80,7 +80,7 @@ export const bank = build("2.2", [
       ],
       [
         "0.60 of the adults work days, compared with 0.40 who work nights.",
-        "This is about job only.",
+        "This concerns job only.",
       ],
       [
         "0.80 of day workers sleep 7 hours or more, and 0.67 of short sleepers work nights.",

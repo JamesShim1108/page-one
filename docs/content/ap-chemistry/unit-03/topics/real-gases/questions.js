@@ -55,7 +55,7 @@ export const bank = build("3.6", [
     ],
     "B",
     "Real particles do attract each other, and they do take up space.",
-    "Look for the statements that simplify. Random motion is real.",
+    "Identify the statements that simplify. Random motion is real.",
   ),
   question(
     "most-ideal",
@@ -103,7 +103,7 @@ export const bank = build("3.6", [
     "two-reasons",
     3,
     "medium",
-    "Based on the table, which statement best explains the result for CO₂?",
+    "Based on the table, which of the following statements best explains the result for CO₂?",
     [
       ["Its attractions are stronger than those of He and N₂.", null],
       [
@@ -147,7 +147,7 @@ export const bank = build("3.6", [
     "most-ideal",
     6,
     "hard",
-    "At 400 K, a sample of water vapor is close to ideal at 0.1 atm but not at 2 atm. Which explanation is best?",
+    "At 400 K, a sample of water vapor is close to ideal at 0.1 atm but not at 2 atm. Which explanation is most accurate?",
     [
       [
         "At 2 atm, the average kinetic energy is lower.",

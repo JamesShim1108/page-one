@@ -24,7 +24,7 @@ export const bank = build("4.4", [
         "It makes a change grow until something stops it.",
         "This describes positive feedback.",
       ],
-      ["It harms the organism.", "The word is about direction and not about harm."],
+      ["It harms the organism.", "The word concerns direction rather than harm."],
       ["It opposes a change and brings a system back.", null],
       ["It stops every signal in the body.", "It is itself carried out by signals."],
     ],
@@ -73,7 +73,7 @@ export const bank = build("4.4", [
     [
       [
         "Person A made no insulin after the drink.",
-        "Then the level would have stayed high.",
+        "Then the level would have remained high.",
       ],
       ["Person A’s blood glucose returned to where it began.", null],
       ["Person A’s blood glucose never changed.", "It rose to 142 before it fell."],
@@ -100,20 +100,20 @@ export const bank = build("4.4", [
       ["The level falls quickly after 30 minutes.", "It is still rising at 60 minutes."],
       [
         "The level starts at the same value as person A’s.",
-        "It starts at 130 and not at 90.",
+        "It starts at 130 rather than at 90.",
       ],
-      ["The level rises further and stays high for two hours.", null],
+      ["The level rises further and remains high for two hours.", null],
     ],
     "B",
-    "Insulin should make cells take in glucose. If they do not respond, the glucose stays in the blood, and the level is still 232 at 120 minutes.",
-    "Ask what the blood would look like if the “push down” did not work.",
+    "Insulin should make cells take in glucose. If they do not respond, the glucose remains in the blood, and the level is still 232 at 120 minutes.",
+    "Determine what the blood would look like if the “push down” did not work.",
     glucose,
   ),
   question(
     "tell",
     6,
     "medium",
-    "When the hormone cortisol reaches a high level, it stops the brain from releasing the signal that causes cortisol to be made. What kind of feedback is this, and why?",
+    "When the hormone cortisol reaches a high level, it stops the brain from releasing the signal that causes cortisol to be made. What type of feedback is this, and why?",
     [
       [
         "Positive, because the level of cortisol went up",
@@ -121,12 +121,12 @@ export const bank = build("4.4", [
       ],
       [
         "Positive, because the brain is part of the loop",
-        "Both kinds of loop can include the brain.",
+        "Both types of loop can include the brain.",
       ],
       ["Negative, because the response reduces the change", null],
       [
         "Negative, because cortisol is a hormone that does harm",
-        "The word says nothing about harm.",
+        "The word does not address harm.",
       ],
     ],
     "A",
@@ -151,8 +151,8 @@ export const bank = build("4.4", [
       ],
     ],
     "D",
-    "Each turn makes the change larger. That suits an event that has to be finished, such as a birth.",
-    "Imagine a heater that turns itself up whenever the room gets warmer.",
+    "Each turn makes the change larger. That suits an event that must be finished, such as a birth.",
+    "Imagine a heater that turns itself up whenever the room becomes warmer.",
   ),
   question(
     "tell",
@@ -165,7 +165,7 @@ export const bank = build("4.4", [
         "The chemical does not act on insulin.",
       ],
       [
-        "Blood glucose will stay at the set point, because glucagon is still made.",
+        "Blood glucose will remain at the set point, because glucagon is still made.",
         "It is made, but the liver cannot receive it.",
       ],
       [
@@ -179,6 +179,6 @@ export const bank = build("4.4", [
     ],
     "B",
     "Without food, the level drops. The normal correction is glucagon, but the liver cannot detect it. The loop is broken at the receptor.",
-    "Making a signal is not enough. Something has to receive it.",
+    "Making a signal is not enough. Something must receive it.",
   ),
 ]);

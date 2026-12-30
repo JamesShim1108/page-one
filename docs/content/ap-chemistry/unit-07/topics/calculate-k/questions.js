@@ -38,7 +38,7 @@ export const bank = build("7.4", [
     "A ⇌ 2 B starts with 0.80 M A and no B. At equilibrium, [B] = 0.60 M. What is [A] at equilibrium?",
     [
       ["0.50 M", null],
-      ["0.30 M", "This is the change and not what is left."],
+      ["0.30 M", "This is the change rather than what is left."],
       ["1.1 M", "A is used up, so its concentration falls."],
       ["0.20 M", "One A gives two B, so only 0.30 M of A is used up."],
     ],

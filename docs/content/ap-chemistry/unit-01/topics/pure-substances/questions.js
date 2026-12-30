@@ -65,7 +65,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "Carbon: 2.4/12.0 = 0.20 mol. Hydrogen: 0.80/1.0 = 0.80 mol. The ratio is 1 to 4.",
-    "Compare moles and not grams.",
+    "Compare moles rather than grams.",
   ),
   question(
     "empirical-formula",
@@ -80,13 +80,13 @@ export const bank = build("1.3", [
     ],
     "C",
     "Multiply both numbers by 2 to get 2 and 5, which are whole numbers.",
-    "A ratio that ends in .5 calls for doubling and not for rounding.",
+    "A ratio that ends in .5 calls for doubling rather than for rounding.",
   ),
   question(
     "definite-proportions",
     6,
     "medium",
-    "Which conclusion do the data in the table best support?",
+    "Which of the following conclusions do the data in the table best support?",
     [
       [
         "All three samples are the same compound.",
@@ -117,7 +117,10 @@ export const bank = build("1.3", [
     "What is the percent by mass of nitrogen in NH₄NO₃ (80.04 g/mol)? (N 14.01 g/mol)",
     [
       ["17.5%", "This counts only one of the two nitrogen atoms."],
-      ["22.2%", "This is 2 of 9 atoms, which is a percentage by number and not by mass."],
+      [
+        "22.2%",
+        "This is 2 of 9 atoms, which is a percentage by number rather than by mass.",
+      ],
       ["28.0%", "This is the mass of nitrogen in grams, not its share."],
       ["35.0%", null],
     ],
@@ -148,14 +151,17 @@ export const bank = build("1.3", [
     [
       [
         "4.97 ÷ 16.00",
-        "This uses the mass of the whole oxide, which includes magnesium.",
+        "This uses the mass of the entire oxide, which includes magnesium.",
       ],
       ["(4.97 − 3.00) ÷ 16.00", null],
-      ["(4.97 − 3.00) ÷ 32.00", "This gives moles of O₂ molecules and not of O atoms."],
+      [
+        "(4.97 − 3.00) ÷ 32.00",
+        "This gives moles of O₂ molecules rather than of O atoms.",
+      ],
       ["3.00 ÷ 24.31", "This gives the moles of magnesium."],
     ],
     "C",
     "The added mass, 1.97 g, is oxygen. Dividing by 16.00 g/mol gives moles of O atoms, 0.123, which matches the 0.123 mol of Mg in MgO.",
-    "Formulas count atoms, so use the molar mass of O and not of O₂.",
+    "Formulas count atoms, so use the molar mass of O rather than of O₂.",
   ),
 ]);

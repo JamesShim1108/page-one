@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -290,7 +290,7 @@
       "concept": "bound",
       "difficulty": "easy",
       "skill": "procedures",
-      "prompt": "You estimate Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² with its first three terms. What is the alternating series error bound?",
+      "prompt": "The sum Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² is approximated by its first three terms. What is the alternating series error bound?",
       "choices": [
         "1/9",
         "1/16",
@@ -320,7 +320,7 @@
       "concept": "bound",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "When can you use the alternating series error bound?",
+      "prompt": "Under what conditions does the alternating series error bound apply?",
       "choices": [
         "Whenever a series converges",
         "Whenever the terms go to 0",
@@ -330,7 +330,7 @@
       "correctAnswer": 3,
       "explanation": "The signs alternate, and the sizes decrease to 0.",
       "choiceExplanations": [
-        "The signs have to alternate.",
+        "The signs must alternate.",
         "They also have to alternate and decrease in size.",
         "Then you would not need a bound.",
         "The signs alternate, and the sizes decrease to 0."
@@ -350,7 +350,7 @@
       "concept": "bound",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "You estimate Σ[n = 0, ∞] (−1)ⁿ/n! with the terms for n = 0, 1, 2, and 3. What is the error bound?",
+      "prompt": "The sum Σ[n = 0, ∞] (−1)ⁿ/n! is approximated by the terms for n = 0, 1, 2, and 3. What is the error bound?",
       "choices": [
         "1/24",
         "1/120",
@@ -362,7 +362,7 @@
       "choiceExplanations": [
         "The first term left out is 1/4! = 1/24.",
         "This is the term for n = 5.",
-        "Take 4! and not 4.",
+        "Take 4! rather than 4.",
         "This is the term for n = 3, which you used."
       ],
       "nearMissIndex": 3,
@@ -382,7 +382,7 @@
       "skill": "justification",
       "prompt": "The sum of 1 − 1/4 + 1/9 − 1/16 + ⋯ is estimated by S₃ = 31/36. Is the estimate too high or too low?",
       "choices": [
-        "Too low, because the terms are getting smaller",
+        "Too low, because the terms are becoming smaller",
         "Too low, because the last term was added",
         "Too high, because the next term is negative",
         "Neither, because the series converges"

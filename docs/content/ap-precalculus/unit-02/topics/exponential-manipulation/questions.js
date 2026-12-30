@@ -78,11 +78,11 @@ export const bank = {
       choiceExplanations: [
         "There is no subtracted 1 in the rewritten form.",
         "1/4 = 4⁻¹, and the power property gives 4^(−(x − 1)) = 4^(1 − x).",
-        "The negative sign must apply to the whole exponent x − 1, giving 1 − x.",
+        "The negative sign must apply to the entire exponent x − 1, giving 1 − x.",
         "A negative exponent gives a reciprocal, not a negative number.",
       ],
       nearMissIndex: 2,
-      distinguisher: "Negate the whole exponent: −(x − 1) = 1 − x.",
+      distinguisher: "Negate the entire exponent: −(x − 1) = 1 − x.",
     },
     {
       id: "precalculus-2-4-q05",

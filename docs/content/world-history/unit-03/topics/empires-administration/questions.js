@@ -152,7 +152,7 @@ export const bank = {
       choices: [
         "the replacement of the examination system with tax farming",
         "greater Chinese demand for silver from Japan and the Americas",
-        "the end of farming as the main source of Chinese wealth",
+        "the end of farming as the primary source of Chinese wealth",
         "greater Chinese demand for gold from West Africa",
       ],
       correctAnswer: 1,
@@ -681,7 +681,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "argumentation",
       prompt:
-        "Which of the following best explains why Qing emperors commissioned different kinds of portraits?",
+        "Which of the following best explains why Qing emperors commissioned different types of portraits?",
       choices: [
         "They wanted to hide that they were Manchu",
         "They believed portraits would replace the need for officials",

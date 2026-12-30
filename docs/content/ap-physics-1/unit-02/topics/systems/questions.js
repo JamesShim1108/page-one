@@ -38,7 +38,7 @@ export const bank = build("2.1", [
     "moves",
     3,
     "medium",
-    "A firework shell flies along an arc and explodes in midair. Ignore air resistance. What does the center of mass of all the pieces do right after the explosion?",
+    "A firework shell flies along an arc and explodes in midair. Air resistance is negligible. What does the center of mass of all the pieces do right after the explosion?",
     [
       ["It keeps following the same arc as before.", null],
       [
@@ -80,11 +80,11 @@ export const bank = build("2.1", [
     "boundary",
     3,
     "medium",
-    "A tugboat pulls a barge. You want to know only the acceleration of the two together, and you know the push of the water on each. Which system makes this easiest?",
+    "A tugboat pulls a barge. Only the acceleration of the two together is needed, and the force of the water on each is known. Which choice of system is most efficient?",
     [
       ["The tugboat alone", "Then you also need to know the tension in the rope."],
       ["The barge alone", "Then you also need to know the tension in the rope."],
-      ["The rope alone", "The rope tells you nothing about the push of the water."],
+      ["The rope alone", "The rope indicates nothing about the push of the water."],
       ["The tugboat and the barge together", null],
     ],
     "B",
@@ -112,7 +112,7 @@ export const bank = build("2.1", [
       ],
     ],
     "A",
-    "There is no external horizontal force, so a center of mass at rest stays at rest.",
+    "There is no external horizontal force, so a center of mass at rest remains at rest.",
     "Is there any external horizontal force?",
   ),
   question(
@@ -127,10 +127,7 @@ export const bank = build("2.1", [
         "These are the sums of mass times position. Divide them by the total mass.",
       ],
       ["(2, 2)", null],
-      [
-        "(3, 2)",
-        "This leaves out the ball at the origin, or treats the masses as equal.",
-      ],
+      ["(3, 2)", "This omits the ball at the origin, or treats the masses as equal."],
     ],
     "D",
     "x = (0 + 12 + 0)/6 = 2 m, and y = (0 + 0 + 12)/6 = 2 m.",

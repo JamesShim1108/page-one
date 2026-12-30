@@ -27,8 +27,8 @@ export const bank = build("4.1", [
       ],
     ],
     "D",
-    "A reader has to want to go on and has to know where the text is going.",
-    "Ask what a reader needs first, before any of the proof.",
+    "A reader must want to go on and must know where the text is going.",
+    "Determine what a reader needs first, before any of the proof.",
   ),
   question(
     "openings",
@@ -46,7 +46,7 @@ export const bank = build("4.1", [
     ],
     "D",
     "He describes how they “approach,” “eye me curiously,” and say something other than what they mean.",
-    "Look at who does most of the talking in the passage.",
+    "Consider who does most of the talking in the passage.",
     dubois,
   ),
   question(
@@ -71,7 +71,7 @@ export const bank = build("4.1", [
     ],
     "B",
     "It makes the subject larger. The bus becomes a question of what a city owes the people who keep it running.",
-    "Look for the sentence that could not have been written before the argument was made.",
+    "Identify the sentence that could not have been written before the argument was made.",
   ),
   question(
     "openings",
@@ -89,7 +89,7 @@ export const bank = build("4.1", [
     ],
     "D",
     "We watch people “flutter round it” and speak of other things. The delay copies their behavior.",
-    "Ask what the reader goes through while waiting.",
+    "Determine what the reader goes through while waiting.",
     dubois,
   ),
   question(
@@ -157,8 +157,8 @@ export const bank = build("4.1", [
       ["It admits that the book has not been a success.", "The tone is hopeful."],
     ],
     "B",
-    "“Only that day dawns to which we are awake.” The morning now depends on us and not on the clock.",
-    "Ask whether “dawn” still means what it means on a calendar.",
+    "“Only that day dawns to which we are awake.” The morning now depends on us rather than on the clock.",
+    "Determine whether “dawn” still means what it means on a calendar.",
     dawn,
   ),
   question(
@@ -214,7 +214,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "It uses a fact from the essay to answer “so what?” and leaves the reader with a picture of the cost.",
-    "The draft tells us what was said. Ask which choice tells us why it matters.",
+    "The draft indicates what was said. Determine which choice indicates why it matters.",
     draft,
   ),
   question(
@@ -239,7 +239,7 @@ export const bank = build("4.1", [
     ],
     "C",
     "He says that the objections to a standing army “may also at last be brought against a standing government.” The repeated word “standing” makes the step feel short.",
-    "Look for the word “also,” and ask what is being carried from one side to the other.",
+    "Identify the word “also,” and ask what is being carried from one side to the other.",
     motto,
   ),
 ]);

@@ -28,7 +28,7 @@ export const bank = build("4.4", [
       ["H₀: μ = 500 and Hₐ: μ < 500", null],
     ],
     "C",
-    "The null has the equal sign. The alternative shows what the company wants to find out.",
+    "The null has the equal sign. The alternative shows what the company wants to determine.",
     "Which symbol stands for the population mean? Which direction is the question about?",
   ),
   question(
@@ -72,7 +72,7 @@ export const bank = build("4.4", [
         "A small sample is allowed if its graph shows no strong skew or outliers.",
       ],
       ["No, because σ is unknown", "This is why a t-test is used."],
-      ["Yes, because 12 is an even number", "This has nothing to do with it."],
+      ["Yes, because 12 is an even number", "This is unrelated to it."],
       ["Yes, all three conditions are met", null],
     ],
     "C",
@@ -124,7 +124,7 @@ export const bank = build("4.4", [
       ],
     ],
     "C",
-    "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ says nothing about σ.",
+    "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ does not address σ.",
     "What extra unknown is there with a mean?",
   ),
 ]);

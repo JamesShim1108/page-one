@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -412,7 +412,7 @@
         "field": "d1",
         "label": "(d) (i) Function",
         "points": 1,
-        "guidance": "Earn the point for saying that the membrane therefore stays fluid when it is cold."
+        "guidance": "Earn the point for saying that the membrane therefore remains fluid when it is cold."
       },
       {
         "id": "d2-p1",
@@ -422,7 +422,7 @@
         "guidance": "Earn the point for saying that the membranes would become less fluid, or stiffer, than those of the 10°C group."
       }
     ],
-    "modelResponse": "(a) In a saturated tail, every bond between carbons is single, so the tail is straight. An unsaturated tail has at least one double bond, which puts a bend in it.\n\n(b) (i) The independent variable is the temperature. The dependent variable is the percent of unsaturated tails.\n\n(b) (ii) They should have given every group the same amount of light. Light affects how the algae grow and make fatty acids, so a difference in light could cause a difference in the results.\n\n(c) (i) 72 − 45 = 27, and 27 ÷ 72 = 0.375. The decrease is about 38%.\n\n(c) (ii) They are likely different. At 10°C the range is 68% to 76%, and at 20°C it is 55% to 61%. The ranges do not overlap.\n\n(d) (i) Unsaturated tails have kinks, so they cannot pack closely together. The membrane therefore stays fluid in the cold and does not become stiff.\n\n(d) (ii) Their membranes would become stiff. They have many saturated tails, which would pack closely together in the cold.",
+    "modelResponse": "(a) In a saturated tail, every bond between carbons is single, so the tail is straight. An unsaturated tail has at least one double bond, which puts a bend in it.\n\n(b) (i) The independent variable is the temperature. The dependent variable is the percent of unsaturated tails.\n\n(b) (ii) They should have given every group the same amount of light. Light affects how the algae grow and make fatty acids, so a difference in light could cause a difference in the results.\n\n(c) (i) 72 − 45 = 27, and 27 ÷ 72 = 0.375. The decrease is about 38%.\n\n(c) (ii) They are likely different. At 10°C the range is 68% to 76%, and at 20°C it is 55% to 61%. The ranges do not overlap.\n\n(d) (i) Unsaturated tails have kinks, so they cannot pack closely together. The membrane therefore remains fluid in the cold and does not become stiff.\n\n(d) (ii) Their membranes would become stiff. They have many saturated tails, which would pack closely together in the cold.",
     "alternateModel": "In (c) (i), you can also find that 45 ÷ 72 is about 63% of the value at 10°C, so the decrease is about 37% to 38%, depending on when you round.",
     "commonErrors": [
       "Dividing by 45 in part (c) (i). A percent decrease uses the starting value.",
@@ -432,6 +432,6 @@
     ],
     "title": "Oils in cold water",
     "headline": "Read an experiment about fatty acids, do a calculation, and justify a prediction.",
-    "prompt": "Scientists grew three groups of the same species of algae for two weeks at different temperatures. They then measured the share of unsaturated fatty acid tails in the phospholipids of the cell membranes. Each group had six samples. (The data are made up for practice.)"
+    "prompt": "Scientists grew three groups of the same species of algae for two weeks at different temperatures. They then measured the share of unsaturated fatty acid tails in the phospholipids of the cell membranes. Each group had six samples. (The data are hypothetical.)"
   }
 }

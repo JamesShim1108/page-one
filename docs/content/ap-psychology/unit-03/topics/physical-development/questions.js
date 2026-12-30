@@ -26,7 +26,7 @@ export const bank = build("3.2", [
     "before-birth",
     1,
     "easy",
-    "Which of these is a teratogen?",
+    "Which of the following is a teratogen?",
     [
       ["Alcohol during pregnancy", null],
       ["The rooting reflex", "This is a normal response in newborns."],
@@ -50,7 +50,7 @@ export const bank = build("3.2", [
     ],
     "A",
     "Stringing beads uses the small muscles of the hands and fingers.",
-    "Fine means small and exact. Look for the task done with the fingers.",
+    "Fine means small and exact. Identify the task done with the fingers.",
   ),
   question(
     "infancy",
@@ -74,7 +74,7 @@ export const bank = build("3.2", [
     ],
     "A",
     "The babies treated the two sides differently, so they must have noticed the difference in depth.",
-    "Limit the conclusion to the babies tested. They were several months old, and not newborns.",
+    "Limit the conclusion to the babies tested. They were several months old, not newborns.",
   ),
   question(
     "adolescence-adulthood",
@@ -106,23 +106,23 @@ export const bank = build("3.2", [
       ["Teratogens affect the way children speak.", "Teratogens act before birth."],
       [
         "Fine motor skills come before speech.",
-        "The example is about hearing language and not about movement.",
+        "The example concerns hearing language rather than movement.",
       ],
       [
         "Language depends only on reflexes.",
-        "Reflexes are automatic, and grammar has to be learned.",
+        "Reflexes are automatic, and grammar must be learned.",
       ],
       ["Language has a critical or sensitive period.", null],
     ],
     "C",
     "The timing of the experience mattered. Later exposure did not have the same result as early exposure.",
-    "Look for a clue about when. A critical or sensitive period is about timing.",
+    "Identify a clue about when. A critical or sensitive period is about timing.",
   ),
   question(
     "infancy",
     1,
     "medium",
-    "Two healthy babies learn to walk at 10 months and at 14 months. Which statement best explains the difference?",
+    "Two healthy babies learn to walk at 10 months and at 14 months. Which of the following statements best explains the difference?",
     [
       ["The timing varies among healthy children.", null],
       [
@@ -185,7 +185,7 @@ export const bank = build("3.2", [
     "before-birth",
     4,
     "hard",
-    "Researchers find that children who were exposed to more lead before birth have, on average, lower scores on attention tests. Which conclusion is best supported?",
+    "Researchers find that children who were exposed to more lead before birth have, on average, lower scores on attention tests. Which of the following conclusions is best supported?",
     [
       [
         "Lead exposure caused every low score.",
@@ -203,6 +203,6 @@ export const bank = build("3.2", [
     ],
     "A",
     "The children were not assigned to levels of exposure, so the study shows a relationship.",
-    "Without random assignment, use words such as “linked to” and not “caused.”",
+    "Without random assignment, use words such as “linked to” rather than “caused.”",
   ),
 ]);

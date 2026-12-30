@@ -61,7 +61,7 @@ export const lesson = build("5.1", {
       "Read one",
       [
         scatter(
-          "Hours of study and test scores for 17 students (made up for practice)",
+          "Hours of study and test scores for 17 students (hypothetical data)",
           "A scatterplot with hours of study on the horizontal axis from 0 to 11 and score on the vertical axis from 40 to 100. Sixteen points rise from about 52 at 1 hour to 95 at 10 hours, close to a line. One point, at 8 hours and 61, is far below the others.",
           {
             points: [

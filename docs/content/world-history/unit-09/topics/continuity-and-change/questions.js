@@ -119,7 +119,8 @@ export const bank = {
       concept: "continuity-change",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "The passage would best support which claim about globalization?",
+      prompt:
+        "The passage would best support which of the following claims about globalization?",
       choices: [
         "It changed exchange's speed more than its patterns",
         "It ended the power of states over their economies",

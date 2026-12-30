@@ -7,9 +7,9 @@ export const bank = build("4.1", [
     "easy",
     "The weights of all apples at an orchard have a mean of 180 grams and a standard deviation of 24 grams. What is the standard deviation of the sampling distribution of x̄ for random samples of 36 apples?",
     [
-      ["0.67 grams", "This divides 24 by 36 and leaves out the square root."],
+      ["0.67 grams", "This divides 24 by 36 and omits the square root."],
       ["4 grams", null],
-      ["24 grams", "This describes single apples and not means."],
+      ["24 grams", "This describes single apples rather than means."],
       ["144 grams", "This multiplies by the square root of 36."],
     ],
     "A",
@@ -107,7 +107,7 @@ export const bank = build("4.1", [
     "shape",
     4,
     "hard",
-    "A student says, “The central limit theorem says that if I take a large sample, my data will look normal.” What is wrong with this?",
+    "A student says, “The central limit theorem says that if I take a large sample, my data will look normal.” What is the error in this reasoning?",
     [
       [
         "It works only when the population is normal",
@@ -118,7 +118,7 @@ export const bank = build("4.1", [
       ["It is about proportions and not means", "It applies to means."],
     ],
     "A",
-    "A large sample looks like the population. If the population is skewed, the sample is skewed too.",
+    "A large sample looks like the population. If the population is skewed, the sample is skewed as well.",
     "What does the word “sampling” refer to in “sampling distribution”?",
   ),
   question(

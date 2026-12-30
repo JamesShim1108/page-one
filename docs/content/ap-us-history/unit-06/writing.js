@@ -108,7 +108,7 @@ export const writingQuizzes = [
           prove:
             "Railroads grew from about 35,000 to about 167,000 miles, almost five times. Steel grew from 15,000 to 4,779,000 tons, more than three hundred times.",
           explain:
-            "This shows that steel had been a tiny industry in 1865 and had become one of the nation’s largest by 1890.",
+            "This shows that steel had been a very small industry in 1865 and had become one of the nation’s largest by 1890.",
         },
         alternatives:
           "A response can also say that both rose in every period shown, or that the growth of steel was fastest between 1870 and 1880.",

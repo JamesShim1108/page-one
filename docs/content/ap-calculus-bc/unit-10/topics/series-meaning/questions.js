@@ -22,9 +22,9 @@ export const bank = build("10.1", [
     "easy",
     "What does it mean to say that Σ aₙ converges to S?",
     [
-      ["The limit of aₙ is S.", "This is about the terms and not the totals."],
+      ["The limit of aₙ is S.", "This concerns the terms rather than the totals."],
       ["Each partial sum is equal to S.", "The partial sums only need to approach S."],
-      ["The terms aₙ are all smaller than S.", "This says nothing about the total."],
+      ["The terms aₙ are all smaller than S.", "This does not address the total."],
       ["The limit of the partial sums Sₙ is S.", null],
     ],
     "A",
@@ -38,7 +38,7 @@ export const bank = build("10.1", [
     "The nth partial sum of a series is Sₙ = (3n + 1)/(n + 2). What is the sum of the series?",
     [
       ["3", null],
-      ["0", "This is the limit of the terms and not of the totals."],
+      ["0", "This is the limit of the terms rather than of the totals."],
       ["The series diverges.", "Find the limit of Sₙ. It is finite."],
       ["1/2", "This is Sₙ at n = 0."],
     ],
@@ -95,12 +95,12 @@ export const bank = build("10.1", [
     "meaning",
     3,
     "medium",
-    "Suppose that Σ aₙ converges to 10. Which statement must be true?",
+    "Suppose that Σ aₙ converges to 10. Which of the following statements must be true?",
     [
       ["lim[n → ∞] aₙ = 10 and lim[n → ∞] Sₙ = 0", "These are switched."],
       [
         "lim[n → ∞] aₙ = 10 and lim[n → ∞] Sₙ = 10",
-        "If the terms stayed near 10, the total would grow without limit.",
+        "If the terms remained near 10, the total would grow without limit.",
       ],
       ["lim[n → ∞] aₙ = 0 and lim[n → ∞] Sₙ = 10", null],
       [

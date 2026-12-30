@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "Measure reaction rates, determine rate laws from data, and explain rates through collisions, activation energy, and mechanisms.",
   quizzes: [
     {
       id: "chem-5-practice",

@@ -136,7 +136,7 @@ export const bank = build("9.1", [
     "shield",
     1,
     "medium",
-    "A student says, “The hole in the ozone layer lets in heat, and this causes global warming.” What is wrong?",
+    "A student says, “The hole in the ozone layer lets in heat, and this causes global warming.” What is the error?",
     [
       ["The ozone layer has never had a hole.", "Scientists measure it each year."],
       ["Global warming is caused by less sunlight.", "This is not the cause."],
@@ -162,7 +162,7 @@ export const bank = build("9.1", [
         "UV light does not reach them.",
       ],
       ["Miners who work underground all day", "They get little sunlight at work."],
-      ["People who live near noisy airports", "Noise has nothing to do with ozone."],
+      ["People who live near noisy airports", "Noise is unrelated to ozone."],
     ],
     "C",
     "They get the most UV light and have the highest risk of skin cancer.",

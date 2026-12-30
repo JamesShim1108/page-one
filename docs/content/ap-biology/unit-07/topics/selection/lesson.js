@@ -19,7 +19,7 @@ export const lesson = build("7.2", {
       [
         "Anything that makes some phenotypes do better than others is a selective pressure. It may be a predator, a disease, a drought, or a poison sprayed on a field.",
         table(
-          "Percent of people who live to be adults (made up for practice)",
+          "Percent of people who live to be adults (hypothetical data)",
           ["Genotype", "With malaria", "Without malaria"],
           [
             ["AA", "84%", "96%"],

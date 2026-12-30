@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
   quizzes: [
     {
       id: "stats-3-practice",

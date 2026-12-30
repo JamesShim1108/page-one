@@ -26,7 +26,7 @@ export const bank = build("2.2", [
     ],
     "D",
     "Provisioning services are products that people take from an ecosystem, such as timber.",
-    "Ask whether you could carry it away and use it.",
+    "Determine whether you could carry it away and use it.",
   ),
   question(
     "four-categories",
@@ -65,7 +65,7 @@ export const bank = build("2.2", [
         "This would describe a provisioning service.",
       ],
       [
-        "It happens only where people manage the land",
+        "It occurs only where people manage the land",
         "Nutrient cycling occurs in all ecosystems.",
       ],
     ],
@@ -93,7 +93,7 @@ export const bank = build("2.2", [
     "disruptions",
     5,
     "medium",
-    "Which claim is best supported by the table?",
+    "Which of the following claims is best supported by the table?",
     [
       ["Clearing the habitat cost the owner both apples and money.", null],
       [
@@ -111,7 +111,7 @@ export const bank = build("2.2", [
     ],
     "B",
     "The harvest fell by 50 tons, and the owner spent $12,000 on hives that had not been needed before.",
-    "The hives helped to some degree, but the harvest shows that they did not make up the whole loss.",
+    "The hives helped to some degree, but the harvest shows that they did not make up the entire loss.",
     orchard,
   ),
   question(
@@ -173,11 +173,11 @@ export const bank = build("2.2", [
       ],
       [
         "It confuses primary succession with secondary succession",
-        "The argument is about costs and not about regrowth.",
+        "The argument concerns costs rather than regrowth.",
       ],
     ],
     "D",
     "Only provisioning services are sold directly. If the forest stops filtering water, the city will have to pay for treatment.",
-    "“Produces nothing that we can sell” considers one kind of service and leaves out the rest.",
+    "“Produces nothing that we can sell” considers one type of service and omits the rest.",
   ),
 ]);

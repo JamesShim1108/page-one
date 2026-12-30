@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Read a pH experiment, explain a result, and predict the effect of an inhibitor.",
     kind: "Long question",
     prompt:
-      "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are made up for practice.)",
+      "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are hypothetical.)",
     blocks: [
       table(
         "Protein broken down by pepsin",
@@ -91,7 +91,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction takes place.",
+          "At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction occurs.",
         review: ["3.2", "temperature-ph", "Temperature and pH"],
       },
       {
@@ -104,7 +104,7 @@ export const writingQuizzes = [
           ],
         ],
         answer: "Less than 30 mg of protein will be broken down in 10 minutes.",
-        review: ["3.2", "inhibitors", "Two kinds of inhibitors"],
+        review: ["3.2", "inhibitors", "Two types of inhibitors"],
       },
       {
         id: "d2",
@@ -117,7 +117,7 @@ export const writingQuizzes = [
         ],
         answer:
           "A competitive inhibitor binds to the active site. While it is there, the egg white protein cannot bind, so fewer molecules of pepsin are at work at any moment.",
-        review: ["3.2", "inhibitors", "Two kinds of inhibitors"],
+        review: ["3.2", "inhibitors", "Two types of inhibitors"],
       },
     ],
     alternate:
@@ -184,7 +184,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), you can compare DNP with the protein that hibernating animals use to stay warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
+      "In (d), you can compare DNP with the protein that hibernating animals use to remain warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
     errors: [
       "Saying that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
       "Saying that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",

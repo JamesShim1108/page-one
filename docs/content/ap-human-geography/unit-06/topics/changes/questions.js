@@ -77,7 +77,7 @@ export const bank = build("6.10", [
     "renewal",
     2,
     "medium",
-    "Which policy is meant to keep some affordable homes in a neighborhood that is growing richer?",
+    "Which policy is intended to preserve affordable housing in a gentrifying neighborhood?",
     [
       ["Blockbusting", "This was a dishonest way to make money."],
       ["Urban renewal by clearing old housing", "This often removed affordable homes."],
@@ -92,7 +92,7 @@ export const bank = build("6.10", [
     "government",
     1,
     "medium",
-    "A river is polluted, and four towns, a county, and a state agency each say that another one should fix it. What does this show?",
+    "A river is polluted, and four towns, a county, and a state agency each say that another one should fix it. What does this demonstrate?",
     [
       ["The benefits of a unitary government", "Here, power is split into many parts."],
       ["The fragmentation of government", null],
@@ -100,7 +100,7 @@ export const bank = build("6.10", [
       ["A failed state", "Each government still works."],
     ],
     "D",
-    "When power is divided among many bodies, problems that cross their borders are hard to solve.",
+    "When power is divided among many bodies, problems that cross their borders are difficult to solve.",
     "How many groups share the responsibility?",
   ),
   question(
@@ -117,7 +117,7 @@ export const bank = build("6.10", [
       ["A policy can shape a city long after it has ended", null],
       [
         "Home values depend only on the age and size of a house",
-        "Location and history matter too.",
+        "Location and history matter as well.",
       ],
     ],
     "A",
@@ -128,12 +128,12 @@ export const bank = build("6.10", [
     "renewal",
     2,
     "hard",
-    "Which statement about gentrification would earn credit for looking at both sides?",
+    "Which of the following statements about gentrification would earn credit for looking at both sides?",
     [
       ["It brings investment and services but can force out some residents", null],
       [
-        "It is bad, since rents go up and many families have to leave",
-        "This gives only one side too.",
+        "It is bad, since rents go up and many families must leave",
+        "This gives only one side as well.",
       ],
       ["It has no effect on the people who live there", "It has a large effect."],
       [
@@ -143,6 +143,6 @@ export const bank = build("6.10", [
     ],
     "C",
     "On the exam, give a benefit, a cost, and, if you can, a real neighborhood.",
-    "Look for the word “but.”",
+    "Identify the word “but.”",
   ),
 ]);

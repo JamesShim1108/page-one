@@ -26,7 +26,7 @@ export const bank = build("2.9", [
     ],
     "D",
     "There are fewer young people and more old ones.",
-    "Think about both ends of the pyramid.",
+    "Consider both ends of the pyramid.",
   ),
   question(
     "dependency",
@@ -34,7 +34,7 @@ export const bank = build("2.9", [
     "easy",
     "Whom does the dependency ratio count as dependents?",
     [
-      ["Everyone who does not have a job", "It is based on age and not on jobs."],
+      ["Everyone who does not have a job", "It is based on age rather than on jobs."],
       ["Only people who are 65 and over", "It also counts children."],
       ["Only children under 15", "It also counts older people."],
       ["People under 15 and over 64", null],
@@ -67,7 +67,7 @@ export const bank = build("2.9", [
       ["20", "This counts only one of the two dependent groups."],
       ["250", "This divides the workers by the dependents."],
       ["40", null],
-      ["29", "This divides the dependents by the whole population."],
+      ["29", "This divides the dependents by the entire population."],
     ],
     "A",
     "(10 + 10) ÷ 50 = 0.40, which is 40 for every 100.",
@@ -78,7 +78,7 @@ export const bank = build("2.9", [
     "dependency",
     3,
     "medium",
-    "Jova and Kell have the same dependency ratio. Which statement about them is best?",
+    "Jova and Kell have the same dependency ratio. Which of the following statements about them is best?",
     [
       [
         "They face the same needs, because the ratio is the same.",
@@ -99,7 +99,7 @@ export const bank = build("2.9", [
     ],
     "A",
     "Both ratios are 28 ÷ 40 = 70 for every 100. But Jova’s dependents are mostly children, and Kell’s are mostly old.",
-    "Look at which column makes up most of the dependents.",
+    "Consider which column makes up most of the dependents.",
     groups,
   ),
   question(
@@ -118,13 +118,13 @@ export const bank = build("2.9", [
     ],
     "A",
     "They can begin work as soon as they arrive.",
-    "Ask how many years pass before each choice adds a worker.",
+    "Determine how many years pass before each choice adds a worker.",
   ),
   question(
     "effects",
     1,
     "hard",
-    "Why might a government in an aging country find it hard to raise the retirement age?",
+    "Why might a government in an aging country find it difficult to raise the retirement age?",
     [
       ["Older people are a large share of the voters.", null],
       [
@@ -142,7 +142,7 @@ export const bank = build("2.9", [
     ],
     "C",
     "The change would save money, but the people whom it affects most are the ones who vote in large numbers.",
-    "This is a political effect. Ask who would object, and how much power they have.",
+    "This is a political effect. Determine who would object, and how much power they have.",
   ),
   question(
     "why",

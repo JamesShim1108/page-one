@@ -59,7 +59,7 @@ export const bank = build("3.4", [
     ],
     "D",
     "The idea of pizza spread, but its form changed to suit local tastes.",
-    "What stayed the same, and what changed?",
+    "What remained the same, and what changed?",
   ),
   question(
     "decide",
@@ -68,7 +68,7 @@ export const bank = build("3.4", [
     "A map shows a trait in Ireland and in Boston but almost nowhere between them. Which type of diffusion best explains the pattern?",
     [
       ["Relocation", null],
-      ["Contagious", "The places between them would have it too."],
+      ["Contagious", "The places between them would have it as well."],
       ["Hierarchical", "Other large cities would be likely to have it."],
       ["Stimulus", "Nothing shows that the trait changed."],
     ],
@@ -83,7 +83,7 @@ export const bank = build("3.4", [
     "How did the conversion of the emperor Constantine help Christianity to spread?",
     [
       [
-        "He moved the whole population of Rome to a new land.",
+        "He moved the entire population of Rome to a new land.",
         "This would be relocation.",
       ],
       ["He changed the religion so that it was no longer Christian.", "He did not."],
@@ -123,7 +123,7 @@ export const bank = build("3.4", [
     [
       [
         "Contagious, because everyone in the area gets the trait",
-        "Then the source would have it too.",
+        "Then the source would have it as well.",
       ],
       [
         "Hierarchical, because large cities get the trait first",
@@ -136,7 +136,7 @@ export const bank = build("3.4", [
       ],
     ],
     "D",
-    "In expansion diffusion, the trait stays strong at its source. In relocation diffusion, it can leave with the people.",
+    "In expansion diffusion, the trait remains strong at its source. In relocation diffusion, it can leave with the people.",
     "When could a hearth go cold?",
   ),
 ]);

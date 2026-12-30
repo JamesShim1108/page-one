@@ -59,7 +59,7 @@ export const bank = topicBank("6.13", [
       ],
       [
         "the discovery of fraud in the building of a railroad across the West",
-        "Such a scandal did take place, but it did not lead to this act.",
+        "Such a scandal did occur, but it did not lead to this act.",
       ],
     ],
     "The killing of James Garfield turned public opinion against the spoils system.",

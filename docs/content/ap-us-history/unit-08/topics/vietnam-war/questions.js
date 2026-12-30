@@ -160,7 +160,7 @@ export const bank = topicBank("8.8", [
     "were fought to contain communism in a divided country in Asia",
     [
       [
-        "ended with a Communist victory in the whole country",
+        "ended with a Communist victory in the entire country",
         "This is true only of Vietnam.",
       ],
       ["began with an attack on the United States", "Neither one did."],

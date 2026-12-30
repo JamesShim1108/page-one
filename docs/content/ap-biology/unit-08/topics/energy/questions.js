@@ -33,7 +33,7 @@ export const bank = build("8.2", [
     "cycles",
     1,
     "easy",
-    "Which statement about energy and matter in an ecosystem is correct?",
+    "Which of the following statements about energy and matter in an ecosystem is correct?",
     [
       ["Both are recycled.", "Energy leaves as heat and is not used again."],
       [
@@ -48,7 +48,7 @@ export const bank = build("8.2", [
     ],
     "B",
     "Atoms go around. Energy comes in as light and leaves as heat.",
-    "Does the sun have to keep shining? Do new carbon atoms have to keep arriving?",
+    "Does the sun must keep shining? Do new carbon atoms must keep arriving?",
   ),
   question(
     "budget",
@@ -136,7 +136,7 @@ export const bank = build("8.2", [
       ],
       ["It does not follow the law of conservation of matter.", "All of the cycles do."],
       ["It has no important stage in the air.", null],
-      ["It happens only in the ocean.", "It takes place on land as well."],
+      ["It occurs only in the ocean.", "It occurs on land as well."],
     ],
     "A",
     "Phosphate comes from rocks. It moves through soil, water, and living things.",
@@ -160,7 +160,7 @@ export const bank = build("8.2", [
       ["The lizard, because it is colder", "A colder ectotherm uses less energy."],
     ],
     "B",
-    "An endotherm burns food to keep its body warm. In a cool room, this takes a lot of energy.",
+    "An endotherm burns food to keep its body warm. In a cool room, this takes a large amount of energy.",
     "Which one has to heat itself?",
   ),
   question(
@@ -182,7 +182,7 @@ export const bank = build("8.2", [
     ],
     "C",
     "These bacteria are chemosynthetic. They get energy from small inorganic molecules, such as hydrogen sulfide, and are the producers of the community.",
-    "Someone has to be the producer. What could it use in place of light?",
+    "Someone must be the producer. What could it use in place of light?",
   ),
   question(
     "pyramid",

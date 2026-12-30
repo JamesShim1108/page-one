@@ -17,7 +17,7 @@ export const bank = build("8.3", [
     "ka",
     3,
     "easy",
-    "Which acid is the strongest, and how can you tell?",
+    "Which acid is the strongest, and what evidence supports this conclusion?",
     [
       ["HClO, because its Ka is the smallest", "A small Ka means that little ionizes."],
       ["HNO₂, because its Ka is the largest", null],
@@ -67,7 +67,7 @@ export const bank = build("8.3", [
     "Kb of NH₃ is 1.8 × 10⁻⁵. What is Ka of NH₄⁺ at 25°C?",
     [
       ["1.8 × 10⁻⁵", "These belong to two partners. Their product is Kw."],
-      ["1.8 × 10⁹", "Divide Kw by Kb, and not the other way around."],
+      ["1.8 × 10⁹", "Divide Kw by Kb, not the reverse."],
       ["5.6 × 10⁻¹⁰", null],
       ["1.8 × 10⁻¹⁹", "Divide. Do not multiply."],
     ],

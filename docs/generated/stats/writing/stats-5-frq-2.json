@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Regression Analysis",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "description": "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
     "quizzes": [
       {
         "id": "stats-5-practice",
@@ -427,6 +427,6 @@
     ],
     "title": "Does practice help?",
     "headline": "Compare two studies of the same question.",
-    "prompt": "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are made up for practice.)"
+    "prompt": "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are hypothetical.)"
   }
 }

@@ -11,7 +11,7 @@ export const unit = {
   ...base,
   period: "AP Exam weighting 5–10%",
   description:
-    "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
   quizzes: [
     {
       ...quiz,

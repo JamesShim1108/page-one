@@ -125,7 +125,7 @@ const points = (count) => `${count} point${count === 1 ? "" : "s"}`;
 
 function rubricRow(criterion, store) {
   // One point is a yes-or-no question, so it asks that. Larger rows ask for a number.
-  const labels = criterion.points === 1 ? ["Not yet", "Earned it"] : null;
+  const labels = criterion.points === 1 ? ["Not yet earned", "Earned"] : null;
   return `<article><h4>${esc(criterion.label)} · ${points(criterion.points)}</h4><p>${esc(criterion.guidance)}</p><fieldset class="self-score"><legend class="visually-hidden">Self-assess ${esc(criterion.label)}</legend>${Array.from(
     { length: criterion.points + 1 },
     (_, value) =>
@@ -157,7 +157,7 @@ function partReview(field, model, quiz, store) {
 }
 
 const commonErrors = (quiz) =>
-  `<h3>Common errors to check</h3><ul>${quiz.commonErrors.map((error) => `<li>${esc(error)}</li>`).join("")}</ul>`;
+  `<h3>Common errors to avoid</h3><ul>${quiz.commonErrors.map((error) => `<li>${esc(error)}</li>`).join("")}</ul>`;
 
 function typedReview(quiz, store) {
   const fields = fieldsFor(quiz);
@@ -165,12 +165,12 @@ function typedReview(quiz, store) {
   const byPart = quiz.exerciseType === "frq" && models.length === fields.length;
   const rubric = byPart
     ? `${fields.map((field, index) => partReview(field, models[index], quiz, store)).join("")}
-    <section class="frq-review-part"><h3>Another way to answer</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</section>`
+    <section class="frq-review-part"><h3>Alternative response</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</section>`
     : `<div class="typed-rubric"><h3>Rubric</h3>${quiz.rubric.map((criterion) => rubricRow(criterion, store)).join("")}</div>
     <details class="model-answer"><summary>Show the annotated model</summary>${paragraphs(quiz.modelResponse)}${quiz.modelNotes?.length ? `<h3>Why this model earns its points</h3><ul class="model-notes">${quiz.modelNotes.map((note) => `<li><strong>${esc(note.label)}.</strong> ${esc(note.text)}</li>`).join("")}</ul>` : ""}<h3>Another defensible route</h3><p>${esc(quiz.alternateModel)}</p>${commonErrors(quiz)}</details>`;
   return `<section class="writing-review" id="writing-review" tabindex="-1" aria-labelledby="writing-review-title">
     <h2 id="writing-review-title">Score your response</h2>
-    <p>${byPart ? "Score each part before you open its model answer." : "Use the rubric as a checklist."} You are the grader here, so be strict.</p>
+    <p>${byPart ? "Score each part before viewing its model answer." : "Use the rubric as a checklist."} Apply the rubric as strictly as an AP reader would.</p>
     <p id="writing-score" class="note" role="status">${scoreMessage(store, quiz)}</p>
     ${rubric}
     ${reviewLinks(fields.flatMap((field) => field.review || []))}
@@ -182,7 +182,7 @@ function typedReview(quiz, store) {
 function legacyReview(quiz, store) {
   return `<section class="writing-review" id="writing-review" tabindex="-1" aria-labelledby="writing-review-title">
     <h2 id="writing-review-title">Score your response</h2>
-    <p>Each part is worth one self-assessed point. Look for a direct answer, accurate evidence, and a clear explanation. Other defensible answers can work.</p>
+    <p>Each part is worth one self-assessed point. Look for a direct answer, accurate evidence, and a clear explanation. Other defensible answers may also earn credit.</p>
     <p id="writing-score" class="note" role="status">${scoreMessage(store, quiz)}</p>
     ${quiz.parts.map((part) => reviewPart(part, store.draft)).join("")}
     <button type="button" class="btn" data-writing-action="revise">Revise responses</button>

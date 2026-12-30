@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -276,10 +276,10 @@
         "This is the population.",
         "The sample is the part of the population that gives you data.",
         "This is what was measured.",
-        "The study is about oak trees only."
+        "The study concerns oak trees only."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask which trees the ranger really measured.",
+      "distinguisher": "Determine which trees the ranger really measured.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -293,9 +293,9 @@
       "concept": "population-and-sample",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "Why do people usually study a sample instead of the whole population?",
+      "prompt": "Why do people usually study a sample instead of the entire population?",
       "choices": [
-        "The population may be too large, or it may be too hard to measure it all.",
+        "The population may be too large, or it may be too difficult to measure it all.",
         "A sample always gives exactly the same result as the population.",
         "The population does not have any data.",
         "A sample does not need an investigative question."
@@ -309,7 +309,7 @@
         "Every study starts with a question."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A sample is useful because it is practical and not because it is perfect.",
+      "distinguisher": "A sample is useful because it is practical rather than because it is perfect.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -334,12 +334,12 @@
       "explanation": "Distances vary from student to student, and you could collect them.",
       "choiceExplanations": [
         "This has one answer that you can look up.",
-        "This is settled by mathematics and not by data.",
+        "This is settled by mathematics rather than by data.",
         "This has one answer on a schedule.",
         "Distances vary from student to student, and you could collect them."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for a question whose answers would differ from one person to the next.",
+      "distinguisher": "Identify a question whose answers would differ from one person to the next.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -353,10 +353,10 @@
       "concept": "context",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "A sample of 80 bus riders in a city waited an average of 11 minutes. Which conclusion is best stated in context?",
+      "prompt": "A sample of 80 bus riders in a city waited an average of 11 minutes. Which of the following conclusions is best stated in context?",
       "choices": [
         "The average was 11.",
-        "Every bus rider in the whole city waits for exactly 11 minutes.",
+        "Every bus rider in the entire city waits for exactly 11 minutes.",
         "The 80 riders waited an average of 11 minutes for a bus.",
         "The sample proves that the buses are late."
       ],
@@ -366,7 +366,7 @@
         "This does not name the group, the variable, or the units.",
         "An average does not describe each person.",
         "It names the group, the variable, and the units, and it claims no more than the data show.",
-        "Nothing here says when the buses were due."
+        "The information provided does not indicate when the buses were due."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Context means who, what, and in which units.",
@@ -385,7 +385,7 @@
       "skill": "formulate-questions",
       "prompt": "A student wants to study screen time. Which change most improves the question “Do kids use screens too much?”",
       "choices": [
-        "Is it bad that kids use screens so much?",
+        "Is it bad that children use screens so much?",
         "How many hours a day do our seventh graders use a phone?",
         "Why are screens so popular?",
         "Do you personally think that you use screens too much each day?"
@@ -421,15 +421,15 @@
         "She should have kept searching for a second result."
       ],
       "correctAnswer": 0,
-      "explanation": "With enough searching, some difference will appear by chance. The question has to come first.",
+      "explanation": "With enough searching, some difference will appear by chance. The question must come first.",
       "choiceExplanations": [
-        "With enough searching, some difference will appear by chance. The question has to come first.",
+        "With enough searching, some difference will appear by chance. The question must come first.",
         "Nothing says that she studied a whole population.",
         "Collecting it is fine. The trouble is how she used it.",
         "This would make the problem worse."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Ask what was decided before the data and what was decided after.",
+      "distinguisher": "Determine what was decided before the data and what was decided after.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -443,7 +443,7 @@
       "concept": "population-and-sample",
       "difficulty": "hard",
       "skill": "collect-data",
-      "prompt": "A company wants to know how long its light bulbs last. It lights 100 bulbs until they burn out. Why would a study of the whole population make no sense here?",
+      "prompt": "A company wants to know how long its light bulbs last. It lights 100 bulbs until they burn out. Why would a study of the entire population make no sense here?",
       "choices": [
         "The bulbs would all last for the same time.",
         "The company does not know how many bulbs it made.",
@@ -451,15 +451,15 @@
         "Testing every bulb would leave none to sell."
       ],
       "correctAnswer": 3,
-      "explanation": "The test destroys the bulb, so the company has to learn from a sample.",
+      "explanation": "The test destroys the bulb, so the company must learn from a sample.",
       "choiceExplanations": [
         "If this were true, no study would be needed, but times vary.",
         "It could count them, and that is not the main problem.",
         "It can, when everyone can be measured.",
-        "The test destroys the bulb, so the company has to learn from a sample."
+        "The test destroys the bulb, so the company must learn from a sample."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think about what happens to a bulb once it has been tested.",
+      "distinguisher": "Consider what happens to a bulb once it has been tested.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -473,7 +473,7 @@
       "concept": "population-and-sample",
       "difficulty": "hard",
       "skill": "collect-data",
-      "prompt": "A school newspaper asks 50 students from the honors classes how much homework they do. The article says, “Students at our school do 3 hours a night.” What is wrong with this claim?",
+      "prompt": "A school newspaper surveys 50 students from the honors classes about how much homework they complete. The article says, “Students at our school do 3 hours a night.” What is the error in this claim?",
       "choices": [
         "Fifty students are not enough to calculate an average.",
         "Homework time is not something that can be measured.",
@@ -481,11 +481,11 @@
         "The article should have given the number of days in the school year."
       ],
       "correctAnswer": 2,
-      "explanation": "Students in honors classes may have more homework than other students, so the sample does not stand for the whole school.",
+      "explanation": "Students in honors classes may have more homework than other students, so the sample does not stand for the entire school.",
       "choiceExplanations": [
         "You can find the average of 50 numbers.",
         "It can be measured in hours.",
-        "Students in honors classes may have more homework than other students, so the sample does not stand for the whole school.",
+        "Students in honors classes may have more homework than other students, so the sample does not stand for the entire school.",
         "This would not fix the claim."
       ],
       "nearMissIndex": 0,

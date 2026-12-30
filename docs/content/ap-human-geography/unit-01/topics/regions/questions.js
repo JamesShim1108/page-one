@@ -5,16 +5,16 @@ export const bank = build("1.7", [
     "three-kinds",
     1,
     "easy",
-    "The area from which people travel to work in a city is which kind of region?",
+    "The area from which people travel to work in a city is which type of region?",
     [
       ["Formal", "The places may have nothing in common except their link to the city."],
-      ["Perceptual", "It depends on real trips and not on opinion."],
+      ["Perceptual", "It depends on real trips rather than on opinion."],
       ["Functional", null],
-      ["Climatic", "Climate has nothing to do with it."],
+      ["Climatic", "Climate is unrelated to it."],
     ],
     "A",
     "The city is the node, and daily trips tie the area to it.",
-    "Look for a center and movement.",
+    "Identify a center and movement.",
   ),
   question(
     "three-kinds",
@@ -39,7 +39,7 @@ export const bank = build("1.7", [
     [
       ["It has its own government with a capital city and laws.", "It has neither."],
       ["It is organized around one airport.", "It has no single center."],
-      ["Every person who lives there does the same kind of job.", "This is not true."],
+      ["Every person who lives there does the same type of job.", "This is not true."],
       ["People disagree about which places belong to it.", null],
     ],
     "B",
@@ -50,7 +50,7 @@ export const bank = build("1.7", [
     "borders",
     1,
     "medium",
-    "On the border between two countries, many people speak both languages and shop on both sides. What does this show about regions?",
+    "On the border between two countries, many people speak both languages and shop on both sides. What does this demonstrate about regions?",
     [
       [
         "Regions cannot be shown on maps, because they have no edges.",
@@ -71,7 +71,7 @@ export const bank = build("1.7", [
     "three-kinds",
     1,
     "medium",
-    "A map shades the whole area where one radio station can be heard. Every spot has the same color. A student calls it a formal region. What is the best correction?",
+    "A map shades the entire area where one radio station can be heard. Every spot has the same color. A student calls it a formal region. What is the best correction?",
     [
       [
         "It is formal, because the color is the same everywhere.",
@@ -79,7 +79,7 @@ export const bank = build("1.7", [
       ],
       [
         "It is perceptual, because people who live there enjoy the same music.",
-        "The area depends on the signal and not on feelings.",
+        "The area depends on the signal rather than on feelings.",
       ],
       ["It is functional, because the station is a center that links the area.", null],
       [
@@ -89,13 +89,13 @@ export const bank = build("1.7", [
     ],
     "A",
     "Take away the station, and nothing holds the area together.",
-    "Ask what would happen if you removed the center.",
+    "Determine what would happen if you removed the center.",
   ),
   question(
     "borders",
     1,
     "medium",
-    "Which statement best shows that regions can overlap?",
+    "Which of the following statements best shows that regions can overlap?",
     [
       [
         "A town is in the state of Texas, in a wheat belt, and in Amarillo’s television market.",
@@ -103,11 +103,11 @@ export const bank = build("1.7", [
       ],
       [
         "A town is in the state of Texas and is not in Oklahoma.",
-        "This shows a border and not an overlap.",
+        "This shows a border rather than an overlap.",
       ],
       [
         "A town has moved from one state to another after a border was changed by law.",
-        "This is a change and not an overlap.",
+        "This is a change rather than an overlap.",
       ],
       [
         "A town has a name that is used in other states.",
@@ -122,7 +122,7 @@ export const bank = build("1.7", [
     "why-regions",
     5,
     "hard",
-    "Which statement is the best criticism of the phrase “African culture”?",
+    "Which of the following statements is the best criticism of the phrase “African culture”?",
     [
       [
         "Africa is a continent, so it is not a region of any kind.",
@@ -137,7 +137,7 @@ export const bank = build("1.7", [
     ],
     "A",
     "A region that is so large hides more variation than it shows.",
-    "Ask what differences disappear at this scale.",
+    "Determine what differences disappear at this scale.",
   ),
   question(
     "why-regions",
@@ -153,7 +153,7 @@ export const bank = build("1.7", [
       ],
       [
         "Use the borders of the Southern states",
-        "This is formal, but it is based on state lines and not on religion.",
+        "This is formal, but it is based on state lines rather than on religion.",
       ],
     ],
     "A",

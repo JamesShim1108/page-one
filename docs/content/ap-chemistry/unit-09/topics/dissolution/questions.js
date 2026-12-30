@@ -23,8 +23,8 @@ export const bank = build("9.6", [
     "Which change makes ΔS of dissolving more positive?",
     [
       ["Water molecules held in place around the ions", "This lowers the entropy."],
-      ["Energy released as heat to the water", "This is about ΔH."],
-      ["Strong attractions in the solid", "This is about ΔH too."],
+      ["Energy released as heat to the water", "This concerns ΔH."],
+      ["Strong attractions in the solid", "This concerns ΔH as well."],
       ["Ions spreading through the solution", null],
     ],
     "A",
@@ -65,7 +65,7 @@ export const bank = build("9.6", [
     "steps",
     6,
     "medium",
-    "Why is it hard to predict the solubility of a salt from its formula alone?",
+    "Why is it difficult to predict the solubility of a salt from its formula alone?",
     [
       ["Most salts do not contain ions.", "All salts do."],
       ["Entropy cannot be measured.", "It can."],
@@ -73,14 +73,14 @@ export const bank = build("9.6", [
       ["Large terms nearly cancel.", null],
     ],
     "B",
-    "A small difference between large numbers is hard to estimate.",
+    "A small difference between large numbers is difficult to estimate.",
     "Add up several large terms with different signs.",
   ),
   question(
     "result",
     6,
     "medium",
-    "ΔG° of dissolving is +50 kJ/mol for salt M and −5 kJ/mol for salt N. Which statement is true?",
+    "ΔG° of dissolving is +50 kJ/mol for salt M and −5 kJ/mol for salt N. Which of the following statements is true?",
     [
       ["M is more soluble, because its ΔG° is larger.", "A positive ΔG° means K < 1."],
       ["N is more soluble, because its Ksp > 1.", null],

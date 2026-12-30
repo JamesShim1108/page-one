@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -278,14 +278,14 @@
       "prompt": "What happens to the water molecule in hydrolysis?",
       "choices": [
         "It is released as a product.",
-        "It stays whole, and it dissolves each of the two monomers.",
+        "It remains whole, and it dissolves each of the two monomers.",
         "It joins the two monomers together.",
         "Its H goes to one monomer, and its OH goes to the other."
       ],
       "correctAnswer": 3,
       "explanation": "The water splits, and each part fills the place where the bond was.",
       "choiceExplanations": [
-        "That happens in dehydration synthesis.",
+        "That occurs in dehydration synthesis.",
         "The water takes part in the reaction and is split.",
         "The bond between them breaks.",
         "The water splits, and each part fills the place where the bond was."
@@ -318,10 +318,10 @@
         "120 amino acids in a row have 119 bonds between them, and each bond releases one water molecule.",
         "There is one fewer bond than there are amino acids.",
         "This adds 1 where you need to subtract 1.",
-        "Each bond releases one water molecule and not two."
+        "Each bond releases one water molecule rather than two."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Count the bonds and not the beads.",
+      "distinguisher": "Count the bonds rather than the beads.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -408,7 +408,7 @@
       "concept": "breaking",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Based on the results, which claim about tube 3 is best supported?",
+      "prompt": "Based on the results, which of the following claims about tube 3 is best supported?",
       "choices": [
         "Boiling removed all of the water that hydrolysis needs.",
         "Boiling changed the enzyme so that it no longer worked.",
@@ -527,7 +527,7 @@
         "This is the number of monomers."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The question asks about this step and not about building the whole chain.",
+      "distinguisher": "The question asks about this step rather than about building the entire chain.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

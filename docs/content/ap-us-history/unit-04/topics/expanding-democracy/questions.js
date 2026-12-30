@@ -101,7 +101,7 @@ export const bank = topicBank("4.7", [
       ],
       [
         "Adams had won the most popular votes, but the Supreme Court awarded the office to Jackson",
-        "The House, and not the Court, chose the president.",
+        "The House, not the Court, chose the president.",
       ],
     ],
     why: "Since no candidate won a majority, the House decided the election, and the appointment of Clay looked like a deal to Jackson's supporters.",
@@ -122,7 +122,7 @@ export const bank = topicBank("4.7", [
         "Turnout increased.",
       ],
       [
-        "It stayed near one-half of the electorate in each election during these years",
+        "It remained near one-half of the electorate in each election during these years",
         "Turnout changed dramatically.",
       ],
       [
@@ -156,7 +156,7 @@ export const bank = topicBank("4.7", [
         "Territorial elections continued.",
       ],
     ],
-    why: "As white men gained the vote, states such as Pennsylvania took it from free Black men, and women and American Indians stayed outside.",
+    why: "As white men gained the vote, states such as Pennsylvania took it from free Black men, and women and American Indians remained outside.",
     d: "The federal ban choice is close because Congress did set some rules for territories, but voting rights were set by the states.",
   },
   {
@@ -250,7 +250,7 @@ export const bank = topicBank("4.7", [
     wrong: [
       [
         "He was an elected official who helped to write the state constitutions of the 1820s",
-        "He was a visitor from France and not an American official.",
+        "He was a visitor from France rather than an American official.",
       ],
       [
         "He was a former president who had directed the changes in suffrage after 1800",
@@ -262,7 +262,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "An observer from another society could notice patterns that Americans took for granted, though his account reflects his own point of view.",
-    d: "The official choice is close because he wrote about politics, but he was a French visitor and not a participant in American government.",
+    d: "The official choice is close because he wrote about politics, but he was a French visitor rather than a participant in American government.",
     stim: excerpts.tocquevilleSuffrage,
   },
   {

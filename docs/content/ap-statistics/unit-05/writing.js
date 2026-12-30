@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Read a regression printout, use the line, and judge it.",
     kind: "Practices 3 and 4",
     prompt:
-      "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are made up for practice.)",
+      "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are hypothetical.)",
     blocks: [
       table(
         "Cups sold and temperature",
@@ -39,7 +39,7 @@ export const writingQuizzes = [
         points: [
           [
             "Slope",
-            "Earn the point for saying that the number goes down by 1.9 cups for each additional degree.",
+            "Earn the point for saying that the number decreases by 1.9 cups for each additional degree.",
           ],
           [
             "Prediction",
@@ -47,7 +47,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "For each additional degree Fahrenheit, the predicted number of cups sold goes down by 1.9.",
+          "For each additional degree Fahrenheit, the predicted number of cups sold decreases by 1.9.",
         review: ["5.5", "slope", "Slope and intercept in words"],
       },
       {
@@ -125,7 +125,7 @@ export const writingQuizzes = [
       "In (d), you could say “fairly strong.” The sign and the word “linear” matter more.",
     errors: [
       "Giving r = 0.9. The slope is negative, so r is negative.",
-      "Leaving out “predicted” in (b).",
+      "Omitting “predicted” in (b).",
       "Subtracting in the wrong order in (c). It is observed minus predicted.",
       "Using r or r² as the reason in (f). The residual plot is the evidence for the form.",
     ],
@@ -135,7 +135,7 @@ export const writingQuizzes = [
     headline: "Compare two studies of the same question.",
     kind: "Practices 1 to 4",
     prompt:
-      "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are made up for practice.)",
+      "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are hypothetical.)",
     parts: [
       {
         id: "a",

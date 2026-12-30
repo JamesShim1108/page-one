@@ -104,7 +104,7 @@ export const bank = build("8.6", [
     ],
     "A",
     "CH₃COO⁻ is the conjugate base of a weak acid.",
-    "Look for the conjugate base of a weak acid.",
+    "Identify the conjugate base of a weak acid.",
   ),
   question(
     "opposites",

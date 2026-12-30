@@ -75,7 +75,7 @@ export const writingQuizzes = [
     errors: [
       "Stopping at −20/9 in part (b). You have to divide by dx/dt once more.",
       "Saying only “x′ = 0” in part (c). Show that y′ is not 0.",
-      "Leaving out the starting point in part (d).",
+      "Omitting the starting point in part (d).",
       "Finding the length of the displacement, √(9 + 324), in part (e).",
     ],
   }),
@@ -163,7 +163,7 @@ export const writingQuizzes = [
       "In (b), the region is symmetric about the y-axis, so the area is also ∫[π/6, π/2] ((2 + 2sin θ)² − 9) dθ.",
     errors: [
       "Writing (2 + 2sin θ − 3)² in part (b). Square each radius first.",
-      "Leaving out the factor of 1/2.",
+      "Omitting the factor of 1/2.",
       "Using dr/dθ = 2 as the slope in part (c).",
       "Writing “dr/dθ < 0” in part (d) without saying that r is positive.",
     ],

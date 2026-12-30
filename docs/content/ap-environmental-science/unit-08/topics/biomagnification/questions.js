@@ -21,14 +21,14 @@ export const bank = build("8.8", [
     "easy",
     "What is biomagnification?",
     [
-      ["The growth of an animal as it gets older", "This is growth."],
+      ["The growth of an animal as it becomes older", "This is growth."],
       ["The rise in a substance from one trophic level to the next", null],
       ["The buildup of a substance in one animal over time", "This is bioaccumulation."],
       ["The spread of a species to new places", "This is migration or invasion."],
     ],
     "A",
     "Each predator eats many prey and keeps the substance from all of them.",
-    "Think of a food chain.",
+    "Consider a food chain.",
   ),
   question(
     "two",
@@ -42,14 +42,14 @@ export const bank = build("8.8", [
       ["The buildup of a substance in one organism", null],
     ],
     "C",
-    "The organism takes in the substance faster than it can get rid of it.",
+    "The organism absorbs the substance faster than it can eliminate it.",
     "“Accumulate” means to collect.",
   ),
   question(
     "two",
     1,
     "medium",
-    "A 12-year-old bass has more mercury than a 2-year-old bass from the same lake. What does this show?",
+    "A 12-year-old bass has more mercury than a 2-year-old bass from the same lake. What does this demonstrate?",
     [
       ["Bioaccumulation, because it built up over time", null],
       [
@@ -57,10 +57,7 @@ export const bank = build("8.8", [
         "Two fish of the same species do not form a food chain.",
       ],
       ["Eutrophication, because the lake has nutrients", "Mercury is not a nutrient."],
-      [
-        "Acidification, because the older fish is sour",
-        "This has nothing to do with acid.",
-      ],
+      ["Acidification, because the older fish is sour", "This is unrelated to acid."],
     ],
     "B",
     "The older fish has eaten contaminated food for more years.",
@@ -141,11 +138,11 @@ export const bank = build("8.8", [
     "two",
     4,
     "hard",
-    "A scientist thinks that a new chemical biomagnifies in a marsh. Which result would show that this is wrong?",
+    "A scientist thinks that a new chemical biomagnifies in a marsh. Which result would refute this hypothesis?",
     [
       ["The level is the same in grass, mice, and hawks.", null],
       ["The level in hawks is ten times the level in mice.", "This supports the idea."],
-      ["The level in mice is higher than in grass.", "This supports the idea too."],
+      ["The level in mice is higher than in grass.", "This supports the idea as well."],
       [
         "The chemical is found in every organism.",
         "This could be true if it biomagnifies.",

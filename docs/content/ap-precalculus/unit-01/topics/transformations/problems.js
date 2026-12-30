@@ -476,7 +476,7 @@ export const problems = [
           parentId === "sqrt"
             ? `The horizontal translation by ${unitsText(h)} moves the starting point of the domain from 0 to ${num(h)}, so the domain of g is ${domain}.`
             : `A horizontal translation does not change the domain of f, which is all real numbers, so the domain of g is ${domain}.`,
-          `For f, the output values are at least 0. Multiplying by ${num(a)} gives ${a > 0 ? "values at least 0" : "values at most 0"}, and ${k > 0 ? `adding ${k}` : `subtracting ${-k}`} gives ${a > 0 ? `values at least ${num(k)}` : `values at most ${num(k)}`}. So the range of g is ${range}.`,
+          `For f, the output values are at least 0. Multiplying by ${num(a)} gives ${a > 0 ? "values at least 0" : "values at most 0"}, and ${k > 0 ? `adding ${k}` : `subtracting ${-k}`} gives ${a > 0 ? `values at least ${num(k)}` : `values at most ${num(k)}`}. Therefore, the range of g is ${range}.`,
           `Written out, g(x) = ${text}.`,
         ],
         data: { parentId, spec: { a, h, k }, domain, range },

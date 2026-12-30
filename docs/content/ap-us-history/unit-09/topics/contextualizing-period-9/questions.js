@@ -78,7 +78,7 @@ export const bank = topicBank("9.1", [
       ["Ronald Reagan’s tax cut of 1981", "This was a result of the election."],
     ],
     "Each of these came before the election and helps to explain it.",
-    "The tax cut choice is close because it is tied to Reagan, but it is an effect and not context.",
+    "The tax cut choice is close because it is tied to Reagan, but it is an effect rather than context.",
     { kc: ["KC-9.1.I"] },
   ),
   mc(
@@ -129,7 +129,7 @@ export const bank = topicBank("9.1", [
     [
       [
         "Computers had filled whole rooms in the 1950s",
-        "This was before the period and not in homes.",
+        "This was before the period rather than in homes.",
       ],
       [
         "Some companies made large profits in the 1990s",

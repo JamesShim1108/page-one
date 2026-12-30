@@ -73,7 +73,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "It is the smallest number of people that a business or service needs in order to stay open.",
+          "It is the smallest number of people that a business or service needs in order to remain open.",
         review: ["6.4", "places", "How far apart? Central places"],
       },
       {
@@ -108,7 +108,7 @@ export const writingQuizzes = [
         points: [
           [
             "Limitation",
-            "Earn the point for something that the theory leaves out, such as rivers, mountains, highways, history, or online shopping.",
+            "Earn the point for something that the theory omits, such as rivers, mountains, highways, history, or online shopping.",
           ],
         ],
         answer:
@@ -122,7 +122,7 @@ export const writingQuizzes = [
       "Giving no numbers in (b), though the question asks for data.",
       "Mixing up threshold and range. Threshold is counted in people, and range is measured as a distance.",
       "Writing “primate cities are bad” in (c) without saying what other regions lose.",
-      "Leaving out one half of the gravity model. It uses both size and distance.",
+      "Omitting one half of the gravity model. It uses both size and distance.",
     ],
   }),
   frq(6, 2, {
@@ -194,7 +194,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The city would require builders to offer some of the new homes at lower prices. Some long-time residents could then stay in the neighborhood.",
+          "The city would require builders to offer some of the new homes at lower prices. Some long-time residents could then remain in the neighborhood.",
         review: ["6.10", "renewal", "When money comes back"],
       },
       {
@@ -220,7 +220,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "A river may run through six towns, each with its own government and budget. If one of them refuses to stop polluting it, the others cannot force it to, and the river stays dirty.",
+          "A river may run through six towns, each with its own government and budget. If one of them refuses to stop polluting it, the others cannot force it to, and the river remains dirty.",
         review: ["6.10", "government", "Too many governments"],
       },
     ],

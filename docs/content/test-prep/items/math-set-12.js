@@ -164,7 +164,10 @@ export const items = [
       ["4.50v < 54", "For these values of v, paying for each visit costs less."],
       ["54v > 4.50", "The price of the pass does not depend on the number of visits."],
       ["4.50v > 54", null],
-      ["v + 4.50 > 54", "The cost of v visits is 4.50 times v and not 4.50 more than v."],
+      [
+        "v + 4.50 > 54",
+        "The cost of v visits is 4.50 times v rather than 4.50 more than v.",
+      ],
     ],
     near: "A",
     // Tested with 20 visits and with 5 visits: true for 20 and false for 5.
@@ -502,7 +505,7 @@ export const items = [
     near: "B",
     values: ["(12 + 4) * (9 + 4)", ["108", "14 * 11", "208", "432"]],
     explanation:
-      "The path adds 2 feet at each end, so the whole region is 16 feet by 13 feet, and 16(13) = 208.",
+      "The path adds 2 feet at each end, so the entire region is 16 feet by 13 feet, and 16(13) = 208.",
   }),
   typed("039", "right-triangles-trig", "medium", {
     stem: "In triangle ABC, angle B is a right angle, AB = 20, and tan A = 0.75. What is the length of AC?",

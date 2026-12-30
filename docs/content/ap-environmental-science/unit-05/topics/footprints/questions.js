@@ -28,13 +28,13 @@ export const bank = build("5.11", [
         "The size of the shoes that a person buys",
         "“Footprint” is a comparison and is not about shoes.",
       ],
-      ["The area needed to supply resources and take in waste", null],
+      ["The area needed to supply resources and absorb waste", null],
       ["The number of species that live in a country", "This is species richness."],
       ["The height of a country above the sea", "This is elevation."],
     ],
     "C",
     "It combines land and water for food, wood, buildings, and the absorption of waste.",
-    "What do people take from the land, and what do they give back?",
+    "What do people take from the land, and what do they return?",
   ),
   question(
     "measure",
@@ -91,7 +91,7 @@ export const bank = build("5.11", [
     ],
     "D",
     "A bus carries many people on the fuel that a few cars would use, and it needs less road.",
-    "Look for the choice that uses less energy and land.",
+    "Identify the choice that uses less energy and land.",
   ),
   question(
     "compare",
@@ -122,7 +122,7 @@ export const bank = build("5.11", [
     ],
     "A",
     "Cavo’s footprint is 5.0 ha per person, and its biocapacity is 14.0.",
-    "Look for a row where the last number is the larger one.",
+    "Identify a row where the last number is the larger one.",
     nations,
   ),
   question(

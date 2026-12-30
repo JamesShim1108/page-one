@@ -18,7 +18,7 @@ export const lesson = build("8.6", {
       "Many ways to get by",
       [
         table(
-          "A drought in one field (made up for practice)",
+          "A drought in one field (hypothetical data)",
           ["Species planted", "Biomass lost"],
           [
             ["1", "78%"],

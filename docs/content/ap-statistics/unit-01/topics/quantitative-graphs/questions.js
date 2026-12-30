@@ -54,7 +54,7 @@ export const bank = build("1.5", [
     ],
     "C",
     "The bins cover the number line with no space between them.",
-    "Think about what is on the horizontal axis.",
+    "Consider what is on the horizontal axis.",
   ),
   question(
     "every-value",
@@ -68,7 +68,7 @@ export const bank = build("1.5", [
       ["4 puppies that weigh 2 kilograms", "Each leaf is one puppy."],
     ],
     "B",
-    "The key tells you where the decimal point goes.",
+    "The key indicates where the decimal point goes.",
     "Always read the key first.",
     stems,
   ),
@@ -114,7 +114,7 @@ export const bank = build("1.5", [
     "histograms",
     4,
     "medium",
-    "What can you NOT find from this histogram?",
+    "What can NOT be determined from this histogram?",
     [
       ["The number of swimmers in the race", "Add the heights of the bars."],
       ["The bin with the most swimmers", "It is the tallest bar."],
@@ -139,7 +139,7 @@ export const bank = build("1.5", [
     ],
     "D",
     "With two bars, you cannot see peaks, tails, or gaps.",
-    "Ask what you could say about the shape from two bars.",
+    "Determine what you could say about the shape from two bars.",
   ),
   question(
     "bin-width",

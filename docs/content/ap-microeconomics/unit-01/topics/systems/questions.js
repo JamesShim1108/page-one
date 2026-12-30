@@ -34,7 +34,7 @@ export const bank = build("1.2", [
       ["The government, through a central plan", null],
     ],
     "A",
-    "A command economy allocates resources by orders and not by prices.",
+    "A command economy allocates resources by orders rather than by prices.",
     "Someone gives the commands.",
   ),
   question(
@@ -69,7 +69,7 @@ export const bank = build("1.2", [
       ["It leads some buyers to switch and some growers to plant more.", null],
       [
         "It has no effect until the government announces it.",
-        "Nobody has to announce a price.",
+        "Nobody must announce a price.",
       ],
     ],
     "A",
@@ -104,7 +104,7 @@ export const bank = build("1.2", [
     "questions",
     1,
     "medium",
-    "In one country, most firms are private, prices are free, and the state runs schools and railways. What kind of economy is it?",
+    "In one country, most firms are private, prices are free, and the state runs schools and railways. What type of economy is it?",
     [
       [
         "A market economy, because most firms are private",
@@ -113,7 +113,7 @@ export const bank = build("1.2", [
       ["A mixed economy, because it uses both methods", null],
       [
         "A traditional economy, because it has schools",
-        "Schools have nothing to do with this label.",
+        "Schools are unrelated to this label.",
       ],
       [
         "A command economy, because the state runs the railways",
@@ -128,7 +128,7 @@ export const bank = build("1.2", [
     "prices",
     1,
     "medium",
-    "A city has 500 free camping spots and gives them out by lottery. Which question has the city answered without prices?",
+    "A city has 500 free campsites and allocates them by lottery. Which question has the city answered without prices?",
     [
       ["What to produce", "The spots are already there."],
       ["How to produce it", "Nothing is said about how the spots are made."],

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Aquatic and Terrestrial Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+    "description": "Trace pollutants through water, soil, food chains, and human populations, and interpret dose-response curves.",
     "quizzes": [
       {
         "id": "apes-8-practice",
@@ -291,7 +291,7 @@
       "skill": "concept-explanation",
       "prompt": "What is biomagnification?",
       "choices": [
-        "The growth of an animal as it gets older",
+        "The growth of an animal as it becomes older",
         "The rise in a substance from one trophic level to the next",
         "The buildup of a substance in one animal over time",
         "The spread of a species to new places"
@@ -305,7 +305,7 @@
         "This is migration or invasion."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of a food chain.",
+      "distinguisher": "Consider a food chain.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -327,12 +327,12 @@
         "The buildup of a substance in one organism"
       ],
       "correctAnswer": 3,
-      "explanation": "The organism takes in the substance faster than it can get rid of it.",
+      "explanation": "The organism absorbs the substance faster than it can eliminate it.",
       "choiceExplanations": [
         "It is a gain.",
         "This is biomagnification.",
         "Ecologists call this species richness.",
-        "The organism takes in the substance faster than it can get rid of it."
+        "The organism absorbs the substance faster than it can eliminate it."
       ],
       "nearMissIndex": 2,
       "distinguisher": "“Accumulate” means to collect.",
@@ -349,7 +349,7 @@
       "concept": "two",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "A 12-year-old bass has more mercury than a 2-year-old bass from the same lake. What does this show?",
+      "prompt": "A 12-year-old bass has more mercury than a 2-year-old bass from the same lake. What does this demonstrate?",
       "choices": [
         "Bioaccumulation, because it built up over time",
         "Biomagnification, because bass are predators",
@@ -362,7 +362,7 @@
         "The older fish has eaten contaminated food for more years.",
         "Two fish of the same species do not form a food chain.",
         "Mercury is not a nutrient.",
-        "This has nothing to do with acid."
+        "This is unrelated to acid."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Is this about one animal over time or about a chain?",
@@ -563,7 +563,7 @@
       "concept": "two",
       "difficulty": "hard",
       "skill": "scientific-experiments",
-      "prompt": "A scientist thinks that a new chemical biomagnifies in a marsh. Which result would show that this is wrong?",
+      "prompt": "A scientist thinks that a new chemical biomagnifies in a marsh. Which result would refute this hypothesis?",
       "choices": [
         "The level is the same in grass, mice, and hawks.",
         "The level in hawks is ten times the level in mice.",
@@ -575,7 +575,7 @@
       "choiceExplanations": [
         "If the chemical biomagnified, its level would rise from grass to mice to hawks.",
         "This supports the idea.",
-        "This supports the idea too.",
+        "This supports the idea as well.",
         "This could be true if it biomagnifies."
       ],
       "nearMissIndex": 3,

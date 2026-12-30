@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cell Communication and Cell Cycle",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "description": "Trace signals from reception to cellular response, examine how feedback maintains homeostasis, and explain how the cell cycle is carried out and regulated.",
     "quizzes": [
       {
         "id": "bio-4-practice",
@@ -235,11 +235,11 @@
       "choiceExplanations": [
         "A checkpoint can only slow a cell down.",
         "The cell goes on only if conditions have been met. Otherwise, it stops and repairs the problem.",
-        "This happens in meiosis.",
+        "This occurs in meiosis.",
         "Water is not what is checked."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of a guard at a gate and not of an engine.",
+      "distinguisher": "Think of a guard at a gate rather than of an engine.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -269,7 +269,7 @@
         "If one chromosome were not attached, one new cell would get too many and the other too few."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what has to be true just before the chromatids are pulled apart.",
+      "distinguisher": "Determine what has to be true just before the chromatids are pulled apart.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -367,7 +367,7 @@
         "Its amount is steady, but it needs a partner."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Having the kinase is not enough. Ask when it has the most partners.",
+      "distinguisher": "Having the kinase is not enough. Determine when it has the most partners.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -435,7 +435,7 @@
         "It would lose many genes."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask what is best for the whole organism and not for the one cell.",
+      "distinguisher": "Determine what is best for the entire organism rather than for the one cell.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -449,7 +449,7 @@
       "concept": "failure",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "In some tumors, both copies of the gene for p53 are broken. Why does this help the tumor to grow?",
+      "prompt": "In some tumors, both copies of the gene for p53 are nonfunctional. Why does this promote tumor growth?",
       "choices": [
         "p53 normally makes the cell divide, and now it does so faster.",
         "p53 normally carries food to the cell, and now the cell needs less.",
@@ -459,13 +459,13 @@
       "correctAnswer": 3,
       "explanation": "p53 stops the cycle when DNA is damaged, or starts apoptosis. Without it, damaged cells go on dividing.",
       "choiceExplanations": [
-        "p53 is a brake and not an engine.",
+        "p53 is a brake rather than an engine.",
         "p53 does not carry food.",
         "It is a protein that has lost its job.",
         "p53 stops the cycle when DNA is damaged, or starts apoptosis. Without it, damaged cells go on dividing."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "A tumor suppressor does what its name says. Ask what is lost when it is gone.",
+      "distinguisher": "A tumor suppressor does what its name says. Determine what is lost when it is gone.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -489,13 +489,13 @@
       "correctAnswer": 1,
       "explanation": "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
       "choiceExplanations": [
-        "Protein X stays high, so it is not missing.",
+        "Protein X remains high, so it is not missing.",
         "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
         "Nothing suggests that one replaces the other.",
-        "There would be more kinase activity and not less."
+        "There would be more kinase activity rather than less."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what the drop from 100 to 3 normally does to protein Y.",
+      "distinguisher": "Determine what the drop from 100 to 3 normally does to protein Y.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -547,7 +547,7 @@
       "concept": "failure",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A drug holds spindle fibers in place so that chromatids cannot separate. In a trial, many tumor cells stopped in M and then died. Which explanation fits best?",
+      "prompt": "A drug holds spindle fibers in place so that chromatids cannot separate. In a trial, many tumor cells stopped in M and then died. Which explanation is most appropriate?",
       "choices": [
         "The drug damaged the DNA, so the cells stopped before they copied it.",
         "The drug removed the cells’ receptors, so they no longer got a signal to divide.",

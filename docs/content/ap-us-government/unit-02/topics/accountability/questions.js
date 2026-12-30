@@ -20,7 +20,7 @@ export const bank = build("2.14", [
     "What is congressional oversight?",
     [
       ["The power of the president to veto bills", "This is a check on Congress."],
-      ["The power of courts to review laws", "Courts, and not Congress, do this."],
+      ["The power of courts to review laws", "Courts, not Congress, do this."],
       ["The review by Congress of what agencies do", null],
       [
         "The right of voters to remove a senator early",
@@ -40,11 +40,11 @@ export const bank = build("2.14", [
       ["A committee cuts an agency’s budget.", null],
       ["A president dismisses a secretary.", "This is a power of the president."],
       ["A judge strikes down a rule.", "This is judicial review."],
-      ["A senator filibusters a nominee.", "This is about debate."],
+      ["A senator filibusters a nominee.", "This concerns debate."],
     ],
     "C",
     "Money is one of the strongest tools that Congress has.",
-    "Look for money.",
+    "Identify money.",
   ),
   question(
     "president",
@@ -73,7 +73,7 @@ export const bank = build("2.14", [
       ["The law was repealed in Year 4.", "Inspections rose in that year."],
     ],
     "C",
-    "The money stayed about the same, but inspections fell by more than half under a new president.",
+    "The money remained about the same, but inspections fell by more than half under a new president.",
     "What changed between Year 4 and Year 6, and what did not?",
     agency,
   ),
@@ -108,14 +108,11 @@ export const bank = build("2.14", [
       ["It lets agencies spend money without telling anyone.", "It prevents this."],
       ["It allows any citizen to cancel a program.", "It gives no such power."],
       ["It takes staff time to document each step.", null],
-      [
-        "It moves the program to the courts.",
-        "It takes place inside the executive branch.",
-      ],
+      ["It moves the program to the courts.", "It occurs inside the executive branch."],
     ],
     "A",
     "Reports and reviews protect public money, and they use hours that could go to the work itself.",
-    "Think of the cost of careful record keeping.",
+    "Consider the cost of careful record keeping.",
   ),
   question(
     "congress",
@@ -139,7 +136,7 @@ export const bank = build("2.14", [
     ],
     "A",
     "If Congress denies money or changes an agency’s job, the president loses a way to carry out a plan.",
-    "Ask how a president turns an idea into action.",
+    "Determine how a president turns an idea into action.",
   ),
   question(
     "president",
@@ -153,7 +150,7 @@ export const bank = build("2.14", [
       ],
       ["Presidents name their leaders, and Congress approves their budgets.", null],
       [
-        "Agencies write rules, and companies have to follow the rules.",
+        "Agencies write rules, and companies must follow the rules.",
         "This shows their power over others.",
       ],
       [

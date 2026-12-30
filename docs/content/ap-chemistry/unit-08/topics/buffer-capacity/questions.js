@@ -69,19 +69,19 @@ export const bank = build("8.10", [
     "Water is added to a buffer until its volume doubles. What happens?",
     [
       [
-        "The pH falls by 1, and the capacity stays the same.",
+        "The pH falls by 1, and the capacity remains the same.",
         "The ratio does not change.",
       ],
       [
         "The pH and the capacity of each liter both rise.",
         "Dilution does not add HA or A⁻.",
       ],
-      ["The pH stays the same, and each liter has less capacity.", null],
+      ["The pH remains the same, and each liter has less capacity.", null],
       ["The pH becomes 7.", "The buffer still sets the pH."],
     ],
     "D",
     "The ratio is the same, but both concentrations are halved.",
-    "Look at the ratio, and then at the amounts.",
+    "Consider the ratio, and then at the amounts.",
   ),
   question(
     "amount",
@@ -102,7 +102,7 @@ export const bank = build("8.10", [
     "amount",
     2,
     "medium",
-    "How can you make a buffer with the same pH as another one but with a larger capacity?",
+    "How can a buffer be prepared with the same pH as another buffer but with a greater capacity?",
     [
       ["Add more HA only", "This changes the ratio."],
       ["Raise both by the same factor", null],
@@ -110,7 +110,7 @@ export const bank = build("8.10", [
       ["Add water", "This makes the capacity of each liter smaller."],
     ],
     "A",
-    "The ratio stays the same, and there is more of both.",
+    "The ratio remains the same, and there is more of both.",
     "Keep the ratio, and raise the amounts.",
   ),
   question(

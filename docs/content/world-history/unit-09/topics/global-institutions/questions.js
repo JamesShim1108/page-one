@@ -35,7 +35,7 @@ export const bank = {
       concept: "international",
       difficulty: "Core",
       skill: "developments",
-      prompt: "The main purpose of the World Trade Organization is to",
+      prompt: "The primary purpose of the World Trade Organization is to",
       choices: [
         "set trade rules and settle trade disputes",
         "send peacekeepers to war zones around the world",
@@ -112,7 +112,8 @@ export const bank = {
       concept: "regional",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about regional organizations is most defensible?",
+      prompt:
+        "Which of the following claims about regional organizations is most defensible?",
       choices: [
         "Members traded some control for cooperation",
         "They eliminated their members' national governments",
@@ -253,7 +254,8 @@ export const bank = {
       concept: "regional",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "The passage best supports which claim about organizations after 1950?",
+      prompt:
+        "The passage best supports which of the following claims about organizations after 1950?",
       choices: [
         "Regional cooperation spread to many parts of the world",
         "Only Europe formed regional organizations",

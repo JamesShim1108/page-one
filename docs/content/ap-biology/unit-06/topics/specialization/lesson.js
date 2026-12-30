@@ -19,7 +19,7 @@ export const lesson = build("6.6", {
       [
         "Think of your genome as a library that every cell owns in full. A red blood cell in the making reads the books on hemoglobin. A pancreas cell reads the ones on insulin. Both read the ones on glycolysis.",
         table(
-          "mRNA from three genes (made up for practice)",
+          "mRNA from three genes (hypothetical data)",
           ["Gene", "Future red blood cells", "Pancreas cells", "Nerve cells"],
           [
             ["1", "high", "none", "none"],

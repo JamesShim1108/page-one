@@ -28,13 +28,13 @@ export const bank = topicBank("9.6", [
     "q02",
     "war-on-terror",
     "1.B",
-    "The main reason that the Bush administration gave for the invasion of Iraq in 2003 was that Iraq",
+    "The primary reason that the Bush administration gave for the invasion of Iraq in 2003 was that Iraq",
     3,
     "was hiding weapons of mass destruction",
     [
       [
         "had attacked Israel that year",
-        "Iraq had fired missiles at Israel in 1991 and not in 2003.",
+        "Iraq had fired missiles at Israel in 1991 rather than in 2003.",
       ],
       [
         "had carried out the attacks of September 11 by itself",
@@ -119,14 +119,14 @@ export const bank = topicBank("9.6", [
     0,
     "how quickly to reduce the use of coal, oil, and gas",
     [
-      ["whether the nation should return to the gold standard", "This is about money."],
+      ["whether the nation should return to the gold standard", "This concerns money."],
       ["whether to give the national parks to the states", "This is a separate debate."],
       [
         "how to divide the lands of the West among railroads and farmers",
         "This belonged to the 1800s.",
       ],
     ],
-    "Scientists have found that burning these fuels is the main cause of recent warming.",
+    "Scientists have found that burning these fuels is the primary cause of recent warming.",
     "The national parks choice is close because it is also about the environment, but it is not about climate.",
     { kc: ["KC-9.3.II.C"] },
   ),
@@ -148,7 +148,7 @@ export const bank = topicBank("9.6", [
         "Fighting had gone on for years.",
       ],
     ],
-    "Troops stayed in Afghanistan until 2021, which made it the longest American war up to that time.",
+    "Troops remained in Afghanistan until 2021, which made it the longest American war up to that time.",
     "The more power choice is close because the power of the president was part of the debate, but the wars led many people to want limits.",
     { r: "causation" },
   ),
@@ -181,7 +181,7 @@ export const bank = topicBank("9.6", [
     [
       [
         "the religion of Islam and all who follow it",
-        "He says that Muslims are friends and not enemies.",
+        "He says that Muslims are friends rather than enemies.",
       ],
       ["the nation of Iraq", "Iraq is not named in the excerpt."],
       [

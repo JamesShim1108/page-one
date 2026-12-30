@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 18–22%",
   status: "ready",
   description:
-    "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "Explain boiling points, gas behavior, solutions, and color through intermolecular forces, particle motion, and the absorption of light.",
   quizzes: [
     {
       id: "chem-3-practice",

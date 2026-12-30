@@ -19,7 +19,7 @@ export const lesson = build("2.1", {
       [
         "A two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell.",
         table(
-          "Grade and favorite lunch of 200 students (made up for practice)",
+          "Grade and favorite lunch of 200 students (hypothetical data)",
           ["Grade", "Pizza", "Salad", "Total"],
           [
             ["9th", "84", "36", "120"],

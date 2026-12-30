@@ -9,7 +9,7 @@ export const bank = topicBank("3.5", [
     s: "war-begins",
     sub: "1.A",
     kc: ["KC-3.1.II.E"],
-    q: "The first armed fighting of the Revolutionary War took place in April 1775 at",
+    q: "The first armed fighting of the Revolutionary War occurred in April 1775 at",
     right:
       "Lexington and Concord, Massachusetts, where militia clashed with British troops",
     at: 3,
@@ -24,7 +24,7 @@ export const bank = topicBank("3.5", [
       ],
       [
         "Trenton, New Jersey, where Washington surprised German soldiers hired by Britain",
-        "Trenton took place at the end of 1776.",
+        "Trenton occurred at the end of 1776.",
       ],
     ],
     why: "British troops marching to seize colonial military supplies met militia at Lexington and Concord, and the shooting began the war.",
@@ -63,7 +63,7 @@ export const bank = topicBank("3.5", [
     kc: ["KC-3.1.II.E"],
     q: "Which of the following best describes the Loyalists during the American Revolution?",
     right:
-      "Colonists who stayed faithful to the Crown, a substantial minority whose presence made the war partly a civil war",
+      "Colonists who remained faithful to the Crown, a substantial minority whose presence made the war partly a civil war",
     at: 1,
     wrong: [
       [
@@ -143,12 +143,12 @@ export const bank = topicBank("3.5", [
     kc: ["KC-3.1.II.E"],
     q: "Which of the following best explains why Britain, despite its military and financial advantages, did not defeat the Patriots?",
     right:
-      "The distance from home, the size of the colonies, and limited colonial support made it hard to hold territory",
+      "The distance from home, the size of the colonies, and limited colonial support made it difficult to hold territory",
     at: 3,
     wrong: [
       [
         "Britain's navy was destroyed in the first year of the war, and it could not ship troops to North America",
-        "The British navy stayed powerful and transported armies across the Atlantic.",
+        "The British navy remained powerful and transported armies across the Atlantic.",
       ],
       [
         "Most colonists supported the Patriot cause and took up arms, so no Loyalists remained in the colonies",
@@ -286,15 +286,15 @@ export const bank = topicBank("3.5", [
       ],
       [
         "Patriot militia in Massachusetts gathered at Lexington and Concord in April 1775",
-        "This shows colonial effort and not European help.",
+        "This shows colonial effort rather than European help.",
       ],
       [
         "The Declaration of Independence listed grievances against the king and Parliament in July 1776",
-        "This is a statement of colonial ideas and not evidence of European help.",
+        "This is a statement of colonial ideas rather than evidence of European help.",
       ],
     ],
     why: "French naval power cut the British off by sea at Yorktown, which is direct evidence of an ally's contribution to the victory.",
-    d: "The Valley Forge choice is close because it was part of the war, but it shows American endurance and not foreign help.",
+    d: "The Valley Forge choice is close because it was part of the war, but it shows American endurance rather than foreign help.",
     stim: excerpts.originalRevolutionTable,
   },
 ]);

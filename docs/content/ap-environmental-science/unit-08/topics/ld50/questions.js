@@ -27,7 +27,7 @@ export const bank = build("8.12", [
       ["The dose that kills half of a population", null],
       [
         "The dose that is given each day for 50 days",
-        "The number is a percent and not a time.",
+        "The number is a percent rather than a time.",
       ],
       ["The dose that kills an animal of 50 kg", "The number does not refer to mass."],
     ],
@@ -106,16 +106,16 @@ export const bank = build("8.12", [
     "medium",
     "Why is LD₅₀ given per kilogram of body mass?",
     [
-      ["Heavy animals never die from any kind of poison.", "They can, at a higher dose."],
+      ["Heavy animals never die from any type of poison.", "They can, at a higher dose."],
       ["Larger animals can stand larger doses.", null],
       ["Poison is sold by the kilogram.", "This is not the reason either."],
       [
         "Rats are always weighed in kilograms.",
-        "The unit of the scale does not matter here.",
+        "The unit of the scale is not relevant here.",
       ],
     ],
     "A",
-    "Dividing by mass lets scientists compare animals of different sizes.",
+    "Dividing by mass allows scientists to compare animals of different sizes.",
     "Would the same pill affect a mouse and a horse in the same way?",
   ),
   question(

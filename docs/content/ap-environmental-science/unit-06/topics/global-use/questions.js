@@ -34,7 +34,7 @@ export const bank = build("6.2", [
     ],
     "A",
     "Fossil fuels supply about four fifths of the energy that people use.",
-    "Think of what runs cars, factories, and most power plants.",
+    "Consider what runs cars, factories, and most power plants.",
   ),
   question(
     "who",
@@ -45,7 +45,7 @@ export const bank = build("6.2", [
       ["It falls, because machines save people so much work.", "Machines need energy."],
       ["It shifts entirely to wood.", "Countries use less wood as they develop."],
       [
-        "It stays the same for many years and then falls.",
+        "It remains the same for many years and then falls.",
         "Industry and transport need more energy.",
       ],
       ["It rises, and more of it comes from fossil fuels.", null],
@@ -93,7 +93,7 @@ export const bank = build("6.2", [
     "medium",
     "What was the percent change in Esto’s energy use from 2010 to 2020?",
     [
-      ["9%", "This is the difference in EJ and not a percent."],
+      ["9%", "This is the difference in EJ rather than a percent."],
       ["43%", "This divides by the later value, 21."],
       ["175%", "21 is 175% of 12, but the increase is 75%."],
       ["75%", null],

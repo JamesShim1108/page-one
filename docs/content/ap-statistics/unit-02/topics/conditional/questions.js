@@ -97,7 +97,7 @@ export const bank = build("2.6", [
     "tree",
     3,
     "medium",
-    "Machine 1 makes 70% of a factory’s bolts, and 2% of them are bad. Machine 2 makes the rest, and 5% of them are bad. What is the probability that a random bolt is bad?",
+    "Machine 1 produces 70% of a factory’s bolts, and 2% of them are defective. Machine 2 produces the rest, and 5% of them are defective. What is the probability that a randomly selected bolt is defective?",
     [
       ["0.070", "This adds 2% and 5% without the shares of each machine."],
       ["0.029", null],
@@ -115,7 +115,7 @@ export const bank = build("2.6", [
     "tree",
     3,
     "hard",
-    "A bolt from the factory with two machines is bad. Machine 1 makes 70% of the bolts, with 2% bad, and machine 2 makes 30%, with 5% bad. What is the probability that machine 2 made it?",
+    "A bolt from a factory with two machines is defective. Machine 1 produces 70% of the bolts, 2% of which are defective, and machine 2 produces 30%, 5% of which are defective. What is the probability that machine 2 produced the bolt?",
     [
       ["0.52", null],
       ["0.05", "This is P(bad | machine 2)."],
@@ -143,11 +143,11 @@ export const bank = build("2.6", [
       ],
       [
         "The 90% shows that seat belts prevent most accidents.",
-        "The number says nothing about preventing accidents.",
+        "The number does not address preventing accidents.",
       ],
     ],
     "D",
-    "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everybody wears one, most drivers in accidents will too.",
+    "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everybody wears one, most drivers in accidents will as well.",
     "What is the group for the 90%?",
   ),
 ]);

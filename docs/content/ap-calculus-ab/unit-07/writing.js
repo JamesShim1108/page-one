@@ -59,13 +59,13 @@ export const writingQuizzes = [
         ],
         answer:
           "dy/(3 − y) = 2x dx, so −ln|3 − y| = x² + C. At (0, 1), −ln 2 = C. Then ln|3 − y| = −x² + ln 2, so |3 − y| = 2e^(−x²). Since 3 − y is positive at the start, 3 − y = 2e^(−x²), and y = 3 − 2e^(−x²).",
-        review: ["7.7", "solve", "The whole routine"],
+        review: ["7.7", "solve", "The entire routine"],
       },
     ],
     alternate:
       "In (b), you can also use the first derivative: near (0, 1), dy/dx is negative for x < 0 and positive for x > 0, so f changes from decreasing to increasing.",
     errors: [
-      "Leaving out the minus sign in the integral of 1/(3 − y).",
+      "Omitting the minus sign in the integral of 1/(3 − y).",
       "Treating y as a constant in the second derivative and stopping at 2(3 − y).",
       "Adding C at the end, after solving for y.",
       "Saying “minimum, because f″ is positive” without saying that f′(0) = 0.",

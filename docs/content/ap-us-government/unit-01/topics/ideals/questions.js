@@ -16,9 +16,9 @@ export const bank = build("1.1", [
     "easy",
     "Which ideal says that people are born with certain rights that government does not give them?",
     [
-      ["Popular sovereignty", "This is about where a government’s power comes from."],
-      ["Limited government", "This is about what a government may do."],
-      ["Social contract", "This is about an agreement to form a government."],
+      ["Popular sovereignty", "This concerns where a government’s power comes from."],
+      ["Limited government", "This concerns what a government may do."],
+      ["Social contract", "This concerns an agreement to form a government."],
       ["Natural rights", null],
     ],
     "C",
@@ -34,7 +34,7 @@ export const bank = build("1.1", [
       ["Popular sovereignty", null],
       [
         "Natural rights",
-        "The words are about where government gets power and not about rights from birth.",
+        "The words are about where government gets power rather than about rights from birth.",
       ],
       ["Separation of powers", "The words do not mention branches."],
       ["Federalism", "The words do not mention states and a national government."],
@@ -51,7 +51,7 @@ export const bank = build("1.1", [
     "Which device limits government by dividing power between the national government and the states?",
     [
       ["Checks and balances", "This works among the three branches."],
-      ["Republicanism", "This is about electing representatives."],
+      ["Republicanism", "This concerns electing representatives."],
       ["Federalism", null],
       ["Judicial review", "This is a power of the courts."],
     ],
@@ -81,14 +81,14 @@ export const bank = build("1.1", [
     ],
     "D",
     "“Of the people, by the people, for the people” restates popular sovereignty.",
-    "Look at the word that is repeated three times.",
+    "Consider the word that is repeated three times.",
     gettysburg,
   ),
   question(
     "three-documents",
     1,
     "medium",
-    "Which statement correctly compares the Declaration of Independence and the Constitution?",
+    "Which of the following statements correctly compares the Declaration of Independence and the Constitution?",
     [
       [
         "The Declaration created three branches, and the Constitution justified independence.",
@@ -109,7 +109,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "The Declaration gives reasons and ideals. The Constitution gives a structure.",
-    "Ask what each one does: explain, or build.",
+    "Determine what each one does: explain, or build.",
   ),
   question(
     "four-ideals",
@@ -120,14 +120,14 @@ export const bank = build("1.1", [
       ["Social contract", null],
       [
         "Natural rights",
-        "Fire protection is a service and not a right that people are born with.",
+        "Fire protection is a service rather than a right that people are born with.",
       ],
       ["Judicial review", "No court is involved."],
       ["Bicameralism", "This is a legislature with two houses."],
     ],
     "B",
     "People accept some limits, and government protects them in return.",
-    "Look for a trade. The social contract always has two sides.",
+    "Identify a trade. The social contract always has two sides.",
   ),
   question(
     "limiting-power",
@@ -142,7 +142,7 @@ export const bank = build("1.1", [
       ["Limited government and separation of powers", null],
       [
         "Natural rights and republicanism",
-        "The issue is which branch may tax, and not rights or elections.",
+        "The issue is which branch may tax, not rights or elections.",
       ],
       [
         "Social contract and direct democracy",
@@ -151,7 +151,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "Only Congress has the power to tax, so the president went past the limits on that office.",
-    "Ask who holds the power to tax, and what happens when another branch uses it.",
+    "Determine who holds the power to tax, and what happens when another branch uses it.",
   ),
   question(
     "three-documents",
@@ -161,7 +161,7 @@ export const bank = build("1.1", [
     [
       [
         "The Declaration of Independence lists complaints against the king.",
-        "This is about Britain and is from another document.",
+        "This concerns Britain and is from another document.",
       ],
       [
         "The Constitution begins with the words “We the People.”",

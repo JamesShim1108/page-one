@@ -82,7 +82,7 @@ export const bank = build("5.2", [
     "zigzag",
     3,
     "medium",
-    "Which conclusion about 2014 and 2018 is best supported?",
+    "Which of the following conclusions about 2014 and 2018 is best supported?",
     [
       [
         "More people voted in 2018 because a president was on the ballot.",
@@ -165,7 +165,7 @@ export const bank = build("5.2", [
       ],
       [
         "The person’s sense of political efficacy",
-        "This also predicts whether, and not for whom.",
+        "This also predicts whether, not for whom.",
       ],
     ],
     "D",
@@ -197,6 +197,6 @@ export const bank = build("5.2", [
     ],
     "A",
     "It compares the same type of election and uses similar states as a control.",
-    "Look for a fair comparison: same kind of election, similar states.",
+    "Identify a fair comparison: same type of election, similar states.",
   ),
 ]);

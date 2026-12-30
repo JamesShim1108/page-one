@@ -12,7 +12,7 @@ export const bank = {
       skill: "connections",
       reasoning: "comparison",
       prompt:
-        "Which statement makes the strongest comparison of political administration?",
+        "Which of the following statements makes the strongest comparison of political administration?",
       choices: [
         "Song rulers used exam-selected officials, while the Mexica built large temples and pyramids in Tenochtitlan",
         "Song China grew Champa rice, while the Mexica farmed on chinampas in Lake Texcoco",
@@ -30,7 +30,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "The first half is about administration, but temples are about religion, so the halves do not match.",
+        "The first half concerns administration, but temples are about religion, so the halves do not match.",
         "This compares agriculture, not administration.",
         "Both halves describe the same category, how each state administered territory.",
         "Sharing a time period is not a comparison of administration.",
@@ -112,7 +112,7 @@ export const bank = {
       reasoning: "continuity",
       prompt: "Which example illustrates continuity with innovation?",
       choices: [
-        "Chinese dynasties kept a bureaucracy, and recruitment stayed exactly the same for centuries",
+        "Chinese dynasties kept a bureaucracy, and recruitment remained exactly the same for centuries",
         "Chinese dynasties kept a bureaucracy while revising how officials were recruited",
         "The Abbasid caliphate's fall in 1258 ended Islamic institutions everywhere",
         "Maya cities ended when their rulers adopted Christianity from Spain",
@@ -128,7 +128,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Continuity is right, but this choice leaves out the innovation the question asks for.",
+        "Continuity is right, but this choice omits the innovation the question asks for.",
         "The bureaucratic tradition persisted while recruitment and administration changed over time.",
         "Islamic institutions continued in successor states after 1258.",
         "Maya cities continued before European contact; Christianity arrived only after 1500.",

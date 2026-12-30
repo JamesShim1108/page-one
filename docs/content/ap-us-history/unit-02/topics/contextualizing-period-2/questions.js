@@ -120,7 +120,7 @@ export const bank = topicBank("2.1", [
     at: 1,
     wrong: [
       [
-        "Rival empires competed for land and furs, but American Indian nations stayed neutral in their disputes",
+        "Rival empires competed for land and furs, but American Indian nations remained neutral in their disputes",
         "Native nations frequently allied with Europeans against their own rivals.",
       ],
       [

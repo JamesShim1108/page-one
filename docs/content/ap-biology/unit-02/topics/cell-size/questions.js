@@ -21,8 +21,8 @@ export const bank = build("2.2", [
     "What happens to the surface area-to-volume ratio of a cell as it grows larger without changing its shape?",
     [
       ["It increases.", "Surface area increases, but the ratio does not."],
-      ["It stays the same.", "Surface and volume grow at different rates."],
-      ["It increases and then decreases.", "It falls the whole time."],
+      ["It remains the same.", "Surface and volume grow at different rates."],
+      ["It increases and then decreases.", "It falls the entire time."],
       ["It decreases.", null],
     ],
     "A",
@@ -50,10 +50,10 @@ export const bank = build("2.2", [
     "easy",
     "How do microvilli help cells in the small intestine?",
     [
-      ["They store digested food for later.", "They are folds and not sacs."],
+      ["They store digested food for later.", "They are folds rather than sacs."],
       ["They make the cells smaller in volume.", "They add surface."],
       ["They add surface for taking in food.", null],
-      ["They keep the cells from dividing.", "They have nothing to do with division."],
+      ["They keep the cells from dividing.", "They are unrelated to division."],
     ],
     "B",
     "More membrane means more places where food molecules can enter.",
@@ -63,7 +63,7 @@ export const bank = build("2.2", [
     "ratio",
     5,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "The dye moves faster in small cubes than in large ones.",
@@ -114,14 +114,14 @@ export const bank = build("2.2", [
       ["Shrews have a lower ratio of surface area to volume.", "Theirs is higher."],
     ],
     "D",
-    "A small body has a great deal of surface for its mass, so it must burn more fuel to stay warm.",
+    "A small body has a great deal of surface for its mass, so it must burn more fuel to remain warm.",
     "Compare the ratios first, and then the loss of heat.",
   ),
   question(
     "ratio",
     6,
     "hard",
-    "Scientists find that a type of cell always divides when it reaches a certain size. Which claim best explains why this helps the cell?",
+    "Scientists find that a type of cell always divides when it reaches a certain size. Which of the following claims best explains why this helps the cell?",
     [
       ["Two smaller cells have more total surface for the same total volume.", null],
       [
@@ -152,7 +152,7 @@ export const bank = build("2.2", [
       ["Surface × 8, and volume × 4", "This reverses the two."],
       [
         "Surface × 6, and volume × 3",
-        "These come from the formulas’ numbers and not from doubling.",
+        "These come from the formulas’ numbers rather than from doubling.",
       ],
     ],
     "A",

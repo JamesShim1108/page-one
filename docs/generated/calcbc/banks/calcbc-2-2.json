@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -244,7 +244,7 @@
       "choiceExplanations": [
         "The derivative is the limit of the difference quotient as the width h approaches 0.",
         "The width h must shrink to 0. Here x goes to 0.",
-        "A change in output is a difference and not a sum.",
+        "A change in output is a difference rather than a sum.",
         "Without the limit, this is an average rate of change."
       ],
       "nearMissIndex": 3,
@@ -332,7 +332,7 @@
       "correctAnswer": 3,
       "explanation": "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. So f(x) = x⁴ and a = 3.",
       "choiceExplanations": [
-        "81 is the output f(3), and not the input.",
+        "81 is the output f(3), not the input.",
         "4x³ is the derivative itself. The limit starts from the original function.",
         "Then f(1 + h) would be 3(1 + h)⁴, which is not (3 + h)⁴.",
         "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. So f(x) = x⁴ and a = 3."
@@ -428,7 +428,7 @@
         "This is run over rise."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Read the slope of the dashed line and not the height of the point.",
+      "distinguisher": "Read the slope of the dashed line rather than the height of the point.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

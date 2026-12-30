@@ -9,7 +9,7 @@ export const writingQuizzes = [
       "Read a titration, find pKa, and explain what is in the flask at each stage.",
     kind: "Long question",
     prompt:
-      "Aspirin is a weak acid with one acidic proton. A student dissolves 0.450 g of aspirin (180.2 g/mol) in water to make 50.0 mL of solution and titrates it with 0.100 M NaOH at 25°C. The pH is 3.50 when 12.5 mL of NaOH has been added, and the equivalence point is at 25.0 mL. (The data were made up for practice.)",
+      "Aspirin is a weak acid with one acidic proton. A student dissolves 0.450 g of aspirin (180.2 g/mol) in water to make 50.0 mL of solution and titrates it with 0.100 M NaOH at 25°C. The pH is 3.50 when 12.5 mL of NaOH has been added, and the equivalence point is at 25.0 mL. (The data are hypothetical.)",
     parts: [
       {
         id: "a1",
@@ -157,7 +157,7 @@ export const writingQuizzes = [
     ],
     alternate: "In (a1), you can check your answer: 3.74 + log 5.0 = 4.44.",
     errors: [
-      "Turning the ratio upside down. The pH is above pKa, so there is more base.",
+      "Inverting the ratio. The pH is above pKa, so there is more base.",
       "Writing Cl⁻ or Na⁺ in the net ionic equation.",
       "Saying that dilution changes the pH of a buffer.",
     ],

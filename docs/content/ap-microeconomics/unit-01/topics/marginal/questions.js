@@ -43,7 +43,7 @@ export const bank = build("1.6", [
     ],
     "D",
     "Marginal always means additional.",
-    "Think of “one more.”",
+    "Consider “one more.”",
   ),
   question(
     "sunk",
@@ -105,7 +105,7 @@ export const bank = build("1.6", [
     "budget",
     2,
     "medium",
-    "Theo has $16. Which combination gives him the most utility?",
+    "Theo has $16. Which combination maximizes his utility?",
     [
       [
         "4 bagels and 2 smoothies",
@@ -163,7 +163,7 @@ export const bank = build("1.6", [
     "budget",
     3,
     "hard",
-    "Theo has spent his $16 in the best way. The price of a smoothie falls to $3. What does the rule say about his next step?",
+    "Theo has spent his $16 to maximize utility. The price of a smoothie then falls to $3. What does the utility-maximizing rule imply about his next step?",
     [
       ["Look at smoothies first, because each dollar spent on them buys more", null],
       [

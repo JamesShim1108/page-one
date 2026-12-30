@@ -5,7 +5,7 @@ export const bank = build("1.2", [
     "meaning",
     2,
     "easy",
-    "Which statement is the meaning of lim x→5 f(x) = 8?",
+    "Which of the following statements is the meaning of lim x→5 f(x) = 8?",
     [
       ["f(5) = 8", "A limit does not say what happens at x = 5 itself."],
       ["As x gets close to 5, f(x) gets close to 8.", null],
@@ -83,14 +83,14 @@ export const bank = build("1.2", [
     "one-sided-notation",
     3,
     "medium",
-    "For a function f, lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 5. Which statement is true?",
+    "For a function f, lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 5. Which of the following statements is true?",
     [
       ["lim x→1 f(x) = 3.5", "Averaging the two sides does not give a limit."],
       [
         "lim x→1 f(x) = 5",
         "The right side alone does not determine the two-sided limit.",
       ],
-      ["f(1) does not exist", "The one-sided limits say nothing about f(1)."],
+      ["f(1) does not exist", "The one-sided limits do not address f(1)."],
       ["lim x→1 f(x) does not exist", null],
     ],
     "C",
@@ -103,7 +103,7 @@ export const bank = build("1.2", [
     "medium",
     "Let f(x) = x + 1 for x ≠ 2 and f(2) = 9. What is lim x→2 f(x)?",
     [
-      ["9", "This is f(2), the value at the point and not the limit."],
+      ["9", "This is f(2), the value at the point rather than the limit."],
       ["3", null],
       ["6", "This averages 3 and 9."],
       [
@@ -119,7 +119,7 @@ export const bank = build("1.2", [
     "one-sided-notation",
     4,
     "hard",
-    "The population of a colony, in thousands, t days after a study begins is P(t). Which statement means “as the time approaches 10 days from below, the population approaches 40 thousand”?",
+    "The population of a colony, in thousands, t days after a study begins is P(t). Which of the following statements means “as the time approaches 10 days from below, the population approaches 40 thousand”?",
     [
       [
         "lim t→40⁻ P(t) = 10",
@@ -140,7 +140,7 @@ export const bank = build("1.2", [
     "meaning",
     3,
     "hard",
-    "Functions f and g satisfy f(x) = g(x) for every x except x = 7. If lim x→7 f(x) = 3, which statement must be true?",
+    "Functions f and g satisfy f(x) = g(x) for every x except x = 7. If lim x→7 f(x) = 3, which of the following statements must be true?",
     [
       ["lim x→7 g(x) = 3", null],
       [
@@ -154,7 +154,7 @@ export const bank = build("1.2", [
       ["f(7) = 3", "The limit does not determine f(7)."],
     ],
     "B",
-    "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are too.",
+    "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are as well.",
     "Two functions that agree near a point share a limit there, whatever they do at the point.",
   ),
 ]);

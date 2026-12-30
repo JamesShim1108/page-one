@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -292,7 +292,7 @@
     "summary": "How to estimate the area under a curve with rectangles and trapezoids."
   },
   "framework": null,
-  "contentRevision": "58a66e57f59976ab",
+  "contentRevision": "1d8b645ffafcec1b",
   "questions": [
     {
       "id": "calcbc-6-2-q01",
@@ -316,7 +316,7 @@
         "This is the exact area, which a left sum does not reach here."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Every height has to be multiplied by the width.",
+      "distinguisher": "Every height must be multiplied by the width.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -422,7 +422,7 @@
       "correctAnswer": 1,
       "explanation": "The areas are (1/2)(3)(2 + 4) = 9, (1/2)(2)(4 + 8) = 12, and (1/2)(4)(8 + 10) = 36, for a total of 57.",
       "choiceExplanations": [
-        "This leaves out the factor of 1/2.",
+        "This omits the factor of 1/2.",
         "The areas are (1/2)(3)(2 + 4) = 9, (1/2)(2)(4 + 8) = 12, and (1/2)(4)(8 + 10) = 36, for a total of 57.",
         "This uses a width of 3 for every subinterval.",
         "This is the right Riemann sum."
@@ -518,19 +518,19 @@
       "concept": "too-big-or-small",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "The graph of f is concave down on [1, 7]. Which statement about a trapezoidal sum for f on [1, 7] is true?",
+      "prompt": "The graph of f is concave down on [1, 7]. Which of the following statements about a trapezoidal sum for f on [1, 7] is true?",
       "choices": [
-        "It is too big, because f is increasing.",
-        "It is too big, because the tops of the trapezoids lie above the graph.",
+        "It is too large, because f is increasing.",
+        "It is too large, because the trapezoids lie above the graph.",
         "It is too small, because the tops of the trapezoids lie below the graph.",
         "It is exact, because the trapezoids touch the graph at both ends."
       ],
       "correctAnswer": 2,
-      "explanation": "A segment that joins two points on a concave down graph stays under the graph, so each trapezoid misses some area.",
+      "explanation": "A segment that joins two points on a concave down graph remains under the graph, so each trapezoid misses some area.",
       "choiceExplanations": [
         "Concave down does not mean increasing, and trapezoids depend on the bend.",
-        "That happens when the graph is concave up.",
-        "A segment that joins two points on a concave down graph stays under the graph, so each trapezoid misses some area.",
+        "That occurs when the graph is concave up.",
+        "A segment that joins two points on a concave down graph remains under the graph, so each trapezoid misses some area.",
         "They touch at the ends, but the graph curves away from the line between them."
       ],
       "nearMissIndex": 1,

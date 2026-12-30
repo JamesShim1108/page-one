@@ -13,7 +13,7 @@ export const bank = build("4.5", [
     "steps",
     1,
     "easy",
-    "Which stage in making a boundary puts it on the ground with fences, walls, or stones?",
+    "Which stage of boundary creation marks it on the ground with fences, walls, or stones?",
     [
       ["Definition", "This is when it is described in words, as in a treaty."],
       ["Demarcation", null],
@@ -43,11 +43,11 @@ export const bank = build("4.5", [
     "disputes",
     1,
     "easy",
-    "Two states agree on where their border is but disagree about how to share an oil field under it. What kind of dispute is this?",
+    "Two states agree on where their border is but disagree about how to share an oil field under it. What type of dispute is this?",
     [
       ["Allocational", null],
       ["Locational", "They agree on where the line is."],
-      ["Operational", "This is about how the border works, for example for migrants."],
+      ["Operational", "This concerns how the border works, for example for migrants."],
       ["Definitional", "They agree on what the treaty says."],
     ],
     "B",
@@ -62,7 +62,7 @@ export const bank = build("4.5", [
     [
       [
         "Catch fish and shellfish there, and sell licenses",
-        "The state controls this in the whole zone.",
+        "The state controls this in the entire zone.",
       ],
       ["Drill for oil and gas under the sea floor", "It may do this in both."],
       ["Apply all of its laws, much as it does on land", null],
@@ -99,7 +99,7 @@ export const bank = build("4.5", [
     [
       [
         "Demarcate, delimit, define, administer",
-        "You have to agree on it before you build it.",
+        "You must agree on it before you build it.",
       ],
       ["Define, delimit, demarcate, administer", null],
       [
@@ -148,7 +148,7 @@ export const bank = build("4.5", [
       ],
     ],
     "C",
-    "It is a demilitarized zone, set up by the armistice of 1953. Policy created it, and not culture, because Koreans live on both sides.",
+    "It is a demilitarized zone, set up by the armistice of 1953. Policy created it, not culture, because Koreans live on both sides.",
     "What does “demilitarized” mean?",
   ),
 ]);

@@ -121,8 +121,7 @@ export const lesson = build("3.8", {
         ),
         {
           type: "graph",
-          caption:
-            "Total responses over time on four schedules (invented data for practice)",
+          caption: "Total responses over time on four schedules (hypothetical data)",
           alt: "Four rising lines. Variable ratio is the steepest and is straight. Fixed ratio is almost as steep, with small steps. Variable interval is lower and straight. Fixed interval rises in scallops, flat after each reward and steep before the next.",
           window: { x: [0, 13], y: [0, 100] },
           axisLabels: { x: "minutes", y: "responses" },

@@ -88,7 +88,7 @@ export const lesson = build("5.5", {
       "Read a printout",
       [
         table(
-          "Computer output: score and hours of study (made up for practice)",
+          "Computer output: score and hours of study (hypothetical data)",
           ["Predictor", "Coefficient"],
           [
             ["Constant", "41.6"],

@@ -200,7 +200,7 @@ export const bank = topicBank("1.1", [
       ],
       [
         "It created the first Spanish colonies in the Americas and shaped their labor systems and trade",
-        "The Reconquista took place in Iberia, not in the Americas.",
+        "The Reconquista occurred in Iberia, not in the Americas.",
       ],
     ],
     why: "The fall of Granada ended the long struggle with Muslim states in Iberia and let the monarchy turn its resources and religious zeal toward expansion.",

@@ -151,7 +151,7 @@ export const bank = topicBank("5.10", [
       ],
       [
         "It gave the vote to immigrants before it gave the vote to women",
-        "It concerned race and not immigration.",
+        "It concerned race rather than immigration.",
       ],
     ],
     why: "Stanton and Anthony had worked for both causes and were disappointed that the amendment did not include women.",
@@ -284,7 +284,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Women's suffrage leaders disagreed about whether to support amendments that gave the vote to Black men and left out women.",
-    d: "The Thirteenth Amendment choice is close because it is another detail in the table, but it concerns forced labor and not the vote.",
+    d: "The Thirteenth Amendment choice is close because it is another detail in the table, but it concerns forced labor rather than the vote.",
     stim: excerpts.originalAmendmentsTable,
   },
   {
@@ -312,7 +312,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The Black Codes and later convict labor used the exception to hold freed people to forced work.",
-    d: "The Civil Rights Act choice is close because it responded to the Black Codes, but it was a reaction to them and not an effect of the exception.",
+    d: "The Civil Rights Act choice is close because it responded to the Black Codes, but it was a reaction to them rather than an effect of the exception.",
     stim: excerpts.originalAmendmentsTable,
   },
 ]);

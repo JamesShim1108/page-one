@@ -18,7 +18,7 @@ export const bank = build("7.1", [
       ],
       [
         "The force on the object is constant and points to the middle.",
-        "The force has to grow with the displacement.",
+        "The force must grow with the displacement.",
       ],
     ],
     "A",
@@ -36,7 +36,7 @@ export const bank = build("7.1", [
         "The size is right, but the force points back to equilibrium.",
       ],
       ["10 m/s² to the left", "This is the force in newtons. Divide it by the mass."],
-      ["25 m/s² to the left", "This leaves out the displacement."],
+      ["25 m/s² to the left", "This omits the displacement."],
       ["5 m/s² to the left", null],
     ],
     "B",
@@ -118,7 +118,7 @@ export const bank = build("7.1", [
       ],
     ],
     "C",
-    "If x is to the right, the force is to the left, and the other way around.",
+    "If x is to the right, the force is to the left, and vice versa.",
     "Compare the directions of F and x on both sides.",
   ),
   question(
@@ -150,7 +150,7 @@ export const bank = build("7.1", [
       ["Yes, with k = −60 N/m", "The slope is −60 N/m, but the constant k is positive."],
       [
         "No, because the force changes its sign",
-        "The sign has to change, since the force points back to the middle.",
+        "The sign must change, since the force points back to the middle.",
       ],
     ],
     "D",

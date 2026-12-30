@@ -59,7 +59,7 @@ export const bank = build("6.1", [
       ["As a credit in the current account", null],
       [
         "As a credit in the capital and financial account",
-        "A machine is a good and not a financial asset.",
+        "A machine is a good rather than a financial asset.",
       ],
       [
         "As a debit in the capital and financial account",
@@ -80,7 +80,7 @@ export const bank = build("6.1", [
       ["−$50 billion", "This is only the balance of trade."],
       ["−$30 billion", "Transfers of −5 are subtracted, not added."],
       ["−$40 billion", null],
-      ["$40 billion", "Imports have to be subtracted."],
+      ["$40 billion", "Imports must be subtracted."],
     ],
     "A",
     "(180 − 230) + 15 − 5 = −$40 billion.",
@@ -149,7 +149,7 @@ export const bank = build("6.1", [
     "zero",
     2,
     "hard",
-    "“Our current account deficit rose this year, so we must be sending more savings abroad.” What is wrong with this statement?",
+    "“Our current account deficit rose this year, so we must be sending more savings abroad.” What is the error in this statement?",
     [
       ["A larger deficit means that more foreign savings are coming in.", null],
       [

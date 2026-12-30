@@ -183,7 +183,7 @@ export const problems = [
         ],
         solution: [
           `The two ends go in ${even ? "the same direction" : "opposite directions"}, so the degree is ${even ? "even" : "odd"}.`,
-          `As x → ∞ the outputs ${toward(right)} without bound, which happens when the leading coefficient is ${direction(right)}.`,
+          `As x → ∞ the outputs ${toward(right)} without bound, which occurs when the leading coefficient is ${direction(right)}.`,
         ],
         data: { left, right },
       });

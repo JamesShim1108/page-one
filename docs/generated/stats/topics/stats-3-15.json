@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -275,7 +275,7 @@
     "summary": "Find what you would expect, measure how far off the table is, and draw your conclusion."
   },
   "framework": null,
-  "contentRevision": "fdb33252410d029f",
+  "contentRevision": "86f04924334c304f",
   "lesson": {
     "schemaVersion": 1,
     "id": "stats-3-15",
@@ -329,7 +329,7 @@
           },
           {
             "type": "table",
-            "caption": "Observed counts (made up for practice)",
+            "caption": "Observed counts (hypothetical data)",
             "columns": [
               "College",
               "Social media",

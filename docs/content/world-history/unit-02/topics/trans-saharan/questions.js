@@ -108,7 +108,8 @@ export const bank = {
       concept: "musa-learning",
       difficulty: "Core",
       skill: "developments",
-      prompt: "Which statement about Mansa Musa's pilgrimage of 1324–1325 is accurate?",
+      prompt:
+        "Which of the following statements about Mansa Musa's pilgrimage of 1324–1325 is accurate?",
       choices: [
         "It displayed Mali's wealth and was the first event to bring Islam to West Africa",
         "It displayed Mali's wealth and strengthened ties with the Islamic world",
@@ -141,7 +142,7 @@ export const bank = {
       concept: "goods-intermediaries",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "The passage best supports which claim about Taghaza?",
+      prompt: "The passage best supports which of the following claims about Taghaza?",
       choices: [
         "It was a farming town that exported grain to West African cities",
         "It depended on imported food and on the forced labor of enslaved miners",
@@ -323,7 +324,7 @@ export const bank = {
       concept: "mali-state-trade",
       difficulty: "Core",
       skill: "claims-evidence",
-      prompt: "Which claim does the passage most directly support?",
+      prompt: "Which of the following claims does the passage most directly support?",
       choices: [
         "Mali's government kept order mainly by banning foreign merchants",
         "Mali's people rarely practiced Islam outside the royal court",
@@ -422,7 +423,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "He judged court customs, such as throwing dust on the head, against the norms of his own society.",
-        "He stayed in Mali for months, so lack of contact is not the issue.",
+        "He remained in Mali for months, so lack of contact is not the issue.",
         "Bias in one judgment does not erase observations such as crowded prayers; weigh each claim.",
         "He criticizes some customs, which argues against paid praise; he also complained about the sultan's stinginess.",
       ],
@@ -504,7 +505,7 @@ export const bank = {
       skill: "connections",
       reasoning: "continuity",
       prompt:
-        "Which statement best describes continuity in West African politics from Ghana to Mali?",
+        "Which of the following statements best describes continuity in West African politics from Ghana to Mali?",
       choices: [
         "Both states banned Muslim merchants to protect local religious traditions",
         "Both states drew power from gold, and both were ruled by Christian kings",
@@ -546,7 +547,7 @@ export const bank = {
       ],
       correctAnswer: 3,
       explanation:
-        "One traveler saw only part of the empire; other kinds of evidence test and broaden his observations.",
+        "One traveler saw only part of the empire; other types of evidence test and broaden his observations.",
       sourceIds: ["amsco-unit-2", "ced-topic-2-4"],
       sourceLocators: [
         {
@@ -555,10 +556,10 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Firsthand testimony is valuable, but one visitor's route cannot represent the whole empire.",
+        "Firsthand testimony is valuable, but one visitor's route cannot represent the entire empire.",
         "A royal pilgrimage tells us about the court, not daily life in villages.",
         "Later European maps are distant in time and place from daily life in Mali.",
-        "One traveler saw only part of the empire; other kinds of evidence test and broaden his observations.",
+        "One traveler saw only part of the empire; other types of evidence test and broaden his observations.",
       ],
       nearMissIndex: 0,
       distinguisher: "A broad claim needs more than one source.",
@@ -569,12 +570,12 @@ export const bank = {
       concept: "musa-learning",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "Which statement best summarizes the passage's argument?",
+      prompt: "Which of the following statements best summarizes the passage's argument?",
       choices: [
         "Mali's power came mainly from Islam, which all of its people had adopted",
         "Mali's power declined because Musa spent its gold on the pilgrimage",
         "Musa's pilgrimage raised Mali's profile, but its power rested on broader foundations",
-        "Musa's pilgrimage raised Mali's profile, and his gold was the main source of its power",
+        "Musa's pilgrimage raised Mali's profile, and his gold was the primary source of its power",
       ],
       correctAnswer: 2,
       explanation:
@@ -750,7 +751,7 @@ export const bank = {
         "As a scholar of Islamic law from Morocco, he judged practices such as dust on heads and the poets' ceremonies against the norms he knew.",
         "Ibn Battuta was a visitor from Morocco, not an official of Mali.",
         "He was not a West African and did not belong to the court.",
-        "He traveled as a scholar and not primarily as a merchant.",
+        "He traveled as a scholar rather than primarily as a merchant.",
       ],
       nearMissIndex: 1,
       distinguisher:

@@ -110,7 +110,7 @@ export const bank = build("7.3", [
       ],
       [
         "It takes the reader back to a time before the men were in the boat.",
-        "It stays in the present.",
+        "It remains in the present.",
       ],
       [
         "It makes time seem to repeat, since each success leads only to the same task again.",
@@ -241,7 +241,7 @@ export const bank = build("7.3", [
       ],
       [
         "The setting of the story is a small boat, and the pacing of the story is effective.",
-        "This names two things and says nothing about them.",
+        "This names two things and does not address them.",
       ],
       [
         "Because every wave is “just as important” as the last, the men can never finish anything, and staying alive becomes a kind of work.",

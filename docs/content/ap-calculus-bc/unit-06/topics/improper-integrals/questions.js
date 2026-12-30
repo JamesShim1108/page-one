@@ -10,7 +10,7 @@ export const bank = build("6.13", [
       ["∫[1, 4] 1/x² dx", "1/x² is unbounded only near 0, which is outside [1, 4]."],
       ["∫[0, 3] 1/(x − 2)² dx", null],
       ["∫[0, 1] 1/(x + 1) dx", "The asymptote is at x = −1."],
-      ["∫[0, 9] √x dx", "√x is defined and bounded on the whole interval."],
+      ["∫[0, 9] √x dx", "√x is defined and bounded on the entire interval."],
     ],
     "A",
     "1/(x − 2)² has a vertical asymptote at x = 2, which is inside [0, 3].",
@@ -80,7 +80,7 @@ export const bank = build("6.13", [
     "unbounded",
     3,
     "medium",
-    "Which statement about ∫[−1, 1] 1/x² dx is true?",
+    "Which of the following statements about ∫[−1, 1] 1/x² dx is true?",
     [
       [
         "It equals −2.",
@@ -92,7 +92,7 @@ export const bank = build("6.13", [
     ],
     "A",
     "Split at 0. ∫[a, 1] 1/x² dx = 1/a − 1, which grows without limit as a → 0⁺.",
-    "Look for asymptotes inside the interval before you use the Fundamental Theorem.",
+    "Identify asymptotes inside the interval before you use the Fundamental Theorem.",
   ),
   question(
     "limit-form",

@@ -20,7 +20,7 @@ export const bank = build("3.4", [
     ],
     "D",
     "When wages and prices have fully adjusted, output is set by resources and technology.",
-    "Look at the shape of the line.",
+    "Consider the shape of the line.",
   ),
   question(
     "vertical",
@@ -80,9 +80,9 @@ export const bank = build("3.4", [
     "Why do firms not produce more in the long run when the price level doubles?",
     [
       ["The government limits their output.", "No such rule is needed."],
-      ["They have run out of buyers.", "The question is about supply."],
+      ["They have run out of buyers.", "The question concerns supply."],
       ["They forget to raise their prices.", "Prices have doubled."],
-      ["Their costs have doubled too.", null],
+      ["Their costs have doubled as well.", null],
     ],
     "B",
     "With prices and costs up by the same share, producing more brings no extra gain.",
@@ -94,10 +94,13 @@ export const bank = build("3.4", [
     "medium",
     "An economy’s PPC shifts outward. What happens on its AD–AS graph?",
     [
-      ["AD shifts right, and LRAS stays.", "The PPC shows capacity and not spending."],
+      [
+        "AD shifts right, and LRAS stays.",
+        "The PPC shows capacity rather than spending.",
+      ],
       ["LRAS shifts to the right.", null],
       ["SRAS shifts left, and LRAS stays.", "More capacity does not raise costs."],
-      ["LRAS becomes flatter.", "It stays vertical."],
+      ["LRAS becomes flatter.", "It remains vertical."],
     ],
     "A",
     "An outward shift of the PPC is growth in capacity, and LRAS shows capacity.",
@@ -128,7 +131,7 @@ export const bank = build("3.4", [
     "vertical",
     2,
     "hard",
-    "Output is above full employment this year. Does this mean that LRAS was drawn in the wrong place?",
+    "Output is above full employment this year. Does this mean that LRAS was drawn incorrectly?",
     [
       ["No, because people can work overtime for a while.", null],
       [

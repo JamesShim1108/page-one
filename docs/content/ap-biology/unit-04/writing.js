@@ -69,7 +69,7 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that with both the hormone and drug D, cAMP and glucose stayed near the control level.",
+            "Earn the point for saying that with both the hormone and drug D, cAMP and glucose remained near the control level.",
           ],
           [
             "Reasoning",
@@ -77,7 +77,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "When cells got both the hormone and drug D, cAMP stayed at about 5 units, and only 4 units of glucose were released, about the same as in the control. The hormone was there and could bind to its receptor. But without cAMP, the kinase was not switched on, so the cells did not break down glycogen.",
+          "When cells got both the hormone and drug D, cAMP remained at about 5 units, and only 4 units of glucose were released, about the same as in the control. The hormone was there and could bind to its receptor. But without cAMP, the kinase was not switched on, so the cells did not break down glycogen.",
         review: ["4.3", "broken", "Break one link"],
       },
       {
@@ -114,7 +114,7 @@ export const writingQuizzes = [
     alternate:
       "In (a), you can also say that a steroid could have a receptor inside the cell, because it is hydrophobic, and that hormone H is not a steroid.",
     errors: [
-      "Writing that hormone H enters the cell and becomes cAMP. The hormone stays outside.",
+      "Writing that hormone H enters the cell and becomes cAMP. The hormone remains outside.",
       "Giving the numbers in part (b2) without saying what they show.",
       "Repeating the claim in part (c) as if it were the reasoning. Say what cAMP does.",
       "Saying in part (d2) that drug D works because it is a blocker. Ask where it blocks.",

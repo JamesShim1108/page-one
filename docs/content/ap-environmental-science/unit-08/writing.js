@@ -11,7 +11,7 @@ export const writingQuizzes = [
       "Students tested a river above and below the outlet of a town’s sewage plant on one day in July. The plant uses primary and secondary treatment and then disinfects the water. Farther downstream, a lake has a bloom of algae each summer.",
     blocks: [
       table(
-        "One day in July (data made up for practice)",
+        "One day in July (hypothetical data)",
         [
           "Place",
           "Phosphorus (mg/L)",
@@ -28,7 +28,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a1",
-        ask: "Identify the kind of source, point or nonpoint, that the sewage plant is.",
+        ask: "Identify the type of source, point or nonpoint, that the sewage plant is.",
         points: [["Source", "Earn the point for a point source."]],
         answer: "It is a point source.",
         review: ["8.1", "pair", "One place or many"],
@@ -239,7 +239,7 @@ export const writingQuizzes = [
       "In (a2), you can also find the share that is left: 100% − 35% − 12.5% = 52.5%, and 40,000 × 0.525 = 21,000 t.",
     errors: [
       "Recycling all of the paper in (a2) and not half.",
-      "Leaving out units.",
+      "Omitting units.",
       "Naming the cap in (b1). The cap keeps rain out at the top.",
       "Writing “it is better for the environment” in (d2) without a reason.",
     ],

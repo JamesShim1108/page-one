@@ -148,7 +148,7 @@ test("the patterns panel waits for enough practice and never shows zeros", () =>
     whys: { misread: 3, slip: 1 },
     pace: { math: [90, 100, 110, 120, 130] },
   });
-  assert.match(html, /Work on this first:<\/strong> Before you look at the choices/);
+  assert.match(html, /First priority:<\/strong> Before reading the choices/);
   assert.match(html, /110 s<\/strong> a question/);
   assert.match(html, /15 s over test-day time \(95 s\)/);
   assert.doesNotMatch(html, /Fell for a trap/);

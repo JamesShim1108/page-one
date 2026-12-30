@@ -60,7 +60,7 @@ export const bank = topicBank("6.2", [
     "q03",
     "farmers-organize",
     "1.B",
-    "The main purpose of the cooperatives that the Grange set up was to",
+    "The primary purpose of the cooperatives that the Grange set up was to",
     0,
     "help farmers to buy supplies and sell crops at better prices",
     [
@@ -103,7 +103,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "States such as Illinois limited what railroads and grain elevators could charge.",
-    "The shortage choice is close because farmers did depend on railroads, but the complaint was about rates and not about a lack of track.",
+    "The shortage choice is close because farmers did depend on railroads, but the complaint was about rates rather than about a lack of track.",
     { kc: ["KC-6.1.III.B"] },
   ),
   mc(
@@ -134,7 +134,7 @@ export const bank = topicBank("6.2", [
     "1.B",
     "Falling crop prices were especially hard on farmers who had borrowed money because",
     1,
-    "they had to sell more crops to pay back the same debt",
+    "they had to sell more crops to repay the same debt",
     [
       [
         "banks raised the amount of each loan when prices fell",
@@ -146,11 +146,11 @@ export const bank = topicBank("6.2", [
       ],
       [
         "falling prices made their land and machines worth more",
-        "Land values often fell too.",
+        "Land values often fell as well.",
       ],
     ],
     "A debt is a fixed number of dollars, and each bushel brought in fewer of them.",
-    "The banks choice is close because it also links loans with prices, but the size of the debt stayed the same while income fell.",
+    "The banks choice is close because it also links loans with prices, but the size of the debt remained the same while income fell.",
   ),
   mc(
     "q07",
@@ -189,7 +189,7 @@ export const bank = topicBank("6.2", [
       ],
       [
         "Cattle drives lasted for two or three months",
-        "This describes the work and not who made it possible.",
+        "This describes the work rather than who made it possible.",
       ],
     ],
     "It shows that the government and large companies had a central part.",
@@ -218,7 +218,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "The harvest went from 254 to 542 million bushels, and the price fell from $1.04 to $0.51.",
-    "The each year choice is close because the price fell over the whole period, but the table leaves out the years in between.",
+    "The each year choice is close because the price fell over the entire period, but the table omits the years in between.",
     T,
   ),
   mc(

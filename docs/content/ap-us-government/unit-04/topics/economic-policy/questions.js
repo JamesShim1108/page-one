@@ -58,7 +58,7 @@ export const bank = build("4.9", [
     ],
     "B",
     "New jobs give people money to spend, which raises demand.",
-    "Ask which plan puts money into the hands of buyers.",
+    "Determine which plan puts money into the hands of buyers.",
   ),
   question(
     "keynes-supply",
@@ -100,7 +100,7 @@ export const bank = build("4.9", [
     ],
     "B",
     "Libertarians want the government to protect voluntary trade, and to do little more.",
-    "Look for the answer that leaves the choice to the two people involved.",
+    "Identify the answer that leaves the choice to the two people involved.",
   ),
   question(
     "fiscal-monetary",

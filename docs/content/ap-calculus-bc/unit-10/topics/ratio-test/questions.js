@@ -12,7 +12,7 @@ export const bank = build("10.8", [
       ["The ratio test is inconclusive.", "It is inconclusive only when the limit is 1."],
       [
         "The series diverges, because 1/2 is not 0.",
-        "This mixes up the ratio test and the nth term test.",
+        "This confuses the ratio test and the nth term test.",
       ],
     ],
     "D",
@@ -42,7 +42,7 @@ export const bank = build("10.8", [
     [
       ["1/3", null],
       ["1", "The factor of 1/3 does not go away."],
-      ["0", "(n + 1)/n goes to 1 and not to 0."],
+      ["0", "(n + 1)/n goes to 1 rather than to 0."],
       ["3", "The next term is on top."],
     ],
     "D",
@@ -53,10 +53,13 @@ export const bank = build("10.8", [
     "factorials",
     3,
     "medium",
-    "Which statement about Σ n!/10ⁿ is true?",
+    "Which of the following statements about Σ n!/10ⁿ is true?",
     [
       ["It converges, because 1/10 is less than 1.", "The factorial changes the ratio."],
-      ["It converges, because its first terms get smaller.", "After n = 10, they grow."],
+      [
+        "It converges, because its first terms become smaller.",
+        "After n = 10, they grow.",
+      ],
       ["It diverges, because the ratio grows without limit.", null],
       ["The ratio test is inconclusive.", "The ratio grows without limit."],
     ],
@@ -94,7 +97,7 @@ export const bank = build("10.8", [
       ["Σ n²/2ⁿ", "The limit is 1/2."],
     ],
     "A",
-    "The ratio is (n/(n + 1))³, whose limit is 1. This happens for every p-series.",
+    "The ratio is (n/(n + 1))³, whose limit is 1. This occurs for every p-series.",
     "Which one has only powers of n?",
   ),
   question(
@@ -123,7 +126,7 @@ export const bank = build("10.8", [
     [
       ["The limit is e, so it diverges.", null],
       ["The limit is 1, so the test is inconclusive.", "(1 + 1/n)ⁿ does not go to 1."],
-      ["The limit is 1/e, so it converges.", "The ratio is upside down."],
+      ["The limit is 1/e, so it converges.", "The ratio is inverted."],
       ["The limit is 0, so it converges.", "nⁿ grows faster than n!."],
     ],
     "D",

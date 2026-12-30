@@ -25,7 +25,7 @@ export const bank = build("2.1", [
       ["Nucleus", "Prokaryotes have no nucleus."],
     ],
     "D",
-    "Every cell has to build proteins.",
+    "Every cell must build proteins.",
     "Which job must every cell do, even the simplest?",
   ),
   question(
@@ -47,7 +47,7 @@ export const bank = build("2.1", [
     "parts",
     1,
     "easy",
-    "Which organelle would you expect to find in large numbers in a cell that uses a great deal of energy?",
+    "Which organelle is most likely to be abundant in a cell with high energy demands?",
     [
       ["Lysosome", "These break down molecules."],
       ["Mitochondrion", null],
@@ -66,7 +66,7 @@ export const bank = build("2.1", [
     [
       [
         "Cell Y, because it has the most smooth ER",
-        "Smooth ER makes lipids and not proteins to be shipped.",
+        "Smooth ER makes lipids rather than proteins to be shipped.",
       ],
       [
         "Cell Z, because it has the most mitochondria",
@@ -96,7 +96,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "The smooth ER is where a cell makes lipids, and cell Y has a large amount of it.",
-    "What kind of molecule is a steroid?",
+    "What type of molecule is a steroid?",
     cells,
   ),
   question(
@@ -139,7 +139,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "Each of these is made of membrane, and they trade material by vesicles.",
-    "Look for the odd one out: a part with its own separate origin or with no membrane.",
+    "Identify the odd one out: a part with its own separate origin or with no membrane.",
   ),
   question(
     "predict",

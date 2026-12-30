@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -335,7 +335,7 @@
           {
             "topicId": "calcbc-7-7",
             "sectionId": "solve",
-            "label": "The whole routine"
+            "label": "The entire routine"
           }
         ]
       }
@@ -408,7 +408,7 @@
     "modelResponse": "(a) At (0, 1), the slope is 2(0)(2) = 0. At (1, 1), it is 2(1)(2) = 4. At (−1, 2), it is 2(−1)(1) = −2.\n\n(b) d²y/dx² = 2(3 − y) − 2x(dy/dx) = 2(3 − y) − 4x²(3 − y). At (0, 1), dy/dx = 0 and d²y/dx² = 2(2) − 0 = 4. Since f′(0) = 0 and f″(0) > 0, f has a relative minimum at x = 0.\n\n(c) dy/(3 − y) = 2x dx, so −ln|3 − y| = x² + C. At (0, 1), −ln 2 = C. Then ln|3 − y| = −x² + ln 2, so |3 − y| = 2e^(−x²). Since 3 − y is positive at the start, 3 − y = 2e^(−x²), and y = 3 − 2e^(−x²).",
     "alternateModel": "In (b), you can also use the first derivative: near (0, 1), dy/dx is negative for x < 0 and positive for x > 0, so f changes from decreasing to increasing.",
     "commonErrors": [
-      "Leaving out the minus sign in the integral of 1/(3 − y).",
+      "Omitting the minus sign in the integral of 1/(3 − y).",
       "Treating y as a constant in the second derivative and stopping at 2(3 − y).",
       "Adding C at the end, after solving for y.",
       "Saying “minimum, because f″ is positive” without saying that f′(0) = 0."

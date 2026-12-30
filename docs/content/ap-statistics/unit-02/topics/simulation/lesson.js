@@ -56,7 +56,7 @@ export const lesson = build("2.3", {
       "Read the results.",
       [
         table(
-          "Free throws made in 10 tries by a player who makes 70%, in 500 simulated games (made up for practice)",
+          "Free throws made in 10 tries by a player who makes 70%, in 500 simulated games (hypothetical data)",
           ["Made", "Games", "Relative frequency"],
           [
             ["4 or fewer", "24", "0.048"],

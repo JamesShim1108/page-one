@@ -46,7 +46,7 @@ export const writingQuizzes = [
         ],
         answer:
           "In both cases, a student used clothing to express a view about a public question, and classes went on as usual. Because other students’ dislike is not a substantial disruption, the school had no good reason to stop the message, and so each ruling favored the student.",
-        review: ["3.3", "limits", "Four kinds of limits"],
+        review: ["3.3", "limits", "Four types of limits"],
       },
       {
         id: "c",
@@ -59,7 +59,7 @@ export const writingQuizzes = [
         ],
         answer:
           "They could ask the school board to adopt a dress code that bans all writing on clothing. Because it would not depend on the message, a court would be more likely to see it as a rule about manner and to let it stand.",
-        review: ["3.3", "limits", "Four kinds of limits"],
+        review: ["3.3", "limits", "Four types of limits"],
       },
     ],
     alternate:
@@ -124,7 +124,7 @@ export const writingQuizzes = [
       "Naming the Fourth Amendment in (a) without describing what it protects.",
       "Answering (b) with the supremacy clause. That clause puts federal law above state law, but incorporation comes from the Fourteenth Amendment.",
       "Giving only one side in (c). A tension has two.",
-      "Leaving out the scenario. Parts (b) and (c) ask for it.",
+      "Omitting the scenario. Parts (b) and (c) ask for it.",
     ],
   }),
 ];

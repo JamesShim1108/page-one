@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "description": "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
     "quizzes": [
       {
         "id": "phys1-7-practice",
@@ -285,7 +285,7 @@
         "The velocity is the slope. At 1.5 s the graph crosses zero with its steepest upward slope."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for the steepest upward slope.",
+      "distinguisher": "Identify the steepest upward slope.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -401,7 +401,7 @@
       "concept": "position",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A block is let go from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
+      "prompt": "A block is released from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
       "choices": [
         "x = 5 sin(4πt)",
         "x = 5 cos(2t)",
@@ -412,7 +412,7 @@
       "explanation": "x = A cos(2πft), with A = 5 and 2πf = 4π.",
       "choiceExplanations": [
         "The sine starts at zero. This block starts at its farthest point.",
-        "This leaves out the 2π.",
+        "This omits the 2π.",
         "x = A cos(2πft), with A = 5 and 2πf = 4π.",
         "The amplitude is 5 cm, not the full width."
       ],
@@ -504,7 +504,7 @@
         "The period does not depend on the amplitude.",
         "The peaks show the amplitude, so they are higher.",
         "The amplitude changes the height. The period is still 2π√(m/k).",
-        "The distance between the peaks is the period, which stays the same."
+        "The distance between the peaks is the period, which remains the same."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which feature of the graph shows the period?",

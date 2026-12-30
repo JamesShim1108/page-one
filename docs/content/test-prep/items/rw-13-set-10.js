@@ -107,7 +107,7 @@ export const items = [
       ],
       [
         "The town in the story has changed greatly over the years.",
-        "The text compares places and says nothing about changes over time.",
+        "The text compares places and does not address changes over time.",
       ],
       [
         "The town in the story is larger than those in Ohio or Montana.",
@@ -207,7 +207,7 @@ export const items = [
       ],
       [
         "frightening",
-        "The cat leaves because its vanity is hurt and not because it is afraid.",
+        "The cat leaves because its vanity is hurt rather than because it is afraid.",
       ],
     ],
     "The word “while” sets the remark against “a neatly turned compliment.” So the remark must be the opposite of a compliment.",
@@ -274,7 +274,7 @@ export const items = [
       ],
       [
         "Collections of the songs were printed in the United States after the Civil War.",
-        "This shows that the songs were written down and not where they began.",
+        "This shows that the songs were written down rather than where they began.",
       ],
       [
         "Audiences in Europe admired the songs when choirs performed them there.",
@@ -282,7 +282,7 @@ export const items = [
       ],
       [
         "Many of the songs were changed as they passed from one singer to another.",
-        "This supports the claim that the music changed and not the claim about where it began.",
+        "This supports the claim that the music changed rather than the claim about where it began.",
       ],
     ],
     "Du Bois says that the music came from Africa, “where its counterpart can still be heard.” Similar songs in West Africa would be that counterpart.",
@@ -393,8 +393,8 @@ export const items = [
         "have been waiting",
         "This connects the past with the present, and the wait ended in 1916.",
       ],
-      ["are waiting", "The rest of the sentence is about the past."],
-      ["will have been waiting", "This is about a time in the future."],
+      ["are waiting", "The rest of the sentence concerns the past."],
+      ["will have been waiting", "This concerns a time in the future."],
     ],
     "“By the time a ship reached” names a moment in the past. What came before that moment takes “had.”",
   ),
@@ -415,7 +415,7 @@ export const items = [
       ["that in Sacramento, which is farther inland.", null],
       [
         "in Sacramento’s, which is farther inland.",
-        "This leaves out the noun, so nothing in Sacramento is being compared.",
+        "This omits the noun, so nothing in Sacramento is being compared.",
       ],
     ],
     "A temperature has to be compared with a temperature. “That” stands for “the average summer temperature.”",
@@ -447,7 +447,7 @@ export const items = [
       ["As a result,", null],
       [
         "In contrast,",
-        "Painting by hand is a response to the problem and not its opposite.",
+        "Painting by hand is a response to the problem rather than its opposite.",
       ],
       [
         "In other words,",
@@ -521,7 +521,7 @@ export const items = [
       ],
       [
         "Grace Hopper helped to create programs that turned words into instructions for computers.",
-        "This leaves out Lovelace.",
+        "This omits Lovelace.",
       ],
     ],
     "A similarity has to be true of both women, and “both” makes it clear.",
@@ -542,11 +542,11 @@ export const items = [
     [
       [
         "Eratosthenes, a Greek scholar in Alexandria, estimated the distance around Earth in about 240 BCE.",
-        "This says what he estimated and not how.",
+        "This says what he estimated rather than how.",
       ],
       [
         "More than 2,000 years ago, Eratosthenes made an estimate that was close to the modern figure.",
-        "This is about how good the result was.",
+        "This concerns how good the result was.",
       ],
       [
         "To estimate the distance around Earth, Eratosthenes combined the angle of a shadow in Alexandria with the distance to Syene, where the sun was overhead.",
@@ -579,7 +579,7 @@ export const items = [
       ],
       [
         "Niépce, Daguerre, and Muybridge all helped to develop photography during the 1800s.",
-        "This names three people and says nothing about time.",
+        "This names three people and does not address time.",
       ],
       [
         "Muybridge was able to photograph a galloping horse in 1878 because each picture took a small fraction of a second.",

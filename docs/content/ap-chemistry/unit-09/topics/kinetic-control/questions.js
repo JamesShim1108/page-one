@@ -9,7 +9,7 @@ export const bank = build("9.4", [
     [
       ["The reaction is not favored.", "ΔG° is negative, so it is."],
       ["Its activation energy is very high.", null],
-      ["The value of ΔG° must be wrong.", "ΔG° says nothing about speed."],
+      ["The value of ΔG° must be wrong.", "ΔG° does not address speed."],
       ["The reaction is at equilibrium.", "With such a ΔG°, products would be present."],
     ],
     "C",
@@ -28,14 +28,14 @@ export const bank = build("9.4", [
       ["It is favored but too slow.", null],
     ],
     "A",
-    "The barrier is speed and not favorability.",
+    "The barrier is speed rather than favorability.",
     "Kinetics is about speed.",
   ),
   question(
     "two",
     1,
     "medium",
-    "Which change can make a favored but slow reaction go at a measurable rate?",
+    "Which change can cause a favored but slow reaction to proceed at a measurable rate?",
     [
       ["A catalyst", null],
       ["A lower temperature", "This makes it even slower."],
@@ -65,15 +65,15 @@ export const bank = build("9.4", [
     "two",
     6,
     "medium",
-    "Wood does not burn in air at 25°C until it is lit. After that, it goes on burning. Why?",
+    "Wood does not burn in air at 25°C until it is lit. Once lit, it continues to burn. Why?",
     [
       [
         "Burning is not favored at first, and the match changes ΔG°.",
         "It is favored all along.",
       ],
       [
-        "The match supplies all of the energy that the fire gives off.",
-        "The fire gives off far more.",
+        "The match supplies all of the energy that the fire releases.",
+        "The fire releases far more.",
       ],
       ["The match is a catalyst.", "A match is used up, and it does not lower Eₐ."],
       ["The match supplies the activation energy.", null],
@@ -86,11 +86,11 @@ export const bank = build("9.4", [
     "still",
     6,
     "medium",
-    "For a mixture, Q is 10⁻⁵ and K is 10¹², and nothing seems to happen. What can you conclude?",
+    "For a mixture, Q is 10⁻⁵ and K is 10¹², and no change is observed. What can be concluded?",
     [
       ["The reaction goes in reverse.", "Q < K, so the forward direction is favored."],
       ["The forward reaction is favored but very slow.", null],
-      ["K must be wrong, because nothing happens.", "K does not tell you about speed."],
+      ["K must be wrong, because nothing occurs.", "K does not tell you about speed."],
       ["The mixture is at equilibrium.", "Q and K are very different."],
     ],
     "C",
@@ -125,7 +125,7 @@ export const bank = build("9.4", [
     "two",
     6,
     "hard",
-    "Reaction 1: ΔG° = −5 kJ/mol, Eₐ = 40 kJ/mol. Reaction 2: ΔG° = −300 kJ/mol, Eₐ = 220 kJ/mol. At 25°C, which goes faster, and which has the larger K?",
+    "Reaction 1: ΔG° = −5 kJ/mol, Eₐ = 40 kJ/mol. Reaction 2: ΔG° = −300 kJ/mol, Eₐ = 220 kJ/mol. At 25°C, which is faster, and which has the larger K?",
     [
       ["Reaction 1 is faster, and reaction 2 has the larger K", null],
       ["Reaction 1 for both", "K depends on ΔG°, which is more negative for reaction 2."],

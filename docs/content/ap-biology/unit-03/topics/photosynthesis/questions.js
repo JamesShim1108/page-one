@@ -18,9 +18,9 @@ export const bank = build("3.4", [
     "two-parts",
     1,
     "easy",
-    "Where in the chloroplast do the light reactions take place?",
+    "Where in the chloroplast do the light reactions occur?",
     [
-      ["In the stroma", "The Calvin cycle takes place there."],
+      ["In the stroma", "The Calvin cycle occurs there."],
       ["In the thylakoids", null],
       ["In the outer membrane", "This separates the chloroplast from the cytosol."],
       ["In the nucleus", "This is another organelle."],
@@ -66,7 +66,7 @@ export const bank = build("3.4", [
     "light",
     2,
     "medium",
-    "In a chloroplast, which way do protons flow as ATP synthase makes ATP?",
+    "In a chloroplast, in which direction do protons flow as ATP synthase makes ATP?",
     [
       [
         "From the stroma into the thylakoid",
@@ -87,7 +87,7 @@ export const bank = build("3.4", [
     "calvin",
     5,
     "medium",
-    "Which statement do the data best support?",
+    "Which of the following statements do the data best support?",
     [
       [
         "The Calvin cycle runs faster in the dark.",
@@ -114,7 +114,7 @@ export const bank = build("3.4", [
       ["Less ATP is made, because the proton gradient is lost.", null],
       [
         "More ATP is made, because protons move faster.",
-        "They pass through the leaks and not through ATP synthase.",
+        "They pass through the leaks rather than through ATP synthase.",
       ],
       [
         "No oxygen is made, because water cannot be split.",

@@ -90,7 +90,7 @@ export const bank = topicBank("8.12", [
     [
       [
         "Some young people moved to farms to live together",
-        "This is about the counterculture itself.",
+        "This concerns the counterculture itself.",
       ],
       [
         "Many parents were shocked by the music at Woodstock",
@@ -98,7 +98,7 @@ export const bank = topicBank("8.12", [
       ],
       [
         "Most Americans over the age of forty told pollsters that they disliked hippies in 1969",
-        "This shows distance and not influence.",
+        "This shows distance rather than influence.",
       ],
     ],
     "A change outside the group is what the claim needs.",
@@ -109,7 +109,7 @@ export const bank = topicBank("8.12", [
     "q06",
     "new-left",
     "4.A",
-    "The shooting of students at Kent State University in 1970 took place during protests against",
+    "The shooting of students at Kent State University in 1970 occurred during protests against",
     3,
     "the sending of American troops into Cambodia",
     [
@@ -161,7 +161,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Both rejected the middle-class life of their time and looked for freedom in travel, music, and drugs.",
-    "The Progressives choice is close because they were reformers as well, but they wanted to improve society and not to drop out of it.",
+    "The Progressives choice is close because they were reformers as well, but they wanted to improve society rather than to drop out of it.",
     { r: "comparison" },
   ),
 ]);

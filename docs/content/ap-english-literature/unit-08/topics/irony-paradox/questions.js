@@ -155,12 +155,12 @@ export const bank = build("8.2", [
     "small",
     3,
     "medium",
-    "On the coldest day of the year, a character looks at the frozen pipes and says, “Lovely weather.” What kind of irony is this?",
+    "On the coldest day of the year, a character looks at the frozen pipes and says, “Lovely weather.” What type of irony is this?",
     [
       ["verbal irony, because the words say the opposite of what is meant", null],
       [
         "no irony at all, because there are some people who really like the cold",
-        "The frozen pipes tell us how to take it.",
+        "The frozen pipes indicate how to take it.",
       ],
       [
         "a paradox, because it cannot be cold and lovely at once",

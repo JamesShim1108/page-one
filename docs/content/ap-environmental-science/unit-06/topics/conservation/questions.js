@@ -40,7 +40,7 @@ export const bank = build("6.13", [
     "Which is a method for conserving energy on a large scale?",
     [
       ["Turning off the lights in one bedroom", "This is a home method."],
-      ["Fixing a dripping tap in a kitchen", "This is a home method too."],
+      ["Fixing a dripping tap in a kitchen", "This is a home method as well."],
       ["Wearing a sweater indoors in winter", "One person can do this."],
       ["Building a new train line in a city", null],
     ],
@@ -126,10 +126,10 @@ export const bank = build("6.13", [
     "math",
     6,
     "medium",
-    "A 1,500 W heater runs for 4 hours a day. How many kilowatt-hours does it use in 30 days?",
+    "A 1,500 W heater runs for 4 hours per day. How many kilowatt-hours does it use in 30 days?",
     [
       ["6 kWh", "This is the use for one day."],
-      ["45 kWh", "This leaves out the 4 hours."],
+      ["45 kWh", "This omits the 4 hours."],
       ["180 kWh", null],
       ["180,000 kWh", "Change watts to kilowatts by dividing by 1,000."],
     ],

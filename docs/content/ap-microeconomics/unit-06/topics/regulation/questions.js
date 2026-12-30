@@ -52,16 +52,19 @@ export const bank = build("6.4", [
     "lump",
     1,
     "easy",
-    "A monopoly must pay a lump-sum tax. It stays in business. What happens in the short run?",
+    "A monopoly must pay a lump-sum tax. It remains in business. What happens in the short run?",
     [
       [
         "Its price rises, and its output falls.",
         "This would follow from a tax on each unit.",
       ],
       ["Its profit falls, and nothing else changes.", null],
-      ["Its output falls, and its price stays the same.", "Neither MR nor MC has moved."],
       [
-        "Its price rises, and its output stays the same.",
+        "Its output falls, and its price remains the same.",
+        "Neither MR nor MC has moved.",
+      ],
+      [
+        "Its price rises, and its output remains the same.",
         "It already charges what buyers will pay.",
       ],
     ],
@@ -94,7 +97,7 @@ export const bank = build("6.4", [
       ["H", "Here the price is below ATC, so the company has a loss."],
       [
         "The point where MR meets MC",
-        "This gives the quantity at F and not a price on demand.",
+        "This gives the quantity at F rather than a price on demand.",
       ],
       ["F", "This is the company’s own choice, with a profit."],
     ],
@@ -107,7 +110,7 @@ export const bank = build("6.4", [
     "natural",
     2,
     "medium",
-    "How large a lump-sum subsidy does the company need to stay in business at the socially optimal price?",
+    "How large a lump-sum subsidy does the company need to remain in business at the socially optimal price?",
     [
       ["$3", "This is the loss on each unit."],
       ["$64", "This is its revenue at H."],
@@ -181,7 +184,7 @@ export const bank = build("6.4", [
     [
       ["18 and $22", null],
       ["18 and $28", "Subtract 18 from 40."],
-      ["21 and $19", "A subsidy of $6 raises the quantity by 3 and not by 6."],
+      ["21 and $19", "A subsidy of $6 raises the quantity by 3 rather than by 6."],
       ["15 and $25", "This is the result without the subsidy."],
     ],
     "B",

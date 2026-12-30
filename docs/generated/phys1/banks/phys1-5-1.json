@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -330,9 +330,9 @@
       "explanation": "Δθ = 6(4) + ½(2)(4²) = 24 + 16 = 40 rad.",
       "choiceExplanations": [
         "Δθ = 6(4) + ½(2)(4²) = 24 + 16 = 40 rad.",
-        "This leaves out the angular velocity at the start.",
+        "This omits the angular velocity at the start.",
         "Take half of αt², not all of it.",
-        "This leaves out the acceleration."
+        "This omits the acceleration."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Use the equation that matches Δx = v₀t + ½at².",
@@ -359,8 +359,8 @@
       "correctAnswer": 2,
       "explanation": "The area is ½(4)(8) + 6(8) = 16 + 48 = 64 rad.",
       "choiceExplanations": [
-        "This uses 8 rad/s for the whole time.",
-        "This leaves out the first 4 s.",
+        "This uses 8 rad/s for the entire time.",
+        "This omits the first 4 s.",
         "The area is ½(4)(8) + 6(8) = 16 + 48 = 64 rad.",
         "This is the area of a triangle over all 10 s."
       ],
@@ -436,7 +436,7 @@
       "concept": "quantities",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "A door swings open. Which statement about its points is correct?",
+      "prompt": "A door swings open. Which of the following statements about its points is correct?",
       "choices": [
         "The handle has a larger angular velocity than a point near the hinge.",
         "A point near the hinge turns through a larger angle.",
@@ -469,7 +469,7 @@
       "prompt": "Counterclockwise is positive. A wheel has ω = −8 rad/s and α = +2 rad/s². What is it doing?",
       "choices": [
         "It turns counterclockwise and speeds up.",
-        "It turns clockwise, and its spin gets slower.",
+        "It turns clockwise, and its spin becomes slower.",
         "It turns counterclockwise and slows down.",
         "It turns clockwise and speeds up."
       ],

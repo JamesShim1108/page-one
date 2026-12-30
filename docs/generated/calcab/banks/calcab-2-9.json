@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcab-2-practice",
@@ -327,7 +327,7 @@
         "The quotient rule subtracts the second product."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Swapping the two products changes the sign of the whole answer.",
+      "distinguisher": "Swapping the two products changes the sign of the entire answer.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -381,7 +381,7 @@
       "correctAnswer": 1,
       "explanation": "f′(3) = (2(3) · 3 − (9 + 3) · 1)/9 = 6/9 = 2/3. Rewriting as x + 3/x gives the same result: 1 − 3/9.",
       "choiceExplanations": [
-        "This leaves out the second product, f(3) · 1 = 12.",
+        "This omits the second product, f(3) · 1 = 12.",
         "f′(3) = (2(3) · 3 − (9 + 3) · 1)/9 = 6/9 = 2/3. Rewriting as x + 3/x gives the same result: 1 − 3/9.",
         "This is f(3).",
         "The numerator is 18 − 12. Reversing it changes the sign."
@@ -412,7 +412,7 @@
       "explanation": "1 = (f′(1) · 2 − 4 · 3)/2², so 4 = 2f′(1) − 12 and f′(1) = 8.",
       "choiceExplanations": [
         "This solves f′(1)/g′(1) = 1, which divides the derivatives.",
-        "This leaves out the square in the denominator: 1 = (2f′(1) − 12)/2.",
+        "This omits the square in the denominator: 1 = (2f′(1) − 12)/2.",
         "1 = (f′(1) · 2 − 4 · 3)/2², so 4 = 2f′(1) − 12 and f′(1) = 8.",
         "This adds the second product: 1 = (2f′(1) + 12)/4."
       ],

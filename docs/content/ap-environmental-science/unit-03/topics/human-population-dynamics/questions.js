@@ -25,7 +25,7 @@ export const bank = build("3.8", [
     ],
     "B",
     "70 ÷ 1.4 = 50 years.",
-    "The rule of 70 always divides, and it uses the percent and not the decimal.",
+    "The rule of 70 always divides, and it uses the percent rather than the decimal.",
   ),
   question(
     "growth-rate",
@@ -35,7 +35,7 @@ export const bank = build("3.8", [
     [
       ["15%", "15 per 1,000 is 1.5 per 100."],
       ["3.3%", "This adds births and deaths."],
-      ["0.15%", "Divide 15 by 10 and not by 100."],
+      ["0.15%", "Divide 15 by 10 rather than by 100."],
       ["1.5%", null],
     ],
     "A",
@@ -69,7 +69,7 @@ export const bank = build("3.8", [
     "medium",
     "Based on the table, what is the total growth rate of country V, with migration included?",
     [
-      ["0.2%", "This leaves out migration."],
+      ["0.2%", "This omits migration."],
       ["2.7%", "This adds all four numbers."],
       ["0.7%", null],
       ["7%", "7 per 1,000 is 0.7 per 100."],
@@ -85,9 +85,9 @@ export const bank = build("3.8", [
     "medium",
     "Based on the table, about how long will the population of country W take to double, with migration included?",
     [
-      ["25 years", "This leaves out emigration."],
+      ["25 years", "This omits emigration."],
       ["28 years", null],
-      ["2.8 years", "The growth rate is 2.5% and not 25%."],
+      ["2.8 years", "The growth rate is 2.5% rather than 25%."],
       ["175 years", "This multiplies 70 by 2.5."],
     ],
     "A",
@@ -99,7 +99,7 @@ export const bank = build("3.8", [
     "limits-on-people",
     1,
     "medium",
-    "Which of these is a density-dependent limit on a human population?",
+    "Which of the following is a density-dependent limit on a human population?",
     [
       ["An earthquake", "It does not depend on the number of people."],
       [
@@ -135,11 +135,11 @@ export const bank = build("3.8", [
     "growth-rate",
     5,
     "hard",
-    "Between 1950 and 1970, a country’s birth rate stayed at 40 per 1,000, and its death rate fell from 28 to 12. What happened to its growth rate?",
+    "Between 1950 and 1970, a country’s birth rate remained at 40 per 1,000, and its death rate fell from 28 to 12. What happened to its growth rate?",
     [
       ["It fell from 2.8% to 1.2%.", "These are the death rates divided by 10."],
       [
-        "It stayed the same, because the birth rate did not change.",
+        "It remained the same, because the birth rate did not change.",
         "Growth depends on deaths as well.",
       ],
       ["It rose from 1.2% to 2.8%.", null],

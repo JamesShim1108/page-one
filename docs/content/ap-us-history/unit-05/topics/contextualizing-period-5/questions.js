@@ -51,7 +51,7 @@ export const bank = topicBank("5.1", [
         "Americans did not seriously debate that change.",
       ],
     ],
-    why: "Questions about the rights of women, immigrants, American Indians, and African Americans, enslaved and free, stayed at the center of public debate.",
+    why: "Questions about the rights of women, immigrants, American Indians, and African Americans, enslaved and free, remained at the center of public debate.",
     d: "The property requirements choice is close because voting rights were a major question in the early 1800s, but most states had dropped those rules for white men.",
   },
   {
@@ -97,7 +97,7 @@ export const bank = topicBank("5.1", [
       ],
       [
         "The closing of European ports to trade with the United States after the Mexican War",
-        "European ports stayed open to American trade.",
+        "European ports remained open to American trade.",
       ],
       [
         "A treaty that gave Irish families the right to settle in Canada before the United States",

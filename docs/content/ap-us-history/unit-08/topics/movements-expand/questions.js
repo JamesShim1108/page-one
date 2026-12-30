@@ -36,7 +36,7 @@ export const bank = topicBank("8.11", [
       ["private clubs", "The law did not cover them."],
       [
         "the election of members of Congress and of the president",
-        "It is about education.",
+        "It concerns education.",
       ],
     ],
     "It is best known for its effect on college and high school sports.",
@@ -80,7 +80,7 @@ export const bank = topicBank("8.11", [
         "This was Mendez v. Westminster.",
       ],
     ],
-    "Their union asked the whole country to stop buying grapes, and in 1970 the growers signed contracts.",
+    "Their union asked the entire country to stop buying grapes, and in 1970 the growers signed contracts.",
     "The separate schools choice is close because it is an important victory for Mexican Americans, but it came twenty years earlier.",
     { kc: ["KC-8.2.II.B"] },
   ),
@@ -88,7 +88,7 @@ export const bank = topicBank("8.11", [
     "q05",
     "latino-and-indian",
     "1.B",
-    "The main goal of the American Indian Movement was to",
+    "The primary goal of the American Indian Movement was to",
     0,
     "win respect for treaties and the right of tribes to govern themselves",
     [
@@ -115,7 +115,7 @@ export const bank = topicBank("8.11", [
     "used the power of buyers to put pressure on businesses",
     [
       ["were led by the same person", "Chavez led one, and King led the other."],
-      ["took place in California", "Montgomery is in Alabama."],
+      ["occurred in California", "Montgomery is in Alabama."],
       [
         "were mainly aimed at winning the vote for people who had been kept from the polls",
         "Neither was about voting.",

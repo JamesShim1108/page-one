@@ -22,18 +22,18 @@ export const bank = build("2.3", [
     [
       [
         "It will rain for 30% of the day.",
-        "The number is about how often it rains and not about how long.",
+        "The number concerns how often it rains rather than how long.",
       ],
       ["It will rain over 30% of the city.", "The number is not about area."],
       [
         "It will certainly not rain, because 0.3 is less than 0.5.",
-        "Rain happens on some of these days.",
+        "Rain occurs on some of these days.",
       ],
       ["It rains on about 30% of days like this one in the long run.", null],
     ],
     "A",
     "A probability is a long-run proportion.",
-    "Think of a large number of days like this.",
+    "Consider a large number of days like this.",
   ),
   question(
     "long-run",
@@ -142,7 +142,7 @@ export const bank = build("2.3", [
       ],
     ],
     "D",
-    "A trial acts out the whole situation once: five people and one question about them.",
+    "A trial acts out the entire situation once: five people and one question about them.",
     "What happens one time in the real situation?",
   ),
   question(

@@ -59,7 +59,7 @@ export const lesson = build("6.1", {
       [
         "DNA has to do two things: keep the message safe, and be easy to copy. Its strong backbone does the first. Its weak hydrogen bonds do the second, because the strands can be pulled apart without breaking either one.",
         table(
-          "Bases in the genetic material of two viruses (made up for practice)",
+          "Bases in the genetic material of two viruses (hypothetical data)",
           ["Virus", "A", "T", "U", "G", "C"],
           [
             ["1", "31%", "31%", "0", "19%", "19%"],

@@ -26,7 +26,7 @@ export const bank = build("3.5", [
     [
       ["AD and LRAS", "They cross at the current output only when there is no gap."],
       ["AD and SRAS", null],
-      ["LRAS and the PPC", "Both show capacity and not current output."],
+      ["LRAS and the PPC", "Both show capacity rather than current output."],
       ["SRAS and LRAS", "The buyers are missing."],
     ],
     "A",
@@ -73,7 +73,7 @@ export const bank = build("3.5", [
       ["It is at the natural rate.", "This is true at Yf."],
       ["It is below the natural rate.", "This is true to the right of LRAS."],
       ["It is above the natural rate.", null],
-      ["It is only frictional.", "There is cyclical unemployment too."],
+      ["It is only frictional.", "There is cyclical unemployment as well."],
     ],
     "A",
     "Output is below Yf, so there is cyclical unemployment on top of the natural rate.",
@@ -93,7 +93,7 @@ export const bank = build("3.5", [
       ],
       [
         "Output is fixed in the short run and flexible in the long run.",
-        "It is nearly the other way around.",
+        "It is nearly the reverse.",
       ],
       ["Wages have fully adjusted in the long run, but not in the short run.", null],
     ],
@@ -143,7 +143,7 @@ export const bank = build("3.5", [
       ["They have different full-employment outputs.", null],
       [
         "They have different inflation rates.",
-        "The gap depends on output and not on inflation.",
+        "The gap depends on output rather than on inflation.",
       ],
       ["One of them measured GDP wrongly.", "No error is needed."],
       ["They have different AD curves.", "The curves cross at the same point."],

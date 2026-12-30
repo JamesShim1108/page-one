@@ -20,7 +20,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "Every other claim and piece of evidence is there to defend it.",
-    "Look for its job, and not its place.",
+    "Identify its job, not its place.",
   ),
   question(
     "write-it",
@@ -55,7 +55,7 @@ export const bank = build("2.3", [
       ],
     ],
     "A",
-    "The reader has to put the main claim into words.",
+    "The reader must put the main claim into words.",
     "“Imply” means to suggest without saying.",
   ),
   question(
@@ -167,7 +167,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "It says what the advantage and the disadvantage are, and how one leads to the other.",
-    "Look for a claim that someone could dispute.",
+    "Identify a claim that someone could dispute.",
   ),
   question(
     "preview",
@@ -190,7 +190,7 @@ export const bank = build("2.3", [
       ],
     ],
     "C",
-    "The thesis is a promise about what is to come. The paragraph has to serve it, or the thesis has to change.",
+    "The thesis is a promise about what is to come. The paragraph must serve it, or the thesis must change.",
     "Compare the parts of the thesis with the parts of the essay.",
   ),
   question(
@@ -201,7 +201,7 @@ export const bank = build("2.3", [
     [
       [
         "James uses examples, contrast, and diction to convince his audience.",
-        "This lists tools and says nothing about how they work.",
+        "This lists tools and does not address how they work.",
       ],
       [
         "James makes rhetorical choices to convince teachers that psychology has limits.",
@@ -218,7 +218,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "It names a choice and says what the choice does for this audience.",
-    "Look for a choice, an audience, and an effect.",
+    "Identify a choice, an audience, and an effect.",
     james,
   ),
 ]);

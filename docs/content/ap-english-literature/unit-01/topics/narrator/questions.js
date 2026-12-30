@@ -19,7 +19,7 @@ export const bank = build("1.4", [
     ],
     "B",
     "“We” and “I” show that the narrator takes part in the events.",
-    "Look at the pronouns outside of any quotation marks.",
+    "Consider the pronouns outside of any quotation marks.",
   ),
   question(
     "who-tells",
@@ -53,7 +53,7 @@ export const bank = build("1.4", [
       ],
       [
         "Point of view belongs to poems and songs, and perspective belongs to stories and novels.",
-        "Both belong to all kinds of writing.",
+        "Both belong to all types of writing.",
       ],
       ["There is no difference between them.", "They answer two different questions."],
     ],
@@ -77,7 +77,7 @@ export const bank = build("1.4", [
     ],
     "A",
     "By making it her opinion, the narrator leaves room for us to doubt it.",
-    "Ask why the narrator does not simply say that she was an expert.",
+    "Determine why the narrator does not simply say that she was an expert.",
     seat,
   ),
   question(
@@ -165,7 +165,7 @@ export const bank = build("1.4", [
     ],
     "D",
     "He has “keen eyes” and still sees nothing. Only the reader has been let in.",
-    "Ask what we learn about her from his failure.",
+    "Determine what we learn about her from his failure.",
     cable,
   ),
   question(
@@ -193,7 +193,7 @@ export const bank = build("1.4", [
     ],
     "A",
     "It says what the point of view does to a reader and why.",
-    "Function means effect. Look for “because” and a result.",
+    "Function means effect. Identify “because” and a result.",
     end,
   ),
 ]);

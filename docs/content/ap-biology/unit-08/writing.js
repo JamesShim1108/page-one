@@ -108,9 +108,9 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), you can argue that the herons will not change much if you say that they eat other animals too. The question does not say that they do, so you have to state it.",
+      "In (d), you can argue that the herons will not change much if you say that they eat other animals as well. The question does not say that they do, so you have to state it.",
     errors: [
-      "Leaving out the units in part (c1). The answer is a rate.",
+      "Omitting the units in part (c1). The answer is a rate.",
       "Writing that growth is fastest at K. It is zero there.",
       "Saying that the algae will decrease because the food web is broken. Follow one link at a time.",
       "Repeating the numbers in part (b2) without saying whether the ranges overlap.",
@@ -121,7 +121,7 @@ export const writingQuizzes = [
     headline: "Compare the diversity of two meadows, and predict which one will recover.",
     kind: "Short question",
     prompt:
-      "Students count the flowering plants in two meadows of the same size. (The data are made up for practice.)",
+      "Students count the flowering plants in two meadows of the same size. (The data are hypothetical.)",
     blocks: [
       table(
         "Plants counted",

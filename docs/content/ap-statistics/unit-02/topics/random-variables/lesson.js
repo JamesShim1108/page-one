@@ -43,7 +43,7 @@ export const lesson = build("2.8", {
       "Show every value and its chance.",
       [
         table(
-          "X = number of siblings of a random student at a school (made up for practice)",
+          "X = number of siblings of a random student at a school (hypothetical data)",
           ["x", "P(X = x)"],
           [
             ["0", "0.20"],

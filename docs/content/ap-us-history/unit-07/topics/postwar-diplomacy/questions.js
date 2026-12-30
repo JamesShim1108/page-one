@@ -19,7 +19,7 @@ export const bank = topicBank("7.14", [
         "The Soviet Union and Britain had fought longer.",
       ],
       [
-        "It had lost fewer soldiers than any other nation in the world, including those that stayed neutral",
+        "It had lost fewer soldiers than any other nation in the world, including those that remained neutral",
         "Neutral nations lost fewer.",
       ],
     ],
@@ -133,10 +133,10 @@ export const bank = topicBank("7.14", [
     1,
     "American troops remained in Germany and Japan after the fighting ended",
     [
-      ["Women lost many of their factory jobs in 1945", "This is about life at home."],
+      ["Women lost many of their factory jobs in 1945", "This concerns life at home."],
       [
         "Millions of soldiers came home and went to college",
-        "This is about life at home.",
+        "This concerns life at home.",
       ],
       [
         "The United States had sold oil and scrap metal to Japan until shortly before the war",

@@ -123,7 +123,7 @@ export const bank = topicBank("6.12", [
         "the end of the Civil War and the return of soldiers",
         "This was almost thirty years earlier.",
       ],
-      ["the purchase of Alaska from Russia", "This took place in 1867."],
+      ["the purchase of Alaska from Russia", "This occurred in 1867."],
       [
         "the success of federal programs to give work to the jobless",
         "There were no such programs.",
@@ -148,7 +148,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "They thought that the economy needed buyers and resources overseas.",
-    "The laissez-faire choice is close because it is an economic idea of the time, but it calls for less government action and not more.",
+    "The laissez-faire choice is close because it is an economic idea of the time, but it calls for less government action rather than more.",
     { kc: ["KC-6.1.I.E.ii"] },
   ),
   mc(
@@ -165,7 +165,7 @@ export const bank = topicBank("6.12", [
       ],
       [
         "The states should pay for seeds from their own taxes",
-        "He speaks of private charity and not of state taxes.",
+        "He speaks of private charity rather than of state taxes.",
       ],
       [
         "The Constitution requires Congress to feed the hungry in a time of drought",

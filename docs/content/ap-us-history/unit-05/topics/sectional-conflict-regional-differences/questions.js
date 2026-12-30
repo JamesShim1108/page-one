@@ -33,7 +33,7 @@ export const bank = topicBank("5.5", [
     sub: "5.B",
     r: "causation",
     kc: ["KC-5.1.II.A"],
-    q: "Which of the following was a main cause of Irish migration to the United States in the late 1840s?",
+    q: "Which of the following was a primary cause of Irish migration to the United States in the late 1840s?",
     right: "A famine that followed the failure of the potato crop",
     at: 0,
     wrong: [
@@ -116,7 +116,7 @@ export const bank = topicBank("5.5", [
     wrong: [
       [
         "Anger among Northern workers at the Fugitive Slave Act of 1850",
-        "That anger helped the antislavery cause and not nativism.",
+        "That anger helped the antislavery cause rather than nativism.",
       ],
       [
         "A law that gave immigrants the right to vote after one year in the country",
@@ -151,7 +151,7 @@ export const bank = topicBank("5.5", [
       ],
       [
         "violated the Fugitive Slave Act and the rights of the Northern states",
-        "The Act helped slaveholders and not free-soilers.",
+        "The Act helped slaveholders rather than free-soilers.",
       ],
     ],
     why: "Free-soilers feared that slave labor would crowd free workers out of the West.",
@@ -318,7 +318,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Lincoln says that “their thinking it right and our thinking it wrong is the precise fact upon which depends the whole controversy.”",
-    d: "The tariff choice is close because economic issues divided the sections, but the paragraph names slavery as the whole controversy.",
+    d: "The tariff choice is close because economic issues divided the sections, but the paragraph names slavery as the entire controversy.",
     stim: excerpts.lincolnCooper,
   },
 ]);

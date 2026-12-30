@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Heredity",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "description": "Trace chromosomes through meiosis, apply and test Mendelian ratios, and interpret results that depart from them.",
     "quizzes": [
       {
         "id": "bio-5-practice",
@@ -244,10 +244,10 @@
         "A fertilized egg would then have 92.",
         "Meiosis makes haploid cells, with one chromosome from each pair. When an egg and a sperm meet, 23 and 23 make 46 again.",
         "Meiosis lowers the number. It does not raise it.",
-        "The number is cut in half once, and not twice."
+        "The number is cut in half once, not twice."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about what the number has to be after the egg is fertilized.",
+      "distinguisher": "Consider what the number has to be after the egg is fertilized.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -273,7 +273,7 @@
       "choiceExplanations": [
         "DNA strands separate when DNA is copied, before meiosis begins.",
         "The cytoplasm divides later, in cytokinesis.",
-        "These stay together until anaphase II.",
+        "These remain together until anaphase II.",
         "In anaphase I, the two members of each pair go to opposite ends. Each one still has two sister chromatids."
       ],
       "nearMissIndex": 2,
@@ -321,7 +321,7 @@
       "concept": "first",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "You look at a dividing cell through a microscope. Pairs of homologous chromosomes stand side by side across the middle. Which stage is it?",
+      "prompt": "A dividing cell is observed through a microscope. Pairs of homologous chromosomes are aligned side by side along the center of the cell. Which stage is shown?",
       "choices": [
         "Metaphase II",
         "Metaphase of mitosis",
@@ -381,7 +381,7 @@
       "concept": "compare",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement is true of both mitosis and meiosis II?",
+      "prompt": "Which of the following statements is true of both mitosis and meiosis II?",
       "choices": [
         "Homologous chromosomes pair up.",
         "Sister chromatids are pulled apart.",
@@ -391,9 +391,9 @@
       "correctAnswer": 1,
       "explanation": "Meiosis II works much like mitosis. The chromosomes line up in single file, and their chromatids separate.",
       "choiceExplanations": [
-        "This happens only in prophase I.",
+        "This occurs only in prophase I.",
         "Meiosis II works much like mitosis. The chromosomes line up in single file, and their chromatids separate.",
-        "That takes place in meiosis I.",
+        "That occurs in meiosis I.",
         "A cell that enters meiosis II is haploid."
       ],
       "nearMissIndex": 2,
@@ -452,9 +452,9 @@
       "explanation": "Anaphase I separates homologous chromosomes and leaves the chromatids joined. The cell needs to break those centromere proteins only in anaphase II.",
       "choiceExplanations": [
         "Anaphase I separates homologous chromosomes and leaves the chromatids joined. The cell needs to break those centromere proteins only in anaphase II.",
-        "Sister chromatids stay together in anaphase I in any case.",
+        "Sister chromatids remain together in anaphase I in any case.",
         "This comes before any chromosomes are pulled apart.",
-        "The drug acts on the centromere and not on copying."
+        "The drug acts on the centromere rather than on copying."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Go through the steps, and stop at the first one that needs chromatids to come apart.",

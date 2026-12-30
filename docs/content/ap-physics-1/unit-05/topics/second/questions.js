@@ -98,7 +98,7 @@ export const bank = build("5.6", [
     "law",
     2,
     "medium",
-    "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the size of the torque of friction?",
+    "A wheel with I = 0.50 kg·m² turns at 20 rad/s. Friction at its axle stops it in 10 s. What is the magnitude of the torque of friction?",
     [
       ["10 N·m", "This multiplies I by ω and forgets the time."],
       ["1.0 N·m", null],
@@ -134,7 +134,7 @@ export const bank = build("5.6", [
     "pulley",
     2,
     "hard",
-    "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is let go?",
+    "A 2 kg bucket hangs from a string that is wrapped around a solid disk with a mass of 4 kg (I = ½MR²). The disk turns freely. What is the acceleration of the bucket after it is released?",
     [
       ["5.0 m/s²", null],
       [

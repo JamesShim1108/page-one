@@ -326,7 +326,7 @@ export const problems = [
         ],
         solution: [
           `The factor ${factorText(a)}² has an even exponent, so the graph touches the x-axis at x = ${num(a)} and turns around there instead of crossing.`,
-          `Near x = ${num(a)} the output is ${lowAtA ? "positive" : "negative"} on both sides, so the graph stays ${lowAtA ? "above" : "below"} the x-axis there. The point (${num(a)}, 0) is a relative ${lowAtA ? "minimum" : "maximum"}.`,
+          `Near x = ${num(a)} the output is ${lowAtA ? "positive" : "negative"} on both sides, so the graph remains ${lowAtA ? "above" : "below"} the x-axis there. The point (${num(a)}, 0) is a relative ${lowAtA ? "minimum" : "maximum"}.`,
           `The y-intercept is f(0) = ${num(poly.at(0).value)}.`,
         ],
         data: { text, a, b, c, lowAtA, intercept: poly.at(0).value },

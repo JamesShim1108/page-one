@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -289,7 +289,7 @@
       "concept": "kinetic",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "A 15 kg box slides on a level floor. The coefficient of kinetic friction is 0.20. How large is the friction on the box?",
+      "prompt": "A 15 kg box slides on a level floor. The coefficient of kinetic friction is 0.20. What is the magnitude of the friction force on the box?",
       "choices": [
         "3 N",
         "30 N",
@@ -319,7 +319,7 @@
       "concept": "static",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A 100 N crate is at rest on a level floor with μ_s = 0.50 and μ_k = 0.30. You push it horizontally with 20 N. How large is the friction on the crate?",
+      "prompt": "A 100 N crate is at rest on a level floor with μ_s = 0.50 and μ_k = 0.30. It is pushed horizontally with a force of 20 N. What is the magnitude of the friction force on the crate?",
       "choices": [
         "50 N",
         "30 N",
@@ -327,12 +327,12 @@
         "20 N"
       ],
       "correctAnswer": 3,
-      "explanation": "The push is less than the limit of 50 N, so the crate stays at rest, and friction balances the push.",
+      "explanation": "The push is less than the limit of 50 N, so the crate remains at rest, and friction balances the push.",
       "choiceExplanations": [
         "This is the largest possible static friction. The crate needs only enough to balance the push.",
         "This is kinetic friction, but the crate does not slide.",
         "Then the crate would start to move.",
-        "The push is less than the limit of 50 N, so the crate stays at rest, and friction balances the push."
+        "The push is less than the limit of 50 N, so the crate remains at rest, and friction balances the push."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Does the crate move? What does that say about the net force?",
@@ -349,7 +349,7 @@
       "concept": "static",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "You walk forward without slipping. What pushes you forward?",
+      "prompt": "A person walks forward without slipping. Which force accelerates the person forward?",
       "choices": [
         "Static friction from the ground",
         "The force of your leg muscles on your body",
@@ -389,7 +389,7 @@
       "correctAnswer": 2,
       "explanation": "At the moment of slipping, mg sin θ = μ_s mg cos θ, so μ_s = tan θ = 0.70.",
       "choiceExplanations": [
-        "This is the sine. The normal force is smaller on a ramp, too.",
+        "This is the sine. The normal force is smaller on a ramp, as well.",
         "This is the cosine.",
         "At the moment of slipping, mg sin θ = μ_s mg cos θ, so μ_s = tan θ = 0.70.",
         "The mass cancels."
@@ -414,7 +414,7 @@
         "It is smaller on the small face, because less area touches.",
         "It is larger on the small face, because the pressure is greater.",
         "It is larger on the small face, because the brick is taller.",
-        "It stays the same, because the normal force and the materials are the same."
+        "It remains the same, because the normal force and the materials are the same."
       ],
       "correctAnswer": 3,
       "explanation": "F_f = μ_kF_N. Neither the coefficient nor the normal force has changed.",
@@ -577,7 +577,7 @@
         "a = g sin θ − μ_k g cos θ = 6.0 − 0.25(8.0) = 4.0 m/s².",
         "This adds friction to the pull of gravity. Friction points up the ramp.",
         "This uses μ_k g for the friction. The normal force is mg cos θ.",
-        "This leaves out friction."
+        "This omits friction."
       ],
       "nearMissIndex": 2,
       "distinguisher": "The normal force on a ramp is less than mg.",

@@ -7,7 +7,7 @@ export const bank = build("3.3", [
     "easy",
     "A confidence interval is (0.42, 0.50). What is the margin of error?",
     [
-      ["0.08", "This is the whole width."],
+      ["0.08", "This is the entire width."],
       ["0.46", "This is the center."],
       ["0.42", "This is the lower end."],
       ["0.04", null],
@@ -58,7 +58,7 @@ export const bank = build("3.3", [
       ["0.025", "This is the standard error."],
       ["0.500", "This is the sample proportion."],
       ["0.049", null],
-      ["0.098", "This is the whole width of the interval."],
+      ["0.098", "This is the entire width of the interval."],
     ],
     "A",
     "SE = √(0.5 × 0.5/400) = 0.025, and 1.96 × 0.025 = 0.049.",
@@ -71,7 +71,7 @@ export const bank = build("3.3", [
     "In a random sample of 100 cars, 20 are electric. Which is a 95% confidence interval for the proportion of all cars in the city that are electric?",
     [
       ["0.20 ± 1.96(0.04)", null],
-      ["0.20 ± 0.04", "This leaves out the critical value."],
+      ["0.20 ± 0.04", "This omits the critical value."],
       ["0.20 ± 1.96(0.16)", "0.16 is p̂(1 − p̂). Divide by 100 and take the square root."],
       ["0.80 ± 1.96(0.04)", "This is centered on the cars that are not electric."],
     ],
@@ -85,7 +85,7 @@ export const bank = build("3.3", [
     "medium",
     "A pollster wants a margin of error of at most 0.05 with 95% confidence and has no earlier estimate. What is the smallest sample size?",
     [
-      ["384", "The formula gives 384.16, and it has to be rounded up."],
+      ["384", "The formula gives 384.16, and it must be rounded up."],
       ["20", "This is 1/0.05."],
       ["97", "This would give a margin of about 0.10."],
       ["385", null],
@@ -113,7 +113,7 @@ export const bank = build("3.3", [
     "the-form",
     3,
     "hard",
-    "Two students use the same data. One finds a 90% confidence interval, and the other finds a 99% confidence interval. Which statement is true?",
+    "Two students use the same data. One finds a 90% confidence interval, and the other finds a 99% confidence interval. Which of the following statements is true?",
     [
       [
         "The 90% interval is wider, because it is less certain.",

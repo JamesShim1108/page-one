@@ -98,7 +98,7 @@ function recentWorkSection(work) {
   if (!resume && !items.length) return "";
   const alternatives = items.filter((item) => item.key !== resume?.key).slice(0, 3);
   return `<section class="recent-work" aria-labelledby="recent-work-title">
-    <div class="section-heading"><h2 id="recent-work-title">${resume ? "Where you left off" : "Recently opened"}</h2>${items.length ? '<button type="button" class="text-button" data-action="clear-recents">Clear recent</button>' : ""}</div>
+    <div class="section-heading"><h2 id="recent-work-title">${resume ? "Continue studying" : "Recently opened"}</h2>${items.length ? '<button type="button" class="text-button" data-action="clear-recents">Clear recent</button>' : ""}</div>
     ${resume ? `<article class="recent-work-resume"><div><p class="eyebrow">${recentLabel(resume)}</p><h3>${esc(resume.title)}</h3><p>${esc(resume.detail || "Saved work ready to continue")}</p></div>${link(recentRoute(resume), `Resume ${arrow}`, "btn")}</article>` : ""}
     ${alternatives.length ? `<div class="recent-work-grid" aria-label="Recent destinations">${alternatives.map(recentCard).join("")}</div>` : ""}
   </section>`;
@@ -144,12 +144,12 @@ const SAT_WAYS = [
   [
     "/test-practice/sat?mode=smart",
     "Ten questions",
-    "A mix that leans toward the skills you miss",
+    "A mixed set weighted toward the skills you miss",
   ],
   [
     "/test-practice/sat?mode=random",
     "Random problem",
-    "One at a time, checked as you go",
+    "One question at a time, checked immediately",
   ],
   ["/test-learn/sat", "Lessons", "One for each skill on the test"],
   ["/test-prep", "Full practice tests", "PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT"],
@@ -158,7 +158,7 @@ const SAT_WAYS = [
 function satSection() {
   return `<section class="home-sat" aria-labelledby="home-sat-title">
     <div><h2 id="home-sat-title">PSAT and SAT</h2>
-      <p>Original questions in the style of the digital test. When you miss one, it comes back a few days later.</p></div>
+      <p>Original questions in the style of the digital test. Missed questions reappear a few days later for review.</p></div>
     <ul class="link-rows">${SAT_WAYS.map(([path, title, text]) => `<li><a href="#${path}"><strong>${title}</strong><span>${text}</span></a></li>`).join("")}</ul>
   </section>`;
 }
@@ -193,16 +193,16 @@ export function homePage({ courses }, recent = null) {
     <section class="home-top" aria-labelledby="home-title">
       <div class="home-copy">
         <h1 id="home-title">Free lessons and practice for AP exams and the SAT</h1>
-        <p class="home-intro">${topics ? `${number(topics)} AP topics and ${number(questions)} AP questions, plus` : "AP courses and"} a full PSAT and SAT section. Every wrong answer tells you why it is wrong. You do not need an account.</p>
-        <div class="actions">${resume ? link(recentRoute(resume), "Resume", "btn") : link("/?section=courses", "Pick a course", "btn")}
-          ${link("/test-prep", "Go to the SAT", "btn secondary")}
+        <p class="home-intro">${topics ? `${number(topics)} AP topics and ${number(questions)} AP questions, plus` : "AP courses and"} a full PSAT and SAT section. Every incorrect answer includes an explanation. No account is required.</p>
+        <div class="actions">${resume ? link(recentRoute(resume), "Resume", "btn") : link("/?section=courses", "Browse courses", "btn")}
+          ${link("/test-prep", "PSAT and SAT practice", "btn secondary")}
         </div>
       </div>
       <div class="home-question" data-home-question aria-label="Sample question">${questionCard(0)}</div>
     </section>
     ${recentWorkSection(work)}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
-      <div class="section-heading"><h2 id="courses-title">Courses</h2>${link("/courses", "See what each one covers", "text-link")}</div>
+      <div class="section-heading"><h2 id="courses-title">Courses</h2>${link("/courses", "Compare all courses", "text-link")}</div>
       ${shelf(courses)}
     </section>
     ${satSection()}
@@ -313,7 +313,7 @@ export function coursePage({ course, units, exams = [] }) {
     ${mockExamList(exams)}
     ${
       course.readyTopicCount
-        ? `<h2 class="list-title">Weak spots</h2><div class="set-list"><a href="#/weak-spots?course=${esc(course.id)}" class="set-row is-ready">
+        ? `<h2 class="list-title">Areas to improve</h2><div class="set-list"><a href="#/weak-spots?course=${esc(course.id)}" class="set-row is-ready">
     <div><h3>What to work on</h3><p>The sections that you miss most in each topic, and practice tests made from those questions.</p></div></a></div>`
         : ""
     }
@@ -358,7 +358,7 @@ export function unitPage(data, peekAttempt = () => null) {
     },
     {
       title: "Unit quiz",
-      text: "Questions from every topic, with the reason after each one.",
+      text: "Questions from every topic, each with an explanation.",
       path: practice,
       available: Boolean(practiceQuizzes.length || unit.topicQuizzes?.length),
     },
@@ -383,7 +383,7 @@ export function unitPage(data, peekAttempt = () => null) {
     },
     {
       title: "Writing practice",
-      text: "Write a response and score it with the rubric.",
+      text: "Write a response and score it against the rubric.",
       path:
         writing.length === 1
           ? `/writing/${writing[0].id}`
@@ -474,7 +474,7 @@ export function mcqPage(data, peekAttempt = () => null) {
     list
       .map(
         (quiz) =>
-          `<div class="unit-tool">${kind ? `<p class="eyebrow">${esc(kind(quiz))}</p>` : ""}<h3>${esc(quiz.title)}</h3><p>${quiz.questionCount} questions. Choose an answer, check it, and read why each choice fits or misses.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start set")}</div>`,
+          `<div class="unit-tool">${kind ? `<p class="eyebrow">${esc(kind(quiz))}</p>` : ""}<h3>${esc(quiz.title)}</h3><p>${quiz.questionCount} questions. Select an answer, check it, and read an analysis of each choice.</p>${quizEntry(quiz, peekAttempt(quiz.id), "Start set")}</div>`,
       )
       .join("");
   const body = units.length
@@ -492,7 +492,7 @@ export function mcqPage(data, peekAttempt = () => null) {
     : '<p class="study-empty">Multiple-choice sets will appear here when they are available.</p>';
   return `<div class="container mcq-hub">${breadcrumbs(crumbs)}
     <header class="study-heading"><p class="eyebrow">${single ? `Unit ${data.unit.number}` : esc(course.shortTitle)} · Multiple choice</p>
-      <h1>Multiple choice</h1><p>Four-choice sets for when you want quick selection practice. Typed-answer practice is on each topic page and in the unit practice.</p></header>
+      <h1>Multiple choice</h1><p>Four-choice sets for efficient practice. Typed-answer practice is on each topic page and in the unit practice.</p></header>
     ${body}
   </div>`;
 }

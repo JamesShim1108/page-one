@@ -17,7 +17,7 @@ export const bank = topicBank("4.10", [
       ],
       [
         "a political party that campaigned for the separation of church and state",
-        "It was a religious movement and not a political party.",
+        "It was a religious movement rather than a political party.",
       ],
       [
         "a rationalist movement that denied that God took any part in human affairs",
@@ -92,7 +92,7 @@ export const bank = topicBank("4.10", [
     wrong: [
       [
         "City governments banned revivals, which pushed preachers to hold meetings in the countryside",
-        "Revivals took place in cities and on the frontier.",
+        "Revivals occurred in cities and on the frontier.",
       ],
       [
         "Migrants brought no religious beliefs with them and had to be taught Christianity",
@@ -100,7 +100,7 @@ export const bank = topicBank("4.10", [
       ],
       [
         "Revivals were created by employers to teach factory workers to obey their managers",
-        "Revivals arose from religious feeling and not from employers.",
+        "Revivals arose from religious feeling rather than from employers.",
       ],
     ],
     why: "Moving away from familiar communities left people looking for moral order and fellowship.",
@@ -178,7 +178,7 @@ export const bank = topicBank("4.10", [
       ],
       [
         "political rallies held by the Democratic Party in order to nominate its candidate",
-        "They were religious and not partisan events.",
+        "They were religious rather than partisan events.",
       ],
     ],
     why: "Camp meetings gave frontier families a chance to hear preachers and take part in revivals.",

@@ -85,7 +85,7 @@ export const guide = {
     "A similar building shape is not enough to establish contact between societies.",
     "Keep developments after 1450 labeled as later context. Do not use European conquest as a cause of thirteenth-century American changes.",
   ],
-  headline: "The Global Tapestry. A connected review.",
+  headline: "The Global Tapestry. A comprehensive review.",
   sourceIds: [
     "ced",
     "exam",

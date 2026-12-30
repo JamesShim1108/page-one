@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "description": "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
     "quizzes": [
       {
         "id": "phys1-7-practice",
@@ -215,7 +215,7 @@
       "choiceExplanations": [
         "This is the greatest force, kA = 40 N.",
         "E = ½kA² = ½(400)(0.010) = 2.0 J.",
-        "The amplitude has to be squared.",
+        "The amplitude must be squared.",
         "Do not forget the ½."
       ],
       "nearMissIndex": 0,
@@ -275,7 +275,7 @@
       "choiceExplanations": [
         "v_max = A√(k/m) = 0.050(20) = 1.0 m/s.",
         "This turns the fraction k/m around.",
-        "This leaves out a factor of 2: √400 = 20.",
+        "This omits a factor of 2: √400 = 20.",
         "This is √(k/m). Multiply it by the amplitude."
       ],
       "nearMissIndex": 3,
@@ -325,10 +325,10 @@
       "skill": "questioning-and-argument",
       "prompt": "The amplitude of a mass on a spring is tripled. What happens to the total energy and to the period?",
       "choices": [
-        "The energy becomes 3 times as large, and the period stays the same.",
+        "The energy becomes 3 times as large, and the period remains the same.",
         "The energy becomes 9 times as large, and the period 3 times as long.",
-        "The energy stays the same, and the period becomes 3 times as long.",
-        "The energy becomes 9 times as large, and the period stays the same."
+        "The energy remains the same, and the period becomes 3 times as long.",
+        "The energy becomes 9 times as large, and the period remains the same."
       ],
       "correctAnswer": 3,
       "explanation": "E = ½kA² grows by 3² = 9. T = 2π√(m/k) does not contain A.",
@@ -353,7 +353,7 @@
       "concept": "speed",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A pendulum swings back and forth. Ignore friction. What is true of its energy as the bob moves from its highest point to its lowest?",
+      "prompt": "A pendulum swings back and forth. Friction is negligible. What is true of its energy as the bob moves from its highest point to its lowest?",
       "choices": [
         "Its kinetic energy falls, and its potential energy grows.",
         "Its potential energy falls as its kinetic energy grows.",
@@ -361,12 +361,12 @@
         "Both energies fall."
       ],
       "correctAnswer": 1,
-      "explanation": "The bob loses height and gains speed. The sum of the two energies stays constant.",
+      "explanation": "The bob loses height and gains speed. The sum of the two energies remains constant.",
       "choiceExplanations": [
-        "This happens on the way up.",
-        "The bob loses height and gains speed. The sum of the two energies stays constant.",
+        "This occurs on the way up.",
+        "The bob loses height and gains speed. The sum of the two energies remains constant.",
         "The speed comes from the potential energy.",
-        "The total has to stay the same."
+        "The total must remain the same."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What happens to the height and to the speed?",

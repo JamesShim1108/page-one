@@ -72,7 +72,7 @@ export const items = [
       ],
       [
         "are too steep for travelers to reach.",
-        "The text is about climate and not about travel.",
+        "The text concerns climate rather than travel.",
       ],
     ],
     "Little rain falls, but the clouds hang low. High ground sits in those clouds, so it should be damp and green while the lower parts are sterile.",
@@ -136,7 +136,7 @@ export const items = [
       ["the average distance of the same body is also nearly constant.", null],
       [
         "the average distance of the same body is slowly increasing.",
-        "If the distance grew, the moon would appear to shrink, but its apparent size stays about the same.",
+        "If the distance grew, the moon would appear to shrink, but its apparent size remains about the same.",
       ],
       [
         "the true size of the same body is far greater than it appears.",

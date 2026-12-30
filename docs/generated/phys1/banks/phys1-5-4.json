@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -391,7 +391,7 @@
       "choiceExplanations": [
         "This is the value about the center of the rod.",
         "One of the balls is on the axis, so it adds nothing.",
-        "This leaves out the square on the distance.",
+        "This omits the square on the distance.",
         "The ball on the axis adds 0, and the other adds 2(3²) = 18 kg·m²."
       ],
       "nearMissIndex": 2,
@@ -441,9 +441,9 @@
       "skill": "questioning-and-argument",
       "prompt": "A skater spins with her arms out and then pulls them in. What happens to her mass and her rotational inertia?",
       "choices": [
-        "Both get smaller.",
-        "Her mass gets smaller, and her rotational inertia stays the same.",
-        "Her mass stays the same, and her rotational inertia gets smaller.",
+        "Both become smaller.",
+        "Her mass becomes smaller, and her rotational inertia remains the same.",
+        "Her mass remains the same, and her rotational inertia becomes smaller.",
         "Neither of them changes."
       ],
       "correctAnswer": 2,

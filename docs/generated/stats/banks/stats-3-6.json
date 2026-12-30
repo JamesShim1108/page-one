@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -299,7 +299,7 @@
         "This is decided before the study."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for the word “if.”",
+      "distinguisher": "Identify the word “if.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -416,7 +416,7 @@
         "A p-value is not the probability of the null.",
         "It assumes the null, gives the direction, and is in context.",
         "The p-value is not an estimate of p.",
-        "The p-value assumes the null and not the alternative."
+        "The p-value assumes the null rather than the alternative."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Check that it starts with the null.",
@@ -433,7 +433,7 @@
       "concept": "say-it",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "A p-value is 0.74. What can you conclude?",
+      "prompt": "A p-value is 0.74. What can be concluded?",
       "choices": [
         "The null hypothesis is true.",
         "The alternative hypothesis is false.",
@@ -475,7 +475,7 @@
       "choiceExplanations": [
         "It assumes that the null is true and counts results as far as 61, or farther, in the direction of Hₐ.",
         "“At least as extreme” includes higher counts.",
-        "The p-value assumes the null and not the alternative.",
+        "The p-value assumes the null rather than the alternative.",
         "This would be right for a two-sided alternative."
       ],
       "nearMissIndex": 3,
@@ -503,7 +503,7 @@
       "correctAnswer": 2,
       "explanation": "It doubles, because results just as far on the other side count as well.",
       "choiceExplanations": [
-        "The two-sided p-value is larger and not smaller.",
+        "The two-sided p-value is larger rather than smaller.",
         "The two-sided test counts a second tail.",
         "It doubles, because results just as far on the other side count as well.",
         "This is one minus the one-sided p-value."

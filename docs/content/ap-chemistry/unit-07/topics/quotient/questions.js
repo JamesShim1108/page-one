@@ -9,7 +9,7 @@ export const bank = build("7.3", [
     [
       ["[N₂][H₂]³/[NH₃]²", "Products go on top."],
       ["[NH₃]²/([N₂][H₂]³)", null],
-      ["2[NH₃]/([N₂] · 3[H₂])", "Coefficients are exponents and not factors."],
+      ["2[NH₃]/([N₂] · 3[H₂])", "Coefficients are exponents rather than factors."],
       ["[NH₃]/([N₂][H₂])", "The coefficients become exponents."],
     ],
     "A",
@@ -39,7 +39,7 @@ export const bank = build("7.3", [
     [
       ["0.080", null],
       ["0.80", "The coefficient is an exponent only."],
-      ["13", "The fraction is upside down."],
+      ["13", "The fraction is inverted."],
       ["0.40", "Square [B]."],
     ],
     "B",
@@ -98,11 +98,11 @@ export const bank = build("7.3", [
     "leave-out",
     6,
     "medium",
-    "More solid CaCO₃ is put into a sealed flask in which CaCO₃(s) ⇌ CaO(s) + CO₂(g) is at equilibrium. The solid takes up almost no space. What happens to the pressure of CO₂?",
+    "More solid CaCO₃ is added to a sealed flask in which CaCO₃(s) ⇌ CaO(s) + CO₂(g) is at equilibrium. The solid takes up almost no space. What happens to the pressure of CO₂?",
     [
       ["It rises, because there is more reactant.", "The amount of a solid is not in K."],
       ["It falls, because CO₂ reacts with the solid.", "There is no net reaction."],
-      ["It stays the same.", null],
+      ["It remains the same.", null],
       ["It falls to zero.", "Kp has not changed."],
     ],
     "A",
@@ -117,7 +117,7 @@ export const bank = build("7.3", [
     [
       ["7.5", null],
       ["1.5", "Square [A]."],
-      ["0.13", "The fraction is upside down."],
+      ["0.13", "The fraction is inverted."],
       ["3.8", "Divide the moles by the volume first."],
     ],
     "C",

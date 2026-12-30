@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -370,7 +370,7 @@
       "concept": "reading-tables",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Based on the table, which statement about lim x→1 h(x) is best supported?",
+      "prompt": "Based on the table, which of the following statements about lim x→1 h(x) is best supported?",
       "choices": [
         "The limit is 0, the average of −1 and 1.",
         "The limit is 1, because h(1.001) is close to 1.",
@@ -486,7 +486,7 @@
       "concept": "reading-tables",
       "difficulty": "medium",
       "skill": "representations",
-      "prompt": "For a function p, p(6.9) = 40, p(6.99) = 400, p(6.999) = 4,000, p(7.001) = 4,000, p(7.01) = 400, and p(7.1) = 40. Which conclusion is best supported?",
+      "prompt": "For a function p, p(6.9) = 40, p(6.99) = 400, p(6.999) = 4,000, p(7.001) = 4,000, p(7.01) = 400, and p(7.1) = 40. Which of the following conclusions is best supported?",
       "choices": [
         "lim x→7 p(x) = 4,000",
         "p(7) = 4,000",
@@ -502,7 +502,7 @@
         "The outputs grow steadily and do not swing back and forth."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Large equal values on both sides do not make a limit. The outputs have to settle.",
+      "distinguisher": "Large equal values on both sides do not make a limit. The outputs must settle.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -516,7 +516,7 @@
       "concept": "table-traps",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "Let g(x) = cos(2π/x). A table lists g(0.1), g(0.01), and g(0.001), and each value is 1. Which statement is correct?",
+      "prompt": "Let g(x) = cos(2π/x). A table lists g(0.1), g(0.01), and g(0.001), and each value is 1. Which of the following statements is correct?",
       "choices": [
         "lim x→0 g(x) does not exist, because g oscillates near 0",
         "lim x→0 g(x) = 1, because every value in the table is 1",
@@ -562,7 +562,7 @@
         "This is the limit of f(x) alone."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Use the value that f approaches and not the value f(4).",
+      "distinguisher": "Use the value that f approaches rather than the value f(4).",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

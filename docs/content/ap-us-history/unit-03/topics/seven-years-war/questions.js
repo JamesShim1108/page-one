@@ -53,7 +53,7 @@ export const bank = topicBank("3.2", [
         "The St. Lawrence valley was the heart of French Canada.",
       ],
     ],
-    why: "Both Britain and France claimed the Ohio Valley, and the first fighting of the war took place there in 1754.",
+    why: "Both Britain and France claimed the Ohio Valley, and the first fighting of the war occurred there in 1754.",
     d: "The St. Lawrence choice is close because Quebec later fell to the British, but the war began over the Ohio Valley.",
   },
   {
@@ -283,7 +283,7 @@ export const bank = topicBank("3.2", [
     wrong: [
       [
         "France gave up Canada and its claims east of the Mississippi River in the Treaty of Paris",
-        "This detail describes a gain for Britain and not a problem.",
+        "This detail describes a gain for Britain rather than a problem.",
       ],
       [
         "Spain gave Florida to Britain at the end of the war in the Treaty of Paris",

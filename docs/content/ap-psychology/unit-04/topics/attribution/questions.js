@@ -16,7 +16,7 @@ export const bank = build("4.1", [
     "attributions",
     1,
     "easy",
-    "Mr. Ortiz sees a student asleep in class and thinks, “He must have worked a late shift.” What kind of attribution is this?",
+    "Mr. Ortiz sees a student asleep in class and thinks, “He must have worked a late shift.” What type of attribution is this?",
     [
       [
         "Dispositional",
@@ -25,25 +25,25 @@ export const bank = build("4.1", [
       ["Situational", null],
       [
         "Self-serving",
-        "He is explaining the behavior of another person and not his own.",
+        "He is explaining the behavior of another person rather than his own.",
       ],
       ["Pessimistic", "This describes a style of explaining bad events as lasting."],
     ],
     "A",
     "A late shift is a circumstance outside the student.",
-    "Ask where the cause is. A work schedule is not part of his personality.",
+    "Determine where the cause is. A work schedule is not part of his personality.",
   ),
   question(
     "locus-of-control",
     1,
     "easy",
-    "Dana believes that her grades depend mostly on luck and on which teacher she gets. What does this show?",
+    "Dana believes that her grades depend mostly on luck and on which teacher she gets. What does this demonstrate?",
     [
       [
         "An internal locus of control",
         "With an internal locus, she would believe that her own effort decides.",
       ],
-      ["The mere exposure effect", "This is about liking what is familiar."],
+      ["The mere exposure effect", "This concerns liking what is familiar."],
       ["An upward social comparison", "She is not comparing herself with anyone."],
       ["An external locus of control", null],
     ],
@@ -78,7 +78,7 @@ export const bank = build("4.1", [
       ],
       [
         "The fundamental attribution error",
-        "This is about explaining the behavior of others.",
+        "This concerns explaining the behavior of others.",
       ],
       ["The self-serving bias", null],
       [
@@ -88,13 +88,13 @@ export const bank = build("4.1", [
     ],
     "A",
     "The player takes credit for the win and blames the situation for the loss.",
-    "The comparison is between success and failure and not between self and others.",
+    "The comparison is between success and failure rather than between self and others.",
   ),
   question(
     "biases",
     1,
     "medium",
-    "A waiter brings the wrong order, and a customer decides that he is not very bright. She does not notice that he is serving twelve tables alone. What does this show?",
+    "A waiter brings the wrong order, and a customer decides that he is not very bright. She does not notice that he is serving twelve tables alone. What does this demonstrate?",
     [
       ["The fundamental attribution error", null],
       [
@@ -103,7 +103,7 @@ export const bank = build("4.1", [
       ],
       [
         "Downward social comparison",
-        "She is explaining his behavior and not measuring herself against him.",
+        "She is explaining his behavior rather than measuring herself against him.",
       ],
       [
         "A situational attribution",
@@ -126,7 +126,7 @@ export const bank = build("4.1", [
       ],
       [
         "Students improve more when they are told that they are gifted.",
-        "The teachers were told, and not the students.",
+        "The teachers were told, not the students.",
       ],
       [
         "Teachers’ expectations had no effect on the gains.",
@@ -145,7 +145,7 @@ export const bank = build("4.1", [
     "medium",
     "Priya was happy with her $500 bonus until she learned that everyone else on her team had received $800. What does her new feeling show?",
     [
-      ["Mere exposure", "This is about growing to like something familiar."],
+      ["Mere exposure", "This concerns growing to like something familiar."],
       ["Relative deprivation", null],
       [
         "Downward social comparison",
@@ -173,22 +173,22 @@ export const bank = build("4.1", [
       ],
       [
         "Record how many minutes late each participant arrives at the laboratory on two days",
-        "This measures lateness and not explanations of it.",
+        "This measures lateness rather than explanations of it.",
       ],
       [
         "Ask participants how often they think that other people arrive late to events",
-        "This measures a belief about how often, and not about why.",
+        "This measures a belief about how often, not about why.",
       ],
     ],
     "D",
     "The hypothesis compares explanations of one’s own behavior with explanations of other people’s behavior. The measure must capture both.",
-    "The dependent variable is the kind of explanation.",
+    "The dependent variable is the type of explanation.",
   ),
   question(
     "locus-of-control",
     3,
     "hard",
-    "A study of 300 adults finds a correlation of r = +0.45 between internal locus of control and hours of exercise each week. Which conclusion is supported?",
+    "A study of 300 adults finds a correlation of r = +0.45 between internal locus of control and hours of exercise each week. Which of the following conclusions is supported?",
     [
       [
         "An internal locus of control causes people to exercise more.",

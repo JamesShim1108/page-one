@@ -81,7 +81,7 @@ export const items = [
       ["By asking whether the rock shows signs of a force that came from above", null],
       [
         "By asking whether the volcano was larger than those that are found on Earth",
-        "Text 2 is concerned with where the force came from and not with size.",
+        "Text 2 is concerned with where the force came from rather than with size.",
       ],
     ],
     "Text 1 assumes that eruptions from below built the wall. Text 2 says that “strong forces acting from above” show that a crater was made by an impact.",
@@ -144,11 +144,11 @@ export const items = [
       ],
       [
         "Workers in 1852 won the right to a shorter day than they had before.",
-        "They got back their old hours and not shorter ones.",
+        "They got back their old hours rather than shorter ones.",
       ],
       [
         "The Navy lengthened the working day because winter days are short.",
-        "The rule made winter days longer for workers, but this is a detail and not the main point.",
+        "The rule made winter days longer for workers, but this is a detail rather than the main point.",
       ],
       ["A walkout in 1852 made the Navy give up a change in working hours.", null],
     ],
@@ -217,7 +217,7 @@ export const items = [
       ["They are alike in form but far greater in size.", null],
       [
         "They are older and have been worn down by wind.",
-        "The text says nothing about age or wind.",
+        "The text does not address age or wind.",
       ],
       [
         "They are taller but not as wide.",
@@ -261,7 +261,7 @@ export const items = [
       ["A picture of a rider on a horse must be from after the Spaniards arrived.", null],
       [
         "A picture cut deep into the rock must be older than a shallow one.",
-        "The text says nothing about how deep the pictures are.",
+        "The text does not address how deep the pictures are.",
       ],
       [
         "A picture on dark rock must be older than one on light rock.",
@@ -310,7 +310,7 @@ export const items = [
     [
       [
         "throw steam and rock high above the sea.",
-        "This happens in shallow water, and the sentence is about deep water.",
+        "This occurs in shallow water, and the sentence concerns deep water.",
       ],
       ["may not disturb the ocean surface.", null],
       [
@@ -346,7 +346,7 @@ export const items = [
         "Slow cooling gives large grains, as in granodiorite.",
       ],
     ],
-    "Granodiorite has large grains because it cooled slowly. “In contrast” tells us that the reason for fine grains is the opposite.",
+    "Granodiorite has large grains because it cooled slowly. “In contrast” indicates that the reason for fine grains is the opposite.",
   ),
   item(
     "015",
@@ -363,7 +363,7 @@ export const items = [
       ],
       [
         "the stream drops its sand where the bed is soft.",
-        "The text explains the ledge by wear and not by sand that is left behind.",
+        "The text explains the ledge by wear rather than by sand that is left behind.",
       ],
       [
         "the water above the ledge flows more slowly.",
@@ -409,7 +409,7 @@ export const items = [
       ],
       [
         "To explain how computer programs are written",
-        "The text is about choosing programs and not about writing them.",
+        "The text concerns choosing programs rather than writing them.",
       ],
       [
         "To compare the prices of several kinds of computers",
@@ -429,7 +429,7 @@ export const items = [
     [
       [
         "It describes a problem on farms and then offers three ways to solve it.",
-        "The three things are stages in history and not solutions.",
+        "The three things are stages in history rather than solutions.",
       ],
       ["It lists two earlier changes and then shows how a third is different.", null],
       [
@@ -438,7 +438,7 @@ export const items = [
       ],
       [
         "It gives the history of the tractor and then predicts what will replace it.",
-        "The computer adds a new kind of power and does not replace the tractor.",
+        "The computer adds a new type of power and does not replace the tractor.",
       ],
     ],
     "The horse and the tractor added physical power. “But the computer is a different kind of technological advance,” because it adds “power to manage.”",
@@ -507,7 +507,7 @@ export const items = [
     [
       [
         "Large glass windows were found in several houses at Jamestown.",
-        "This is about windows and not about what the furnace made.",
+        "This concerns windows rather than what the furnace made.",
       ],
       [
         "Drinking glasses from England were sold in the colony in the 1650s.",
@@ -515,7 +515,7 @@ export const items = [
       ],
       [
         "The furnace at Jamestown was used for a longer time than experts had believed.",
-        "This tells how long glass was made and not what kind.",
+        "This tells how long glass was made rather than what kind.",
       ],
       ["The rim of a goblet was found among the waste at the furnace site.", null],
     ],
@@ -535,7 +535,7 @@ export const items = [
       ],
       [
         "A town near an epicenter had more damage than a town that was far away.",
-        "This supports the role of distance, and the claim is about the ground.",
+        "This supports the role of distance, and the claim concerns the ground.",
       ],
       [
         "Of two towns equally far from an epicenter, the one built on sand had more damage.",
@@ -543,7 +543,7 @@ export const items = [
       ],
       [
         "An earthquake of large magnitude caused damage in every town within 100 miles.",
-        "This does not compare one kind of ground with another.",
+        "This does not compare one type of ground with another.",
       ],
     ],
     "The claim is that “unstable ground (sand, clay . . .)” has stronger effects than firm ground at the same distance. This finding holds distance equal and changes the ground.",
@@ -589,7 +589,7 @@ export const items = [
       ],
       [
         "The plateau stands several thousand feet higher today than it did then.",
-        "The conclusion is about the past, and later rising does not affect it.",
+        "The conclusion concerns the past, and later rising does not affect it.",
       ],
       [
         "Some of the volcanoes rose far above the general level of the ground.",
@@ -617,11 +617,11 @@ export const items = [
       ],
       [
         "A brick workshop at Jamestown was used for more than one craft.",
-        "This is about a building that did leave traces.",
+        "This concerns a building that did leave traces.",
       ],
       [
         "Tools for working wood have been found all over Jamestown.",
-        "Tools show that people worked with wood and not what became of the buildings.",
+        "Tools show that people worked with wood rather than what became of the buildings.",
       ],
     ],
     "The authors say that “perishable wooden structures” leave “the least evident traces.” A case in which this happened would support the explanation.",

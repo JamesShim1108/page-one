@@ -17,7 +17,7 @@ export const bank = build("2.7", [
     "why-retrieval-fails",
     1,
     "easy",
-    "Tara moved in June. In August she still gives people her old address by mistake. Which concept explains this?",
+    "Tara moved in June. In August, she still mistakenly gives people her old address. Which concept explains this?",
     [
       [
         "Retroactive interference",
@@ -53,7 +53,7 @@ export const bank = build("2.7", [
     "why-retrieval-fails",
     1,
     "medium",
-    "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is best?",
+    "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is most accurate?",
     [
       ["Repression", "Nothing about a watch is distressing."],
       ["Retroactive interference", "No new information has replaced the old."],
@@ -110,7 +110,7 @@ export const bank = build("2.7", [
     "false-memories",
     3,
     "medium",
-    "Which conclusion do the results in the table support?",
+    "Which of the following conclusions do the results in the table support?",
     [
       [
         "The cars in the three films were traveling at different speeds.",
@@ -150,7 +150,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "The researchers changed the verb from group to group and measured its effect on the estimates.",
-    "Ask what differed between the groups before anything was measured.",
+    "Determine what differed between the groups before anything was measured.",
     crash,
   ),
   question(
@@ -159,7 +159,7 @@ export const bank = build("2.7", [
     "medium",
     "According to psychodynamic theorists, why might a person have no memory of a distressing event?",
     [
-      ["The event took place too recently to be stored", "Recent events can be stored."],
+      ["The event occurred too recently to be stored", "Recent events can be stored."],
       ["The memory was pushed out of awareness to protect the ego", null],
       [
         "The person was given false information about the event",
@@ -172,7 +172,7 @@ export const bank = build("2.7", [
     ],
     "D",
     "This is repression, a defense that keeps distressing memories out of awareness. Many researchers question how often it happens.",
-    "The key words are “distressing” and “protect.” Interference has nothing to do with emotion.",
+    "The key words are “distressing” and “protect.” Interference is unrelated to emotion.",
   ),
   question(
     "false-memories",
@@ -190,11 +190,11 @@ export const bank = build("2.7", [
       ],
       [
         "Studies in which people remembered more words when they learned them in groups",
-        "This is about chunking or organization.",
+        "This concerns chunking or organization.",
       ],
       [
         "Studies in which people with amnesia learned new physical skills",
-        "This is about procedural memory.",
+        "This concerns procedural memory.",
       ],
     ],
     "B",
@@ -217,6 +217,6 @@ export const bank = build("2.7", [
     ],
     "C",
     "Imagining an event makes it feel more familiar, and people can take that feeling as a sign that it is a memory.",
-    "The confidence came from picturing the event and not from confusing two sources.",
+    "The confidence came from picturing the event rather than from confusing two sources.",
   ),
 ]);

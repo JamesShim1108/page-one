@@ -18,7 +18,7 @@ export const lesson = build("7.11", {
       [
         "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A plant grown from a piece is a copy. When a disease arrived that could kill one, it could kill nearly all. About a million people died.",
         table(
-          "Grain lost to a fungus (made up for practice)",
+          "Grain lost to a fungus (hypothetical data)",
           ["Field", "Planted with", "Loss ±2 SE"],
           [
             ["1", "one variety", "81% ±6"],

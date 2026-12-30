@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -259,7 +259,7 @@
       "choiceExplanations": [
         "This exchanges the input and the output.",
         "The input, 50, is a number of tickets. The output, 800, is the profit in dollars.",
-        "800 is the total profit and not the profit for one ticket.",
+        "800 is the total profit rather than the profit for one ticket.",
         "The profit is greatest at 50, so it is not greater for more tickets."
       ],
       "nearMissIndex": 0,
@@ -290,10 +290,10 @@
         "P′(x) = −4x + 80, which is 0 at 20.",
         "This is the greatest profit, P(20).",
         "P′(x) = −4x + 80 = 0 gives x = 20. P″(x) = −4 < 0, so P is greatest there.",
-        "This is P′(0) and not a solution of P′(x) = 0."
+        "This is P′(0) rather than a solution of P′(x) = 0."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The question asks for the price and not for the profit.",
+      "distinguisher": "The question asks for the price rather than for the profit.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -427,7 +427,7 @@
       "concept": "full-solution",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which statement justifies that S(4) is the absolute minimum?",
+      "prompt": "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which of the following statements justifies that S(4) is the absolute minimum?",
       "choices": [
         "S has a relative minimum at 4, and 4 is the only critical point.",
         "S′(4) = 0, and every zero of S′ is a minimum.",

@@ -25,7 +25,7 @@ export const bank = {
       choiceExplanations: [
         "Gunpowder spread from China across Eurasia; it was not a European monopoly.",
         "Guns and gunners were expensive, so they favored rich states with standing armies.",
-        "Cavalry stayed important in all of these empires.",
+        "Cavalry remained important in all of these empires.",
         "Cannons broke walls and muskets in disciplined hands beat older armies, but only states with revenue could afford them.",
       ],
       nearMissIndex: 1,
@@ -579,7 +579,7 @@ export const bank = {
         "The passage says Manchus were a small minority, so they relied on Chinese officials.",
       sourceIds: ["ced-topic-3-1"],
       choiceExplanations: [
-        "Military commands stayed in Manchu hands.",
+        "Military commands remained in Manchu hands.",
         "Manchus were a small minority.",
         "The passage says Manchus were a small minority, so they relied on Chinese officials.",
         "The examination system continued under the Qing.",

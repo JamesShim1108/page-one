@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -298,7 +298,7 @@
       "choiceExplanations": [
         "This says that P itself is proportional to t.",
         "“The rate of change of P with respect to t” is dP/dt. “Proportional to P” means a constant times P.",
-        "This makes the rate proportional to t and not to P.",
+        "This makes the rate proportional to t rather than to P.",
         "“Proportional to” means multiplied by a constant."
       ],
       "nearMissIndex": 2,
@@ -327,7 +327,7 @@
       "explanation": "A decreasing quantity has a negative rate. “Proportional to the square of S” means k times S².",
       "choiceExplanations": [
         "V decreases, so its rate must be negative.",
-        "This describes the volume and not its rate.",
+        "This describes the volume rather than its rate.",
         "This would be inversely proportional.",
         "A decreasing quantity has a negative rate. “Proportional to the square of S” means k times S²."
       ],
@@ -346,7 +346,7 @@
       "concept": "parts",
       "difficulty": "easy",
       "skill": "representations",
-      "prompt": "Which of these is a differential equation?",
+      "prompt": "Which of the following is a differential equation?",
       "choices": [
         "dy/dx = 3xy",
         "x² + y² = 25",
@@ -362,7 +362,7 @@
         "There is no derivative in it."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for a derivative.",
+      "distinguisher": "Identify a derivative.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -386,7 +386,7 @@
       "correctAnswer": 2,
       "explanation": "H − 70 is positive while the soup is warmer than the room, so −k(H − 70) is negative, and the soup cools.",
       "choiceExplanations": [
-        "The rate depends on the difference from 70 and not on H alone.",
+        "The rate depends on the difference from 70 rather than on H alone.",
         "H is above 70, so this rate would be positive.",
         "H − 70 is positive while the soup is warmer than the room, so −k(H − 70) is negative, and the soup cools.",
         "70 − H is negative, so this rate would be positive."
@@ -418,7 +418,7 @@
       "choiceExplanations": [
         "The 5 does not depend on W, and the leak does.",
         "Water that leaks out makes W smaller.",
-        "This gives an amount and not a rate.",
+        "This gives an amount rather than a rate.",
         "The rate of change is the rate in minus the rate out: 5 − 0.02W."
       ],
       "nearMissIndex": 1,
@@ -446,10 +446,10 @@
       "correctAnswer": 1,
       "explanation": "The number who have not heard it is 800 − N. A product of N and this number is N(800 − N).",
       "choiceExplanations": [
-        "This leaves out the students who have not heard it.",
+        "This omits the students who have not heard it.",
         "The number who have not heard it is 800 − N. A product of N and this number is N(800 − N).",
         "The number who have not heard it is 800 − N.",
-        "This leaves out the students who spread it."
+        "This omits the students who spread it."
       ],
       "nearMissIndex": 2,
       "distinguisher": "How many have not heard it, if N have?",
@@ -479,7 +479,7 @@
         "Try P = 300: 90 − 60 is positive.",
         "The rate is also negative for values such as P = 100.",
         "The rate is zero when 0.3P = 60, so P = 200. For smaller P, the rate is negative.",
-        "This uses the constant and not the point where the rate is zero."
+        "This uses the constant rather than the point where the rate is zero."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find where the rate is zero, and then test a value on each side.",
@@ -508,11 +508,11 @@
       "choiceExplanations": [
         "The left side is in grams per day, and y is in grams. So k is in 1/day.",
         "These are the units of dy/dt.",
-        "k has to be per day and not days.",
+        "k must be per day rather than days.",
         "k times grams has to give grams per day."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Units have to match on both sides. What times grams gives grams per day?",
+      "distinguisher": "Units must match on both sides. What times grams gives grams per day?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

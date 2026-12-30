@@ -52,7 +52,7 @@ export const bank = build("8.2", [
     ],
     "C",
     "Speed is |v(t)|, and the integral of speed is distance.",
-    "The absolute value has to be taken before anything can cancel.",
+    "The absolute value must be taken before anything can cancel.",
   ),
   question(
     "position",
@@ -78,7 +78,7 @@ export const bank = build("8.2", [
       ["5", "This is the size of the displacement, which is −5."],
       ["9", "This is only the distance from t = 0 to t = 3."],
       ["13", null],
-      ["25", "This leaves out the −6."],
+      ["25", "This omits the −6."],
     ],
     "A",
     "v changes sign at t = 3. The particle goes 9 units back and then 4 units forward: 9 + 4 = 13.",
@@ -122,11 +122,11 @@ export const bank = build("8.2", [
     [
       [
         "Slowing down, because the acceleration is negative",
-        "You have to compare the signs of both.",
+        "You must compare the signs of both.",
       ],
       [
         "Slowing down, because the velocity is negative",
-        "This tells you only the direction.",
+        "This indicates only the direction.",
       ],
       ["Speeding up, because the signs are the same", null],
       [
@@ -159,7 +159,7 @@ export const bank = build("8.2", [
       ],
     ],
     "B",
-    "The particle moves right while v > 0, until t = 4, and then moves left. So its position has its maximum at t = 4.",
+    "The particle moves right while v > 0, until t = 4, and then moves left. Therefore, its position has its maximum at t = 4.",
     "Position is greatest when the particle turns around from right to left.",
     vgraph,
   ),

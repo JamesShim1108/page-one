@@ -67,7 +67,7 @@ export const bank = build("5.4", [
     "medium",
     "What was the enclosure movement?",
     [
-      ["Workers fenced in the factories to stop thieves", "It took place on farmland."],
+      ["Workers fenced in the factories to stop thieves", "It occurred on farmland."],
       [
         "Villages built walls to keep out invaders",
         "This belongs to a much earlier time.",
@@ -87,7 +87,7 @@ export const bank = build("5.4", [
     [
       ["Food production fell as workers left the farms", "It rose from 100 to 270."],
       [
-        "The share of farm workers stayed about the same",
+        "The share of farm workers remained about the same",
         "It fell from 55 to 22 percent.",
       ],
       [
@@ -149,14 +149,14 @@ export const bank = build("5.4", [
       ["It improved farming that already existed", null],
       [
         "It was the first time that people planted seeds",
-        "This describes the first one too.",
+        "This describes the first one as well.",
       ],
       [
         "It depended on seeds from the laboratory",
         "This is closer to the Green Revolution.",
       ],
       [
-        "It took place in several hearths around the world",
+        "It occurred in several hearths around the world",
         "This describes the first one.",
       ],
     ],

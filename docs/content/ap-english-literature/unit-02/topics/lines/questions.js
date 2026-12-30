@@ -18,7 +18,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "The line stops, but the sentence does not.",
-    "Think of the two rulers: the line and the sentence.",
+    "Consider the two rulers: the line and the sentence.",
   ),
   question(
     "sonnet",
@@ -26,21 +26,21 @@ export const bank = build("2.2", [
     "easy",
     "How is this poem divided?",
     [
-      ["Two groups of seven lines", "Look at where each new picture begins."],
+      ["Two groups of seven lines", "Consider where each new picture begins."],
       ["Three groups of four lines and a pair", null],
       ["Seven pairs of lines", "Only the last two lines stand as a pair."],
       ["One group of ten lines and one of four", "The first picture ends at line 4."],
     ],
     "A",
     "New pictures begin at lines 1, 5, and 9, and the couplet is lines 13 and 14.",
-    "Look for “In me thou see’st.”",
+    "Identify “In me thou see’st.”",
     sonnet,
   ),
   question(
     "sentences",
     3,
     "easy",
-    "On a first reading of a poem, what should you do at the end of a line that has no punctuation?",
+    "On a first reading of a poem, how should a reader treat the end of a line that has no punctuation?",
     [
       ["Read on until the sentence ends", null],
       [
@@ -155,7 +155,7 @@ export const bank = build("2.2", [
       ],
       [
         "It proves that he has written the poem in a hurry.",
-        "This is a guess about the writer and not about the effect.",
+        "This is a guess about the writer rather than about the effect.",
       ],
       ["It feels unsteady, as he does while he listens to the storm.", null],
     ],
@@ -185,7 +185,7 @@ export const bank = build("2.2", [
       ],
     ],
     "D",
-    "“Few” after “none” is a small correction. The speaker is not finished yet, and the line lets us hear him notice it.",
+    "“Few” after “none” is a small correction. The speaker is not finished yet, and the line allows us to hear him notice it.",
     "What would you expect the order to be?",
     sonnet,
   ),

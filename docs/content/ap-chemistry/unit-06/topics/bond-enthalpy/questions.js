@@ -37,8 +37,8 @@ export const bank = build("6.7", [
     "How much energy breaks all of the bonds in the reactants of H₂ + Br₂ → 2 HBr, for 1 mol of reaction?",
     [
       ["732 kJ", "This is for the bonds formed."],
-      ["243 kJ", "Both bonds have to break, so add the two values."],
-      ["436 kJ", "The Br–Br bond has to break too."],
+      ["243 kJ", "Both bonds must break, so add the two values."],
+      ["436 kJ", "The Br–Br bond must break as well."],
       ["629 kJ", null],
     ],
     "C",
@@ -69,7 +69,7 @@ export const bank = build("6.7", [
     "What is ΔH for N₂ + 3 H₂ → 2 NH₃?",
     [
       ["+97 kJ/mol", "Check the order of the subtraction."],
-      ["+1,076 kJ/mol", "Six N–H bonds are formed and not three."],
+      ["+1,076 kJ/mol", "Six N–H bonds are formed rather than three."],
       ["−97 kJ/mol", null],
       ["−969 kJ/mol", "Three H–H bonds are broken."],
     ],
@@ -82,7 +82,7 @@ export const bank = build("6.7", [
     "idea",
     6,
     "medium",
-    "A reaction breaks weak bonds and forms strong ones. What can you conclude?",
+    "A reaction breaks weak bonds and forms strong ones. What can be concluded?",
     [
       ["It is endothermic.", "Then the new bonds would be weaker."],
       [
@@ -126,7 +126,7 @@ export const bank = build("6.7", [
       ],
     ],
     "A",
-    "The products have stronger attractions, and forming them gives out more energy than breaking the old bond takes in.",
+    "The products have stronger attractions, and forming them gives out more energy than breaking the old bond absorbs.",
     "Which step pays, breaking or forming?",
   ),
   question(
@@ -137,7 +137,7 @@ export const bank = build("6.7", [
     [
       ["240 kJ/mol", null],
       ["150 kJ/mol", "Check the sign of ΔH."],
-      ["195 kJ/mol", "This leaves out ΔH."],
+      ["195 kJ/mol", "This omits ΔH."],
       ["480 kJ/mol", "This is for 2 mol of X–Y. Divide by 2."],
     ],
     "B",

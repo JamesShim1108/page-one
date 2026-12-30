@@ -28,7 +28,7 @@ export const bank = build("2.2", [
       ],
       [
         "The number of goods that a port can load or unload in a single day",
-        "This is about shipping.",
+        "This concerns shipping.",
       ],
       [
         "The number of children that the average woman has during her life",
@@ -37,7 +37,7 @@ export const bank = build("2.2", [
     ],
     "B",
     "It links the size of a population to the resources around it.",
-    "Think about a limit and not a count.",
+    "Consider a limit rather than a count.",
   ),
   question(
     "society",
@@ -51,10 +51,7 @@ export const bank = build("2.2", [
       ],
       ["Each mile of pipe serves more people.", null],
       ["Water in cities does not need to be cleaned.", "It does."],
-      [
-        "Cities always have more rain than farms do.",
-        "Rain has nothing to do with density.",
-      ],
+      ["Cities always have more rain than farms do.", "Rain is unrelated to density."],
     ],
     "A",
     "The cost of a pipe is shared by everyone who lives along it.",
@@ -77,7 +74,7 @@ export const bank = build("2.2", [
       ["Areas with more people often have more seats.", null],
       [
         "Areas with the most land always choose the leader.",
-        "In most systems, people are counted and not land.",
+        "In most systems, people are counted rather than land.",
       ],
     ],
     "D",
@@ -103,7 +100,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "The average trip is 55 miles. A hospital that is too far away to reach in time helps few people.",
-    "Look at the last column.",
+    "Consider the last column.",
     regions,
   ),
   question(
@@ -141,7 +138,7 @@ export const bank = build("2.2", [
       ["Soil that is washed away by heavy rain", "This would lower it."],
       [
         "A sudden rise in the number of people",
-        "This raises the demand and not the capacity.",
+        "This raises the demand rather than the capacity.",
       ],
       ["Irrigation that makes dry land useful", null],
     ],

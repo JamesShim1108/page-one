@@ -10,7 +10,7 @@ export const bank = build("4.2", [
     "easy",
     "What is a closed thesis?",
     [
-      ["A thesis that comes at the end of a text", "Position has nothing to do with it."],
+      ["A thesis that comes at the end of a text", "Position is unrelated to it."],
       [
         "A thesis that nobody would ever be able to disagree with",
         "Then it would not be a thesis.",
@@ -59,8 +59,8 @@ export const bank = build("4.2", [
       ["A park that closes at dark belongs to half the city.", null],
     ],
     "C",
-    "It takes a position that some readers would dispute, and it has to be defended.",
-    "Ask which sentence somebody could argue against.",
+    "It takes a position that some readers would dispute, and it must be defended.",
+    "Determine which sentence somebody could argue against.",
   ),
   question(
     "preview",
@@ -70,7 +70,7 @@ export const bank = build("4.2", [
     [
       [
         "It gives the same three uses again in other words.",
-        "Reading, conference, and writing are three activities and not the three uses.",
+        "Reading, conference, and writing are three activities rather than the three uses.",
       ],
       ["It uses the same pattern of three to make a new point.", null],
       ["It takes back what the first sentence claimed.", "Nothing is taken back."],
@@ -127,7 +127,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "If it names three points and the essay covers two, the reader will miss the third.",
-    "Think about what happens when the clock runs out.",
+    "Consider what happens when the clock runs out.",
   ),
   question(
     "preview",
@@ -206,7 +206,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "The thesis should promise the argument that she can really make. The strongest point usually gains from coming last.",
-    "Fix the promise so that it fits the essay, and not the other way around.",
+    "Fix the promise so that it fits the essay, not the reverse.",
   ),
   question(
     "preview",
@@ -217,7 +217,7 @@ export const bank = build("4.2", [
       ["It narrows the claim: studies are good in the right amount.", null],
       [
         "It reverses the claim: studies are a waste of time.",
-        "He warns against “too much” and not against all.",
+        "He warns against “too much” rather than against all.",
       ],
       [
         "It leaves the claim behind and starts a new subject.",

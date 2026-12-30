@@ -21,7 +21,7 @@ export const bank = build("6.7", [
       ["Coal", "It is a fossil fuel."],
       ["Charcoal", null],
       ["Uranium", "It is a metal that is mined."],
-      ["Natural gas", "It is a fossil fuel too."],
+      ["Natural gas", "It is a fossil fuel as well."],
     ],
     "C",
     "Charcoal is made from wood, so its energy came from plants that lived not long ago.",
@@ -43,7 +43,7 @@ export const bank = build("6.7", [
     ],
     "A",
     "Families can gather it themselves, even where there is no gas or electricity.",
-    "Think about price and access.",
+    "Consider price and access.",
   ),
   question(
     "what",
@@ -71,7 +71,7 @@ export const bank = build("6.7", [
     [
       ["Wood contains no carbon at all.", "About half of dry wood is carbon."],
       ["Wood smoke contains no carbon dioxide.", "It contains a great deal."],
-      ["The tree took in that carbon while it grew.", null],
+      ["The tree absorbed that carbon while it grew.", null],
       [
         "The carbon turns into ash and stays on the ground.",
         "Most of it goes into the air.",
@@ -122,7 +122,7 @@ export const bank = build("6.7", [
     "ethanol",
     6,
     "medium",
-    "It takes 50 MJ of energy to make fuel A, which holds 65 MJ, and 10 MJ to make fuel B, which holds 40 MJ. Which statement is correct?",
+    "It takes 50 MJ of energy to make fuel A, which holds 65 MJ, and 10 MJ to make fuel B, which holds 40 MJ. Which of the following statements is correct?",
     [
       [
         "Fuel A has the better ratio, because it holds more energy.",
@@ -132,7 +132,7 @@ export const bank = build("6.7", [
       ["Fuel B has the better ratio, 4.0 compared with 1.3.", null],
       [
         "Fuel B has the better ratio, 30 compared with 15.",
-        "These are differences and not ratios.",
+        "These are differences rather than ratios.",
       ],
     ],
     "A",
@@ -157,7 +157,7 @@ export const bank = build("6.7", [
       ["The plant makes electricity day and night.", "This does not concern carbon."],
     ],
     "D",
-    "If no trees grow back, the carbon stays in the air. The claim depends on regrowth.",
+    "If no trees grow back, the carbon remains in the air. The claim depends on regrowth.",
     "What must happen after the trees are burned for the claim to be true?",
   ),
 ]);

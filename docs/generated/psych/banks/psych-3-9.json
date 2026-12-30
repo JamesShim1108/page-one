@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "description": "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
     "quizzes": [
       {
         "id": "psych-3-practice",
@@ -231,7 +231,7 @@
     "summary": "Learning by watching, by sudden insight, and without showing it yet."
   },
   "framework": null,
-  "contentRevision": "187c152d406b2137",
+  "contentRevision": "45a86a0f30eb9447",
   "questions": [
     {
       "id": "psych-3-9-q01",
@@ -239,7 +239,7 @@
       "concept": "observational-learning",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Nia learns to use chopsticks by watching her friend. What is this an example of?",
+      "prompt": "Nia learns to use chopsticks by watching her friend. Of which concept is this an example?",
       "choices": [
         "Classical conditioning",
         "Latent learning",
@@ -250,7 +250,7 @@
       "explanation": "She watches a model and copies the behavior.",
       "choiceExplanations": [
         "No signal is paired with another stimulus.",
-        "She uses the skill right away, and she had a model to copy.",
+        "She uses the skill immediately, and she had a model to copy.",
         "She watches a model and copies the behavior.",
         "The solution did not appear suddenly in her mind."
       ],
@@ -269,7 +269,7 @@
       "concept": "cognitive-learning",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "After an hour without progress on a puzzle, Hal suddenly sees the whole solution. What does this show?",
+      "prompt": "After an hour without progress on a puzzle, Hal suddenly sees the entire solution. What does this demonstrate?",
       "choices": [
         "Insight learning",
         "Shaping",
@@ -315,7 +315,7 @@
         "It is a picture in the mind of how a place is laid out."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Cognitive means mental. The map is in the head and not on paper.",
+      "distinguisher": "Cognitive means mental. The map is in the head rather than on paper.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -329,7 +329,7 @@
       "concept": "observational-learning",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Jun sees his brother lose his phone for a week after lying. Jun decides to tell the truth about a broken lamp. What does this show?",
+      "prompt": "Jun sees his brother lose his phone for a week after lying. Jun decides to tell the truth about a broken lamp. What does this demonstrate?",
       "choices": [
         "Negative punishment of Jun",
         "Vicarious conditioning",
@@ -345,7 +345,7 @@
         "No earlier response has come back."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask who received the consequence. It was the brother and not Jun.",
+      "distinguisher": "Determine who received the consequence. It was the brother rather than Jun.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -375,7 +375,7 @@
         "Only one group suddenly improved when a reward appeared."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a sudden drop when the reward begins.",
+      "distinguisher": "Identify a sudden drop when the reward begins.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -436,12 +436,12 @@
       "explanation": "It is a comparison group. Without it, the drop on day 12 might be explained by practice alone.",
       "choiceExplanations": [
         "It is a comparison group. Without it, the drop on day 12 might be explained by practice alone.",
-        "The other group shows that learning took place without food.",
+        "The other group shows that learning occurred without food.",
         "The groups do not compete with each other.",
         "A comparison group does not make a sample random."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask what would be unclear if the group were missing.",
+      "distinguisher": "Determine what would be unclear if the group were missing.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -507,7 +507,7 @@
         "A model who is similar, and whose behavior leads to something good, is more likely to be copied."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for two things: similarity, and a good result.",
+      "distinguisher": "Identify two things: similarity, and a good result.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -537,7 +537,7 @@
         "She is not responding to something similar to an earlier signal."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask when the learning happened and when it was used. A gap between the two points to latent learning.",
+      "distinguisher": "Determine when the learning happened and when it was used. A gap between the two points to latent learning.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -564,7 +564,7 @@
         "The way of opening the box was new, and no reward was given, so the model is the best explanation.",
         "Stickers are a reward, so this supports operant conditioning.",
         "This suggests trial and error.",
-        "This is about age and not about how they learned."
+        "This concerns age rather than how they learned."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Good evidence rules out the other explanation, which here is reward.",
@@ -597,7 +597,7 @@
         "Punishment is not part of these studies."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "A reward can affect whether learning is shown. The claim was about whether learning happens at all.",
+      "distinguisher": "A reward can affect whether learning is shown. The claim was about whether learning occurs at all.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

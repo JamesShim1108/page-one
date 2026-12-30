@@ -45,7 +45,7 @@ export const bank = build("6.8", [
     ],
     "A",
     "Passive systems use the design of the building and no equipment.",
-    "Look for the one with nothing mechanical.",
+    "Identify the one with nothing mechanical.",
   ),
   question(
     "three",
@@ -84,7 +84,7 @@ export const bank = build("6.8", [
     "Which is an environmental drawback of a very large solar farm in a desert?",
     [
       ["It releases sulfur dioxide.", "It burns no fuel."],
-      ["It cools the whole planet too much.", "It does not have this effect."],
+      ["It cools the entire planet too much.", "It does not have this effect."],
       [
         "It fills rivers with sediment.",
         "This is not the main concern with solar farms.",

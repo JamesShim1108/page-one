@@ -48,7 +48,7 @@ export const writingQuizzes = [
       },
       {
         id: "d1",
-        ask: "The sign is moved closer to the wall. Does the tension grow, fall, or stay the same? Use your expression from (b).",
+        ask: "The sign is moved closer to the wall. Does the tension grow, fall, or remain the same? Use your expression from (b).",
         points: [
           [
             "Falls, with a reason",
@@ -56,7 +56,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "It falls. The term mgx/L gets smaller as x gets smaller. The lever arm of the sign is shorter, so the rope needs less torque.",
+          "It falls. The term mgx/L becomes smaller as x becomes smaller. The lever arm of the sign is shorter, so the rope needs less torque.",
         review: ["5.3", "lever", "The lever arm"],
       },
       {
@@ -75,7 +75,7 @@ export const writingQuizzes = [
     alternate:
       "In (b), you may take torques about the right end first to find the force of the hinge, and then use ΣF = 0.",
     errors: [
-      "Leaving out the weight of the beam.",
+      "Omitting the weight of the beam.",
       "Putting the weight of the beam at its end.",
       "Using ΣF = 0 alone in (b). The hinge also exerts an unknown force.",
     ],
@@ -85,7 +85,7 @@ export const writingQuizzes = [
     headline: "Use a falling mass to measure rotational inertia.",
     kind: "Experimental design and analysis",
     prompt:
-      "A wheel of radius R = 0.10 m can turn with almost no friction. A string is wrapped around its rim, and a hanging mass m pulls on the string. When the mass is let go, it falls and turns the wheel. Students want to find the rotational inertia I of the wheel. A sensor shows the tension in the string, and a video shows the motion.",
+      "A wheel of radius R = 0.10 m can turn with almost no friction. A string is wrapped around its rim, and a hanging mass m pulls on the string. When the mass is released, it falls and turns the wheel. Students want to find the rotational inertia I of the wheel. A sensor shows the tension in the string, and a video shows the motion.",
     blocks: [
       table(
         "Data for part (c)",

@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -296,7 +296,7 @@
         "This is for a single proportion.",
         "This tests a claim about a single proportion.",
         "Its estimate is p̂₁ − p̂₂.",
-        "This gives a test and not an estimate."
+        "This gives a test rather than an estimate."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Two groups, and an estimate.",
@@ -383,7 +383,7 @@
       "correctAnswer": 1,
       "explanation": "SE = √(0.0016 + 0.0009) = 0.05, and 0.10 ± 1.96(0.05) is 0.10 ± 0.098.",
       "choiceExplanations": [
-        "This uses one standard error and leaves out 1.96.",
+        "This uses one standard error and omits 1.96.",
         "SE = √(0.0016 + 0.0009) = 0.05, and 0.10 ± 1.96(0.05) is 0.10 ± 0.098.",
         "This adds the two standard errors instead of the variances.",
         "This is an interval for p₁ alone."
@@ -473,13 +473,13 @@
       "correctAnswer": 3,
       "explanation": "If the margins are a and b, the margin for the difference is √(a² + b²), like the long side of a right triangle.",
       "choiceExplanations": [
-        "The difference has more variability and not less.",
+        "The difference has more variability rather than less.",
         "The variances add, but the margins do not.",
         "It is larger than either one.",
         "If the margins are a and b, the margin for the difference is √(a² + b²), like the long side of a right triangle."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of the sides of a right triangle.",
+      "distinguisher": "Consider the sides of a right triangle.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -505,7 +505,7 @@
       "choiceExplanations": [
         "These are the width and the center, in the wrong places.",
         "The center is (0.04 + 0.16)/2 = 0.10, and half of the width is 0.06.",
-        "0.12 is the whole width.",
+        "0.12 is the entire width.",
         "These are the ends."
       ],
       "nearMissIndex": 2,

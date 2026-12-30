@@ -111,7 +111,7 @@ export const items = [
       ["2x − 3y = −12", "This line has y-intercept 4 but rises to the right."],
       [
         "3x + 2y = 12",
-        "This swaps the intercepts, crossing the axes at (4, 0) and (0, 6).",
+        "This interchanges the intercepts, crossing the axes at (4, 0) and (0, 6).",
       ],
       ["2x + 3y = 24", "This has the right slope but crosses the y-axis at 8."],
       ["2x + 3y = 12", null],
@@ -152,7 +152,7 @@ export const items = [
       ],
       [
         "x + y = 3",
-        "This says the whole mixture is 3 liters, but 3 liters is only the salt.",
+        "This says the entire mixture is 3 liters, but 3 liters is only the salt.",
       ],
     ],
     near: "C",
@@ -228,7 +228,7 @@ export const items = [
       ],
       [
         "6x − 4y = 10",
-        "This swaps the coefficients, which gives a line with a different slope.",
+        "This interchanges the coefficients, which gives a line with a different slope.",
       ],
       [
         "2x + 3y = 5",
@@ -325,7 +325,7 @@ export const items = [
     options: [
       [
         "One",
-        "This counts only the point where the graph crosses the axis and leaves out where it touches.",
+        "This counts only the point where the graph crosses the axis and omits where it touches.",
       ],
       ["Two", null],
       [
@@ -337,7 +337,7 @@ export const items = [
     near: "A",
     values: ["[-3, 1].length", ["1", "2", "3", "4"]],
     explanation:
-      "f(x) = 0 wherever the graph meets the x-axis, whether it crosses or only touches. That happens at x = −3 and x = 1, so there are two values.",
+      "f(x) = 0 wherever the graph meets the x-axis, whether it crosses or only touches. That occurs at x = −3 and x = 1, so there are two values.",
   }),
   choice("015", "nonlinear-functions", "medium", {
     stem: "The function f is defined by f(x) = (x − 2)² + 1. In the xy-plane, the graph of y = g(x) is the graph of y = f(x) moved 5 units left and 4 units down. Which equation defines g?",
@@ -349,7 +349,7 @@ export const items = [
       ["g(x) = (x + 3)² + 5", "This moves the graph 4 units up instead of down."],
       [
         "g(x) = (x − 6)² − 4",
-        "This swaps the two moves, using 4 for left and right and 5 for down.",
+        "This interchanges the two moves, using 4 for left and right and 5 for down.",
       ],
       ["g(x) = (x + 3)² − 3", null],
     ],
@@ -381,7 +381,7 @@ export const items = [
       ["The number of fish becomes 4 times as large every 6 months.", null],
       [
         "The number of fish becomes 6 times as large every 4 months.",
-        "This swaps the growth factor and the time it takes.",
+        "This interchanges the growth factor and the time it takes.",
       ],
       [
         "The number of fish increases by 4% every 6 months.",
@@ -394,7 +394,7 @@ export const items = [
     ],
     near: "D",
     explanation:
-      "When t goes up by 6, the exponent t/6 goes up by 1, so the output is multiplied by 4 once. The number of fish is multiplied by 4 every 6 months.",
+      "When t increases by 6, the exponent t/6 increases by 1, so the output is multiplied by 4 once. The number of fish is multiplied by 4 every 6 months.",
     verification: {
       kind: "predicate",
       variables: ["f", "m"],
@@ -601,11 +601,11 @@ export const items = [
     options: [
       [
         "Increasing linear, because the number goes up each week",
-        "Any growing pattern goes up; a linear one goes up by equal amounts, and these rise by 100, 150, and 225.",
+        "Any growing pattern goes up; a linear one increases by equal amounts, and these rise by 100, 150, and 225.",
       ],
       [
         "Increasing linear, because the weeks are evenly spaced",
-        "Even spacing of the weeks says nothing about how the downloads change.",
+        "Even spacing of the weeks does not address how the downloads change.",
       ],
       [
         "Increasing exponential, because the number rises by 100 each week",
@@ -825,7 +825,7 @@ export const items = [
     ],
     near: "C",
     explanation:
-      "Random assignment supports a claim about cause. Because the students were volunteers and not a random sample, that claim covers the people in the study, not everyone.",
+      "Random assignment supports a claim about cause. Because the students were volunteers rather than a random sample, that claim covers the people in the study, not everyone.",
     verification: {
       kind: "study",
       design: { randomSample: false, randomAssignment: true },
@@ -856,7 +856,7 @@ export const items = [
     ],
     near: "C",
     explanation:
-      "Only a random sample gives every resident the same chance to be chosen, and that is what lets a result apply to the whole city.",
+      "Only a random sample gives every resident the same chance to be chosen, and that is what lets a result apply to the entire city.",
     verification: {
       kind: "predicate",
       variables: ["r"],
@@ -942,7 +942,7 @@ export const items = [
     acceptedAnswers: ["65"],
     compute: "180 - 48 - 67",
     explanation:
-      "The angles of a triangle add to 180°. So the third angle is 180 − 48 − 67 = 65 degrees.",
+      "The angles of a triangle add to 180°. Therefore, the third angle is 180 − 48 − 67 = 65 degrees.",
   }),
   choice("045", "lines-angles-triangles", "hard", {
     stem: "Two sides of a triangle have lengths of 7 and 12. Which could be the length of the third side?",
@@ -1038,8 +1038,8 @@ export const items = [
     stem: "In a circle with center O, angle AOB is a central angle with a measure of 5π/6 radians. The radius of the circle is 12. What is the area of the sector formed by angle AOB?",
     options: [
       ["10π", "This is the length of the arc, rθ, not the area of the sector."],
-      ["120π", "This uses r²θ and leaves out the factor of 1/2."],
-      ["144π", "This is the area of the whole circle."],
+      ["120π", "This uses r²θ and omits the factor of 1/2."],
+      ["144π", "This is the area of the entire circle."],
       ["60π", null],
     ],
     near: "B",

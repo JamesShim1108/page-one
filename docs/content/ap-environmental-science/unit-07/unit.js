@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–10%",
   status: "ready",
   description:
-    "Trace what we put into the air, how it changes there, and what we can do about it.",
+    "Trace the sources of air pollutants, their reactions in the atmosphere, and the methods used to reduce them.",
   quizzes: [
     {
       id: "apes-7-practice",

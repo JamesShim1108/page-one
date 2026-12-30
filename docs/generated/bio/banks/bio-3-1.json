@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -220,10 +220,10 @@
         "Enzymes do not supply energy.",
         "The temperature does not change.",
         "With a lower hill to climb, more molecules can react each second.",
-        "The energy of the products stays the same."
+        "The energy of the products remains the same."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about what has to happen before a reaction can start.",
+      "distinguisher": "Consider what has to happen before a reaction can start.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -297,7 +297,7 @@
       "concept": "hill",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement do the data best support?",
+      "prompt": "Which of the following statements do the data best support?",
       "choices": [
         "The enzyme made the reaction release more energy.",
         "The enzyme lowered only the activation energy.",
@@ -305,10 +305,10 @@
         "The enzyme turned the reaction into one that needs energy."
       ],
       "correctAnswer": 1,
-      "explanation": "The activation energy fell from 75 to 25, and the energy released stayed at 20.",
+      "explanation": "The activation energy fell from 75 to 25, and the energy released remained at 20.",
       "choiceExplanations": [
         "It is 20 in both rows.",
-        "The activation energy fell from 75 to 25, and the energy released stayed at 20.",
+        "The activation energy fell from 75 to 25, and the energy released remained at 20.",
         "Only one of these changed.",
         "It still releases 20 kJ/mol."
       ],
@@ -361,9 +361,9 @@
         "One that is much larger than the site"
       ],
       "correctAnswer": 0,
-      "explanation": "Opposite charges attract, and the shape has to match as well.",
+      "explanation": "Opposite charges attract, and the shape must match as well.",
       "choiceExplanations": [
-        "Opposite charges attract, and the shape has to match as well.",
+        "Opposite charges attract, and the shape must match as well.",
         "Like charges repel each other.",
         "It would not be drawn to a charged site.",
         "It would not fit."
@@ -395,7 +395,7 @@
       "choiceExplanations": [
         "The substrate reacts after it has bound.",
         "This is the older picture. The enzyme moves.",
-        "This is about controlling genes.",
+        "This concerns controlling genes.",
         "The active site closes a little around the substrate, as a glove does around a hand."
       ],
       "nearMissIndex": 1,
@@ -413,19 +413,19 @@
       "concept": "check",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A mutation changes one amino acid that is far from the active site, and the enzyme stops working. What is the best explanation?",
+      "prompt": "A mutation changes one amino acid that is far from the active site, and the enzyme ceases functioning. What is the best explanation?",
       "choices": [
         "Every amino acid in an enzyme touches the substrate.",
-        "A mutation always destroys the whole protein.",
+        "A mutation always destroys the entire protein.",
         "The change altered how the protein folds, and so the shape of the active site.",
         "The enzyme now makes the reaction release less energy."
       ],
       "correctAnswer": 2,
-      "explanation": "The active site is made by the folding of the whole chain. A change in one place can move parts that are far away.",
+      "explanation": "The active site is made by the folding of the entire chain. A change in one place can move parts that are far away.",
       "choiceExplanations": [
         "Only a few do.",
         "Many mutations have little effect.",
-        "The active site is made by the folding of the whole chain. A change in one place can move parts that are far away.",
+        "The active site is made by the folding of the entire chain. A change in one place can move parts that are far away.",
         "Enzymes do not change the energy released."
       ],
       "nearMissIndex": 1,

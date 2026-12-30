@@ -87,7 +87,7 @@ export const lesson = build("2.6", {
         "The testing effect is the finding that retrieving information helps you remember it later, often more than studying it again for the same time.",
         {
           type: "graph",
-          caption: "Study again or test yourself? (invented data for practice)",
+          caption: "Study again or test yourself? (hypothetical data)",
           alt: "Two lines over a week. The group that studied twice starts at 82% and falls to 42%. The group that studied once and then tested itself starts at 74% and falls only to 60%. The lines cross after about one day.",
           window: { x: [0, 8], y: [0, 100] },
           axisLabels: { x: "days", y: "% recalled" },

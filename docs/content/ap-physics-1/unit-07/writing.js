@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Move between a story, three graphs, and an equation.",
     kind: "Translation between representations",
     prompt:
-      "A block of mass m is attached to a horizontal spring with the spring constant k on a smooth table. At t = 0 the block is let go from rest at x = +A. Its period is T.",
+      "A block of mass m is attached to a horizontal spring with the spring constant k on a smooth table. At t = 0 the block is released from rest at x = +A. Its period is T.",
     parts: [
       {
         id: "a1",
@@ -180,14 +180,14 @@ export const writingQuizzes = [
         id: "d1",
         ask: "One group measured each length only to the top of the bob, not to its center. Does this change the slope of their graph? Explain.",
         points: [
-          ["No change", "Earn the point for saying that the slope stays the same."],
+          ["No change", "Earn the point for saying that the slope remains the same."],
           [
             "Reason",
             "Earn the point for saying that every length is too short by the same amount, so the line only shifts sideways.",
           ],
         ],
         answer:
-          "The slope does not change. Every length is too short by the same amount, the radius of the bob, so the whole line shifts to the left and stays parallel to itself. It no longer passes through the origin.",
+          "The slope does not change. Every length is too short by the same amount, the radius of the bob, so the entire line shifts to the left and remains parallel to itself. It no longer passes through the origin.",
         review: ["7.2", "pendulum", "A simple pendulum"],
       },
     ],

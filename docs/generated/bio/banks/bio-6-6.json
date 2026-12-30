@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -259,7 +259,7 @@
     "summary": "Your eye and your liver have the same genes. The difference is in which ones are read."
   },
   "framework": null,
-  "contentRevision": "66df46529231a12a",
+  "contentRevision": "02ea82c553df31ed",
   "questions": [
     {
       "id": "bio-6-6-q01",
@@ -267,7 +267,7 @@
       "concept": "same",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Why do a nerve cell and a skin cell from one person look so different?",
+      "prompt": "Why do a nerve cell and a skin cell from the same person differ so greatly in structure?",
       "choices": [
         "They have different genes.",
         "They express different genes.",
@@ -275,10 +275,10 @@
         "They have different numbers of chromosomes."
       ],
       "correctAnswer": 1,
-      "explanation": "Each kind of cell turns on its own set of genes, and so makes its own set of proteins.",
+      "explanation": "Each type of cell turns on its own set of genes, and so makes its own set of proteins.",
       "choiceExplanations": [
         "Both came from one fertilized egg and have the same DNA.",
-        "Each kind of cell turns on its own set of genes, and so makes its own set of proteins.",
+        "Each type of cell turns on its own set of genes, and so makes its own set of proteins.",
         "All of the cells use the same code.",
         "Both have 46."
       ],
@@ -367,7 +367,7 @@
       "correctAnswer": 2,
       "explanation": "Some small RNAs block an mRNA or cause it to be broken down. The gene was transcribed, but no protein is made.",
       "choiceExplanations": [
-        "The mRNA is blocked and not helped.",
+        "The mRNA is blocked rather than helped.",
         "The DNA is not involved.",
         "Some small RNAs block an mRNA or cause it to be broken down. The gene was transcribed, but no protein is made.",
         "This would take reverse transcriptase."
@@ -397,8 +397,8 @@
       "correctAnswer": 3,
       "explanation": "All cells carry out glycolysis, so its enzymes are needed everywhere. Gene 3 is high in all three.",
       "choiceExplanations": [
-        "This is on only in one kind of cell.",
-        "This is on only in one kind of cell.",
+        "This is on only in one type of cell.",
+        "This is on only in one type of cell.",
         "One gene is expressed in all three.",
         "All cells carry out glycolysis, so its enzymes are needed everywhere. Gene 3 is high in all three."
       ],
@@ -524,10 +524,10 @@
         "Genes are kept, even when they are not used.",
         "The chain sets up a sequence.",
         "A chain of transcription factors lets development go step by step.",
-        "Nothing here says so."
+        "The cascade described turns genes on; nothing indicates that division stops."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of falling dominoes.",
+      "distinguisher": "Consider falling dominoes.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -541,7 +541,7 @@
       "concept": "factors",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A gene is normally expressed in the limbs and in the jaw of a fish. A mutation removes one enhancer, and the gene is no longer expressed in the limbs, though it is still expressed in the jaw. What does this show?",
+      "prompt": "A gene is normally expressed in the limbs and in the jaw of a fish. A mutation removes one enhancer, and the gene is no longer expressed in the limbs, though it is still expressed in the jaw. What does this demonstrate?",
       "choices": [
         "Different enhancers control the gene in different places.",
         "The cells of the jaw have a second copy of the gene.",
@@ -601,7 +601,7 @@
       "concept": "same",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "The nucleus of a frog’s intestinal cell is put into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this show?",
+      "prompt": "The nucleus of a frog’s intestinal cell is put into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this demonstrate?",
       "choices": [
         "The intestinal cell had lost most of its genes.",
         "Eggs have no effect on which genes are expressed.",
@@ -609,12 +609,12 @@
         "A specialized cell still has a full set of genes."
       ],
       "correctAnswer": 3,
-      "explanation": "The nucleus had everything needed for a whole animal. Genes had been switched off and not thrown away.",
+      "explanation": "The nucleus had everything needed for a whole animal. Genes had been switched off rather than discarded.",
       "choiceExplanations": [
         "A tadpole needs all of them.",
         "The egg’s cytoplasm changed what the nucleus did.",
         "A normal tadpole suggests that they were not.",
-        "The nucleus had everything needed for a whole animal. Genes had been switched off and not thrown away."
+        "The nucleus had everything needed for a whole animal. Genes had been switched off rather than discarded."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What would a tadpole need that an intestinal cell does not use?",

@@ -8,11 +8,11 @@ export const writingQuizzes = [
     headline: "Follow the energy from a spring to a ramp, with and without friction.",
     kind: "Mathematical routines",
     prompt:
-      "A block of mass m is held against a spring with the spring constant k. The spring is squeezed by a distance x. When the block is let go, it slides along a level floor and then up a ramp. The floor and the ramp are smooth.",
+      "A block of mass m is held against a spring with the spring constant k. The spring is squeezed by a distance x. When the block is released, it slides along a level floor and then up a ramp. The floor and the ramp are smooth.",
     parts: [
       {
         id: "a1",
-        ask: "The system is the block, the spring, and Earth. Describe the energy bar chart of the system (i) just before the block is let go and (ii) at its highest point on the ramp.",
+        ask: "The system is the block, the spring, and Earth. Describe the energy bar chart of the system (i) just before the block is released and (ii) at its highest point on the ramp.",
         points: [
           ["Start", "Earn the point for only spring potential energy at the start."],
           [
@@ -184,7 +184,7 @@ export const writingQuizzes = [
         points: [
           [
             "No change, with a reason",
-            "Earn the point for saying that the slope stays the same because the mass cancels in mgh = μ_k mgd.",
+            "Earn the point for saying that the slope remains the same because the mass cancels in mgh = μ_k mgd.",
           ],
         ],
         answer:

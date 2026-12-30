@@ -37,7 +37,7 @@ export const bank = topicBank("8.10", [
         "He said that it created tension on purpose.",
       ],
       [
-        "was the only kind of protest that was allowed by the law",
+        "was the only type of protest that was allowed by the law",
         "Many protesters broke unjust laws and went to jail.",
       ],
       [
@@ -85,7 +85,7 @@ export const bank = topicBank("8.10", [
         "gave Black men the right to vote for the first time",
         "The Fifteenth Amendment had done this in 1870.",
       ],
-      ["ended the war in Vietnam", "It had nothing to do with the war."],
+      ["ended the war in Vietnam", "It did not relate to the war."],
       [
         "set up separate schools for Black children that had to be equal to those of white children",
         "It worked against segregation.",
@@ -240,7 +240,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Television stations showed the beating of the marchers on the evening of March 7, 1965.",
-    "The Rosa Parks choice is close because it is one of the best-known events of the movement, but it took place ten years earlier.",
+    "The Rosa Parks choice is close because it is one of the best-known events of the movement, but it occurred ten years earlier.",
     { ...T },
   ),
 ]);

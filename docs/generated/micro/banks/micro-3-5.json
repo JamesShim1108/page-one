@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Production, Cost, and the Perfect Competition Model",
     "period": "AP Exam weighting 22–25%",
     "status": "ready",
-    "description": "Follow one firm from its first worker to its last cent of profit.",
+    "description": "Analyze a firm’s production, costs, and profit-maximizing decisions in a perfectly competitive market.",
     "quizzes": [
       {
         "id": "micro-3-practice",
@@ -261,7 +261,7 @@
         "The next unit may still bring in more than it costs."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think about one more unit.",
+      "distinguisher": "Consider one more unit.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -382,7 +382,7 @@
       "explanation": "At 4 jars, 4 × 9 − 31 = $5.",
       "choiceExplanations": [
         "This is the total revenue from 4 jars.",
-        "This leaves out the fixed cost.",
+        "This omits the fixed cost.",
         "At 4 jars, 4 × 9 − 31 = $5.",
         "This is the profit from 5 jars."
       ],
@@ -437,7 +437,7 @@
       "concept": "fixed",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "A firm maximizes its profit at 80 units. Then its yearly license fee goes up. What should it do in the short run?",
+      "prompt": "A firm maximizes its profit at 80 units. Then its annual license fee increases. What should it do in the short run?",
       "choices": [
         "Make more, to earn back the fee",
         "Make less, to save on costs",
@@ -448,7 +448,7 @@
       "explanation": "The fee is a fixed cost, so marginal revenue and marginal cost are what they were.",
       "choiceExplanations": [
         "The unit after 80 costs more than it brings in.",
-        "The fee does not get smaller.",
+        "The fee does not become smaller.",
         "The fee does not change MR or MC.",
         "The fee is a fixed cost, so marginal revenue and marginal cost are what they were."
       ],
@@ -467,7 +467,7 @@
       "concept": "wrong",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "A manager says, “We should make 500 units, because our cost per unit is lowest there.” The price is above the marginal cost at 500. What is wrong with this?",
+      "prompt": "A manager says, “We should make 500 units, because our cost per unit is lowest there.” The price is above the marginal cost at 500. What is the error in this reasoning?",
       "choices": [
         "The firm should make fewer than 500, to raise the price.",
         "The firm should make more, because the next unit still adds to profit.",
@@ -477,7 +477,7 @@
       "correctAnswer": 1,
       "explanation": "As long as the price is above marginal cost, another unit brings in more than it costs.",
       "choiceExplanations": [
-        "Nothing here says that it can set the price.",
+        "The information provided does not indicate that it can set the price.",
         "As long as the price is above marginal cost, another unit brings in more than it costs.",
         "This is a reason to produce.",
         "Profit per unit is large, but more units may add to the total."
@@ -527,7 +527,7 @@
       "concept": "wrong",
       "difficulty": "hard",
       "skill": "manipulation",
-      "prompt": "A tax of $2 on each jar is added, and the price stays at $9. What is the best quantity now?",
+      "prompt": "A tax of $2 on each jar is added, and the price remains at $9. What is the best quantity now?",
       "choices": [
         "3, because the fourth jar now costs $10",
         "2, because the tax halves the output",

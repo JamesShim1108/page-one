@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "Learn what stress does, what helps people live well, how disorders are defined, and which treatments work.",
+    "Examine the effects of stress, the foundations of well-being, the classification of disorders, and evidence-based treatments.",
   quizzes: [
     {
       id: "psych-5-practice",

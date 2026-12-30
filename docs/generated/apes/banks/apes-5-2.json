@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -331,7 +331,7 @@
         "This is reforestation."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think about the word “clear.”",
+      "distinguisher": "Consider the word “clear.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -356,12 +356,12 @@
       "explanation": "The machines come once, cut everything, and leave, so each log costs less.",
       "choiceExplanations": [
         "It destroys most of that habitat.",
-        "All of the trees are cut, old ones too.",
+        "All of the trees are cut, old ones as well.",
         "Streams become warmer.",
         "The machines come once, cut everything, and leave, so each log costs less."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about money.",
+      "distinguisher": "Consider money.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -407,10 +407,10 @@
       "skill": "concept-explanation",
       "prompt": "How does clearcutting a hillside affect floods in the valley below?",
       "choices": [
-        "Floods decrease, because bare soil takes in more water.",
+        "Floods decrease, because bare soil absorbs more water.",
         "Floods stop, because the stream dries up.",
         "Floods increase, because less rain is absorbed.",
-        "Floods are not affected, because rainfall stays the same."
+        "Floods are not affected, because rainfall remains the same."
       ],
       "correctAnswer": 2,
       "explanation": "Trees slow the rain, and roots help it to soak in. Without them, more water runs off at once.",
@@ -435,7 +435,7 @@
       "concept": "effects",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data support?",
+      "prompt": "Which of the following conclusions do the data support?",
       "choices": [
         "Clearcutting made the stream cleaner.",
         "Clearcutting had no effect on temperature.",
@@ -561,8 +561,8 @@
       "correctAnswer": 2,
       "explanation": "Trout need cold water that is rich in oxygen. Warm water holds less oxygen than cold water does.",
       "choiceExplanations": [
-        "Warm water holds less oxygen and not more.",
-        "Cutting trees removes shade, and trout do well in cold water with a lot of oxygen.",
+        "Warm water holds less oxygen rather than more.",
+        "Cutting trees removes shade, and trout do well in cold water with a large amount of oxygen.",
         "Trout need cold water that is rich in oxygen. Warm water holds less oxygen than cold water does.",
         "Clearcutting adds sediment, so the water is cloudy."
       ],
@@ -589,9 +589,9 @@
         "It destroys ozone in the upper atmosphere."
       ],
       "correctAnswer": 0,
-      "explanation": "Trees store carbon. Burning them returns it to the air, and they are no longer there to take in more.",
+      "explanation": "Trees store carbon. Burning them returns it to the air, and they are no longer there to absorb more.",
       "choiceExplanations": [
-        "Trees store carbon. Burning them returns it to the air, and they are no longer there to take in more.",
+        "Trees store carbon. Burning them returns it to the air, and they are no longer there to absorb more.",
         "Shade is lost, and this is not the main link to climate.",
         "Oxygen does not trap heat in this way.",
         "Ozone loss comes from other chemicals and is a different problem."

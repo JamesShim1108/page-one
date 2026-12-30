@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcbc-5-practice",
@@ -248,7 +248,7 @@
       "concept": "check-conditions",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "Which conditions let you apply the Mean Value Theorem to f on [a, b]?",
+      "prompt": "Which conditions justify applying the Mean Value Theorem to f on [a, b]?",
       "choices": [
         "f is continuous on [a, b] and f(a) = f(b).",
         "f is differentiable at a and at b.",
@@ -259,7 +259,7 @@
       "explanation": "The theorem needs continuity on the closed interval and differentiability on the open interval.",
       "choiceExplanations": [
         "Equal endpoint values are not needed, and differentiability is missing.",
-        "The theorem needs a derivative between the endpoints and not at them.",
+        "The theorem needs a derivative between the endpoints rather than at them.",
         "The theorem needs continuity on the closed interval and differentiability on the open interval.",
         "f could jump at an endpoint, and it might not be differentiable inside."
       ],
@@ -354,7 +354,7 @@
         "The graph has a corner at x = 2, which is inside the interval, so f′(2) does not exist."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A corner breaks differentiability and not continuity.",
+      "distinguisher": "A corner breaks differentiability rather than continuity.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -398,7 +398,7 @@
       "concept": "the-theorem",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "The depth D(t) of water in a tank is a differentiable function. Based on the table, which statement must be true?",
+      "prompt": "The depth D(t) of water in a tank is a differentiable function. Based on the table, which of the following statements must be true?",
       "choices": [
         "D′(t) = −1 for some t between 3 and 8.",
         "D′(t) = 0 at t = 3.",
@@ -450,7 +450,7 @@
       "skill": "justification",
       "prompt": "A truck enters a toll road at 1:00 and leaves it 130 miles later at 3:00. Its position is a differentiable function of time. What does the Mean Value Theorem show?",
       "choices": [
-        "The truck traveled at 65 miles per hour for the whole trip.",
+        "The truck traveled at 65 miles per hour for the entire trip.",
         "The truck’s speed was exactly 65 miles per hour at some moment.",
         "The truck’s speed was never greater than 65 miles per hour.",
         "The truck was going exactly 65 miles per hour at 2:00."
@@ -461,7 +461,7 @@
         "Only the average is known to be 65.",
         "The average velocity is 130/2 = 65 miles per hour, so the velocity equals 65 at some moment between 1:00 and 3:00.",
         "An average of 65 allows faster and slower moments.",
-        "The theorem does not say when the moment happens."
+        "The theorem does not say when the moment occurs."
       ],
       "nearMissIndex": 3,
       "distinguisher": "The theorem promises that such a moment exists, but not when it is.",
@@ -490,7 +490,7 @@
       "choiceExplanations": [
         "This is the greatest possible change. Add it to f(0).",
         "This adds 5 once, but x increases by 3.",
-        "This is a bound on f′ and not on f.",
+        "This is a bound on f′ rather than on f.",
         "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. So f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it."
       ],
       "nearMissIndex": 0,

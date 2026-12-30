@@ -18,7 +18,7 @@ export const bank = topicBank("8.14", [
       ["the Supreme Court had removed him from office", "The Court cannot do so."],
       [
         "Congress had voted to end the war in Vietnam against his wishes and without asking him",
-        "The scandal and not the war brought him down.",
+        "The scandal rather than the war brought him down.",
       ],
     ],
     "The House was about to impeach him, and tapes from his own office showed what he had done.",
@@ -147,7 +147,7 @@ export const bank = topicBank("8.14", [
       ],
       [
         "The Voting Rights Act led to a rise in the number of Black voters in Mississippi and Alabama",
-        "This is about the South.",
+        "This concerns the South.",
       ],
     ],
     "A judge had ordered the city to use buses to end segregation in its schools.",
@@ -165,7 +165,7 @@ export const bank = topicBank("8.14", [
       ["led to a long war between the two nations", "There was no such war."],
       ["forced him to resign", "He served until January 1981."],
       [
-        "took place at a time when the economy was stronger than it had been at any time since 1945",
+        "occurred at a time when the economy was stronger than it had been at any time since 1945",
         "Prices and unemployment were high.",
       ],
     ],

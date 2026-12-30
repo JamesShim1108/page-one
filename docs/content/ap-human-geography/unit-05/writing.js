@@ -199,7 +199,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "If most farmers plant the same few kinds of seed, there is less variety, and one new disease could destroy a large part of the harvest.",
+          "If most farmers plant the same few types of seed, there is less variety, and one new disease could destroy a large part of the harvest.",
         review: ["5.11", "innovations", "How should we grow it?"],
       },
       {
@@ -219,7 +219,7 @@ export const writingQuizzes = [
     alternate:
       "In (b), Mexico, Pakistan, or the Philippines would work as well as India.",
     errors: [
-      "Leaving out the country in (b).",
+      "Omitting the country in (b).",
       "Writing “it was bad for the soil” in (c) without naming the practice that caused it.",
       "Mixing up the Green Revolution and organic farming.",
       "Saying in (g) that the world has too many people. The question says that there is enough food.",

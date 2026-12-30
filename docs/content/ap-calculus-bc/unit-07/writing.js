@@ -64,7 +64,7 @@ export const writingQuizzes = [
         ],
         answer:
           "(1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. So Q = 2e^(t/4 − t²/48).",
-        review: ["7.7", "solve", "The whole routine"],
+        review: ["7.7", "solve", "The entire routine"],
       },
     ],
     alternate:

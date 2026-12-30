@@ -19,7 +19,7 @@ export const lesson = build("6.11", {
         "The ecological footprint of a city is all of the land and water needed to supply its people and take in their waste. It is many times larger than the city itself.",
         "The course description lists the main challenges: sprawl, sanitation, climate change, air and water quality, a large footprint, and energy use.",
         table(
-          "Three metropolitan areas, per person (made up for practice)",
+          "Three metropolitan areas, per person (hypothetical data)",
           [
             "Area",
             "People per square mile",

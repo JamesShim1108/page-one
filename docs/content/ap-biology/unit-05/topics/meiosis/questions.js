@@ -10,11 +10,11 @@ export const bank = build("5.1", [
       ["46", "A fertilized egg would then have 92."],
       ["23", null],
       ["92", "Meiosis lowers the number. It does not raise it."],
-      ["12", "The number is cut in half once, and not twice."],
+      ["12", "The number is cut in half once, not twice."],
     ],
     "A",
     "Meiosis makes haploid cells, with one chromosome from each pair. When an egg and a sperm meet, 23 and 23 make 46 again.",
-    "Think about what the number has to be after the egg is fertilized.",
+    "Consider what the number has to be after the egg is fertilized.",
   ),
   question(
     "first",
@@ -27,7 +27,7 @@ export const bank = build("5.1", [
         "DNA strands separate when DNA is copied, before meiosis begins.",
       ],
       ["The nucleus and the cytoplasm", "The cytoplasm divides later, in cytokinesis."],
-      ["Sister chromatids", "These stay together until anaphase II."],
+      ["Sister chromatids", "These remain together until anaphase II."],
       ["Homologous chromosomes", null],
     ],
     "C",
@@ -53,7 +53,7 @@ export const bank = build("5.1", [
     "first",
     2,
     "medium",
-    "You look at a dividing cell through a microscope. Pairs of homologous chromosomes stand side by side across the middle. Which stage is it?",
+    "A dividing cell is observed through a microscope. Pairs of homologous chromosomes are aligned side by side along the center of the cell. Which stage is shown?",
     [
       ["Metaphase II", "In metaphase II, the chromosomes stand in single file."],
       ["Metaphase of mitosis", "Homologous chromosomes do not pair up in mitosis."],
@@ -89,11 +89,11 @@ export const bank = build("5.1", [
     "compare",
     1,
     "medium",
-    "Which statement is true of both mitosis and meiosis II?",
+    "Which of the following statements is true of both mitosis and meiosis II?",
     [
-      ["Homologous chromosomes pair up.", "This happens only in prophase I."],
+      ["Homologous chromosomes pair up.", "This occurs only in prophase I."],
       ["Sister chromatids are pulled apart.", null],
-      ["The number of chromosome sets is halved.", "That takes place in meiosis I."],
+      ["The number of chromosome sets is halved.", "That occurs in meiosis I."],
       [
         "The cells that divide are always diploid.",
         "A cell that enters meiosis II is haploid.",
@@ -137,14 +137,14 @@ export const bank = build("5.1", [
     "A drug stops the proteins at the centromere from breaking down, so that sister chromatids cannot come apart. A cell treated with it begins meiosis. What is the first step that will fail?",
     [
       ["Anaphase II", null],
-      ["Anaphase I", "Sister chromatids stay together in anaphase I in any case."],
+      ["Anaphase I", "Sister chromatids remain together in anaphase I in any case."],
       [
         "The pairing of homologous chromosomes",
         "This comes before any chromosomes are pulled apart.",
       ],
       [
         "Copying the DNA before meiosis",
-        "The drug acts on the centromere and not on copying.",
+        "The drug acts on the centromere rather than on copying.",
       ],
     ],
     "B",

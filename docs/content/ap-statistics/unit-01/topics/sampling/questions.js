@@ -32,7 +32,7 @@ export const bank = build("1.11", [
     ],
     "C",
     "There is a random start and then a fixed step.",
-    "Look for “every kth.”",
+    "Identify “every kth.”",
   ),
   question(
     "srs",
@@ -71,7 +71,7 @@ export const bank = build("1.11", [
     ],
     "B",
     "Cluster sampling saves time and travel.",
-    "The main reason for clusters is practical.",
+    "The primary reason for clusters is practical.",
   ),
   question(
     "why-choose",
@@ -86,7 +86,7 @@ export const bank = build("1.11", [
       ["A sample of the first 50 members who arrive on Monday", "This is not random."],
       [
         "A cluster sample that uses everyone in one plan chosen at random",
-        "This would leave out one plan completely.",
+        "This would omit one plan completely.",
       ],
       ["A stratified random sample, with the two plans as strata", null],
     ],
@@ -111,7 +111,7 @@ export const bank = build("1.11", [
       ],
       [
         "Use person 119 instead of the repeat.",
-        "The next number has to come from chance and not from a rule about neighbors.",
+        "The next number must come from chance rather than from a rule about neighbors.",
       ],
     ],
     "D",
@@ -130,7 +130,7 @@ export const bank = build("1.11", [
         "This reverses the two.",
       ],
       [
-        "Units in both kinds of groups should be exactly alike.",
+        "Units in both types of groups should be exactly alike.",
         "A cluster of identical units would not represent the population.",
       ],
       [
@@ -139,8 +139,8 @@ export const bank = build("1.11", [
       ],
     ],
     "B",
-    "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one has to look like the population.",
-    "Think about what each group has to stand for.",
+    "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one must look like the population.",
+    "Consider what each group has to stand for.",
   ),
   question(
     "why-choose",

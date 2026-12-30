@@ -273,7 +273,7 @@ export const problems = [
           ),
         ],
         solution: [
-          `Whatever happens in one period happens in every period. Shifting 0 < t < ${u} by ${n} periods, which is ${n}(${P}) = ${n * P}, gives ${n * P} < t < ${n * P + u}.`,
+          `Whatever happens in one period occurs in every period. Shifting 0 < t < ${u} by ${n} periods, which is ${n}(${P}) = ${n * P}, gives ${n * P} < t < ${n * P + u}.`,
           `The maximum occurs at t = ${u} + ${P}k for integers k, which gives ${u}, ${u + P}, ${u + 2 * P}, and so on. The first of these after t = ${T0} is t = ${u + kNext * P}.`,
           `The maxima in ${A} ≤ t ≤ ${B} are the values ${u} + ${P}k that lie in this interval. There are ${count} of them.`,
         ],
@@ -666,7 +666,7 @@ const ARMS = [
     sym: "d",
     what: "depth",
     stem: (H, rise, hold, fall, rest) =>
-      `A tank is filled from a depth of 0 centimeters to ${H} centimeters at a constant rate in ${rise} seconds, stays at ${H} centimeters for ${hold} second${hold === 1 ? "" : "s"}, is drained back to 0 at a constant rate in ${fall} seconds, and stays empty for ${rest} second${rest === 1 ? "" : "s"}.`,
+      `A tank is filled from a depth of 0 centimeters to ${H} centimeters at a constant rate in ${rise} seconds, remains at ${H} centimeters for ${hold} second${hold === 1 ? "" : "s"}, is drained back to 0 at a constant rate in ${fall} seconds, and remains empty for ${rest} second${rest === 1 ? "" : "s"}.`,
   },
 ];
 

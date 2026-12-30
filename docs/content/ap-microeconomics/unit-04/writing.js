@@ -70,7 +70,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Neither changes. The property tax is a fixed cost, so MR and MC stay the same. Only the profit falls.",
+          "Neither changes. The property tax is a fixed cost, so MR and MC remain the same. Only the profit falls.",
         review: ["4.2", "graph", "Draw it for points"],
       },
       {

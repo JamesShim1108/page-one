@@ -19,7 +19,7 @@ export const bank = build("3.3", [
     ],
     "B",
     "The armband sends a message without words.",
-    "Look for an action and not for words.",
+    "Look for an action rather than for words.",
   ),
   question(
     "required-cases",
@@ -30,7 +30,7 @@ export const bank = build("3.3", [
       ["Substantial disruption", "This is from Tinker."],
       ["Clear and present danger", null],
       ["Separate but equal", "This is from Plessy v. Ferguson."],
-      ["Prior restraint", "This is about stopping the press before it publishes."],
+      ["Prior restraint", "This concerns stopping the press before it publishes."],
     ],
     "A",
     "The Court said that words that are safe in peace may be dangerous in war.",
@@ -40,7 +40,7 @@ export const bank = build("3.3", [
     "limits",
     1,
     "easy",
-    "A city says that no march may begin before 7 a.m. What kind of rule is this?",
+    "A city says that no march may begin before 7 a.m. What type of rule is this?",
     [
       ["A time, place, and manner rule", null],
       ["A rule against defamation of the city", "Nobody is accused of lying."],
@@ -58,7 +58,7 @@ export const bank = build("3.3", [
     "required-cases",
     4,
     "medium",
-    "Which conclusion follows from this statement?",
+    "Which of the following conclusions follows from this statement?",
     [
       [
         "Schools may never punish a student for speech.",
@@ -90,7 +90,7 @@ export const bank = build("3.3", [
         "It does not depend on the message.",
       ],
       [
-        "A law that lets people sue over harmful lies about them",
+        "A law that allows people to sue over harmful lies about them",
         "Defamation is not protected.",
       ],
       ["A law that bans signs critical of the governor", null],
@@ -115,7 +115,7 @@ export const bank = build("3.3", [
       ],
       [
         "The students used words, while Schenck used only symbols.",
-        "It was the other way around.",
+        "It was the reverse.",
       ],
       ["The students were citizens, while Schenck was not.", "This was not the reason."],
       [
@@ -173,6 +173,6 @@ export const bank = build("3.3", [
     ],
     "A",
     "In Texas v. Johnson, the Court said that the government may not ban an idea because it is offensive.",
-    "Look for a case in which the unpopular speaker won.",
+    "Identify a case in which the unpopular speaker won.",
   ),
 ]);

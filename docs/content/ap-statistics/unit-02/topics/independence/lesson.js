@@ -16,7 +16,7 @@ export const lesson = build("2.7", {
       [
         "A and B are independent if P(A | B) = P(A). Learning that B happened does not change the probability of A. Then the multiplication rule becomes simpler: P(A ∩ B) = P(A) × P(B).",
         table(
-          "Eye color and hand of 200 people (made up for practice)",
+          "Eye color and hand of 200 people (hypothetical data)",
           ["Hand", "Brown eyes", "Other", "Total"],
           [
             ["Left", "12", "8", "20"],

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cell Communication and Cell Cycle",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "description": "Trace signals from reception to cellular response, examine how feedback maintains homeostasis, and explain how the cell cycle is carried out and regulated.",
     "quizzes": [
       {
         "id": "bio-4-practice",
@@ -389,7 +389,7 @@
         "field": "c",
         "label": "(c) Evidence",
         "points": 1,
-        "guidance": "Earn the point for saying that with both the hormone and drug D, cAMP and glucose stayed near the control level."
+        "guidance": "Earn the point for saying that with both the hormone and drug D, cAMP and glucose remained near the control level."
       },
       {
         "id": "c-p2",
@@ -420,10 +420,10 @@
         "guidance": "Earn the point for saying that the drug blocks a step that comes before the kinase, and that the mutant kinase does not need cAMP."
       }
     ],
-    "modelResponse": "(a) Hormone H is a protein. It is hydrophilic and large, so it cannot pass through the hydrophobic middle of the membrane. It has to be detected outside.\n\n(b) (i) The untreated cells are the control. They show the levels of cAMP and glucose that the cells have anyway, so the rise in the second group can be put down to hormone H.\n\n(b) (ii) Hormone H increased the release of glucose from about 3 units to about 48. The ranges, 2 to 4 and 44 to 52, do not overlap, so the difference is likely to be real.\n\n(c) When cells got both the hormone and drug D, cAMP stayed at about 5 units, and only 4 units of glucose were released, about the same as in the control. The hormone was there and could bind to its receptor. But without cAMP, the kinase was not switched on, so the cells did not break down glycogen.\n\n(d) (i) It releases a large amount of glucose, near 48 units, even with no hormone.\n\n(d) (ii) Drug D would have little effect. It stops the making of cAMP, which comes before the kinase. In the mutant, the kinase is active without cAMP, so the steps after it go on.",
+    "modelResponse": "(a) Hormone H is a protein. It is hydrophilic and large, so it cannot pass through the hydrophobic middle of the membrane. It has to be detected outside.\n\n(b) (i) The untreated cells are the control. They show the levels of cAMP and glucose that the cells have anyway, so the rise in the second group can be put down to hormone H.\n\n(b) (ii) Hormone H increased the release of glucose from about 3 units to about 48. The ranges, 2 to 4 and 44 to 52, do not overlap, so the difference is likely to be real.\n\n(c) When cells got both the hormone and drug D, cAMP remained at about 5 units, and only 4 units of glucose were released, about the same as in the control. The hormone was there and could bind to its receptor. But without cAMP, the kinase was not switched on, so the cells did not break down glycogen.\n\n(d) (i) It releases a large amount of glucose, near 48 units, even with no hormone.\n\n(d) (ii) Drug D would have little effect. It stops the making of cAMP, which comes before the kinase. In the mutant, the kinase is active without cAMP, so the steps after it go on.",
     "alternateModel": "In (a), you can also say that a steroid could have a receptor inside the cell, because it is hydrophobic, and that hormone H is not a steroid.",
     "commonErrors": [
-      "Writing that hormone H enters the cell and becomes cAMP. The hormone stays outside.",
+      "Writing that hormone H enters the cell and becomes cAMP. The hormone remains outside.",
       "Giving the numbers in part (b2) without saying what they show.",
       "Repeating the claim in part (c) as if it were the reasoning. Say what cAMP does.",
       "Saying in part (d2) that drug D works because it is a blocker. Ask where it blocks."

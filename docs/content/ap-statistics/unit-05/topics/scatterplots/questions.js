@@ -57,7 +57,7 @@ export const bank = build("5.1", [
     "features",
     4,
     "easy",
-    "As the price of a used car goes up, its age tends to go down. What is the direction of this association?",
+    "As the price of a used car increases, its age tends to decrease. What is the direction of this association?",
     [
       ["Positive", "Here, one goes up as the other goes down."],
       ["Linear", "This describes the form."],
@@ -76,7 +76,7 @@ export const bank = build("5.1", [
     [
       ["How closely the points follow the pattern", null],
       [
-        "How many points there are on the whole graph",
+        "How many points there are on the entire graph",
         "A small set of points can follow a pattern closely.",
       ],
       ["Whether the pattern goes up or down", "This is the direction."],
@@ -138,7 +138,7 @@ export const bank = build("5.1", [
     [
       [
         "“Price goes up when the size of the house goes up.”",
-        "This leaves out form, strength, and context.",
+        "This omits form, strength, and context.",
       ],
       ["“There is a strong, positive, linear association between size and price.”", null],
       [
@@ -185,6 +185,6 @@ export const bank = build("5.1", [
     ],
     "C",
     "People grow quickly as children and then stop. A line would describe this badly.",
-    "Could one straight line follow the whole pattern?",
+    "Could one straight line follow the entire pattern?",
   ),
 ]);

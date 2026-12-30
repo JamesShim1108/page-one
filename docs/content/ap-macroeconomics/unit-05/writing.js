@@ -111,7 +111,7 @@ export const writingQuizzes = [
       "Shifting SRPC in (b). A change in AD moves the economy along it.",
       "Using the nominal rate or the money market in (c).",
       "Stopping at “investment falls” in (c) (iii). Go on to capital and growth.",
-      "Saying in (d) (ii) that unemployment stays low. In the long run, it returns to the natural rate.",
+      "Saying in (d) (ii) that unemployment remains low. In the long run, it returns to the natural rate.",
     ],
   }),
   frq(5, 2, {

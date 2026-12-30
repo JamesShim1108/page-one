@@ -45,7 +45,7 @@ export const bank = {
       choiceExplanations: [
         "26 is the full difference; the amplitude is half of it.",
         "d is the midline, the average of 38 and 12, not the minimum.",
-        "This swaps the amplitude and the midline.",
+        "This interchanges the amplitude and the midline.",
         "Half the difference and the average.",
       ],
       nearMissIndex: 1,
@@ -122,7 +122,7 @@ export const bank = {
         "h(0) = 25 − 20 = 5, the bottom of the wheel.",
         "h(0) = 45, the top of the wheel, but the rider boards at the bottom.",
         "b = 8 makes the period 2π/8, about 0.79 minute.",
-        "This swaps the radius and the height of the center.",
+        "This interchanges the radius and the height of the center.",
       ],
       nearMissIndex: 1,
       distinguisher: "Starting at a minimum means −a cos, with a > 0.",

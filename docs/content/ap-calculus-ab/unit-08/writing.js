@@ -157,7 +157,7 @@ export const writingQuizzes = [
       "In (d), the average velocity is also (x(4) − x(0))/4 = (10/3 − 2)/4 = 1/3.",
     errors: [
       "Giving 4/3 for the total distance. This is the displacement.",
-      "Leaving out the starting position in part (c).",
+      "Omitting the starting position in part (c).",
       "Writing “by the Mean Value Theorem” without saying that v is continuous or that x is differentiable.",
       "Saying that the speed increases because the acceleration is positive.",
     ],

@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Find a rate law from trials, use a straight line, and judge a mechanism.",
     kind: "Long question",
     prompt:
-      "A student studies how fast a dye, D, loses its color in a solution of OH⁻. The table shows initial rates at 25°C. (The data were made up for practice.)",
+      "A student studies how fast a dye, D, loses its color in a solution of OH⁻. The table shows initial rates at 25°C. (The data are hypothetical.)",
     blocks: [
       table(
         "Initial rates",
@@ -122,7 +122,7 @@ export const writingQuizzes = [
     alternate: "In (a2), any of the three trials gives the same value of k.",
     errors: [
       "Writing “the rate doubled” in (a1) without saying which concentration was constant.",
-      "Leaving out the units of k, or writing s⁻¹.",
+      "Omitting the units of k, or writing s⁻¹.",
       "Writing “more collisions” as the only reason in (d1). The energy of the collisions matters more.",
       "Calling X a catalyst. It is made before it is used.",
     ],

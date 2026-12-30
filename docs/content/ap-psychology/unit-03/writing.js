@@ -11,7 +11,7 @@ export const writingQuizzes = [
     blocks: [
       [
         "Introduction",
-        "Teachers often praise children who do well. The researchers wanted to know whether the kind of praise affects how long children keep trying when a task becomes difficult.",
+        "Teachers often praise children who do well. The researchers wanted to know whether the type of praise affects how long children keep trying when a task becomes difficult.",
       ],
       [
         "Participants",
@@ -32,7 +32,7 @@ export const writingQuizzes = [
         ask: "Identify the research method used in the study.",
         points: [["Research method", "Earn the point for an experiment."]],
         answer:
-          "The study is an experiment. The researchers controlled the kind of praise and assigned the children to groups at random.",
+          "The study is an experiment. The researchers controlled the type of praise and assigned the children to groups at random.",
         review: ["3.1", "two-designs", "Research designs"],
       },
       {

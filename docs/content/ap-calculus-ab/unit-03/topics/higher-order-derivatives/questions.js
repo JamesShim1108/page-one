@@ -37,7 +37,7 @@ export const bank = build("3.6", [
     "medium",
     "What is the 25th derivative of f(x) = sin x?",
     [
-      ["sin x", "This happens when the order is a multiple of 4."],
+      ["sin x", "This occurs when the order is a multiple of 4."],
       ["−sin x", "This is the second derivative, and every fourth one after it."],
       ["−cos x", "This is the third derivative, and every fourth one after it."],
       ["cos x", null],
@@ -59,7 +59,7 @@ export const bank = build("3.6", [
     ],
     "C",
     "f‴(x) = 2 · 2 · 2 · e^(2x) = 8e^(2x), so f‴(0) = 8.",
-    "Three derivatives give 2³ and not 3 · 2.",
+    "Three derivatives give 2³ rather than 3 · 2.",
   ),
   question(
     "repeat",
@@ -74,7 +74,7 @@ export const bank = build("3.6", [
     ],
     "B",
     "f′(x) = 1/x and f″(x) = −1/x², so f″(3) = −1/9.",
-    "The slope of ln x is positive but getting smaller, so f″ is negative.",
+    "The slope of ln x is positive but becoming smaller, so f″ is negative.",
   ),
   question(
     "repeat",

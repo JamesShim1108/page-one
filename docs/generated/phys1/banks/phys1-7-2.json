@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "description": "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
     "quizzes": [
       {
         "id": "phys1-7-practice",
@@ -263,9 +263,9 @@
       "concept": "pendulum",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "A pendulum’s bob is replaced with one that has 3 times the mass. The length stays the same. What happens to the period?",
+      "prompt": "A pendulum’s bob is replaced with one that has 3 times the mass. The length remains the same. What happens to the period?",
       "choices": [
-        "It stays the same.",
+        "It remains the same.",
         "It becomes √3 times as long.",
         "It becomes shorter, because gravity pulls harder.",
         "It becomes 3 times as long."
@@ -303,8 +303,8 @@
       "correctAnswer": 2,
       "explanation": "k = 4π²m/T² = 4(10)(2.0)/0.25 = 320 N/m.",
       "choiceExplanations": [
-        "This leaves out the square on the period.",
-        "This leaves out the 4 and more. Solve T² = 4π²m/k for k.",
+        "This omits the square on the period.",
+        "This omits the 4 and more. Solve T² = 4π²m/k for k.",
         "k = 4π²m/T² = 4(10)(2.0)/0.25 = 320 N/m.",
         "This divides by T once and by ½ once."
       ],
@@ -353,7 +353,7 @@
       "concept": "pendulum",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "You take a pendulum clock and a clock that uses a mass on a spring to the Moon, where g is smaller. What happens?",
+      "prompt": "A pendulum clock and a clock that uses a mass on a spring are taken to the Moon, where g is smaller. How is each clock affected?",
       "choices": [
         "Both run slow.",
         "Only the pendulum clock runs slow, because its period depends on g.",
@@ -365,7 +365,7 @@
       "choiceExplanations": [
         "The period of the spring does not contain g.",
         "T = 2π√(L/g) grows when g is smaller. T = 2π√(m/k) does not contain g.",
-        "It is the other way around.",
+        "It is the reverse.",
         "The period of the pendulum contains g."
       ],
       "nearMissIndex": 0,
@@ -394,7 +394,7 @@
       "explanation": "T² = (4π²/g)L is a straight line through the origin.",
       "choiceExplanations": [
         "T grows with the square root of L, so this graph is a curve.",
-        "The length has to stay as it is. Square the period.",
+        "The length must remain as it is. Square the period.",
         "T² = (4π²/g)L is a straight line through the origin.",
         "This graph is a curve."
       ],

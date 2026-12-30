@@ -42,7 +42,7 @@ export const bank = build("4.6", [
       ["The border between two states", "Water does not follow political borders."],
       [
         "The deepest part of a river",
-        "The river is in the middle of a watershed and not at its edge.",
+        "The river is in the middle of a watershed rather than at its edge.",
       ],
     ],
     "C",
@@ -71,7 +71,7 @@ export const bank = build("4.6", [
     "runoff-or-infiltration",
     5,
     "medium",
-    "Which statement is best supported by the data for the two watersheds?",
+    "Which of the following statements is best supported by the data for the two watersheds?",
     [
       [
         "Watershed J is more likely to flood quickly after a storm.",
@@ -120,7 +120,7 @@ export const bank = build("4.6", [
         "On a steep slope, water has less time to soak in.",
       ],
       [
-        "Watershed 2 has more erosion, because water stays there longer.",
+        "Watershed 2 has more erosion, because water remains there longer.",
         "Slow water carries less soil.",
       ],
       [
@@ -130,7 +130,7 @@ export const bank = build("4.6", [
     ],
     "B",
     "Water moves faster down a steep slope, so it soaks in less and carries more soil.",
-    "Ask how much time the water has to soak in.",
+    "Determine how much time the water has to soak in.",
   ),
   question(
     "runoff-or-infiltration",
@@ -140,7 +140,7 @@ export const bank = build("4.6", [
     [
       [
         "Remove the algae from the lake each summer.",
-        "This treats a result and not the source.",
+        "This treats a result rather than the source.",
       ],
       [
         "Build a taller dam at the outlet of the lake.",

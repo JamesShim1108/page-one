@@ -68,7 +68,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "Real GDP falls from the peak at B to the trough at C.",
-    "Look for the stretch that goes down.",
+    "Identify the stretch that goes down.",
     cycle,
   ),
   question(
@@ -106,7 +106,7 @@ export const bank = build("2.7", [
       ["Unemployment is above its natural rate.", null],
       [
         "Cyclical unemployment is negative.",
-        "This happens when output is above potential.",
+        "This occurs when output is above potential.",
       ],
     ],
     "A",

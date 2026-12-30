@@ -50,7 +50,7 @@ export const bank = {
       sourceIds: ["ced-topic-6-3"],
       choiceExplanations: [
         "Menelik II's army defeated the Italians at Adwa.",
-        "Ethiopia stayed independent.",
+        "Ethiopia remained independent.",
         "Ethiopia remained Christian.",
         "Italy was the invader.",
       ],
@@ -130,7 +130,7 @@ export const bank = {
         "Much resistance was armed.",
         "Armed, religious, and political resistance occurred, and Ethiopia succeeded.",
         "Adwa is a counterexample.",
-        "Resistance occurred in Asia and the Americas too.",
+        "Resistance occurred in Asia and the Americas as well.",
       ],
       nearMissIndex: 2,
       distinguisher:
@@ -441,7 +441,7 @@ export const bank = {
         "The Meiji Restoration was a government program, not a rebellion.",
         "Both rebellions used spiritual beliefs about protection to rally fighters against foreign control.",
         "The Congress used political pressure and was not primarily an armed rebellion.",
-        "The Taipings challenged the Qing state from within China and not a foreign power.",
+        "The Taipings challenged the Qing state from within China rather than a foreign power.",
       ],
       nearMissIndex: 0,
       distinguisher:
@@ -464,17 +464,17 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "The rebellion took place in a colony created during the partition of Africa after the Berlin Conference.",
+        "The rebellion occurred in a colony created during the partition of Africa after the Berlin Conference.",
       sourceIds: ["ced-topic-6-3"],
       choiceExplanations: [
-        "The rebellion took place in a colony created during the partition of Africa after the Berlin Conference.",
+        "The rebellion occurred in a colony created during the partition of Africa after the Berlin Conference.",
         "The rebellion was a reaction to colonial rule, not an Islamic expansion.",
         "Mali declined long before 1905.",
         "The 1950s were half a century later.",
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Anticolonial resistance continued into the 1950s, but the rebellion took place at the height of imperial expansion.",
+        "Anticolonial resistance continued into the 1950s, but the rebellion occurred at the height of imperial expansion.",
       stimulusId: "mock3-maji-maji",
       stimulusBlocks: [excerpts.m3MajiMaji],
     },

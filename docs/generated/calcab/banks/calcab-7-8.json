@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcab-7-practice",
@@ -287,7 +287,7 @@
       "choiceExplanations": [
         "The question says that y is positive.",
         "A negative rate means that y falls.",
-        "It falls by the same percentage and not by the same amount.",
+        "It falls by the same percentage rather than by the same amount.",
         "The rate is negative and becomes smaller in size as y falls, so y approaches zero."
       ],
       "nearMissIndex": 1,
@@ -345,7 +345,7 @@
       "correctAnswer": 2,
       "explanation": "2 = e^(6k), so ln 2 = 6k and k = (ln 2)/6.",
       "choiceExplanations": [
-        "The growth is exponential and not a constant 2 every 6 years.",
+        "The growth is exponential rather than a constant 2 every 6 years.",
         "Divide by 6. Do not multiply.",
         "2 = e^(6k), so ln 2 = 6k and k = (ln 2)/6.",
         "The population becomes 2 times as large, in 6 years."
@@ -438,7 +438,7 @@
         "This assumes that the temperature falls by 35 degrees every 10 minutes.",
         "Half of 90 is not what the model uses. Work with the difference from 20.",
         "The difference from 20 goes from 70 to 35 in 10 minutes, so it halves. After 10 more minutes, it is 17.5, and H = 37.5.",
-        "This halves 55 and not the difference from 20."
+        "This halves 55 rather than the difference from 20."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Keep track of H − 20.",
@@ -468,7 +468,7 @@
         "dA/dt = 0 when 0.4A = 12, so A = 30. Below 30 the amount rises, and above 30 it falls.",
         "This multiplies the two numbers.",
         "When A is large, dA/dt is negative.",
-        "This is the rate in and not the amount."
+        "This is the rate in rather than the amount."
       ],
       "nearMissIndex": 1,
       "distinguisher": "At what amount do the rate in and the rate out balance?",

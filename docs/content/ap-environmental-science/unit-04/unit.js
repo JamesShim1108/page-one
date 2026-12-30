@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
   quizzes: [
     {
       id: "apes-4-practice",

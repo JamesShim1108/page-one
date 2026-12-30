@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy and Momentum of Rotating Systems",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "description": "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
     "quizzes": [
       {
         "id": "phys1-6-practice",
@@ -395,7 +395,7 @@
         "Kinetic friction points backward. It slows the center and has a torque that spins the ball up, until v_cm = Rω."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of the force and the torque one at a time.",
+      "distinguisher": "Consider the force and the torque one at a time.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -417,10 +417,10 @@
         "1/4"
       ],
       "correctAnswer": 1,
-      "explanation": "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². So the share is ¼/(¾) = 1/3.",
+      "explanation": "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². Therefore, the share is ¼/(¾) = 1/3.",
       "choiceExplanations": [
         "This is the factor in I. Compare ¼Mv² with the total.",
-        "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². So the share is ¼/(¾) = 1/3.",
+        "K_rot = ½(½MR²)(v/R)² = ¼Mv². The moving part is ½Mv². Therefore, the share is ¼/(¾) = 1/3.",
         "This is the share of the moving part.",
         "The rotational part is ¼Mv², but the total is ¾Mv²."
       ],
@@ -449,7 +449,7 @@
       "correctAnswer": 2,
       "explanation": "For a hoop, both parts are ½Mv². So gh = v² = 25, and v = 5.0 m/s.",
       "choiceExplanations": [
-        "This leaves out the spin: √(2gh).",
+        "This omits the spin: √(2gh).",
         "This is the result for a solid disk.",
         "For a hoop, both parts are ½Mv². So gh = v² = 25, and v = 5.0 m/s.",
         "Check the energy: Mgh = ½Mv² + ½Mv² = Mv²."
@@ -469,7 +469,7 @@
       "concept": "slip",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "A car’s wheels spin on ice, and the car hardly moves. How do Rω and v_cm compare for a wheel, and what kind of friction acts?",
+      "prompt": "A car’s wheels spin on ice, and the car hardly moves. How do Rω and v_cm compare for a wheel, and what type of friction acts?",
       "choices": [
         "Rω > v_cm, and the friction is kinetic.",
         "Rω < v_cm, and the friction is kinetic.",

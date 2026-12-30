@@ -33,7 +33,7 @@ export const bank = build("3.5", [
         "“The security of a free State”",
         "These words give a purpose and do not say who holds the right.",
       ],
-      ["“Being necessary”", "This phrase is about the militia."],
+      ["“Being necessary”", "This phrase concerns the militia."],
       ["“The right of the people”", null],
     ],
     "A",
@@ -64,7 +64,7 @@ export const bank = build("3.5", [
       ["That most voters in the state support it", "Rights do not depend on a vote."],
       [
         "That it will lower crime by a certain amount",
-        "The Court turned away from this kind of weighing.",
+        "The Court turned away from this type of weighing.",
       ],
       ["That it fits the nation’s history of regulating guns", null],
       [
@@ -74,13 +74,13 @@ export const bank = build("3.5", [
     ],
     "B",
     "The test looks to history and tradition.",
-    "Think of what judges now have to look up.",
+    "Consider what judges now have to look up.",
   ),
   question(
     "limits",
     1,
     "medium",
-    "Which statement best describes the Court’s view since 2008?",
+    "Which of the following statements best describes the Court’s view since 2008?",
     [
       ["There is an individual right, and some limits on it are lawful.", null],
       [
@@ -113,13 +113,13 @@ export const bank = build("3.5", [
       ["The District of Columbia is not a state.", null],
       ["The Court ruled that the law in question was valid.", "It struck the law down."],
       [
-        "The Second Amendment names the states and leaves out cities.",
+        "The Second Amendment names the states and omits cities.",
         "It does not name either as bound by it.",
       ],
     ],
     "D",
     "The District is under the national government, so the ruling limited only that government.",
-    "What kind of place is Washington, D.C.?",
+    "What type of place is Washington, D.C.?",
   ),
   question(
     "limits",
@@ -159,11 +159,11 @@ export const bank = build("3.5", [
       ["The right belongs to people who are not in a militia as well.", null],
       [
         "The states may decide which clause of the amendment to follow in their laws.",
-        "Neither statement is about the states.",
+        "Neither statement concerns the states.",
       ],
     ],
     "A",
     "If the militia is only one reason for the right, the right can go on without it. This is the view that the Court took in Heller.",
-    "Ask what happens to the right if there is no militia.",
+    "Determine what happens to the right if there is no militia.",
   ),
 ]);

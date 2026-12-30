@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Imperfect Competition",
     "period": "AP Exam weighting 15–22%",
     "status": "ready",
-    "description": "Meet firms that choose their own prices, and the rivals who make it hard.",
+    "description": "Analyze firms with market power, including monopoly, monopolistic competition, and oligopoly.",
     "quizzes": [
       {
         "id": "micro-4-practice",
@@ -594,12 +594,12 @@
       "concept": "graph",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "The monopoly’s yearly rent goes up. It still covers its variable cost. What happens to its price and quantity in the short run?",
+      "prompt": "The monopoly’s yearly rent increases. It still covers its variable cost. What happens to its price and quantity in the short run?",
       "choices": [
         "The price rises, and the quantity falls.",
         "Neither one changes.",
         "Both fall.",
-        "The price rises, and the quantity stays the same."
+        "The price rises, and the quantity remains the same."
       ],
       "correctAnswer": 1,
       "explanation": "Rent is a fixed cost, so MR still equals MC at Q₁.",
@@ -765,7 +765,7 @@
       "choices": [
         "One firm controls a natural resource",
         "One firm was the first to enter the market",
-        "One firm’s average cost falls over the whole demand",
+        "One firm’s average cost falls over the entire demand",
         "One firm has the best product"
       ],
       "correctAnswer": 2,
@@ -777,7 +777,7 @@
         "Quality is not the point."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think of water pipes under a street.",
+      "distinguisher": "Consider water pipes under a street.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

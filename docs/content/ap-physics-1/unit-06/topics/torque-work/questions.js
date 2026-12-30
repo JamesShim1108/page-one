@@ -61,8 +61,8 @@ export const bank = build("6.2", [
     "medium",
     "How much work does the torque do from 0 to 9 rad?",
     [
-      ["108 J", "This uses 12 N·m for the whole turn."],
-      ["60 J", "This leaves out the first 4 rad."],
+      ["108 J", "This uses 12 N·m for the entire turn."],
+      ["60 J", "This omits the first 4 rad."],
       ["84 J", null],
       ["54 J", "This is a triangle over the whole 9 rad."],
     ],
@@ -97,7 +97,7 @@ export const bank = build("6.2", [
     [
       ["18 rad/s", "This is the work divided by I. Remember the ½ and the square."],
       ["54 rad/s", "This is the work in joules."],
-      ["4.2 rad/s", "This leaves out the ½ in ½Iω²."],
+      ["4.2 rad/s", "This omits the ½ in ½Iω²."],
       ["6.0 rad/s", null],
     ],
     "A",
@@ -159,12 +159,12 @@ export const bank = build("6.2", [
     "A string is pulled with 20 N and unwinds 3 m from the rim of a wheel (I = 0.30 kg·m²) that starts from rest. There is no friction. What is the angular velocity of the wheel at the end?",
     [
       ["20 rad/s", null],
-      ["14 rad/s", "This leaves out the ½ in ½Iω²."],
+      ["14 rad/s", "This omits the ½ in ½Iω²."],
       [
         "It cannot be found without the radius.",
         "The work of the pull is Fd, and that is enough.",
       ],
-      ["200 rad/s", "This leaves out the ½ and the root."],
+      ["200 rad/s", "This omits the ½ and the root."],
     ],
     "D",
     "The pull does 20(3) = 60 J of work. ½(0.30)ω² = 60, so ω² = 400, and ω = 20 rad/s.",

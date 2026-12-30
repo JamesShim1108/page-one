@@ -11,16 +11,16 @@ export const bank = build("3.3", [
         "Resources run out when the price level is high.",
         "This would limit output, not raise it.",
       ],
-      ["Wages and some other costs do not adjust right away.", null],
+      ["Wages and some other costs do not adjust immediately.", null],
       ["The government sets output in the short run.", "Firms decide how much to make."],
       [
         "Buyers want more goods when the price level is high.",
-        "They want less, and this is about AD.",
+        "They want less, and this concerns AD.",
       ],
     ],
     "A",
     "When prices rise and wages do not, each unit earns more, so firms make more.",
-    "What stays fixed for a while when prices rise?",
+    "What remains fixed for a while when prices rise?",
   ),
   question(
     "shift",
@@ -75,7 +75,7 @@ export const bank = build("3.3", [
     [
       [
         "AD shifts right, and SRAS stays.",
-        "The question is about what labor costs firms.",
+        "The question concerns what labor costs firms.",
       ],
       ["SRAS shifts right, and output rises.", "Labor has become more expensive."],
       ["SRAS shifts left, and prices rise.", null],
@@ -143,9 +143,9 @@ export const bank = build("3.3", [
     "shift",
     3,
     "hard",
-    "In one year, the price level rises and real GDP falls. A senator says, “Demand must have increased.” What does the model say?",
+    "In one year, the price level rises and real GDP falls. A senator says, “Demand must have increased.” What does the model indicate?",
     [
-      ["He is wrong, because a rise in AD would have raised output too.", null],
+      ["He is wrong, because a rise in AD would have raised output as well.", null],
       [
         "He is right, because AD and SRAS always shift together.",
         "Each curve has its own causes.",

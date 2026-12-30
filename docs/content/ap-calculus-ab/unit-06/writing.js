@@ -7,7 +7,7 @@ export const writingQuizzes = [
     headline: "Use a table of rates to estimate an integral, and say what it means.",
     kind: "Rate in and rate out, from a table",
     prompt:
-      "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data were made up for practice.",
+      "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data are hypothetical.",
     blocks: [
       table(
         "Rate at which water leaks out",
@@ -175,7 +175,7 @@ export const writingQuizzes = [
       "Giving g(−2) = 2. The integral goes from 0 back to −2, so its sign changes.",
       "Adding 2π in part (a), although the semicircle is below the axis.",
       "Giving x = 2 as a point of inflection. f changes sign there, so g has a maximum.",
-      "Leaving out the factor 2x in part (d).",
+      "Omitting the factor 2x in part (d).",
     ],
   }),
 ];

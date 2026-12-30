@@ -20,7 +20,7 @@ export const bank = build("3.1", [
     [
       [
         "Longitudinal study",
-        "A longitudinal study tests the same people as they get older.",
+        "A longitudinal study tests the same people as they become older.",
       ],
       ["Case study", "A case study looks closely at one person or a small group."],
       ["Cross-sectional study", null],
@@ -28,7 +28,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "People of different ages are compared at one time.",
-    "Ask whether the same people are tested again. Here each age group is made up of different people.",
+    "Determine whether the same people are tested again. Here each age group is made up of different people.",
   ),
   question(
     "three-themes",
@@ -39,15 +39,15 @@ export const bank = build("3.1", [
       ["Is a talkative child still talkative as an adult?", null],
       [
         "Do twins raised apart have similar interests?",
-        "This is about nature and nurture.",
+        "This concerns nature and nurture.",
       ],
       [
         "Does thinking develop in separate stages?",
-        "This is about continuous and discontinuous development.",
+        "This concerns continuous and discontinuous development.",
       ],
       [
         "How does poor nutrition affect growth?",
-        "This is about the influence of the environment.",
+        "This concerns the influence of the environment.",
       ],
     ],
     "B",
@@ -86,7 +86,7 @@ export const bank = build("3.1", [
     [
       ["Continuous", "Continuous development is gradual, with no separate steps."],
       ["Stable", "Stability means that a trait does not change."],
-      ["Cross-sectional", "This is a research design and not a view of development."],
+      ["Cross-sectional", "This is a research design rather than a view of development."],
       ["Discontinuous", null],
     ],
     "A",
@@ -111,8 +111,8 @@ export const bank = build("3.1", [
       ],
     ],
     "A",
-    "A cohort effect comes from growing up in a different time and not from being older.",
-    "Ask whether the explanation would still hold for people who turn 75 in the future.",
+    "A cohort effect comes from growing up in a different time rather than from being older.",
+    "Determine whether the explanation would still hold for people who turn 75 in the future.",
   ),
   question(
     "two-designs",
@@ -170,7 +170,7 @@ export const bank = build("3.1", [
         "The sample was too small when the study began.",
         "A sample of 1,000 is large. The problem is who stayed.",
       ],
-      ["The people who stayed may be different.", null],
+      ["The people who remained may be different.", null],
       [
         "The study should have included people of several ages.",
         "That would make it a cross-sectional study.",
@@ -205,7 +205,7 @@ export const bank = build("3.1", [
       ["Older people may have lived through bank failures.", null],
     ],
     "B",
-    "The age groups were born at different times. Their experiences, and not their age, may explain the difference.",
+    "The age groups were born at different times. Their experiences, not their age, may explain the difference.",
     "A cross-sectional study cannot tell an effect of age from an effect of the time when people grew up.",
   ),
   question(
@@ -223,7 +223,7 @@ export const bank = build("3.1", [
       ],
     ],
     "D",
-    "Height rises like a ramp. In a stage theory, the new understanding is a step up to a different kind of thinking.",
+    "Height rises like a ramp. In a stage theory, the new understanding is a step up to a different type of thinking.",
     "Match “a little each month” with a ramp, and “suddenly understands” with a step.",
   ),
 ]);

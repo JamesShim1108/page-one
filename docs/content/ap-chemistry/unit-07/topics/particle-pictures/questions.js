@@ -78,7 +78,7 @@ export const bank = build("7.8", [
     ],
     "A",
     "2/8 = 0.25.",
-    "B/A has to equal 0.25.",
+    "B/A must equal 0.25.",
   ),
   question(
     "count",
@@ -130,7 +130,7 @@ export const bank = build("7.8", [
     "draw",
     3,
     "hard",
-    "A + B ⇌ C has K = 1.0. A 1.0 L box where each particle stands for 1 mol holds 2 A, 2 B, and 2 C. Which way will the reaction go?",
+    "A + B ⇌ C has K = 1.0. A 1.0 L box where each particle stands for 1 mol holds 2 A, 2 B, and 2 C. In which direction will the reaction proceed?",
     [
       ["Toward C, because Q < K", null],
       ["It is at equilibrium, because all the counts are equal.", "Find Q."],

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -298,15 +298,15 @@
         "∫[a, b] ((dx/dt)² + (dy/dt)²) dt"
       ],
       "correctAnswer": 1,
-      "explanation": "Each tiny piece is the hypotenuse of a right triangle with sides dx and dy.",
+      "explanation": "Each very small piece is the hypotenuse of a right triangle with sides dx and dy.",
       "choiceExplanations": [
-        "This leaves out the motion in the x direction.",
-        "Each tiny piece is the hypotenuse of a right triangle with sides dx and dy.",
+        "This omits the motion in the x direction.",
+        "Each very small piece is the hypotenuse of a right triangle with sides dx and dy.",
         "This is not a length. Use the Pythagorean theorem.",
         "Take the square root."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think of a tiny right triangle.",
+      "distinguisher": "Consider a very small right triangle.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -330,8 +330,8 @@
       "correctAnswer": 3,
       "explanation": "dx/dt = 3t² and dy/dt = 2t. Their squares are 9t⁴ and 4t².",
       "choiceExplanations": [
-        "This squares x and y and not their derivatives.",
-        "The derivatives have to be squared.",
+        "This squares x and y rather than their derivatives.",
+        "The derivatives must be squared.",
         "(3t²)² = 9t⁴ and (2t)² = 4t².",
         "dx/dt = 3t² and dy/dt = 2t. Their squares are 9t⁴ and 4t²."
       ],
@@ -390,10 +390,10 @@
       "correctAnswer": 2,
       "explanation": "The integrand is √(25sin² t + 25cos² t) = 5, and 5 · π = 5π, which is half of the circumference.",
       "choiceExplanations": [
-        "This is the whole circle.",
+        "This is the entire circle.",
         "Take the square root of 25.",
         "The integrand is √(25sin² t + 25cos² t) = 5, and 5 · π = 5π, which is half of the circumference.",
-        "This is the diameter and not the arc."
+        "This is the diameter rather than the arc."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What part of the circle is it?",
@@ -513,7 +513,7 @@
         "The squares of the derivatives add up to 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",
         "Subtract the value at t = 0.",
         "Take the square root before you integrate.",
-        "This leaves out the factor of √2."
+        "This omits the factor of √2."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Expand both squares. The middle terms cancel.",

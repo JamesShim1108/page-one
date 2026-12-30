@@ -23,7 +23,7 @@ export const bank = build("8.5", [
     "To integrate with respect to y, how should y = √x be written?",
     [
       ["x = √y", "Solve for x by squaring both sides."],
-      ["x = 1/y", "Squaring and not a reciprocal undoes a square root."],
+      ["x = 1/y", "Squaring rather than a reciprocal undoes a square root."],
       ["x = y/2", "Undoing a square root is not dividing by 2."],
       ["x = y²", null],
     ],
@@ -87,7 +87,7 @@ export const bank = build("8.5", [
     [
       ["e + 1", "The integral of e^y from 0 to 1 is e¹ minus e⁰."],
       ["e − 1", null],
-      ["1 − 1/e", "Solve y = ln x for x, which gives e^y and not e^(−y)."],
+      ["1 − 1/e", "Solve y = ln x for x, which gives e^y rather than e^(−y)."],
       ["1", "This is the area under ln x from 1 to e."],
     ],
     "D",

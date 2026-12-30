@@ -29,7 +29,7 @@ export const bank = build("5.13", [
     ],
     "C",
     "Choosing only friendly sources, or letting software choose them, can create one.",
-    "What does an echo give back?",
+    "What does an echo return?",
   ),
   question(
     "choice",
@@ -44,7 +44,7 @@ export const bank = build("5.13", [
       ],
       ["People have many more sources to choose from.", null],
       [
-        "Newspapers are the main source for young adults.",
+        "Newspapers are the primary source for young adults.",
         "Young adults rely more on online sources.",
       ],
     ],
@@ -56,7 +56,7 @@ export const bank = build("5.13", [
     "echo",
     3,
     "medium",
-    "Which conclusion is best supported by the table?",
+    "Which of the following conclusions is best supported by the table?",
     [
       ["Trust in the two channels divides sharply by party.", null],
       [
@@ -93,7 +93,7 @@ export const bank = build("5.13", [
     ],
     "C",
     "When there were few channels, people met the news even if they were not looking for it.",
-    "Think about someone who would rather watch sports.",
+    "Consider someone who would rather watch sports.",
   ),
   question(
     "check",
@@ -114,7 +114,7 @@ export const bank = build("5.13", [
     ],
     "A",
     "Sources that do not depend on each other are strong evidence.",
-    "Look for someone else who would know.",
+    "Identify someone else who would know.",
   ),
   question(
     "echo",
@@ -180,6 +180,6 @@ export const bank = build("5.13", [
     ],
     "D",
     "If the change is largest where the supposed cause is weakest, something else is probably at work.",
-    "Look for a group that has the effect without the cause.",
+    "Identify a group that has the effect without the cause.",
   ),
 ]);

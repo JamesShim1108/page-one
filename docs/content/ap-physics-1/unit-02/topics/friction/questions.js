@@ -5,7 +5,7 @@ export const bank = build("2.7", [
     "kinetic",
     2,
     "easy",
-    "A 15 kg box slides on a level floor. The coefficient of kinetic friction is 0.20. How large is the friction on the box?",
+    "A 15 kg box slides on a level floor. The coefficient of kinetic friction is 0.20. What is the magnitude of the friction force on the box?",
     [
       ["3 N", "This uses the mass in place of the weight."],
       ["30 N", null],
@@ -20,7 +20,7 @@ export const bank = build("2.7", [
     "static",
     2,
     "medium",
-    "A 100 N crate is at rest on a level floor with μ_s = 0.50 and μ_k = 0.30. You push it horizontally with 20 N. How large is the friction on the crate?",
+    "A 100 N crate is at rest on a level floor with μ_s = 0.50 and μ_k = 0.30. It is pushed horizontally with a force of 20 N. What is the magnitude of the friction force on the crate?",
     [
       [
         "50 N",
@@ -31,14 +31,14 @@ export const bank = build("2.7", [
       ["20 N", null],
     ],
     "B",
-    "The push is less than the limit of 50 N, so the crate stays at rest, and friction balances the push.",
+    "The push is less than the limit of 50 N, so the crate remains at rest, and friction balances the push.",
     "Does the crate move? What does that say about the net force?",
   ),
   question(
     "static",
     3,
     "easy",
-    "You walk forward without slipping. What pushes you forward?",
+    "A person walks forward without slipping. Which force accelerates the person forward?",
     [
       ["Static friction from the ground", null],
       [
@@ -61,7 +61,7 @@ export const bank = build("2.7", [
     "medium",
     "A board is tilted slowly. A block on it begins to slide when the board makes an angle of 35° with the horizontal. What is the coefficient of static friction? (sin 35° = 0.57, cos 35° = 0.82, tan 35° = 0.70)",
     [
-      ["0.57", "This is the sine. The normal force is smaller on a ramp, too."],
+      ["0.57", "This is the sine. The normal force is smaller on a ramp, as well."],
       ["0.82", "This is the cosine."],
       ["0.70", null],
       ["It cannot be found without the mass.", "The mass cancels."],
@@ -89,7 +89,7 @@ export const bank = build("2.7", [
         "The height of the brick does not appear in F_f = μ_kF_N.",
       ],
       [
-        "It stays the same, because the normal force and the materials are the same.",
+        "It remains the same, because the normal force and the materials are the same.",
         null,
       ],
     ],
@@ -159,7 +159,7 @@ export const bank = build("2.7", [
         "This adds friction to the pull of gravity. Friction points up the ramp.",
       ],
       ["3.5 m/s²", "This uses μ_k g for the friction. The normal force is mg cos θ."],
-      ["6.0 m/s²", "This leaves out friction."],
+      ["6.0 m/s²", "This omits friction."],
     ],
     "C",
     "a = g sin θ − μ_k g cos θ = 6.0 − 0.25(8.0) = 4.0 m/s².",

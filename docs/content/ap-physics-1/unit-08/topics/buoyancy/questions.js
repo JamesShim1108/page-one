@@ -135,7 +135,7 @@ export const bank = build("8.3", [
         "The buoyant force on the ship grows, and the ship rises.",
         "It does rise a little, but it still floats, so the buoyant force still equals its weight.",
       ],
-      ["The ship rises a little, and the buoyant force stays the same.", null],
+      ["The ship rises a little, and the buoyant force remains the same.", null],
       [
         "Nothing changes, because the weight of the ship is the same.",
         "The buoyant force is the same, but the volume under water is not.",
@@ -143,7 +143,7 @@ export const bank = build("8.3", [
     ],
     "A",
     "F_B = mg in both cases. With a larger ρ_fluid, a smaller volume gives the same force.",
-    "Which quantity has to stay the same for a floating ship?",
+    "Which quantity has to remain the same for a floating ship?",
   ),
   question(
     "apparent",

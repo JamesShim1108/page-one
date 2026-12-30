@@ -225,7 +225,7 @@ export const bank = topicBank("3.4", [
     wrong: [
       [
         "Members of Parliament who were considering whether to repeal the Coercive Acts of 1774",
-        "The pamphlet was written for colonial readers and not for members of Parliament.",
+        "The pamphlet was written for colonial readers rather than for members of Parliament.",
       ],
       [
         "Delegates to the Constitutional Convention who were drafting a plan for the national government",

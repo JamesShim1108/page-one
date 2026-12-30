@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Read two boxplots, test for outliers, and justify a claim.",
     kind: "Practices 3 and 4",
     prompt:
-      "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are made up for practice.)",
+      "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are hypothetical.)",
     blocks: [
       boxplots(
         "Wait times for two help lines",
@@ -43,7 +43,7 @@ export const writingQuizzes = [
         ],
         answer:
           "The variable is the time that the caller waited, in minutes. It is quantitative.",
-        review: ["1.2", "kinds", "Kinds of variables"],
+        review: ["1.2", "kinds", "Types of variables"],
       },
       {
         id: "b",
@@ -114,7 +114,7 @@ export const writingQuizzes = [
       "Measuring the fence from the median in part (b). It starts at Q3.",
       "Writing two separate descriptions in part (c) with no comparing words.",
       "Comparing the mean of one line with the median of the other.",
-      "Leaving out minutes or wait times. Answers without context can lose points.",
+      "Omitting minutes or wait times. Answers without context can lose points.",
     ],
   }),
   frq(1, 2, {

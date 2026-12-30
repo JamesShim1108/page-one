@@ -18,7 +18,7 @@ export const bank = build("2.5", [
     "income",
     1,
     "easy",
-    "The income elasticity of a good is −0.5. What kind of good is it?",
+    "The income elasticity of a good is −0.5. What type of good is it?",
     [
       ["A normal good", "Its elasticity would be positive."],
       ["An inferior good", null],
@@ -52,7 +52,7 @@ export const bank = build("2.5", [
     [
       ["Sugar", null],
       ["Instant soup", "Its sales did not react to the price of coffee."],
-      ["Theater tickets", "Look at the last column."],
+      ["Theater tickets", "Consider the last column."],
       ["Tea", "Its sales rose when coffee got more expensive."],
     ],
     "D",
@@ -69,7 +69,7 @@ export const bank = build("2.5", [
       ["0.56", "This puts income on top."],
       ["9", "Divide by the change in income."],
       ["1.8", null],
-      ["0.9", "This uses the price of coffee and not income."],
+      ["0.9", "This uses the price of coffee rather than income."],
     ],
     "D",
     "9 ÷ 5 = 1.8, so theater tickets are a normal good and may be called a luxury.",
@@ -129,17 +129,14 @@ export const bank = build("2.5", [
     "income",
     3,
     "hard",
-    "A country’s average income doubles in 30 years. The income elasticity of rice there is +0.1, and that of beef is +1.2. How does the share of income spent on each change, if prices stay the same?",
+    "A country’s average income doubles in 30 years. The income elasticity of rice there is +0.1, and that of beef is +1.2. How does the share of income spent on each change, if prices remain the same?",
     [
       ["The share for rice falls, and the share for beef rises.", null],
       [
-        "Both shares stay the same, because prices do not change.",
+        "Both shares remain the same, because prices do not change.",
         "Quantities change at different rates.",
       ],
-      [
-        "The share for rice rises, and the share for beef falls.",
-        "It is the other way around.",
-      ],
+      ["The share for rice rises, and the share for beef falls.", "It is the reverse."],
       [
         "Both shares rise, because both are normal goods.",
         "Compare each growth rate with the growth of income.",

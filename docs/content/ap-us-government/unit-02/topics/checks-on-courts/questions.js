@@ -5,7 +5,7 @@ export const bank = build("2.11", [
     "activism-restraint",
     1,
     "easy",
-    "Which statement best describes judicial restraint?",
+    "Which of the following statements best describes judicial restraint?",
     [
       [
         "Courts should correct every unfair law that they find.",
@@ -18,7 +18,7 @@ export const bank = build("2.11", [
       ],
       [
         "Courts should rule the way that the public wants.",
-        "Restraint is about the judge’s role and not about polls.",
+        "Restraint concerns the judge’s role rather than polls.",
       ],
     ],
     "D",
@@ -47,10 +47,7 @@ export const bank = build("2.11", [
     "What did Franklin Roosevelt’s court-packing plan propose?",
     [
       ["Adding more justices to the Supreme Court", null],
-      [
-        "Moving the Supreme Court out of Washington",
-        "The plan had nothing to do with place.",
-      ],
+      ["Moving the Supreme Court out of Washington", "The plan did not relate to place."],
       ["Ending life tenure for all federal judges", "It did not end life tenure."],
       ["Letting Congress overrule the Court by a vote", "This was not part of the plan."],
     ],
@@ -101,7 +98,7 @@ export const bank = build("2.11", [
     "activism-restraint",
     1,
     "medium",
-    "A court that critics call “too conservative” strikes down a law that Congress passed last year. What does this show about judicial activism?",
+    "A court that critics call “too conservative” strikes down a law that Congress passed last year. What does this demonstrate about judicial activism?",
     [
       ["Activism can lead to results that either side favors.", null],
       [
@@ -118,14 +115,14 @@ export const bank = build("2.11", [
       ],
     ],
     "C",
-    "The term describes how a court uses its power and not which party likes the result.",
+    "The term describes how a court uses its power rather than which party likes the result.",
     "Separate the method from the outcome.",
   ),
   question(
     "five-checks",
     2,
     "hard",
-    "The Supreme Court rules that the Constitution protects a certain kind of speech. Congress passes a law that bans the same speech. What will most likely happen?",
+    "The Supreme Court rules that the Constitution protects a certain type of speech. Congress passes a law that bans the same speech. What will most likely happen?",
     [
       [
         "The law will replace the ruling, because it is newer.",
@@ -167,6 +164,6 @@ export const bank = build("2.11", [
     ],
     "C",
     "The plan did not pass, and the rulings changed anyway. Historians disagree about how much one caused the other.",
-    "Look for a change in what the Court did.",
+    "Identify a change in what the Court did.",
   ),
 ]);

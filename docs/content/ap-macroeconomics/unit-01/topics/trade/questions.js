@@ -32,7 +32,7 @@ export const bank = build("1.3", [
       ["To make it at a lower opportunity cost", null],
       [
         "To sell it at a higher price than anyone else",
-        "A comparative advantage is about cost.",
+        "A comparative advantage concerns cost.",
       ],
       ["To make more of it with the same resources", "This is an absolute advantage."],
     ],
@@ -64,7 +64,7 @@ export const bank = build("1.3", [
     [
       ["To consume at a point outside its own PPC", null],
       [
-        "To shift its PPC outward right away",
+        "To shift its PPC outward immediately",
         "The curve depends on resources and technology.",
       ],
       ["To make both goods at no opportunity cost", "Every choice still has a cost."],
@@ -152,7 +152,7 @@ export const bank = build("1.3", [
         "Someone who is slower at both still has one comparative advantage, but it is not in chairs.",
       ],
       ["Ana, because a chair costs her 2 lamps and costs Ben 3", null],
-      ["Ana, because she needs only 2 hours for a lamp", "This is about lamps."],
+      ["Ana, because she needs only 2 hours for a lamp", "This concerns lamps."],
     ],
     "A",
     "In 4 hours, Ana could make 2 lamps. In 9 hours, Ben could make 3. Ana gives up fewer lamps for a chair.",

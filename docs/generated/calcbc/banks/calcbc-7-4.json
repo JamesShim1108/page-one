@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -895,7 +895,7 @@
         "It falls toward 0.",
         "It grows without bound.",
         "It rises toward 5.",
-        "It stays at 1."
+        "It remains at 1."
       ],
       "correctAnswer": 2,
       "explanation": "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
@@ -928,12 +928,12 @@
         "y = √(25 − x²)"
       ],
       "correctAnswer": 3,
-      "explanation": "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half.",
+      "explanation": "The distance from the origin to (3, 4) is 5. Therefore, the circle is x² + y² = 25, and y > 0 gives the upper half.",
       "choiceExplanations": [
         "At x = 3, this is not even defined.",
         "This is a lower half, and it passes through (3, −4).",
         "At x = 3, this gives 16.",
-        "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half."
+        "The distance from the origin to (3, 4) is 5. Therefore, the circle is x² + y² = 25, and y > 0 gives the upper half."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What is the radius of the circle through (3, 4)?",
@@ -1021,7 +1021,7 @@
       "explanation": "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
       "choiceExplanations": [
         "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
-        "The slope at (1, 2) is 2 and not 0.2.",
+        "The slope at (1, 2) is 2 rather than 0.2.",
         "Multiply the slope by the change in x, which is 0.1.",
         "The curve is concave up near x = 1, so the tangent line is below it."
       ],

@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Thermodynamics and Electrochemistry",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+    "description": "Determine whether reactions are thermodynamically favored, relate free energy to K, and analyze galvanic and electrolytic cells.",
     "quizzes": [
       {
         "id": "chem-9-practice",
@@ -308,8 +308,8 @@
       "explanation": "The ions can move through a much larger volume.",
       "choiceExplanations": [
         "This lowers the entropy.",
-        "This is about ΔH.",
-        "This is about ΔH too.",
+        "This concerns ΔH.",
+        "This concerns ΔH as well.",
         "The ions can move through a much larger volume."
       ],
       "nearMissIndex": 0,
@@ -387,7 +387,7 @@
       "concept": "steps",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Why is it hard to predict the solubility of a salt from its formula alone?",
+      "prompt": "Why is it difficult to predict the solubility of a salt from its formula alone?",
       "choices": [
         "Most salts do not contain ions.",
         "Entropy cannot be measured.",
@@ -395,12 +395,12 @@
         "Large terms nearly cancel."
       ],
       "correctAnswer": 3,
-      "explanation": "A small difference between large numbers is hard to estimate.",
+      "explanation": "A small difference between large numbers is difficult to estimate.",
       "choiceExplanations": [
         "All salts do.",
         "It can.",
         "It attracts all of them.",
-        "A small difference between large numbers is hard to estimate."
+        "A small difference between large numbers is difficult to estimate."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Add up several large terms with different signs.",
@@ -417,7 +417,7 @@
       "concept": "result",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "ΔG° of dissolving is +50 kJ/mol for salt M and −5 kJ/mol for salt N. Which statement is true?",
+      "prompt": "ΔG° of dissolving is +50 kJ/mol for salt M and −5 kJ/mol for salt N. Which of the following statements is true?",
       "choices": [
         "M is more soluble, because its ΔG° is larger.",
         "N is more soluble, because its Ksp > 1.",

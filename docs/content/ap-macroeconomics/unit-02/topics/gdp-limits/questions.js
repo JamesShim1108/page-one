@@ -51,7 +51,10 @@ export const bank = build("2.2", [
         "Total real GDP",
         "A country with a billion people can have a large total and be poor.",
       ],
-      ["The size of the labor force", "This counts workers and not what they can buy."],
+      [
+        "The size of the labor force",
+        "This counts workers rather than what they can buy.",
+      ],
       ["Nominal GDP", "This depends on prices and on how many people there are."],
     ],
     "C",
@@ -77,19 +80,19 @@ export const bank = build("2.2", [
     "missing",
     3,
     "medium",
-    "A country’s parents used to look after their own children, and now most of them pay day care centers. The care is the same. What happens to GDP?",
+    "Parents in a country formerly cared for their own children, and most now pay day care centers. The quality of care is unchanged. What happens to GDP?",
     [
       [
         "It falls, because parents have less money left.",
         "The payment is income for someone else.",
       ],
       [
-        "It stays the same, because the care is the same.",
+        "It remains the same, because the care is the same.",
         "The care is now sold in a market.",
       ],
       [
         "It rises only if the centers are run by the state.",
-        "Private centers count too.",
+        "Private centers count as well.",
       ],
       ["It rises, because the care is now bought and sold.", null],
     ],
@@ -103,7 +106,7 @@ export const bank = build("2.2", [
     "medium",
     "Two countries have the same real GDP per capita. In one, a tenth of the families receive nearly all of the income. Which limit of GDP does this show?",
     [
-      ["It leaves out services.", "Services are part of GDP."],
+      ["It omits services.", "Services are part of GDP."],
       ["It says nothing about how income is shared.", null],
       ["It ignores people without jobs.", "Per capita GDP divides by everyone."],
       ["It is raised by inflation.", "Real GDP is corrected for prices."],
@@ -116,7 +119,7 @@ export const bank = build("2.2", [
     "welfare",
     3,
     "medium",
-    "People in a country decide to work four days a week in place of five, and they are happier. What is likely to happen to GDP?",
+    "People in a country decide to work four days per week instead of five, and they report greater well-being. What is likely to happen to GDP?",
     [
       [
         "It rises, because happier people spend more.",
@@ -151,7 +154,7 @@ export const bank = build("2.2", [
       ],
     ],
     "B",
-    "The poor country’s GDP leaves out food that its people really have, so its living standard is higher than the number suggests.",
+    "The poor country’s GDP omits food that its people really have, so its living standard is higher than the number suggests.",
     "Whose GDP is too low, and what does this do to the difference?",
   ),
 ]);

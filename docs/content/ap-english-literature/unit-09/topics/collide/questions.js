@@ -13,7 +13,7 @@ export const bank = build("9.2", [
       ["Claudius secretly murdered Hamlet’s father.", null],
       [
         "Hamlet’s mother told him that she would marry again soon.",
-        "The marriage is a result and not the cause.",
+        "The marriage is a result rather than the cause.",
       ],
       [
         "Hamlet was sent away to England because he had gone mad.",
@@ -22,7 +22,7 @@ export const bank = build("9.2", [
     ],
     "C",
     "We never see the murder. A thing that is not shown can still push every scene.",
-    "Look for the words “A villain kills my father.”",
+    "Identify the words “A villain kills my father.”",
     h,
   ),
   question(
@@ -193,7 +193,7 @@ export const bank = build("9.2", [
       ],
       [
         "He cannot, since only characters who appear on the stage are part of the story.",
-        "The whole evening is about him.",
+        "The entire evening concerns him.",
       ],
       [
         "He can matter only if another character reads one of his letters aloud.",
@@ -232,7 +232,7 @@ export const bank = build("9.2", [
       ],
     ],
     "A",
-    "“And now I’ll do’t” comes first, and the theology comes after. The order of the lines lets us wonder which was the cause and which the cover.",
+    "“And now I’ll do’t” comes first, and the theology comes after. The order of the lines allows us to wonder which was the cause and which the cover.",
     "Which came first, the reason or the hesitation?",
     h,
   ),
@@ -260,7 +260,7 @@ export const bank = build("9.2", [
       ],
     ],
     "A",
-    "It sees the scene from the point of view of the whole play.",
+    "It sees the scene from the point of view of the entire play.",
     "Which one looks forward to the ending?",
     h,
   ),

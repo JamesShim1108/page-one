@@ -7,7 +7,7 @@ export const bank = build("9.3", [
     "easy",
     "Which integral gives the length of the curve x(t), y(t) for a ≤ t ≤ b?",
     [
-      ["∫[a, b] √(1 + (dy/dt)²) dt", "This leaves out the motion in the x direction."],
+      ["∫[a, b] √(1 + (dy/dt)²) dt", "This omits the motion in the x direction."],
       ["∫[a, b] √((dx/dt)² + (dy/dt)²) dt", null],
       [
         "∫[a, b] (dx/dt + dy/dt) dt",
@@ -16,8 +16,8 @@ export const bank = build("9.3", [
       ["∫[a, b] ((dx/dt)² + (dy/dt)²) dt", "Take the square root."],
     ],
     "C",
-    "Each tiny piece is the hypotenuse of a right triangle with sides dx and dy.",
-    "Think of a tiny right triangle.",
+    "Each very small piece is the hypotenuse of a right triangle with sides dx and dy.",
+    "Consider a very small right triangle.",
   ),
   question(
     "formula",
@@ -25,8 +25,8 @@ export const bank = build("9.3", [
     "easy",
     "Which integral gives the length of x = t³, y = t² for 0 ≤ t ≤ 1?",
     [
-      ["∫[0, 1] √(t⁶ + t⁴) dt", "This squares x and y and not their derivatives."],
-      ["∫[0, 1] √(3t² + 2t) dt", "The derivatives have to be squared."],
+      ["∫[0, 1] √(t⁶ + t⁴) dt", "This squares x and y rather than their derivatives."],
+      ["∫[0, 1] √(3t² + 2t) dt", "The derivatives must be squared."],
       ["∫[0, 1] √(9t² + 4t) dt", "(3t²)² = 9t⁴ and (2t)² = 4t²."],
       ["∫[0, 1] √(9t⁴ + 4t²) dt", null],
     ],
@@ -55,10 +55,10 @@ export const bank = build("9.3", [
     "medium",
     "What is the length of the path x = 5cos t, y = 5sin t for 0 ≤ t ≤ π?",
     [
-      ["10π", "This is the whole circle."],
+      ["10π", "This is the entire circle."],
       ["25π", "Take the square root of 25."],
       ["5π", null],
-      ["10", "This is the diameter and not the arc."],
+      ["10", "This is the diameter rather than the arc."],
     ],
     "A",
     "The integrand is √(25sin² t + 25cos² t) = 5, and 5 · π = 5π, which is half of the circumference.",
@@ -121,7 +121,7 @@ export const bank = build("9.3", [
       ["2√2", null],
       ["3√2", "Subtract the value at t = 0."],
       ["4", "Take the square root before you integrate."],
-      ["2", "This leaves out the factor of √2."],
+      ["2", "This omits the factor of √2."],
     ],
     "D",
     "The squares of the derivatives add up to 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",

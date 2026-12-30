@@ -45,7 +45,7 @@ export const bank = build("6.4", [
     [
       ["4/5", "This is the derivative of √(9 + t²) at 4."],
       ["2", "This subtracts f(0) = 3. The starting point does not matter."],
-      ["25", "This leaves out the square root."],
+      ["25", "This omits the square root."],
       ["5", null],
     ],
     "B",
@@ -58,10 +58,10 @@ export const bank = build("6.4", [
     "medium",
     "What is the derivative of h(x) = ∫[1, x²] ln t dt for x > 0?",
     [
-      ["ln(x²)", "This leaves out the derivative of the upper limit."],
+      ["ln(x²)", "This omits the derivative of the upper limit."],
       ["1/x²", "This takes the derivative of ln and puts in x²."],
       ["2x ln(x²)", null],
-      ["2x ln x", "The input of ln should be the whole upper limit, x²."],
+      ["2x ln x", "The input of ln should be the entire upper limit, x²."],
     ],
     "A",
     "Put x² in for t, and multiply by the derivative of x², which is 2x.",
@@ -83,7 +83,7 @@ export const bank = build("6.4", [
     ],
     "B",
     "Switching the limits gives g(x) = −∫[3, x] cos(t²) dt, so g′(x) = −cos(x²).",
-    "As x increases, the interval [x, 3] gets shorter. That is why a minus sign appears.",
+    "As x increases, the interval [x, 3] becomes shorter. That is why a minus sign appears.",
   ),
   question(
     "area-function",

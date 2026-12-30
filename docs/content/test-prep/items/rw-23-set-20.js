@@ -51,7 +51,7 @@ export const items = [
     [
       [
         "Ready to be eaten",
-        "This is the usual meaning, but the text is about the colors of leaves.",
+        "This is the usual meaning, but the text concerns the colors of leaves.",
       ],
       [
         "Old and spoiled",
@@ -59,7 +59,7 @@ export const items = [
       ],
       [
         "Likely to change soon",
-        "The text is about how the leaves look on this visit and not about what will happen to them.",
+        "The text concerns how the leaves look on this visit rather than what will happen to them.",
       ],
       ["At their fullest and best", null],
     ],
@@ -123,7 +123,7 @@ export const items = [
       ],
       [
         "The dogwood grows only beside streams that flood in spring.",
-        "The flood tells when the tree flowers and not where it grows.",
+        "The flood tells when the tree flowers rather than where it grows.",
       ],
       ["The dogwood is a splendid sight both in spring and in autumn.", null],
       [
@@ -335,7 +335,7 @@ export const items = [
       ],
       [
         "He would say that only animals can be lost without leaving remains.",
-        "Muir says nothing about animals.",
+        "Muir does not address animals.",
       ],
       [
         "He would say that the remains of sequoias last so long that some would have been found.",
@@ -438,7 +438,7 @@ export const items = [
         "The theory has just explained “large bodies of facts.”",
       ],
     ],
-    "It is hard to picture an eagle’s eye forming in small steps. Darwin says that a reader who has accepted the evidence “ought not to hesitate,” even if he cannot picture it.",
+    "It is difficult to picture an eagle’s eye forming in small steps. Darwin says that a reader who has accepted the evidence “ought not to hesitate,” even if he cannot picture it.",
   ),
 
   // ---------- Data ----------
@@ -501,7 +501,7 @@ export const items = [
       ],
       [
         "On the same day, the group that used cards in one session remembered 34 words, and the group that read the list remembered 30.",
-        "This compares two methods and says nothing about how the time was divided.",
+        "This compares two methods and does not address how the time was divided.",
       ],
     ],
     "The conclusion is about dividing the time while the method stays the same. Only the two groups with cards share a method.",
@@ -576,7 +576,7 @@ export const items = [
     [
       [
         "world can grow",
-        "The description opens with a comma after “Bamboo,” so it has to close with one.",
+        "The description opens with a comma after “Bamboo,” so it must close with one.",
       ],
       ["world, can grow", null],
       ["world; can grow", "A semicolon would cut the subject off from its verb."],
@@ -617,7 +617,7 @@ export const items = [
         "meat, those",
         "This would repeat “those,” and a comma cannot join two complete sentences.",
       ],
-      ["meat and,", "The comma has to come before “and,” where the first sentence ends."],
+      ["meat and,", "The comma must come before “and,” where the first sentence ends."],
       ["meat", "Without a mark or a joining word, two sentences run together."],
     ],
     "“The doctor told the men” and “those who agreed soon recovered” are both complete. A comma with “and” joins them.",
@@ -634,7 +634,7 @@ export const items = [
       ],
       [
         "fiction; Jules Verne,",
-        "What follows is a list and not a complete sentence, so a semicolon does not fit.",
+        "What follows is a list rather than a complete sentence, so a semicolon does not fit.",
       ],
       ["fiction: Jules Verne,", null],
       [
@@ -711,7 +711,7 @@ export const items = [
       ["the largest known obelisk of ancient Egypt still lies in its quarry.", null],
       [
         "there is an obelisk from ancient Egypt that still lies in its quarry.",
-        "The words right after the comma have to name what was carved.",
+        "The words right after the comma must name what was carved.",
       ],
     ],
     "The opening phrase describes something that was carved and not finished. So the obelisk must come directly after the comma.",
@@ -724,7 +724,10 @@ export const items = [
     "Sea otters eat sea urchins, and sea urchins eat kelp. Where otters are common, the urchins stay few, and tall forests of kelp can grow. [_] where otters have disappeared, urchins have eaten the kelp down to bare rock.",
     "C",
     [
-      ["For instance,", "This is the opposite case and not an example of the first one."],
+      [
+        "For instance,",
+        "This is the opposite case rather than an example of the first one.",
+      ],
       ["In contrast,", null],
       ["In addition,", "The sentence does not add a point of the same kind."],
       [
@@ -742,7 +745,7 @@ export const items = [
     [
       ["Even so,", "The sentence sums up the story and does not go against it."],
       ["In this way,", null],
-      ["For example,", "This is the point of the whole story and not one case of it."],
+      ["For example,", "This is the point of the entire story and not one case of it."],
       ["Before that,", "The new pencil came after the shortage."],
     ],
     "The last sentence says what the events add up to. “In this way” points back to the steps that led there.",
@@ -759,7 +762,7 @@ export const items = [
       ],
       [
         "Eventually,",
-        "The sentence is about how loons are built and not about something that happened later.",
+        "The sentence concerns how loons are built rather than something that happened later.",
       ],
       ["Similarly,", "Loons are not like most birds in this way."],
       ["Specifically,", null],
@@ -776,7 +779,7 @@ export const items = [
         "Consequently,",
         "The orders for books by hand would not cause the work to shrink.",
       ],
-      ["In other words,", "This is a new point and not the same one again."],
+      ["In other words,", "This is a new point rather than the same one again."],
       ["Granted,", null],
       [
         "Likewise,",
@@ -806,11 +809,11 @@ export const items = [
       ],
       [
         "The Dunhuang map shows more than 1,300 stars and is the oldest of its kind.",
-        "This leaves out the place and the time.",
+        "This omits the place and the time.",
       ],
       [
         "The Dunhuang map was found in a cave in 1900 and is now in London.",
-        "This tells where it was found and kept and not where it was made.",
+        "This tells where it was found and kept rather than where it was made.",
       ],
       [
         "Thousands of papers were found in a cave in 1900, and one of them was a map.",
@@ -838,7 +841,7 @@ export const items = [
       ],
       [
         "Ordinary small batteries can leak harmful metals when they are thrown away.",
-        "This is about the other kind of battery.",
+        "This concerns the other type of battery.",
       ],
       [
         "A paper battery, which gives about 1.2 volts, breaks down in soil.",
@@ -874,7 +877,7 @@ export const items = [
       ],
       [
         "The axolotl, a salamander, keeps its gills for its whole life.",
-        "This is about only one of the animals.",
+        "This concerns only one of the animals.",
       ],
       [
         "Both the axolotl and the sea star can grow back a limb that they have lost.",

@@ -74,7 +74,7 @@ export const bank = build("2.9", [
         "Home buyers, because foreign toys push out home toys",
         "They pay $5 in place of $10.",
       ],
-      ["The whole country, because money goes abroad", "Total surplus rises."],
+      ["The entire country, because money goes abroad", "Total surplus rises."],
       ["Home toy makers, because the price falls", null],
       [
         "Nobody, because trade is good for a country",
@@ -83,7 +83,7 @@ export const bank = build("2.9", [
     ],
     "A",
     "Their price falls from $10 to $5, and their output falls from 8 to 3.",
-    "Whose triangle gets smaller?",
+    "Whose triangle becomes smaller?",
     toys,
   ),
   question(

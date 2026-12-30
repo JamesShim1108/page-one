@@ -20,7 +20,7 @@ export const bank = build("5.6", [
     "power",
     1,
     "easy",
-    "A union wins higher pay for all workers at a plant. Dan gets the raise but has never joined or paid dues. What is Dan?",
+    "A union wins higher pay for all workers at a plant. Dan receives the raise but has never joined or paid dues. Which term describes Dan?",
     [
       ["A lobbyist", "He is not trying to persuade officials."],
       ["A delegate", "A delegate represents others."],
@@ -35,10 +35,10 @@ export const bank = build("5.6", [
     "triangle",
     1,
     "medium",
-    "Doctors, reporters, a tobacco company, two senators, and several professors argue over a new rule on vaping. The group breaks up after the rule is made. What is this?",
+    "Doctors, reporters, a tobacco company, two senators, and several professors argue over a new rule on vaping. The group breaks up after the rule is made. Which concept does this illustrate?",
     [
       ["An issue network", null],
-      ["An iron triangle", "This has three partners who agree and stay together."],
+      ["An iron triangle", "This has three partners who agree and remain together."],
       ["A political party", "It does not nominate candidates."],
       [
         "A conference committee",
@@ -46,7 +46,7 @@ export const bank = build("5.6", [
       ],
     ],
     "B",
-    "It has many kinds of members, they disagree, and it does not last.",
+    "It has many types of members, they disagree, and it does not last.",
     "Count the members, and ask how long they stay.",
   ),
   question(
@@ -128,7 +128,7 @@ export const bank = build("5.6", [
     "good-or-bad",
     5,
     "hard",
-    "Which statement would a pluralist use to defend interest groups?",
+    "Which of the following statements would a pluralist use to defend interest groups?",
     [
       ["Wealthy groups win on nearly every issue.", "This is closer to an elite view."],
       [
@@ -142,7 +142,7 @@ export const bank = build("5.6", [
       ],
     ],
     "B",
-    "Pluralists see competition among groups as a kind of check.",
-    "Think of Federalist No. 10.",
+    "Pluralists see competition among groups as a type of check.",
+    "Consider Federalist No. 10.",
   ),
 ]);

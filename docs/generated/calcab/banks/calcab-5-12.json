@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -293,7 +293,7 @@
         "dy/dx = 4/12 here."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a denominator of 0 with a numerator that is not 0.",
+      "distinguisher": "Identify a denominator of 0 with a numerator that is not 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -323,7 +323,7 @@
         "The slope must be 0 or undefined."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Critical points describe slope and not position.",
+      "distinguisher": "Critical points describe slope rather than position.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -349,7 +349,7 @@
       "choiceExplanations": [
         "The denominator is 0 at these points, so the tangents are vertical.",
         "This point is not on the curve, since 4 − 8 is not 4.",
-        "This is the center of the circle and not a point on it.",
+        "This is the center of the circle rather than a point on it.",
         "x = 2 makes the numerator 0. Then 4 + y² − 8 + 2y = 4, so y² + 2y − 8 = 0 and y = 2 or y = −4."
       ],
       "nearMissIndex": 0,
@@ -378,12 +378,12 @@
       "explanation": "d²y/dx² = (y − x · dy/dx)/y² = (5 − 4 · 4/5)/25 = (9/5)/25 = 9/125.",
       "choiceExplanations": [
         "d²y/dx² = (y − x · dy/dx)/y² = (5 − 4 · 4/5)/25 = (9/5)/25 = 9/125.",
-        "This leaves out the factor dy/dx in the quotient rule.",
+        "This omits the factor dy/dx in the quotient rule.",
         "This is dy/dx at the point.",
         "This treats y as a constant when differentiating x/y."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "y depends on x, so the derivative of y in the quotient rule is dy/dx and not 1.",
+      "distinguisher": "y depends on x, so the derivative of y in the quotient rule is dy/dx rather than 1.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -437,7 +437,7 @@
       "correctAnswer": 1,
       "explanation": "At the highest point the tangent is horizontal, so y = 2x. Then x² − 2x² + 4x² = 12 gives x = ±2, and the higher point is (2, 4).",
       "choiceExplanations": [
-        "This point is not on the curve, because 4 − 4 + 4 is 4 and not 12.",
+        "This point is not on the curve, because 4 − 4 + 4 is 4 rather than 12.",
         "At the highest point the tangent is horizontal, so y = 2x. Then x² − 2x² + 4x² = 12 gives x = ±2, and the higher point is (2, 4).",
         "This is the rightmost point, where the tangent is vertical.",
         "The slope there is 1/2, so the curve is still rising."
@@ -494,7 +494,7 @@
       "concept": "tangents",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "For the curve xy² = 4, dy/dx = −y/(2x). Which statement about horizontal tangent lines is correct?",
+      "prompt": "For the curve xy² = 4, dy/dx = −y/(2x). Which of the following statements about horizontal tangent lines is correct?",
       "choices": [
         "The tangent is horizontal at (4, 0).",
         "The tangent is horizontal at every point with x = 0.",

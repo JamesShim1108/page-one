@@ -24,7 +24,7 @@ export const bank = {
       choiceExplanations: [
         "f(x − 4) is f(x + h) with h = −4, a horizontal translation by 4 units.",
         "The horizontal translation is by −h = 4 units, not −4.",
-        "This swaps the two constants.",
+        "This interchanges the two constants.",
         "Both translations are reversed.",
       ],
       nearMissIndex: 1,
@@ -92,7 +92,7 @@ export const bank = {
       choiceExplanations: [
         "A horizontal dilation by a factor of 1/|b| = 3 multiplies x-coordinates by 3.",
         "A horizontal dilation does not change the output values.",
-        "Only the input is changed, so the output value stays −4.",
+        "Only the input is changed, so the output value remains −4.",
         "x/3 = 6 gives x = 18, and the output value is still −4.",
       ],
       nearMissIndex: 0,
@@ -178,7 +178,7 @@ export const bank = {
         "1/(x − 2) is a horizontal translation by 2 units, so the vertical asymptote is x = 2.",
         "Adding 3 translates the horizontal asymptote up to y = 3.",
         "The vertical asymptote is x = 2 and the horizontal asymptote is y = 3.",
-        "The constants are swapped.",
+        "The constants are interchanged.",
       ],
       nearMissIndex: 0,
       distinguisher:

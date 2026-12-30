@@ -8,7 +8,7 @@ export const bank = build("1.5", [
     "Which theory says that the environment sets limits but that people can choose how to live within them?",
     [
       ["Environmental determinism", "This says that the environment controls people."],
-      ["Distance decay", "This is about interaction and distance."],
+      ["Distance decay", "This concerns interaction and distance."],
       ["Possibilism", null],
       ["Placelessness", "This is the loss of what makes a place different."],
     ],
@@ -32,7 +32,7 @@ export const bank = build("1.5", [
     ],
     "A",
     "The forest is replaced as it is used, so it can last.",
-    "Ask what will be left in fifty years.",
+    "Determine what will be left in fifty years.",
   ),
   question(
     "resources",
@@ -47,7 +47,7 @@ export const bank = build("1.5", [
     ],
     "C",
     "Oil takes millions of years to form.",
-    "Ask how long it would take to replace.",
+    "Determine how long it would take to replace.",
   ),
   question(
     "two-theories",
@@ -61,11 +61,11 @@ export const bank = build("1.5", [
       ],
       [
         "The claim is possibilism, because it mentions climate.",
-        "Possibilism stresses choice and not control.",
+        "Possibilism stresses choice rather than control.",
       ],
       [
         "The claim is a problem of scale, because it compares whole countries and not towns.",
-        "Its main error is about causes.",
+        "Its main error concerns causes.",
       ],
       [
         "The claim is environmental determinism, and it ignores history and human choice.",
@@ -74,7 +74,7 @@ export const bank = build("1.5", [
     ],
     "A",
     "Wealth depends on many things, such as colonial history, trade, and policy. The theory also supported racism.",
-    "Look for the word “because” followed by climate or land.",
+    "Identify the word “because” followed by climate or land.",
   ),
   question(
     "two-theories",
@@ -104,7 +104,7 @@ export const bank = build("1.5", [
     "sustainability",
     1,
     "medium",
-    "What was the main cause of the shrinking of the Aral Sea?",
+    "What was the primary cause of the shrinking of the Aral Sea?",
     [
       ["Rivers that fed it were turned away to water cotton fields.", null],
       ["An earthquake drained the water into the ground.", "People caused the change."],
@@ -164,6 +164,6 @@ export const bank = build("1.5", [
     ],
     "A",
     "Mangrove roots slow the waves. Without them, the coast has less protection.",
-    "Ask what job the trees were doing before they were cut.",
+    "Determine what job the trees were doing before they were cut.",
   ),
 ]);

@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -263,7 +263,7 @@
     "summary": "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by."
   },
   "framework": null,
-  "contentRevision": "f9ba9a18666d037b",
+  "contentRevision": "0ab828ac4abe1fdb",
   "questions": [
     {
       "id": "stats-2-2-q01",
@@ -281,13 +281,13 @@
       "correctAnswer": 2,
       "explanation": "This is a joint relative frequency: 40/250 = 0.16.",
       "choiceExplanations": [
-        "This divides by the 100 who work at night. The question is about all of the adults.",
+        "This divides by the 100 who work at night. The question concerns all of the adults.",
         "This divides by the 160 who sleep 7 hours or more.",
         "This is a joint relative frequency: 40/250 = 0.16.",
         "This is the proportion of all adults who sleep 7 hours or more."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "“Of all of the adults” tells you what goes on the bottom.",
+      "distinguisher": "“Of all of the adults” indicates what goes on the bottom.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -349,7 +349,7 @@
         "This is conditional on sleeping 7 hours or more."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a number from the edge on top.",
+      "distinguisher": "Identify a number from the edge on top.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -469,7 +469,7 @@
       "choiceExplanations": [
         "The groups have different sizes, so joint values are not a fair comparison.",
         "It asks the same question of the two groups and gets very different answers.",
-        "This is about job only.",
+        "This concerns job only.",
         "These have different groups on the bottom."
       ],
       "nearMissIndex": 0,

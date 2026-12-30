@@ -10,7 +10,7 @@ export const bank = build("4.5", [
       ["20π", "This is dA/dr. Multiply it by dr/dt = 3."],
       ["30π", "The derivative of r² is 2r."],
       ["60π", null],
-      ["100π", "This is the area at that moment and not its rate."],
+      ["100π", "This is the area at that moment rather than its rate."],
     ],
     "A",
     "dA/dt = 2πr · dr/dt = 2π(10)(3) = 60π.",
@@ -93,7 +93,7 @@ export const bank = build("4.5", [
     [
       ["4π", "This is dV/dh at h = 4. Divide dV/dt by it."],
       ["2/π", null],
-      ["1/(2π)", "This leaves out the 8 cubic feet per minute at the end: 8/(4π)."],
+      ["1/(2π)", "This omits the 8 cubic feet per minute at the end: 8/(4π)."],
       ["π/2", "This divides by the wrong number. Solve 8 = 4π · dh/dt."],
     ],
     "C",
@@ -104,7 +104,7 @@ export const bank = build("4.5", [
     "finding-the-equation",
     1,
     "hard",
-    "A person 6 feet tall walks away from a 15-foot lamppost at 5 feet per second. How fast is the person’s shadow getting longer, in feet per second?",
+    "A person 6 feet tall walks away from a 15-foot lamppost at 5 feet per second. How fast is the person’s shadow becoming longer, in feet per second?",
     [
       [
         "25/3",
@@ -119,7 +119,7 @@ export const bank = build("4.5", [
     ],
     "A",
     "Similar triangles give s/6 = (x + s)/15, so 15s = 6x + 6s and s = (2/3)x. Then ds/dt = (2/3)(5) = 10/3.",
-    "The length of the shadow is measured from the person’s feet, and not from the lamppost.",
+    "The length of the shadow is measured from the person’s feet, not from the lamppost.",
   ),
   question(
     "finding-the-equation",
@@ -128,9 +128,9 @@ export const bank = build("4.5", [
     "A balloon rises straight up at 5 meters per second from a point 100 meters away from an observer on level ground. How fast is the observer’s angle of sight θ increasing when the balloon is 100 meters high, in radians per second?",
     [
       ["1/40", null],
-      ["1/20", "This leaves out sec²θ, which is 2 when θ = π/4."],
+      ["1/20", "This omits sec²θ, which is 2 when θ = π/4."],
       ["1/10", "Divide by sec²θ = 2 and do not multiply by it."],
-      ["π/4", "This is the angle at that moment, in radians, and not its rate."],
+      ["π/4", "This is the angle at that moment, in radians, not its rate."],
     ],
     "B",
     "tan θ = h/100, so sec²θ · dθ/dt = (1/100)(5). At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 1/40.",

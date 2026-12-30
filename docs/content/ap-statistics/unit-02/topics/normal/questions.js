@@ -35,7 +35,7 @@ export const bank = build("2.11", [
     "shape",
     4,
     "easy",
-    "Two normal curves have the same mean. Curve A is taller and narrower than curve B. What does this show?",
+    "Two normal curves have the same mean. Curve A is taller and narrower than curve B. What does this demonstrate?",
     [
       ["A has a larger area under it than B.", "The area under each is 1."],
       ["A has a larger mean than B.", "The means are the same."],
@@ -116,7 +116,7 @@ export const bank = build("2.11", [
     "shape",
     4,
     "hard",
-    "The number of minutes that callers wait has a mean of 4 and a standard deviation of 5. Which statement is best?",
+    "The number of minutes that callers wait has a mean of 4 and a standard deviation of 5. Which of the following statements is best?",
     [
       [
         "About 95% of callers wait from 0 to 14 minutes.",

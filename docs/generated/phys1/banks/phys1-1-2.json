@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -231,7 +231,7 @@
       "concept": "average",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "A runner goes 300 m east in 50 s and then 100 m west in 30 s. What is her average velocity for the whole run?",
+      "prompt": "A runner travels 300 m east in 50 s and then 100 m west in 30 s. What is the runner’s average velocity for the entire run?",
       "choices": [
         "5.0 m/s",
         "2.5 m/s east",
@@ -273,7 +273,7 @@
       "choiceExplanations": [
         "This divides the final velocity by the time.",
         "This is the change in velocity. Divide it by the time.",
-        "This is the time divided by the change in velocity, upside down.",
+        "This is the time divided by the change in velocity, inverted.",
         "a = Δv/Δt = (26 − 8)/12 = 1.5 m/s²."
       ],
       "nearMissIndex": 2,
@@ -291,7 +291,7 @@
       "concept": "zero",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A ball is thrown straight up. Ignore air resistance. What are its velocity and acceleration at the highest point?",
+      "prompt": "A ball is thrown straight up. Air resistance is negligible. What are its velocity and acceleration at the highest point?",
       "choices": [
         "The velocity is zero, and the acceleration is 10 m/s² down.",
         "The velocity is 10 m/s down, and the acceleration is zero.",
@@ -302,7 +302,7 @@
       "explanation": "The ball stops for an instant as its velocity changes from up to down. Gravity keeps changing the velocity, even at that instant.",
       "choiceExplanations": [
         "The ball stops for an instant as its velocity changes from up to down. Gravity keeps changing the velocity, even at that instant.",
-        "These are mixed up. At the top the ball stops for an instant.",
+        "These are reversed. At the top the ball stops for an instant.",
         "Gravity does not turn around at the top.",
         "If both were zero, the ball would stay there."
       ],
@@ -353,17 +353,17 @@
       "skill": "questioning-and-argument",
       "prompt": "In which case is the object not accelerating?",
       "choices": [
-        "A car that rounds a curve at a steady 20 m/s",
+        "A car that rounds a curve at a constant 20 m/s",
         "A stone that is falling",
         "A bus that slows down for a stop",
-        "A skydiver who falls straight down at a steady 55 m/s"
+        "A skydiver who falls straight down at a constant 55 m/s"
       ],
       "correctAnswer": 3,
       "explanation": "A steady speed in a straight line means that the velocity does not change, so the acceleration is zero.",
       "choiceExplanations": [
         "Its direction changes, so its velocity changes.",
         "Its speed grows by 10 m/s every second.",
-        "Its velocity gets smaller, so it has an acceleration.",
+        "Its velocity becomes smaller, so it has an acceleration.",
         "A steady speed in a straight line means that the velocity does not change, so the acceleration is zero."
       ],
       "nearMissIndex": 2,
@@ -381,7 +381,7 @@
       "concept": "average",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "You drive 60 km at 30 km/h and then 60 km at 60 km/h. What is your average speed for the trip?",
+      "prompt": "A car travels 60 km at 30 km/h and then 60 km at 60 km/h. What is its average speed for the trip?",
       "choices": [
         "45 km/h",
         "40 km/h",
@@ -393,7 +393,7 @@
       "choiceExplanations": [
         "This is the average of the two speeds, but you spent twice as long at the slower one.",
         "The first part takes 2 h and the second takes 1 h. 120 km ÷ 3 h = 40 km/h.",
-        "This adds the speeds. The average has to lie between them.",
+        "This adds the speeds. The average must lie between them.",
         "Find the two times: 2 h and 1 h."
       ],
       "nearMissIndex": 0,
@@ -411,7 +411,7 @@
       "concept": "displacement",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "An elevator starts at floor 3, goes up to floor 11, and then comes down to floor 6. Each floor is 4 m high. What is its displacement?",
+      "prompt": "An elevator starts at floor 3, rises to floor 11, and then descends to floor 6. Each floor is 4 m high. What is its displacement?",
       "choices": [
         "52 m up",
         "32 m up",
@@ -453,7 +453,7 @@
       "choiceExplanations": [
         "Δv = −4 − (+6) = −10 m/s. Then a = −10 ÷ 0.05 = −200 m/s².",
         "The size is right, but the wall pushes the ball to the left.",
-        "This leaves out the 6 m/s that the ball had to lose first.",
+        "This omits the 6 m/s that the ball had to lose first.",
         "This uses a change of 2 m/s. The ball turned around, so the change is larger."
       ],
       "nearMissIndex": 1,

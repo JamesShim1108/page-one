@@ -116,7 +116,8 @@ export const bank = {
       concept: "trench-warfare",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim about new weapons in World War I is most defensible?",
+      prompt:
+        "Which of the following claims about new weapons in World War I is most defensible?",
       choices: [
         "They made defense weaker than attack on every front of the war",
         "They increased casualties without breaking the stalemate",

@@ -28,7 +28,7 @@ export const bank = build("4.8", [
     ],
     "A",
     "Bases take H⁺ from acids.",
-    "The definition is about what the particle does and not about its formula.",
+    "The definition is about what the particle does rather than about its formula.",
   ),
   question(
     "conjugates",
@@ -43,7 +43,7 @@ export const bank = build("4.8", [
     ],
     "B",
     "Remove one H⁺ from HNO₂, and NO₂⁻ is left.",
-    "When H⁺ leaves, its electron stays. So the charge goes down by 1.",
+    "When H⁺ leaves, its electron stays. Therefore, the charge decreases by 1.",
   ),
   question(
     "proton-transfer",
@@ -103,7 +103,7 @@ export const bank = build("4.8", [
     "strong-and-weak",
     4,
     "medium",
-    "Which statement about the two acids is best supported by the table?",
+    "Which of the following statements about the two acids is best supported by the table?",
     [
       [
         "HX is a weak acid, and HY is a strong acid.",
@@ -164,6 +164,6 @@ export const bank = build("4.8", [
     ],
     "D",
     "HCO₃⁻ becomes CO₃²⁻, so it has lost a proton.",
-    "Look at the product with carbon. CO₃²⁻ means that H⁺ was lost, and H₂CO₃ means that H⁺ was gained.",
+    "Consider the product with carbon. CO₃²⁻ means that H⁺ was lost, and H₂CO₃ means that H⁺ was gained.",
   ),
 ]);

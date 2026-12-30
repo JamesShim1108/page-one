@@ -68,7 +68,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The peak moves left, to a lower speed, and it becomes higher. The curve is narrower, and the area under it stays the same.",
+          "The peak moves left, to a lower speed, and it becomes higher. The curve is narrower, and the area under it remains the same.",
         review: ["3.5", "the-distribution", "The Maxwell-Boltzmann distribution"],
       },
       {
@@ -102,7 +102,7 @@ export const writingQuizzes = [
     errors: [
       "Using masses in place of moles to find the partial pressure.",
       "Saying in part (b) that He has more kinetic energy because it is faster.",
-      "Drawing or describing a curve in part (c) that is both taller and wider. The area must stay the same.",
+      "Drawing or describing a curve in part (c) that is both taller and wider. The area must remain the same.",
       "Writing “because O₂ is a real gas” in part (d). Both are real gases, so name the force.",
     ],
   }),

@@ -9,7 +9,7 @@ export const bank = build("4.3", [
     [
       [
         "95% of the students sleep between 6.4 and 7.0 hours",
-        "The interval is about the mean and not about single students.",
+        "The interval concerns the mean rather than single students.",
       ],
       ["We are 95% confident that it contains the mean sleep", null],
       [
@@ -22,7 +22,7 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "Name the parameter, which is the mean for the whole population.",
+    "Name the parameter, which is the mean for the entire population.",
     "Is an interval for a mean about people or about a mean?",
   ),
   question(
@@ -47,7 +47,7 @@ export const bank = build("4.3", [
     "A researcher uses the same data but changes from 95% to 99% confidence. What happens to the interval?",
     [
       ["It becomes wider", null],
-      ["It stays the same width", "The critical value changes."],
+      ["It remains the same width", "The critical value changes."],
       ["It moves to a new center", "The center is still x̄."],
       ["It becomes narrower", "More confidence costs width."],
     ],
@@ -61,7 +61,7 @@ export const bank = build("4.3", [
     "medium",
     "For each of 35 students, a teacher finds the score after minus the score before. A 95% interval for the mean difference is (−1.2, 4.6). What can she conclude?",
     [
-      ["The scores went up by 4.6 points", "This is only the largest plausible value."],
+      ["The scores increased by 4.6 points", "This is only the largest plausible value."],
       [
         "The scores did not change at all",
         "The interval does not prove that there was no change.",
@@ -92,7 +92,7 @@ export const bank = build("4.3", [
     ],
     "C",
     "The confidence level describes the method in repeated sampling.",
-    "Think of making hundreds of intervals from hundreds of samples.",
+    "Consider making hundreds of intervals from hundreds of samples.",
   ),
   question(
     "width",
@@ -119,7 +119,7 @@ export const bank = build("4.3", [
         "The claim is true, since 995 is close to 1,000",
         "1,000 is outside of the interval.",
       ],
-      ["Every bulb lasts less than 995 hours", "The interval is about the mean."],
+      ["Every bulb lasts less than 995 hours", "The interval concerns the mean."],
       ["There is convincing evidence that the mean is less than 1,000", null],
       [
         "Nothing, because the sample might not be normal",

@@ -17,7 +17,7 @@ export const bank = build("2.6", [
     "natural-selection",
     1,
     "easy",
-    "Which statement about natural selection is correct?",
+    "Which of the following statements about natural selection is correct?",
     [
       [
         "Individuals change their own genes when they need to in order to survive.",
@@ -85,12 +85,12 @@ export const bank = build("2.6", [
       ["Dark beetles were harder to see, so more survived to breed.", null],
       [
         "The number of beetles grew, so more colors appeared.",
-        "The total stayed at 200.",
+        "The total remained at 200.",
       ],
     ],
     "B",
     "On dark bark, dark beetles were better hidden. They left more offspring, and the color became more common.",
-    "Look for survival and reproduction in the answer, and not for choice.",
+    "Look for survival and reproduction in the answer, not for choice.",
     beetles,
   ),
   question(
@@ -112,7 +112,7 @@ export const bank = build("2.6", [
     ],
     "C",
     "The spines are inherited, and they help the species survive and reproduce.",
-    "Ask whether the trait is passed on through genes.",
+    "Determine whether the trait is passed on through genes.",
   ),
   question(
     "when-change-is-fast",
@@ -182,7 +182,7 @@ export const bank = build("2.6", [
       ],
       [
         "Fish in the polluted river look different from fish in the clean river.",
-        "A difference in appearance may have nothing to do with pollution.",
+        "A difference in appearance may be unrelated to pollution.",
       ],
     ],
     "A",

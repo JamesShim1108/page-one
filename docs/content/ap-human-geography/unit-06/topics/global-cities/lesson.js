@@ -15,7 +15,7 @@ export const lesson = build("6.3", {
         "New York, London, and Tokyo are usually placed at the top of the world’s urban hierarchy. Paris, Hong Kong, Singapore, Dubai, and Shanghai are close behind. World cities have stock exchanges, the main offices of global companies, international law firms, and media that people in other countries follow.",
         "Such firms gather for a reason. A bank needs lawyers, the lawyers need accountants, and all of them want to be near the clients that they share.",
         table(
-          "Compare two cities (made up for practice)",
+          "Compare two cities (hypothetical data)",
           [
             "City",
             "Population (millions)",

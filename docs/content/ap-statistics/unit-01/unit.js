@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 20–30%",
   status: "ready",
   description:
-    "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
   quizzes: [
     {
       id: "stats-1-practice",

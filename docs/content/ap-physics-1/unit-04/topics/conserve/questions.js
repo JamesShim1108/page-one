@@ -25,13 +25,13 @@ export const bank = build("4.3", [
       ["She moves at 3 m/s to the right.", "Equal speeds would need equal masses."],
       ["She moves at 4.5 m/s to the right.", "The heavier skater must be slower."],
       [
-        "She stays at rest, because she is heavier.",
+        "She remains at rest, because she is heavier.",
         "She gets an impulse of the same size.",
       ],
       ["She moves at 2 m/s to the right.", null],
     ],
     "B",
-    "The total stays zero: 50(−3) + 75v = 0, so v = +2 m/s.",
+    "The total remains zero: 50(−3) + 75v = 0, so v = +2 m/s.",
     "The two momenta have the same size and opposite signs.",
   ),
   question(
@@ -66,7 +66,7 @@ export const bank = build("4.3", [
       ["0.5 m/s to the right", null],
       [
         "It depends on whether the collision is elastic.",
-        "The kind of collision changes the kinetic energy, not the total momentum.",
+        "The type of collision changes the kinetic energy, not the total momentum.",
       ],
     ],
     "D",
@@ -88,14 +88,14 @@ export const bank = build("4.3", [
         "Then the total would have a north part that was not there before.",
       ],
       [
-        "It stays at rest.",
+        "It remains at rest.",
         "Then nothing would balance the northward momentum of puck 1.",
       ],
       ["Its momentum has a part that points south.", null],
     ],
     "A",
-    "Before the collision there was no north–south momentum. So the south part of puck 2’s momentum balances the north part of puck 1’s.",
-    "Look at the north–south direction by itself.",
+    "Before the collision there was no north–south momentum. Therefore, the south part of puck 2’s momentum balances the north part of puck 1’s.",
+    "Consider the north–south direction by itself.",
   ),
   question(
     "law",
@@ -103,13 +103,10 @@ export const bank = build("4.3", [
     "medium",
     "Right is positive. A 4 kg cart at +5 m/s collides with a 6 kg cart at −2 m/s. After the collision the 4 kg cart moves at −1 m/s. What is the velocity of the 6 kg cart?",
     [
-      ["+0.67 m/s", "This leaves out the momentum that the 4 kg cart has afterward."],
+      ["+0.67 m/s", "This omits the momentum that the 4 kg cart has afterward."],
       ["+2 m/s", null],
-      ["−2 m/s", "The 4 kg cart changed its velocity, so the 6 kg cart did too."],
-      [
-        "+4 m/s",
-        "This leaves out the minus sign on the first velocity of the 6 kg cart.",
-      ],
+      ["−2 m/s", "The 4 kg cart changed its velocity, so the 6 kg cart did as well."],
+      ["+4 m/s", "This omits the minus sign on the first velocity of the 6 kg cart."],
     ],
     "D",
     "Before: 20 − 12 = +8 kg·m/s. After: −4 + 6v = 8, so v = +2 m/s.",
@@ -130,7 +127,7 @@ export const bank = build("4.3", [
       ["The cart alone", "The child’s feet push the cart from outside this system."],
     ],
     "A",
-    "With all three in the system, every horizontal force is internal, so the total stays at zero.",
+    "With all three in the system, every horizontal force is internal, so the total remains at zero.",
     "Which system contains both ends of every horizontal force?",
   ),
   question(

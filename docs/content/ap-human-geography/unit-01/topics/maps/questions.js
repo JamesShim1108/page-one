@@ -53,7 +53,7 @@ export const bank = build("1.1", [
     "projections",
     3,
     "medium",
-    "On a Mercator map, Greenland looks about as large as Africa. Africa is really about 14 times as large. Why does the map show this?",
+    "On a Mercator map, Greenland looks about as large as Africa. Africa is actually about 14 times as large. What explains this distortion?",
     [
       [
         "The map was drawn before explorers from Europe had measured Africa.",

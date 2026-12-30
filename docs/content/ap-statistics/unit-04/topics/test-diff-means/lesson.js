@@ -38,7 +38,7 @@ export const lesson = build("4.10", {
       "Read a printout",
       [
         table(
-          "Two-sample t-test (made up for practice)",
+          "Two-sample t-test (hypothetical data)",
           ["Measure", "Group 1", "Group 2", "Test"],
           [
             ["Mean", "48.2", "45.1", "—"],

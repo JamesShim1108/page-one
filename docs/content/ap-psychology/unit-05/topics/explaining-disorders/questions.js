@@ -20,7 +20,7 @@ export const bank = build("5.3", [
     [
       ["Biological", "This looks for causes in the body."],
       ["Humanistic", "This looks at support and unfulfilled potential."],
-      ["Behavioral", "This looks at learned associations and not at beliefs."],
+      ["Behavioral", "This looks at learned associations rather than at beliefs."],
       ["Cognitive", null],
     ],
     "C",
@@ -59,7 +59,7 @@ export const bank = build("5.3", [
     [
       ["The DSM", "This is published by the American Psychiatric Association."],
       ["The ICD", null],
-      ["The APA", "This is an organization and not a manual."],
+      ["The APA", "This is an organization rather than a manual."],
       ["The GAS", "This is the general adaptation syndrome."],
     ],
     "A",
@@ -126,7 +126,7 @@ export const bank = build("5.3", [
     [
       [
         "Psychodynamic",
-        "This would look for an unconscious conflict and not for a learned link.",
+        "This would look for an unconscious conflict rather than for a learned link.",
       ],
       ["Sociocultural", "This would look at culture and relationships."],
       ["Evolutionary", "This would look at how a behavior affects survival."],
@@ -191,7 +191,7 @@ export const bank = build("5.3", [
     "defining",
     2,
     "hard",
-    "Two trained clinicians interview the same 50 people and agree on the diagnosis for 47 of them. What does this show about the way they diagnose?",
+    "Two trained clinicians interview the same 50 people and agree on the diagnosis for 47 of them. What does this demonstrate about the way they diagnose?",
     [
       ["It is reliable.", null],
       ["It is valid.", "They could agree and still both be wrong."],
@@ -214,7 +214,7 @@ export const bank = build("5.3", [
       ],
       [
         "The number of disorders in the DSM has changed over time.",
-        "This is about the manual and not about the effect of labels.",
+        "This concerns the manual rather than the effect of labels.",
       ],
       [
         "Some people hide their diagnosis from friends.",

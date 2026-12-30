@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -303,7 +303,7 @@
         "The ratio test does not give the sum.",
         "The limit is less than 1.",
         "It is inconclusive only when the limit is 1.",
-        "This mixes up the ratio test and the nth term test."
+        "This confuses the ratio test and the nth term test."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Compare the limit with 1.",
@@ -362,7 +362,7 @@
       "choiceExplanations": [
         "The ratio is (1/3) · (n + 1)/n, whose limit is 1/3.",
         "The factor of 1/3 does not go away.",
-        "(n + 1)/n goes to 1 and not to 0.",
+        "(n + 1)/n goes to 1 rather than to 0.",
         "The next term is on top."
       ],
       "nearMissIndex": 3,
@@ -380,10 +380,10 @@
       "concept": "factorials",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement about Σ n!/10ⁿ is true?",
+      "prompt": "Which of the following statements about Σ n!/10ⁿ is true?",
       "choices": [
         "It converges, because 1/10 is less than 1.",
-        "It converges, because its first terms get smaller.",
+        "It converges, because its first terms become smaller.",
         "It diverges, because the ratio grows without limit.",
         "The ratio test is inconclusive."
       ],
@@ -448,10 +448,10 @@
         "Σ n²/2ⁿ"
       ],
       "correctAnswer": 1,
-      "explanation": "The ratio is (n/(n + 1))³, whose limit is 1. This happens for every p-series.",
+      "explanation": "The ratio is (n/(n + 1))³, whose limit is 1. This occurs for every p-series.",
       "choiceExplanations": [
         "The limit is 0, so it converges.",
-        "The ratio is (n/(n + 1))³, whose limit is 1. This happens for every p-series.",
+        "The ratio is (n/(n + 1))³, whose limit is 1. This occurs for every p-series.",
         "The limit is 3/4.",
         "The limit is 1/2."
       ],
@@ -512,7 +512,7 @@
       "choiceExplanations": [
         "The ratio simplifies to ((n + 1)/n)ⁿ = (1 + 1/n)ⁿ, whose limit is e > 1.",
         "(1 + 1/n)ⁿ does not go to 1.",
-        "The ratio is upside down.",
+        "The ratio is inverted.",
         "nⁿ grows faster than n!."
       ],
       "nearMissIndex": 3,

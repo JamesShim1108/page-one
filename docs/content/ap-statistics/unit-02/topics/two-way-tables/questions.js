@@ -48,7 +48,7 @@ export const bank = build("2.1", [
     ],
     "D",
     "A group with twice as many people has a bar that is twice as wide.",
-    "This is what a segmented bar chart leaves out.",
+    "This is what a segmented bar chart omits.",
   ),
   question(
     "association",
@@ -58,7 +58,7 @@ export const bank = build("2.1", [
     [
       [
         "The cities have the same number of people.",
-        "The bars show percents and not sizes.",
+        "The bars show percents rather than sizes.",
       ],
       [
         "There is a strong association between city and answer.",
@@ -78,7 +78,7 @@ export const bank = build("2.1", [
     "association",
     4,
     "medium",
-    "Which statement gives the best evidence of an association between type of home and having a dog?",
+    "Which of the following statements gives the best evidence of an association between type of home and having a dog?",
     [
       [
         "54 families have a house and a dog, and 18 have an apartment and a dog.",
@@ -109,14 +109,14 @@ export const bank = build("2.1", [
     ],
     "B",
     "90 families is 1.5 times 60 families, and a mosaic plot shows this in its widths.",
-    "Only one kind of graph uses width for size.",
+    "Only one type of graph uses width for size.",
     pets,
   ),
   question(
     "association",
     4,
     "medium",
-    "A survey finds that people who own bicycles are more likely to say that they are in good health. Which conclusion is justified?",
+    "A survey finds that people who own bicycles are more likely to say that they are in good health. Which of the following conclusions is justified?",
     [
       ["Owning a bicycle and saying that one is in good health are associated.", null],
       ["Owning a bicycle improves a person’s health.", "This is a claim about cause."],
@@ -131,13 +131,13 @@ export const bank = build("2.1", [
     ],
     "B",
     "A survey can show that two variables go together. It cannot show why.",
-    "Which statement stays closest to the result?",
+    "Which statement remains closest to the result?",
   ),
   question(
     "graphs",
     4,
     "hard",
-    "Two segmented bars show the answers of 40 teachers and 400 students. In each bar, the part for “yes” is 50%. Which statement must be true?",
+    "Two segmented bars show the answers of 40 teachers and 400 students. In each bar, the part for “yes” is 50%. Which of the following statements must be true?",
     [
       [
         "The same number of teachers and students said yes.",

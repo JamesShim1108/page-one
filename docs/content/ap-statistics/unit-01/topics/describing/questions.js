@@ -57,7 +57,7 @@ export const bank = build("1.6", [
     "shape",
     4,
     "easy",
-    "Which variable would you expect to be skewed right?",
+    "Which variable is most likely to be skewed right?",
     [
       [
         "Scores on a very easy test",
@@ -72,7 +72,7 @@ export const bank = build("1.6", [
     ],
     "A",
     "Most incomes are moderate, and a few are very high, so the tail goes to the right.",
-    "Ask where the few extreme values would be.",
+    "Determine where the few extreme values would be.",
   ),
   question(
     "unusual",
@@ -90,7 +90,7 @@ export const bank = build("1.6", [
     ],
     "C",
     "The class seems to have two groups, perhaps children and their parents.",
-    "Seven values together are a group and not outliers.",
+    "Seven values together are a group rather than outliers.",
     ages,
   ),
   question(
@@ -128,17 +128,17 @@ export const bank = build("1.6", [
     ],
     "B",
     "Two peaks often mean that two groups have been mixed.",
-    "Ask who was at the event.",
+    "Determine who was at the event.",
   ),
   question(
     "shape",
     4,
     "hard",
-    "On a histogram, the tallest bar is at the far left, and the bars get shorter as you go to the right. Which statement must be true?",
+    "On a histogram, the tallest bar is at the far left, and the bars become shorter toward the right. Which of the following statements must be true?",
     [
       [
         "The distribution is skewed left, because the peak is on the left.",
-        "The name comes from the tail and not from the peak.",
+        "The name comes from the tail rather than from the peak.",
       ],
       [
         "The distribution is symmetric, because the bars change evenly.",
@@ -162,7 +162,7 @@ export const bank = build("1.6", [
     [
       [
         "The highest bar is from 80 to 90 points.",
-        "This tells you the most common bin but not what share did well.",
+        "This indicates the most common bin but not what share did well.",
       ],
       ["38 of the 50 students scored at least 70 points.", null],
       [
@@ -171,7 +171,7 @@ export const bank = build("1.6", [
       ],
       [
         "The scores go from 30 to 100 points.",
-        "The range says nothing about most students.",
+        "The range does not address most students.",
       ],
     ],
     "A",

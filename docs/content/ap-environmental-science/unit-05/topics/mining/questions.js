@@ -37,7 +37,7 @@ export const bank = build("5.9", [
     "words",
     1,
     "medium",
-    "Which list puts the materials in the order that a surface mine deals with them?",
+    "Which list gives the order in which a surface mine removes or processes these materials?",
     [
       ["Slag, tailings, ore, overburden", "This order is reversed."],
       [
@@ -78,7 +78,7 @@ export const bank = build("5.9", [
       ["Rain that falls on slag turns into salt.", "Salt is not the problem here."],
       [
         "Trucks spill gasoline into streams beside the mine.",
-        "This is a different kind of pollution.",
+        "This is a different type of pollution.",
       ],
       ["Water and air react with exposed sulfide rock.", null],
       [
@@ -113,13 +113,13 @@ export const bank = build("5.9", [
     "What trend does the table show?",
     [
       [
-        "As the ore gets poorer, each ton of copper takes less energy.",
+        "As the ore becomes poorer, each ton of copper takes less energy.",
         "The energy rises from 20 to 72 GJ.",
       ],
-      ["As the ore gets poorer, each ton of copper takes more energy.", null],
+      ["As the ore becomes poorer, each ton of copper takes more energy.", null],
       [
-        "As the ore gets richer, each ton of copper takes more energy.",
-        "The ore gets poorer.",
+        "As the ore becomes richer, each ton of copper takes more energy.",
+        "The ore becomes poorer.",
       ],
       ["The energy for each ton of copper does not change.", "It more than triples."],
     ],
@@ -141,7 +141,7 @@ export const bank = build("5.9", [
       ["Underground mining is cheaper than surface mining.", "It is more expensive."],
       ["The coal that is easy to reach near the surface is running out.", null],
       [
-        "Coal sinks deeper as it gets older.",
+        "Coal sinks deeper as it becomes older.",
         "It does not move this way on a human time scale.",
       ],
     ],

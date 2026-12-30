@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -494,7 +494,7 @@
       "concept": "above",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which statement must be true?",
+      "prompt": "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which of the following statements must be true?",
       "choices": [
         "The volume around y = 8 is greater than the volume around y = 5.",
         "The volume does not depend on the axis, because the region is the same.",
@@ -502,9 +502,9 @@
         "The volume around y = 8 is the same as the volume around y = 0."
       ],
       "correctAnswer": 0,
-      "explanation": "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+      "explanation": "Each point of R is 3 units farther from y = 8 than from y = 5. Therefore, each strip sweeps out a larger ring.",
       "choiceExplanations": [
-        "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+        "Each point of R is 3 units farther from y = 8 than from y = 5. Therefore, each strip sweeps out a larger ring.",
         "A region that is farther from the axis sweeps out more.",
         "This depends on where the region lies. It is not true of a region close to y = 0.",
         "The distances from the axis are different."

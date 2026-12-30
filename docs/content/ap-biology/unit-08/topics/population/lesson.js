@@ -62,7 +62,7 @@ export const lesson = build("8.3", {
       "Draw it well",
       [
         table(
-          "Yeast in fresh sugar water (made up for practice)",
+          "Yeast in fresh sugar water (hypothetical data)",
           ["Hours", "Cells (millions per mL)"],
           [
             ["0", "10"],

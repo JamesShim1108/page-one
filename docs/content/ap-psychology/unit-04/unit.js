@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "Examine social influence, theories of personality, motivation, and emotion.",
   quizzes: [
     {
       id: "psych-4-practice",

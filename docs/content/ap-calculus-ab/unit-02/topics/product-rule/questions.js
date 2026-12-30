@@ -57,7 +57,7 @@ export const bank = build("2.8", [
     ],
     "A",
     "f′(x) = 1 · eˣ + x · eˣ = eˣ(x + 1).",
-    "After you differentiate x, switch and differentiate eˣ too.",
+    "After you differentiate x, switch and differentiate eˣ as well.",
   ),
   question(
     "the-rule",
@@ -87,7 +87,7 @@ export const bank = build("2.8", [
     ],
     "B",
     "y′ = 2x cos x − (x² + 1) sin x. At x = 0, both terms are 0.",
-    "The question asks for the slope, so evaluate y′ and not y.",
+    "The question asks for the slope, so evaluate y′ rather than y.",
   ),
   question(
     "tables-and-graphs",

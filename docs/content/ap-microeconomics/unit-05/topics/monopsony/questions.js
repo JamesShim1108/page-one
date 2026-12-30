@@ -62,9 +62,9 @@ export const bank = build("5.4", [
     "easy",
     "Why is marginal factor cost higher than the wage in a monopsony?",
     [
-      ["The firm has to pay taxes on each worker.", "Taxes are not the reason here."],
+      ["The firm must pay taxes on each worker.", "Taxes are not the reason here."],
       ["The firm must train each new worker.", "Training is not needed for this result."],
-      ["Each new worker makes less than the one before.", "This is about MRP."],
+      ["Each new worker makes less than the one before.", "This concerns MRP."],
       ["The firm must raise the pay of all its workers to hire one more.", null],
     ],
     "B",

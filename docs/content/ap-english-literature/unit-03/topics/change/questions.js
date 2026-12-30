@@ -21,8 +21,8 @@ export const bank = build("3.2", [
       ["A clerk is given a better job.", "This is a change in position."],
     ],
     "A",
-    "Her belief changes, and nothing about her situation has to change with it.",
-    "Ask whether a stranger could see the change from across the street.",
+    "Her belief changes, and nothing about her situation must change with it.",
+    "Determine whether a stranger could see the change from across the street.",
   ),
   question(
     "outside-inside",
@@ -43,7 +43,7 @@ export const bank = build("3.2", [
     ],
     "B",
     "He had “never thought of being ashamed,” and now he thinks that his hands are “a very indifferent pair.”",
-    "Look for the sentence that has the word “before” in it.",
+    "Identify the sentence that has the word “before” in it.",
     hands,
   ),
   question(
@@ -54,7 +54,7 @@ export const bank = build("3.2", [
     [
       [
         "Make the plot move faster",
-        "Speed comes from events and not from a steady person.",
+        "Speed comes from events rather than from a steady person.",
       ],
       [
         "Tell the reader what the author thinks",
@@ -67,8 +67,8 @@ export const bank = build("3.2", [
       ["Show how far someone else has moved", null],
     ],
     "B",
-    "A character who stays in place gives the reader something to measure other people against.",
-    "Think of a tree that you use to judge whether a boat is moving.",
+    "A character who remains in place gives the reader something to measure other people against.",
+    "Consider a tree that you use to judge whether a boat is moving.",
   ),
   question(
     "outside-inside",
@@ -177,7 +177,7 @@ export const bank = build("3.2", [
       ["He agrees to change and keeps the same place above her.", null],
       [
         "He believes that the children should go to a better school.",
-        "The lessons are for Nora too.",
+        "The lessons are for Nora as well.",
       ],
       [
         "He has given up all hope of saving the marriage.",
@@ -193,7 +193,7 @@ export const bank = build("3.2", [
     "choices",
     7,
     "hard",
-    "Which claim best explains the function of Nora’s change in the play?",
+    "Which of the following claims best explains the function of Nora’s change in the play?",
     [
       [
         "Nora is a dynamic character because she is different at the end of the play.",
@@ -213,8 +213,8 @@ export const bank = build("3.2", [
       ],
     ],
     "A",
-    "It names the choice and says what the choice does to the meaning of the whole play.",
-    "Look for the sentence that goes from what happens to why it matters.",
+    "It names the choice and says what the choice does to the meaning of the entire play.",
+    "Identify the sentence that goes from what happens to why it matters.",
     doll,
   ),
 ]);

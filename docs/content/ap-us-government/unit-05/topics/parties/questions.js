@@ -10,7 +10,7 @@ export const bank = build("5.3", [
     "linkage",
     1,
     "easy",
-    "Which of these is a linkage institution?",
+    "Which of the following is a linkage institution?",
     [
       ["The Supreme Court", "The courts are one of the three branches."],
       ["The media", null],
@@ -40,10 +40,10 @@ export const bank = build("5.3", [
     "jobs",
     1,
     "medium",
-    "Before an election, a party sends volunteers to help people register and to remind them to vote. Which function is this?",
+    "Before an election, a party sends volunteers to help people register and to remind them to vote. Which party function does this illustrate?",
     [
       ["Writing a platform", "A platform is a list of positions."],
-      ["Organizing the legislature", "This happens after the election."],
+      ["Organizing the legislature", "This occurs after the election."],
       ["Recruiting candidates", "This means finding people to run."],
       ["Mobilizing voters", null],
     ],
@@ -55,7 +55,7 @@ export const bank = build("5.3", [
     "jobs",
     1,
     "medium",
-    "After an election, the party with more seats in the House chooses the Speaker and leads every committee. What does this show?",
+    "After an election, the party with more seats in the House chooses the Speaker and leads every committee. What does this demonstrate?",
     [
       [
         "Parties are part of the judicial branch.",
@@ -73,7 +73,7 @@ export const bank = build("5.3", [
     ],
     "B",
     "Party control shapes who sets the agenda and what comes to a vote.",
-    "Look for the job that parties do inside the government.",
+    "Identify the job that parties do inside the government.",
   ),
   question(
     "linkage",
@@ -163,7 +163,7 @@ export const bank = build("5.3", [
       ],
     ],
     "D",
-    "Few voters know every official, but a label lets them judge a group by its results.",
-    "Think about retrospective voting.",
+    "Few voters know every official, but a label allows them to judge a group by its results.",
+    "Consider retrospective voting.",
   ),
 ]);

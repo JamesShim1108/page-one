@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Find K, compare Q with K, and explain a change of color.",
     kind: "Long question",
     prompt:
-      "Dinitrogen tetroxide, N₂O₄, is colorless. Nitrogen dioxide, NO₂, is brown. In a rigid, sealed flask at 350 K, N₂O₄(g) ⇌ 2 NO₂(g), and ΔH° = +57 kJ/mol. The flask starts with 2.00 atm of N₂O₄ and no NO₂. At equilibrium, the pressure of NO₂ is 2.40 atm. (The data were made up for practice.)",
+      "Dinitrogen tetroxide, N₂O₄, is colorless. Nitrogen dioxide, NO₂, is brown. In a rigid, sealed flask at 350 K, N₂O₄(g) ⇌ 2 NO₂(g), and ΔH° = +57 kJ/mol. The flask starts with 2.00 atm of N₂O₄ and no NO₂. At equilibrium, the pressure of NO₂ is 2.40 atm. (The data are hypothetical.)",
     parts: [
       {
         id: "a1",
@@ -135,7 +135,7 @@ export const writingQuizzes = [
     alternate:
       "In (c), Le Châtelier’s principle is also accepted: the added Cl⁻ shifts the equilibrium toward solid AgCl.",
     errors: [
-      "Leaving out the states in the equation.",
+      "Omitting the states in the equation.",
       "Dividing Ksp by 2 in place of taking the square root.",
       "Saying that Ksp becomes smaller in the NaCl solution.",
     ],

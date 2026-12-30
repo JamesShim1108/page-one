@@ -41,7 +41,7 @@ export function writingInvite(unit, { offlineReading = false } = {}) {
     return `<section class="writing-invite" id="writing" data-reading-section="writing"><h2>Writing practice needs a connection</h2><p>Your saved reading pack excludes writing activities and answer tasks. Reconnect to open this practice.</p></section>`;
   return `<section class="writing-invite" id="writing" data-reading-section="writing">
     <h2>${frqOnly ? "Free-response practice" : "Writing practice"}</h2>
-    <p>Write an answer, score it with the rubric, and compare it with a sample.</p>
+    <p>Write a response, score it against the rubric, and compare it with a sample.</p>
     <ul class="writing-invite-list">${unit.writingQuizzes
       .map((quiz) => ({
         ...quiz,

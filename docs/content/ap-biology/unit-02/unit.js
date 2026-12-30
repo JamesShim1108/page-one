@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–13%",
   status: "ready",
   description:
-    "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
   quizzes: [
     {
       id: "bio-2-practice",

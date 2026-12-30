@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -330,9 +330,9 @@
       "correctAnswer": 3,
       "explanation": "Convergence is about the running total, Sₙ.",
       "choiceExplanations": [
-        "This is about the terms and not the totals.",
+        "This concerns the terms rather than the totals.",
         "The partial sums only need to approach S.",
-        "This says nothing about the total.",
+        "This does not address the total.",
         "Convergence is about the running total, Sₙ."
       ],
       "nearMissIndex": 0,
@@ -361,7 +361,7 @@
       "explanation": "lim[n → ∞] (3n + 1)/(n + 2) = 3.",
       "choiceExplanations": [
         "lim[n → ∞] (3n + 1)/(n + 2) = 3.",
-        "This is the limit of the terms and not of the totals.",
+        "This is the limit of the terms rather than of the totals.",
         "Find the limit of Sₙ. It is finite.",
         "This is Sₙ at n = 0."
       ],
@@ -470,7 +470,7 @@
       "concept": "meaning",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Suppose that Σ aₙ converges to 10. Which statement must be true?",
+      "prompt": "Suppose that Σ aₙ converges to 10. Which of the following statements must be true?",
       "choices": [
         "lim[n → ∞] aₙ = 10 and lim[n → ∞] Sₙ = 0",
         "lim[n → ∞] aₙ = 10 and lim[n → ∞] Sₙ = 10",
@@ -481,7 +481,7 @@
       "explanation": "The totals go to the sum, and the terms must go to 0.",
       "choiceExplanations": [
         "These are switched.",
-        "If the terms stayed near 10, the total would grow without limit.",
+        "If the terms remained near 10, the total would grow without limit.",
         "The totals go to the sum, and the terms must go to 0.",
         "The totals approach the sum, which is 10."
       ],

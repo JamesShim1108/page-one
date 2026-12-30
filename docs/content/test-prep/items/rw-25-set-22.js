@@ -59,9 +59,12 @@ export const items = [
         "Pulled something along the ground",
         "This is a common meaning, but days do not pull anything.",
       ],
-      ["Searched under water", "People can drag a lake, but the text is about time."],
+      ["Searched under water", "People can drag a lake, but the text concerns time."],
       ["Passed slowly", null],
-      ["Brought bad weather", "“Heavily” describes how the time felt and not the sky."],
+      [
+        "Brought bad weather",
+        "“Heavily” describes how the time felt rather than the sky.",
+      ],
     ],
     "He is waiting for news, and ordinary life tastes “like cinders.” The days seem long to him.",
   ),
@@ -101,7 +104,7 @@ export const items = [
       ],
       [
         "He is proud of his appearance and takes great care of it.",
-        "The narrator describes how he looks and not how he feels about it.",
+        "The narrator describes how he looks rather than how he feels about it.",
       ],
     ],
     "His eyes are “not at all like those of an old man,” and his teeth are white and sound.",
@@ -194,7 +197,7 @@ export const items = [
       ["To amuse readers by turning a general remark into a request for a loan", null],
       [
         "To explain to readers how money can safely be sent by mail",
-        "The sealed envelope is a part of the joke and not the point of the text.",
+        "The sealed envelope is a part of the joke rather than the point of the text.",
       ],
       [
         "To argue that rich people are never short of money",
@@ -320,7 +323,7 @@ export const items = [
     [
       [
         "the coldest part",
-        "The sentence is about light and dark, and the text says nothing about a cold part of the flame.",
+        "The sentence concerns light and dark, and the text does not address a cold part of the flame.",
       ],
       ["the brightest part", null],
       ["the smallest part", "Size is not mentioned."],
@@ -329,7 +332,7 @@ export const items = [
         "Nothing would be curious about that, and the text does not say where this part is.",
       ],
     ],
-    "“Curiously enough” and “in reality” prepare a surprise. The surprise is that the darkest part of the shadow comes from the opposite kind of place in the flame.",
+    "“Curiously enough” and “in reality” prepare a surprise. The surprise is that the darkest part of the shadow comes from the opposite type of place in the flame.",
   ),
   item(
     "014",
@@ -345,7 +348,7 @@ export const items = [
       ],
       [
         "much weaker",
-        "The text compares how often earthquakes happen and not how strong they are.",
+        "The text compares how often earthquakes happen rather than how strong they are.",
       ],
       ["much more common", null],
       [
@@ -441,7 +444,7 @@ export const items = [
       ],
       [
         "After five minutes, the group that read the words remembered 33 of them, and the group that recalled them remembered 30.",
-        "This is about learning right away, and it favors the other group.",
+        "This concerns learning immediately, and it favors the other group.",
       ],
       [
         "After one week, both groups remembered fewer words than they had after five minutes.",
@@ -496,7 +499,7 @@ export const items = [
       ],
       [
         "grandmother:",
-        "A colon has to introduce something that explains the first part, and “so” already joins the two sentences.",
+        "A colon must introduce something that explains the first part, and “so” already joins the two sentences.",
       ],
       ["grandmother,", null],
     ],
@@ -545,7 +548,7 @@ export const items = [
     "The box of old photographs [_] on the top shelf of the closet for as long as anyone can remember. Last week, the children finally took it down.",
     "B",
     [
-      ["have sat", "The subject is “box,” and not “photographs.”"],
+      ["have sat", "The subject is “box,” rather than “photographs.”"],
       ["are sitting", "“Are” is plural, and the subject is “box.”"],
       ["has sat", null],
       ["sitting", "“Sitting” alone cannot be the main verb."],
@@ -560,7 +563,7 @@ export const items = [
     [
       ["us", null],
       ["we", "“We” is for the subject of a verb, and here the word follows “of.”"],
-      ["our", "“Our” has to come before a noun."],
+      ["our", "“Our” must come before a noun."],
       [
         "ourselves",
         "This is for people who do something to themselves, but the aunt sends the present.",
@@ -574,7 +577,7 @@ export const items = [
     "In the early 1900s, the botanist George Washington Carver studied how crops change the soil. He [_] farmers to plant peanuts and sweet potatoes in fields where cotton had used up the nitrogen. Many of them followed his advice.",
     "A",
     [
-      ["urges", "The other verbs are in the past, and the text is about the past."],
+      ["urges", "The other verbs are in the past, and the text concerns the past."],
       ["urged", null],
       [
         "has urged",
@@ -626,7 +629,7 @@ export const items = [
     [
       [
         "For example,",
-        "The crowded road is the end of the story and not an example of it.",
+        "The crowded road is the end of the story rather than an example of it.",
       ],
       [
         "In other words,",
@@ -649,7 +652,7 @@ export const items = [
       ["Consequently,", null],
       [
         "Nonetheless,",
-        "A lower price is just what you would expect from a cheaper material.",
+        "A lower price is simply what you would expect from a cheaper material.",
       ],
       ["Likewise,", "The price is not a second case of the same thing."],
       ["Instead,", "The fall in price does not take the place of anything in the text."],
@@ -698,7 +701,7 @@ export const items = [
       ],
       [
         "The welwitschia has two leaves that go on growing for as long as it lives.",
-        "This is about its leaves.",
+        "This concerns its leaves.",
       ],
       ["The welwitschia grows only in the Namib Desert of Angola and Namibia.", null],
       [
@@ -735,7 +738,7 @@ export const items = [
       ],
       [
         "Players of the koto move small bridges under its 13 strings.",
-        "This leaves out the guzheng.",
+        "This omits the guzheng.",
       ],
     ],
     "A similarity has to be true of both. Both have movable bridges that change the pitch.",
@@ -755,7 +758,7 @@ export const items = [
     [
       [
         "In 2011, a team in Italy timed neutrinos that seemed to travel faster than light.",
-        "This gives the first result and not the reason for a second try.",
+        "This gives the first result rather than the reason for a second try.",
       ],
       [
         "The first result went against a basic law of physics, and a cable in the clock system turned out to be loose, so the team measured again.",

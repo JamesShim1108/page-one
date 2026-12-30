@@ -80,7 +80,7 @@ export const bank = build("6.3", [
     "commons",
     3,
     "medium",
-    "Any farmer may let cows graze on a village field at no cost. What will probably happen?",
+    "Any farmer may let cows graze on a village field at no cost. What is most likely to happen?",
     [
       [
         "Too few cows graze there, because nobody owns the field.",

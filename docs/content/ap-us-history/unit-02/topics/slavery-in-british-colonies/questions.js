@@ -21,7 +21,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "Colonial leaders believed that enslaved Africans were needed to defend the frontier settlements from attack",
-        "Enslaved Africans were brought to the colonies to work, and defense was not the main reason.",
+        "Enslaved Africans were brought to the colonies to work, and defense was not the primary reason.",
       ],
       [
         "Enslaved Africans could be hired for lower wages than the wages that English servants demanded",
@@ -237,7 +237,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "Planters who were deciding how many enslaved workers to buy for their plantations",
-        "The author describes the cruelty of the trade and not the needs of planters.",
+        "The author describes the cruelty of the trade rather than the needs of planters.",
       ],
     ],
     why: "Equiano published his narrative in London during the campaign to end the slave trade, and he describes the trade's cruelty to move his readers.",
@@ -291,7 +291,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "The encomienda system, which gave Spanish colonists the labor of Native villages",
-        "The excerpt describes Africans on a ship and not Native villages under the Spanish.",
+        "The excerpt describes Africans on a ship rather than Native villages under the Spanish.",
       ],
     ],
     why: "The excerpt describes a captive's voyage on a slave ship, which was a part of the Atlantic slave trade.",

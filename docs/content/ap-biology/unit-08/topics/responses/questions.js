@@ -16,7 +16,7 @@ export const bank = build("8.1", [
     "respond",
     1,
     "easy",
-    "A plant in a window bends toward the light. What is this an example of?",
+    "A plant in a window bends toward the light. Of which concept is this an example?",
     [
       ["Communication between plants", "No other plant is involved."],
       ["A response to the environment", null],
@@ -36,7 +36,7 @@ export const bank = build("8.1", [
     "easy",
     "A skunk with bold black and white stripes is left alone by most predators. What do the stripes do?",
     [
-      ["They keep the skunk warm.", "Nothing here is about temperature."],
+      ["They keep the skunk warm.", "Nothing here concerns temperature."],
       ["They hide the skunk in grass.", "Bold stripes are easy to see."],
       ["They help the skunk to see at night.", "Stripes on fur do not affect sight."],
       ["They act as a warning signal.", null],
@@ -56,7 +56,7 @@ export const bank = build("8.1", [
         "Fish in schools never compete with one another.",
         "They still compete for food and mates.",
       ],
-      ["It makes them easier to see.", "This would be a cost and not a reason."],
+      ["It makes them easier to see.", "This would be a cost rather than a reason."],
       [
         "Each fish wants to help its species.",
         "Animals do not act for the good of a species.",
@@ -73,7 +73,7 @@ export const bank = build("8.1", [
     "What is the independent variable in this experiment?",
     [
       ["The number of woodlice on each side of the box", "This is what was measured."],
-      ["The kind of animal", "All of them were woodlice."],
+      ["The type of animal", "All of them were woodlice."],
       ["The moisture on each side of the box", null],
       ["The temperature of the room", "This was kept the same."],
     ],
@@ -120,7 +120,7 @@ export const bank = build("8.1", [
     "together",
     1,
     "medium",
-    "A ground squirrel gives a loud call when it sees a hawk. The call draws attention to the caller. Why might such calls have evolved?",
+    "A ground squirrel produces a loud alarm call when it sees a hawk. The call draws attention to the caller. Why might such calls have evolved?",
     [
       [
         "The caller does not know that the hawk is there.",
@@ -149,7 +149,7 @@ export const bank = build("8.1", [
       ["Plants that cannot make the chemicals produce fewer seeds.", null],
       [
         "Plants with no caterpillars release no chemicals.",
-        "This shows when they are released and not whether they help.",
+        "This shows when they are released rather than whether they help.",
       ],
       [
         "Caterpillars eat more on plants that release the chemicals.",
@@ -162,7 +162,7 @@ export const bank = build("8.1", [
     ],
     "B",
     "Seeds are a measure of fitness. If plants without the signal leave fewer, the signal helps.",
-    "Look for the result that measures reproductive success.",
+    "Identify the result that measures reproductive success.",
   ),
   question(
     "respond",

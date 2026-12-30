@@ -14,7 +14,7 @@ export const bank = build("8.4", [
     ],
     "A",
     "A₁v₁ = A₂v₂: 6(3) = 2v₂, so v₂ = 9 m/s.",
-    "The product of area and speed stays the same.",
+    "The product of area and speed remains the same.",
   ),
   question(
     "continuity",
@@ -40,11 +40,11 @@ export const bank = build("8.4", [
       ["The speed is greater, and the pressure is lower.", null],
       [
         "The speed is smaller, and the pressure is greater.",
-        "The water has to be faster in the narrow part.",
+        "The water must be faster in the narrow part.",
       ],
       [
         "The speed is greater, and the pressure is the same.",
-        "Something has to speed the water up: a difference in pressure.",
+        "Something must speed the water up: a difference in pressure.",
       ],
       [
         "The speed is greater, and the pressure is greater.",
@@ -62,7 +62,7 @@ export const bank = build("8.4", [
     "A large open tank has a small hole 1.8 m below the surface of the water. How fast does the water leave the hole?",
     [
       ["36 m/s", "This is the square of the speed."],
-      ["4.2 m/s", "This leaves out the 2 in √(2gh)."],
+      ["4.2 m/s", "This omits the 2 in √(2gh)."],
       ["6.0 m/s", null],
       ["18 m/s", "This is gh."],
     ],
@@ -86,7 +86,7 @@ export const bank = build("8.4", [
     ],
     "C",
     "ρgy and ½ρv² are energies for each cubic meter, and the pressure stands for the work.",
-    "Look at the terms ρgy and ½ρv². What do they remind you of?",
+    "Consider the terms ρgy and ½ρv². What do they remind you of?",
   ),
   question(
     "bernoulli",
@@ -96,7 +96,7 @@ export const bank = build("8.4", [
     [
       ["62,000 Pa", "The pressure is lower where the water is faster."],
       ["38,000 Pa", null],
-      ["25,000 Pa", "This leaves out the ½ in ½ρv²."],
+      ["25,000 Pa", "This omits the ½ in ½ρv²."],
       [
         "48,000 Pa",
         "This uses the difference of the speeds without squares. Compare v² for each part.",
@@ -114,7 +114,7 @@ export const bank = build("8.4", [
     [
       [
         "From the upper one, because the water falls farther after it leaves",
-        "The question is about the speed at the hole.",
+        "The question concerns the speed at the hole.",
       ],
       [
         "From both at the same speed, because the tank is one container",

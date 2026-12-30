@@ -28,7 +28,7 @@ export const bank = build("2.10", [
     ],
     "A",
     "A justice does not depend on voters or on the other branches to keep the seat.",
-    "Ask what a judge has to fear after an unpopular ruling.",
+    "Determine what a judge has to fear after an unpopular ruling.",
   ),
   question(
     "debate",
@@ -64,7 +64,7 @@ export const bank = build("2.10", [
     "debate",
     3,
     "medium",
-    "Which claim do the data best support?",
+    "Which of the following claims do the data best support?",
     [
       [
         "Justices were more fair after 1970 than they were before.",
@@ -89,7 +89,7 @@ export const bank = build("2.10", [
     "tenure",
     5,
     "medium",
-    "Which statement would a supporter of life tenure most likely make?",
+    "Which of the following statements would a supporter of life tenure most likely make?",
     [
       [
         "Judges should reflect the results of the last election.",
@@ -107,7 +107,7 @@ export const bank = build("2.10", [
     ],
     "A",
     "Rights matter most to those whom the majority does not like.",
-    "Think about whom an independent judge can defend.",
+    "Consider whom an independent judge can defend.",
   ),
   question(
     "debate",
@@ -149,7 +149,7 @@ export const bank = build("2.10", [
     ],
     "A",
     "Those words have been read to mean life tenure, so many believe that a change would take an amendment.",
-    "Look for the text that deals with how long judges serve.",
+    "Identify the text that deals with how long judges serve.",
   ),
   question(
     "legitimacy",
@@ -167,6 +167,6 @@ export const bank = build("2.10", [
     ],
     "C",
     "A careful step is easier for a divided public to accept.",
-    "Ask what the Court could lose by moving too fast.",
+    "Determine what the Court could lose by moving too fast.",
   ),
 ]);

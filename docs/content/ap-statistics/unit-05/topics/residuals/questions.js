@@ -28,7 +28,7 @@ export const bank = build("5.4", [
     "sign",
     4,
     "easy",
-    "A point has a residual of −5. What does this tell you?",
+    "A point has a residual of −5. What does this indicate?",
     [
       ["The point is above the line", "Points above the line have positive residuals."],
       ["The model predicted too low a value", "It predicted too high a value."],
@@ -63,7 +63,7 @@ export const bank = build("5.4", [
       ["−30", "This is the negative of the prediction."],
       ["2", "This subtracts in the wrong order."],
       ["−2", null],
-      ["10", "This subtracts 3(6) = 18 and leaves out the 12."],
+      ["10", "This subtracts 3(6) = 18 and omits the 12."],
     ],
     "A",
     "The prediction is 12 + 3(6) = 30, and 28 − 30 = −2.",
@@ -85,7 +85,7 @@ export const bank = build("5.4", [
       ],
       [
         "Neither, because both have the same number of points",
-        "The number of points does not matter here.",
+        "The number of points is not relevant here.",
       ],
       ["Plot B, because the points form a curve", null],
     ],
@@ -98,11 +98,11 @@ export const bank = build("5.4", [
     "sign",
     4,
     "medium",
-    "In a model of the weight of dogs, a beagle has a residual of 4 pounds. Which statement is correct?",
+    "In a model of the weight of dogs, a beagle has a residual of 4 pounds. Which of the following statements is correct?",
     [
       ["The beagle weighs 4 pounds", "The residual is a difference."],
       ["The beagle weighs 4 pounds more than predicted", null],
-      ["The model is wrong for every beagle by 4 pounds", "It is about this one dog."],
+      ["The model is wrong for every beagle by 4 pounds", "It concerns this one dog."],
       [
         "The beagle weighs 4 pounds less than predicted",
         "A positive residual means more.",

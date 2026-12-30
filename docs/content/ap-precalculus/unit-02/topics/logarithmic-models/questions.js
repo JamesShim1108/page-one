@@ -193,7 +193,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "A researcher finds that each time the number of practice sessions doubles, a test score rises by about 4 points. Which kind of model is most appropriate, and why?",
+        "A researcher finds that each time the number of practice sessions doubles, a test score rises by about 4 points. Which type of model is most appropriate, and why?",
       choices: [
         "Exponential, because the score grows faster with more practice",
         "Logarithmic, because equal increases in score come from doubling the input",
@@ -211,7 +211,7 @@ export const bank = {
         "Nothing in the description suggests a maximum.",
       ],
       nearMissIndex: 2,
-      distinguisher: "Ask which variable changes multiplicatively.",
+      distinguisher: "Determine which variable changes multiplicatively.",
     },
     {
       id: "precalculus-2-14-q10",
