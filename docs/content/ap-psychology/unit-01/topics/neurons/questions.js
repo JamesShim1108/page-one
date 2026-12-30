@@ -186,7 +186,7 @@ export const bank = build("1.3", [
     "drugs",
     1,
     "hard",
-    "After months of daily use, Sam needs three cups of coffee to feel as alert as one cup used to make him. On a day without coffee, he gets a headache. Which two concepts are shown, in order?",
+    "After months of daily use, Sam needs three cups of coffee to feel as alert as one cup used to make him. On a day without coffee, he develops a headache. Which two concepts are shown, in order?",
     [
       [
         "Withdrawal, then tolerance",

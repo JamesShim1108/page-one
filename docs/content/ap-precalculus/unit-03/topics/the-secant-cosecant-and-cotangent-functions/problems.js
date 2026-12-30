@@ -521,7 +521,7 @@ export const problems = [
             ask.number("θ =", piText(angle)),
           ),
           part(
-            "As θ gets closer to 0 from the positive side, what happens to cot θ? Write ∞ or −∞.",
+            "As θ approaches 0 from the positive side, what happens to cot θ? Write ∞ or −∞.",
             ask.limit("cot θ →", "∞"),
           ),
         ],

@@ -115,7 +115,7 @@ export const bank = build("1.1", [
     "four-ideals",
     1,
     "medium",
-    "A town’s residents agree to pay taxes and follow building rules. In return, the town provides fire protection and safe streets. Which ideal does this show?",
+    "A town’s residents agree to pay taxes and follow building rules. In return, the town provides fire protection and safe streets. Which ideal does this illustrate?",
     [
       ["Social contract", null],
       [

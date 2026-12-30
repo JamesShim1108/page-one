@@ -120,7 +120,7 @@ export const bank = build("6.4", [
     "code",
     6,
     "medium",
-    "A human gene is put into a bacterium, and the bacterium makes the human protein. What does this support?",
+    "A human gene is inserted into a bacterium, and the bacterium makes the human protein. What does this support?",
     [
       [
         "Humans evolved from modern bacteria.",

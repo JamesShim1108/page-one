@@ -166,7 +166,7 @@ export const bank = build("7.3", [
     "build",
     7,
     "medium",
-    "“It is not the critic who counts; not the man who points out how the strong man stumbles.” What does the semicolon do here?",
+    "“It is not the critic who counts; not the man who points out how the strong man stumbles.” What is the function of the semicolon here?",
     [
       ["It adds a second blow while the first is still in the air.", null],
       [
@@ -206,7 +206,7 @@ export const bank = build("7.3", [
     ],
     "A",
     "Quotation marks around a single word can hold it at a distance, as if with tongs. Use this rarely, because it can sound like a sneer.",
-    "Where do you hear a raised eyebrow?",
+    "Which word expresses doubt?",
   ),
   question(
     "fix",

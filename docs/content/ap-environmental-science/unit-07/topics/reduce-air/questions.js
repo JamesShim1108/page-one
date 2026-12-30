@@ -135,7 +135,7 @@ export const bank = build("7.6", [
     "plants",
     7,
     "hard",
-    "The plant installs both devices, and its owner says, “Now our plant does not affect the climate.” What do the data show?",
+    "The plant installs both devices, and its owner says, “Now our plant does not affect the climate.” What do the data demonstrate?",
     [
       ["The owner is incorrect, because CO₂ has not changed.", null],
       [

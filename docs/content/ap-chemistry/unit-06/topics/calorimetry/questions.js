@@ -38,7 +38,7 @@ export const bank = build("6.4", [
     "mixing",
     5,
     "medium",
-    "A hot piece of metal is put into 80.0 g of water, and the water warms from 20.0 to 25.0°C. How much heat did the metal lose? (c of water = 4.18 J/(g·°C))",
+    "A hot piece of metal is placed in 80.0 g of water, and the water warms from 20.0 to 25.0°C. How much heat did the metal lose? (c of water = 4.18 J/(g·°C))",
     [
       ["1,670 J", null],
       ["335 J", "Multiply by the change in temperature."],

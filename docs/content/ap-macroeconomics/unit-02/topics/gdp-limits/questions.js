@@ -104,7 +104,7 @@ export const bank = build("2.2", [
     "welfare",
     1,
     "medium",
-    "Two countries have the same real GDP per capita. In one, a tenth of the families receive nearly all of the income. Which limit of GDP does this show?",
+    "Two countries have the same real GDP per capita. In one, a tenth of the families receive nearly all of the income. Which limit of GDP does this illustrate?",
     [
       ["It omits services.", "Services are part of GDP."],
       ["It says nothing about how income is shared.", null],

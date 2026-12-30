@@ -98,7 +98,7 @@ export const bank = build("1.3", [
     "brutus-1",
     1,
     "medium",
-    "Which two clauses did Brutus say would let the national government overpower the states?",
+    "Which two clauses did Brutus say would allow the national government to overpower the states?",
     [
       [
         "The Commerce Clause and the Equal Protection Clause",

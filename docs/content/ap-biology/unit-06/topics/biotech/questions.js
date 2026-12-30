@@ -203,7 +203,7 @@ export const bank = build("6.8", [
     "bacteria",
     6,
     "hard",
-    "A human gene is put into bacteria so that they will make a human protein. Scientists use a DNA copy made from the mature mRNA and not the gene as it is in the chromosome. Why?",
+    "A human gene is inserted into bacteria so that they will make a human protein. Scientists use a DNA copy made from the mature mRNA and not the gene as it is in the chromosome. Why?",
     [
       ["The gene in the chromosome has no exons.", "It has exons and introns."],
       ["Bacteria can read only RNA.", "They transcribe DNA, as other cells do."],

@@ -152,7 +152,7 @@ export const bank = build("3.8", [
     "how-likely",
     3,
     "hard",
-    "Two tests of H₀: p = 0.50 use the same α and the same sample size. Test A will be used where p is really 0.55, and Test B where p is really 0.70. Which has more power?",
+    "Two tests of H₀: p = 0.50 use the same α and the same sample size. Test A will be used where p is actually 0.55, and Test B where p is actually 0.70. Which has more power?",
     [
       [
         "Test A, because 0.55 is closer to the null value",

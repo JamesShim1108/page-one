@@ -17,7 +17,7 @@ export const bank = build("5.5", [
     "methods",
     1,
     "easy",
-    "About what share of the freshwater that people use in the world goes to agriculture?",
+    "About what share of the freshwater that people use in the world is used for agriculture?",
     [
       ["5%", "This concerns the share of water that a drip system loses."],
       ["70%", null],

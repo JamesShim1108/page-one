@@ -33,7 +33,7 @@ export const bank = build("1.2", [
     "three-models",
     1,
     "easy",
-    "Residents of a town gather to debate and vote on the budget themselves. Which model does this show?",
+    "Residents of a town gather to debate and vote on the budget themselves. Which model does this illustrate?",
     [
       ["Elite", "Many people decide here, not a few."],
       ["Pluralist", "No organized groups are mentioned."],

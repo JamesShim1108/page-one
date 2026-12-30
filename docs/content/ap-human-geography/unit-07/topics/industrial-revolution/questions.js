@@ -114,7 +114,7 @@ export const bank = build("7.1", [
     "empire",
     5,
     "hard",
-    "In 1750, India was a leading maker of cotton cloth. By 1850, it mostly sold raw cotton and bought British cloth. What does this change show?",
+    "In 1750, India was a leading maker of cotton cloth. By 1850, it mostly sold raw cotton and bought British cloth. What does this change demonstrate?",
     [
       [
         "India had run out of people who could weave",

@@ -132,7 +132,7 @@ export const bank = build("7.2", [
     ],
     "A",
     "The first half raises the possibility of fear. The second half is short, and it answers at once.",
-    "What picture does the word “shrink” put in your mind before he rejects it?",
+    "What image does the word “shrink” create before he rejects it?",
     k,
   ),
   question(

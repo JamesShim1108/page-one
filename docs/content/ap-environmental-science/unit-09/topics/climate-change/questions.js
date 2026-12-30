@@ -138,7 +138,7 @@ export const bank = build("9.5", [
     "feedback",
     4,
     "hard",
-    "A student wants to model how ice affects warming. She puts two trays under equal lamps, one lined with white paper and one with black paper, and measures the temperature. Which of the following claims does this test?",
+    "A student wants to model how ice affects warming. She places two trays under identical lamps, one lined with white paper and one with black paper, and measures the temperature. Which of the following claims does this test?",
     [
       ["Dark surfaces warm more than light ones.", null],
       ["Carbon dioxide traps heat.", "Both trays have the same air."],

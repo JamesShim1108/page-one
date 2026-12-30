@@ -161,7 +161,7 @@ export const bank = build("2.2", [
     ],
     "C",
     "Regular lines would sound safe. These swell and shrink like gusts, and like the thoughts of someone lying awake.",
-    "What would even lines make you feel?",
+    "What feeling would even lines create?",
     storm,
   ),
   question(

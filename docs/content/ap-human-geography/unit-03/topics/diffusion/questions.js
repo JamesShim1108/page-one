@@ -50,7 +50,7 @@ export const bank = build("3.4", [
     "decide",
     1,
     "medium",
-    "A pizza chain in Japan offers toppings such as squid and seaweed. Which type of diffusion does this show?",
+    "A pizza chain in Japan offers toppings such as squid and seaweed. Which type of diffusion does this illustrate?",
     [
       ["Relocation", "The chain spread, and its founders did not settle there."],
       ["Reverse hierarchical", "It did not rise from small towns to large cities."],

@@ -97,7 +97,7 @@ export const bank = build("6.5", [
     "measure",
     2,
     "medium",
-    "What share of income goes to the poorest 80% of households in country L?",
+    "What share of income is received by the poorest 80% of households in country L?",
     [
       ["About 40%", null],
       ["About 70%", "This is country K."],

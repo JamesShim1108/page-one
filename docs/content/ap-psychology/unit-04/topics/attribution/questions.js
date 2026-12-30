@@ -70,7 +70,7 @@ export const bank = build("4.1", [
     "biases",
     1,
     "medium",
-    "A soccer player says, “We won on Saturday because I trained hard. We lost on Sunday because the field was wet.” Which bias does this show best?",
+    "A soccer player says, “We won on Saturday because I trained hard. We lost on Sunday because the field was wet.” Which bias does this illustrate best?",
     [
       [
         "The actor/observer bias",

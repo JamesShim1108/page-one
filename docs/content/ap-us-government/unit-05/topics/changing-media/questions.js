@@ -120,7 +120,7 @@ export const bank = build("5.13", [
     "echo",
     1,
     "medium",
-    "Which is the most likely effect when people get news only from outlets that share their ideology?",
+    "Which is the most likely effect when people obtain news only from outlets that share their ideology?",
     [
       ["They become more likely to change parties.", "They hear few reasons to do so."],
       [

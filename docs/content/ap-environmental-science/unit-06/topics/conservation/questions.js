@@ -141,7 +141,7 @@ export const bank = build("6.13", [
     "math",
     6,
     "hard",
-    "A car that goes 10 km on each liter of gasoline is replaced by one that goes 20 km. Each year, the driver travels 16,000 km. How much gasoline is saved?",
+    "A car that travels 10 km per liter of gasoline is replaced by one that travels 20 km per liter. Each year, the driver travels 16,000 km. How much gasoline is saved?",
     [
       ["800 L", null],
       ["1,600 L", "This is what the old car uses."],

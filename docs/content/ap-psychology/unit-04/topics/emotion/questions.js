@@ -97,7 +97,7 @@ export const bank = build("4.7", [
     "body-and-mind",
     1,
     "medium",
-    "After running up the stairs, Sol’s heart is beating fast. He sees a friend smiling at him and decides that he must be excited to see her. Which idea does this show?",
+    "After running up the stairs, Sol’s heart is beating fast. He sees a friend smiling at him and decides that he must be excited to see her. Which idea does this illustrate?",
     [
       ["An emotion depends on a bodily reaction and on how a person labels it.", null],
       [

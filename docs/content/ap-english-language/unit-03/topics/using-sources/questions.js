@@ -159,7 +159,7 @@ export const bank = build("3.3", [
     "conversation",
     3,
     "medium",
-    "Muir quotes the supporters of the dam. What does this let him do?",
+    "Muir quotes the supporters of the dam. What does this allow him to accomplish?",
     [
       ["Answer their claim about beauty directly", null],
       [

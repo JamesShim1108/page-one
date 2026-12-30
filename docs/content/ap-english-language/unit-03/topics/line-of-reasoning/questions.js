@@ -49,7 +49,7 @@ export const bank = build("3.1", [
     "two-orders",
     5,
     "easy",
-    "A writer describes three towns that were flooded and only then says that nobody should build on low land. How is this argument ordered?",
+    "A writer describes three towns that were flooded and only then says that no one should build on low land. How is this argument ordered?",
     [
       ["From evidence to thesis", null],
       [

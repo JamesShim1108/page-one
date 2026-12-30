@@ -101,7 +101,7 @@ export const bank = build("9.1", [
     "matter",
     3,
     "medium",
-    "Which list goes from the lowest entropy to the highest at 25°C, for 1 mol of each?",
+    "Which list is ordered from the lowest entropy to the highest at 25°C, for 1 mol of each?",
     [
       ["Br₂(g), Br₂(l), I₂(s)", "This is from highest to lowest."],
       ["Br₂(l), I₂(s), Br₂(g)", "A solid usually comes before a liquid."],

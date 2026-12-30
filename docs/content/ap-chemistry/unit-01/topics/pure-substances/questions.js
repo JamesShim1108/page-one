@@ -71,7 +71,7 @@ export const bank = build("1.3", [
     "empirical-formula",
     5,
     "medium",
-    "After dividing by the smallest number of moles, a student gets P 1.00 and O 2.50. What is the empirical formula?",
+    "After dividing by the smallest number of moles, a student obtains P 1.00 and O 2.50. What is the empirical formula?",
     [
       ["PO₂", "This rounds 2.50 down."],
       ["P₂O₅", null],

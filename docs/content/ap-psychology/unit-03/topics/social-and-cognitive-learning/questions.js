@@ -111,7 +111,7 @@ export const bank = build("3.9", [
     "cognitive-learning",
     2,
     "medium",
-    "In the study in the table, why is the group that never got food important?",
+    "In the study in the table, why is the group that never received food important?",
     [
       ["It shows how rats behave when no reward is ever given.", null],
       [

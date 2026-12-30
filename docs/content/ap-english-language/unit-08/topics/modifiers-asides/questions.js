@@ -29,7 +29,7 @@ export const bank = build("8.3", [
     "place",
     8,
     "easy",
-    "What is wrong with sentence 2 of the draft?",
+    "What is the main error in sentence 2 of the draft?",
     [
       ["It is in the wrong order in the paragraph.", "It follows sentence 1 well."],
       ["It uses the word “trusted” about a boat.", "This is an ordinary use."],

@@ -61,7 +61,7 @@ export const bank = build("5.2", [
     "ties",
     5,
     "medium",
-    "Lincoln writes, “one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish.” What does the parallel structure do?",
+    "Lincoln writes, “one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish.” What does the parallel structure accomplish?",
     [
       [
         "It shows that both sides wanted the war and were equally to blame for it.",

@@ -104,7 +104,7 @@ export const bank = build("6.11", [
     "source",
     5,
     "medium",
-    "What do the data show about hydrogen from natural gas?",
+    "What do the data demonstrate about hydrogen from natural gas?",
     [
       [
         "The bus releases more from its exhaust than a diesel bus does.",

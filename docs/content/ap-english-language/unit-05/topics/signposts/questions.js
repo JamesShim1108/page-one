@@ -163,7 +163,7 @@ export const bank = build("5.3", [
     "relations",
     5,
     "hard",
-    "A student says, “This writer uses transitions well because there are so many of them.” What is wrong with this comment?",
+    "A student says, “This writer uses transitions well because there are so many of them.” What is the flaw in this comment?",
     [
       ["There are no transitions in the draft.", "There are several."],
       [

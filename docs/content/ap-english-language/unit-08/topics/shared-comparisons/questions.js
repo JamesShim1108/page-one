@@ -25,7 +25,7 @@ export const bank = build("8.1", [
       ],
     ],
     "A",
-    "A comparison carries the reader from something known to something new. If the first thing is not known, nobody can get on board.",
+    "A comparison carries the reader from something known to something new. If the first thing is not known, no reader can follow it.",
     "What would happen if you compared the moon with a fruit that your reader had never seen?",
   ),
   question(
@@ -79,7 +79,7 @@ export const bank = build("8.1", [
     "sideways",
     1,
     "medium",
-    "What does the ax stand for in Franklin’s comparison?",
+    "What does the ax represent in Franklin’s comparison?",
     [
       [
         "the tools that a young printer needs in order to run his shop",
@@ -147,7 +147,7 @@ export const bank = build("8.1", [
     ],
     "C",
     "A listener who does not know what soil needs is not likely to know what a mollisol is. The comparison has no familiar end to hold on to.",
-    "Which words in C would you have to look up?",
+    "Which words in C might require a dictionary?",
     s,
   ),
   question(

@@ -86,7 +86,7 @@ export const bank = build("7.1", [
     "which",
     3,
     "medium",
-    "A block hangs at rest from a vertical spring. It is pulled down a little and let go. Around which position does it oscillate?",
+    "A block hangs at rest from a vertical spring. It is pulled down slightly and released. Around which position does it oscillate?",
     [
       [
         "The position where the spring is relaxed",
@@ -125,7 +125,7 @@ export const bank = build("7.1", [
     "which",
     3,
     "hard",
-    "A pendulum is pulled aside to 80° and let go. Why is its motion not simple harmonic?",
+    "A pendulum is pulled aside to 80° and released. Why is its motion not simple harmonic?",
     [
       ["It does not repeat its motion.", "Without friction it does repeat."],
       ["It has no equilibrium position.", "Its lowest point is the equilibrium."],

@@ -61,7 +61,7 @@ export const bank = build("3.4", [
     "piagets-stages",
     1,
     "medium",
-    "During a phone call, Grandma asks four-year-old Max whether he is wearing a hat. Max nods. Which characteristic of Piaget’s preoperational stage does this show?",
+    "During a phone call, Grandma asks four-year-old Max whether he is wearing a hat. Max nods. Which characteristic of Piaget’s preoperational stage does this illustrate?",
     [
       ["Animism", "Max does not say that an object has feelings."],
       ["Egocentrism", null],
@@ -76,7 +76,7 @@ export const bank = build("3.4", [
     "schemas",
     1,
     "medium",
-    "Priya thought that all birds could fly. After reading about penguins, she decides that some birds cannot. Which process does this show?",
+    "Priya thought that all birds could fly. After reading about penguins, she decides that some birds cannot. Which process does this illustrate?",
     [
       [
         "Assimilation",

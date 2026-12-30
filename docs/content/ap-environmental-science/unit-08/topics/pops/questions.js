@@ -97,7 +97,7 @@ export const bank = build("8.7", [
     "examples",
     5,
     "medium",
-    "What do the data show about PCBs after the ban?",
+    "What do the data demonstrate about PCBs after the ban?",
     [
       ["They disappeared within ten years.", "They fell by about half in ten years."],
       ["They fell slowly over decades.", null],

@@ -164,7 +164,7 @@ export const bank = build("3.2", [
     "infancy",
     1,
     "hard",
-    "A farmer is the first moving thing that newly hatched geese see, and they follow her everywhere. Hatchlings that first see a person after three days do not. What do these facts show together?",
+    "A farmer is the first moving thing that newly hatched geese see, and they follow her everywhere. Hatchlings that first see a person after three days do not. What do these facts demonstrate together?",
     [
       ["Geese learn best when they are rewarded with food.", "No reward is mentioned."],
       ["Imprinting has a short critical period.", null],

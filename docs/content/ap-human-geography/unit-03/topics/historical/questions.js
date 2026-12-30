@@ -86,7 +86,7 @@ export const bank = build("3.5", [
     "exchange",
     1,
     "medium",
-    "A government once put Indigenous children in schools where they were punished for using their own language. What was the main cultural effect?",
+    "A government once placed Indigenous children in schools where they were punished for using their own language. What was the main cultural effect?",
     [
       ["Many families stopped passing on the language.", null],
       ["The language spread to other countries.", "It was being pushed out."],

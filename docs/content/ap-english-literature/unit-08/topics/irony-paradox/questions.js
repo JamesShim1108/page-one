@@ -108,7 +108,7 @@ export const bank = build("8.2", [
     "both",
     3,
     "medium",
-    "The speaker stands “as a rebel fronts a king in state,” but “with not a shred / Of terror, malice, not a word of jeer.” How does this go against what we expect of a rebel?",
+    "The speaker stands “as a rebel fronts a king in state,” but “with not a shred / Of terror, malice, not a word of jeer.” How does this contradict what we expect of a rebel?",
     [
       [
         "We expect a rebel to be a king himself, and he is not.",

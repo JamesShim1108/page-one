@@ -153,7 +153,7 @@ export const bank = build("8.3", [
     "graph",
     4,
     "hard",
-    "A scientist plots a population of bacteria that goes from 100 to 100,000,000. Why might she use a log scale on the y-axis?",
+    "A scientist plots a population of bacteria that increases from 100 to 100,000,000. Why might she use a log scale on the y-axis?",
     [
       [
         "It makes the population look smaller than it is.",

@@ -9,7 +9,7 @@ export const bank = build("2.2", [
     "jobs",
     3,
     "easy",
-    "“A light-year is about six trillion miles, or far enough to circle Earth 236 million times.” What is this evidence mainly doing?",
+    "“A light-year is about six trillion miles, or far enough to circle Earth 236 million times.” What is the main function of this evidence?",
     [
       ["Clarifying a hard idea", null],
       ["Setting a sad mood", "Nothing in it is sad."],

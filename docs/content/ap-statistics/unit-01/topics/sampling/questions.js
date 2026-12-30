@@ -98,7 +98,7 @@ export const bank = build("1.11", [
     "srs",
     2,
     "medium",
-    "A student numbers 500 names from 1 to 500 and uses a random number generator to get 25 numbers. The number 118 comes up twice. What should the student do?",
+    "A student numbers 500 names from 1 to 500 and uses a random number generator to select 25 numbers. The number 118 appears twice. What should the student do?",
     [
       [
         "Survey person 118 twice, and count both of the answers.",

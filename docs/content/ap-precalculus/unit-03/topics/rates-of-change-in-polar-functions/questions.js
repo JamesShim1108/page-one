@@ -200,7 +200,7 @@ export const bank = {
       difficulty: "Core",
       skill: "describe",
       prompt:
-        "The polar function r = 3 − 2 cos θ changes from decreasing to increasing at θ = 0, and r > 0 for all θ. What does this tell you about the point on the graph with θ = 0?",
+        "The polar function r = 3 − 2 cos θ changes from decreasing to increasing at θ = 0, and r > 0 for all θ. What does this indicate about the point on the graph with θ = 0?",
       choices: [
         "It is relatively farthest from the origin.",
         "It is relatively closest to the origin.",
@@ -227,7 +227,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "For r = 2 + 2 cos θ, a student uses the average rate of change of r over 0 ≤ θ ≤ π/2 to estimate r at θ = π/4 and gets 3. Which of the following is the best statement about the estimate?",
+        "For r = 2 + 2 cos θ, a student uses the average rate of change of r over 0 ≤ θ ≤ π/2 to estimate r at θ = π/4 and obtains 3. Which of the following is the best statement about the estimate?",
       choices: [
         "It is exact, because the average rate of change gives the rate at every θ.",
         "It is incorrect, because an average rate of change cannot be used to estimate values.",

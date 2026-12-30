@@ -47,7 +47,7 @@ export const bank = build("3.11", [
     "three-regions",
     4,
     "easy",
-    "Which list goes from the lowest energy to the highest?",
+    "Which list is ordered from the lowest energy to the highest?",
     [
       [
         "Vibration, rotation, electronic transition",

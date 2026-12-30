@@ -65,7 +65,7 @@ export const bank = build("5.3", [
     "theory",
     3,
     "medium",
-    "According to the quantity theory, a central bank that wants steady prices should let the money supply grow at what rate?",
+    "According to the quantity theory, a central bank that wants steady prices should allow the money supply to grow at what rate?",
     [
       ["0%", "With growing output, prices would fall."],
       ["As fast as possible", "This causes inflation."],

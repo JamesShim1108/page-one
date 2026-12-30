@@ -142,7 +142,7 @@ export const bank = build("1.3", [
     "use",
     4,
     "medium",
-    "A new kiln lets a pottery fire vases twice as fast. It does not help with bowls. What happens to the PPC?",
+    "A new kiln enables a pottery to fire vases twice as fast. It does not help with bowls. What happens to the PPC?",
     [
       [
         "It shifts out by the same distance everywhere.",

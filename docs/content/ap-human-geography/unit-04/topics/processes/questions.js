@@ -91,7 +91,7 @@ export const bank = build("4.2", [
     "after",
     1,
     "medium",
-    "In 1991, the Soviet Union broke up into 15 independent states. Which process does this show?",
+    "In 1991, the Soviet Union broke up into 15 independent states. Which process does this illustrate?",
     [
       [
         "Imperialism by a stronger neighbor",

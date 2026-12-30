@@ -71,7 +71,7 @@ export const bank = build("2.7", [
     "false-memories",
     1,
     "medium",
-    "Joel tells a story about his cousin’s fishing trip. He is certain that his cousin told it to him, but he actually saw it in a movie. Which concept does this show?",
+    "Joel tells a story about his cousin’s fishing trip. He is certain that his cousin told it to him, but he actually saw it in a movie. Which concept does this illustrate?",
     [
       ["Imagination inflation", "He did not become confident by imagining the event."],
       ["Source amnesia", null],
@@ -205,7 +205,7 @@ export const bank = build("2.7", [
     "false-memories",
     1,
     "hard",
-    "Participants who spent a minute picturing themselves getting lost in a store as children later became more confident that it had really happened. Which concept does this show?",
+    "Participants who spent a minute picturing themselves getting lost in a store as children later became more confident that it had really happened. Which concept does this illustrate?",
     [
       [
         "Repression",

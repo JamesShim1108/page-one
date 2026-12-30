@@ -101,7 +101,7 @@ export const bank = build("5.11", [
     "access",
     2,
     "medium",
-    "A city grows outward, and houses cover the best farmland around it. Which challenge does this show?",
+    "A city grows outward, and houses cover the best farmland around it. Which challenge does this illustrate?",
     [
       ["Growth of aquaculture on the coast", "This concerns fish."],
       ["Land lost to suburbanization", null],

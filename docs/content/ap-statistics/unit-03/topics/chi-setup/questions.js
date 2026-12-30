@@ -62,7 +62,7 @@ export const bank = build("3.14", [
     "which-test",
     2,
     "medium",
-    "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she gets to work. Which null hypothesis fits?",
+    "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she commutes to work. Which null hypothesis is appropriate?",
     [
       [
         "There is no association between age and way of getting to work.",

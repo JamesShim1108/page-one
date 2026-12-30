@@ -89,7 +89,7 @@ export const bank = build("4.4", [
     "test",
     2,
     "medium",
-    "What do the data show about the collision?",
+    "What do the data demonstrate about the collision?",
     [
       [
         "Momentum is not conserved, and the collision is inelastic.",

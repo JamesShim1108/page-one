@@ -115,7 +115,7 @@ export const bank = build("6.8", [
     "effects",
     5,
     "medium",
-    "What do the data show about the panels?",
+    "What do the data demonstrate about the panels?",
     [
       ["They make the most in December.", "December has the least."],
       ["They make the same amount all year.", "The amount goes from 10 to 26 kWh a day."],

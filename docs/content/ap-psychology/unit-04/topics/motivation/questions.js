@@ -135,7 +135,7 @@ export const bank = build("4.6", [
     "arousal",
     1,
     "medium",
-    "Vic quits hobbies as soon as they feel familiar, and he says that quiet weekends drive him crazy. Which part of sensation seeking does this show best?",
+    "Vic quits hobbies as soon as they feel familiar, and he says that quiet weekends drive him crazy. Which part of sensation seeking does this illustrate best?",
     [
       ["Boredom susceptibility", null],
       ["Disinhibition", "This is acting without holding back, often in social settings."],

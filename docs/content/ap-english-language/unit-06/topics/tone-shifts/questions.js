@@ -220,7 +220,7 @@ export const bank = build("6.3", [
     "use",
     8,
     "hard",
-    "A writer argues for a new park. The draft is cheerful until the last paragraph, which suddenly says that the council is “a nest of liars.” What is the best advice?",
+    "A writer argues for a new park. The draft is cheerful until the last paragraph, which suddenly claims that the council is “a nest of liars.” What is the best advice?",
     [
       [
         "Keep it, because a shift in tone always makes an argument seem more complex.",

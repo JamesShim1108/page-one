@@ -83,7 +83,7 @@ export const bank = build("2.11", [
     "five-checks",
     1,
     "medium",
-    "After Brown v. Board of Education, many Southern districts kept separate schools for years. Which limit on the Court does this show?",
+    "After Brown v. Board of Education, many Southern districts kept separate schools for years. Which limit on the Court does this illustrate?",
     [
       ["Congress can remove a type of case from the Court.", "Congress did not do this."],
       ["The Court depends on others to carry out its rulings.", null],

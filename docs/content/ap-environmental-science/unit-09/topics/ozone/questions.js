@@ -101,7 +101,7 @@ export const bank = build("9.1", [
     "shield",
     5,
     "medium",
-    "What do the data show?",
+    "What do the data demonstrate?",
     [
       [
         "Regions with more ozone have more skin cancer.",

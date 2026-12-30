@@ -69,7 +69,7 @@ export const bank = build("5.5", [
     "absorbed",
     1,
     "medium",
-    "A new party wins 9% of the vote by calling for limits on imports. Four years later, a major party puts the same limits in its platform, and the new party gets 1%. What best explains this?",
+    "A new party wins 9% of the vote by calling for limits on imports. Four years later, a major party includes the same limits in its platform, and the new party receives 1%. What best explains this?",
     [
       [
         "The new party was banned from the ballot by the state.",

@@ -20,7 +20,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "Every other claim and piece of evidence is there to defend it.",
-    "Identify its job, not its place.",
+    "Identify its function, not its position.",
   ),
   question(
     "write-it",
@@ -99,7 +99,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "The claim comes first, then “psychology is a science, and teaching is an art,” and then logic and ethics.",
-    "Label each sentence with its job.",
+    "Label each sentence with its function.",
     james,
   ),
   question(

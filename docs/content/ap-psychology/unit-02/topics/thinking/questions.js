@@ -198,7 +198,7 @@ export const bank = build("2.2", [
     "planning-and-creating",
     1,
     "hard",
-    "Every day after school, Jun lists his assignments, puts them in order, and resists checking his messages until he finishes the first one. Which ability do these behaviors show most directly?",
+    "Every day after school, Jun lists his assignments, arranges them in order, and resists checking his messages until he finishes the first one. Which ability do these behaviors illustrate most directly?",
     [
       ["Executive functions", null],
       ["Functional fixedness", "This is a barrier to creative use of objects."],

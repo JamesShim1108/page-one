@@ -178,7 +178,7 @@ export const bank = build("6.6", [
     "same",
     6,
     "hard",
-    "The nucleus of a frog’s intestinal cell is put into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this demonstrate?",
+    "The nucleus of a frog’s intestinal cell is transferred into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this demonstrate?",
     [
       ["The intestinal cell had lost most of its genes.", "A tadpole needs all of them."],
       [

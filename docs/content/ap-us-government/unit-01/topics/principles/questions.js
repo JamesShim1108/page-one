@@ -10,7 +10,7 @@ export const bank = build("1.6", [
     "two-ideas",
     1,
     "easy",
-    "The president vetoes a bill. Which principle does this show?",
+    "The president vetoes a bill. Which principle does this illustrate?",
     [
       ["Federalism", "This divides power between the nation and the states."],
       ["Popular sovereignty", "This concerns power coming from the people."],

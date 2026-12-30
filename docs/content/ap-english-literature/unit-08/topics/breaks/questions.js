@@ -86,7 +86,7 @@ export const bank = build("8.1", [
     "run",
     3,
     "medium",
-    "“The only other sound’s the sweep / Of easy wind and downy flake.” What does the run-on line do here?",
+    "“The only other sound’s the sweep / Of easy wind and downy flake.” What is the effect of the run-on line here?",
     [
       [
         "It makes us stop for a long time after the word “sweep.”",

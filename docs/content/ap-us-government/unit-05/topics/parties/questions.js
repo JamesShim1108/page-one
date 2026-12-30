@@ -104,7 +104,7 @@ export const bank = build("5.3", [
     "jobs",
     1,
     "medium",
-    "A state party asks a well-known sheriff to run for Congress and offers to help her raise money. Which two functions does this show?",
+    "A state party asks a well-known sheriff to run for Congress and offers to help her raise money. Which two functions does this illustrate?",
     [
       ["Recruiting candidates and managing campaigns", null],
       ["Writing a platform and educating voters", "Neither is in the story."],

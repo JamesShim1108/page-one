@@ -18,7 +18,7 @@ export const bank = build("4.4", [
     "defenses",
     1,
     "easy",
-    "After an argument with his coach, Theo goes home and yells at his younger sister. Which defense mechanism is this?",
+    "After an argument with his coach, Theo returns home and yells at his younger sister. Which defense mechanism is this?",
     [
       ["Projection", "He would have to see his own anger in someone else."],
       ["Displacement", null],
@@ -33,7 +33,7 @@ export const bank = build("4.4", [
     "growth",
     1,
     "easy",
-    "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he show?",
+    "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he demonstrate?",
     [
       ["Unconditional positive regard", null],
       ["Reaction formation", "He is not hiding a feeling behind its opposite."],
@@ -75,7 +75,7 @@ export const bank = build("4.4", [
     "defenses",
     1,
     "medium",
-    "Rosa cannot stand her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
+    "Rosa intensely dislikes her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
     [
       [
         "Denial",
@@ -117,7 +117,7 @@ export const bank = build("4.4", [
     "the-unconscious",
     3,
     "medium",
-    "Two examiners scored the same inkblot answers. What do the results show about this test?",
+    "Two examiners scored the same inkblot answers. What do the results demonstrate about this test?",
     [
       ["It has low reliability, because the scores do not agree.", null],
       [

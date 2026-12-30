@@ -111,7 +111,7 @@ export const bank = build("9.5", [
     "compare",
     7,
     "medium",
-    "A student is writing an essay about Elizabeth’s change of mind. Which scene from earlier in the novel would help the most?",
+    "A student is writing an essay about Elizabeth’s change of mind. Which scene from earlier in the novel would be most useful?",
     [
       [
         "the scene in which the weather keeps Jane at a neighbor’s house for several days",

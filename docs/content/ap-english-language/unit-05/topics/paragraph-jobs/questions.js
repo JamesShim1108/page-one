@@ -30,7 +30,7 @@ export const bank = build("5.1", [
     "In a body paragraph, which type of sentence usually explains how the evidence supports the claim?",
     [
       ["The title", "A title names the essay."],
-      ["The first sentence of the next paragraph", "That one begins a new job."],
+      ["The first sentence of the next paragraph", "That one introduces a new function."],
       ["The quotation", "This is the evidence itself."],
       ["The commentary", null],
     ],
@@ -157,7 +157,7 @@ export const bank = build("5.1", [
     "link",
     6,
     "medium",
-    "The writer wants to add a sentence that ties the paragraph to a thesis about giving students more control over their day. Which would do this best?",
+    "The writer wants to add a sentence that ties the paragraph to a thesis about giving students more control over their day. Which would accomplish this best?",
     [
       [
         "A break that students can use as they choose teaches them to manage their own attention.",
@@ -224,7 +224,7 @@ export const bank = build("5.1", [
       ],
     ],
     "B",
-    "A paragraph should do one job. The price of lunch belongs somewhere else or nowhere.",
+    "A paragraph should serve one purpose. The price of lunch belongs in another paragraph or should be omitted.",
     "Cover sentence 5 and read the paragraph again. Is anything missing?",
     d,
   ),

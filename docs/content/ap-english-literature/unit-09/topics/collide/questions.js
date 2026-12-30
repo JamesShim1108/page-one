@@ -79,7 +79,7 @@ export const bank = build("9.2", [
     "event",
     3,
     "medium",
-    "Put the two halves of the scene together. What is ironic about Hamlet’s decision?",
+    "Consider the two halves of the scene together. What is ironic about Hamlet’s decision?",
     [
       [
         "Hamlet decides to wait, although he has said many times that he does not like to wait.",

@@ -148,7 +148,7 @@ export const bank = build("4.5", [
     "reciprocal",
     1,
     "medium",
-    "A shy teenager avoids parties. As a result, she gets little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
+    "A shy teenager avoids parties. As a result, she has little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
     [
       [
         "Trait theory",

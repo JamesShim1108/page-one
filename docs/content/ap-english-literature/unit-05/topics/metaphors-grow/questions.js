@@ -184,7 +184,7 @@ export const bank = build("5.4", [
     "extend",
     6,
     "hard",
-    "The spider stands on a “promontory,” a point of land, and the soul in “measureless oceans of space.” What does the change of scale do?",
+    "The spider stands on a “promontory,” a point of land, and the soul in “measureless oceans of space.” What does the change of scale accomplish?",
     [
       [
         "It shows that the spider is a good deal larger than the speaker had thought when he first saw it.",

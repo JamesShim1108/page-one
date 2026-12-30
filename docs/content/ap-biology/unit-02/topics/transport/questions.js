@@ -70,7 +70,7 @@ export const bank = build("2.5", [
     "gradients",
     5,
     "medium",
-    "What do the data show about how substance K enters the cells?",
+    "What do the data demonstrate about how substance K enters the cells?",
     [
       [
         "It enters by passive transport, because it moves from high to low.",

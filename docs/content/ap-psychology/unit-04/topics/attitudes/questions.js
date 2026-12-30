@@ -153,7 +153,7 @@ export const bank = build("4.2", [
     "thought-feeling-action",
     1,
     "medium",
-    "Which sequence goes from stereotype to prejudice to discrimination?",
+    "Which sequence correctly progresses from stereotype to prejudice to discrimination?",
     [
       [
         "“Artists are lazy.” Disliking artists. Refusing to rent a room to an artist.",

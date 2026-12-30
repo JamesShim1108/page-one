@@ -118,7 +118,7 @@ export const bank = build("7.12", [
     "test",
     3,
     "medium",
-    "In 1953, researchers put water, methane, ammonia, and hydrogen in a sealed glass system and passed sparks through it. After a week, they found amino acids. What did this test?",
+    "In 1953, researchers placed water, methane, ammonia, and hydrogen in a sealed glass system and passed sparks through it. After a week, they found amino acids. What did this test?",
     [
       ["Whether life can come from nothing", "No living thing was made."],
       [

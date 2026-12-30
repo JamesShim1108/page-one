@@ -44,7 +44,7 @@ export const bank = build("2.1", [
     "know-them",
     2,
     "easy",
-    "A student wants a store owner to put up a bicycle rack. Which reason best fits the owner’s needs?",
+    "A student wants a store owner to put up a bicycle rack. Which reason best addresses the owner’s needs?",
     [
       ["More customers will be able to stop and shop.", null],
       [

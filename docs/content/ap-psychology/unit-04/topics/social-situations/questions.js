@@ -80,7 +80,7 @@ export const bank = build("4.3", [
     "helping",
     3,
     "medium",
-    "Participants in a study heard what they believed was an emergency in the next room. What do the results show best?",
+    "Participants in a study heard what they believed was an emergency in the next room. What do the results demonstrate best?",
     [
       [
         "Social facilitation, because others were present",

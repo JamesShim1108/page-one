@@ -104,7 +104,7 @@ export const bank = build("3.5", [
     ],
     "A",
     "It says what the dress means. The other sentences give facts from the plot.",
-    "Commentary is the part that you could not look up in the book.",
+    "Commentary is the part that cannot be found in the book itself.",
   ),
   question(
     "reasoning",

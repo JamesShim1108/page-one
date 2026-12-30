@@ -95,7 +95,7 @@ export const bank = build("3.4", [
     "derive-arcsine",
     3,
     "hard",
-    "To differentiate y = arcsin x, a student writes sin y = x and gets dy/dx = 1/cos y. Why can cos y be replaced by √(1 − x²) and not by −√(1 − x²)?",
+    "To differentiate y = arcsin x, a student writes sin y = x and obtains dy/dx = 1/cos y. Why can cos y be replaced by √(1 − x²) and not by −√(1 − x²)?",
     [
       ["y is between −π/2 and π/2, where cosine is not negative", null],
       [

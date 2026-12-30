@@ -83,7 +83,7 @@ export const bank = build("3.5", [
     "building-blocks",
     1,
     "medium",
-    "Most people have never encountered the sentence “The purple turtle borrowed my calculator,” yet they understand it. Which property of language does this show?",
+    "Most people have never encountered the sentence “The purple turtle borrowed my calculator,” yet they understand it. Which property of language does this illustrate?",
     [
       ["Language is generative.", null],
       ["Language is inherited.", "The example does not involve genes."],

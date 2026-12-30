@@ -147,7 +147,7 @@ export const bank = build("2.6", [
     "push-back",
     1,
     "hard",
-    "In 1952, the Supreme Court ruled that President Truman could not take over steel mills without a law. Which idea does this best show?",
+    "In 1952, the Supreme Court ruled that President Truman could not take over steel mills without a law. Which idea does this illustrate?",
     [
       ["The Court may command the armed forces in a war.", "It has no such power."],
       ["The president may never act on the economy.", "The ruling did not go this far."],

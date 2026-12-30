@@ -56,7 +56,7 @@ export const bank = build("1.2", [
     "exchange",
     1,
     "easy",
-    "Where does an animal get most of the nitrogen in its proteins?",
+    "From what source does an animal obtain most of the nitrogen in its proteins?",
     [
       [
         "From the air it breathes",

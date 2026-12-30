@@ -122,7 +122,7 @@ export const bank = build("1.8", [
     "gross-and-net",
     4,
     "hard",
-    "To measure productivity, a student puts pond water with algae in a clear bottle and in a dark bottle for one day. In the clear bottle, oxygen rises by 5 mg/L. In the dark bottle, it falls by 3 mg/L. What is the gross productivity, in mg of O₂ per liter per day?",
+    "To measure productivity, a student places pond water with algae in a clear bottle and in a dark bottle for one day. In the clear bottle, oxygen rises by 5 mg/L. In the dark bottle, it falls by 3 mg/L. What is the gross productivity, in mg of O₂ per liter per day?",
     [
       ["2", "This subtracts the two changes."],
       ["5", "This is net productivity, which is what the clear bottle shows."],

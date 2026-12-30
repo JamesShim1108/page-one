@@ -50,7 +50,7 @@ export const bank = build("3.2", [
     "center-spread",
     3,
     "medium",
-    "Sample size goes from 100 to 400, and p remains the same. What happens to the standard deviation of p̂?",
+    "The sample size increases from 100 to 400, and p remains the same. What happens to the standard deviation of p̂?",
     [
       [
         "It becomes one-fourth as large.",

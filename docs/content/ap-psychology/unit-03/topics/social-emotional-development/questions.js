@@ -34,7 +34,7 @@ export const bank = build("3.6", [
     "parenting-attachment",
     1,
     "easy",
-    "A toddler cries when her father leaves, runs to him when he returns, and soon goes back to her blocks. Which attachment style does she show?",
+    "A toddler cries when her father leaves, runs to him when he returns, and soon goes back to her blocks. Which attachment style does she display?",
     [
       ["Secure", null],
       ["Avoidant", "An avoidant child would ignore her father when he returned."],
@@ -155,7 +155,7 @@ export const bank = build("3.6", [
     "psychosocial-stages",
     1,
     "hard",
-    "At 24, Jo has finished college, shares an apartment, changes jobs often, and does not yet feel like a full adult. Jo’s aunt says, “At your age I was married.” Which two concepts does this show?",
+    "At 24, Jo has finished college, shares an apartment, changes jobs often, and does not yet feel like a full adult. Jo’s aunt says, “At your age I was married.” Which two concepts does this illustrate?",
     [
       [
         "Foreclosure and the imaginary audience",

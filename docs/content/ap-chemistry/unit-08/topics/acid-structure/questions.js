@@ -128,7 +128,7 @@ export const bank = build("8.6", [
     "stable",
     4,
     "hard",
-    "Which order goes from the weakest acid to the strongest?",
+    "Which order ranks from the weakest acid to the strongest?",
     [
       ["CH₃COOH, CH₂ClCOOH, CH₂FCOOH", null],
       ["CH₂FCOOH, CH₂ClCOOH, CH₃COOH", "This is from strongest to weakest."],

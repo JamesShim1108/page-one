@@ -114,7 +114,7 @@ export const bank = build("5.1", [
     "reactions",
     1,
     "medium",
-    "A new nurse works long shifts for months. At first she felt alert and worked fast. Lately she is always tired and has had three infections. Which change does this show?",
+    "A new nurse works long shifts for months. At first she felt alert and worked fast. Lately she is always tired and has had three infections. Which change does this illustrate?",
     [
       [
         "From alarm to eustress",

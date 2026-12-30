@@ -175,7 +175,7 @@ export const bank = build("3.4", [
     "chain",
     5,
     "hard",
-    "Darwin writes that it is “quite credible” that cats “might determine” the frequency of flowers. What does this wording do?",
+    "Darwin writes that it is “quite credible” that cats “might determine” the frequency of flowers. What does this wording accomplish?",
     [
       [
         "It admits that the whole chain is only a joke.",

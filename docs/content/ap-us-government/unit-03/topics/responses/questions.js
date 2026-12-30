@@ -25,7 +25,7 @@ export const bank = build("3.11", [
     "three-laws",
     1,
     "easy",
-    "Which law bans discrimination by sex in schools that get federal money?",
+    "Which law bans discrimination by sex in schools that receive federal funds?",
     [
       ["The Voting Rights Act of 1965", "This concerns voting."],
       ["Title IX of 1972", null],

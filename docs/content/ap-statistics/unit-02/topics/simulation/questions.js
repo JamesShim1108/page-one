@@ -104,7 +104,7 @@ export const bank = build("2.3", [
     "long-run",
     4,
     "medium",
-    "Ana flips a fair coin 10 times, and Ben flips one 1,000 times. Who is more likely to get at least 70% heads?",
+    "Ana flips a fair coin 10 times, and Ben flips one 1,000 times. Who is more likely to obtain at least 70% heads?",
     [
       ["Ana, because small numbers of flips vary more", null],
       [
