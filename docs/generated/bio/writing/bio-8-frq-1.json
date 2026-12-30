@@ -378,7 +378,7 @@
         "field": "a",
         "label": "(a) Difference",
         "points": 1,
-        "guidance": "Earn the point for saying that the effect of a density-dependent factor changes with how crowded the population is, and that the effect of a density-independent factor does not."
+        "guidance": "Earn the point for stating that the effect of a density-dependent factor changes with how crowded the population is, and that the effect of a density-independent factor does not."
       },
       {
         "id": "b1-p1",
@@ -392,14 +392,14 @@
         "field": "b1",
         "label": "(b) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that otherwise the crowded tadpoles would also have had less food, so hunger and not crowding might explain the results."
+        "guidance": "Earn the point for stating that otherwise the crowded tadpoles would also have had less food, so hunger and not crowding might explain the results."
       },
       {
         "id": "b2-p1",
         "field": "b2",
         "label": "(b) (ii) Effect",
         "points": 1,
-        "guidance": "Earn the point for saying that mean mass falls as density rises, from 4.1 g to 1.6 g, and that none of the ranges overlap."
+        "guidance": "Earn the point for stating that mean mass falls as density rises, from 4.1 g to 1.6 g, and that none of the ranges overlap."
       },
       {
         "id": "c1-p1",
@@ -427,14 +427,14 @@
         "field": "d",
         "label": "(d) Algae",
         "points": 1,
-        "guidance": "Earn the point for saying that algae will increase, because fewer tadpoles eat them."
+        "guidance": "Earn the point for stating that algae will increase, because fewer tadpoles eat them."
       },
       {
         "id": "d-p2",
         "field": "d",
         "label": "(d) Herons",
         "points": 1,
-        "guidance": "Earn the point for saying that herons will decrease or leave, because they have less food."
+        "guidance": "Earn the point for stating that herons will decrease or leave, because they have less food."
       }
     ],
     "modelResponse": "(a) A density-dependent factor, such as disease, has a greater effect when a population is crowded. A density-independent factor, such as a frost, has the same effect however crowded it is.\n\n(b) (i) The independent variable is the number of tadpoles per tank. If every tank had been given the same amount of food, the tadpoles in the crowded tanks would have had less each. Then the researchers could not tell whether crowding or hunger had caused the difference.\n\n(b) (ii) As density rose from 10 to 80, the mean mass fell from 4.1 g to 1.6 g. The ranges are 3.8 to 4.4, 2.6 to 3.2, and 1.4 to 1.8. None of them overlap, so the differences are probably real.\n\n(c) (i) dN/dt = 0.8 × 300 × (1,200 − 300) ÷ 1,200 = 240 × 0.75 = 180 frogs per year.\n\n(c) (ii) It will be zero. At 1,200, the population is at its carrying capacity, so (K − N) ÷ K = 0. Births and deaths are equal.\n\n(d) The algae will increase, because fewer tadpoles are eating them. The herons will decrease, because they have fewer tadpoles and frogs to eat, so they will raise fewer young or go elsewhere.",
@@ -442,11 +442,11 @@
     "commonErrors": [
       "Omitting the units in part (c1). The answer is a rate.",
       "Writing that growth is fastest at K. It is zero there.",
-      "Saying that the algae will decrease because the food web is broken. Follow one link at a time.",
-      "Repeating the numbers in part (b2) without saying whether the ranges overlap."
+      "Stating that the algae will decrease because the food web is broken. Follow one link at a time.",
+      "Repeating the numbers in part (b2) without stating whether the ranges overlap."
     ],
     "title": "Fewer frogs in the pond",
-    "headline": "Read an experiment on crowding, calculate a rate of growth, and follow a change through a food web.",
+    "headline": "Interpret an experiment on crowding, calculate a growth rate, and trace a change through a food web.",
     "prompt": "Researchers placed 10, 40, or 80 tadpoles in outdoor tanks of the same size. Each density had eight tanks. Every tadpole was given the same amount of food each day. After six weeks, the researchers measured the mean mass of the tadpoles and the percent that had survived. In a pond nearby, tadpoles eat algae, and herons eat tadpoles and frogs. (The study and the data are made up for practice.)"
   }
 }

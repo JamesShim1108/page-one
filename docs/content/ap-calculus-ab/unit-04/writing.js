@@ -25,7 +25,7 @@ export const writingQuizzes = [
         ask: "During which time intervals is the particle moving to the left? Give a reason for your answer.",
         points: [
           ["Interval", "Earn the point for 2 < t < 4."],
-          ["Reason", "Earn the point for saying that v(t) < 0 on this interval."],
+          ["Reason", "Earn the point for stating that v(t) < 0 on this interval."],
         ],
         answer:
           "The particle moves to the left for 2 < t < 4, because v(t) = 3(t − 2)(t − 4) is negative there.",
@@ -92,7 +92,7 @@ export const writingQuizzes = [
       },
       {
         id: "b",
-        ask: "How fast is the height of the pile increasing when the pile is 2 feet high? Give units.",
+        ask: "At what rate is the height of the pile increasing when the pile is 2 feet high? Give units.",
         points: [
           ["Differentiates with respect to t", "Earn the point for dV/dt = πh² · dh/dt."],
           ["Substitutes", "Earn the point for 12 = π(2)² · dh/dt."],
@@ -104,7 +104,7 @@ export const writingQuizzes = [
       },
       {
         id: "c",
-        ask: "How fast is the area of the base of the pile increasing when the pile is 2 feet high?",
+        ask: "At what rate is the area of the base of the pile increasing when the pile is 2 feet high?",
         points: [
           [
             "Derivative of the area",
@@ -129,12 +129,12 @@ export const writingQuizzes = [
           ],
           [
             "Behavior of dh/dt",
-            "Earn the point for saying that dh/dt = 12/(πh²) decreases as h increases, so the second derivative of h is negative.",
+            "Earn the point for stating that dh/dt = 12/(πh²) decreases as h increases, so the second derivative of h is negative.",
           ],
           ["Conclusion", "Earn the point for “overestimate,” supported by the reason."],
         ],
         answer:
-          "The height is about 2 + (3/π)(0.1) ≈ 2.095 feet. Since dh/dt = 12/(πh²) and h is increasing, dh/dt is decreasing. So the graph of h bends down, its tangent line lies above it, and the approximation is an overestimate.",
+          "The height is about 2 + (3/π)(0.1) ≈ 2.095 feet. Since dh/dt = 12/(πh²) and h is increasing, dh/dt is decreasing. Therefore, the graph of h bends down, its tangent line lies above it, and the approximation is an overestimate.",
         review: ["4.6", "high-or-low", "Overestimate or underestimate"],
       },
     ],

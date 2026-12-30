@@ -76,12 +76,12 @@ export const writingQuizzes = [
       "Writing (√x)² − (x/2)² in part (b). The side of the square is the difference, and then you square it.",
       "Dropping the middle term, −x^(3/2), when you expand.",
       "Giving the upper curve the outer radius in part (c). The axis is above the region.",
-      "Evaluating part (c). It says not to, and it earns nothing.",
+      "Evaluating part (c). The prompt says not to, and doing so earns no credit.",
     ],
   }),
   frq(8, 2, {
     title: "Back and forth",
-    headline: "Follow a particle that turns around twice.",
+    headline: "Analyze the motion of a particle that reverses direction twice.",
     kind: "Particle motion, no calculator",
     prompt:
       "For 0 ≤ t ≤ 4, a particle moves along the x-axis with velocity v(t) = t² − 4t + 3. At t = 0, the particle is at x = 2.",
@@ -132,7 +132,7 @@ export const writingQuizzes = [
           ["Average velocity", "Earn the point for (1/4)(4/3) = 1/3."],
           [
             "Reason",
-            "Earn the point for saying yes, because v is continuous on [0, 4], so it takes on its average value (or because x is differentiable, so the Mean Value Theorem applies).",
+            "Earn the point for stating yes, because v is continuous on [0, 4], so it takes on its average value (or because x is differentiable, so the Mean Value Theorem applies).",
           ],
         ],
         answer:
@@ -158,8 +158,8 @@ export const writingQuizzes = [
     errors: [
       "Giving 4/3 for the total distance. This is the displacement.",
       "Omitting the starting position in part (c).",
-      "Writing “by the Mean Value Theorem” without saying that v is continuous or that x is differentiable.",
-      "Saying that the speed increases because the acceleration is positive.",
+      "Writing “by the Mean Value Theorem” without stating that v is continuous or that x is differentiable.",
+      "Stating that the speed increases because the acceleration is positive.",
     ],
   }),
 ];

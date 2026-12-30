@@ -419,7 +419,7 @@
         "guidance": "Earn the point for (e² + 1)/4."
       }
     ],
-    "modelResponse": "(a) x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. So ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.\n\n(b) ∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term goes to 0. The integral converges to −2 ln(1/2) = 2 ln 2.\n\n(c) With u = x and v = (1/2)e^(2x), an antiderivative is (1/2)x e^(2x) − (1/4)e^(2x). At 1 it is e²/2 − e²/4 = e²/4, and at 0 it is −1/4. The integral is e²/4 + 1/4 = (e² + 1)/4.",
+    "modelResponse": "(a) x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. Therefore, ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.\n\n(b) ∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term approaches 0. The integral converges to −2 ln(1/2) = 2 ln 2.\n\n(c) With u = x and v = (1/2)e^(2x), an antiderivative is (1/2)x e^(2x) − (1/4)e^(2x). At 1 it is e²/2 − e²/4 = e²/4, and at 0 it is −1/4. The integral is e²/4 + 1/4 = (e² + 1)/4.",
     "alternateModel": "In (a), you can combine the logarithms: 2 ln|(x + 1)/(x + 3)| + C. That form makes the limit in (b) easier to see.",
     "commonErrors": [
       "Omitting + C in part (a).",

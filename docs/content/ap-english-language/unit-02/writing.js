@@ -90,7 +90,7 @@ export const writingQuizzes = [
       "You could argue the other side fully. Even seat-belt laws, you might say, teach people to obey instead of to think, and a free society has to accept that some people will choose badly.",
     errors: [
       "Listing rules that you like and rules that you do not, with no principle that connects them.",
-      "Using “for example, drugs” with no detail. Say which law, or tell what happened.",
+      "Using “for example, drugs” with no detail. Explain which law, or tell what happened.",
       "Raising an objection and then ignoring it. Answer it, or change your claim to fit it.",
       "Ending by repeating the thesis word for word.",
     ],

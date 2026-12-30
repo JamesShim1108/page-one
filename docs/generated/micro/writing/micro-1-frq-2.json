@@ -413,7 +413,7 @@
         "guidance": "Earn the point for no, because the $30 is a sunk cost and does not depend on today’s choice."
       }
     ],
-    "modelResponse": "(a) (i) 60 + 48 + 30 = 138 utils.\n\n(b) (i) Wrap: 48 ÷ 6 = 8 utils per dollar. Salad: 24 ÷ 3 = 8 utils per dollar.\n\n(b) (ii) 3 wraps and 2 salads. The best buys per dollar are 10, 9, 8, and 8, which cost $18. With the last $6, a third wrap gives 30 utils, and two more salads give 15 + 9 = 24. So she buys the wrap: 3 × $6 + 2 × $3 = $24.\n\n(c) (i) It falls. The utility of a wrap is the same, and it is divided by a higher price.\n\n(d) (i) No. The $30 is gone whatever she buys today, so it is a sunk cost.",
+    "modelResponse": "(a) (i) 60 + 48 + 30 = 138 utils.\n\n(b) (i) Wrap: 48 ÷ 6 = 8 utils per dollar. Salad: 24 ÷ 3 = 8 utils per dollar.\n\n(b) (ii) 3 wraps and 2 salads. The best buys per dollar are 10, 9, 8, and 8, which cost $18. With the last $6, a third wrap gives 30 utils, and two more salads give 15 + 9 = 24. Therefore, she buys the wrap: 3 × $6 + 2 × $3 = $24.\n\n(c) (i) It falls. The utility of a wrap is the same, and it is divided by a higher price.\n\n(d) (i) No. The $30 is gone whatever she buys today, so it is a sunk cost.",
     "alternateModel": "In (b) (ii), you can also compare totals: 3 wraps and 2 salads give 138 + 51 = 189 utils, and 2 wraps and 4 salads give 108 + 75 = 183.",
     "commonErrors": [
       "Comparing 48 with 24 without dividing by the prices.",
@@ -421,7 +421,7 @@
       "Stopping at $18 because the ratios are equal there. The rule also says to spend the entire budget."
     ],
     "title": "A budget for lunch",
-    "headline": "Spend $24 so that no dollar could do better elsewhere.",
+    "headline": "Allocate $24 to maximize total utility.",
     "prompt": "Priya has $24 for wraps, which cost $6, and salads, which cost $3. The table shows her marginal utility for each. (The numbers are hypothetical.)"
   }
 }

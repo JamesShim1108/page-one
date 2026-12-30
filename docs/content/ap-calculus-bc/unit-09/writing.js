@@ -5,7 +5,7 @@ export const writingQuizzes = [
   frq(9, 1, {
     title: "A particle in the plane",
     headline:
-      "Follow a particle through a slope, a bend, a turn, a position, and a distance.",
+      "Analyze a particle’s slope, concavity, direction, position, and distance traveled.",
     kind: "Parametric motion, no calculator",
     prompt:
       "For 0 ≤ t ≤ 3, a particle moves in the xy-plane so that x′(t) = t² − 4 and y′(t) = 4t. At t = 0, the particle is at the point (1, −2).",
@@ -29,10 +29,10 @@ export const writingQuizzes = [
             "Derivative of the slope",
             "Earn the point for d/dt[4t/(t² − 4)] = (−4t² − 16)/(t² − 4)², or for −20/9 at t = 1.",
           ],
-          ["Answer", "Earn the point for dividing by x′(1) = −3 to get 20/27."],
+          ["Answer", "Earn the point for dividing by x′(1) = −3 to obtain 20/27."],
         ],
         answer:
-          "dy/dx = 4t/(t² − 4). By the quotient rule, its derivative with respect to t is (4(t² − 4) − 4t(2t))/(t² − 4)² = (−4t² − 16)/(t² − 4)². At t = 1, this is −20/9. Divide by x′(1) = −3 to get 20/27.",
+          "dy/dx = 4t/(t² − 4). By the quotient rule, its derivative with respect to t is (4(t² − 4) − 4t(2t))/(t² − 4)² = (−4t² − 16)/(t² − 4)². At t = 1, this is −20/9. Divide by x′(1) = −3 to obtain 20/27.",
         review: ["9.2", "formula", "Divide by dx/dt again"],
       },
       {
@@ -74,14 +74,14 @@ export const writingQuizzes = [
       "In (d), you can first find x(t) = t³/3 − 4t + 1 and y(t) = 2t² − 2, and then put in t = 3.",
     errors: [
       "Stopping at −20/9 in part (b). You have to divide by dx/dt once more.",
-      "Saying only “x′ = 0” in part (c). Show that y′ is not 0.",
+      "Stating only “x′ = 0” in part (c). Show that y′ is not 0.",
       "Omitting the starting point in part (d).",
       "Finding the length of the displacement, √(9 + 324), in part (e).",
     ],
   }),
   frq(9, 2, {
     title: "A heart and a circle",
-    headline: "Find where two polar curves meet, an area between them, and a slope.",
+    headline: "Find where two polar curves intersect, an area between them, and a slope.",
     kind: "Polar curves, no calculator",
     prompt:
       "The graphs of r = 2 + 2sin θ and r = 3 are shown for 0 ≤ θ ≤ 2π. Let R be the shaded region that is inside r = 2 + 2sin θ and outside r = 3.",
@@ -155,7 +155,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "dr/dθ = 2cos θ, which is −1 at θ = 2π/3. There r = 2 + √3 is positive, and r is decreasing, so the point is getting closer to the pole.",
+          "dr/dθ = 2cos θ, which is −1 at θ = 2π/3. There r = 2 + √3 is positive, and r is decreasing, so the point is approaching the pole.",
         review: ["9.7", "rates", "What dr/dθ does tell you"],
       },
     ],
@@ -165,7 +165,7 @@ export const writingQuizzes = [
       "Writing (2 + 2sin θ − 3)² in part (b). Square each radius first.",
       "Omitting the factor of 1/2.",
       "Using dr/dθ = 2 as the slope in part (c).",
-      "Writing “dr/dθ < 0” in part (d) without saying that r is positive.",
+      "Writing “dr/dθ < 0” in part (d) without stating that r is positive.",
     ],
   }),
 ];

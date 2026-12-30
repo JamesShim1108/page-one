@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(2, 1, {
     title: "A year in Marlow",
     headline:
-      "Calculate GDP, two rates, and a real wage, and judge where the economy stands.",
+      "Calculate GDP, two rates, and a real wage, and evaluate the state of the economy.",
     kind: "Long question",
     prompt:
       "The tables describe the country of Marlow in 2030. The base year for prices is 2029, when real GDP was $1,000 billion. (The country and the numbers are made up for practice.)",
@@ -46,7 +46,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "700 + 180 + 210 + (100 − 140) = $1,050 billion. Transfer payments are left out.",
+          "700 + 180 + 210 + (100 − 140) = $1,050 billion. Transfer payments are excluded.",
         review: ["2.1", "spending", "Four types of spending"],
       },
       {
@@ -140,7 +140,7 @@ export const writingQuizzes = [
           ["Who gains", "Earn the point for the borrowers."],
           [
             "Reason",
-            "Earn the point for saying that they repay in dollars that buy less than expected.",
+            "Earn the point for stating that they repay in dollars that buy less than expected.",
           ],
         ],
         answer:
@@ -159,7 +159,7 @@ export const writingQuizzes = [
   }),
   frq(2, 2, {
     title: "A basket for a student",
-    headline: "Build a price index, and say where it goes wrong.",
+    headline: "Construct a price index, and explain its limitations.",
     kind: "Short question",
     prompt:
       "A typical student buys 10 lunches and 2 books each month. The base year is 2028. (The numbers are hypothetical.)",
@@ -204,7 +204,7 @@ export const writingQuizzes = [
           ["Direction", "Earn the point for it overstates the rise."],
           [
             "Reason",
-            "Earn the point for saying that the basket is fixed and does not count the switch to a cheaper substitute.",
+            "Earn the point for stating that the basket is fixed and does not count the switch to a cheaper substitute.",
           ],
         ],
         answer:

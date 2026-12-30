@@ -58,7 +58,7 @@ export const writingQuizzes = [
     errors: [
       "Writing that the speaker does not care. Look at how hard he works to sound as if he did not.",
       "Turning the essay into an argument against war. Explain the man, and the poem will do the rest.",
-      "Quoting “quaint and curious” without saying what we would have expected.",
+      "Quoting “quaint and curious” without stating what we would have expected.",
       "Missing the first word. “Had” tells you that the meeting never happened.",
     ],
   }),
@@ -116,8 +116,8 @@ export const writingQuizzes = [
     alternate:
       "You could follow the senses. The poem moves from weight, to stillness, to sound, and each stanza has less to hold and more to notice. By the end, there is nothing left to pick, and the speaker is richer than when he started.",
     errors: [
-      "Listing images one after another. Say which way they are moving.",
-      "Saying that the poem is about Keats’s own death. It may be, but you have to show it in the words.",
+      "Listing images one after another. Explain which way they are moving.",
+      "Stating that the poem is about Keats’s own death. It may be, but you have to show it in the words.",
       "Calling autumn “she” or “he” without noting that Keats speaks to the season directly.",
       "Passing over the question about spring. It is the one moment when the speaker looks back.",
     ],

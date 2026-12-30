@@ -306,7 +306,7 @@
         "field": "a",
         "label": "(a) Anaphase I",
         "points": 1,
-        "guidance": "Earn the point for saying that homologous chromosomes separate and move to opposite poles, while sister chromatids remain together."
+        "guidance": "Earn the point for stating that homologous chromosomes separate and move to opposite poles, while sister chromatids remain together."
       },
       {
         "id": "b-p1",
@@ -320,7 +320,7 @@
         "field": "c",
         "label": "(c) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that two of the cells are normal, so meiosis I went correctly; an error in meiosis I would have affected all four."
+        "guidance": "Earn the point for stating that two of the cells are normal, so meiosis I went correctly; an error in meiosis I would have affected all four."
       },
       {
         "id": "d-p1",
@@ -330,15 +330,15 @@
         "guidance": "Earn the point for 9, because a normal gamete has 4 and 5 + 4 = 9."
       }
     ],
-    "modelResponse": "(a) The two members of each homologous pair move to opposite ends of the cell. The sister chromatids of each one stay joined.\n\n(b) Meiosis II.\n\n(c) Two of the four cells have the normal number, 4. If a pair had failed to separate in meiosis I, all four would have had the wrong number. So the error came later, when the sister chromatids of one chromosome failed to separate in one of the two cells.\n\n(d) The zygote would have 9 chromosomes. A normal gamete is haploid and has 4, and 5 + 4 = 9, one more than the usual 8.",
-    "alternateModel": "In (c), you may draw the cells in place of the first sentence, but you still have to say why the drawing rules out meiosis I.",
+    "modelResponse": "(a) The two members of each homologous pair move to opposite ends of the cell. The sister chromatids of each one stay joined.\n\n(b) Meiosis II.\n\n(c) Two of the four cells have the normal number, 4. If a pair had failed to separate in meiosis I, all four would have had the wrong number. Therefore, the error came later, when the sister chromatids of one chromosome failed to separate in one of the two cells.\n\n(d) The zygote would have 9 chromosomes. A normal gamete is haploid and has 4, and 5 + 4 = 9, one more than the usual 8.",
+    "alternateModel": "In (c), you may draw the cells in place of the first sentence, but you must still explain why the drawing rules out meiosis I.",
     "commonErrors": [
-      "Saying that homologous chromosomes failed to separate in meiosis II. By then, they are in different cells.",
+      "Stating that homologous chromosomes failed to separate in meiosis II. By then, they are in different cells.",
       "Answering part (c) with “because it says so in the numbers.” Say which numbers, and what they rule out.",
       "Calling the error crossing over. Crossing over does not change the count."
     ],
     "title": "An extra chromosome",
-    "headline": "Work backward from four gametes to the mistake that made them.",
+    "headline": "Infer an error in meiosis from four gametes.",
     "prompt": "A diploid cell of a lily relative has 2n = 8. The cell goes through meiosis, and a student counts the chromosomes in the four cells that it makes. Two of the cells have 4 chromosomes, one has 5, and one has 3. (The case is made up for practice.)"
   }
 }

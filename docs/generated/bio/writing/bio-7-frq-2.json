@@ -489,18 +489,18 @@
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that they share the most recent common ancestor, so there has been the least time for differences to build up."
+        "guidance": "Earn the point for stating that they share the most recent common ancestor, so there has been the least time for differences to accumulate."
       }
     ],
-    "modelResponse": "(a) A node represents the most recent common ancestor of the lineages that split there.\n\n(b) Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. So Y and Z had a common ancestor that lizard X did not share.\n\n(c) Lizards Y and Z.\n\n(d) Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to build up.",
+    "modelResponse": "(a) A node represents the most recent common ancestor of the lineages that split there.\n\n(b) Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. Therefore, Y and Z had a common ancestor that lizard X did not share.\n\n(c) Lizards Y and Z.\n\n(d) Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to accumulate.",
     "alternateModel": "In (b), you may draw the cladogram, but the explanation still has to name a shared trait.",
     "commonErrors": [
-      "Saying that X branched off first because it is listed first.",
+      "Stating that X branched off first because it is listed first.",
       "Explaining (d) by looks. The question is about time since a common ancestor.",
       "Calling the blue tail a shared derived trait. Only one species has it, so it does not help to group them."
     ],
     "title": "Three lizards and a gecko",
-    "headline": "Build a cladogram from a table, and use it to make a prediction.",
+    "headline": "Construct a cladogram from a table, and use it to make a prediction.",
     "prompt": "A biologist compares three species of lizard with a gecko, which is the outgroup. A plus sign means that the species has a derived trait. (The species and the traits are made up for practice.)"
   }
 }

@@ -5,7 +5,7 @@ import { boxplots, frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "Waiting for help",
-    headline: "Read two boxplots, test for outliers, and justify a claim.",
+    headline: "Compare two boxplots, test for outliers, and justify a claim.",
     kind: "Practices 3 and 4",
     prompt:
       "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are hypothetical.)",
@@ -52,7 +52,7 @@ export const writingQuizzes = [
           ["Fence", "Earn the point for 8 + 1.5(8 − 4) = 14."],
           [
             "Comparison",
-            "Earn the point for saying that 17 is greater than 14, so it is an outlier.",
+            "Earn the point for stating that 17 is greater than 14, so it is an outlier.",
           ],
         ],
         answer:
@@ -65,7 +65,7 @@ export const writingQuizzes = [
         points: [
           [
             "Center",
-            "Earn the point for saying that the median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes).",
+            "Earn the point for stating that the median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes).",
           ],
           [
             "Spread",
@@ -73,7 +73,7 @@ export const writingQuizzes = [
           ],
           [
             "Shape or unusual features",
-            "Earn the point for saying that line 1 is skewed right or has outliers and that line 2 does not.",
+            "Earn the point for stating that line 1 is skewed right or has outliers and that line 2 does not.",
           ],
         ],
         answer:
@@ -87,7 +87,7 @@ export const writingQuizzes = [
           ["Choice", "Earn the point for the median."],
           [
             "Justification",
-            "Earn the point for saying that line 1 is skewed right or has outliers, and that the median is resistant while the mean is pulled up.",
+            "Earn the point for stating that line 1 is skewed right or has outliers, and that the median is resistant while the mean is pulled up.",
           ],
         ],
         answer:
@@ -119,7 +119,8 @@ export const writingQuizzes = [
   }),
   frq(1, 2, {
     title: "Does music help you study?",
-    headline: "Judge a study, name a confounding variable, and design a better one.",
+    headline:
+      "Evaluate a study, identify a confounding variable, and design an improved study.",
     kind: "Practices 1 and 2",
     prompt:
       "A student wants to know if listening to music while studying affects scores on a vocabulary quiz. At her school, she posts a notice that asks for people to take part, and 60 students answer it. She asks each one if he or she usually listens to music while studying. All 60 students study the same 30 words for 20 minutes and then take the same quiz. The 35 students who usually listen to music had a lower mean score than the 25 who do not.",
@@ -131,7 +132,7 @@ export const writingQuizzes = [
           ["Type", "Earn the point for observational study."],
           [
             "Reason",
-            "Earn the point for saying that the students were not assigned to listen to music or not. They were only asked about their habit.",
+            "Earn the point for stating that the students were not assigned to listen to music or not. They were only asked about their habit.",
           ],
         ],
         answer:
@@ -152,7 +153,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "One possible confounding variable is how interested a student is in vocabulary. Students who find it boring may be more likely to turn on music. They may also learn fewer words, whether music is playing or not. So the lower mean could come from less interest and not from music.",
+          "One possible confounding variable is how interested a student is in vocabulary. Students who find it boring may be more likely to turn on music. They may also learn fewer words, whether music is playing or not. Therefore, the lower mean could come from less interest and not from music.",
         review: ["1.10", "confounding", "Why watching cannot prove cause"],
       },
       {
@@ -169,11 +170,11 @@ export const writingQuizzes = [
           ],
           [
             "Comparison",
-            "Earn the point for saying that the mean quiz scores of the two groups are compared at the end.",
+            "Earn the point for stating that the mean quiz scores of the two groups are compared at the end.",
           ],
         ],
         answer:
-          "Give each student a different number from 1 to 60. Use a random number generator to get 30 different numbers from 1 to 60, and skip repeats. The 30 students with those numbers study the words for 20 minutes with music. The other 30 study the same words for the same time without music. Give everyone the same quiz, and compare the mean scores of the two groups.",
+          "Give each student a different number from 1 to 60. Use a random number generator to obtain 30 different numbers from 1 to 60, and skip repeats. The 30 students with those numbers study the words for 20 minutes with music. The other 30 study the same words for the same time without music. Give everyone the same quiz, and compare the mean scores of the two groups.",
         review: ["1.13", "four-principles", "Four things that a good experiment has"],
       },
       {
@@ -182,11 +183,11 @@ export const writingQuizzes = [
         points: [
           [
             "Cause",
-            "Earn the point for saying that music caused the difference, because the treatments were assigned at random.",
+            "Earn the point for stating that music caused the difference, because the treatments were assigned at random.",
           ],
           [
             "Scope",
-            "Earn the point for saying that the result applies only to students like these, because they were volunteers and not a random sample.",
+            "Earn the point for stating that the result applies only to students like these, because they were volunteers and not a random sample.",
           ],
         ],
         answer:
@@ -211,9 +212,9 @@ export const writingQuizzes = [
       "In (c), you can also put 60 slips of paper in a hat, 30 marked “music” and 30 marked “no music.” Mix them well, and have each student draw one without putting it back.",
     errors: [
       "Naming a variable in part (b) that is linked to only one side. A confounding variable needs both links.",
-      "Writing “randomly split them” in part (c). Say exactly how chance is used and what happens to repeats.",
-      "Mixing up random selection and random assignment in part (d).",
-      "Saying in part (e) that blocking makes the results apply to more people. It makes the comparison more precise.",
+      "Writing “randomly split them” in part (c). Describe exactly how chance is used and what happens to repeats.",
+      "Confusing random selection and random assignment in part (d).",
+      "Stating in part (e) that blocking makes the results apply to more people. It makes the comparison more precise.",
     ],
   }),
 ];

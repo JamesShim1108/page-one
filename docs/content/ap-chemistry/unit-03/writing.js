@@ -64,7 +64,7 @@ export const writingQuizzes = [
         points: [
           [
             "Change in the curve",
-            "Earn the point for saying that the peak moves to a lower speed (left) and becomes higher, so the curve is narrower.",
+            "Earn the point for stating that the peak moves to a lower speed (left) and becomes higher, so the curve is narrower.",
           ],
         ],
         answer:
@@ -77,11 +77,11 @@ export const writingQuizzes = [
         points: [
           [
             "Effect of attractions",
-            "Earn the point for saying that attractions between O₂ molecules, which matter more at a low temperature, reduce the collisions with the walls.",
+            "Earn the point for stating that attractions between O₂ molecules, which matter more at a low temperature, reduce the collisions with the walls.",
           ],
           [
             "Comparison with He",
-            "Earn the point for saying that He has fewer electrons and is less polarizable, so its dispersion forces are much weaker.",
+            "Earn the point for stating that He has fewer electrons and is less polarizable, so its dispersion forces are much weaker.",
           ],
         ],
         answer:
@@ -101,14 +101,15 @@ export const writingQuizzes = [
       "In (a) (iii), you can also use PV = nRT with only the moles of O₂: (0.250)(0.08206)(300.)/10.0 = 0.615 atm. The last digit differs only because of rounding.",
     errors: [
       "Using masses in place of moles to find the partial pressure.",
-      "Saying in part (b) that He has more kinetic energy because it is faster.",
+      "Stating in part (b) that He has more kinetic energy because it is faster.",
       "Drawing or describing a curve in part (c) that is both taller and wider. The area must remain the same.",
       "Writing “because O₂ is a real gas” in part (d). Both are real gases, so name the force.",
     ],
   }),
   frq(3, 2, {
     title: "How purple is it?",
-    headline: "Dilute a solution, and find an unknown concentration with light.",
+    headline:
+      "Dilute a solution, and determine an unknown concentration by spectrophotometry.",
     kind: "Short question",
     prompt:
       "A student has a 0.0200 M solution of purple KMnO₄ and an unknown solution of KMnO₄. The student uses a spectrophotometer set at 525 nm and a 1.00 cm container.",
@@ -160,7 +161,7 @@ export const writingQuizzes = [
         points: [
           [
             "Wavelength",
-            "Earn the point for saying that the solution absorbs green light strongly and red light very little, so 525 nm gives a larger, more sensitive absorbance.",
+            "Earn the point for stating that the solution absorbs green light strongly and red light very little, so 525 nm gives a larger, more sensitive absorbance.",
           ],
         ],
         answer:
@@ -171,8 +172,8 @@ export const writingQuizzes = [
     alternate:
       "In (b), you can first find ε: 2.40/((1.00)(0.00100)) = 2,400 1/(M·cm). Then c = 0.96/((2,400)(1.00)) = 4.0 × 10⁻⁴ M.",
     errors: [
-      "Dividing the wrong way in part (a), which gives 2,000 mL.",
-      "Saying in part (c) that the water “does not absorb, so nothing changes.” It dilutes the sample.",
+      "Dividing in the wrong order in part (a), which gives 2,000 mL.",
+      "Stating in part (c) that the water “does not absorb, so nothing changes.” It dilutes the sample.",
       "Choosing the color that the solution looks like in part (d). That light is not absorbed.",
     ],
   }),

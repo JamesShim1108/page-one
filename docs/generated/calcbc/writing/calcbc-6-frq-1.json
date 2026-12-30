@@ -441,7 +441,7 @@
         "field": "d",
         "label": "(d) Setup",
         "points": 1,
-        "guidance": "Earn the point for 100 + ∫[0, 12] E(t) dt − ∫[0, 12] R(t) dt, or the same thing with numbers."
+        "guidance": "Earn the point for 100 + ∫[0, 12] E(t) dt − ∫[0, 12] R(t) dt, or the numerical equivalent."
       },
       {
         "id": "d-p2",
@@ -458,16 +458,16 @@
         "guidance": "Earn the point for 70, or for an answer that follows from your value in part (b)."
       }
     ],
-    "modelResponse": "(a) R′(3.5) ≈ (R(5) − R(2))/(5 − 2) = (7 − 10)/3 = −1 liter per hour per hour.\n\n(b) ∫[0, 12] R(t) dt ≈ 2 · 10 + 3 · 7 + 4 · 4 + 3 · 3 = 20 + 21 + 16 + 9 = 66. This is an underestimate, because R is strictly decreasing and the right end of each subinterval gives the smallest value.\n\n(c) It is the total amount of water, in liters, that leaks out of the tank from t = 0 to t = 12 hours.\n\n(d) The amount is 100 + ∫[0, 12] (t²/24 + 1) dt − ∫[0, 12] R(t) dt. An antiderivative of E is t³/72 + t, and its value goes from 0 to 24 + 12 = 36. So the amount is about 100 + 36 − 66 = 70 liters.",
-    "alternateModel": "In (b), you can also say that every rectangle of a right sum lies below the graph of a decreasing function.",
+    "modelResponse": "(a) R′(3.5) ≈ (R(5) − R(2))/(5 − 2) = (7 − 10)/3 = −1 liter per hour per hour.\n\n(b) ∫[0, 12] R(t) dt ≈ 2 · 10 + 3 · 7 + 4 · 4 + 3 · 3 = 20 + 21 + 16 + 9 = 66. This is an underestimate, because R is strictly decreasing and the right end of each subinterval gives the smallest value.\n\n(c) It is the total amount of water, in liters, that leaks out of the tank from t = 0 to t = 12 hours.\n\n(d) The amount is 100 + ∫[0, 12] (t²/24 + 1) dt − ∫[0, 12] R(t) dt. An antiderivative of E is t³/72 + t, and its value goes from 0 to 24 + 12 = 36. Therefore, the amount is about 100 + 36 − 66 = 70 liters.",
+    "alternateModel": "In (b), you can also state that every rectangle of a right sum lies below the graph of a decreasing function.",
     "commonErrors": [
       "Using a width of 3 for every subinterval. The widths are 2, 3, 4, and 3.",
-      "Saying “underestimate, because it is decreasing” without saying that R is what decreases.",
+      "Saying “underestimate, because it is decreasing” without stating that R is what decreases.",
       "Leaving the units or the time interval out of the interpretation in part (c).",
       "Forgetting the 100 liters that were in the tank at the start."
     ],
     "title": "A leaking tank",
-    "headline": "Use a table of rates to estimate an integral, and say what it means.",
+    "headline": "Use a table of rates to estimate an integral, and interpret its meaning.",
     "prompt": "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data are hypothetical."
   }
 }

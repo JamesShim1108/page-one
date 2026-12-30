@@ -5,7 +5,7 @@ import { frq, market, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Hiring at the chair factory",
-    headline: "Go from chairs to dollars to workers, and then change the price.",
+    headline: "Derive labor demand from output and price, and then change the price.",
     kind: "Long question",
     prompt:
       "Oakline makes chairs with labor as its only variable input. It sells all of its chairs in a perfectly competitive market at $25 each and hires workers in a perfectly competitive labor market at $120 a day. (The company and the numbers are made up for practice.)",
@@ -63,7 +63,7 @@ export const writingQuizzes = [
           ["Number of workers", "Earn the point for 4 workers."],
           [
             "Marginal reasoning",
-            "Earn the point for saying that the fourth worker’s MRP, $150, is more than the wage of $120, and that the fifth worker’s MRP, $100, is less.",
+            "Earn the point for stating that the fourth worker’s MRP, $150, is more than the wage of $120, and that the fifth worker’s MRP, $100, is less.",
           ],
         ],
         answer:
@@ -106,9 +106,9 @@ export const writingQuizzes = [
         points: [
           [
             "Supply shift",
-            "Earn the point for saying that the supply of labor shifts right.",
+            "Earn the point for stating that the supply of labor shifts right.",
           ],
-          ["Wage", "Earn the point for saying that the wage falls."],
+          ["Wage", "Earn the point for stating that the wage falls."],
         ],
         answer:
           "More people offer to work at each wage, so labor supply shifts right. The market wage falls.",
@@ -126,7 +126,7 @@ export const writingQuizzes = [
   }),
   frq(5, 2, {
     title: "One resort on the island",
-    headline: "Read a monopsony graph, and test a minimum wage.",
+    headline: "Interpret a monopsony graph, and test a minimum wage.",
     kind: "Short question",
     prompt:
       "A resort is the only employer on a small island. The graph shows its labor market. (The numbers are hypothetical.)",
@@ -171,7 +171,7 @@ export const writingQuizzes = [
         points: [
           [
             "Reason",
-            "Earn the point for saying that the resort must raise the wage of all its workers to attract one more.",
+            "Earn the point for stating that the resort must raise the wage of all its workers to attract one more.",
           ],
         ],
         answer:
@@ -222,7 +222,7 @@ export const writingQuizzes = [
     errors: [
       "Reading the wage, $22, at the crossing of MRP and MFC.",
       "Using the competitive number of workers in (a).",
-      "Saying that a minimum wage always reduces jobs.",
+      "Stating that a minimum wage always reduces jobs.",
     ],
   }),
 ];

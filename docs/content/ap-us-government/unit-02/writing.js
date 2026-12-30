@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(2, 1, {
     title: "Waiting for a vote",
     headline:
-      "Read a table on nominees, and explain it with what you know about the Senate.",
+      "Interpret a table on nominees, and explain it using knowledge of the Senate.",
     kind: "Quantitative Analysis",
     prompt:
       "The table shows how long the Senate took to act on a president’s nominees. (The data are hypothetical.)",
@@ -66,7 +66,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Every wait is longer when the parties differ. While a post is empty, no one whom the president has chosen can lead that office or decide those cases. So a Senate led by the other party can slow the president’s agenda without passing a single law.",
+          "Every wait is longer when the parties differ. While a post is empty, no one whom the president has chosen can lead that office or decide those cases. Therefore, a Senate led by the other party can slow the president’s agenda without passing a single law.",
         review: ["2.3", "party", "Party, polarization, and gridlock"],
       },
     ],
@@ -76,7 +76,7 @@ export const writingQuizzes = [
       "Describing only one group in (b). A difference needs two.",
       "Repeating numbers in (c). A conclusion says why.",
       "Defining divided government in (d) and stopping there. Link it to the president’s agenda.",
-      "Saying that the House confirms nominees. Only the Senate does.",
+      "Stating that the House confirms nominees. Only the Senate does.",
     ],
   }),
   frq(2, 2, {
@@ -152,7 +152,7 @@ export const writingQuizzes = [
     errors: [
       "Writing “it has both helped and harmed” with no position.",
       "Quoting a document that does not support your side. Evidence has to work for your claim.",
-      "Mixing up No. 51 and No. 70. Madison wrote about checks, and Hamilton wrote about energy.",
+      "Confusing No. 51 and No. 70. Madison wrote about checks, and Hamilton wrote about energy.",
       "Mentioning another view and moving on. You have to answer it.",
     ],
   }),

@@ -112,14 +112,15 @@ export const writingQuizzes = [
       "In (e), you could write about health care instead. Older people need more care, so the government would have to spend more on hospitals and less on other things.",
     errors: [
       "Choosing stage 3 for Mora. Its birth rate has not begun to fall.",
-      "Saying only “it would be upside down” in (c). Say what the base and the top look like, and why.",
+      "Stating only “it would be upside down” in (c). Explain what the base and the top look like, and why.",
       "Writing “girls learn that small families are better” in (d). Link schooling to marriage, work, or birth control.",
       "Giving a push factor with no pull in (g). A push does not explain why people choose Nelle.",
     ],
   }),
   frq(2, 2, {
     title: "Will there be enough?",
-    headline: "Weigh old and new arguments about population and resources.",
+    headline:
+      "Evaluate historical and contemporary arguments about population and resources.",
     kind: "No stimulus",
     prompt:
       "In 1798, Thomas Malthus argued that population would grow faster than the supply of food. The world’s population has since grown from about 1 billion to more than 8 billion.",
@@ -156,7 +157,7 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that neo-Malthusians look at more resources, such as water, energy, or forests, or at damage to the environment, and not only at food.",
+            "Earn the point for stating that neo-Malthusians look at more resources, such as water, energy, or forests, or at damage to the environment, and not only at food.",
           ],
         ],
         answer:
@@ -173,7 +174,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Malthus thought that the food supply sets a limit on population. Boserup argued that when a population grows, the need for food leads people to invent better ways of farming. So growth can raise the food supply.",
+          "Malthus thought that the food supply sets a limit on population. Boserup argued that when a population grows, the need for food leads people to invent better ways of farming. Therefore, growth can raise the food supply.",
         review: ["2.6", "critics", "What happened instead"],
       },
       {
@@ -220,8 +221,8 @@ export const writingQuizzes = [
       "In (g), you could write about aging. If births fall quickly, there will be too few young workers in 30 years to support the many people who have retired.",
     errors: [
       "Defining carrying capacity as the number of people who live in a place now.",
-      "Saying only “technology” in (b). Name a type of technology and what it did.",
-      "Mixing up Boserup and Malthus. She thought that need leads to better farming.",
+      "Stating only “technology” in (b). Name a type of technology and what it did.",
+      "Confusing Boserup and Malthus. She thought that need leads to better farming.",
       "Dividing by the wrong type of land in (e). “Physiological” means arable land.",
     ],
   }),

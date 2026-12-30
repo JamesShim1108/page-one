@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(4, 1, {
     title: "A signal, a drug, and a mutant",
     headline:
-      "Read an experiment on a signaling pathway, and predict what a mutation does.",
+      "Interpret an experiment on a signaling pathway, and predict the effect of a mutation.",
     kind: "Long question",
     prompt:
       "Hormone H is a small protein. It binds to a receptor on liver cells and starts a pathway that raises the level of cAMP. cAMP switches on a kinase, and the cells then break down glycogen and release glucose. Researchers treated samples of liver cells in four ways. After 10 minutes, they measured cAMP inside the cells and glucose in the liquid around them. Drug D blocks the enzyme that makes cAMP. (The hormone, the drug, and the data are made up for practice.)",
@@ -29,7 +29,7 @@ export const writingQuizzes = [
         points: [
           [
             "Reason",
-            "Earn the point for saying that a protein hormone is hydrophilic (or too large), so it cannot cross the hydrophobic inside of the membrane.",
+            "Earn the point for stating that a protein hormone is hydrophilic (or too large), so it cannot cross the hydrophobic inside of the membrane.",
           ],
         ],
         answer:
@@ -43,11 +43,11 @@ export const writingQuizzes = [
           ["Control", "Earn the point for the cells with no treatment."],
           [
             "Why",
-            "Earn the point for saying that it shows how much cAMP and glucose there would be without the hormone, so that any increase can be linked to the hormone.",
+            "Earn the point for stating that it shows how much cAMP and glucose there would be without the hormone, so that any increase can be linked to the hormone.",
           ],
         ],
         answer:
-          "The untreated cells are the control. They show the levels of cAMP and glucose that the cells have anyway, so the rise in the second group can be put down to hormone H.",
+          "The untreated cells are the control. They show the levels of cAMP and glucose that the cells have in any case, so the rise in the second group can be attributed to hormone H.",
         review: ["4.3", "epinephrine", "Follow one all the way"],
       },
       {
@@ -56,7 +56,7 @@ export const writingQuizzes = [
         points: [
           [
             "Effect with data",
-            "Earn the point for saying that the hormone increased the glucose released from 3 to 48 units, and that the error bars do not overlap.",
+            "Earn the point for stating that the hormone increased the glucose released from 3 to 48 units, and that the error bars do not overlap.",
           ],
         ],
         answer:
@@ -69,11 +69,11 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that with both the hormone and drug D, cAMP and glucose remained near the control level.",
+            "Earn the point for stating that with both the hormone and drug D, cAMP and glucose remained near the control level.",
           ],
           [
             "Reasoning",
-            "Earn the point for saying that cAMP comes between the receptor and the kinase, so without it the kinase is not switched on and glycogen is not broken down.",
+            "Earn the point for stating that cAMP comes between the receptor and the kinase, so without it the kinase is not switched on and glycogen is not broken down.",
           ],
         ],
         answer:
@@ -86,7 +86,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that it releases a large amount, about as much as a normal cell with hormone H.",
+            "Earn the point for stating that it releases a large amount, about as much as a normal cell with hormone H.",
           ],
         ],
         answer:
@@ -99,11 +99,11 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that the drug would have little or no effect.",
+            "Earn the point for stating that the drug would have little or no effect.",
           ],
           [
             "Justification",
-            "Earn the point for saying that the drug blocks a step that comes before the kinase, and that the mutant kinase does not need cAMP.",
+            "Earn the point for stating that the drug blocks a step that comes before the kinase, and that the mutant kinase does not need cAMP.",
           ],
         ],
         answer:
@@ -112,17 +112,17 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a), you can also say that a steroid could have a receptor inside the cell, because it is hydrophobic, and that hormone H is not a steroid.",
+      "In (a), you can also state that a steroid could have a receptor inside the cell, because it is hydrophobic, and that hormone H is not a steroid.",
     errors: [
       "Writing that hormone H enters the cell and becomes cAMP. The hormone remains outside.",
-      "Giving the numbers in part (b2) without saying what they show.",
-      "Repeating the claim in part (c) as if it were the reasoning. Say what cAMP does.",
-      "Saying in part (d2) that drug D works because it is a blocker. Ask where it blocks.",
+      "Giving the numbers in part (b2) without stating what they show.",
+      "Repeating the claim in part (c) as if it were the reasoning. Explain what cAMP does.",
+      "Stating in part (d2) that drug D works because it is a blocker. Ask where it blocks.",
     ],
   }),
   frq(4, 2, {
     title: "Cells that will not wait",
-    headline: "Use what you know about checkpoints to explain a change in a cell.",
+    headline: "Apply knowledge of checkpoints to explain a change in a cell.",
     kind: "Short question",
     prompt:
       "A researcher grows normal skin cells and mutant skin cells in dishes. She damages the DNA of both with ultraviolet light. The normal cells stop dividing for several hours, and then most of them divide again, while some die. The mutant cells go on dividing without a pause. (The study is made up for practice.)",
@@ -133,7 +133,7 @@ export const writingQuizzes = [
         points: [
           [
             "Role",
-            "Earn the point for saying that a checkpoint stops the cycle until certain conditions are met, such as DNA that is complete and not damaged.",
+            "Earn the point for stating that a checkpoint stops the cycle until certain conditions are met, such as DNA that is complete and not damaged.",
           ],
         ],
         answer:
@@ -146,7 +146,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that the pause gave the cells time to repair their DNA, and that they could then pass the checkpoint.",
+            "Earn the point for stating that the pause gave the cells time to repair their DNA, and that they could then pass the checkpoint.",
           ],
         ],
         answer:
@@ -159,7 +159,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that the mutant cells will have more mutations or more damaged DNA.",
+            "Earn the point for stating that the mutant cells will have more mutations or more damaged DNA.",
           ],
         ],
         answer: "The mutant cells will have collected many more mutations.",
@@ -171,7 +171,7 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that the mutant cells copy and pass on damaged DNA, because they do not stop to repair it and do not undergo apoptosis.",
+            "Earn the point for stating that the mutant cells copy and pass on damaged DNA, because they do not stop to repair it and do not undergo apoptosis.",
           ],
         ],
         answer:
@@ -182,7 +182,7 @@ export const writingQuizzes = [
     alternate:
       "In (b), you can name p53 as a protein that holds the cycle while DNA is repaired. You do not have to, because the exam does not require the names of cyclins or CDKs.",
     errors: [
-      "Saying that ultraviolet light “kills the checkpoint” in all of the cells. The normal cells still have it.",
+      "Stating that ultraviolet light “kills the checkpoint” in all of the cells. The normal cells still have it.",
       "Writing only “the mutant cells will get cancer.” Say what happens to the DNA first.",
       "Giving the same sentence for parts (c) and (d). A prediction says what, and a justification says why.",
     ],

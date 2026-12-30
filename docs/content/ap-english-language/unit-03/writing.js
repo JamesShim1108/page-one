@@ -53,10 +53,10 @@ export const writingQuizzes = [
       "You could defend more use. Pinchot (Source B) says that waste can come from not using something, and Roosevelt (Source D) shows that parks matter most to people without money. You would then have to answer Source F.",
     errors: [
       "Writing one paragraph for each source. Give each paragraph a claim of your own.",
-      "Quoting Muir and Pinchot without saying how they answer each other.",
-      "Using the graph only to say that visits rose. Say what the rise means for your claim.",
+      "Quoting Muir and Pinchot without explaining how they answer each other.",
+      "Using the graph only to say that visits rose. Explain what the rise means for your claim.",
       "Taking an idea from a source without naming it.",
-      "Saying that Muir won. The valley was flooded.",
+      "Stating that Muir won. The valley was flooded.",
     ],
   }),
   frq(3, 2, {
@@ -100,7 +100,7 @@ export const writingQuizzes = [
     alternate:
       "You could organize the essay around the two halves of the passage: how the story wins agreement, and how the explanation spends it.",
     errors: [
-      "Retelling the story of the apples. Say what each part does to the audience.",
+      "Retelling the story of the apples. Explain what each part does to the audience.",
       "Calling the example “relatable” and stopping there. Say to whom, and what it allows Huxley to do next.",
       "Explaining induction instead of explaining why he explains it.",
       "Forgetting the audience. These listeners matter to almost every choice.",

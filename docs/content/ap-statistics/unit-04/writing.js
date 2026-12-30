@@ -16,7 +16,7 @@ export const writingQuizzes = [
         points: [
           [
             "Pairs",
-            "Earn the point for saying that each runner gives two times, one for each type of shoe, so the two lists are not independent.",
+            "Earn the point for stating that each runner gives two times, one for each type of shoe, so the two lists are not independent.",
           ],
         ],
         answer:
@@ -43,11 +43,11 @@ export const writingQuizzes = [
         points: [
           [
             "Randomization",
-            "Earn the point for saying that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)",
+            "Earn the point for stating that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)",
           ],
           [
             "Sample data",
-            "Earn the point for saying that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers.",
+            "Earn the point for stating that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers.",
           ],
         ],
         answer:
@@ -107,7 +107,7 @@ export const writingQuizzes = [
   }),
   frq(4, 2, {
     title: "Two bus lines",
-    headline: "Estimate a difference between two means, and use it to judge a claim.",
+    headline: "Estimate a difference between two means, and use it to evaluate a claim.",
     kind: "Practices 2, 3, and 4",
     prompt:
       "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are hypothetical.)",
@@ -183,7 +183,7 @@ export const writingQuizzes = [
         points: [
           [
             "Answer with 0",
-            "Earn the point for saying yes, because 0 is not in the interval.",
+            "Earn the point for stating yes, because 0 is not in the interval.",
           ],
         ],
         answer:
@@ -196,7 +196,7 @@ export const writingQuizzes = [
         points: [
           [
             "Sample size",
-            "Earn the point for saying that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n.",
+            "Earn the point for stating that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n.",
           ],
         ],
         answer:
@@ -209,7 +209,7 @@ export const writingQuizzes = [
         points: [
           [
             "Cause",
-            "Earn the point for saying no, because trips were not assigned to lines at random, with a possible other cause.",
+            "Earn the point for stating no, because trips were not assigned to lines at random, with a possible other cause.",
           ],
         ],
         answer:

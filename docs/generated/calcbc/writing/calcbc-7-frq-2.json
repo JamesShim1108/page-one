@@ -417,11 +417,11 @@
         "field": "d",
         "label": "(d) Limit and meaning",
         "points": 1,
-        "guidance": "Earn the point for 20 and for saying that the temperature of the tea approaches 20 degrees Celsius, the temperature of the room."
+        "guidance": "Earn the point for 20 and for stating that the temperature of the tea approaches 20 degrees Celsius, the temperature of the room."
       }
     ],
-    "modelResponse": "(a) At t = 0, dH/dt = −(1/10)(90 − 20) = −7. So H(5) ≈ 90 + (−7)(5) = 55 degrees Celsius.\n\n(b) d²H/dt² = −(1/10)(dH/dt) = (1/100)(H − 20). For H > 20 this is positive, so the graph of H is concave up and lies above the tangent line. The approximation is an underestimate.\n\n(c) dH/(H − 20) = −(1/10) dt, so ln|H − 20| = −t/10 + C. At t = 0, ln 70 = C. So |H − 20| = 70e^(−t/10). The tea starts warmer than 20 degrees, so H − 20 is positive, and H = 20 + 70e^(−t/10).\n\n(d) e^(−t/10) approaches 0, so the limit is 20. Over time, the temperature of the tea approaches 20 degrees Celsius, which is the temperature of the room.",
-    "alternateModel": "In (b), you can also say that dH/dt is negative and increasing toward 0, so the tea cools more slowly than the tangent line does.",
+    "modelResponse": "(a) At t = 0, dH/dt = −(1/10)(90 − 20) = −7. Therefore, H(5) ≈ 90 + (−7)(5) = 55 degrees Celsius.\n\n(b) d²H/dt² = −(1/10)(dH/dt) = (1/100)(H − 20). For H > 20 this is positive, so the graph of H is concave up and lies above the tangent line. The approximation is an underestimate.\n\n(c) dH/(H − 20) = −(1/10) dt, so ln|H − 20| = −t/10 + C. At t = 0, ln 70 = C. Therefore, |H − 20| = 70e^(−t/10). The tea starts warmer than 20 degrees, so H − 20 is positive, and H = 20 + 70e^(−t/10).\n\n(d) e^(−t/10) approaches 0, so the limit is 20. Over time, the temperature of the tea approaches 20 degrees Celsius, which is the temperature of the room.",
+    "alternateModel": "In (b), you can also state that dH/dt is negative and increasing toward 0, so the tea cools more slowly than the tangent line does.",
     "commonErrors": [
       "Writing H = 90e^(−t/10). That tea would cool to 0 degrees.",
       "Saying “underestimate, because it is concave up” without showing the second derivative.",
@@ -429,7 +429,7 @@
       "Putting −1/10 with the wrong side, as in −10 dH/(H − 20) = dt, and then losing the minus sign."
     ],
     "title": "A cup of tea",
-    "headline": "Estimate a temperature, say whether the estimate is too low, and then find it exactly.",
+    "headline": "Estimate a temperature, determine whether it is an underestimate, and then find the exact value.",
     "prompt": "A cup of tea is cooling in a room. Its temperature H, in degrees Celsius, satisfies dH/dt = −(1/10)(H − 20), where t is the time in minutes. At t = 0, the temperature of the tea is 90 degrees Celsius. (The situation is made up for practice.)"
   }
 }

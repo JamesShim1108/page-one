@@ -370,32 +370,32 @@
         "field": "d1",
         "label": "(d) (i) Claim",
         "points": 1,
-        "guidance": "Earn the point for saying that the student is wrong, or that the height is 4H."
+        "guidance": "Earn the point for stating that the student is wrong, or that the height is 4H."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the energy of the spring depends on the square of the compression."
+        "guidance": "Earn the point for stating that the energy of the spring depends on the square of the compression."
       },
       {
         "id": "e1-p1",
         "field": "e1",
         "label": "(e) (i) Smaller, with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the height is smaller because friction turns part of the mechanical energy into thermal energy."
+        "guidance": "Earn the point for stating that the height is smaller because friction turns part of the mechanical energy into thermal energy."
       }
     ],
-    "modelResponse": "(a) (i) Just before the release, all the energy is in the spring. At the highest point, all of it is gravitational potential energy. The two bars have the same height.\n\n(b) (i) The mechanical energy is conserved: ½kx² = mgH. So H = kx²/(2mg).\n\n(c) (i) ½(500)(0.20²) = 10 J = ½(0.80)v². So v² = 25, and v = 5.0 m/s.\n\n(d) (i) The student is wrong. The energy of the spring is ½kx², so twice the compression gives four times the energy. The height is proportional to the energy, so the block reaches 4H.\n\n(e) (i) It is smaller than H. Friction turns some of the mechanical energy into thermal energy, so less is left as gravitational potential energy.",
+    "modelResponse": "(a) (i) Just before the release, all the energy is in the spring. At the highest point, all of it is gravitational potential energy. The two bars have the same height.\n\n(b) (i) The mechanical energy is conserved: ½kx² = mgH. Therefore, H = kx²/(2mg).\n\n(c) (i) ½(500)(0.20²) = 10 J = ½(0.80)v². Therefore, v² = 25, and v = 5.0 m/s.\n\n(d) (i) The student is wrong. The energy of the spring is ½kx², so twice the compression gives four times the energy. The height is proportional to the energy, so the block reaches 4H.\n\n(e) (i) It is smaller than H. Friction turns some of the mechanical energy into thermal energy, so less is left as gravitational potential energy.",
     "alternateModel": "In (b), you may first find the speed after the spring, v = x√(k/m), and then use H = v²/(2g).",
     "commonErrors": [
       "Writing the energy of the spring as kx or kx².",
       "Including the kinetic energy at the highest point. The block stops there for an instant.",
-      "Saying in (e) that energy is lost. It changes into thermal energy."
+      "Stating in (e) that energy is lost. It changes into thermal energy."
     ],
     "title": "Launched by a spring",
-    "headline": "Follow the energy from a spring to a ramp, with and without friction.",
+    "headline": "Trace the energy from a spring to a ramp, with and without friction.",
     "prompt": "A block of mass m is held against a spring with the spring constant k. The spring is squeezed by a distance x. When the block is released, it slides along a level floor and then up a ramp. The floor and the ramp are smooth."
   }
 }

@@ -293,21 +293,21 @@
         "field": "a1",
         "label": "(a) (i) Grows",
         "points": 1,
-        "guidance": "Earn the point for saying that the buoyant force grows."
+        "guidance": "Earn the point for stating that the buoyant force grows."
       },
       {
         "id": "a1-p2",
         "field": "a1",
         "label": "(a) (i) Balance",
         "points": 1,
-        "guidance": "Earn the point for saying that the boat is again at rest, so the buoyant force has to balance a larger weight."
+        "guidance": "Earn the point for stating that the boat is again at rest, so the buoyant force has to balance a larger weight."
       },
       {
         "id": "a2-p1",
         "field": "a2",
         "label": "(a) (ii) Deeper, with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that d grows, because the boat has to push aside more water to get a larger buoyant force."
+        "guidance": "Earn the point for stating that d grows, because the boat has to push aside more water to obtain a larger buoyant force."
       },
       {
         "id": "b1-p1",
@@ -342,18 +342,18 @@
         "field": "d1",
         "label": "(d) (i) Higher, with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that it floats higher because ρ is in the bottom of the fraction, so d is smaller."
+        "guidance": "Earn the point for stating that it floats higher because ρ is in the bottom of the fraction, so d is smaller."
       }
     ],
     "modelResponse": "(a) (i) The buoyant force grows. The boat with the stone is heavier. It is at rest again, so the buoyant force has to be as large as the new, larger weight.\n\n(a) (ii) d grows. The buoyant force is the weight of the water that is pushed aside, so the boat has to push aside more water. It sinks until it does.\n\n(b) (i) The boat is at rest, so F_B = Mg. The water that is pushed aside has the volume Ad, so ρ(Ad)g = Mg, and d = M/(ρA).\n\n(c) (i) Yes. d is proportional to the total mass. When the stone is added, the mass grows, and d grows.\n\n(d) (i) It floats higher. ρ is in the denominator of d = M/(ρA), so a larger density gives a smaller depth.",
     "alternateModel": "In (b), you may use pressure: the water pushes up on the bottom with the gauge pressure ρgd on the area A, and this balances Mg.",
     "commonErrors": [
       "Using the density of the boat in the buoyant force.",
-      "Saying that the buoyant force falls in salt water because less of the boat is under the surface. It still equals the weight.",
+      "Stating that the buoyant force falls in salt water because less of the boat is under the surface. It still equals the weight.",
       "Using the full height of the boat in place of d."
     ],
     "title": "A toy boat in the tub",
-    "headline": "Explain why a boat sinks deeper, and then show how much.",
+    "headline": "Explain why a boat floats lower in the water, and then calculate how much.",
     "prompt": "A toy boat has flat, vertical sides. Its bottom is a rectangle with the area A. The boat has the mass M and floats at rest in water with the density ρ. The depth of its bottom below the surface is d."
   }
 }

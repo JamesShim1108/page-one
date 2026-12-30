@@ -43,10 +43,10 @@ export const writingQuizzes = [
         id: "c1",
         ask: "The first flask is heated to 400 K. How does the color of the gas change? Explain.",
         points: [
-          ["Change", "Earn the point for saying that it becomes darker brown."],
+          ["Change", "Earn the point for stating that it becomes darker brown."],
           [
             "Reason",
-            "Earn the point for saying that the forward reaction is endothermic, so K becomes larger and more NO₂ forms.",
+            "Earn the point for stating that the forward reaction is endothermic, so K becomes larger and more NO₂ forms.",
           ],
         ],
         answer:
@@ -59,11 +59,11 @@ export const writingQuizzes = [
         points: [
           [
             "Effect on Q",
-            "Earn the point for saying that Q doubles, because the numerator is multiplied by 4 and the denominator by 2.",
+            "Earn the point for stating that Q doubles, because the numerator is multiplied by 4 and the denominator by 2.",
           ],
           [
             "Conclusion",
-            "Earn the point for saying that the student is wrong, because Q > K and there is a net reaction toward N₂O₄.",
+            "Earn the point for stating that the student is wrong, because Q > K and there is a net reaction toward N₂O₄.",
           ],
         ],
         answer:
@@ -89,13 +89,13 @@ export const writingQuizzes = [
     errors: [
       "Forgetting to square the pressure of NO₂.",
       "Subtracting 2.40 from 2.00. One N₂O₄ makes two NO₂.",
-      "Writing “it shifts to the right” in (c) without saying why.",
+      "Writing “it shifts to the right” in (c) without explaining why.",
       "Writing that the reaction stops at equilibrium.",
     ],
   }),
   frq(7, 2, {
     title: "How much silver?",
-    headline: "Find a solubility, and then lower it.",
+    headline: "Calculate a solubility, and then determine how to reduce it.",
     kind: "Short question",
     prompt: "The Ksp of silver chloride, AgCl, is 1.8 × 10⁻¹⁰ at 25°C.",
     parts: [
@@ -124,11 +124,11 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that the Cl⁻ from NaCl makes Q reach Ksp when far less Ag⁺ is in solution.",
+            "Earn the point for stating that the Cl⁻ from NaCl makes Q reach Ksp when far less Ag⁺ is in solution.",
           ],
         ],
         answer:
-          "NaCl already supplies Cl⁻. So Q = [Ag⁺][Cl⁻] reaches Ksp when much less AgCl has dissolved.",
+          "NaCl already supplies Cl⁻. Therefore, Q = [Ag⁺][Cl⁻] reaches Ksp when much less AgCl has dissolved.",
         review: ["7.12", "idea", "One of the ions is already there"],
       },
     ],
@@ -137,7 +137,7 @@ export const writingQuizzes = [
     errors: [
       "Omitting the states in the equation.",
       "Dividing Ksp by 2 in place of taking the square root.",
-      "Saying that Ksp becomes smaller in the NaCl solution.",
+      "Stating that Ksp becomes smaller in the NaCl solution.",
     ],
   }),
 ];

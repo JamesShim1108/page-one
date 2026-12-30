@@ -418,7 +418,7 @@
         "field": "a",
         "label": "(a) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that f′ changes from negative to positive at these values."
+        "guidance": "Earn the point for stating that f′ changes from negative to positive at these values."
       },
       {
         "id": "b-p1",
@@ -432,7 +432,7 @@
         "field": "b",
         "label": "(b) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that f′ is negative and increasing on these intervals."
+        "guidance": "Earn the point for stating that f′ is negative and increasing on these intervals."
       },
       {
         "id": "c-p1",
@@ -446,7 +446,7 @@
         "field": "c",
         "label": "(c) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that f′ changes from increasing to decreasing at x = 2 and from decreasing to increasing at x = 4."
+        "guidance": "Earn the point for stating that f′ changes from increasing to decreasing at x = 2 and from decreasing to increasing at x = 4."
       },
       {
         "id": "d-p1",
@@ -470,11 +470,11 @@
         "guidance": "Earn the point for “increasing, because h′(2) > 0.”"
       }
     ],
-    "modelResponse": "(a) f has relative minimums at x = 1 and x = 6, because f′ changes from negative to positive at each of these values.\n\n(b) f is decreasing and its graph is concave up on 0 < x < 1 and on 4 < x < 6, because f′ is negative and increasing on both intervals.\n\n(c) The graph of f has points of inflection at x = 2, where f′ changes from increasing to decreasing, and at x = 4, where f′ changes from decreasing to increasing.\n\n(d) By the chain rule, h′(x) = 2f(x) · f′(x). So h′(2) = 2(3)(2) = 12. Since h′(2) > 0, h is increasing at x = 2.",
-    "alternateModel": "In (c), you can say that f″ changes sign: the slope of the graph of f′ is 2, then −2, and then 1.",
+    "modelResponse": "(a) f has relative minimums at x = 1 and x = 6, because f′ changes from negative to positive at each of these values.\n\n(b) f is decreasing and its graph is concave up on 0 < x < 1 and on 4 < x < 6, because f′ is negative and increasing on both intervals.\n\n(c) The graph of f has points of inflection at x = 2, where f′ changes from increasing to decreasing, and at x = 4, where f′ changes from decreasing to increasing.\n\n(d) By the chain rule, h′(x) = 2f(x) · f′(x). Therefore, h′(2) = 2(3)(2) = 12. Since h′(2) > 0, h is increasing at x = 2.",
+    "alternateModel": "In (c), you can state that f″ changes sign: the slope of the graph of f′ is 2, then −2, and then 1.",
     "commonErrors": [
       "Reading the graph as if it showed f, and giving x = 4 as the only minimum in part (a).",
-      "Writing “it changes from negative to positive” without saying that f′ is what changes.",
+      "Writing “it changes from negative to positive” without stating that f′ is what changes.",
       "Giving 0 < x < 2 in part (b). f is increasing on part of that interval.",
       "Omitting the factor f′(x) in part (d)."
     ],

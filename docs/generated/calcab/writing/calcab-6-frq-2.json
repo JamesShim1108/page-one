@@ -431,7 +431,7 @@
         "field": "b",
         "label": "(b) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that g′ = f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4."
+        "guidance": "Earn the point for stating that g′ = f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4."
       },
       {
         "id": "c-p1",
@@ -469,8 +469,8 @@
         "guidance": "Earn the point for h′(1) = f(1) · 2 = 2."
       }
     ],
-    "modelResponse": "(a) g(6) = ∫[0, 6] f(t) dt = 2 − 2π. The triangle has area 2, and the semicircle has area (1/2)π(2)² = 2π and lies below the axis. g(−2) = ∫[0, −2] f(t) dt = −∫[−2, 0] f(t) dt = −2.\n\n(b) The points of inflection are at x = 0 and x = 4. g′ = f, and f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4.\n\n(c) g′(x) = f(x), which is 0 at x = 2 in the open interval. The candidates are x = −2, 2, and 6. g(−2) = −2, g(2) = 2, and g(6) = 2 − 2π ≈ −4.28. The absolute minimum value is 2 − 2π.\n\n(d) By the Fundamental Theorem and the chain rule, h′(x) = f(x²) · 2x. So h′(1) = f(1) · 2 = 1 · 2 = 2.",
-    "alternateModel": "In (c), you can say that g increases on [−2, 2] and decreases on [2, 6], because f changes from positive to negative at x = 2. So the minimum must be at an endpoint.",
+    "modelResponse": "(a) g(6) = ∫[0, 6] f(t) dt = 2 − 2π. The triangle has area 2, and the semicircle has area (1/2)π(2)² = 2π and lies below the axis. g(−2) = ∫[0, −2] f(t) dt = −∫[−2, 0] f(t) dt = −2.\n\n(b) The points of inflection are at x = 0 and x = 4. g′ = f, and f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4.\n\n(c) g′(x) = f(x), which is 0 at x = 2 in the open interval. The candidates are x = −2, 2, and 6. g(−2) = −2, g(2) = 2, and g(6) = 2 − 2π ≈ −4.28. The absolute minimum value is 2 − 2π.\n\n(d) By the Fundamental Theorem and the chain rule, h′(x) = f(x²) · 2x. Therefore, h′(1) = f(1) · 2 = 1 · 2 = 2.",
+    "alternateModel": "In (c), you can state that g increases on [−2, 2] and decreases on [2, 6], because f changes from positive to negative at x = 2. Therefore, the minimum must be at an endpoint.",
     "commonErrors": [
       "Giving g(−2) = 2. The integral goes from 0 back to −2, so its sign changes.",
       "Adding 2π in part (a), although the semicircle is below the axis.",

@@ -4,7 +4,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "A temple, a map, and a menu",
-    headline: "Use two sources to explain how culture spreads and changes.",
+    headline: "Use two sources to explain how culture diffuses and changes.",
     kind: "Two stimuli",
     prompt:
       "The first table shows where followers of two religions live. The second describes restaurants of one company in four countries. (The religions, the company, and the data are made up for practice.)",
@@ -45,7 +45,7 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that its followers are spread over many regions and that few live in its hearth, with a number.",
+            "Earn the point for stating that its followers are spread over many regions and that few live in its hearth, with a number.",
           ],
         ],
         answer:
@@ -82,7 +82,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Many people in India are Hindu, and for them the cow is sacred. So the company sells burgers made of spiced potato and omits beef.",
+          "Many people in India are Hindu, and for them the cow is sacred. Therefore, the company sells burgers made of spiced potato and omits beef.",
         review: ["3.8", "blends", "New things from old ones"],
       },
       {
@@ -118,7 +118,7 @@ export const writingQuizzes = [
       "Calling Religion X “ethnic” because it began in one place. Every religion has a hearth.",
       "Omitting numbers in (b) when the table gives them.",
       "Writing “missionaries” in (c). An ethnic religion spreads mainly when its members move.",
-      "Saying only “the menus are different” in (e). Link the food to a belief.",
+      "Stating only “the menus are different” in (e). Link the food to a belief.",
     ],
   }),
   frq(3, 2, {
@@ -160,7 +160,7 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that a pidgin is a simple mix that is nobody’s first language, and a creole is a mix that people grow up speaking.",
+            "Earn the point for stating that a pidgin is a simple mix that is nobody’s first language, and a creole is a mix that people grow up speaking.",
           ],
         ],
         answer:
@@ -225,8 +225,8 @@ export const writingQuizzes = [
     errors: [
       "Defining a lingua franca as “the official language.” The two can be the same, but the terms mean different things.",
       "Describing something in (d) that cannot be seen, such as a law.",
-      "Mixing up syncretism and assimilation. In syncretism, both cultures are still there in the new form.",
-      "Writing only “the internet” in (g). Say who uses it and how it makes new speakers.",
+      "Confusing syncretism and assimilation. In syncretism, both cultures are still there in the new form.",
+      "Writing only “the internet” in (g). Explain who uses it and how it makes new speakers.",
     ],
   }),
 ];

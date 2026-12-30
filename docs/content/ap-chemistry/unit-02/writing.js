@@ -39,11 +39,11 @@ export const writingQuizzes = [
           ["Shape", "Earn the point for trigonal pyramidal."],
           [
             "Angle with explanation",
-            "Earn the point for an angle a little less than 109.5°, because the lone pair repels the bonding pairs more strongly than they repel each other.",
+            "Earn the point for an angle slightly less than 109.5°, because the lone pair repels the bonding pairs more strongly than they repel each other.",
           ],
         ],
         answer:
-          "Nitrogen has four electron domains, and one is a lone pair, so the shape is trigonal pyramidal. The bond angle is a little less than 109.5°, because the lone pair pushes the bonding pairs closer together.",
+          "Nitrogen has four electron domains, and one is a lone pair, so the shape is trigonal pyramidal. The bond angle is slightly less than 109.5°, because the lone pair pushes the bonding pairs closer together.",
         review: ["2.7", "shapes", "Shapes from VSEPR"],
       },
       {
@@ -65,7 +65,7 @@ export const writingQuizzes = [
         points: [
           [
             "Resonance",
-            "Earn the point for saying that two equivalent structures can be drawn and that the real ion is a blend of the two, so both bonds are the same.",
+            "Earn the point for stating that two equivalent structures can be drawn and that the real ion is a blend of the two, so both bonds are the same.",
           ],
         ],
         answer:
@@ -104,11 +104,11 @@ export const writingQuizzes = [
         points: [
           [
             "Charges",
-            "Earn the point for saying that the ions in MgO have charges of 2+ and 2−, and those in NaF have charges of 1+ and 1−.",
+            "Earn the point for stating that the ions in MgO have charges of 2+ and 2−, and those in NaF have charges of 1+ and 1−.",
           ],
           [
             "Link to melting point",
-            "Earn the point for saying that the stronger attraction in MgO takes more energy to overcome.",
+            "Earn the point for stating that the stronger attraction in MgO takes more energy to overcome.",
           ],
         ],
         answer:
@@ -121,7 +121,7 @@ export const writingQuizzes = [
         points: [
           [
             "Mobile ions",
-            "Earn the point for saying that the ions are held in place in the solid and are free to move in the liquid.",
+            "Earn the point for stating that the ions are held in place in the solid and are free to move in the liquid.",
           ],
         ],
         answer:
@@ -134,13 +134,13 @@ export const writingQuizzes = [
     errors: [
       "Omitting the lone pair on nitrogen in part (a), which changes every later answer.",
       "Giving the electron-domain geometry, tetrahedral, as the shape in part (b).",
-      "Saying that the ion “switches back and forth” between two structures in part (d).",
-      "Saying that electrons move in melted NaF. The ions carry the charge.",
+      "Stating that the ion “switches back and forth” between two structures in part (d).",
+      "Stating that electrons move in melted NaF. The ions carry the charge.",
     ],
   }),
   frq(2, 2, {
     title: "Three carbon–carbon bonds",
-    headline: "Connect bond order, length, and energy.",
+    headline: "Relate bond order, length, and energy.",
     kind: "Short question",
     prompt: "The table gives average values for three types of carbon–carbon bonds.",
     blocks: [
@@ -174,7 +174,7 @@ export const writingQuizzes = [
         points: [
           [
             "Minimum and repulsion",
-            "Earn the point for saying that the potential energy is lowest at 134 pm and that repulsion is stronger than attraction at a shorter distance.",
+            "Earn the point for stating that the potential energy is lowest at 134 pm and that repulsion is stronger than attraction at a shorter distance.",
           ],
         ],
         answer:
@@ -209,7 +209,7 @@ export const writingQuizzes = [
       "In (c), you can also start from the shape. The bonds around each carbon atom are flat, with angles of about 120°, which matches sp².",
     errors: [
       "Describing the trend in part (a) without explaining it.",
-      "Saying that the atoms stop moving at the lowest energy. They still vibrate around that distance.",
+      "Stating that the atoms stop moving at the lowest energy. They still vibrate around that distance.",
       "Counting the double bond as two sigma bonds in part (d).",
     ],
   }),

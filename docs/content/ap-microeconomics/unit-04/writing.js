@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(4, 1, {
     title: "The only bridge in town",
     headline:
-      "Draw a monopoly, find what it costs the town, and let it charge everyone differently.",
+      "Graph a monopoly, calculate its deadweight loss, and analyze price discrimination.",
     kind: "Long question",
     prompt:
       "Tollmaster owns the only bridge over a river. Its demand curve slopes down, its marginal cost curve slopes up, and it is earning a positive economic profit. It charges every driver the same toll. (The company is made up for practice.)",
@@ -96,17 +96,18 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b), you can say that a firm at an inelastic point could raise its revenue and cut its cost by selling less, so it would not stay there.",
+      "In (b), you can state that a firm at an inelastic point could raise its revenue and cut its cost by selling less, so it would not stay there.",
     errors: [
       "Reading Pm at the crossing of MR and MC.",
       "Placing Qe at the lowest point of ATC.",
       "Raising the price in (c) “to pay the tax.”",
-      "Saying that perfect price discrimination creates deadweight loss.",
+      "Stating that perfect price discrimination creates deadweight loss.",
     ],
   }),
   frq(4, 2, {
     title: "Two coffee chains",
-    headline: "Read a payoff table, find the equilibrium, and pay someone to change.",
+    headline:
+      "Interpret a payoff matrix, find the equilibrium, and determine an incentive that changes it.",
     kind: "Short question",
     prompt:
       "Beanery and Cupful are the only coffee chains in a town. Each decides separately whether to open on Sundays. The table shows their weekly profits, with Beanery’s first. (The chains and the numbers are made up for practice.)",
@@ -182,7 +183,8 @@ export const writingQuizzes = [
         review: ["4.5", "change", "Change the game"],
       },
     ],
-    alternate: "In (d), an answer of $401 is fine as the smallest whole-dollar payment.",
+    alternate:
+      "In (d), an answer of $401 is acceptable as the smallest whole-dollar payment.",
     errors: [
       "Comparing Beanery’s $900 with Cupful’s $700 to find a dominant strategy.",
       "Calling the cell with the largest total the Nash equilibrium.",

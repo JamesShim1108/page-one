@@ -36,7 +36,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for F_T = Mg/2 + mgx/L."],
         ],
         answer:
-          "The beam is at rest, so the net torque about the hinge is zero: F_T L − Mg(L/2) − mgx = 0. So F_T = Mg/2 + mgx/L.",
+          "The beam is at rest, so the net torque about the hinge is zero: F_T L − Mg(L/2) − mgx = 0. Therefore, F_T = Mg/2 + mgx/L.",
         review: ["5.5", "solve", "Choose a clever axis"],
       },
       {
@@ -52,7 +52,7 @@ export const writingQuizzes = [
         points: [
           [
             "Falls, with a reason",
-            "Earn the point for saying that the tension falls because x is smaller in the term mgx/L.",
+            "Earn the point for stating that the tension falls because x is smaller in the term mgx/L.",
           ],
         ],
         answer:
@@ -68,7 +68,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for α = 3g/(2L)."],
         ],
         answer:
-          "Only the weight of the beam has a torque about the hinge: τ = MgL/2. So α = (MgL/2)/(⅓ML²) = 3g/(2L).",
+          "Only the weight of the beam has a torque about the hinge: τ = MgL/2. Therefore, α = (MgL/2)/(⅓ML²) = 3g/(2L).",
         review: ["5.6", "law", "The rotational second law"],
       },
     ],
@@ -102,7 +102,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a1",
-        ask: "Describe a procedure to collect data that can be used to find I. Say how you get the angular acceleration of the wheel.",
+        ask: "Describe a procedure to collect data that can be used to find I. Explain how you determine the angular acceleration of the wheel.",
         points: [
           [
             "Vary the mass",
@@ -161,11 +161,11 @@ export const writingQuizzes = [
         points: [
           [
             "Too large",
-            "Earn the point for saying that mgR is larger than the true torque.",
+            "Earn the point for stating that mgR is larger than the true torque.",
           ],
           [
             "Reason",
-            "Earn the point for saying that the hanging mass accelerates down, so the tension is less than mg.",
+            "Earn the point for stating that the hanging mass accelerates down, so the tension is less than mg.",
           ],
         ],
         answer:
@@ -174,7 +174,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), any two points that are far apart on the line of best fit will do. A slope from 0.019 to 0.021 kg·m² is fine.",
+      "In (c), any two points that are far apart on the line of best fit will do. A slope from 0.019 to 0.021 kg·m² is acceptable.",
     errors: [
       "Using mg for the tension.",
       "Forgetting to divide the acceleration of the mass by R.",

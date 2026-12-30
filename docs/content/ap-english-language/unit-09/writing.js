@@ -51,7 +51,7 @@ export const writingQuizzes = [
   }),
   frq(9, 2, {
     title: "Changing a mind",
-    headline: "Take a position on whether arguments really change people.",
+    headline: "Take a position on whether arguments actually change people.",
     kind: "Argument",
     prompt:
       "People often say that nobody has ever been argued out of an opinion. Others point to juries, elections, and scientific discoveries as proof that people do change their minds when they hear good reasons. Write an essay that argues your position on the extent to which argument can change people’s minds. Use evidence from your reading, your experience, or your observations.",
@@ -89,7 +89,7 @@ export const writingQuizzes = [
     alternate:
       "You could argue that people are changed by experience far more than by argument. A person who meets a refugee may drop a view that a hundred essays had not touched. You would then need to say what argument is still good for, perhaps for helping us to understand what an experience meant.",
     errors: [
-      "Listing famous speeches and saying that they changed the world. Show one mind, and show what moved it.",
+      "Listing famous speeches and stating that they changed the world. Show one mind, and show what moved it.",
       "Answering only yes or no. The prompt asks how far.",
       "Treating people who do not change as stupid. Ask what they have to lose.",
       "Writing an essay on persuasion that never answers the other side.",

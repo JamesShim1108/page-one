@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(9, 1, {
     title: "A copper and lead cell",
     headline:
-      "Set up a galvanic cell, find its free energy, and predict what a change does.",
+      "Set up a galvanic cell, find its free energy, and predict the effect of a change.",
     kind: "Long question",
     prompt:
       "A student builds a galvanic cell from a copper electrode in 1.0 M Cu(NO₃)₂ and a lead electrode in 1.0 M Pb(NO₃)₂ at 298 K, with a wire and a salt bridge of KNO₃.",
@@ -74,11 +74,11 @@ export const writingQuizzes = [
         points: [
           [
             "Effect on Q",
-            "Earn the point for saying that [Pb²⁺] falls, so Q becomes smaller than 1.",
+            "Earn the point for stating that [Pb²⁺] falls, so Q becomes smaller than 1.",
           ],
           [
             "Conclusion",
-            "Earn the point for saying that the voltage increases, because the cell is farther from equilibrium.",
+            "Earn the point for stating that the voltage increases, because the cell is farther from equilibrium.",
           ],
         ],
         answer:
@@ -91,11 +91,11 @@ export const writingQuizzes = [
         points: [
           [
             "Result with a reason",
-            "Earn the point for it stops, because charge builds up in the half-cells when ions cannot move.",
+            "Earn the point for it stops, because charge accumulates in the half-cells when ions cannot move.",
           ],
         ],
         answer:
-          "The current stops. Without the salt bridge, positive charge builds up at the anode and negative charge at the cathode, and no more electrons can flow.",
+          "The current stops. Without the salt bridge, positive charge accumulates at the anode and negative charge at the cathode, and no more electrons can flow.",
         review: ["9.8", "parts", "The parts of a galvanic cell"],
       },
       {
@@ -113,7 +113,7 @@ export const writingQuizzes = [
       "Writing E° = 0.34 + (−0.13) = 0.21 V.",
       "Omitting n = 2 in part (b1).",
       "Using Le Châtelier’s principle in (c1). A working cell is not at equilibrium.",
-      "Saying that electrons flow through the salt bridge.",
+      "Stating that electrons flow through the salt bridge.",
     ],
   }),
   frq(9, 2, {
@@ -129,7 +129,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that a gas forms from a solid, and its particles are much more dispersed.",
+            "Earn the point for stating that a gas forms from a solid, and its particles are much more dispersed.",
           ],
         ],
         answer:
@@ -162,7 +162,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that the reaction has a high activation energy, so it is slow at that temperature.",
+            "Earn the point for stating that the reaction has a high activation energy, so it is slow at that temperature.",
           ],
         ],
         answer:
@@ -175,7 +175,7 @@ export const writingQuizzes = [
     errors: [
       "Using 175 with kilojoules.",
       "Writing “more disorder” without naming the gas in (a1).",
-      "Saying in (d1) that the reaction is at equilibrium.",
+      "Stating in (d1) that the reaction is at equilibrium.",
     ],
   }),
 ];

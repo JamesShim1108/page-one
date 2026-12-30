@@ -282,7 +282,7 @@
       {
         "id": "b1",
         "label": "Part (b) (i)",
-        "prompt": "(b) (i) Which quantities should the students graph to get a straight line? How is the slope related to g?",
+        "prompt": "(b) (i) Which quantities should the students graph to obtain a straight line? How is the slope related to g?",
         "required": true,
         "rows": 6,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -387,17 +387,17 @@
         "field": "d1",
         "label": "(d) (i) No change",
         "points": 1,
-        "guidance": "Earn the point for saying that the slope remains the same."
+        "guidance": "Earn the point for stating that the slope remains the same."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that every length is too short by the same amount, so the line only shifts sideways."
+        "guidance": "Earn the point for stating that every length is too short by the same amount, so the line only shifts sideways."
       }
     ],
-    "modelResponse": "(a) (i) Hang the bob from a string, and measure the length L from the pivot to the center of the bob. Pull it aside by a small angle, less than 15°, and let it go. Time the swings with the stopwatch. Repeat for at least five lengths.\n\n(a) (ii) Time 20 full swings, and divide by 20. The error in starting and stopping the stopwatch is then shared by 20 swings.\n\n(b) (i) T² = (4π²/g)L. A graph of T² against L is a straight line with the slope 4π²/g.\n\n(c) (i) The points lie close to a straight line through the origin with the slope 4.0 s²/m. So g = 4π²/4.0 = 9.9 m/s².\n\n(d) (i) The slope does not change. Every length is too short by the same amount, the radius of the bob, so the entire line shifts to the left and remains parallel to itself. It no longer passes through the origin.",
+    "modelResponse": "(a) (i) Hang the bob from a string, and measure the length L from the pivot to the center of the bob. Pull it aside by a small angle, less than 15°, and let it go. Time the swings with the stopwatch. Repeat for at least five lengths.\n\n(a) (ii) Time 20 full swings, and divide by 20. The error in starting and stopping the stopwatch is then shared by 20 swings.\n\n(b) (i) T² = (4π²/g)L. A graph of T² against L is a straight line with the slope 4π²/g.\n\n(c) (i) The points lie close to a straight line through the origin with the slope 4.0 s²/m. Therefore, g = 4π²/4.0 = 9.9 m/s².\n\n(d) (i) The slope does not change. Every length is too short by the same amount, the radius of the bob, so the entire line shifts to the left and remains parallel to itself. It no longer passes through the origin.",
     "alternateModel": "You may graph T against √L. Then the slope is 2π/√g.",
     "commonErrors": [
       "Graphing T against L and forcing a straight line through a curve.",
@@ -405,7 +405,7 @@
       "Using large angles, for which T = 2π√(L/g) is not exact."
     ],
     "title": "Finding g with a pendulum",
-    "headline": "Choose a graph that turns a curve into a line.",
+    "headline": "Select variables that linearize a graph.",
     "prompt": "Students want to measure the gravitational field strength g with a simple pendulum. They have string, a small metal bob, a meterstick, a protractor, and a stopwatch."
   }
 }

@@ -4,7 +4,7 @@ import { essayRows, excerpts, frq } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Both, neither, each",
-    headline: "Analyze how Lincoln keeps two enemies in one sentence.",
+    headline: "Analyze how Lincoln addresses two opposing sides within one sentence.",
     kind: "Rhetorical analysis",
     prompt:
       "On March 4, 1865, Abraham Lincoln began his second term as president. The Civil War was almost won, and the crowd expected to hear about victory. Instead, he spoke for about seven minutes about what the two sides shared. Read the passage carefully. Write an essay that analyzes the rhetorical choices Lincoln makes to prepare his audience for peace with the South.",
@@ -45,7 +45,7 @@ export const writingQuizzes = [
     errors: [
       "Retelling the causes of the Civil War. The essay is about his words and not about the war.",
       "Writing that Lincoln blames both sides equally. Look again at “make” and “accept.”",
-      "Naming parallelism with no effect. Say what the matching clauses let the audience hear.",
+      "Naming parallelism with no effect. Explain what the matching clauses let the audience hear.",
       "Forgetting the date. The crowd expected a victory speech, and this is why his choices are surprising.",
     ],
   }),

@@ -383,18 +383,18 @@
         "field": "d",
         "label": "(d) Wavelength",
         "points": 1,
-        "guidance": "Earn the point for saying that the solution absorbs green light strongly and red light very little, so 525 nm gives a larger, more sensitive absorbance."
+        "guidance": "Earn the point for stating that the solution absorbs green light strongly and red light very little, so 525 nm gives a larger, more sensitive absorbance."
       }
     ],
     "modelResponse": "(a) M₁V₁ = M₂V₂, so V₁ = (0.00100 M)(100.0 mL)/(0.0200 M) = 5.00 mL.\n\n(b) Absorbance is proportional to concentration, so c = (0.96/2.40)(0.00100 M) = 4.0 × 10⁻⁴ M.\n\n(c) It is too low. The water diluted the unknown, so less light was absorbed. A lower absorbance gives a lower calculated concentration.\n\n(d) A purple solution lets red and blue light through and absorbs green light. At 525 nm the absorbance is large and changes clearly with concentration. At 700 nm it would be close to zero for every solution.",
     "alternateModel": "In (b), you can first find ε: 2.40/((1.00)(0.00100)) = 2,400 1/(M·cm). Then c = 0.96/((2,400)(1.00)) = 4.0 × 10⁻⁴ M.",
     "commonErrors": [
-      "Dividing the wrong way in part (a), which gives 2,000 mL.",
-      "Saying in part (c) that the water “does not absorb, so nothing changes.” It dilutes the sample.",
+      "Dividing in the wrong order in part (a), which gives 2,000 mL.",
+      "Stating in part (c) that the water “does not absorb, so nothing changes.” It dilutes the sample.",
       "Choosing the color that the solution looks like in part (d). That light is not absorbed."
     ],
     "title": "How purple is it?",
-    "headline": "Dilute a solution, and find an unknown concentration with light.",
+    "headline": "Dilute a solution, and determine an unknown concentration by spectrophotometry.",
     "prompt": "A student has a 0.0200 M solution of purple KMnO₄ and an unknown solution of KMnO₄. The student uses a spectrophotometer set at 525 nm and a 1.00 cm container."
   }
 }

@@ -577,14 +577,14 @@
         "guidance": "Earn the point for explaining that U(12) = 800(1.5)¹² ≈ 103,797, which is far more than the 15,000 students in the district, because an exponential model increases without bound while the number of users cannot exceed 15,000."
       }
     ],
-    "modelResponse": "A (i). U(1) = 1200 and U(3) = 2700 give ab = 1200 and ab³ = 2700.\n\nA (ii). Dividing, ab³/(ab) = b² = 2700/1200 = 2.25, so b = 1.5 (b > 0). Then a = 1200/1.5 = 800. U(t) = 800(1.5)ᵗ.\n\nB (i). (U(3) − U(1))/(3 − 1) = (2700 − 1200)/2 = 750. The average rate of change is 750 students per month.\n\nB (ii). U(2) = 800(1.5)² = 1800. Over [1, 2] the average rate of change is (1800 − 1200)/1 = 600 students per month, and over [2, 3] it is (2700 − 1800)/1 = 900 students per month. Both are positive and the second is greater, so the number of students is increasing at an increasing rate.\n\nC (i). 800(1.5)ᵗ = 10000, so (1.5)ᵗ = 12.5. Using a graphing calculator, t = 6.229 months.\n\nC (ii). The model gives U(12) = 800(1.5)¹² ≈ 103,797 students. An exponential model with b > 1 increases without bound, but the number of users cannot be more than the 15,000 students in the district. So U is not appropriate for t = 12.",
+    "modelResponse": "A (i). U(1) = 1200 and U(3) = 2700 give ab = 1200 and ab³ = 2700.\n\nA (ii). Dividing, ab³/(ab) = b² = 2700/1200 = 2.25, so b = 1.5 (b > 0). Then a = 1200/1.5 = 800. U(t) = 800(1.5)ᵗ.\n\nB (i). (U(3) − U(1))/(3 − 1) = (2700 − 1200)/2 = 750. The average rate of change is 750 students per month.\n\nB (ii). U(2) = 800(1.5)² = 1800. Over [1, 2] the average rate of change is (1800 − 1200)/1 = 600 students per month, and over [2, 3] it is (2700 − 1800)/1 = 900 students per month. Both are positive and the second is greater, so the number of students is increasing at an increasing rate.\n\nC (i). 800(1.5)ᵗ = 10000, so (1.5)ᵗ = 12.5. Using a graphing calculator, t = 6.229 months.\n\nC (ii). The model gives U(12) = 800(1.5)¹² ≈ 103,797 students. An exponential model with b > 1 increases without bound, but the number of users cannot be more than the 15,000 students in the district. Therefore, U is not appropriate for t = 12.",
     "alternateModel": "In A (ii) a graphing calculator may be used to solve the system. In C (ii) it is also correct to find when the model reaches 15,000, at t ≈ 7.229 months, and explain that predictions after that time exceed the district's population.",
     "commonErrors": [
       "Writing a + b = 1200, a linear relationship, instead of ab = 1200.",
       "Using b² = 2.25 as the value of b.",
       "Reporting 1500 students, the change, instead of dividing by 2 months.",
       "Saying 'increasing' without comparing two average rates of change.",
-      "Saying the model fails 'because it is a model' without referring to the 15,000-student limit."
+      "Stating the model fails 'because it is a model' without referring to the 15,000-student limit."
     ]
   }
 }

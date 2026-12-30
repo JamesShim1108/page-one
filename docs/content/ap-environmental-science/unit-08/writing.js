@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(8, 1, {
     title: "Upstream and downstream of a town",
-    headline: "Read data on a river, explain them, and design a better study.",
+    headline: "Interpret data on a river, explain them, and design a better study.",
     kind: "Design an investigation",
     prompt:
       "Students tested a river above and below the outlet of a town’s sewage plant on one day in July. The plant uses primary and secondary treatment and then disinfects the water. Farther downstream, a lake has a bloom of algae each summer.",
@@ -61,7 +61,7 @@ export const writingQuizzes = [
           ["Step", "Earn the point for tertiary treatment."],
           [
             "Evidence",
-            "Earn the point for saying that phosphorus rises from 0.05 to 0.95 mg/L below the outlet.",
+            "Earn the point for stating that phosphorus rises from 0.05 to 0.95 mg/L below the outlet.",
           ],
         ],
         answer:
@@ -74,7 +74,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that bacteria hardly change, from 30 to 35 per 100 mL.",
+            "Earn the point for stating that bacteria hardly change, from 30 to 35 per 100 mL.",
           ],
         ],
         answer:
@@ -87,11 +87,11 @@ export const writingQuizzes = [
         points: [
           [
             "Bloom",
-            "Earn the point for saying that phosphorus causes algae to grow and that they die and sink.",
+            "Earn the point for stating that phosphorus causes algae to grow and that they die and sink.",
           ],
           [
             "Decay",
-            "Earn the point for saying that bacteria or decomposers use up oxygen as they break down the algae.",
+            "Earn the point for stating that bacteria or decomposers use up oxygen as they break down the algae.",
           ],
         ],
         answer:
@@ -104,11 +104,11 @@ export const writingQuizzes = [
         points: [
           [
             "Effect",
-            "Earn the point for saying that fish or other animals suffocate or have to leave.",
+            "Earn the point for stating that fish or other animals suffocate or have to leave.",
           ],
         ],
         answer:
-          "Fish cannot get enough oxygen at 1.4 mg/L, so they die or move away from the deep water.",
+          "Fish cannot obtain enough oxygen at 1.4 mg/L, so they die or move away from the deep water.",
         review: ["8.2", "tolerance", "The edge of the range"],
       },
       {
@@ -187,7 +187,7 @@ export const writingQuizzes = [
         points: [
           [
             "Description",
-            "Earn the point for saying that methane from decomposition is collected and burned to turn a turbine or generator.",
+            "Earn the point for stating that methane from decomposition is collected and burned to turn a turbine or generator.",
           ],
         ],
         answer:
@@ -227,7 +227,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that reducing uses no energy or raw material, while recycling needs energy for transport and processing.",
+            "Earn the point for stating that reducing uses no energy or raw material, while recycling needs energy for transport and processing.",
           ],
         ],
         answer:

@@ -4,7 +4,7 @@ import { essayRows, excerpts, frq } from "../kit.js";
 export const writingQuizzes = [
   frq(8, 1, {
     title: "A very reasonable man",
-    headline: "Analyze how Swift makes good manners frightening.",
+    headline: "Analyze how Swift makes courtesy unsettling.",
     kind: "Rhetorical analysis",
     prompt:
       "In 1729, when hunger was common in Ireland and much of the land was owned by landlords who lived in England, Jonathan Swift published a pamphlet that pretended to offer a solution. The passage is spoken by an invented speaker. Read it carefully. Write an essay that analyzes the rhetorical choices Swift makes to criticize the treatment of the Irish poor.",
@@ -91,7 +91,7 @@ export const writingQuizzes = [
     errors: [
       "Retelling the story of the ax. The reader has just read it.",
       "Writing about perfectionism in general. Choose one task and one moment of giving up.",
-      "Praising hard work for two pages. Say what the hard work is for.",
+      "Praising hard work for two pages. Explain what the hard work is for.",
       "Forgetting “the extent to which.” Draw the line somewhere, and defend it.",
     ],
   }),

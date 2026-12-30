@@ -51,14 +51,14 @@ export const writingQuizzes = [
       "You could defend Du Bois. Pay and practical skill (Sources A, E) can be learned on the job, and school may be the only time in life when a person is free to ask what a job is for. You would then have to answer Thoreau, who thinks that life is a better teacher of this than any school.",
     errors: [
       "Writing a paragraph on each source in order. Give each paragraph a claim of your own.",
-      "Treating Washington and Du Bois as simple opposites. Say what each one was afraid of.",
-      "Saying that the graph proves that college causes higher pay. It shows that the two go together.",
+      "Treating Washington and Du Bois as simple opposites. Explain what each one was afraid of.",
+      "Stating that the graph proves that college causes higher pay. It shows that the two go together.",
       "Using Huxley’s chess game without explaining what the rules stand for.",
     ],
   }),
   frq(6, 2, {
     title: "Help that comes too late",
-    headline: "Analyze how Johnson turns down a lord without raising his voice.",
+    headline: "Analyze how Johnson rejects a lord’s patronage in a restrained tone.",
     kind: "Rhetorical analysis",
     prompt:
       "In 1755, after seven years of work, Samuel Johnson was about to publish his great English dictionary. Lord Chesterfield, who had ignored him for most of that time, now praised the work in public, perhaps in the hope that Johnson would dedicate it to him. Johnson sent this reply. Read the passage carefully. Write an essay that analyzes the rhetorical choices Johnson makes to refuse Chesterfield’s favor.",

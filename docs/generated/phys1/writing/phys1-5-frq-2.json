@@ -308,7 +308,7 @@
       {
         "id": "a1",
         "label": "Part (a) (i)",
-        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find I. Say how you get the angular acceleration of the wheel.",
+        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find I. Explain how you determine the angular acceleration of the wheel.",
         "required": true,
         "rows": 6,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -443,18 +443,18 @@
         "field": "d1",
         "label": "(d) (i) Too large",
         "points": 1,
-        "guidance": "Earn the point for saying that mgR is larger than the true torque."
+        "guidance": "Earn the point for stating that mgR is larger than the true torque."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the hanging mass accelerates down, so the tension is less than mg."
+        "guidance": "Earn the point for stating that the hanging mass accelerates down, so the tension is less than mg."
       }
     ],
     "modelResponse": "(a) (i) Hang a mass and record the tension while it falls. Use the video to measure the time t for a fall of distance d from rest. Then a = 2d/t², and α = a/R. Repeat with at least five masses.\n\n(a) (ii) Do three trials for each mass, and average the times.\n\n(b) (i) τ_net = Iα, so a graph of τ against α is a straight line through the origin, and its slope is I.\n\n(c) (i) The points lie close to a line through the origin. From (0, 0) and (12.5, 0.25), the slope is 0.25 ÷ 12.5 = 0.020 kg·m².\n\n(d) (i) It is larger than the true torque. The hanging mass speeds up as it falls, so the tension in the string is less than mg. The torque on the wheel is F_T R, not mgR.",
-    "alternateModel": "In (c), any two points that are far apart on the line of best fit will do. A slope from 0.019 to 0.021 kg·m² is fine.",
+    "alternateModel": "In (c), any two points that are far apart on the line of best fit will do. A slope from 0.019 to 0.021 kg·m² is acceptable.",
     "commonErrors": [
       "Using mg for the tension.",
       "Forgetting to divide the acceleration of the mass by R.",

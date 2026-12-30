@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(7, 1, {
     title: "Light mice on a dark flow",
     headline:
-      "Use Hardy–Weinberg to ask whether a population is evolving, and then explain why.",
+      "Use Hardy–Weinberg equilibrium to determine whether a population is evolving, and explain why.",
     kind: "Long question",
     prompt:
       "A lava flow of dark rock lies in a desert of pale sand. In one species of mouse, dark fur (D) is dominant to light fur (d). Researchers counted mice with dark and light fur on the lava flow in 1980 and in 2020. They also placed clay models of dark and light mice on the dark rock and counted how many were attacked by owls. (The study and the data are made up for practice.)",
@@ -69,7 +69,7 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that it did, because the frequency of d fell from 0.70 to 0.30.",
+            "Earn the point for stating that it did, because the frequency of d fell from 0.70 to 0.30.",
           ],
         ],
         answer:
@@ -82,7 +82,7 @@ export const writingQuizzes = [
         points: [
           [
             "Comparison",
-            "Earn the point for saying that light models were attacked more often (34% and 11%), and that the ranges 29–39 and 8–14 do not overlap, so the difference is probably real.",
+            "Earn the point for stating that light models were attacked more often (34% and 11%), and that the ranges 29–39 and 8–14 do not overlap, so the difference is probably real.",
           ],
         ],
         answer:
@@ -95,11 +95,11 @@ export const writingQuizzes = [
         points: [
           [
             "Difference in survival",
-            "Earn the point for saying that owls caught more light mice on the dark rock, so dark mice were more likely to survive and reproduce.",
+            "Earn the point for stating that owls caught more light mice on the dark rock, so dark mice were more likely to survive and reproduce.",
           ],
           [
             "Change in the population",
-            "Earn the point for saying that dark mice passed on the D allele to more offspring, so D became more common and d less common over generations.",
+            "Earn the point for stating that dark mice passed on the D allele to more offspring, so D became more common and d less common over generations.",
           ],
         ],
         answer:
@@ -112,7 +112,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that gene flow keeps d more common on the flow than it would otherwise be.",
+            "Earn the point for stating that gene flow keeps d more common on the flow than it would otherwise be.",
           ],
         ],
         answer:
@@ -124,14 +124,14 @@ export const writingQuizzes = [
       "In (b1), you may write the answers as 70% and 30%. In (c1), you can use the change in the share of light mice, 49% to 9%, if you link it to alleles.",
     errors: [
       "Taking the square root of the share of dark mice. It includes both DD and Dd.",
-      "Writing that the mice turned dark in order to hide. Say which mice survived.",
-      "Saying that the owls caused the mutation. The D allele was already there in 1980.",
-      "Reporting 34% and 11% without saying what the error bars mean.",
+      "Writing that the mice turned dark in order to hide. Explain which mice survived.",
+      "Stating that the owls caused the mutation. The D allele was already there in 1980.",
+      "Reporting 34% and 11% without stating what the error bars mean.",
     ],
   }),
   frq(7, 2, {
     title: "Three lizards and a gecko",
-    headline: "Build a cladogram from a table, and use it to make a prediction.",
+    headline: "Construct a cladogram from a table, and use it to make a prediction.",
     kind: "Short question",
     prompt:
       "A biologist compares three species of lizard with a gecko, which is the outgroup. A plus sign means that the species has a derived trait. (The species and the traits are made up for practice.)",
@@ -171,7 +171,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. So Y and Z had a common ancestor that lizard X did not share.",
+          "Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. Therefore, Y and Z had a common ancestor that lizard X did not share.",
         review: ["7.9", "build", "How to build one"],
       },
       {
@@ -187,18 +187,18 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that they share the most recent common ancestor, so there has been the least time for differences to build up.",
+            "Earn the point for stating that they share the most recent common ancestor, so there has been the least time for differences to accumulate.",
           ],
         ],
         answer:
-          "Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to build up.",
+          "Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to accumulate.",
         review: ["7.6", "sequences", "The same sentences"],
       },
     ],
     alternate:
       "In (b), you may draw the cladogram, but the explanation still has to name a shared trait.",
     errors: [
-      "Saying that X branched off first because it is listed first.",
+      "Stating that X branched off first because it is listed first.",
       "Explaining (d) by looks. The question is about time since a common ancestor.",
       "Calling the blue tail a shared derived trait. Only one species has it, so it does not help to group them.",
     ],

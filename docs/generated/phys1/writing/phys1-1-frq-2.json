@@ -280,7 +280,7 @@
       {
         "id": "a1",
         "label": "Part (a) (i)",
-        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find g. Say what you measure, with what, and what you change.",
+        "prompt": "(a) (i) Describe a procedure to collect data that can be used to find g. Explain what you measure, with what, and what you change.",
         "required": true,
         "rows": 6,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -430,14 +430,14 @@
         "field": "d1",
         "label": "(d) (i) Too large",
         "points": 1,
-        "guidance": "Earn the point for saying that g comes out too large."
+        "guidance": "Earn the point for stating that g comes out too large."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the measured times are too short, so t² is too small and the slope of h against t² is too steep."
+        "guidance": "Earn the point for stating that the measured times are too short, so t² is too small and the slope of h against t² is too steep."
       }
     ],
     "modelResponse": "(a) (i) Hold the ball at a height h above the floor, measured with the meterstick. Release it from rest and record the fall on video to find the time t. Repeat for five or more different heights.\n\n(a) (ii) Drop the ball several times from each height, and use the average of the times.\n\n(b) (i) From rest, h = ½gt². A graph of h against t² is a straight line through the origin with the slope g/2.\n\n(c) (i) The points lie close to a straight line through the origin. With the points (0, 0) and (0.40, 2.0) on the line, the slope is 2.0 ÷ 0.40 = 5.0 m/s².\n\n(c) (ii) g = 2 × slope = 2(5.0) = 10 m/s².\n\n(d) (i) The value is too large. A late start makes every measured time too short. The values of t² are too small, so the graph of h against t² is steeper.",
@@ -448,7 +448,7 @@
       "Forgetting the factor of 2 between the slope and g."
     ],
     "title": "Measuring g with a falling ball",
-    "headline": "Plan an experiment, choose a graph, and use a slope.",
+    "headline": "Design an experiment, select a graph, and interpret its slope.",
     "prompt": "Students want to find the acceleration due to gravity, g. They have a small steel ball, a meterstick, a stopwatch or a video camera, and a stand that can hold the ball at different heights."
   }
 }

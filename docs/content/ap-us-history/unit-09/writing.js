@@ -158,7 +158,7 @@ export const writingQuizzes = [
   leq({
     id: "apush-9-leq-causes",
     unitNumber: 9,
-    headline: "Why did the country turn right?",
+    headline: "Causes of the conservative resurgence",
     context:
       "In 1980, Ronald Reagan won the presidency, and conservative ideas gained influence in American politics in the years that followed.",
     task: "Evaluate the relative importance of the causes of the rise of conservatism in the United States in the period 1964 to 2000.",

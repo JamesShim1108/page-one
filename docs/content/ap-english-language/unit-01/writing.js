@@ -43,7 +43,7 @@ export const writingQuizzes = [
     alternate:
       "You could organize the essay by audience instead. One paragraph could explain how he answers readers who suspect him of vanity, and another could explain how he answers those who believe that enslaved people are inferior.",
     errors: [
-      "Summarizing the letter. Say what each choice does to the reader.",
+      "Summarizing the letter. Explain what each choice does to the reader.",
       "Listing devices, such as “he uses metaphor, diction, and tone,” with no purpose.",
       "Reading “on trial” as a real court case. It is a metaphor for public debate.",
       "Leaving a quotation without a sentence that explains it.",

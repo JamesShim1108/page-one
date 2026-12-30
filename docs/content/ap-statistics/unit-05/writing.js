@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Cold days, hot chocolate",
-    headline: "Read a regression printout, use the line, and judge it.",
+    headline: "Interpret regression output, apply the line, and evaluate its fit.",
     kind: "Practices 3 and 4",
     prompt:
       "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are hypothetical.)",
@@ -39,7 +39,7 @@ export const writingQuizzes = [
         points: [
           [
             "Slope",
-            "Earn the point for saying that the number decreases by 1.9 cups for each additional degree.",
+            "Earn the point for stating that the number decreases by 1.9 cups for each additional degree.",
           ],
           [
             "Prediction",
@@ -57,7 +57,7 @@ export const writingQuizzes = [
           ["Residual", "Earn the point for 79 − (148 − 1.9 × 40) = 79 − 72 = 7."],
           [
             "Interpretation",
-            "Earn the point for saying that the café sold 7 more cups than the model predicts for a day of 40°F.",
+            "Earn the point for stating that the café sold 7 more cups than the model predicts for a day of 40°F.",
           ],
         ],
         answer:
@@ -100,7 +100,7 @@ export const writingQuizzes = [
         points: [
           [
             "Appropriate",
-            "Earn the point for saying yes, because the residual plot shows no pattern.",
+            "Earn the point for stating yes, because the residual plot shows no pattern.",
           ],
         ],
         answer:
@@ -113,7 +113,7 @@ export const writingQuizzes = [
         points: [
           [
             "Extrapolation",
-            "Earn the point for saying that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups.",
+            "Earn the point for stating that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups.",
           ],
         ],
         answer:
@@ -170,7 +170,7 @@ export const writingQuizzes = [
           ["Prediction", "Earn the point for 58 + 0.45(40) = 76."],
           [
             "Residual",
-            "Earn the point for saying that the model overestimated by 6 points (residual −6).",
+            "Earn the point for stating that the model overestimated by 6 points (residual −6).",
           ],
         ],
         answer:
@@ -214,7 +214,7 @@ export const writingQuizzes = [
           ],
           [
             "Cause",
-            "Earn the point for saying that the students were assigned to the two times at random.",
+            "Earn the point for stating that the students were assigned to the two times at random.",
           ],
         ],
         answer:
@@ -239,8 +239,8 @@ export const writingQuizzes = [
       "In (e), age, private lessons, or interest in music would work, as long as you link it to both variables.",
     errors: [
       "Calling r = 0.62 “62%.” Only r² can be read as a percent of variation.",
-      "Naming a lurking variable in (e) without saying how it affects both practice and scores.",
-      "Mixing up random assignment and random sampling. The first is about cause, and the second is about the population.",
+      "Naming a lurking variable in (e) without explaining how it affects both practice and scores.",
+      "Confusing random assignment and random sampling. The first is about cause, and the second is about the population.",
       "Writing “proves” in (f).",
     ],
   }),

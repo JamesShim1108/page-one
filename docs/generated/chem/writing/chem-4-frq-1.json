@@ -369,7 +369,7 @@
         "field": "a2",
         "label": "(a) (ii) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that Zn goes from 0 to +2 or that Cu goes from +2 to 0."
+        "guidance": "Earn the point for stating that Zn goes from 0 to +2 or that Cu goes from +2 to 0."
       },
       {
         "id": "b1-p1",
@@ -404,14 +404,14 @@
         "field": "c",
         "label": "(c) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that zinc was in excess, so zinc that did not react was mixed with the copper."
+        "guidance": "Earn the point for stating that zinc was in excess, so zinc that did not react was mixed with the copper."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Particles",
         "points": 1,
-        "guidance": "Earn the point for saying that Cu²⁺ ions cause the blue color and that they leave the solution as they become Cu(s)."
+        "guidance": "Earn the point for stating that Cu²⁺ ions cause the blue color and that they leave the solution as they become Cu(s)."
       },
       {
         "id": "e-p1",
@@ -421,16 +421,16 @@
         "guidance": "Earn the point for the formation of a new solid, copper, which was not there at the start."
       }
     ],
-    "modelResponse": "(a) (i) Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ion is a spectator, so it is left out.\n\n(a) (ii) It is an oxidation-reduction reaction. The oxidation number of Zn goes from 0 to +2, and that of Cu goes from +2 to 0.\n\n(b) (i) Zn: 0.654 g ÷ 65.4 g/mol = 0.0100 mol. Cu²⁺: 0.0500 L × 0.150 mol/L = 0.00750 mol.\n\n(b) (ii) Zn and Cu²⁺ react 1 to 1, and there is less Cu²⁺, so it is limiting. 0.00750 mol of Cu forms, and its mass is 0.00750 × 63.55 = 0.477 g.\n\n(c) Zinc was in excess. 0.0100 − 0.00750 = 0.0025 mol of Zn, about 0.16 g, did not react and was collected with the 0.477 g of copper.\n\n(d) The blue color comes from Cu²⁺ ions in the solution. As they gain electrons and become solid copper, fewer of them are left, so the color fades.\n\n(e) A new solid, reddish copper metal, formed. Diluting a solution does not make a new substance.",
+    "modelResponse": "(a) (i) Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ion is a spectator, so it is excluded.\n\n(a) (ii) It is an oxidation-reduction reaction. The oxidation number of Zn goes from 0 to +2, and that of Cu goes from +2 to 0.\n\n(b) (i) Zn: 0.654 g ÷ 65.4 g/mol = 0.0100 mol. Cu²⁺: 0.0500 L × 0.150 mol/L = 0.00750 mol.\n\n(b) (ii) Zn and Cu²⁺ react 1 to 1, and there is less Cu²⁺, so it is limiting. 0.00750 mol of Cu forms, and its mass is 0.00750 × 63.55 = 0.477 g.\n\n(c) Zinc was in excess. 0.0100 − 0.00750 = 0.0025 mol of Zn, about 0.16 g, did not react and was collected with the 0.477 g of copper.\n\n(d) The blue color comes from Cu²⁺ ions in the solution. As they gain electrons and become solid copper, fewer of them are left, so the color fades.\n\n(e) A new solid, reddish copper metal, formed. Diluting a solution does not make a new substance.",
     "alternateModel": "In (b), you can find the copper that each reactant could make: 0.636 g from Zn and 0.477 g from Cu²⁺. The smaller mass is the theoretical yield.",
     "commonErrors": [
       "Including SO₄²⁻ in the net ionic equation.",
       "Using 50.0 in place of 0.0500 L in part (b).",
       "Choosing Zn as the limiting reactant because a small mass was used.",
-      "Saying in part (c) that the solid was wet. The question says that it was dry."
+      "Stating in part (c) that the solid was wet. The question says that it was dry."
     ],
     "title": "A blue solution and a gray metal",
-    "headline": "Write equations, find a limiting reactant, and judge a percent yield.",
+    "headline": "Write equations, find a limiting reactant, and evaluate a percent yield.",
     "prompt": "A student places 0.654 g of zinc, Zn (65.4 g/mol), in 50.0 mL of 0.150 M CuSO₄(aq). Solid copper (63.55 g/mol) forms, and the blue color of the solution fades."
   }
 }

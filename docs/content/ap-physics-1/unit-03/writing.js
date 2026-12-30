@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "Launched by a spring",
-    headline: "Follow the energy from a spring to a ramp, with and without friction.",
+    headline: "Trace the energy from a spring to a ramp, with and without friction.",
     kind: "Mathematical routines",
     prompt:
       "A block of mass m is held against a spring with the spring constant k. The spring is squeezed by a distance x. When the block is released, it slides along a level floor and then up a ramp. The floor and the ramp are smooth.",
@@ -35,7 +35,8 @@ export const writingQuizzes = [
           ["Energies", "Earn the point for setting ½kx² equal to mgH."],
           ["Answer", "Earn the point for H = kx²/(2mg)."],
         ],
-        answer: "The mechanical energy is conserved: ½kx² = mgH. So H = kx²/(2mg).",
+        answer:
+          "The mechanical energy is conserved: ½kx² = mgH. Therefore, H = kx²/(2mg).",
         review: ["3.4", "mechanical", "Mechanical energy"],
       },
       {
@@ -45,7 +46,7 @@ export const writingQuizzes = [
           ["Setup", "Earn the point for ½kx² = ½mv²."],
           ["Answer", "Earn the point for 5.0 m/s, with units."],
         ],
-        answer: "½(500)(0.20²) = 10 J = ½(0.80)v². So v² = 25, and v = 5.0 m/s.",
+        answer: "½(500)(0.20²) = 10 J = ½(0.80)v². Therefore, v² = 25, and v = 5.0 m/s.",
         review: ["3.4", "mechanical", "Mechanical energy"],
       },
       {
@@ -54,11 +55,11 @@ export const writingQuizzes = [
         points: [
           [
             "Claim",
-            "Earn the point for saying that the student is wrong, or that the height is 4H.",
+            "Earn the point for stating that the student is wrong, or that the height is 4H.",
           ],
           [
             "Reason",
-            "Earn the point for saying that the energy of the spring depends on the square of the compression.",
+            "Earn the point for stating that the energy of the spring depends on the square of the compression.",
           ],
         ],
         answer:
@@ -71,7 +72,7 @@ export const writingQuizzes = [
         points: [
           [
             "Smaller, with a reason",
-            "Earn the point for saying that the height is smaller because friction turns part of the mechanical energy into thermal energy.",
+            "Earn the point for stating that the height is smaller because friction turns part of the mechanical energy into thermal energy.",
           ],
         ],
         answer:
@@ -84,12 +85,12 @@ export const writingQuizzes = [
     errors: [
       "Writing the energy of the spring as kx or kx².",
       "Including the kinetic energy at the highest point. The block stops there for an instant.",
-      "Saying in (e) that energy is lost. It changes into thermal energy.",
+      "Stating in (e) that energy is lost. It changes into thermal energy.",
     ],
   }),
   frq(3, 2, {
     title: "How rough is the board?",
-    headline: "Use energy to plan an experiment that measures friction.",
+    headline: "Use energy to design an experiment that measures friction.",
     kind: "Experimental design and analysis",
     prompt:
       "A block slides down a curved, smooth track from a height h and then moves onto a level, rough board. It slides a distance d along the board before it stops. Students want to find the coefficient of kinetic friction μ_k between the block and the board.",
@@ -184,7 +185,7 @@ export const writingQuizzes = [
         points: [
           [
             "No change, with a reason",
-            "Earn the point for saying that the slope remains the same because the mass cancels in mgh = μ_k mgd.",
+            "Earn the point for stating that the slope remains the same because the mass cancels in mgh = μ_k mgd.",
           ],
         ],
         answer:

@@ -115,7 +115,7 @@ export const writingQuizzes = [
     alternate:
       "You could organize the essay by the letter. It is written, laid down, picked up, and torn. At each stage, the same sheet of paper means something different: safety, a pause, a weight, and at last a freedom that he takes for ruin.",
     errors: [
-      "Saying that Huck has learned that slavery is wrong. Look for the sentence. It is not there.",
+      "Stating that Huck has learned that slavery is wrong. Look for the sentence. It is not there.",
       "Treating his grammar as a joke. It carries the best writing in the passage.",
       "Omitting what he gives up. He was happy a page ago.",
       "Turning to the history of slavery for a paragraph. One clause of context will do.",

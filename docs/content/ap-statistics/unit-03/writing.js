@@ -150,7 +150,7 @@ export const writingQuizzes = [
           ["Expected count", "Earn the point for 80 × 120/240 = 40."],
           [
             "Conditions",
-            "Earn the point for random assignment and for saying that every expected count is 40, which is greater than 5.",
+            "Earn the point for random assignment and for stating that every expected count is 40, which is greater than 5.",
           ],
         ],
         answer:
@@ -214,7 +214,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be put down to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
+          "Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be attributed to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
         review: ["3.11", "say-it", "Say what it means"],
       },
     ],

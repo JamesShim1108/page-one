@@ -1585,7 +1585,7 @@ export const writingQuizzes = [
     alternateModel:
       "Marco Polo's purpose, impressing European readers with the wealth of the East, could be used to explain why his account is strong on trade and court wealth but may exaggerate numbers.",
     commonErrors: [
-      "Writing “the author is biased” without saying how or why it matters.",
+      "Writing “the author is biased” without explaining how or why it matters.",
       "Describing the author without connecting the description to an argument.",
       "Treating a limitation as a reason to ignore the source entirely.",
     ],
@@ -1755,7 +1755,7 @@ export const writingQuizzes = [
     commonErrors: [
       "Summarizing each document in order instead of grouping them by claim.",
       "Treating a traveler's or official's numbers as exact without asking who the writer was and whom he was writing for.",
-      "Writing “Polo was biased” without saying how his audience or purpose affects the document's use.",
+      "Writing “Polo was biased” without explaining how his audience or purpose affects the document's use.",
       "Using Barani's price controls as proof that trade made Alauddin strong, when the document shows the sultan's power reshaping trade.",
       "Using developments after 1450 as the main outside evidence.",
     ],

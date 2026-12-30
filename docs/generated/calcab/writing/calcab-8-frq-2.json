@@ -398,7 +398,7 @@
         "field": "d",
         "label": "(d) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying yes, because v is continuous on [0, 4], so it takes on its average value (or because x is differentiable, so the Mean Value Theorem applies)."
+        "guidance": "Earn the point for stating yes, because v is continuous on [0, 4], so it takes on its average value (or because x is differentiable, so the Mean Value Theorem applies)."
       },
       {
         "id": "e-p1",
@@ -413,11 +413,11 @@
     "commonErrors": [
       "Giving 4/3 for the total distance. This is the displacement.",
       "Omitting the starting position in part (c).",
-      "Writing “by the Mean Value Theorem” without saying that v is continuous or that x is differentiable.",
-      "Saying that the speed increases because the acceleration is positive."
+      "Writing “by the Mean Value Theorem” without stating that v is continuous or that x is differentiable.",
+      "Stating that the speed increases because the acceleration is positive."
     ],
     "title": "Back and forth",
-    "headline": "Follow a particle that turns around twice.",
+    "headline": "Analyze the motion of a particle that reverses direction twice.",
     "prompt": "For 0 ≤ t ≤ 4, a particle moves along the x-axis with velocity v(t) = t² − 4t + 3. At t = 0, the particle is at x = 2."
   }
 }

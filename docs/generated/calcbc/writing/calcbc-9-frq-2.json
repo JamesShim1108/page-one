@@ -483,16 +483,16 @@
         "guidance": "Earn the point for closer, because r > 0 and dr/dθ = 2cos(2π/3) = −1 < 0."
       }
     ],
-    "modelResponse": "(a) 2 + 2sin θ = 3 gives sin θ = 1/2, so θ = π/6 and θ = 5π/6.\n\n(b) Area = (1/2) ∫[π/6, 5π/6] ((2 + 2sin θ)² − 9) dθ = (1/2) ∫[π/6, 5π/6] (8sin θ + 4sin² θ − 5) dθ. Since 4sin² θ = 2 − 2cos 2θ, the integrand is 8sin θ − 3 − 2cos 2θ, and an antiderivative is −8cos θ − 3θ − sin 2θ. From π/6 to 5π/6, it changes by 8√3 − 2π + √3. Half of this is (9√3)/2 − π, about 4.65.\n\n(c) x = (2 + 2sin θ)cos θ, so dx/dθ = 2cos² θ − (2 + 2sin θ)sin θ, which is 2 at θ = 0. y = (2 + 2sin θ)sin θ, so dy/dθ = 2cos θ sin θ + (2 + 2sin θ)cos θ, which is also 2. The slope is 2/2 = 1.\n\n(d) dr/dθ = 2cos θ, which is −1 at θ = 2π/3. There r = 2 + √3 is positive, and r is decreasing, so the point is getting closer to the pole.",
+    "modelResponse": "(a) 2 + 2sin θ = 3 gives sin θ = 1/2, so θ = π/6 and θ = 5π/6.\n\n(b) Area = (1/2) ∫[π/6, 5π/6] ((2 + 2sin θ)² − 9) dθ = (1/2) ∫[π/6, 5π/6] (8sin θ + 4sin² θ − 5) dθ. Since 4sin² θ = 2 − 2cos 2θ, the integrand is 8sin θ − 3 − 2cos 2θ, and an antiderivative is −8cos θ − 3θ − sin 2θ. From π/6 to 5π/6, it changes by 8√3 − 2π + √3. Half of this is (9√3)/2 − π, about 4.65.\n\n(c) x = (2 + 2sin θ)cos θ, so dx/dθ = 2cos² θ − (2 + 2sin θ)sin θ, which is 2 at θ = 0. y = (2 + 2sin θ)sin θ, so dy/dθ = 2cos θ sin θ + (2 + 2sin θ)cos θ, which is also 2. The slope is 2/2 = 1.\n\n(d) dr/dθ = 2cos θ, which is −1 at θ = 2π/3. There r = 2 + √3 is positive, and r is decreasing, so the point is approaching the pole.",
     "alternateModel": "In (b), the region is symmetric about the y-axis, so the area is also ∫[π/6, π/2] ((2 + 2sin θ)² − 9) dθ.",
     "commonErrors": [
       "Writing (2 + 2sin θ − 3)² in part (b). Square each radius first.",
       "Omitting the factor of 1/2.",
       "Using dr/dθ = 2 as the slope in part (c).",
-      "Writing “dr/dθ < 0” in part (d) without saying that r is positive."
+      "Writing “dr/dθ < 0” in part (d) without stating that r is positive."
     ],
     "title": "A heart and a circle",
-    "headline": "Find where two polar curves meet, an area between them, and a slope.",
+    "headline": "Find where two polar curves intersect, an area between them, and a slope.",
     "prompt": "The graphs of r = 2 + 2sin θ and r = 3 are shown for 0 ≤ θ ≤ 2π. Let R be the shaded region that is inside r = 2 + 2sin θ and outside r = 3."
   }
 }

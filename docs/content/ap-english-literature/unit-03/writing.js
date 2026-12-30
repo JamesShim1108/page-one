@@ -32,7 +32,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Write your thesis. Say what is complex about the relationship.",
+        ask: "Write your thesis. Explain what is complex about the relationship.",
         points: [
           [
             "Thesis",
@@ -95,7 +95,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Name the work and write your thesis. Say what the silence means for the work as a whole.",
+        ask: "Name the work and write your thesis. Explain what the silence means for the work as a whole.",
         points: [
           [
             "Thesis",
@@ -124,7 +124,7 @@ export const writingQuizzes = [
     errors: [
       "Choosing a work that you remember only in outline. Pick the one with three scenes that you can describe.",
       "Writing a page about the plot before the first claim.",
-      "Saying that the silence “adds suspense” and nothing more. Say what it means.",
+      "Stating that the silence “adds suspense” and nothing more. Explain what it means.",
       "Omitting the ending. “The work as a whole” includes it.",
     ],
   }),

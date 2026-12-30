@@ -26,7 +26,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Write your thesis. Say what is complex about her response.",
+        ask: "Write your thesis. Explain what is complex about her response.",
         points: [
           [
             "Thesis",
@@ -68,7 +68,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Write your thesis. Say what is complex about her response.",
+        ask: "Write your thesis. Explain what is complex about her response.",
         points: [
           [
             "Thesis",

@@ -334,7 +334,7 @@
         "guidance": "Earn the point for “too high,” because the recorded volume of NaOH, and so the calculated moles of acid, is too large."
       }
     ],
-    "modelResponse": "(a) HC₂H₃O₂(aq) + OH⁻(aq) → C₂H₃O₂⁻(aq) + H₂O(l). Acetic acid is weak, so it is written as a molecule, and Na⁺ is a spectator.\n\n(b) 0.0168 L × 0.500 mol/L = 0.00840 mol NaOH. The ratio is 1 to 1, so there was 0.00840 mol of acid. 0.00840 ÷ 0.0100 L = 0.840 M.\n\n(c) C₂H₃O₂⁻. It is what is left after acetic acid gives up one H⁺.\n\n(d) It is too high. The recorded volume includes NaOH that did not react with acid. The calculation gives more moles of NaOH, and so more moles of acid, than there really were.",
+    "modelResponse": "(a) HC₂H₃O₂(aq) + OH⁻(aq) → C₂H₃O₂⁻(aq) + H₂O(l). Acetic acid is weak, so it is written as a molecule, and Na⁺ is a spectator.\n\n(b) 0.0168 L × 0.500 mol/L = 0.00840 mol NaOH. The ratio is 1 to 1, so there was 0.00840 mol of acid. 0.00840 ÷ 0.0100 L = 0.840 M.\n\n(c) C₂H₃O₂⁻. It is what is left after acetic acid gives up one H⁺.\n\n(d) It is too high. The recorded volume includes NaOH that did not react with acid. The calculation gives more moles of NaOH, and so more moles of acid, than there actually were.",
     "alternateModel": "In (b), because the ratio is 1 to 1, you can use M₁V₁ = M₂V₂: (0.500)(16.8) = M(10.0), so M = 0.840 M.",
     "commonErrors": [
       "Writing H⁺ in place of HC₂H₃O₂ in part (a). Only strong acids are written as ions.",
@@ -342,7 +342,7 @@
       "Answering H₂O or OH⁻ in part (c). Conjugate pairs differ by one H⁺."
     ],
     "title": "How much acid is in the vinegar?",
-    "headline": "Use a titration to find a concentration, and follow an error.",
+    "headline": "Use a titration to find a concentration, and trace the effect of an error.",
     "prompt": "A student titrates 10.0 mL of vinegar with 0.500 M NaOH. The acid in vinegar is acetic acid, HC₂H₃O₂, a weak acid. The endpoint is reached when 16.8 mL of NaOH has been added."
   }
 }

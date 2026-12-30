@@ -370,32 +370,32 @@
         "field": "c1",
         "label": "(c) (i) Speed",
         "points": 1,
-        "guidance": "Earn the point for combining the components to get 25 m/s, with units."
+        "guidance": "Earn the point for combining the components to obtain 25 m/s, with units."
       },
       {
         "id": "d1-p1",
         "field": "d1",
         "label": "(d) (i) Same time",
         "points": 1,
-        "guidance": "Earn the point for saying that the time is the same."
+        "guidance": "Earn the point for stating that the time is the same."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the time depends only on H and g, or that the vertical motions are identical."
+        "guidance": "Earn the point for stating that the time depends only on H and g, or that the vertical motions are identical."
       }
     ],
     "modelResponse": "(a) (i) The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity remains the same.\n\n(a) (ii) The graph is a straight line that starts at the origin and rises with the slope g.\n\n(b) (i) Vertical motion: H = 0 + ½gt², so t = √(2H/g). Horizontal motion: D = v₀t = v₀√(2H/g).\n\n(c) (i) v_y² = 2(10)(20) = 400, so v_y = 20 m/s. The speed is √(15² + 20²) = 25 m/s.\n\n(d) (i) The time is the same. t = √(2H/g) does not contain v₀. Both balls start with no vertical velocity, and both have the same downward acceleration.",
     "alternateModel": "In (c), you may use the time instead: t = √(2(20)/10) = 2 s, and v_y = 10(2) = 20 m/s.",
     "commonErrors": [
       "Using v₀ in the vertical equation. The ball leaves horizontally, so its first vertical velocity is zero.",
-      "Adding 15 and 20 to get 35 m/s. The two components are perpendicular.",
-      "Saying in (d) that the faster ball lands sooner. It lands farther away, at the same time."
+      "Adding 15 and 20 to obtain 35 m/s. The two components are perpendicular.",
+      "Stating in (d) that the faster ball lands sooner. It lands farther away, at the same time."
     ],
     "title": "A ball from the roof",
-    "headline": "Derive, calculate, and sketch the motion of a ball that is thrown sideways.",
+    "headline": "Derive, calculate, and sketch the motion of a ball that is launched horizontally.",
     "prompt": "A student throws a ball horizontally from the flat roof of a building of height H. The ball leaves with speed v₀ and lands on the level ground. Air resistance is negligible."
   }
 }

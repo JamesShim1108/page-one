@@ -462,7 +462,7 @@
         "field": "b1",
         "label": "(b) (i) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that [OH⁻] is so much larger than [D] that it hardly changes, so the rate depends only on [D]."
+        "guidance": "Earn the point for stating that [OH⁻] is so much larger than [D] that it hardly changes, so the rate depends only on [D]."
       },
       {
         "id": "b2-p1",
@@ -490,7 +490,7 @@
         "field": "d1",
         "label": "(d) (i) Energy",
         "points": 1,
-        "guidance": "Earn the point for saying that a larger fraction of collisions have at least the activation energy."
+        "guidance": "Earn the point for stating that a larger fraction of collisions have at least the activation energy."
       },
       {
         "id": "d2-p1",
@@ -503,13 +503,13 @@
     "modelResponse": "(a) (i) From trial 1 to trial 2, [OH⁻] is constant, [D] doubles, and the rate doubles, so the order in D is 1. From trial 1 to trial 3, [D] is constant, [OH⁻] triples, and the rate triples, so the order in OH⁻ is 1.\n\n(a) (ii) rate = k[D][OH⁻]. k = 4.0 × 10⁻⁸ M/s ÷ (2.0 × 10⁻⁵ M × 0.010 M) = 0.20 M⁻¹s⁻¹.\n\n(b) (i) [OH⁻] is thousands of times as large as [D]. It hardly changes during the reaction, so the rate is a constant times [D].\n\n(b) (ii) t₁/₂ = 0.693 ÷ 0.020 s⁻¹ = 35 s.\n\n(c) (i) Yes. The slow step is elementary, so it predicts rate = k[D][OH⁻], which matches the experiment.\n\n(c) (ii) X is an intermediate. It is made in step 1 and used up in step 2.\n\n(d) (i) At 35°C, the particles have more kinetic energy on average, so a larger fraction of the collisions have energy greater than or equal to Eₐ.\n\n(d) (ii) The first climb is larger. The first step is the slow one, so its activation energy is larger.",
     "alternateModel": "In (a2), any of the three trials gives the same value of k.",
     "commonErrors": [
-      "Writing “the rate doubled” in (a1) without saying which concentration was constant.",
+      "Writing “the rate doubled” in (a1) without stating which concentration was constant.",
       "Omitting the units of k, or writing s⁻¹.",
       "Writing “more collisions” as the only reason in (d1). The energy of the collisions matters more.",
       "Calling X a catalyst. It is made before it is used."
     ],
     "title": "Bleach and a purple dye",
-    "headline": "Find a rate law from trials, use a straight line, and judge a mechanism.",
+    "headline": "Determine a rate law from trials, use a linear plot, and evaluate a mechanism.",
     "prompt": "A student studies how fast a dye, D, loses its color in a solution of OH⁻. The table shows initial rates at 25°C. (The data are hypothetical.)"
   }
 }

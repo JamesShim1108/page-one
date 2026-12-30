@@ -379,21 +379,21 @@
         "field": "a1",
         "label": "(a) (i) Equal",
         "points": 1,
-        "guidance": "Earn the point for saying that the speed is the same."
+        "guidance": "Earn the point for stating that the speed is the same."
       },
       {
         "id": "a2-p1",
         "field": "a2",
         "label": "(a) (ii) Forces grow",
         "points": 1,
-        "guidance": "Earn the point for saying that both the weight and the normal force on car 2 are twice as large."
+        "guidance": "Earn the point for stating that both the weight and the normal force on car 2 are twice as large."
       },
       {
         "id": "a2-p2",
         "field": "a2",
         "label": "(a) (ii) Mass to turn grows",
         "points": 1,
-        "guidance": "Earn the point for saying that car 2 also needs twice the net force to turn in the same way, so the effects cancel."
+        "guidance": "Earn the point for stating that car 2 also needs twice the net force to turn in the same way, so the effects cancel."
       },
       {
         "id": "b1-p1",
@@ -428,18 +428,18 @@
         "field": "d1",
         "label": "(d) (i) Down the bank with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that friction points down the bank, because the car tends to slide up, or because a larger force toward the center is needed."
+        "guidance": "Earn the point for stating that friction points down the bank, because the car tends to slide up, or because a larger force toward the center is needed."
       }
     ],
-    "modelResponse": "(a) (i) It is equal to v₀.\n\n(a) (ii) Twice the mass doubles the weight, and the track has to push twice as hard. So the part of the normal force that points to the center is doubled. Car 2 has twice the mass to turn, so it needs exactly this doubled force at the same speed.\n\n(b) (i) Up and down there is no acceleration: F_N cos θ = mg. Toward the center: F_N sin θ = mv₀²/r. Divide the second by the first: tan θ = v₀²/(gr), so v₀ = √(gr tan θ).\n\n(c) (i) Yes. The mass cancels in the derivation and does not appear in v₀ = √(gr tan θ).\n\n(d) (i) Friction points down the bank. Above v₀ the normal force alone does not supply enough force toward the center, and the car tends to slide up the bank. Friction down the bank has a part that points to the center.",
-    "alternateModel": "In (a), you may say that the acceleration of an object under gravity and a normal force depends on the angle and not on the mass, like the acceleration on a ramp.",
+    "modelResponse": "(a) (i) It is equal to v₀.\n\n(a) (ii) Twice the mass doubles the weight, and the track has to push twice as hard. Therefore, the part of the normal force that points to the center is doubled. Car 2 has twice the mass to turn, so it needs exactly this doubled force at the same speed.\n\n(b) (i) Up and down there is no acceleration: F_N cos θ = mg. Toward the center: F_N sin θ = mv₀²/r. Divide the second by the first: tan θ = v₀²/(gr), so v₀ = √(gr tan θ).\n\n(c) (i) Yes. The mass cancels in the derivation and does not appear in v₀ = √(gr tan θ).\n\n(d) (i) Friction points down the bank. Above v₀ the normal force alone does not supply enough force toward the center, and the car tends to slide up the bank. Friction down the bank has a part that points to the center.",
+    "alternateModel": "In (a), you may state that the acceleration of an object under gravity and a normal force depends on the angle and not on the mass, like the acceleration on a ramp.",
     "commonErrors": [
       "Adding a “centripetal force” to the gravity and the normal force.",
       "Setting F_N = mg cos θ. That holds for a block that slides down a ramp. A car on a banked curve accelerates horizontally, so F_N cos θ = mg.",
       "Answering (a) (ii) with only an equation. The question asks for words."
     ],
     "title": "Around the banked curve",
-    "headline": "Explain in words first, and then show it with an equation.",
+    "headline": "Provide a qualitative explanation, and then support it with an equation.",
     "prompt": "A curve on a race track is part of a circle with radius r. The track is banked at an angle θ to the horizontal. At one speed, v₀, a car can go around the curve without any help from friction."
   }
 }

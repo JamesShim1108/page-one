@@ -61,7 +61,7 @@ export const writingQuizzes = [
           ["Condition", "Earn the point for setting y − 2x = 0, or y = 2x."],
           [
             "Substitution",
-            "Earn the point for substituting into the equation of the curve to get 3x² = 12.",
+            "Earn the point for substituting into the equation of the curve to obtain 3x² = 12.",
           ],
           ["Both points", "Earn the point for (2, 4) and (−2, −4)."],
         ],

@@ -43,7 +43,7 @@ export const writingQuizzes = [
         points: [
           [
             "Rank-size",
-            "Earn the point for saying that they fit closely, with a comparison such as 4.1 million for the second city, when the rule predicts 4.0.",
+            "Earn the point for stating that they fit closely, with a comparison such as 4.1 million for the second city, when the rule predicts 4.0.",
           ],
         ],
         answer:
@@ -95,7 +95,7 @@ export const writingQuizzes = [
         points: [
           [
             "Gravity model",
-            "Earn the point for saying that travel is likely to be heavy because both cities are large, and heavier still if they are close together.",
+            "Earn the point for stating that travel is likely to be heavy because both cities are large, and heavier still if they are close together.",
           ],
         ],
         answer:
@@ -117,11 +117,11 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (g), you could say that people now buy many goods online, so distance matters less than it did in 1933.",
+      "In (g), you could state that people now buy many goods online, so distance matters less than it did in 1933.",
     errors: [
       "Giving no numbers in (b), though the question asks for data.",
-      "Mixing up threshold and range. Threshold is counted in people, and range is measured as a distance.",
-      "Writing “primate cities are bad” in (c) without saying what other regions lose.",
+      "Confusing threshold and range. Threshold is counted in people, and range is measured as a distance.",
+      "Writing “primate cities are bad” in (c) without stating what other regions lose.",
       "Omitting one half of the gravity model. It uses both size and distance.",
     ],
   }),
@@ -142,7 +142,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Gentrification is the process in which wealthier people move into a lower-income neighborhood, so that buildings are improved and the cost of living there goes up.",
+          "Gentrification is the process in which wealthier people move into a lower-income neighborhood, so that buildings are improved and the cost of living there increases.",
         review: ["6.10", "renewal", "When money comes back"],
       },
       {
@@ -151,7 +151,7 @@ export const writingQuizzes = [
         points: [
           [
             "Redlining",
-            "Earn the point for saying that residents were refused loans, so they could not buy or repair homes, or investment fell.",
+            "Earn the point for stating that residents were refused loans, so they could not buy or repair homes, or investment fell.",
           ],
         ],
         answer:
@@ -229,7 +229,7 @@ export const writingQuizzes = [
     errors: [
       "Confusing redlining with blockbusting in (b).",
       "Giving only an opinion of gentrification in (c) or (d), with no effect on people or places.",
-      "Defining inclusionary zoning in (e) without saying how it would help residents.",
+      "Defining inclusionary zoning in (e) without explaining how it would help residents.",
       "Writing in (g) that there are “too many rules” without naming a problem that crosses borders.",
     ],
   }),

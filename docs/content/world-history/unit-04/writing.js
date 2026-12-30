@@ -471,7 +471,7 @@ export const writingQuizzes = [
     alternateModel:
       "A different strong essay could argue that global trade changed China less than it changed the Americas or Europe, using the Qing's control of foreign merchants and the small share of trade in China's economy as evidence of continuity.",
     commonErrors: [
-      "Describing trade without saying how much it changed China.",
+      "Describing trade without explaining how much it changed China.",
       "Claiming that China was isolated from the world before 1500 or after.",
       "Listing changes without any evidence of what remained the same.",
       "Using events after 1750 as the main evidence.",

@@ -203,7 +203,7 @@ export const writingQuizzes = [
       "Writing one paragraph on each war with no comparison between them. Build paragraphs on categories.",
       "Listing battles. The prompt asks about American society.",
       "Placing the internment of Japanese Americans or the G.I. Bill in the wrong war.",
-      "Saying that women “got the right to work.” Many women had always worked, and the wars opened new types of jobs.",
+      "Stating that women “got the right to work.” Many women had always worked, and the wars opened new types of jobs.",
     ],
   }),
 ];

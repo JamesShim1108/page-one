@@ -30,7 +30,7 @@ export const writingQuizzes = [
         points: [
           [
             "Law",
-            "Earn the point for saying that alleles of genes on different chromosomes are sorted into gametes independently of each other.",
+            "Earn the point for stating that alleles of genes on different chromosomes are sorted into gametes independently of each other.",
           ],
         ],
         answer:
@@ -44,7 +44,7 @@ export const writingQuizzes = [
           ["Expected numbers", "Earn the point for 100 in each of the four groups."],
         ],
         answer:
-          "The TtRr plant makes four types of gametes in equal numbers, and the other plant makes only tr. So we expect a ratio of 1:1:1:1, which is 100 in each group.",
+          "The TtRr plant makes four types of gametes in equal numbers, and the other plant makes only tr. Therefore, we expect a ratio of 1:1:1:1, which is 100 in each group.",
         review: ["5.3", "chi", "Do the numbers fit?"],
       },
       {
@@ -90,11 +90,11 @@ export const writingQuizzes = [
         points: [
           [
             "Mechanism",
-            "Earn the point for saying that crossing over occurred between the two genes in the TtRr parent, in prophase I.",
+            "Earn the point for stating that crossing over occurred between the two genes in the TtRr parent, in prophase I.",
           ],
           [
             "Result",
-            "Earn the point for saying that this put T and r on the same chromosome, so that a gamete could carry both.",
+            "Earn the point for stating that this put T and r on the same chromosome, so that a gamete could carry both.",
           ],
         ],
         answer:
@@ -107,7 +107,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that there would be fewer recombinants, about 12 of 400, and more of the parental types.",
+            "Earn the point for stating that there would be fewer recombinants, about 12 of 400, and more of the parental types.",
           ],
         ],
         answer:
@@ -126,7 +126,7 @@ export const writingQuizzes = [
   }),
   frq(5, 2, {
     title: "An extra chromosome",
-    headline: "Work backward from four gametes to the mistake that made them.",
+    headline: "Infer an error in meiosis from four gametes.",
     kind: "Short question",
     prompt:
       "A diploid cell of a lily relative has 2n = 8. The cell goes through meiosis, and a student counts the chromosomes in the four cells that it makes. Two of the cells have 4 chromosomes, one has 5, and one has 3. (The case is made up for practice.)",
@@ -137,7 +137,7 @@ export const writingQuizzes = [
         points: [
           [
             "Anaphase I",
-            "Earn the point for saying that homologous chromosomes separate and move to opposite poles, while sister chromatids remain together.",
+            "Earn the point for stating that homologous chromosomes separate and move to opposite poles, while sister chromatids remain together.",
           ],
         ],
         answer:
@@ -157,11 +157,11 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that two of the cells are normal, so meiosis I went correctly; an error in meiosis I would have affected all four.",
+            "Earn the point for stating that two of the cells are normal, so meiosis I went correctly; an error in meiosis I would have affected all four.",
           ],
         ],
         answer:
-          "Two of the four cells have the normal number, 4. If a pair had failed to separate in meiosis I, all four would have had the wrong number. So the error came later, when the sister chromatids of one chromosome failed to separate in one of the two cells.",
+          "Two of the four cells have the normal number, 4. If a pair had failed to separate in meiosis I, all four would have had the wrong number. Therefore, the error came later, when the sister chromatids of one chromosome failed to separate in one of the two cells.",
         review: ["5.2", "error", "When they do not separate"],
       },
       {
@@ -179,9 +179,9 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), you may draw the cells in place of the first sentence, but you still have to say why the drawing rules out meiosis I.",
+      "In (c), you may draw the cells in place of the first sentence, but you must still explain why the drawing rules out meiosis I.",
     errors: [
-      "Saying that homologous chromosomes failed to separate in meiosis II. By then, they are in different cells.",
+      "Stating that homologous chromosomes failed to separate in meiosis II. By then, they are in different cells.",
       "Answering part (c) with “because it says so in the numbers.” Say which numbers, and what they rule out.",
       "Calling the error crossing over. Crossing over does not change the count.",
     ],

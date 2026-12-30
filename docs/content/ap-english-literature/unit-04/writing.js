@@ -58,7 +58,7 @@ export const writingQuizzes = [
     errors: [
       "Telling the entire story of the necklace. Your reader has the passage.",
       "Calling the change “negative” or “positive” and stopping. The prompt asks for complexity.",
-      "Naming imagery without saying what the image makes us feel about her.",
+      "Naming imagery without stating what the image makes us feel about her.",
       "Omitting the window. The passage does not end with the work.",
     ],
   }),
@@ -116,7 +116,7 @@ export const writingQuizzes = [
     alternate:
       "You could argue that the passage is about control. The old fancy of the knights comes by itself, and the narrator does not like that. With the mark, she can start and stop as she pleases, and her refusal to get up is the first real decision that she makes.",
     errors: [
-      "Writing that nothing happens. Say what happens in her mind, and in what order.",
+      "Writing that nothing happens. Explain what happens in her mind, and in what order.",
       "Using the phrase “stream of consciousness” as if it explained the passage. Show one thought leading to the next.",
       "Solving the mystery of the mark. The passage does not, and that matters.",
       "Treating the ants as a sign that she dislikes insects.",

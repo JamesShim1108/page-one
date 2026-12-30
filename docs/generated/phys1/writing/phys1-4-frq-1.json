@@ -371,32 +371,32 @@
         "field": "c1",
         "label": "(c) (i) Equal",
         "points": 1,
-        "guidance": "Earn the point for saying that the forces have the same size at every moment."
+        "guidance": "Earn the point for stating that the forces have the same size at every moment."
       },
       {
         "id": "c1-p2",
         "field": "c1",
         "label": "(c) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for naming Newton’s third law, or saying that the momentum lost by one equals the momentum gained by the other in the same time."
+        "guidance": "Earn the point for naming Newton’s third law, or stating that the momentum lost by one equals the momentum gained by the other in the same time."
       },
       {
         "id": "d1-p1",
         "field": "d1",
         "label": "(d) (i) Force only",
         "points": 1,
-        "guidance": "Earn the point for saying that the average force is smaller and the final speed is the same, because the total momentum does not depend on the time."
+        "guidance": "Earn the point for stating that the average force is smaller and the final speed is the same, because the total momentum does not depend on the time."
       }
     ],
-    "modelResponse": "(a) (i) Before t₁, the first cart is at 2Mv₀, and the second is at zero. Between t₁ and t₂ the first line falls and the second rises by the same amount, (2/3)Mv₀. After t₂ both are horizontal, at (4/3)Mv₀ and (2/3)Mv₀.\n\n(a) (ii) The total is a horizontal line at 2Mv₀ for the entire time, because no external force acts along the track.\n\n(b) (i) The total momentum of the two carts is conserved: 2Mv₀ + 0 = (2M + M)v. So v = (2/3)v₀.\n\n(b) (ii) K₀ = Mv₀². K = ½(3M)(4/9)v₀² = (2/3)Mv₀². The fraction that remains is 2/3.\n\n(c) (i) The forces have the same size at every moment. They are a third-law pair. That is why the momentum graph of one cart falls exactly as much as the other rises.\n\n(d) (i) Only the average force changes. It is smaller, because the same change in momentum takes a longer time. The final speed is fixed by the conservation of momentum.",
+    "modelResponse": "(a) (i) Before t₁, the first cart is at 2Mv₀, and the second is at zero. Between t₁ and t₂ the first line falls and the second rises by the same amount, (2/3)Mv₀. After t₂ both are horizontal, at (4/3)Mv₀ and (2/3)Mv₀.\n\n(a) (ii) The total is a horizontal line at 2Mv₀ for the entire time, because no external force acts along the track.\n\n(b) (i) The total momentum of the two carts is conserved: 2Mv₀ + 0 = (2M + M)v. Therefore, v = (2/3)v₀.\n\n(b) (ii) K₀ = Mv₀². K = ½(3M)(4/9)v₀² = (2/3)Mv₀². The fraction that remains is 2/3.\n\n(c) (i) The forces have the same size at every moment. They are a third-law pair. That is why the momentum graph of one cart falls exactly as much as the other rises.\n\n(d) (i) Only the average force changes. It is smaller, because the same change in momentum takes a longer time. The final speed is fixed by the conservation of momentum.",
     "alternateModel": "In (b) (i), you may use the center of mass: it moves at (2/3)v₀ the entire time, and the joined carts move with it.",
     "commonErrors": [
       "Using conservation of kinetic energy in (b). The carts stick, so kinetic energy is not conserved.",
-      "Saying that the lighter cart feels the larger force.",
+      "Stating that the lighter cart feels the larger force.",
       "Drawing the total momentum lower after the collision."
     ],
     "title": "Clay on a cart",
-    "headline": "Go from a story to graphs and equations for a collision that sticks.",
+    "headline": "Translate a description of an inelastic collision into graphs and equations.",
     "prompt": "A cart of mass 2M rolls to the right at speed v₀ on a level, smooth track. It hits a second cart of mass M that is at rest. The two stick together. The collision lasts a short time, from t₁ to t₂."
   }
 }

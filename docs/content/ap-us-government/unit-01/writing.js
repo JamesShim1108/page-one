@@ -5,7 +5,7 @@ import { frq } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "A bridge and a condition",
-    headline: "Use federalism to explain a dispute over road money.",
+    headline: "Use federalism to explain a dispute over highway funding.",
     kind: "Concept Application",
     prompt:
       "Congress passes a law that gives money to states for repairing old bridges. To receive the money, a state must also lower the speed limit on certain highways. The governor of one state objects. She says that speed limits have always been set by the states, and that the condition is “a rule with a price tag.” Several other states accept the money and change their limits. (The law and the state are made up for practice.)",
@@ -33,7 +33,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Setting speed limits is usually a reserved power of the states. By tying bridge money to lower limits, Congress gets states to adopt the policy that it wants. Its influence grows in an area where it did not simply give an order.",
+          "Setting speed limits is usually a reserved power of the states. By tying bridge money to lower limits, Congress induces states to adopt the policy that it wants. Its influence grows in an area where it did not simply give an order.",
         review: ["1.7", "kinds-of-power", "Types of power"],
       },
       {
@@ -55,7 +55,7 @@ export const writingQuizzes = [
     errors: [
       "Calling it a block grant. A block grant has few rules and covers a broad area.",
       "Defining federalism in part (b) without mentioning speed limits or bridges. The question says “in the context of the scenario.”",
-      "Writing only “she could go to court” in part (c). Say what she would argue or what the court could do.",
+      "Writing only “she could go to court” in part (c). Explain what she would argue or what the court could do.",
     ],
   }),
   frq(1, 2, {

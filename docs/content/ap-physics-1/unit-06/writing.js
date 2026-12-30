@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(6, 1, {
     title: "A child steps onto a platform",
     headline:
-      "Decide what is conserved, derive an angular velocity, and find the missing energy.",
+      "Determine what is conserved, derive an angular velocity, and account for the lost energy.",
     kind: "Qualitative and quantitative translation",
     prompt:
       "A platform with the rotational inertia I turns freely at the angular velocity ω₀. A child of mass m, who stands on the ground beside it, steps straight onto the edge, at the distance R from the axis, and moves around with the platform. Treat the child as a small object.",
@@ -15,10 +15,10 @@ export const writingQuizzes = [
         id: "a1",
         ask: "Is the final angular velocity larger than, smaller than, or equal to ω₀? Explain in words, without an equation.",
         points: [
-          ["Smaller", "Earn the point for saying that it is smaller."],
+          ["Smaller", "Earn the point for stating that it is smaller."],
           [
             "Reason",
-            "Earn the point for saying that no outside torque acts on the child and the platform, so the angular momentum remains the same while the rotational inertia grows.",
+            "Earn the point for stating that no outside torque acts on the child and the platform, so the angular momentum remains the same while the rotational inertia grows.",
           ],
         ],
         answer:
@@ -40,7 +40,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for ω = Iω₀/(I + mR²)."],
         ],
         answer:
-          "The angular momentum is conserved: Iω₀ = (I + mR²)ω. So ω = Iω₀/(I + mR²).",
+          "The angular momentum is conserved: Iω₀ = (I + mR²)ω. Therefore, ω = Iω₀/(I + mR²).",
         review: ["6.4", "collide", "Rotational collisions"],
       },
       {
@@ -59,10 +59,10 @@ export const writingQuizzes = [
         id: "d1",
         ask: "Is the total kinetic energy after the child steps on larger than, smaller than, or equal to the energy before? Explain.",
         points: [
-          ["Smaller", "Earn the point for saying that it is smaller."],
+          ["Smaller", "Earn the point for stating that it is smaller."],
           [
             "Reason",
-            "Earn the point for saying that friction between the shoes and the platform dissipates energy, or using K = L²/(2I) with a larger inertia.",
+            "Earn the point for stating that friction between the shoes and the platform dissipates energy, or using K = L²/(2I) with a larger inertia.",
           ],
         ],
         answer:
@@ -71,16 +71,16 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a), you may say that the platform exerts a torque on the child to make her turn, so the child exerts an opposite torque on the platform, which slows it.",
+      "In (a), you may state that the platform exerts a torque on the child to make her turn, so the child exerts an opposite torque on the platform, which slows it.",
     errors: [
-      "Saying that the kinetic energy is conserved because the angular momentum is.",
+      "Stating that the kinetic energy is conserved because the angular momentum is.",
       "Using mR for the inertia of the child.",
-      "Saying that an outside force of the axle changes the angular momentum. It has no torque about the axis.",
+      "Stating that an outside force of the axle changes the angular momentum. It has no torque about the axis.",
     ],
   }),
   frq(6, 2, {
     title: "A disk rolls down a hill",
-    headline: "Connect energy bars, equations, and graphs for an object that rolls.",
+    headline: "Relate energy bar charts, equations, and graphs for a rolling object.",
     kind: "Translation between representations",
     prompt:
       "A solid disk of mass M and radius R (I = ½MR²) starts from rest at the top of a hill of height h and rolls without slipping to the bottom.",
@@ -116,7 +116,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for v = √(4gh/3)."],
         ],
         answer:
-          "The mechanical energy is conserved: Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². So v = √(4gh/3).",
+          "The mechanical energy is conserved: Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². Therefore, v = √(4gh/3).",
         review: ["6.5", "race", "The race down the ramp"],
       },
       {
@@ -136,21 +136,21 @@ export const writingQuizzes = [
       {
         id: "d1",
         ask: "A hoop with the same mass and radius rolls down the same hill. Is its bar for K_rot at the bottom higher than, lower than, or equal to that of the disk?",
-        points: [["Higher", "Earn the point for saying that it is higher."]],
+        points: [["Higher", "Earn the point for stating that it is higher."]],
         answer: "It is higher.",
         review: ["6.5", "race", "The race down the ramp"],
       },
       {
         id: "d2",
-        ask: "Justify your answer to (d) (i), and say what it means for the speed of the hoop.",
+        ask: "Justify your answer to (d) (i), and explain what it means for the speed of the hoop.",
         points: [
           [
             "Reason",
-            "Earn the point for saying that the hoop has a larger rotational inertia for the same mass and radius, so a larger share of the energy goes into the spin.",
+            "Earn the point for stating that the hoop has a larger rotational inertia for the same mass and radius, so a larger share of the energy goes into the spin.",
           ],
           [
             "Speed",
-            "Earn the point for saying that less energy is left for K_trans, so the hoop is slower.",
+            "Earn the point for stating that less energy is left for K_trans, so the hoop is slower.",
           ],
         ],
         answer:
@@ -162,8 +162,8 @@ export const writingQuizzes = [
       "In (b), you may use forces: a = (2/3)g sin θ on a ramp with the angle θ, and then v² = 2a(h/sin θ).",
     errors: [
       "Omitting the rotational kinetic energy. Then v = √(2gh), which is right only for sliding without friction.",
-      "Saying that friction takes energy from the disk. The contact point does not slide.",
-      "Saying that the heavier object wins.",
+      "Stating that friction takes energy from the disk. The contact point does not slide.",
+      "Stating that the heavier object always arrives first.",
     ],
   }),
 ];

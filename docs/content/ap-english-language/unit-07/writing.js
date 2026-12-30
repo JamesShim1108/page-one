@@ -4,7 +4,7 @@ import { essayRows, excerpts, frq } from "../kit.js";
 export const writingQuizzes = [
   frq(7, 1, {
     title: "The man in the arena",
-    headline: "Analyze how Roosevelt makes failure look better than safety.",
+    headline: "Analyze how Roosevelt presents failure as preferable to safety.",
     kind: "Rhetorical analysis",
     prompt:
       "On April 23, 1910, the former president Theodore Roosevelt spoke in Paris to an audience that included many students and professors. In this passage, he compares people who judge with people who act. Read it carefully. Write an essay that analyzes the rhetorical choices Roosevelt makes to persuade his audience to take part in public life.",
@@ -90,7 +90,7 @@ export const writingQuizzes = [
       "You could argue that doubt is most useful after a decision. A government that never looks back repeats its mistakes, and a scientist publishes a result so that others can attack it. You would then need to explain how to keep acting while you doubt.",
     errors: [
       "Defining doubt from a dictionary. Show someone doubting.",
-      "Answering that balance is the key. Say what tips the scale.",
+      "Answering that balance is the key. Explain what tips the scale.",
       "Using only famous examples. One small, exact story can do more.",
       "Leaving Franklin in the first paragraph. Ask whether he helps or hurts your case.",
     ],

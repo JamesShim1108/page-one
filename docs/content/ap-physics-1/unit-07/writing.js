@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(7, 1, {
     title: "Graphs of a block on a spring",
-    headline: "Move between a story, three graphs, and an equation.",
+    headline: "Translate among a description, three graphs, and an equation.",
     kind: "Translation between representations",
     prompt:
       "A block of mass m is attached to a horizontal spring with the spring constant k on a smooth table. At t = 0 the block is released from rest at x = +A. Its period is T.",
@@ -67,15 +67,15 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for v = A√(k/m)."],
         ],
         answer:
-          "The mechanical energy is conserved. At the end it is ½kA², and in the middle it is ½mv². So v = A√(k/m).",
+          "The mechanical energy is conserved. At the end it is ½kA², and in the middle it is ½mv². Therefore, v = A√(k/m).",
         review: ["7.4", "speed", "Find the greatest speed"],
       },
       {
         id: "d1",
         ask: "The experiment is repeated with the amplitude 2A. Describe two ways in which the new graph of position against time differs from the first one or is like it.",
         points: [
-          ["Height", "Earn the point for saying that the peaks are twice as high."],
-          ["Period", "Earn the point for saying that the peaks are just as far apart."],
+          ["Height", "Earn the point for stating that the peaks are twice as high."],
+          ["Period", "Earn the point for stating that the peaks are just as far apart."],
         ],
         answer:
           "The peaks and the low points are twice as far from the time axis. The time between two peaks is the same, because the period does not depend on the amplitude.",
@@ -87,7 +87,7 @@ export const writingQuizzes = [
         points: [
           [
             "Twice as steep",
-            "Earn the point for saying that the slope is larger, in fact twice as large, because the slope is the velocity and the greatest speed is proportional to A.",
+            "Earn the point for stating that the slope is larger, in fact twice as large, because the slope is the velocity and the greatest speed is proportional to A.",
           ],
         ],
         answer:
@@ -99,13 +99,13 @@ export const writingQuizzes = [
       "In (c), you may also use the force: the largest acceleration is kA/m, and for a cosine curve the greatest speed is A(2π/T).",
     errors: [
       "Drawing straight lines between the peaks.",
-      "Saying that the force is zero at the ends because the block stops there.",
+      "Stating that the force is zero at the ends because the block stops there.",
       "Stretching the graph sideways when the amplitude grows.",
     ],
   }),
   frq(7, 2, {
     title: "Finding g with a pendulum",
-    headline: "Choose a graph that turns a curve into a line.",
+    headline: "Select variables that linearize a graph.",
     kind: "Experimental design and analysis",
     prompt:
       "Students want to measure the gravitational field strength g with a simple pendulum. They have string, a small metal bob, a meterstick, a protractor, and a stopwatch.",
@@ -152,7 +152,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Which quantities should the students graph to get a straight line? How is the slope related to g?",
+        ask: "Which quantities should the students graph to obtain a straight line? How is the slope related to g?",
         points: [
           ["Axes", "Earn the point for T² against L, or an equal choice."],
           ["Slope", "Earn the point for slope = 4π²/g."],
@@ -173,17 +173,17 @@ export const writingQuizzes = [
           ["Value", "Earn the point for g = 4π²/slope, or about 9.9 m/s²."],
         ],
         answer:
-          "The points lie close to a straight line through the origin with the slope 4.0 s²/m. So g = 4π²/4.0 = 9.9 m/s².",
+          "The points lie close to a straight line through the origin with the slope 4.0 s²/m. Therefore, g = 4π²/4.0 = 9.9 m/s².",
         review: ["7.2", "pendulum", "A simple pendulum"],
       },
       {
         id: "d1",
         ask: "One group measured each length only to the top of the bob, not to its center. Does this change the slope of their graph? Explain.",
         points: [
-          ["No change", "Earn the point for saying that the slope remains the same."],
+          ["No change", "Earn the point for stating that the slope remains the same."],
           [
             "Reason",
-            "Earn the point for saying that every length is too short by the same amount, so the line only shifts sideways.",
+            "Earn the point for stating that every length is too short by the same amount, so the line only shifts sideways.",
           ],
         ],
         answer:

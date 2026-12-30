@@ -58,7 +58,7 @@ export const writingQuizzes = [
     errors: [
       "Deciding that snow “means death” and looking no further. Watch what it does.",
       "Telling the entire story of “The Dead.” The introduction gives your reader what is needed.",
-      "Praising the beauty of the last sentence without saying how the repetition works.",
+      "Praising the beauty of the last sentence without explaining how the repetition works.",
       "Writing that Gabriel is happy or unhappy. The question asks for complexity.",
     ],
   }),
@@ -117,7 +117,7 @@ export const writingQuizzes = [
       "You could write about the narrator’s politeness. He seems to agree with the villagers that something is “remarkable,” and at the same time he keeps putting the smallness of the cause in front of us. We have to decide how far we trust him to be on anybody’s side.",
     errors: [
       "Trying to explain why the minister wears the veil. The passage does not say, and this matters.",
-      "Calling the villagers “society” and leaving it there. Say what these ones do.",
+      "Calling the villagers “society” and leaving it there. Explain what these ones do.",
       "Quoting the three speeches without noticing that they grow.",
       "Overlooking his nod. It is the kindest thing in the passage, and nobody returns it.",
     ],

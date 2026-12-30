@@ -404,7 +404,7 @@
       }
     ],
     "modelResponse": "(a) f′(x) = (1/2)(x² + 2)^(1/2)(2x) = x√(x² + 2). Then 1 + (f′(x))² = 1 + x⁴ + 2x² = (x² + 1)². The length is ∫[0, 3] (x² + 1) dx = 9 + 3 = 12.\n\n(b) Volume = lim(b→∞) π ∫[0, b] 1/(x + 1)² dx = lim(b→∞) π(−1/(b + 1) + 1) = π.\n\n(c) The length is ∫[0, x] √(1 + (g′(t))²) dt = 5x/4. Differentiating both sides gives √(1 + (g′(x))²) = 5/4, so (g′(x))² = 25/16 − 1 = 9/16. Since g is decreasing, g′(x) = −3/4. With g(0) = 1, g(x) = 1 − 3x/4.",
-    "alternateModel": "In (c), you can also say that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
+    "alternateModel": "In (c), you can also state that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
     "commonErrors": [
       "Squaring f in place of f′ in part (a).",
       "Using infinity as if it were a number in part (b). Write a limit.",
@@ -412,7 +412,7 @@
       "Stopping at g′ in part (c)."
     ],
     "title": "A curve, a horn, and a line",
-    "headline": "Find a length, a volume that goes on forever, and a function from its length.",
+    "headline": "Find an arc length, the volume of an unbounded solid, and a function from its arc length.",
     "prompt": "The three parts of this question are about different functions. Show the work that leads to each answer."
   }
 }

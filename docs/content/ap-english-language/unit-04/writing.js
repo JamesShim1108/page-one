@@ -44,7 +44,7 @@ export const writingQuizzes = [
       "You could build the essay on the journey of one object. The chalk is a tool, then a symbol, then a joke, and at last the ground itself, and each change brings the reader closer to the claim.",
     errors: [
       "Writing that the essay is about art. Ask what the art stands for.",
-      "Calling the cows “funny” and moving on. Say what the joke does at that point in the argument.",
+      "Calling the cows “funny” and moving on. Explain what the joke does at that point in the argument.",
       "Omitting the last paragraph of the passage. It is where the argument is won.",
       "Agreeing or disagreeing with Chesterton about virtue. This essay is about how he persuades.",
     ],

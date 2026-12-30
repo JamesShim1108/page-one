@@ -66,7 +66,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that oxygen has fewer occupied electron shells (2 and not 3), so its outer electrons are closer to the nucleus.",
+            "Earn the point for stating that oxygen has fewer occupied electron shells (2 and not 3), so its outer electrons are closer to the nucleus.",
           ],
         ],
         answer:
@@ -97,7 +97,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The pure compound is 69.9% iron by mass. So 3.15 g of iron comes from 3.15 g ÷ 0.699 = 4.51 g of the compound. The mass percent is (4.51 g ÷ 5.00 g)(100%) = 90.2%.",
+          "The pure compound is 69.9% iron by mass. Therefore, 3.15 g of iron comes from 3.15 g ÷ 0.699 = 4.51 g of the compound. The mass percent is (4.51 g ÷ 5.00 g)(100%) = 90.2%.",
         review: ["1.4", "purity", "Finding purity"],
       },
     ],
@@ -148,7 +148,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that these are the 1s electrons, which are closest to the nucleus and attracted most strongly.",
+            "Earn the point for stating that these are the 1s electrons, which are closest to the nucleus and attracted most strongly.",
           ],
         ],
         answer:
@@ -186,7 +186,7 @@ export const writingQuizzes = [
       "In (a), you can count the subshells. Four peaks mean four occupied subshells, 1s, 2s, 2p, and 3s, and the last one holds two electrons.",
     errors: [
       "Reading peak 3 as the 3s subshell. The 2p subshell, with 6 electrons, comes first.",
-      "Saying that the 1s electrons have the most energy. They are the hardest to remove.",
+      "Stating that the 1s electrons have the most energy. They are the hardest to remove.",
       "Writing MgCl in part (d). The charges must add to zero.",
     ],
   }),

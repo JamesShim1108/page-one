@@ -63,20 +63,20 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), you could say that the district might appeal to a higher court and argue that the shirt upset families who depend on the factory, though dislike alone would probably not be enough.",
+      "In (c), you could state that the district might appeal to a higher court and argue that the shirt upset families who depend on the factory, though dislike alone would probably not be enough.",
     errors: [
       "Writing only “the First Amendment” in (a). Name the clause: free speech.",
       "Describing Tinker with no ruling, or a ruling with no facts.",
-      "In (b2), repeating both cases without saying why the facts matter.",
+      "In (b2), repeating both cases without explaining why the facts matter.",
       "In (c), saying that voters can overturn a court ruling directly. They cannot.",
     ],
   }),
   frq(3, 2, {
     title: "A law about phones",
-    headline: "Apply what you know about liberty and safety to a new law.",
+    headline: "Apply the balance between liberty and safety to a new law.",
     kind: "Concept Application",
     prompt:
-      "This scenario is made up for practice. After a string of robberies, a state passes a law that lets police search the phone of anyone they arrest, without asking a judge. The governor says, “Every hour that we spend waiting for a signature is an hour that a thief can use.” A civil liberties group announces that it will challenge the law.",
+      "This scenario is hypothetical. After a string of robberies, a state passes a law that lets police search the phone of anyone they arrest, without asking a judge. The governor says, “Every hour that we spend waiting for a signature is an hour that a thief can use.” A civil liberties group announces that it will challenge the law.",
     parts: [
       {
         id: "a",
@@ -88,7 +88,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The group will use the Fourth Amendment, which protects people from unreasonable searches and usually requires police to get a warrant from a judge.",
+          "The group will use the Fourth Amendment, which protects people from unreasonable searches and usually requires police to obtain a warrant from a judge.",
         review: ["3.6", "fourth", "Searches in a digital age"],
       },
       {
@@ -101,7 +101,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The Bill of Rights at first limited only the national government. Through selective incorporation, the Supreme Court has used the due process clause of the Fourteenth Amendment to apply the Fourth Amendment to the states. So a state law that lets police search phones without a warrant can be struck down.",
+          "The Bill of Rights at first limited only the national government. Through selective incorporation, the Supreme Court has used the due process clause of the Fourteenth Amendment to apply the Fourth Amendment to the states. Therefore, a state law that lets police search phones without a warrant can be struck down.",
         review: ["3.7", "before", "At first, only Congress"],
       },
       {

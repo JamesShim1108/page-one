@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(9, 1, {
     title: "White coral, thin shells",
-    headline: "Read a tank experiment, and keep two ocean problems apart.",
+    headline: "Interpret a tank experiment, and distinguish between two ocean problems.",
     kind: "Design an investigation",
     prompt:
       "Scientists kept pieces of the same type of coral in tanks for eight weeks. They changed the temperature or the pH and measured the growth of the skeletons and the share of coral that bleached.",
@@ -60,7 +60,7 @@ export const writingQuizzes = [
         points: [
           [
             "Effect",
-            "Earn the point for saying that growth fell from 50 to 31 mg while bleaching hardly changed.",
+            "Earn the point for stating that growth fell from 50 to 31 mg while bleaching hardly changed.",
           ],
         ],
         answer:
@@ -73,7 +73,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that hydrogen ions join with carbonate, so that less is left to build calcium carbonate skeletons.",
+            "Earn the point for stating that hydrogen ions join with carbonate, so that less is left to build calcium carbonate skeletons.",
           ],
         ],
         answer:
@@ -90,7 +90,7 @@ export const writingQuizzes = [
           ],
           [
             "Explanation",
-            "Earn the point for saying that the stressed coral loses the algae that live in it and supply its food.",
+            "Earn the point for stating that the stressed coral loses the algae that live in it and supply its food.",
           ],
         ],
         answer:
@@ -134,7 +134,7 @@ export const writingQuizzes = [
     alternate:
       "In (b3), you could compare tanks 2 and 4 to make the same point: 3% bleached at 27°C and 74% at 31°C.",
     errors: [
-      "Saying in (b1) that acid causes bleaching. Tanks 1 and 2 show that it hardly does.",
+      "Stating in (b1) that acid causes bleaching. Tanks 1 and 2 show that it hardly does.",
       "Naming temperature or pH as a dependent variable in (a2).",
       "Writing “it is bad for coral” in (b2) with no chemistry.",
       "Proposing to cool the ocean in (d2).",
@@ -142,7 +142,7 @@ export const writingQuizzes = [
   }),
   frq(9, 2, {
     title: "A highway through the forest",
-    headline: "Explain threats to a species, do the math on emissions, and weigh a plan.",
+    headline: "Explain threats to a species, calculate emissions, and evaluate a plan.",
     kind: "Analyze a problem and propose a solution",
     prompt:
       "A state plans a highway through 20,000 hectares of forest, where 90 lynx live. Lynx eat almost only hares, and each one needs a large area. Along the first section of the road, a fast-growing grass from another continent has begun to replace the plants that hares eat. The highway would cut the daily drive of 30,000 commuters by 12 km each.",
@@ -174,7 +174,7 @@ export const writingQuizzes = [
           ["Trait", "Earn the point for its narrow diet, or its need for a large area."],
           [
             "Explanation",
-            "Earn the point for saying that it cannot switch to other food, or cannot live in the small patches that are left.",
+            "Earn the point for stating that it cannot switch to other food, or cannot live in the small patches that are left.",
           ],
         ],
         answer:
@@ -204,7 +204,7 @@ export const writingQuizzes = [
           ],
           [
             "Explanation",
-            "Earn the point for saying how the method stops growth or spread.",
+            "Earn the point for stating how the method stops growth or spread.",
           ],
         ],
         answer:
@@ -243,7 +243,7 @@ export const writingQuizzes = [
       "In (d1), moving the highway to the edge of the forest also earns the point, because the forest would remain in one piece.",
     errors: [
       "Writing “deforestation” in (a1). The question asks about breaking a habitat into pieces.",
-      "Naming a trait in (a3) without saying why it matters.",
+      "Naming a trait in (a3) without explaining why it matters.",
       "Writing “remove it” in (b2) with no method.",
       "Leaving the answer to (c1) in kilograms.",
     ],

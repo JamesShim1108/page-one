@@ -450,28 +450,28 @@
         "field": "c1",
         "label": "(c) (i) Slope",
         "points": 1,
-        "guidance": "Earn the point for saying that the slope is the acceleration a from part (b)."
+        "guidance": "Earn the point for stating that the slope is the acceleration a from part (b)."
       },
       {
         "id": "d1-p1",
         "field": "d1",
         "label": "(d) (i) Smaller",
         "points": 1,
-        "guidance": "Earn the point for saying that the tension is smaller."
+        "guidance": "Earn the point for stating that the tension is smaller."
       },
       {
         "id": "d2-p1",
         "field": "d2",
         "label": "(d) (ii) Larger acceleration",
         "points": 1,
-        "guidance": "Earn the point for saying that a smaller μ_k makes a larger in the expression from (b)."
+        "guidance": "Earn the point for stating that a smaller μ_k makes a larger in the expression from (b)."
       },
       {
         "id": "d2-p2",
         "field": "d2",
         "label": "(d) (ii) Block 2",
         "points": 1,
-        "guidance": "Earn the point for saying that F_T = m(g − a), so a larger a means a smaller tension."
+        "guidance": "Earn the point for stating that F_T = m(g − a), so a larger a means a smaller tension."
       }
     ],
     "modelResponse": "(a) (i) Gravity points down, and the normal force points up with the same length. Tension points toward the pulley, and friction points away from it. The tension arrow is longer, because the block speeds up toward the pulley.\n\n(a) (ii) Gravity points down and tension points up. Gravity is longer, because block 2 speeds up as it falls.\n\n(b) (i) Block 2: mg − F_T = ma. Block 1: F_T − μ_kMg = Ma. Add the two: mg − μ_kMg = (M + m)a, so a = g(m − μ_kM)/(M + m).\n\n(c) (i) The graph is a straight line from the origin with a positive slope. The forces are constant, so the acceleration is constant, and the slope of the line equals a.\n\n(d) (i) The tension is smaller.\n\n(d) (ii) A smaller μ_k makes the top of the fraction larger, so a is larger. For block 2, F_T = mg − ma. A larger a makes F_T smaller.",
@@ -482,7 +482,7 @@
       "Drawing an arrow for “ma” or for the motion."
     ],
     "title": "Two blocks and a pulley",
-    "headline": "Draw the forces, derive the acceleration, and predict what a change does.",
+    "headline": "Draw the forces, derive the acceleration, and predict the effect of a change.",
     "prompt": "Block 1, with mass M, is on a level table. A light string runs from block 1 over an ideal pulley to block 2, with mass m, which hangs in the air. The coefficient of kinetic friction between block 1 and the table is μ_k. The blocks are released, and block 1 slides toward the pulley."
   }
 }

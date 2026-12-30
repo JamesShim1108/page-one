@@ -396,7 +396,7 @@
         "field": "c",
         "label": "(c) Meaning",
         "points": 1,
-        "guidance": "Earn the point for saying that the graph is concave up while P < 5, so the approximation is an underestimate."
+        "guidance": "Earn the point for stating that the graph is concave up while P < 5, so the approximation is an underestimate."
       },
       {
         "id": "d-p1",
@@ -420,7 +420,7 @@
         "guidance": "Earn the point for Q = 2e^(t/4 − t²/48)."
       }
     ],
-    "modelResponse": "(a) At P = 2, dP/dt = 2(8)/20 = 0.8, so P(0.5) ≈ 2 + 0.5(0.8) = 2.4. At P = 2.4, dP/dt = 2.4(7.6)/20 = 0.912, so P(1) ≈ 2.4 + 0.5(0.912) = 2.856.\n\n(b) The limit is 10, the carrying capacity. The rate P(10 − P)/20 is a parabola in P with zeros at 0 and 10, so it is greatest at P = 5.\n\n(c) d²P/dt² = (1/20)(10 − 2P)(dP/dt). At P = 2, this is (6/20)(0.8) = 0.24 > 0. The graph of P is concave up while P is between 0 and 5, so the tangent lines are below it, and the approximation is too small.\n\n(d) (1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. So Q = 2e^(t/4 − t²/48).",
+    "modelResponse": "(a) At P = 2, dP/dt = 2(8)/20 = 0.8, so P(0.5) ≈ 2 + 0.5(0.8) = 2.4. At P = 2.4, dP/dt = 2.4(7.6)/20 = 0.912, so P(1) ≈ 2.4 + 0.5(0.912) = 2.856.\n\n(b) The limit is 10, the carrying capacity. The rate P(10 − P)/20 is a parabola in P with zeros at 0 and 10, so it is greatest at P = 5.\n\n(c) d²P/dt² = (1/20)(10 − 2P)(dP/dt). At P = 2, this is (6/20)(0.8) = 0.24 > 0. The graph of P is concave up while P is between 0 and 5, so the tangent lines are below it, and the approximation is too small.\n\n(d) (1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. Therefore, Q = 2e^(t/4 − t²/48).",
     "alternateModel": "In (c), you can expand first: dP/dt = P/2 − P²/20, so d²P/dt² = (1/2 − P/10)(dP/dt).",
     "commonErrors": [
       "Using the slope at t = 0 for both steps in part (a).",
@@ -429,7 +429,7 @@
       "Treating the second model as logistic. Its rate depends on t."
     ],
     "title": "Two models for one rumor",
-    "headline": "Use Euler’s method, read a logistic equation, and solve a second model.",
+    "headline": "Use Euler’s method, interpret a logistic equation, and solve a second model.",
     "prompt": "The number of students, in hundreds, who have heard a rumor after t days is modeled by the function P, where dP/dt = P(10 − P)/20 and P(0) = 2. (The situation is made up for practice.)"
   }
 }

@@ -29,7 +29,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Write your thesis. Say what is complex about the speaker’s understanding.",
+        ask: "Write your thesis. Explain what is complex about the speaker’s understanding.",
         points: [
           [
             "Thesis",
@@ -71,7 +71,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a",
-        ask: "Write your thesis. Say what is complex about the speaker’s response.",
+        ask: "Write your thesis. Explain what is complex about the speaker’s response.",
         points: [
           [
             "Thesis",
@@ -97,9 +97,9 @@ export const writingQuizzes = [
     alternate:
       "You could organize the essay by distance. The poem moves from the window to the family to the fire, and then out to the road and the barn, and at each step the speaker’s world becomes smaller.",
     errors: [
-      "Saying that there is a real animal outside. The beast is the wind.",
+      "Stating that there is a real animal outside. The beast is the wind.",
       "Missing the shift at “I count our strength.” The mood changes there.",
-      "Writing that the short lines “create rhythm” without saying what the rhythm does.",
+      "Writing that the short lines “create rhythm” without stating what the rhythm does.",
       "Ending with a moral about winter or nature. End with what the speaker has learned about himself.",
     ],
   }),

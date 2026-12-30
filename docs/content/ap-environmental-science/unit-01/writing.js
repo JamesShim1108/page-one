@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "Fertilizer in pond water",
-    headline: "Take an experiment apart, read its data, and follow the energy.",
+    headline: "Analyze an experiment, interpret its data, and trace the flow of energy.",
     kind: "Design an investigation",
     prompt:
       "Students want to know how phosphorus from fertilizer affects a pond. They fill 12 identical jars with 1 liter of water from the same pond and place them under the same light at 22°C. They add different amounts of phosphate, with three jars for each amount. After 14 days, they measure the algae in each jar at noon and the dissolved oxygen just before the lights come on in the morning.",
@@ -72,7 +72,7 @@ export const writingQuizzes = [
         points: [
           [
             "Trend with data",
-            "Earn the point for saying that algae increase as phosphorus increases, with values such as 4 to 21 µg/L. You may also note that the increase slows after 1.0 mg/L.",
+            "Earn the point for stating that algae increase as phosphorus increases, with values such as 4 to 21 µg/L. You may also note that the increase slows after 1.0 mg/L.",
           ],
         ],
         answer:
@@ -85,7 +85,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that in the dark there is no photosynthesis to add oxygen, while respiration by the algae and by decomposers goes on using it.",
+            "Earn the point for stating that in the dark there is no photosynthesis to add oxygen, while respiration by the algae and by decomposers goes on using it.",
           ],
         ],
         answer:
@@ -98,11 +98,11 @@ export const writingQuizzes = [
         points: [
           [
             "Limiting factor",
-            "Earn the point for saying that phosphorus is released slowly from rock and has no gas stage in the atmosphere, so little is available to organisms.",
+            "Earn the point for stating that phosphorus is released slowly from rock and has no gas stage in the atmosphere, so little is available to organisms.",
           ],
         ],
         answer:
-          "Phosphorus comes from the slow weathering of rock, and it has no major gas stage that could carry it in from the air. So it is in short supply, and adding it lets algae grow.",
+          "Phosphorus comes from the slow weathering of rock, and it has no major gas stage that could carry it in from the air. Therefore, it is in short supply, and adding it lets algae grow.",
         review: ["1.6", "no-gas", "No gas stage"],
       },
       {
@@ -125,7 +125,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that organisms use most of their energy for life processes and lose it as heat, or that some parts are not eaten or digested.",
+            "Earn the point for stating that organisms use most of their energy for life processes and lose it as heat, or that some parts are not eaten or digested.",
           ],
         ],
         answer:
@@ -138,7 +138,7 @@ export const writingQuizzes = [
     errors: [
       "Naming the algae as the independent variable. It is what the students measure, so it is a dependent variable.",
       "Describing a trend without any values from the table.",
-      "Saying that algae “use up the oxygen” without mentioning that it is dark. In the light they release more than they use.",
+      "Stating that algae “use up the oxygen” without mentioning that it is dark. In the light they release more than they use.",
       "Using the 10% rule only once in part (c).",
     ],
   }),

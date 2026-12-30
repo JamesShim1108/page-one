@@ -5,7 +5,8 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "Two countries, two futures",
-    headline: "Read population data, do the math, and propose a solution.",
+    headline:
+      "Interpret population data, perform the calculations, and propose a solution.",
     kind: "Analyze a problem, with calculations",
     prompt:
       "The table compares two countries that have about the same area. Assume that no one moves into or out of either country.",
@@ -88,7 +89,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that where many babies die, parents have more children so that some will survive.",
+            "Earn the point for stating that where many babies die, parents have more children so that some will survive.",
           ],
         ],
         answer:
@@ -129,10 +130,10 @@ export const writingQuizzes = [
     alternate:
       "In (b) (iii), you can also apply the growth rate each year: 12 million × (1.028)⁵⁰ ≈ 47.7 million. The rule of 70 is an estimate, so either answer is reasonable if the work is shown.",
     errors: [
-      "Dividing 70 by 0.028 to get 2,500 years.",
+      "Dividing 70 by 0.028 to obtain 2,500 years.",
       "Writing 28% as the growth rate. The rates are per 1,000 people and not per 100.",
       "Adding 100% for 50 years in part (b) (iii). Growth builds on itself, so there are two doublings.",
-      "Proposing to “educate people” in part (d) without saying who, how, or why it would lower fertility.",
+      "Proposing to “educate people” in part (d) without stating who, how, or why it would lower fertility.",
     ],
   }),
 ];

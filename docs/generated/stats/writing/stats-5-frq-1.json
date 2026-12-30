@@ -382,7 +382,7 @@
         "field": "b",
         "label": "(b) Slope",
         "points": 1,
-        "guidance": "Earn the point for saying that the number decreases by 1.9 cups for each additional degree."
+        "guidance": "Earn the point for stating that the number decreases by 1.9 cups for each additional degree."
       },
       {
         "id": "b-p2",
@@ -403,7 +403,7 @@
         "field": "c",
         "label": "(c) Interpretation",
         "points": 1,
-        "guidance": "Earn the point for saying that the café sold 7 more cups than the model predicts for a day of 40°F."
+        "guidance": "Earn the point for stating that the café sold 7 more cups than the model predicts for a day of 40°F."
       },
       {
         "id": "d-p1",
@@ -431,14 +431,14 @@
         "field": "f",
         "label": "(f) Appropriate",
         "points": 1,
-        "guidance": "Earn the point for saying yes, because the residual plot shows no pattern."
+        "guidance": "Earn the point for stating yes, because the residual plot shows no pattern."
       },
       {
         "id": "g-p1",
         "field": "g",
         "label": "(g) Extrapolation",
         "points": 1,
-        "guidance": "Earn the point for saying that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups."
+        "guidance": "Earn the point for stating that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups."
       }
     ],
     "modelResponse": "(a) Predicted number of cups = 148 − 1.9(high temperature in °F).\n\n(b) For each additional degree Fahrenheit, the predicted number of cups sold decreases by 1.9.\n\n(c) The prediction is 148 − 1.9(40) = 72 cups. The residual is 79 − 72 = 7. The café sold 7 more cups than the model predicts for a day with a high of 40°F.\n\n(d) r = −√0.81 = −0.9, since the slope is negative. There is a strong, negative, linear association between temperature and the number of cups sold.\n\n(e) 81% of the variation in the number of cups sold is explained by the linear relationship with temperature.\n\n(f) Yes. The residual plot shows no pattern, so a line has captured the form of the association.\n\n(g) 95°F is far outside the temperatures in the data, 24°F to 66°F, so this is extrapolation. The model predicts 148 − 1.9(95) = −32.5 cups, which is impossible.",
@@ -450,7 +450,7 @@
       "Using r or r² as the reason in (f). The residual plot is the evidence for the form."
     ],
     "title": "Cold days, hot chocolate",
-    "headline": "Read a regression printout, use the line, and judge it.",
+    "headline": "Interpret regression output, apply the line, and evaluate its fit.",
     "prompt": "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are hypothetical.)"
   }
 }
