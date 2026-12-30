@@ -1,7 +1,8 @@
 import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("7.6", {
-  summary: "A tariff can save a job in one town and cost two in the next.",
+  summary:
+    "How comparative advantage, trade agreements, and tariffs affect the global economy.",
   minutes: 8,
   learningGoals: [
     "PSO-7.A Explain causes and geographic consequences of recent economic changes such as the increase in international trade, deindustrialization, and growing interdependence in the world economy.",

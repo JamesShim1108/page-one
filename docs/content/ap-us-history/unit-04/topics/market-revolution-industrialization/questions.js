@@ -233,7 +233,7 @@ export const bank = topicBank("4.5", [
       ],
       [
         "replacing paper currency with metal coins that were accepted in every state",
-        "Interchangeable parts concerned manufacturing and did not relate to currency.",
+        "Interchangeable parts concerned manufacturing and were unrelated to currency.",
       ],
     ],
     why: "Standardized parts made it possible to manufacture goods in quantity and to replace broken pieces.",

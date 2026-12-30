@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.8", {
   summary:
-    "For about 500 years, people fished for cod off Newfoundland. In 1992, the fishery closed, because there was almost nothing left to catch.",
+    "How overfishing depletes fish populations and affects ecosystems and economies.",
   minutes: 6,
   learningGoals: ["EIN-2.J Describe causes of and problems related to overfishing."],
   bigIdea:

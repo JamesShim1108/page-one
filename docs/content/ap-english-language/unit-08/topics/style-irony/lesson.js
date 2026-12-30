@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.2", {
-  summary:
-    "Swift’s most famous essay is written by a man whom Swift could not stand. How do we know?",
+  summary: "How irony conveys a writer’s perspective, examined in an essay by Swift.",
   minutes: 10,
   learningGoals: [
     "7.A (STL-1) Explain how word choice, comparisons, and syntax contribute to the specific tone or style of a text.",

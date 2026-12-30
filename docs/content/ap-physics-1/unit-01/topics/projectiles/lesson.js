@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
   summary:
-    "Sideways and up-and-down do not talk to each other. That one fact solves every projectile problem.",
+    "How to analyze projectile motion by separating it into horizontal and vertical components.",
   minutes: 11,
   learningGoals: [
     "1.5.A Break a vector into perpendicular components.",

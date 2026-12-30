@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.10", {
-  summary: "Watch or assign? The answer decides if you may say “caused.”",
+  summary:
+    "How observational studies and experiments differ, and what conclusions each supports.",
   minutes: 9,
   learningGoals: [
     "1.10.A Identify the components of an investigative question.",

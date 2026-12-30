@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary: "Counts, proportions, and why comparing counts can fool you.",
+  summary: "How to summarize categorical data with frequencies and relative frequencies.",
   minutes: 6,
   learningGoals: [
     "1.3.A Construct tabular representations for categorical data with one variable.",

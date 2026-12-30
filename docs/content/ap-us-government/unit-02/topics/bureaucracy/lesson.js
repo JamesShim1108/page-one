@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.12", {
-  summary:
-    "More than two million people carry out the laws. You have met more of them than you think.",
+  summary: "How the federal bureaucracy is organized and carries out policy.",
   minutes: 7,
   learningGoals: [
     "2.12.A Explain how the bureaucracy carries out the responsibilities of the federal government.",

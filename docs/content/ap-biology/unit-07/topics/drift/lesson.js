@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.4", {
-  summary: "Sometimes it is not the fittest. Sometimes it is the lucky.",
+  summary:
+    "How mutation, genetic drift, and gene flow change the allele frequencies of populations.",
   minutes: 8,
   learningGoals: [
     "7.4.A Explain how random occurrences affect the genetic makeup of a population.",

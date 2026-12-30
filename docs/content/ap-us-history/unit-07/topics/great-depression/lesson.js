@@ -3,7 +3,7 @@ import { image, order, section, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.9", {
   summary:
-    "In four years, one worker in four lost a job and thousands of banks closed. The crash of 1929 was the spark. What was the fuel?",
+    "The causes of the Great Depression, and its effects on workers, banks, and government policy.",
   minutes: 9,
   goals: [
     "Explain several causes of the Great Depression.",

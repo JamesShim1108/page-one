@@ -91,7 +91,7 @@ export const bank = build("4.4", [
       ["μ < 3.2", "This looks in only one direction as well."],
     ],
     "D",
-    "“Wrong” could mean higher or lower, so the test is two-sided.",
+    "“Incorrect” could mean higher or lower, so the test is two-sided.",
     "Does she say in which direction the figure is incorrect?",
   ),
   question(

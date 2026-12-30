@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.11", {
-  summary: "“Insoluble” salts do dissolve, a little. Ksp says how little.",
+  summary:
+    "How to use the solubility product constant to calculate the solubility of a salt.",
   minutes: 8,
   learningGoals: [
     "7.11.A Calculate the solubility of a salt based on the value of Ksp for the salt.",

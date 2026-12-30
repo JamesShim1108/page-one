@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
-  summary:
-    "The oldest fuel is still the main one for billions of people who cook over a fire.",
+  summary: "The uses and environmental effects of energy from biomass.",
   minutes: 6,
   learningGoals: [
     "ENG-3.I Describe the effects of the use of biomass in power generation on the environment.",

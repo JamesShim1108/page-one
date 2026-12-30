@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary: "Economies grow over the years, but not in a straight line.",
+  summary: "The phases of the business cycle, and how they relate to potential output.",
   minutes: 8,
   learningGoals: [
     "MEA-2.A Define the business cycle, its phases and turning points, and the output gap.",

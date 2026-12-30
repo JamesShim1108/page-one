@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
   summary:
-    "How memories are brought back, why matching conditions help, and why testing yourself works.",
+    "How memories are retrieved, and how context, state, and self-testing improve recall.",
   minutes: 10,
   learningGoals: [
     "2.6.A Explain how memory retrieval processes get information out of memory.",

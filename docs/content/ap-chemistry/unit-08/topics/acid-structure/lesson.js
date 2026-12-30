@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.6", {
-  summary:
-    "Why does one hydrogen come off easily when another holds on? Look at what it leaves behind.",
+  summary: "How molecular structure determines the relative strength of acids and bases.",
   minutes: 7,
   learningGoals: [
     "8.6.A Explain the relationship between the strength of an acid or base and the structure of the molecule or ion.",

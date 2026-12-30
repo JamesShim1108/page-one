@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.10", {
   summary:
-    "Fourteen words in the Fourteenth Amendment gave movements a promise to hold the country to.",
+    "How the equal protection clause has supported and motivated social movements.",
   minutes: 7,
   learningGoals: [
     "3.10.A Explain how constitutional provisions have supported and motivated social movements.",

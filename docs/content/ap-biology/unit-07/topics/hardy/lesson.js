@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.5", {
   summary:
-    "Two short equations describe a population in which nothing is happening. That is what makes them useful.",
+    "How to use the Hardy–Weinberg equations and conditions to test whether a population is evolving.",
   minutes: 11,
   learningGoals: [
     "7.5.A Describe the conditions under which allele and genotype frequencies will change in populations.",

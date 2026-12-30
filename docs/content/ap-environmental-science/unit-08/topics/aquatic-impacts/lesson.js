@@ -10,7 +10,7 @@ import {
 
 export const lesson = build("8.2", {
   summary:
-    "Below a sewage pipe, a river can lose its oxygen and then, many kilometers later, get it back.",
+    "How organic waste, sediment, oil, and other pollutants affect aquatic ecosystems.",
   minutes: 10,
   learningGoals: [
     "STB-3.B Describe the impacts of human activities on aquatic ecosystems.",

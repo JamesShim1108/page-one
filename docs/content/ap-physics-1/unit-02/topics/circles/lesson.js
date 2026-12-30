@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.9", {
-  summary:
-    "To go in a circle at a steady speed, you have to accelerate the whole time, toward the center.",
+  summary: "How a net force toward the center produces circular motion.",
   minutes: 12,
   learningGoals: [
     "2.9.A Describe the motion of an object that moves in a circle.",

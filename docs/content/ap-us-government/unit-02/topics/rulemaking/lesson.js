@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.13", {
-  summary: "Congress says “reasonable.” Somebody has to say how much that is.",
+  summary: "How federal agencies use discretionary and rule-making authority.",
   minutes: 5,
   learningGoals: [
     "2.13.A Explain how the federal bureaucracy uses delegated discretionary authority for rulemaking and implementation.",

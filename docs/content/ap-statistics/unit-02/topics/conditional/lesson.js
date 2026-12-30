@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary: "New information shrinks the group, and the probability changes with it.",
+  summary: "How to calculate and interpret conditional probabilities.",
   minutes: 8,
   learningGoals: ["2.6.A Calculate conditional probabilities."],
   bigIdea: "“Given B” means that you may throw away everyone who is not in B.",

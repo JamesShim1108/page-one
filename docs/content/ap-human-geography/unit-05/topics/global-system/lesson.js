@@ -2,7 +2,7 @@ import { lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.9", {
   summary:
-    "A dry spring in Brazil, a war on the Black Sea, or a ban on exports in India can change what you pay for breakfast.",
+    "How global supply chains, trade, and political conditions affect agriculture and food prices.",
   minutes: 6,
   learningGoals: [
     "PSO-5.E Explain the interdependence among regions of agricultural production and consumption.",

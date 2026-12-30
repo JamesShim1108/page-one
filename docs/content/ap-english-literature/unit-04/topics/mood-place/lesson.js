@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary:
-    "There is no ghost on the first page of Poe’s story. There are some walls, some weeds, and a few dead trees. So why are we afraid?",
+  summary: "How details of setting create mood, examined in a story by Poe.",
   minutes: 9,
   learningGoals: [
     "2.B (SET-1) Explain the function of setting in a narrative.",

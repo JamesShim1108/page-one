@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.12", {
   summary:
-    "You can live on the interest from a bank account forever. If you spend the savings, you cannot.",
+    "How sustainable yield allows a renewable resource to be used without depleting it.",
   minutes: 5,
   learningGoals: ["STB-1.A Explain the concept of sustainability."],
   bigIdea:

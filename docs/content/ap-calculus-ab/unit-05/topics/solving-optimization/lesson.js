@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.11", {
   summary:
-    "How to solve an optimization problem, prove the answer, and say what it means.",
+    "How to solve an optimization problem, justify the answer, and interpret it in context.",
   minutes: 11,
   learningGoals: [
     "FUN-4.C Interpret minimum and maximum values calculated in applied contexts.",

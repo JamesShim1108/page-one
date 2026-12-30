@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.8", {
   summary:
-    "Between 1880 and 1890 alone, more than five million people arrived. Where they came from, why they left, and the city streets that they made their own.",
+    "Why millions of people migrated to and within the United States, and how they shaped the growing cities.",
   minutes: 9,
   goals: [
     "Explain the push and pull factors behind immigration and migration in the period.",

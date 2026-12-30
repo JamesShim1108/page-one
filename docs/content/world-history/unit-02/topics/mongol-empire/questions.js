@@ -204,7 +204,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "The system served the Mongol state; European demand did not relate to it.",
+        "The system served the Mongol state; European demand was unrelated to it.",
         "The Yuan kept and adapted much of China's bureaucracy instead of abolishing it.",
         "Polo describes Yuan institutions under Kublai Khan, after the Song had fallen.",
         "The yam system helped rulers move orders, envoys, and information across an empire stretching across Eurasia.",

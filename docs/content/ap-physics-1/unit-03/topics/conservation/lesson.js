@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary:
-    "Energy changes its form, and the total never changes. The trick is to say what your system is.",
+  summary: "How to apply conservation of energy to a chosen system.",
   minutes: 13,
   learningGoals: [
     "3.4.A Describe the energies in a system.",

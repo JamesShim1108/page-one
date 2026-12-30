@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary: "Ideas travel in only a few ways. Name the way, and you can explain the map.",
+  summary: "How relocation and expansion diffusion spread cultural traits.",
   minutes: 7,
   learningGoals: ["IMP-3.A Define the types of diffusion."],
   bigIdea: "First ask whether people moved. Then ask who got the idea next.",

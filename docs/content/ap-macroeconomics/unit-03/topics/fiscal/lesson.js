@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
-  summary:
-    "The government can spend, tax, and send checks. Each one moves AD, and none is quick.",
+  summary: "How fiscal policy affects aggregate demand, output, and the price level.",
   minutes: 11,
   learningGoals: [
     "POL-1.A Define fiscal policy, and explain and calculate its short-run effects.",

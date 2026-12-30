@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
-  summary: "How to describe an area function by looking at the graph of f.",
+  summary: "How to analyze an accumulation function from the graph of f.",
   minutes: 11,
   learningGoals: ["FUN-5.A Represent accumulation functions using definite integrals."],
   bigIdea:

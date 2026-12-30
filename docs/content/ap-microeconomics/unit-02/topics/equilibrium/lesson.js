@@ -1,8 +1,7 @@
 import { graph, lesson as build, market, section, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary:
-    "You would have paid $11, and you paid $8. That $3 is real, and it can be measured.",
+  summary: "How market equilibrium determines consumer surplus and producer surplus.",
   minutes: 12,
   learningGoals: [
     "MKT-4.A Define equilibrium, consumer surplus, and producer surplus, and calculate them from a graph or a table.",

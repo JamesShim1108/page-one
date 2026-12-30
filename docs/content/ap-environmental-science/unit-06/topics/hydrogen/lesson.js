@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.11", {
   summary:
-    "The only thing that comes out of the exhaust pipe is water. So why isn’t every car a hydrogen car?",
+    "How hydrogen fuel cells operate, and the advantages and limitations of the technology.",
   minutes: 5,
   learningGoals: [
     "ENG-3.P Describe the use of hydrogen fuel cells in power generation.",

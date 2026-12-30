@@ -1,7 +1,7 @@
 import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary: "A few cities make decisions that the rest of the world feels by dinnertime.",
+  summary: "How world cities function within networks of globalization.",
   minutes: 5,
   learningGoals: ["PSO-6.B Explain how cities embody processes of globalization."],
   bigIdea:

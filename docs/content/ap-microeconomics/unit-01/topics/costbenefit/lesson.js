@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
   summary:
-    "Some choices are all or nothing. Add up everything, including what never shows on a receipt.",
+    "How to use total costs and benefits, both explicit and implicit, to make rational decisions.",
   minutes: 8,
   learningGoals: [
     "CBA-1.A Define opportunity cost, and explain and calculate the opportunity costs of a choice.",

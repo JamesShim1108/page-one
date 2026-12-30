@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary: "Do not give one number. Give a range, and say how you got it.",
+  summary: "How to construct a confidence interval for a population proportion.",
   minutes: 8,
   learningGoals: [
     "3.3.A Identify an appropriate confidence interval procedure for a population proportion.",

@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.5", {
   summary:
-    "Cheap steel, electric light, and a refrigerated railroad car did more than speed up factories. They changed what people ate, where they lived, and when they worked.",
+    "How new technologies such as steel, electricity, and refrigerated transport changed production and daily life.",
   minutes: 8,
   goals: [
     "Explain how new technology and resources raised the output of American industry.",

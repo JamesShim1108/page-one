@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary:
-    "A president proposes. The Senate, the budget, and the courts have something to say about it.",
+  summary: "How the president’s agenda can conflict with Congress and the courts.",
   minutes: 6,
   learningGoals: [
     "2.5.A Explain how the president’s agenda can create tension and frequent confrontations with Congress.",

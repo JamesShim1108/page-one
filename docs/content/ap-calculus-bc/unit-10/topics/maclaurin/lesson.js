@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("10.14", {
   summary:
-    "Four series to know by heart. With them, you can build almost everything else.",
+    "The Taylor and Maclaurin series to memorize, and how to construct others from them.",
   minutes: 7,
   learningGoals: [
     "LIM-8.E Represent a function as a Taylor series or a Maclaurin series.",

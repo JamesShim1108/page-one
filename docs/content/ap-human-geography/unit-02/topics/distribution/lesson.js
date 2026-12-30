@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
   summary:
-    "Where people live, why they live there, and three ways to say how crowded it is.",
+    "The factors that influence where people live, and the methods used to measure population density.",
   minutes: 8,
   learningGoals: [
     "2.1 (PSO-2.A) Identify the factors that influence the distribution of human populations at different scales.",

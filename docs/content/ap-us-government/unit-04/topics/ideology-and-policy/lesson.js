@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.8", {
-  summary:
-    "Laws reflect the beliefs of the people who take part. Many of the hardest fights are between liberty and order.",
+  summary: "How ideology and the balance between liberty and order influence policy.",
   minutes: 6,
   learningGoals: [
     "4.8.A Explain how U.S. political culture influences the formation, goals, and implementation of public policy over time.",

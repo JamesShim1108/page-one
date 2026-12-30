@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary:
-    "Double a concentration, and the rate may double, become four times as large, or not change at all. Only an experiment can tell you.",
+  summary: "How to determine a rate law from experimental data.",
   minutes: 9,
   learningGoals: [
     "5.2.A Represent experimental data with a consistent rate law expression.",

@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.8", {
   summary:
-    "Flappers and preachers, jazz clubs and Klan marches: the 1920s were loud because Americans disagreed about what kind of country they lived in.",
+    "How migration, religion, race, and modern culture produced social and political conflict in the 1920s.",
   minutes: 9,
   goals: [
     "Explain how city life opened new chances for women and migrants.",

@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary: "A shop can show a profit in its books and still be a bad idea.",
+  summary: "How to distinguish accounting profit from economic profit.",
   minutes: 7,
   learningGoals: [
     "CBA-2.C Define accounting, economic, and normal profit, explain how firms respond to them, and calculate them.",

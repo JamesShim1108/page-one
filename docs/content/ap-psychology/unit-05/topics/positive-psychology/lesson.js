@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary: "What helps people live well, and how psychologists test it.",
+  summary:
+    "How positive psychology studies well-being, character strengths, and resilience.",
   minutes: 7,
   learningGoals: [
     "5.2.A Explain how positive psychology approaches the study of behavior and mental processes.",

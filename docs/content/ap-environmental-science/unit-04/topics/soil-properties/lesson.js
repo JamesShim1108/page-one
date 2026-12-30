@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "Why sand drains, clay holds, and loam grows the best crops.",
+  summary: "How soil texture affects water retention, drainage, and fertility.",
   minutes: 10,
   learningGoals: [
     "ERT-4.C Describe similarities and differences between properties of different soil types.",

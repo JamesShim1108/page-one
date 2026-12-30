@@ -1,7 +1,8 @@
 import { firm, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "Seven kinds of cost sound like a lot. They all come from two columns.",
+  summary:
+    "How to define and calculate short-run costs, and how the cost curves are related.",
   minutes: 13,
   learningGoals: [
     "PRD-1.A Define and calculate fixed, variable, total, average, and marginal cost, and explain their curves.",

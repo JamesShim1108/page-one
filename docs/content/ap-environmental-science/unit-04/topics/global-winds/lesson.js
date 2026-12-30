@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary: "How the sun and the spinning Earth make winds, rain forests, and deserts.",
+  summary:
+    "How solar energy and Earth’s rotation produce global wind patterns, rain forests, and deserts.",
   minutes: 10,
   learningGoals: [
     "ERT-4.E Explain how environmental factors can result in atmospheric circulation.",

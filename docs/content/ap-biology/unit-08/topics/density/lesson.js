@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("8.4", {
   summary:
-    "Nothing grows forever. One small fraction, added to the equation, bends the J into an S.",
+    "How density-dependent and density-independent factors limit population growth, and how to use the logistic model.",
   minutes: 9,
   learningGoals: [
     "8.4.A Explain how the density of a population affects and is determined by resource availability in the environment.",

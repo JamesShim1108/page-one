@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
   summary:
-    "List what can happen, count what you want, and divide. Then learn the shortcut for “at least one.”",
+    "How to calculate probabilities from a sample space, and how to apply the complement rule.",
   minutes: 6,
   learningGoals: ["2.4.A Calculate probabilities for events and their complements."],
   bigIdea:

@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sketch, sort, table } from "../../../k
 
 export const lesson = build("1.5", {
   summary:
-    "Sellers see a price from the other side. A higher one is a reason to make more.",
+    "How price affects the quantity supplied, and how other factors shift the supply curve.",
   minutes: 8,
   learningGoals: [
     "MKT-2.C Define the law of supply, and explain how price and quantity supplied are related.",

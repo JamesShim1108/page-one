@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "How to tell from what you see whether a new substance has formed.",
+  summary: "How to use observations as evidence that a new substance has formed.",
   minutes: 8,
   learningGoals: ["4.1.A Identify evidence of chemical and physical changes in matter."],
   bigIdea:

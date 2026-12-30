@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.10", {
-  summary: "When does one species become two? When the genes stop moving between them.",
+  summary: "How reproductive isolation leads to the formation of new species.",
   minutes: 10,
   learningGoals: [
     "7.10.A Describe the conditions under which new species may arise.",

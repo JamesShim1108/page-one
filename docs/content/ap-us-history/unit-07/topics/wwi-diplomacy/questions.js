@@ -117,7 +117,7 @@ export const bank = topicBank("7.5", [
     "take from Congress the power to decide on war",
     [
       ["be too weak to collect German payments", "This was not their main fear."],
-      ["bring back the draft of 1863", "The League did not relate to it."],
+      ["bring back the draft of 1863", "The League was unrelated to it."],
       ["let the president serve a third term", "The treaty did not deal with this."],
     ],
     "Article X asked members to protect one another against attack.",

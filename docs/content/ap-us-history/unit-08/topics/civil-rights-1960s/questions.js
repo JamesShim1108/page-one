@@ -85,7 +85,7 @@ export const bank = topicBank("8.10", [
         "gave Black men the right to vote for the first time",
         "The Fifteenth Amendment had done this in 1870.",
       ],
-      ["ended the war in Vietnam", "It did not relate to the war."],
+      ["ended the war in Vietnam", "It was unrelated to the war."],
       [
         "set up separate schools for Black children that had to be equal to those of white children",
         "It worked against segregation.",

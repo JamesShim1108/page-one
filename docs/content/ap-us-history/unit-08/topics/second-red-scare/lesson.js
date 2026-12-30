@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.3", {
   summary:
-    "There were real spies. There were also thousands of people who lost their jobs for a meeting they had gone to twenty years before.",
+    "How fears of communism led to loyalty programs, investigations, and the loss of civil liberties.",
   minutes: 8,
   goals: [
     "Explain why fear of communism rose after 1945.",

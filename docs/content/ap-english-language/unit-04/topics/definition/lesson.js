@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary:
-    "How deciding what a word means can win an argument, and how a picture can help.",
+  summary: "How definition and description develop an argument.",
   minutes: 10,
   learningGoals: [
     "5.C (REO-1) Recognize and explain the use of methods of development to accomplish a purpose.",

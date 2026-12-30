@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary:
-    "Income tells you what a country earns. It does not tell you whether its children can read or whether they live to be five.",
+  summary: "How economic and social measures describe the development of countries.",
   minutes: 8,
   learningGoals: ["SPS-7.C Describe social and economic measures of development."],
   bigIdea:

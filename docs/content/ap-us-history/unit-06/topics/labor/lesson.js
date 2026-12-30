@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.7", {
   summary:
-    "Wages bought more than before, and work was dangerous, long, and unsure. Why workers organized, and why they usually lost.",
+    "How industrial labor changed wages and working conditions, why workers organized, and why most strikes failed.",
   minutes: 9,
   goals: [
     "Explain how standards of living rose while the gap between rich and poor grew.",

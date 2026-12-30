@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.8", {
-  summary: "A chain of steps can go no faster than its slowest one.",
+  summary: "How the rate-limiting step determines the rate law of a mechanism.",
   minutes: 6,
   learningGoals: [
     "5.8.A Identify the rate law for a reaction from a mechanism in which the first step is rate limiting.",

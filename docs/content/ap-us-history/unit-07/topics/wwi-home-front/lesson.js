@@ -3,7 +3,7 @@ import { image, order, section, sort, table, topicLesson } from "../../../kit.js
 
 export const lesson = topicLesson("7.6", {
   summary:
-    "At home, the war opened factory gates to Black Southerners, sent critics to prison, and helped to close the door on immigrants.",
+    "How World War I affected the Great Migration, civil liberties, and immigration policy.",
   minutes: 9,
   goals: [
     "Explain how and why the government limited speech during the war.",

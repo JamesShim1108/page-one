@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary:
-    "Repeated words, matching sounds, and small words like “it” can carry a poem on their backs.",
+  summary: "How repetition, alliteration, and references emphasize ideas in a poem.",
   minutes: 7,
   learningGoals: [
     "5.B (FIG-1) Explain the function of specific words and phrases in a text.",

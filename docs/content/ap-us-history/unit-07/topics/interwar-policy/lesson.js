@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.11", {
   summary:
-    "Between the wars, the United States signed peace treaties, lent money to Europe, and sent Marines to Nicaragua. Was it really isolationist?",
+    "How the United States pursued its interests abroad between the world wars, and whether its policy was isolationist.",
   minutes: 9,
   goals: [
     "Explain how the United States acted abroad in the 1920s without alliances.",

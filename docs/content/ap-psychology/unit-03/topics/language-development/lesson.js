@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary: "What language is made of, and how children learn it so quickly.",
+  summary: "The components of language, and the stages of language development.",
   minutes: 9,
   learningGoals: [
     "3.5.A Explain how key components of language and communication apply to behavior and mental processes.",

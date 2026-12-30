@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.12", {
-  summary:
-    "Are two groups really different, or did the samples just come out that way? Set up the test.",
+  summary: "How to set up a test for a difference in proportions.",
   minutes: 6,
   learningGoals: [
     "3.12.A Identify an appropriate testing method for the difference between two population proportions.",

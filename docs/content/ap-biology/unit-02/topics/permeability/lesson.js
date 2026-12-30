@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary:
-    "Oxygen strolls through. Sodium cannot, though it is smaller than sugar. Here is why.",
+  summary: "Why the plasma membrane allows some substances to cross and excludes others.",
   minutes: 6,
   learningGoals: [
     "2.4.A Explain how the structure of biological membranes influences selective permeability.",

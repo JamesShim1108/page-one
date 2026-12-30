@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
-  summary: "The first national government was weak on purpose, and then it was too weak.",
+  summary:
+    "The weaknesses of the Articles of Confederation that led to the Constitutional Convention.",
   minutes: 6,
   learningGoals: [
     "1.4.A Explain the relationship between key provisions of the Articles of Confederation and the debate over granting the national government greater power formerly reserved to the states.",

@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
-  summary: "Pipes and wires are dull until you ask which neighborhoods have them.",
+  summary:
+    "How the location and quality of infrastructure affect the development of cities.",
   minutes: 5,
   learningGoals: [
     "IMP-6.B Explain how a city’s infrastructure relates to local politics, society, and the environment.",

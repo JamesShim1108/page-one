@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.7", {
   summary:
-    "You know K and what you put into the flask. Now predict what will be in it an hour from now.",
+    "How to calculate equilibrium concentrations from K and the initial conditions.",
   minutes: 9,
   learningGoals: [
     "7.7.A Identify the concentrations or partial pressures of chemical species at equilibrium based on the initial conditions and the equilibrium constant.",

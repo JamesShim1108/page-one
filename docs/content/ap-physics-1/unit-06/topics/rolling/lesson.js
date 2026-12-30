@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
   summary:
-    "Race a hoop and a ball down a ramp. The ball wins every time, whatever they weigh.",
+    "How to analyze rolling motion with translational and rotational kinetic energy.",
   minutes: 9,
   learningGoals: [
     "6.5.A Describe the kinetic energy of a system that moves and rotates.",

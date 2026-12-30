@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "What happens where plates meet, and how to find it on a map.",
+  summary:
+    "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map.",
   minutes: 9,
   learningGoals: [
     "ERT-4.A Describe the geological changes and events that occur at convergent, divergent, and transform plate boundaries.",

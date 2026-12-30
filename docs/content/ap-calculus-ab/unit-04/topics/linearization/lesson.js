@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.6", {
   summary:
-    "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low.",
+    "How to approximate a function’s value with a tangent line, and how to determine whether it is an overestimate or an underestimate.",
   minutes: 9,
   learningGoals: [
     "CHA-3.F Approximate a value on a curve using the equation of a tangent line.",

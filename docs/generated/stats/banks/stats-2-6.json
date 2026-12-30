@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -260,10 +260,10 @@
     "title": "Conditional Probability",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "New information shrinks the group, and the probability changes with it."
+    "summary": "How to calculate and interpret conditional probabilities."
   },
   "framework": null,
-  "contentRevision": "b7c442115e74bad3",
+  "contentRevision": "cff481ba5f7d1674",
   "questions": [
     {
       "id": "stats-2-6-q01",
@@ -501,7 +501,7 @@
         "This is only the path through machine 1."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Two paths lead to a bad bolt.",
+      "distinguisher": "Two paths lead to a defective bolt.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -523,15 +523,15 @@
         "0.015"
       ],
       "correctAnswer": 0,
-      "explanation": "P(bad) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
+      "explanation": "P(defective) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
       "choiceExplanations": [
-        "P(bad) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
-        "This is P(bad | machine 2).",
-        "This is P(machine 2) before you know that the bolt is bad.",
-        "This is P(machine 2 and bad)."
+        "P(defective) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
+        "This is P(defective | machine 2).",
+        "This is P(machine 2) before you know that the bolt is defective.",
+        "This is P(machine 2 and defective)."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Divide one path by all of the paths that end in “bad.”",
+      "distinguisher": "Divide one path by all of the paths that end in “defective.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

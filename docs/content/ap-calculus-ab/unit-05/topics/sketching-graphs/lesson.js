@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.8", {
-  summary: "How to go from f′ and f″ to the shape of f, and back.",
+  summary:
+    "How to sketch the graph of f from f′ and f″, and the graphs of its derivatives from f.",
   minutes: 11,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

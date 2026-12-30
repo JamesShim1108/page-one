@@ -47,7 +47,7 @@ export const bank = build("2.11", [
     "What did Franklin Roosevelt’s court-packing plan propose?",
     [
       ["Adding more justices to the Supreme Court", null],
-      ["Moving the Supreme Court out of Washington", "The plan did not relate to place."],
+      ["Moving the Supreme Court out of Washington", "The plan was unrelated to place."],
       ["Ending life tenure for all federal judges", "It did not end life tenure."],
       ["Letting Congress overrule the Court by a vote", "This was not part of the plan."],
     ],

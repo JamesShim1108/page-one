@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.11", {
-  summary:
-    "A city covers a small patch of the map. The land that feeds it, powers it, and takes its trash is far larger.",
+  summary: "The environmental challenges of urban growth, and the responses to them.",
   minutes: 6,
   learningGoals: [
     "SPS-6.B Describe the effectiveness of different attempts to address urban sustainability challenges.",

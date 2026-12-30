@@ -10,7 +10,7 @@ import {
 
 export const lesson = build("1.5", {
   summary:
-    "Dotplots, stem-and-leaf plots, and histograms: three ways to see every value or the big picture.",
+    "How to represent quantitative data with dotplots, stem-and-leaf plots, and histograms.",
   minutes: 7,
   learningGoals: [
     "1.5.A Construct graphical representations for quantitative data with one variable.",

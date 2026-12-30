@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
   summary:
-    "Raise your price by a dollar. If anyone still buys from you, you have market power.",
+    "The characteristics of imperfectly competitive markets, and the sources of market power.",
   minutes: 8,
   learningGoals: [
     "PRD-3.B Define the characteristics of imperfectly competitive markets, and explain why they are inefficient.",

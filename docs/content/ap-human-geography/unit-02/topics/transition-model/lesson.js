@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("2.5", {
   summary:
-    "Death rates fall first, and birth rates follow. The gap between them is where the people come from.",
+    "How the demographic transition model explains changes in birth rates, death rates, and population growth.",
   minutes: 9,
   learningGoals: ["2.5 (IMP-2.B) Explain theories of population growth and decline."],
   bigIdea:

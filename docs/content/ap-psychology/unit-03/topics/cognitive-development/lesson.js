@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
   summary:
-    "How thinking changes from infancy to old age, in stages and with help from others.",
+    "How cognitive abilities change throughout life, according to major theories of development.",
   minutes: 12,
   learningGoals: [
     "3.4.A Explain how theories of cognitive development apply to behavior and mental processes.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.3", {
-  summary:
-    "A door shuts, somewhere downstairs. It may be the most famous sound in modern drama, and it does not tell you what happens next.",
+  summary: "How an unresolved ending contributes to meaning, examined in A Doll’s House.",
   minutes: 9,
   learningGoals: [
     "3.F (STR-1) Explain the function of conflict in a text, including resolution, catharsis, and unresolved endings.",

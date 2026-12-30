@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("2.8", {
-  summary: "Pull twice as far, and it pulls back twice as hard.",
+  summary: "How Hooke’s law describes the force exerted by an ideal spring.",
   minutes: 5,
   learningGoals: ["2.8.A Describe the force that an ideal spring exerts on an object."],
   bigIdea:

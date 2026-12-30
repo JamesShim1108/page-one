@@ -1,7 +1,8 @@
 import { lesson as build, market, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.9", {
-  summary: "Open the port, and the price is no longer yours to set.",
+  summary:
+    "How trade, tariffs, and quotas affect domestic prices, quantities, and surplus.",
   minutes: 11,
   learningGoals: [
     "POL-1.B Define tariffs and quotas, and explain and calculate how trade policy affects a market.",

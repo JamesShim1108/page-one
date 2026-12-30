@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.10", {
-  summary: "How far apart are two groups? Give a range.",
+  summary: "How to construct a confidence interval for a difference in proportions.",
   minutes: 6,
   learningGoals: [
     "3.10.A Identify an appropriate confidence interval procedure for a comparison of population proportions.",

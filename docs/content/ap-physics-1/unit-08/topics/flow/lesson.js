@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("8.4", {
   summary:
-    "Put your thumb over the end of a hose, and the water shoots out. Two conservation laws explain it.",
+    "How the continuity equation and Bernoulli’s equation describe the flow of an ideal fluid.",
   minutes: 12,
   learningGoals: [
     "8.4.A Describe the flow of a fluid with the conservation of mass.",

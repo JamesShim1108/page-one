@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.7", {
-  summary:
-    "A loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf.",
+  summary: "How to find the volume of a solid with square or rectangular cross sections.",
   minutes: 9,
   learningGoals: [
     "CHA-5.B Calculate volumes of solids with known cross sections using definite integrals.",

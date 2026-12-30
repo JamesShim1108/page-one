@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary: "Why the derivative of an area function is the function you started with.",
+  summary:
+    "How the fundamental theorem of calculus relates accumulation functions to derivatives.",
   minutes: 12,
   learningGoals: ["FUN-5.A Represent accumulation functions using definite integrals."],
   bigIdea:

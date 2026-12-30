@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.13", {
-  summary:
-    "How long is a curve? Cut it into pieces so short that each one is nearly a line, and use the Pythagorean theorem.",
+  summary: "How to find the arc length of a planar curve with a definite integral.",
   minutes: 7,
   learningGoals: [
     "CHA-6.A Determine the length of a curve in the plane defined by a function, using a definite integral.",

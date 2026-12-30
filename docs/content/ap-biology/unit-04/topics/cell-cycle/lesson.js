@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary: "Copy everything once, pull it apart neatly, and pinch in the middle.",
+  summary:
+    "The phases of the cell cycle, and how mitosis distributes identical chromosomes to daughter cells.",
   minutes: 10,
   learningGoals: [
     "4.5.A Describe the events that occur in the cell cycle.",

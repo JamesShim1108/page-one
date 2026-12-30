@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.9", {
-  summary:
-    "Who steers the economy, with what tools, and why people disagree about how hard to turn the wheel.",
+  summary: "How ideology influences views on fiscal and monetary policy.",
   minutes: 9,
   learningGoals: [
     "4.9.A Describe different political ideologies on the role of government in regulating the marketplace.",

@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.12", {
   summary:
-    "The government gave land to railroads and refused seeds to hungry farmers. What did “laissez-faire” really mean?",
+    "How government policy supported economic growth, and how Americans debated the meaning of laissez-faire.",
   minutes: 9,
   goals: [
     "Explain the argument for laissez-faire, and what the government did in practice.",

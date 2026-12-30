@@ -1,7 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
-  summary: "Turn what you noticed into a claim, and prove it with the story’s own words.",
+  summary: "How to develop a claim about a text and support it with textual evidence.",
   minutes: 7,
   learningGoals: [
     "7.A (LAN-1) Develop a paragraph that includes a claim that requires defense with evidence from the text and the evidence itself.",

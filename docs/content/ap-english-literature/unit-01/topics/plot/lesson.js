@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary:
-    "A plot is a set of choices about what comes first, what comes next, and what is left out.",
+  summary: "How the selection and arrangement of events shape a plot.",
   minutes: 8,
   learningGoals: [
     "3.A (STR-1) Identify and describe how plot orders events in a narrative.",

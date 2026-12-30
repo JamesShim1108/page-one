@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary: "How a sign change in f′ tells a peak from a valley.",
+  summary: "How the first derivative test identifies relative maximums and minimums.",
   minutes: 9,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

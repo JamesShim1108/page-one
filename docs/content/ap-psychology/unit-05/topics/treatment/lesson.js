@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary: "How therapy and medicine help, and which method goes with which idea.",
+  summary:
+    "How psychological and biological treatments are used, and how each reflects a theoretical perspective.",
   minutes: 14,
   learningGoals: [
     "5.5.A Describe research and trends in the treatment of psychological disorders.",

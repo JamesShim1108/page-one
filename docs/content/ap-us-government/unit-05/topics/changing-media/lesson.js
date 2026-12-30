@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.13", {
-  summary:
-    "Three networks once gave most Americans the same evening news. Now each person can build a private one.",
+  summary: "How changes in the media affect political knowledge and participation.",
   minutes: 6,
   learningGoals: [
     "5.13.A Explain how increasingly diverse choices of media and communication outlets influence political institutions and behavior.",

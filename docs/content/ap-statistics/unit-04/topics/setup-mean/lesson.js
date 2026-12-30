@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary:
-    "Before any calculation, a test needs four sentences. They are worth points by themselves.",
+  summary: "How to set up a test for a population mean.",
   minutes: 6,
   learningGoals: [
     "4.4.A Identify an appropriate testing method and parameter for a population mean or mean difference.",

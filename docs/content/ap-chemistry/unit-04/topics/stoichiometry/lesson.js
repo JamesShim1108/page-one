@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary: "How to find how much product you can make, and which reactant runs out.",
+  summary:
+    "How to calculate the amount of product formed, and how to identify the limiting reactant.",
   minutes: 13,
   learningGoals: [
     "4.5.A Explain changes in the amounts of reactants and products based on the balanced reaction equation for a chemical process.",

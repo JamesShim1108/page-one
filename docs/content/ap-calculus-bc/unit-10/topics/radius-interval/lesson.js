@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.13", {
-  summary:
-    "Put an x into a series, and it converges for some values and not for others. Find out which.",
+  summary: "How to find the radius and interval of convergence of a power series.",
   minutes: 9,
   learningGoals: [
     "LIM-8.D Determine the radius of convergence and interval of convergence for a power series.",

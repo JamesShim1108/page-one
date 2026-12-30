@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary:
-    "A bank lends out most of what you deposit, and that is how most money is made.",
+  summary: "How banks create money, and how to calculate the money multiplier.",
   minutes: 12,
   learningGoals: [
     "POL-2.A Define key terms of banking, explain how banks expand the money supply, and calculate the effect with balance sheets.",

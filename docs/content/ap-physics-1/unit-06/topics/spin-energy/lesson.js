@@ -1,7 +1,7 @@
 import { lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.1", {
-  summary: "A flywheel that spins in place goes nowhere and still holds a lot of energy.",
+  summary: "How to calculate the kinetic energy of a rotating system.",
   minutes: 5,
   learningGoals: ["6.1.A Describe the rotational kinetic energy of a rigid system."],
   bigIdea: "K_rot = ½Iω². It is the same formula as ½mv², in the language of rotation.",

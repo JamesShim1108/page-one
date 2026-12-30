@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.8", {
   summary:
-    "Zebra mussels came to the Great Lakes in the tanks of ships. Nothing there was ready to eat them.",
+    "How invasive species affect native ecosystems, and how they can be controlled.",
   minutes: 6,
   learningGoals: [
     "EIN-4.A Explain the environmental problems associated with invasive species and strategies to control them.",

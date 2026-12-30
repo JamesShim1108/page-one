@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.9", {
-  summary:
-    "You cannot measure every reaction. But you can add up reactions that you have measured.",
+  summary: "How to use Hess’s law to combine known enthalpy changes.",
   minutes: 8,
   learningGoals: [
     "6.9.A Represent a chemical or physical process as a sequence of steps.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary:
-    "“Thrifty” or “stingy”? “Plan” or “scheme”? The facts stay the same, and the reader’s feelings do not.",
+  summary: "How connotation, word choice, and comparison convey tone.",
   minutes: 8,
   learningGoals: [
     "7.A (STL-1) Explain how word choice, comparisons, and syntax contribute to the specific tone or style of a text.",

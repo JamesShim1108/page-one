@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
   summary:
-    "Who may vote, how that changed, and four ways that voters make up their minds.",
+    "How constitutional amendments expanded voting rights, and how models explain voting behavior.",
   minutes: 8,
   learningGoals: [
     "5.1.A Describe the voting rights protections in the Constitution and in legislation.",

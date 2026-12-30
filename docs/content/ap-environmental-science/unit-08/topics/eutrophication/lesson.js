@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.5", {
-  summary: "The algae do not kill the fish. The bacteria that eat the algae do.",
+  summary: "How excess nutrients lead to algal blooms and oxygen depletion.",
   minutes: 7,
   learningGoals: [
     "STB-3.F Explain the environmental effects of excessive use of fertilizers and detergents on aquatic ecosystems.",

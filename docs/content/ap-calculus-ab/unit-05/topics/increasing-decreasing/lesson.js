@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary: "How the sign of f′ shows where f rises and falls.",
+  summary: "How the sign of f′ determines where f increases and decreases.",
   minutes: 10,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

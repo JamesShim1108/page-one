@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary: "If nothing special is going on, how often would you see something like this?",
+  summary: "How to interpret a p-value.",
   minutes: 7,
   learningGoals: [
     "3.6.A Calculate and interpret a p-value from a simulated or a normal distribution.",

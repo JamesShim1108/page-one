@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary: "Distance still exists. It just does not slow an idea down anymore.",
+  summary:
+    "How communication technology and globalization affect the diffusion of culture.",
   minutes: 6,
   learningGoals: [
     "SPS-3.A Explain how historical processes impact current cultural patterns.",

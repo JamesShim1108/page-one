@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary: "Every price in this course exists because there is not enough of something.",
+  summary: "How scarcity affects the allocation of resources.",
   minutes: 7,
   learningGoals: [
     "MKT-1.A Define resources, and explain why they are scarce and why scarcity forces trade-offs.",

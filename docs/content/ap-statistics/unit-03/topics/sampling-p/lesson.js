@@ -1,8 +1,7 @@
 import { histogram, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary:
-    "Every random sample gives a different p-hat. Together, they make a pattern that you can predict.",
+  summary: "How to describe the sampling distribution of a sample proportion.",
   minutes: 7,
   learningGoals: [
     "3.2.A Calculate the mean and standard deviation of a sampling distribution for a sample proportion.",

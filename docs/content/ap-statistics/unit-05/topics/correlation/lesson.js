@@ -1,8 +1,7 @@
 import { lesson as build, scatter, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary:
-    "A single number between −1 and 1. It says a great deal, and people make it say too much.",
+  summary: "How to interpret correlation, and what its limitations are.",
   minutes: 7,
   learningGoals: ["5.2.A Interpret the correlation for a linear relationship."],
   bigIdea:

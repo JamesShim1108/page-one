@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.10", {
-  summary: "Move the axis, and only one thing changes: how far away the curve is.",
+  summary: "How to apply the disc method to revolution about lines other than the axes.",
   minutes: 7,
   learningGoals: [
     "CHA-5.C Calculate volumes of solids of revolution using definite integrals.",

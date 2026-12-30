@@ -9,7 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "Who changes, who does not, and why it matters to the ending.",
+  summary: "How dynamic and static characters contribute to the meaning of a work.",
   minutes: 12,
   learningGoals: [
     "1.B (CHR-1) Explain the function of a character changing or remaining unchanged.",

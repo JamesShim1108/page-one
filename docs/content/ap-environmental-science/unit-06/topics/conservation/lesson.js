@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.13", {
-  summary: "The cheapest power plant is the one that nobody has to build.",
+  summary:
+    "How conservation measures reduce energy use in homes, transportation, and power generation.",
   minutes: 6,
   learningGoals: ["ENG-3.T Describe methods for conserving energy."],
   bigIdea:

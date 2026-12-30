@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.4", {
   summary:
-    "In 1980, few homes had a computer. By 2020, most people carried one in a pocket. The new economy made some people very rich and left others where they were.",
+    "How digital technology and globalization changed the economy and contributed to income inequality.",
   minutes: 8,
   goals: [
     "Explain how digital technology changed work and daily life.",

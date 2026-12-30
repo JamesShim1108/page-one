@@ -1,7 +1,7 @@
 import { chances, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.8", {
-  summary: "Turn a chance event into a number, and list how likely each number is.",
+  summary: "How to represent the probability distribution of a discrete random variable.",
   minutes: 6,
   learningGoals: [
     "2.8.A Represent the probability distribution of a discrete random variable.",

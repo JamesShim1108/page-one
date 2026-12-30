@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.12", {
-  summary: "Wind is moving air, and moving air can push a blade.",
+  summary:
+    "How wind turbines generate electricity, and the benefits and drawbacks of wind power.",
   minutes: 4,
   learningGoals: [
     "ENG-3.R Describe the use of wind energy in power generation.",

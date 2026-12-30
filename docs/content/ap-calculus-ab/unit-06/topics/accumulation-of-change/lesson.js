@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
-  summary: "Why the area under a rate graph tells you how much something changed.",
+  summary: "How the area under a rate graph represents accumulated change.",
   minutes: 10,
   learningGoals: [
     "CHA-4.A Interpret the meaning of areas associated with the graph of a rate of change in context.",

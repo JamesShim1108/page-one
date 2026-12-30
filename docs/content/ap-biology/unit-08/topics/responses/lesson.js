@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.1", {
   summary:
-    "Bees dance, squirrels scream, and acacia trees call for help. Ask of each one: who gains, and how?",
+    "How organisms respond to their environment and communicate, and how these behaviors affect fitness.",
   minutes: 8,
   learningGoals: [
     "8.1.A Explain how the behavioral and physiological response of an organism is related to changes in internal or external environment.",

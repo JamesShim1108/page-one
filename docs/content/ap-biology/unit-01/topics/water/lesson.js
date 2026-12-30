@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary: "Why one small, lopsided molecule lets life work.",
+  summary:
+    "How the polarity of water and hydrogen bonding give water the properties that support life.",
   minutes: 8,
   learningGoals: [
     "1.1.A Explain how the properties of water that result from its polarity and hydrogen bonding affect its biological function.",

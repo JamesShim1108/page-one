@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sketch, sort, table } from "../../../k
 
 export const lesson = build("1.4", {
   summary:
-    "When the price falls, people buy more. When anything else changes, the whole curve moves.",
+    "How price affects the quantity demanded, and how other factors shift the demand curve.",
   minutes: 9,
   learningGoals: [
     "MKT-2.A Define the law of demand, and explain how price and quantity demanded are related.",

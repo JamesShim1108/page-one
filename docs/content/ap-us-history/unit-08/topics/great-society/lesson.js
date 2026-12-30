@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.9", {
   summary:
-    "In 1965 alone, Congress created Medicare, passed the Voting Rights Act, and rewrote the immigration laws. It was the high tide of American liberalism.",
+    "How the Great Society expanded the federal government’s role in health care, voting rights, and immigration.",
   minutes: 9,
   goals: [
     "Explain the aims and the main laws of the Great Society.",

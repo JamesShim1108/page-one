@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.3", {
   summary:
-    "Four letters, M × V = P × Y, explain almost every great inflation in history.",
+    "How the quantity theory of money explains the relationship between money growth and inflation.",
   minutes: 9,
   learningGoals: [
     "POL-3.A Explain why lasting inflation comes from money growth, define the quantity theory of money, and use it to calculate.",

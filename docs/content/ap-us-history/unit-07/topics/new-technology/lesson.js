@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.7", {
   summary:
-    "In 1922, about sixty thousand homes had a radio. Seven years later, ten million did. What happens to a country when everyone starts to hear the same thing?",
+    "How radio, film, and other innovations spread a national culture in the 1920s.",
   minutes: 8,
   goals: [
     "Explain how mass production changed prices and daily life.",

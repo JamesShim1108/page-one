@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.12", {
   summary:
-    "The war ended the Depression and opened new jobs. It also put 120,000 people behind barbed wire because of where their families had come from.",
+    "How mobilization for World War II ended the Depression, created opportunities, and led to the incarceration of Japanese Americans.",
   minutes: 10,
   goals: [
     "Explain how the war changed the economy.",

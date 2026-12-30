@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.14", {
   summary:
-    "Who watches the agencies? Congress with a budget, and the president with a phone.",
+    "How Congress, the president, and the courts hold the bureaucracy accountable.",
   minutes: 6,
   learningGoals: [
     "2.14.A Explain how Congress uses its oversight power in its relationship with the executive branch.",

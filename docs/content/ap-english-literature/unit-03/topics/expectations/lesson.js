@@ -2,7 +2,7 @@ import { excerpts, lesson as build, section, sort, table } from "../../../kit.js
 
 export const lesson = build("3.1", {
   summary:
-    "A long work teaches you to expect something from a character, and then it tests you.",
+    "How a longer work establishes a character’s motives and complicates them over time.",
   minutes: 11,
   learningGoals: [
     "1.A (CHR-1) Identify and describe what specific textual details reveal about a character, that character’s perspective, and that character’s motives.",

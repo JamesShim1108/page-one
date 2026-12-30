@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("7.1", {
   summary:
-    "A boy crosses Dublin to buy a present. He comes home with nothing in his hands, and he has seen himself.",
+    "How an epiphany reveals a change in a character, examined in a story by Joyce.",
   minutes: 9,
   learningGoals: [
     "1.B (CHR-1) Explain the function of a character changing or remaining unchanged.",

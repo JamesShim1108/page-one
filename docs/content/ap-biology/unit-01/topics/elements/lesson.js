@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "The short list of atoms that living things are built from, and where each one goes.",
+    "The elements that make up living systems, and how organisms use each of them.",
   minutes: 6,
   learningGoals: [
     "1.2.A Describe the composition of macromolecules required by living organisms.",

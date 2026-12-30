@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.7", {
-  summary: "How one event comes to signal another, and why a song can make you hungry.",
+  summary: "How classical conditioning produces associations between stimuli.",
   minutes: 12,
   learningGoals: [
     "3.7.A Explain how classical conditioning applies to behavior and mental processes.",

@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.2", {
   summary:
-    "For almost fifty years, two nations with enough bombs to destroy the world never fought each other directly. How did the Cold War work?",
+    "How the United States and the Soviet Union competed during the Cold War without direct military conflict.",
   minutes: 11,
   goals: [
     "Explain containment and the main tools it used.",

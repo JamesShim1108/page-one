@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
   summary:
-    "Pink flowers, blood type AB, color blindness, and genes that refuse to separate. Mendel’s ratios fail in ways that tell you something.",
+    "How incomplete dominance, codominance, sex linkage, and gene linkage produce ratios that differ from Mendel’s predictions.",
   minutes: 12,
   learningGoals: [
     "5.4.A Explain deviations from Mendel’s model of the inheritance of traits.",

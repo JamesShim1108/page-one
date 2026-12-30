@@ -1,7 +1,7 @@
 import { lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.12", {
-  summary: "The dose makes the poison. LD50 is a way to put a number on it.",
+  summary: "How to define and use LD50 to compare the toxicity of substances.",
   minutes: 4,
   learningGoals: ["EIN-3.A Define lethal dose 50% (LD₅₀)."],
   bigIdea:

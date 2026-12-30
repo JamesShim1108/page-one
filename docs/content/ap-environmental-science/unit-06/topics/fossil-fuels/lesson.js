@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
   summary:
-    "A coal plant is a very large kettle. It boils water, and the steam does the rest.",
+    "How fossil fuels are extracted and burned to generate electricity, and the effects of their use.",
   minutes: 7,
   learningGoals: [
     "ENG-3.E Describe the use and methods of fossil fuels in power generation.",

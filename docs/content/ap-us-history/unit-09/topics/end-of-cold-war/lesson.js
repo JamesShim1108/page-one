@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.3", {
   summary:
-    "The Berlin Wall fell because of a crowd, a mistake at a press conference, and forty years of history. Who gets the credit?",
+    "How diplomacy, military spending, and events in Eastern Europe contributed to the end of the Cold War.",
   minutes: 8,
   goals: [
     "Explain Reagan’s policy toward the Soviet Union.",

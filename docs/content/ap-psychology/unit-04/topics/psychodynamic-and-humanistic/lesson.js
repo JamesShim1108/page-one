@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "Two very different answers to the question of what drives a person.",
+  summary: "How psychodynamic and humanistic theories explain personality.",
   minutes: 11,
   learningGoals: [
     "4.4.A Explain how the psychodynamic theory of personality defines and assesses personality.",

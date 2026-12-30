@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.3", {
   summary:
-    "Kale, broccoli, and cabbage are one species. Someone, a long time ago, was choosing.",
+    "How humans change populations through selective breeding, and how this compares with natural selection.",
   minutes: 6,
   learningGoals: ["7.3.A Explain how humans can affect diversity within a population."],
   bigIdea:

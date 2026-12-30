@@ -2,7 +2,7 @@ import { lesson as build, order, section, sketch, sort, table } from "../../../k
 
 export const lesson = build("6.6", {
   summary:
-    "Savings cross borders in search of a better return, and four graphs move together.",
+    "How differences in real interest rates affect international capital flows and other markets.",
   minutes: 9,
   learningGoals: [
     "MKT-5.G Explain how differences in real interest rates affect capital flows, foreign exchange markets, and loanable funds markets.",

@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary:
-    "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim.",
+  summary: "How to interpret a confidence level and an interval for a proportion.",
   minutes: 7,
   learningGoals: [
     "3.4.A Interpret a confidence interval in context for a population proportion.",

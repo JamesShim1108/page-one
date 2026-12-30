@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.5", {
-  summary:
-    "Σ 1/n diverges, and Σ 1/n² converges. The power makes all the difference, and the border is at 1.",
+  summary: "How to determine the convergence of harmonic series and p-series.",
   minutes: 5,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea: "Σ 1/nᵖ converges when p > 1 and diverges when p ≤ 1.",

@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
   summary:
-    "The range of conditions that an organism can stand, and how to read it on a graph.",
+    "The range of conditions that an organism can tolerate, and how to interpret a tolerance graph.",
   minutes: 8,
   learningGoals: ["ERT-2.F Describe ecological tolerance."],
   bigIdea:

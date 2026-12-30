@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.12", {
-  summary:
-    "Earth is 4.6 billion years old. By 3.5 billion years ago, something was alive. What happened in between?",
+  summary: "The evidence and hypotheses concerning the origin of life on Earth.",
   minutes: 6,
   learningGoals: [
     "7.12.A Describe the scientific evidence that supports models of the origin of life on Earth.",

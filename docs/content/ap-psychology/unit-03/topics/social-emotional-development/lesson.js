@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
   summary:
-    "How relationships, culture, and questions about identity shape people through life.",
+    "How attachment, parenting, culture, and identity influence social and emotional development.",
   minutes: 14,
   learningGoals: [
     "3.6.A Explain how social development relates to behavior and mental processes.",

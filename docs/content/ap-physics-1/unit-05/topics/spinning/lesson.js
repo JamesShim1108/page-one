@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
   summary:
-    "Everything you know about motion works again for spinning, with angles in place of meters.",
+    "How to describe rotation with angular displacement, velocity, and acceleration.",
   minutes: 7,
   learningGoals: [
     "5.1.A Describe the rotation of a system over time with angular displacement, velocity, and acceleration.",

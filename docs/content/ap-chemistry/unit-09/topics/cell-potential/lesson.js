@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.9", {
-  summary:
-    "A table of voltages tells you which metal gives electrons to which, and how hard it pushes them.",
+  summary: "How to calculate standard cell potential, and how it relates to ΔG°.",
   minutes: 8,
   learningGoals: [
     "9.9.A Explain whether an electrochemical cell is thermodynamically favored, based on its standard cell potential and the constituent half-reactions within the cell.",

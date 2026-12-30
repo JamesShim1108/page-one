@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary:
-    "Nick Carraway tells you on the first page that he does not judge people. Keep your eye on him.",
+  summary: "How to evaluate the reliability of a narrator, examined in The Great Gatsby.",
   minutes: 10,
   learningGoals: [
     "4.C (NAR-1) Identify and describe details, diction, or syntax that reveal a narrator’s perspective.",

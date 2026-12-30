@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary:
-    "Raise the price of salt by 10%, and hardly anyone notices. Raise the price of one brand of cola, and the shelf stays full.",
+  summary: "How to calculate and interpret the price elasticity of demand.",
   minutes: 13,
   learningGoals: [
     "MKT-3.E Define and calculate price elasticity of demand, and explain its link to total revenue.",

@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.15", {
-  summary: "Do not start from zero. Take a series that you know, and change it.",
+  summary: "How to derive new power series from known series.",
   minutes: 8,
   learningGoals: ["LIM-8.G Represent a given function as a power series."],
   bigIdea: "Substitute, multiply, differentiate, or integrate a series that you know.",

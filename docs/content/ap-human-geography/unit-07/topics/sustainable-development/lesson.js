@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.8", {
   summary:
-    "Every rich country became rich by burning things. Is there another way to do it?",
+    "How sustainable development policies address environmental problems and economic growth.",
   minutes: 7,
   learningGoals: [
     "IMP-7.A Explain how sustainability principles relate to and impact industrialization and spatial development.",

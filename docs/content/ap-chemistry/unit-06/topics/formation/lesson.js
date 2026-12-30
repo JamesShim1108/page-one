@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.8", {
-  summary: "A single table of numbers can give you ΔH for thousands of reactions.",
+  summary:
+    "How to calculate the enthalpy change of a reaction from standard enthalpies of formation.",
   minutes: 6,
   learningGoals: [
     "6.8.A Calculate the enthalpy change for a chemical or physical process based on the standard enthalpies of formation.",

@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.10", {
-  summary:
-    "Two buffers can have the same pH and yet very different strength. It depends on how much is in the tank.",
+  summary: "How the concentrations of a buffer’s components determine its capacity.",
   minutes: 5,
   learningGoals: [
     "8.10.A Explain the relationship between the buffer capacity of a solution and the relative concentrations of the conjugate acid and conjugate base components of the solution.",

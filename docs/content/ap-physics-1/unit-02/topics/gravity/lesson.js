@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
   summary:
-    "Every mass pulls on every other mass. What a bathroom scale shows is something else.",
+    "How to calculate gravitational force, and how to distinguish weight from apparent weight.",
   minutes: 11,
   learningGoals: [
     "2.6.A Describe the gravitational force between two masses, and the gravitational field.",

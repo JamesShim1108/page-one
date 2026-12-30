@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
-  summary:
-    "Why does a strawberry field near Los Angeles look like a factory, while a ranch in Wyoming looks like the sky?",
+  summary: "How bid-rent theory and economic forces influence agricultural land use.",
   minutes: 7,
   learningGoals: [
     "PSO-5.C Explain how economic forces influence agricultural practices.",

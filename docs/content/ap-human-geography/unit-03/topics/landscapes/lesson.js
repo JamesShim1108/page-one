@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "Every street is a page of history. Learn to read it.",
+  summary: "How cultural landscapes reflect beliefs, identities, and land use.",
   minutes: 7,
   learningGoals: [
     "PSO-3.B Describe the characteristics of cultural landscapes.",

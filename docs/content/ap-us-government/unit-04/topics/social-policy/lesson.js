@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.10", {
   summary:
-    "Schools, health, marriage, and privacy: who should decide, and at which level of government?",
+    "How ideology influences views on social policy and the level of government responsible for it.",
   minutes: 7,
   learningGoals: [
     "4.10.A Explain how political ideologies vary on the role of the government in addressing social issues.",

@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary:
-    "A seller asks one question about every unit: does the price cover what this one costs me?",
+  summary: "The law of supply, and the determinants that shift the supply curve.",
   minutes: 8,
   learningGoals: [
     "MKT-3.C Define the law of supply, and explain the link between price and quantity supplied.",

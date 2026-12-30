@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.7", {
   summary:
-    "The steel mill closes in Ohio. The same year, a factory opens near Ho Chi Minh City. The two events are parts of one story.",
+    "How deindustrialization, outsourcing, and the new international division of labor changed the world economy.",
   minutes: 9,
   learningGoals: [
     "PSO-7.A Explain causes and geographic consequences of recent economic changes such as the increase in international trade, deindustrialization, and growing interdependence in the world economy.",

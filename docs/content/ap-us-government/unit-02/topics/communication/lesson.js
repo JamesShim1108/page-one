@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
   summary:
-    "From printed letters to phone alerts: how presidents go around Congress and talk to you.",
+    "How presidents use communication technology to influence the public and Congress.",
   minutes: 5,
   learningGoals: [
     "2.7.A Explain how communication technology has changed the president’s relationship with the national constituency and the other branches.",

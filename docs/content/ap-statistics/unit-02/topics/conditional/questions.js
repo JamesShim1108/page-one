@@ -109,7 +109,7 @@ export const bank = build("2.6", [
     ],
     "C",
     "0.70(0.02) + 0.30(0.05) = 0.014 + 0.015 = 0.029.",
-    "Two paths lead to a bad bolt.",
+    "Two paths lead to a defective bolt.",
   ),
   question(
     "tree",
@@ -118,13 +118,13 @@ export const bank = build("2.6", [
     "A bolt from a factory with two machines is defective. Machine 1 produces 70% of the bolts, 2% of which are defective, and machine 2 produces 30%, 5% of which are defective. What is the probability that machine 2 produced the bolt?",
     [
       ["0.52", null],
-      ["0.05", "This is P(bad | machine 2)."],
-      ["0.30", "This is P(machine 2) before you know that the bolt is bad."],
-      ["0.015", "This is P(machine 2 and bad)."],
+      ["0.05", "This is P(defective | machine 2)."],
+      ["0.30", "This is P(machine 2) before you know that the bolt is defective."],
+      ["0.015", "This is P(machine 2 and defective)."],
     ],
     "B",
-    "P(bad) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
-    "Divide one path by all of the paths that end in “bad.”",
+    "P(defective) = 0.014 + 0.015 = 0.029, and 0.015/0.029 is about 0.52.",
+    "Divide one path by all of the paths that end in “defective.”",
   ),
   question(
     "shrink",

@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.1", {
   summary:
-    "In one lifetime, a nation of farms became the largest industrial economy in the world. See what made it possible, and how to use it as context.",
+    "How the United States became the world’s largest industrial economy, and how to use that development as context.",
   minutes: 9,
   goals: [
     "Explain the developments before 1865 that made fast industrial growth possible.",

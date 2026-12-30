@@ -20,7 +20,7 @@ export const bank = topicBank("7.6", [
       ],
       [
         "give the vote to soldiers under the age of twenty-one",
-        "The laws did not relate to voting.",
+        "The laws were unrelated to voting.",
       ],
       ["set the prices of food and fuel", "Other wartime agencies did this."],
     ],

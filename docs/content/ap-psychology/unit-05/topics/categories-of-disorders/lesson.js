@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary: "The disorders on the AP Exam, and how to tell similar ones apart.",
+  summary:
+    "The major categories of psychological disorders, and how to distinguish among them.",
   minutes: 18,
   learningGoals: [
     "5.4.A–J Describe the symptoms and possible causes of selected neurodevelopmental, schizophrenic spectrum, depressive, bipolar, anxiety, obsessive-compulsive, dissociative, trauma-related, feeding and eating, and personality disorders.",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.10", {
-  summary:
-    "Stop adding early, and you will be off by a little. For an alternating series, you know how little.",
+  summary: "How to bound the error of a partial sum of an alternating series.",
   minutes: 6,
   learningGoals: ["LIM-7.B Approximate the sum of a series."],
   bigIdea:

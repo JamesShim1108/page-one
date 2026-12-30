@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
   summary:
-    "How consequences make a behavior more or less likely, and why timing matters.",
+    "How reinforcement and punishment shape behavior, and how schedules of reinforcement differ.",
   minutes: 13,
   learningGoals: [
     "3.8.A Explain how operant conditioning applies to behavior and mental processes.",

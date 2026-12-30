@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
   summary:
-    "In 1798, one man warned that we would run out of food. Why was he wrong, and could he still be right?",
+    "Malthus’s theory of population growth, its critics, and its influence on current debates.",
   minutes: 6,
   learningGoals: ["2.6 (IMP-2.B) Explain theories of population growth and decline."],
   bigIdea:

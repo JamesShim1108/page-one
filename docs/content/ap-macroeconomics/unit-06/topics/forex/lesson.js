@@ -2,7 +2,7 @@ import { lesson as build, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("6.3", {
   summary:
-    "The market graph appears one last time. Now the good for sale is money itself.",
+    "How supply and demand determine exchange rates in the foreign exchange market.",
   minutes: 8,
   learningGoals: [
     "MKT-5.B Define the demand for and the supply of a currency.",

@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.7", {
-  summary: "A reaction that will not go by itself can be carried along by one that will.",
+  summary: "How to couple an unfavorable reaction with a favorable one.",
   minutes: 6,
   learningGoals: [
     "9.7.A Explain the relationship between external sources of energy or coupled reactions and their ability to drive thermodynamically unfavorable processes.",

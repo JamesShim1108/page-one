@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("6.8", {
   summary:
-    "Copy it, sort it by size, read it, or slip it into a bacterium. Four tools, and how to read their results.",
+    "The principles and applications of PCR, gel electrophoresis, DNA sequencing, and bacterial transformation.",
   minutes: 9,
   learningGoals: [
     "6.8.A Explain the use of genetic engineering techniques in analyzing or manipulating DNA.",

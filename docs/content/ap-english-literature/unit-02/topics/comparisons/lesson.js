@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary:
-    "A comparison carries something from one thing to another. Your job is to open the box and see what.",
+  summary: "How similes and metaphors transfer qualities from one thing to another.",
   minutes: 8,
   learningGoals: [
     "6.A (FIG-1) Identify and explain the function of a simile.",

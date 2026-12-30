@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.9", {
-  summary: "How a change in the winds over one ocean moves rain around the world.",
+  summary: "How El Niño and La Niña change weather patterns around the world.",
   minutes: 9,
   learningGoals: [
     "ENG-2.C Describe the environmental changes and effects that result from El Niño or La Niña events (El Niño–Southern Oscillation).",

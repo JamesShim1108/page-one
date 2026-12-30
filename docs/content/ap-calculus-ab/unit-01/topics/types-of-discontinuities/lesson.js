@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.10", {
-  summary: "The three ways a graph can break: a hole, a jump, or a vertical asymptote.",
+  summary: "The types of discontinuity: removable, jump, and infinite.",
   minutes: 8,
   learningGoals: [
     "LIM-2.A Justify conclusions about continuity at a point using the definition.",

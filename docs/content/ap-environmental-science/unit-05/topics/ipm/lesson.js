@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.14", {
-  summary: "Before you reach for the spray, try the ladybugs.",
+  summary:
+    "How integrated pest management combines biological, physical, and limited chemical controls.",
   minutes: 6,
   learningGoals: [
     "STB-1.C Describe integrated pest management.",

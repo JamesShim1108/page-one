@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary:
-    "Two letters, one formula. K is where the reaction wants to be, and Q is where it is now.",
+  summary: "How to write and compare the reaction quotient and the equilibrium constant.",
   minutes: 7,
   learningGoals: [
     "7.3.A Represent the reaction quotient Qc or Qp, for a reversible reaction, and the corresponding equilibrium expressions Kc = Qc or Kp = Qp.",

@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.10", {
   summary:
-    "In the 1930s, someone colored a map in red. In many cities, you can still find the line.",
+    "The causes and effects of urban challenges, including housing discrimination and segregation.",
   minutes: 9,
   learningGoals: [
     "SPS-6.A Explain causes and effects of geographic change within urban areas.",

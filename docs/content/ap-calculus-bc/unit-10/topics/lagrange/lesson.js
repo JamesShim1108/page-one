@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.12", {
   summary:
-    "A Taylor polynomial is only an estimate. This bound says how far off it can be, in the worst case.",
+    "How to bound the error of a Taylor polynomial approximation with the Lagrange error bound.",
   minutes: 8,
   learningGoals: [
     "LIM-8.C Determine the error bound associated with a Taylor polynomial approximation.",

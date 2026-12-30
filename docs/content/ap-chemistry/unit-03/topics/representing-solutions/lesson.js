@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.8", {
   summary:
-    "How to draw a solution so that it shows concentration, ions, and attractions.",
+    "How to represent the concentration, ions, and interactions of a solution in a particulate diagram.",
   minutes: 7,
   learningGoals: [
     "3.8.A Using particulate models for mixtures, represent interactions between components and the concentrations of components.",

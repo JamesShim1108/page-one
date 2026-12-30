@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.1", {
-  summary:
-    "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle.",
+  summary: "How a restoring force produces simple harmonic motion.",
   minutes: 6,
   learningGoals: ["7.1.A Describe simple harmonic motion."],
   bigIdea:

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.6", {
   summary:
-    "Rocks, bones, and proteins are studied by different people with different tools. They tell the same story.",
+    "How fossils, anatomy, molecular data, and biogeography provide evidence for evolution.",
   minutes: 8,
   learningGoals: [
     "7.6.A Describe the types of data that provide evidence for evolution.",

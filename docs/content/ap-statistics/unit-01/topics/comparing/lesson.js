@@ -1,8 +1,7 @@
 import { boxplots, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.9", {
-  summary:
-    "Compare two groups with comparing words, and compare two values with z-scores.",
+  summary: "How to compare distributions, and how to use z-scores to compare values.",
   minutes: 8,
   learningGoals: [
     "1.9.A Compare graphical representations for multiple quantitative data sets.",

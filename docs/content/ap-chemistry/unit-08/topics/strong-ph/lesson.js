@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.2", {
-  summary:
-    "Strong acids and bases hold nothing back. The concentration on the label is the concentration of ions.",
+  summary: "How to calculate the pH of solutions of strong acids and strong bases.",
   minutes: 5,
   learningGoals: [
     "8.2.A Calculate pH and pOH based on concentrations of all species in a solution of a strong acid or a strong base.",

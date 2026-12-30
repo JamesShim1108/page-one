@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.8", {
   summary:
-    "Four presidents said that the United States could not afford to lose Vietnam. None of them told the public how badly it was going.",
+    "Why the United States escalated the war in Vietnam, and how the war divided the country.",
   minutes: 9,
   goals: [
     "Explain why the United States became involved in Vietnam.",

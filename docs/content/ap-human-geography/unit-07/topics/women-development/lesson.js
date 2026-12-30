@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.4", {
-  summary:
-    "When a country industrializes, women enter the factories. The question is what they are paid when they get there.",
+  summary: "How economic development affects the roles and opportunities of women.",
   minutes: 6,
   learningGoals: [
     "SPS-7.D Explain how and to what extent changes in economic development have contributed to gender parity.",

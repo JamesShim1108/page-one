@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Three branches that need one another and can stop one another.",
+  summary:
+    "How separation of powers and checks and balances limit each branch of government.",
   minutes: 8,
   learningGoals: [
     "1.6.A Explain the constitutional principles of separation of powers and checks and balances.",

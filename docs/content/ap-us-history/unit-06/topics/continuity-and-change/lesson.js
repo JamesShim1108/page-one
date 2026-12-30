@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.14", {
   summary:
-    "How much did industry really change the country? Learn to argue about continuity and change, with the whole unit as evidence.",
+    "A guide to arguing about continuity and change in the industrial economy, with evidence from the entire unit.",
   minutes: 9,
   goals: [
     "Explain the extent to which industrialization brought change from 1865 to 1898.",

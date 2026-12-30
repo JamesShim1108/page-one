@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
   summary:
-    "Federalist No. 10 against Brutus No. 1: is a large republic the cure or the danger?",
+    "How Federalists and Anti-Federalists differed over central power, examined in Federalist No. 10 and Brutus No. 1.",
   minutes: 9,
   learningGoals: [
     "1.3.A Explain how Federalist and Anti-Federalist views on central government and democracy are reflected in U.S. foundational documents.",

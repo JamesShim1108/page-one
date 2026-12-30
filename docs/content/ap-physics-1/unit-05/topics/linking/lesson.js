@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary:
-    "On a merry-go-round everyone has the same angular velocity. The people at the edge still move faster.",
+  summary: "How linear and rotational motion are related for points on a rigid system.",
   minutes: 6,
   learningGoals: [
     "5.2.A Relate the linear motion of a point on a rotating system to the system’s rotation.",

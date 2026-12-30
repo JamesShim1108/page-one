@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
-  summary:
-    "How far, how fast, and how quickly “how fast” changes: three quantities, and one pattern that links them.",
+  summary: "How displacement, velocity, and acceleration are defined and related.",
   minutes: 8,
   learningGoals: [
     "1.2.A Describe a change in an object’s position.",

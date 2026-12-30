@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
   summary:
-    "Why big islands near a mainland have more species, and why island species are easy to lose.",
+    "Why large islands near a mainland support more species, and why island species are vulnerable to extinction.",
   minutes: 10,
   learningGoals: [
     "ERT-2.D Describe island biogeography.",

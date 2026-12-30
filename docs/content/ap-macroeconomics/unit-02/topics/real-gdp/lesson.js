@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
   summary:
-    "GDP can double in a year without one more loaf of bread. Here is how to tell.",
+    "How to distinguish nominal GDP from real GDP, and how to calculate the GDP deflator.",
   minutes: 10,
   learningGoals: [
     "MEA-1.I Define nominal GDP and real GDP.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.5", {
-  summary:
-    "Snow falls on a window, on a river, on a grave, and on everyone who has ever lived. Joyce says “falling” until you can hear it.",
+  summary: "How imagery and repetition create meaning, examined in a story by Joyce.",
   minutes: 9,
   learningGoals: [
     "5.C and 5.D (FIG-1) Explain the function of a symbol, a symbolic setting, and a motif.",

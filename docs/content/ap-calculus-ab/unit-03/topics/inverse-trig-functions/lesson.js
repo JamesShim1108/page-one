@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("3.4", {
   summary:
-    "The derivatives of arcsine, arctangent, and the rest, and where they come from.",
+    "The derivatives of the inverse trigonometric functions, and how they are derived.",
   minutes: 9,
   learningGoals: [
     "FUN-3.E Calculate derivatives of inverse and inverse trigonometric functions.",

@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary:
-    "How strong should one person be? Americans have argued about it since before there was a president.",
+  summary: "How interpretations of presidential power have expanded and been contested.",
   minutes: 7,
   learningGoals: [
     "2.6.A Explain how presidents have interpreted and justified their use of formal and informal powers.",

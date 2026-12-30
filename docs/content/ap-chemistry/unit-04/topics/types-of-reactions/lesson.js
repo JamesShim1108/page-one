@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.7", {
-  summary: "Three kinds of reactions, and the one question that tells them apart.",
+  summary: "How to classify acid–base, redox, and precipitation reactions.",
   minutes: 11,
   learningGoals: [
     "4.7.A Identify a reaction as acid-base, oxidation-reduction, or precipitation.",

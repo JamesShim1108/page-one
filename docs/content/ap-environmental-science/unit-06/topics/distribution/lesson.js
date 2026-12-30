@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary: "Coal lies where swamps once stood. Oil lies where ancient seas once were.",
+  summary:
+    "How the distribution of coal, oil, natural gas, and ores depends on geologic history.",
   minutes: 4,
   learningGoals: ["ENG-3.D Identify where natural energy resources occur."],
   bigIdea: "The geologic past of a region decides which energy resources it has today.",

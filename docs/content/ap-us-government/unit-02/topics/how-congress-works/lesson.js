@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary: "Most bills die. Learn where, and who can kill them.",
+  summary: "How the structure and rules of Congress affect the policy-making process.",
   minutes: 8,
   learningGoals: [
     "2.2.A Explain how the structure, powers, and functions of both houses of Congress affect the policymaking process.",

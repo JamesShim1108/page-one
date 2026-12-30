@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary:
-    "Many lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use.",
+  summary: "How to find and interpret the least-squares regression line.",
   minutes: 9,
   learningGoals: [
     "5.5.A Calculate the coefficients for the least-squares regression line model.",

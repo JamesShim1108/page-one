@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
   summary:
-    "Your eye and your liver have the same genes. The difference is in which ones are read.",
+    "How differential gene expression produces specialized cells from the same genome.",
   minutes: 7,
   learningGoals: [
     "6.6.A Explain how the binding of transcription factors to promoter regions affects gene expression and the phenotype of the organism.",

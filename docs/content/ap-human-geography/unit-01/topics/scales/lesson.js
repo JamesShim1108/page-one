@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Zoom in or out, and the same data can tell the opposite story.",
+  summary:
+    "How the scale of analysis affects the patterns and conclusions that data reveal.",
   minutes: 7,
   learningGoals: [
     "1.6 (PSO-1.C) Define scales of analysis used by geographers.",

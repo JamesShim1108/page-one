@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
   summary:
-    "Two questions, one table, and three graphs that show if the answers go together.",
+    "How to use two-way tables and graphs to determine whether two categorical variables are associated.",
   minutes: 6,
   learningGoals: [
     "2.1.A Compare tabular and graphical representations for two categorical variables.",

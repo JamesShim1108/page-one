@@ -1,8 +1,7 @@
 import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary:
-    "Prices move fast, and wages move slowly. A whole curve comes from that difference.",
+  summary: "Why the short-run aggregate supply curve slopes upward, and what shifts it.",
   minutes: 9,
   learningGoals: [
     "MOD-2.C Define the short-run aggregate supply curve, and explain its slope and what shifts it.",

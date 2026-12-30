@@ -1,7 +1,8 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.10", {
-  summary: "One hill for each step. The highest climb is the slow one.",
+  summary:
+    "How to represent a multistep reaction with an energy profile and identify the rate-limiting step.",
   minutes: 6,
   learningGoals: [
     "5.10.A Represent the activation energy and overall energy change in a multistep reaction with a reaction energy profile.",

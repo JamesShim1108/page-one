@@ -132,7 +132,7 @@ export const items = [
       ],
       [
         "Ranchers there used wooden stakes to hold up fences in the 1880s.",
-        "These stakes came later and did not relate to finding the way.",
+        "These stakes came later and were unrelated to finding the way.",
       ],
       ["An early traveler’s diary tells of setting stakes to mark the way.", null],
     ],

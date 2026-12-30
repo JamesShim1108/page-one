@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("2.7", {
   summary:
-    "How to go from a Lewis diagram to a shape, a bond angle, a hybridization, and a polarity.",
+    "How to determine molecular shape, bond angles, hybridization, and polarity from a Lewis diagram.",
   minutes: 14,
   learningGoals: [
     "2.7.A Based on the relationship between Lewis diagrams, VSEPR theory, bond orders, and bond polarities, explain structural and electron properties of molecules.",

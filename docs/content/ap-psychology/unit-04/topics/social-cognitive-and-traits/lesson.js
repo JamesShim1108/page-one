@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
   summary:
-    "How thoughts and situations shape personality, and how psychologists measure traits.",
+    "How social-cognitive and trait theories explain personality, and how personality is assessed.",
   minutes: 10,
   learningGoals: [
     "4.5.A Explain how the social cognitive theory of personality defines and assesses personality.",

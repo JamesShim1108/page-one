@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary: "Learning by watching, by sudden insight, and without showing it yet.",
+  summary: "How observational learning, insight learning, and latent learning occur.",
   minutes: 8,
   learningGoals: [
     "3.9.A Explain how social learning applies to behavior and mental processes.",

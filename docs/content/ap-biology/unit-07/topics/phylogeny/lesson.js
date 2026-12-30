@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.9", {
-  summary:
-    "A family tree for species, and the one mistake that nearly everyone makes when reading it.",
+  summary: "How to construct and interpret phylogenetic trees and cladograms.",
   minutes: 9,
   learningGoals: [
     "7.9.A Describe the types of evidence that can be used to infer an evolutionary relationship.",

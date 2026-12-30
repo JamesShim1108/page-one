@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("10.9", {
   summary:
-    "Some series converge on their own strength. Others converge only because their signs cancel.",
+    "How to determine whether a series converges absolutely, converges conditionally, or diverges.",
   minutes: 6,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea: "Test Σ |aₙ| first. If it converges, so does Σ aₙ, absolutely.",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.2", {
-  summary:
-    "Two horizontal lines are enough to show whether a process releases or absorbs energy.",
+  summary: "How energy diagrams represent endothermic and exothermic processes.",
   minutes: 5,
   learningGoals: [
     "6.2.A Represent a chemical or physical transformation with an energy diagram.",

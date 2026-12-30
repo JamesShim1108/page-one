@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("8.1", {
   summary:
-    "Frost’s poem hands a rhyme from each stanza to the next. In the last one, there is nobody left to hand it to.",
+    "How rhyme, meter, and stanza pattern shape meaning, examined in a poem by Frost.",
   minutes: 9,
   learningGoals: [
     "3.C (STR-1) Explain the function of structure in a text, including punctuation and breaks in a pattern.",

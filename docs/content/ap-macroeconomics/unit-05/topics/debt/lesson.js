@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary: "A deficit is this year’s gap. The debt is every gap so far, added up.",
+  summary: "How government deficits add to the national debt.",
   minutes: 7,
   learningGoals: [
     "POL-3.B Define the budget surplus, the budget deficit, and the national debt, and explain the burden of the debt.",

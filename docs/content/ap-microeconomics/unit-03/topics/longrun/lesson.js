@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary: "In the long run, you can move to a bigger kitchen. Should you?",
+  summary:
+    "How long-run average total cost reflects economies and diseconomies of scale.",
   minutes: 8,
   learningGoals: [
     "PRD-1.A Define returns to scale, economies of scale, and minimum efficient scale, and explain the long-run average total cost curve.",

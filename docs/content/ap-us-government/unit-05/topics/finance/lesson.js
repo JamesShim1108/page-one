@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.11", {
-  summary:
-    "Is spending money a form of speech? The Supreme Court’s answer shapes every campaign.",
+  summary: "How campaign finance law and Supreme Court decisions affect elections.",
   minutes: 9,
   learningGoals: [
     "5.11.A Explain how the organization, finance, and strategies of national political campaigns affect the election process.",

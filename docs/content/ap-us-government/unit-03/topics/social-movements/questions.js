@@ -120,7 +120,7 @@ export const bank = build("3.10", [
     [
       ["The state had favored a religion over others.", "No religion is involved."],
       [
-        "The state had treated people differently for a reason that did not relate to ability.",
+        "The state had treated people differently for a reason unrelated to ability.",
         null,
       ],
       [

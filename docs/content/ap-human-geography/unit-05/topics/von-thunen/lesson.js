@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.8", {
   summary:
-    "In 1826, a German farmer drew four circles around an imaginary city. Geographers have been arguing with him ever since.",
+    "How von Thünen’s model explains rural land use, and what its limitations are.",
   minutes: 8,
   learningGoals: [
     "PSO-5.D Describe how the von Thünen model is used to explain patterns of agricultural production at various scales.",

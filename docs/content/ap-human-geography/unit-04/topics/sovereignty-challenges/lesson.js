@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.9", {
-  summary:
-    "Power leaks out of the modern state in two directions: down to its regions, and up to groups of states.",
+  summary: "How devolution and supranational organizations affect state sovereignty.",
   minutes: 8,
   learningGoals: [
     "SPS-4.B Explain how political, economic, cultural, and technological changes challenge state sovereignty.",

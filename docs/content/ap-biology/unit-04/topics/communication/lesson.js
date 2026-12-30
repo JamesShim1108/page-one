@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "Your cells cannot talk, and they gossip all day long.",
+  summary:
+    "How cells communicate through direct contact and through local and long-distance chemical signals.",
   minutes: 7,
   learningGoals: [
     "4.1.A Describe the ways that cells can communicate with one another.",

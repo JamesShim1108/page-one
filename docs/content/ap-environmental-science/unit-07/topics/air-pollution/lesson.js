@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.1", {
-  summary:
-    "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe.",
+  summary: "The sources and effects of primary and secondary air pollutants.",
   minutes: 7,
   learningGoals: ["STB-2.A Identify the sources and effects of air pollutants."],
   bigIdea:

@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
   summary:
-    "Strategies that help information get into memory, and why spacing and order matter.",
+    "Strategies for encoding information into memory, and the effects of spacing and serial position.",
   minutes: 11,
   learningGoals: [
     "2.4.A Explain how different encoding processes work to get information into memory.",

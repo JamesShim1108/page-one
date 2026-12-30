@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("4.5", {
   summary:
-    "How to write a thesis that tells you what to do next, and commentary that says something new.",
+    "How to write a thesis that establishes a line of reasoning, and commentary that develops it.",
   minutes: 10,
   learningGoals: [
     "7.B (LAN-1) Develop a thesis statement that conveys a defensible claim about an interpretation of literature and that may establish a line of reasoning.",

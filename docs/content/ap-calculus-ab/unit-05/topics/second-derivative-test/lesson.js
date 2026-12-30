@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.7", {
-  summary: "How to classify a critical point with one value of f″.",
+  summary: "How the second derivative test classifies critical points.",
   minutes: 9,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

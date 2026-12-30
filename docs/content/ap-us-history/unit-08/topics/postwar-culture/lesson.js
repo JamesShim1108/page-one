@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.5", {
   summary:
-    "Same house, same lawn, same show at eight o’clock. Not everyone was happy about it.",
+    "How mass culture encouraged conformity after 1945, and how artists, writers, and young people challenged it.",
   minutes: 7,
   goals: [
     "Explain why mass culture became more uniform after 1945.",

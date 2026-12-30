@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.11", {
   summary:
-    "A population’s variety is its savings account. You find out how much is in it when something goes wrong.",
+    "How genetic variation affects a population’s ability to survive environmental change.",
   minutes: 6,
   learningGoals: [
     "7.11.A Explain how the genetic diversity of a species or population affects its ability to withstand environmental pressures.",

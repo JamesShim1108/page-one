@@ -1,8 +1,7 @@
 import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.7", {
-  summary:
-    "A government cannot order an economy to grow. It can build the road and pay for the school.",
+  summary: "How public policy can promote long-run economic growth.",
   minutes: 7,
   learningGoals: [
     "POL-4.A Explain public policies that aim at long-run growth, and define supply-side fiscal policies.",

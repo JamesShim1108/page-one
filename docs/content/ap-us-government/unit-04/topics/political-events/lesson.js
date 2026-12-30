@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary:
-    "Wars, scandals, and hard times can change what a whole country expects of its leaders.",
+  summary: "How political events influence the development of political attitudes.",
   minutes: 7,
   learningGoals: [
     "4.4.A Explain how cultural factors influence political attitudes and socialization.",

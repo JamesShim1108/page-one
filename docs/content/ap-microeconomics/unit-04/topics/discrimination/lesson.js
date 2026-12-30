@@ -1,7 +1,7 @@
 import { lesson as build, market, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "The student ticket is not a kindness. It is a second demand curve.",
+  summary: "How price discrimination affects output, profit, and consumer surplus.",
   minutes: 9,
   learningGoals: [
     "PRD-3.B Define price discrimination, and explain its effects on price, output, surplus, and efficiency.",

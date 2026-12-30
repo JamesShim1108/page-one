@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
   summary:
-    "Data about places move money, votes, stores, and help. Mistakes in the data move them too.",
+    "How individuals, businesses, and governments use geographic data to make decisions.",
   minutes: 6,
   learningGoals: [
     "1.3 (IMP-1.C) Explain the geographical effects of decisions made using geographical information.",

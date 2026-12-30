@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "How we explain what people do, and why our explanations are often unfair.",
+  summary: "How people explain behavior, and how biases affect their attributions.",
   minutes: 11,
   learningGoals: [
     "4.1.A Explain how attribution theory applies to behavior and mental processes.",

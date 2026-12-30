@@ -160,13 +160,13 @@ export const bank = topicBank("8.3", [
         "the movement was run by the Soviet government",
         "There was no evidence for this.",
       ],
-      ["the two issues did not relate to each other", "The charge itself links them."],
+      ["the two issues were unrelated to each other", "The charge itself links them."],
       [
         "most Black Americans had joined the Communist Party in the 1930s",
         "Very few had.",
       ],
     ],
     "At a time of fear, the label could damage a cause without any proof.",
-    "The “nothing to do” choice is plausible because the causes were different, but opponents joined them on purpose.",
+    "The “unrelated” choice is plausible because the causes were different, but opponents joined them on purpose.",
   ),
 ]);

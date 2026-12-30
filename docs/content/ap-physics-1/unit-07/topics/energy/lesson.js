@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.4", {
-  summary: "Energy sloshes between the spring and the motion, and the total never moves.",
+  summary: "How energy is conserved as it changes form in simple harmonic motion.",
   minutes: 7,
   learningGoals: ["7.4.A Describe the mechanical energy of a system in SHM."],
   bigIdea:

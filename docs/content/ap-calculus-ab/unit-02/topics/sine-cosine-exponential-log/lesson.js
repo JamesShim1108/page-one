@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
   summary:
-    "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit.",
+    "Four derivatives to memorize, and how to recognize a limit that represents a derivative.",
   minutes: 9,
   learningGoals: [
     "FUN-3.A Calculate derivatives of familiar functions.",

@@ -1,7 +1,8 @@
 import { lesson as build, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary: "Give wages time to catch up, and the supply curve stands straight up.",
+  summary:
+    "Why the long-run aggregate supply curve is vertical, and how it relates to full employment.",
   minutes: 6,
   learningGoals: ["MOD-2.F Define the long-run aggregate supply curve."],
   bigIdea:

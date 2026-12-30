@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary: "Why raccoons are everywhere and giant pandas are not.",
+  summary:
+    "How generalist and specialist species differ in their ability to survive change.",
   minutes: 6,
   learningGoals: [
     "ERT-3.A Identify differences between generalist and specialist species.",

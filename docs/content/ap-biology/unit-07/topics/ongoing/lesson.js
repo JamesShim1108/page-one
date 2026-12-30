@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.8", {
   summary:
-    "You do not need a fossil to see evolution. You need a hospital, a field, or a week with some bacteria.",
+    "Evidence of ongoing evolution, including resistance to antibiotics and pesticides.",
   minutes: 7,
   learningGoals: [
     "7.8.A Explain how evolution is an ongoing process in all living organisms.",

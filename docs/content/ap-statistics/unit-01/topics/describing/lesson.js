@@ -1,7 +1,8 @@
 import { histogram, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Shape, center, spread, and anything unusual, always in context.",
+  summary:
+    "How to describe the shape, center, variability, and unusual features of a distribution.",
   minutes: 8,
   learningGoals: [
     "1.6.A Describe the characteristics of quantitative data distributions.",

@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("6.5", {
   summary:
-    "The third essay gives you a question and no passage. Bring a book that you know, and an idea with two sides.",
+    "How to select a work and develop a defensible thesis for the literary argument essay.",
   minutes: 10,
   learningGoals: [
     "7.B (LAN-1) Develop a thesis statement that conveys a defensible claim about an interpretation of literature.",

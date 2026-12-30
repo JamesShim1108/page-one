@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.3", {
   summary:
-    "Give the line an x, and it gives you a guess. Know when the guess is worth having.",
+    "How to use a linear model to make predictions, and how to recognize extrapolation.",
   minutes: 6,
   learningGoals: [
     "5.3.A Calculate a predicted response value using a linear regression model.",

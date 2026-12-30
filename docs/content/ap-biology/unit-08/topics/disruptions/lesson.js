@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.7", {
   summary:
-    "Continents drift, mussels ride in on ships, and lakes are fed until they choke. Here is how whole ecosystems change.",
+    "How invasive species, human activity, and geological events change ecosystems.",
   minutes: 9,
   learningGoals: [
     "8.7.A Explain the interaction between the environment and random or preexisting variations in populations.",

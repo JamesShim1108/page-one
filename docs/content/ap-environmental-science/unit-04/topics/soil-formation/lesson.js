@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "How rock becomes soil, what its layers are, and how it is lost.",
+  summary: "How soil forms, how its horizons differ, and how it erodes.",
   minutes: 9,
   learningGoals: ["ERT-4.B Describe the characteristics and formation of soil."],
   bigIdea:

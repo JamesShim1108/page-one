@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
   summary:
-    "The third slice of pizza is not worth as much as the first. That small fact runs most of economics.",
+    "How diminishing marginal utility and marginal analysis explain consumer choice.",
   minutes: 12,
   learningGoals: [
     "CBA-2.A Explain and calculate how a rational consumer spends a limited income.",

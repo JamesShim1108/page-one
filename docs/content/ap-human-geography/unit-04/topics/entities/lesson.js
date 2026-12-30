@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
   summary:
-    "In everyday speech, nation, state, and country mean the same thing. In this course, they do not.",
+    "How to distinguish nations, states, nation-states, and other political entities.",
   minutes: 7,
   learningGoals: [
     "PSO-4.A Define the different types of political entities on world political maps.",

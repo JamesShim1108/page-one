@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.8", {
-  summary: "A whale’s call can cross an ocean. So can the sound of a ship’s engine.",
+  summary: "The sources of noise pollution, and its effects on people and wildlife.",
   minutes: 4,
   learningGoals: [
     "STB-2.J Describe human activities that result in noise pollution and its effects.",

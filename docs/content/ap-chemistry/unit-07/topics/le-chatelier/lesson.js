@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.9", {
-  summary: "Push on a system at equilibrium, and it pushes back a little.",
+  summary:
+    "How to apply Le Châtelier’s principle to predict the response of a system at equilibrium.",
   minutes: 8,
   learningGoals: [
     "7.9.A Identify the response of a system at equilibrium to an external stress, using Le Châtelier’s principle.",

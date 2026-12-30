@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary:
-    "One sentence from 1791, and a debate over what its first half does to its second.",
+  summary: "How the Supreme Court has interpreted the Second Amendment.",
   minutes: 6,
   learningGoals: [
     "3.5.A Explain the extent to which the Supreme Court’s interpretation of the Second Amendment reflects a commitment to individual liberty.",

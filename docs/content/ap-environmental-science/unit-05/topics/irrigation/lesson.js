@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.5", {
   summary:
-    "About 70 percent of the freshwater that people use goes to farms. How much reaches the roots depends on how it is delivered.",
+    "How irrigation methods compare in efficiency and in their effects on soil and water.",
   minutes: 9,
   learningGoals: [
     "EIN-2.E Describe different methods of irrigation.",

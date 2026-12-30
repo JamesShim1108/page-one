@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary: "Now you are the seller. What you sell is your time.",
+  summary:
+    "How the demand for factors of production depends on the demand for the goods they produce.",
   minutes: 9,
   learningGoals: [
     "PRD-4.A Define key terms for factor markets, explain how factors, firms, and factor prices are related, and calculate marginal revenue product and marginal resource cost.",

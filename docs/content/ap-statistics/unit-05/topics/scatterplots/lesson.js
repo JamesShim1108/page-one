@@ -2,7 +2,7 @@ import { image, lesson as build, scatter, section, sort, table } from "../../../
 
 export const lesson = build("5.1", {
   summary:
-    "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can.",
+    "How to represent and describe the relationship between two quantitative variables.",
   minutes: 7,
   learningGoals: [
     "5.1.A Construct scatterplots depicting the relationship between two quantitative variables.",

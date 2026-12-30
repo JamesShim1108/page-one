@@ -1,7 +1,8 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary: "How the slope of an inverse function comes from the slope of the original.",
+  summary:
+    "How the derivative of an inverse function is related to the derivative of the original function.",
   minutes: 9,
   learningGoals: [
     "FUN-3.E Calculate derivatives of inverse and inverse trigonometric functions.",

@@ -1,7 +1,8 @@
 import { graph, image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "Too hot, too acidic, or crowded out: four ways to slow an enzyme down.",
+  summary:
+    "How temperature, pH, concentration, and inhibitors affect the rate of enzyme activity.",
   minutes: 8,
   learningGoals: [
     "3.2.A Explain how changes to the structure of an enzyme may affect its function.",

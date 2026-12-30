@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
   summary:
-    "An interval is a list of values that could reasonably be true. A claim is either on the list or off it.",
+    "How to use a confidence interval to evaluate a claim about a population mean.",
   minutes: 6,
   learningGoals: [
     "4.3.A Interpret a confidence interval in context for a population mean or mean difference.",

@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
   summary:
-    "How organized groups get a hearing in Washington, and why some are heard more than others.",
+    "How interest groups influence policy, and why some have more influence than others.",
   minutes: 9,
   learningGoals: [
     "5.6.A Explain the benefits and potential problems of interest-group influence on elections and policy making.",

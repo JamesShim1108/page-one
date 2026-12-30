@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("2.3", {
   summary:
-    "One claim that all the others work for. Find it in what you read, and state it in what you write.",
+    "How to identify and write a thesis that establishes the position of an argument.",
   minutes: 8,
   learningGoals: [
     "3.B (CLE-1) Identify and describe the overarching thesis of an argument, and any indication it provides of the argument’s structure.",

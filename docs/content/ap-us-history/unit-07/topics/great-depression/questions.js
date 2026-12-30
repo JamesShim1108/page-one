@@ -78,7 +78,7 @@ export const bank = topicBank("7.9", [
     "leading other nations to raise their own tariffs",
     [
       ["cutting the price of all goods from Europe", "It raised those prices."],
-      ["giving loans to nations that then went to war", "It did not relate to loans."],
+      ["giving loans to nations that then went to war", "It was unrelated to loans."],
       [
         "ending the income tax, which left the government with no money for relief",
         "It did not end the tax.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary:
-    "Some arguments feel right and are still broken. Learn to find the break and say what it is.",
+  summary: "How to identify and explain flaws in reasoning.",
   minutes: 8,
   learningGoals: [
     "5.A (REO-1) Describe the line of reasoning and explain whether it supports an argument’s overarching thesis.",

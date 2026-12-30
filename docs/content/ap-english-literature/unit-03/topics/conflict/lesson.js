@@ -9,7 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary: "How to explain why an event matters, and what is really fighting with what.",
+  summary: "How to explain the significance of an event and the nature of a conflict.",
   minutes: 12,
   learningGoals: [
     "3.E (STR-1) Explain the function of a significant event or related set of significant events in a plot.",

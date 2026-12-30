@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary:
-    "You can have almost anything. You cannot have everything. Economics starts there.",
+  summary: "How scarcity requires individuals and societies to make choices.",
   minutes: 6,
   learningGoals: ["MOD-1.A Define scarcity and economic resources."],
   bigIdea:

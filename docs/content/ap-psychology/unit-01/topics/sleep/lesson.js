@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
   summary:
-    "How the body clock and the stages of sleep work, why we sleep and dream, and what happens when sleep goes wrong.",
+    "How circadian rhythms and the stages of sleep function, theories of sleep and dreaming, and the effects of sleep disorders.",
   minutes: 13,
   learningGoals: [
     "1.5.A Explain how the sleep/wake cycle affects behavior and mental processes throughout the day and night.",

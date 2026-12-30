@@ -1,8 +1,7 @@
 import { excerpts, image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary:
-    "One poem keeps fourteen lines in step. The other lets each line run as far as it needs. Both have a reason.",
+  summary: "How closed and open forms contribute to the meaning of a poem.",
   minutes: 10,
   learningGoals: ["3.C (STR-1) Explain the function of structure in a text."],
   bigIdea:

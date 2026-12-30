@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("8.13", {
-  summary: "At first, nothing happens. Then the line begins to climb.",
+  summary: "How to interpret a dose-response curve.",
   minutes: 5,
   learningGoals: ["EIN-3.B Evaluate dose response curves."],
   bigIdea:

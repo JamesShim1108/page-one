@@ -16,7 +16,8 @@ const pieces = {
 };
 
 export const lesson = build("6.2", {
-  summary: "How to estimate the area under a curve with rectangles and trapezoids.",
+  summary:
+    "How to approximate the area under a curve with Riemann sums and trapezoidal sums.",
   minutes: 13,
   learningGoals: [
     "LIM-5.A Approximate a definite integral using geometric and numerical methods.",

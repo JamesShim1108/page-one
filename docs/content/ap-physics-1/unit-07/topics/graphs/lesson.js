@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary:
-    "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest.",
+  summary: "How to represent simple harmonic motion with graphs and equations.",
   minutes: 10,
   learningGoals: [
     "7.3.A Describe the displacement, velocity, and acceleration of an object in SHM.",

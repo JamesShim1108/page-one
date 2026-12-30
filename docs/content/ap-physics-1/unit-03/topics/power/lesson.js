@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary:
-    "Two people climb the same stairs. They do the same work. The one who runs has more power.",
+  summary: "How power measures the rate of energy transfer.",
   minutes: 5,
   learningGoals: [
     "3.5.A Describe the transfer of energy into, out of, or within a system in terms of power.",

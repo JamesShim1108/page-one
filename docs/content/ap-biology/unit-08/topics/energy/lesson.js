@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.2", {
-  summary:
-    "Energy passes through an ecosystem once. Atoms go around forever. Nearly every mistake in this topic comes from mixing them up.",
+  summary: "How energy flows through ecosystems and how matter cycles within them.",
   minutes: 12,
   learningGoals: [
     "8.2.A Describe the strategies organisms use to acquire and use energy.",

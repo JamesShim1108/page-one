@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.5", {
   summary:
-    "Is poverty a stage that a country passes through, or a place that the system keeps it in?",
+    "How theories such as Rostow’s stages of growth and world system theory explain development.",
   minutes: 9,
   learningGoals: [
     "SPS-7.E Explain different theories of economic and social development.",

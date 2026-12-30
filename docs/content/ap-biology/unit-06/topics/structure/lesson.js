@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
   summary:
-    "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are.",
+    "The structure of DNA and RNA, and how genetic material is organized in cells.",
   minutes: 7,
   learningGoals: [
     "6.1.A Describe the structures involved in passing hereditary information from one generation to the next.",

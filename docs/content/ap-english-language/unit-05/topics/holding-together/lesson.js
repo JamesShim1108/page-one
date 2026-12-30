@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("5.2", {
   summary:
-    "Why some writing flows and some falls apart: repeated words, clear pronouns, and sentences built to match.",
+    "How repetition, clear pronoun reference, and parallel structure create coherence.",
   minutes: 9,
   learningGoals: [
     "5.B (REO-1) Explain how the organization of a text creates unity and coherence and reflects a line of reasoning.",

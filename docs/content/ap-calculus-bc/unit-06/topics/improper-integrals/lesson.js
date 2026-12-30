@@ -4,7 +4,7 @@ const slider = { name: "b", label: "Right end", min: 2, max: 20, step: 1, value:
 
 export const lesson = build("6.13", {
   summary:
-    "How a region that never ends can have a finite area. This topic is on the BC Exam only.",
+    "How to evaluate improper integrals and determine whether they converge. This topic is on the BC Exam only.",
   minutes: 13,
   learningGoals: [
     "LIM-6.A Evaluate an improper integral or determine that the integral diverges.",

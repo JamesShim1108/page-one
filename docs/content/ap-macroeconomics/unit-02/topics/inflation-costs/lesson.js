@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary:
-    "When inflation surprises people, money moves from one pocket to another, and no one voted for it.",
+  summary: "How unexpected inflation redistributes income and wealth.",
   minutes: 7,
   learningGoals: [
     "MEA-1.H Explain the costs that unexpected inflation or deflation places on people and on the economy.",

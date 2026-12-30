@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
-  summary:
-    "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day.",
+  summary: "How renewable and nonrenewable energy sources differ.",
   minutes: 5,
   learningGoals: [
     "ENG-3.A Identify differences between nonrenewable and renewable energy sources.",

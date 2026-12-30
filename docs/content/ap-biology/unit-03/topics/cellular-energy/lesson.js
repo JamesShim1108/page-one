@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
   summary:
-    "You are a very tidy thing in an untidy universe, and it costs you lunch every day.",
+    "How living systems maintain order through a constant input of energy, in accordance with the laws of thermodynamics.",
   minutes: 6,
   learningGoals: [
     "3.3.A Describe the role of energy in living organisms.",

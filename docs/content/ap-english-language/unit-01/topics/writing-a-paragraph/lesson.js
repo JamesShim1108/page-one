@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary:
-    "Claim, evidence, reasoning. Build one good paragraph, and you can build an essay.",
+  summary: "How to develop a paragraph with a claim, evidence, and reasoning.",
   minutes: 8,
   learningGoals: [
     "4.A (CLE-1) Develop a paragraph that includes a claim and evidence supporting the claim.",

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
   summary:
-    "Two opposite reactions build and break nearly every large molecule in a cell.",
+    "How dehydration synthesis and hydrolysis build and break down biological macromolecules.",
   minutes: 7,
   learningGoals: [
     "1.3.A Describe the chemical reactions that build and break biological macromolecules.",

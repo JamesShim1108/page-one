@@ -9,7 +9,8 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Put the two curves together, and the market finds its own price.",
+  summary:
+    "How supply and demand determine equilibrium price and quantity, and how markets respond to change.",
   minutes: 11,
   learningGoals: [
     "MKT-2.E Define market equilibrium.",

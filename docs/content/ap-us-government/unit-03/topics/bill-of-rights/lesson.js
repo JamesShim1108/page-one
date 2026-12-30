@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary: "Ten amendments, most of them telling the government what it may not do.",
+  summary:
+    "How the Bill of Rights protects individual liberties from government interference.",
   minutes: 7,
   learningGoals: [
     "3.1.A Explain how the U.S. Constitution protects individual liberties and rights.",

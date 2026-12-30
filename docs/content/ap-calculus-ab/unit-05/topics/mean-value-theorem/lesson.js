@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary: "How an average rate of change guarantees an instantaneous one.",
+  summary:
+    "How the mean value theorem relates an average rate of change to an instantaneous one.",
   minutes: 10,
   learningGoals: [
     "FUN-1.B Justify conclusions about functions by applying the Mean Value Theorem over an interval.",

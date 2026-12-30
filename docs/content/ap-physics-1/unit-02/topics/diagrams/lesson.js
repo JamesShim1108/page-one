@@ -1,8 +1,7 @@
 import { forces, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary:
-    "One dot, a few arrows, and nothing else. A correct free-body diagram is most of the solution.",
+  summary: "How to represent the forces on a system with a free-body diagram.",
   minutes: 8,
   learningGoals: [
     "2.2.A Describe a force as an interaction between two objects.",

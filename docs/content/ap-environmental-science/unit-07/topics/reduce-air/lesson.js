@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.6", {
-  summary:
-    "Clean air costs money at the source. Dirty air costs more, but someone else pays.",
+  summary: "The methods and policies used to reduce air pollution.",
   minutes: 6,
   learningGoals: ["STB-2.G Explain how air pollutants can be reduced at the source."],
   bigIdea:

@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("9.4", {
   summary:
-    "Huck Finn decides to do the right thing. He is certain that it is the wrong one, and that he will burn for it.",
+    "How inconsistencies within a character create complexity, examined in Huckleberry Finn.",
   minutes: 10,
   learningGoals: [
     "4.C (NAR-1) Identify and describe details, diction, or syntax that reveal a narrator’s perspective, including perspectives that change or conflict.",

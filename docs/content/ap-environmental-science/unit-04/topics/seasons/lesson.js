@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.7", {
-  summary: "Why the poles are cold, and why June is hot in Texas and cold in Chile.",
+  summary:
+    "How the angle of sunlight and the tilt of Earth’s axis produce climate zones and seasons.",
   minutes: 8,
   learningGoals: ["ENG-2.A Explain how the sun’s energy affects the Earth’s surface."],
   bigIdea:

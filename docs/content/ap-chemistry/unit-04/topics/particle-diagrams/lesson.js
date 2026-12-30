@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "How to draw a reaction with particles, and how to read such a drawing.",
+  summary:
+    "How to represent reactions with particulate diagrams, and how to interpret them.",
   minutes: 9,
   learningGoals: [
     "4.3.A Represent a given chemical reaction or physical process with a consistent particulate model.",

@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary: "Why does Brazil speak Portuguese? Follow the ships.",
+  summary:
+    "How colonialism, imperialism, and trade shaped the diffusion of cultural practices.",
   minutes: 6,
   learningGoals: [
     "SPS-3.A Explain how historical processes impact current cultural patterns.",

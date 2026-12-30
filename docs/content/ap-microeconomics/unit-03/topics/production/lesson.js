@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary: "Two cooks in a tiny kitchen are a team. Six cooks are a traffic jam.",
+  summary: "How inputs relate to output, and how diminishing marginal returns occur.",
   minutes: 9,
   learningGoals: [
     "PRD-1.A Define total, marginal, and average product, and explain and calculate how output changes as a firm adds an input.",

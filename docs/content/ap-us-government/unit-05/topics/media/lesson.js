@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.12", {
   summary:
-    "The media seldom tell people what to think. They have a great deal to do with what people think about.",
+    "How the media function as a linkage institution and influence the political agenda.",
   minutes: 6,
   learningGoals: ["5.12.A Explain the media’s role as a linkage institution."],
   bigIdea:

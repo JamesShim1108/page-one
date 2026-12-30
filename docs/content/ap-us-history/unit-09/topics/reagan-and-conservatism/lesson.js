@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.2", {
   summary:
-    "“Government is not the solution to our problem,” said the new president in 1981. “Government is the problem.” How much did it shrink?",
+    "How the conservative movement influenced policy under Reagan, and the extent to which it reduced the size of government.",
   minutes: 9,
   goals: [
     "Explain the aims and the main policies of the Reagan years.",

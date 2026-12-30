@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary: "Four ideas under the whole system, and the documents that state them.",
+  summary:
+    "The democratic ideals of the U.S. system, as expressed in the Declaration of Independence and the Constitution.",
   minutes: 8,
   learningGoals: [
     "1.1.A Explain how democratic ideals are reflected in the Declaration of Independence, the U.S. Constitution, and the Gettysburg Address.",

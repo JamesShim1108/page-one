@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "Many offspring with little care, or a few with a lot of care.",
+  summary:
+    "How r-selected and K-selected species differ in reproduction and parental care.",
   minutes: 8,
   learningGoals: ["ERT-3.B Identify differences between K- and r-selected species."],
   bigIdea:

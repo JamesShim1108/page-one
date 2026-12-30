@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary:
-    "Lift a book, and the energy does not vanish. It is stored in the arrangement of the book and Earth.",
+  summary: "How energy is stored in the configuration of a system.",
   minutes: 8,
   learningGoals: ["3.3.A Describe the potential energy of a system."],
   bigIdea:

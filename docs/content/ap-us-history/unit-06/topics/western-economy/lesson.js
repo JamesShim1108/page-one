@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.2", {
   summary:
-    "Farmers on the Plains grew more wheat than ever, and many of them went broke. Machines, railroads, and prices explain why.",
+    "How mechanization, railroads, and falling prices affected farmers, and how farmers organized in response.",
   minutes: 10,
   goals: [
     "Explain how government policy, railroads, and minerals opened the West to settlement and trade.",

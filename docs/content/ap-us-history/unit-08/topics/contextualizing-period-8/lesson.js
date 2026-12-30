@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.1", {
   summary:
-    "In 1945, the United States was the richest and strongest nation on Earth. The next thirty-five years were an argument over how to use that strength, abroad and at home.",
+    "The context for Period 8: American power after 1945, and the debates over its use abroad and at home.",
   minutes: 8,
   goals: [
     "Explain how World War II set up the period that followed.",

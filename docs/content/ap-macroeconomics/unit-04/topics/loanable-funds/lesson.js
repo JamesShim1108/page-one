@@ -2,7 +2,7 @@ import { lesson as build, order, section, sketch, sort, table } from "../../../k
 
 export const lesson = build("4.7", {
   summary:
-    "Savers on one side, borrowers on the other, and one real interest rate between them.",
+    "How the supply of and demand for loanable funds determine the real interest rate.",
   minutes: 10,
   learningGoals: [
     "MKT-4.A Define the loanable funds market.",

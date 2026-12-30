@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.13", {
   summary:
-    "Four in five voters turned out, elections were decided by a hair, and the two parties agreed on more than they admitted. Then farmers started a third one.",
+    "How closely contested elections, patronage, and economic issues shaped Gilded Age politics, and why farmers formed the Populist Party.",
   minutes: 11,
   goals: [
     "Compare the Republican and Democratic parties of the Gilded Age.",

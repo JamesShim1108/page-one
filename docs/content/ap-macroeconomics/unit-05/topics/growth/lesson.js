@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
-  summary:
-    "At 1% a year, incomes double in 70 years. At 7%, in ten. What makes the difference?",
+  summary: "The sources of long-run economic growth, and how growth is measured.",
   minutes: 10,
   learningGoals: [
     "MEA-2.B Define economic growth and what determines it, and calculate per capita GDP and growth.",

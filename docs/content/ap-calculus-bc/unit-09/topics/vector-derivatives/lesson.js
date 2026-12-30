@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.4", {
-  summary:
-    "A vector-valued function is a parametric curve in new clothes. Its derivative is an arrow that points where the path is going.",
+  summary: "How to define and differentiate vector-valued functions.",
   minutes: 6,
   learningGoals: ["CHA-3.H Calculate derivatives of vector-valued functions."],
   bigIdea: "If r(t) = ⟨x(t), y(t)⟩, then r′(t) = ⟨x′(t), y′(t)⟩.",

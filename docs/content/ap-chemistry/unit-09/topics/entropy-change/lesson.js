@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.2", {
-  summary:
-    "Products minus reactants, once more. But this time, elements do not count as zero.",
+  summary: "How to calculate entropy change from standard molar entropies.",
   minutes: 5,
   learningGoals: [
     "9.2.A Calculate the standard entropy change for a chemical or physical process based on the absolute entropies (standard molar entropies) of the species involved in the process.",

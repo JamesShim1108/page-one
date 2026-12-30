@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary:
-    "Setting is more than a place. It is also a set of rules about who may do what.",
+  summary: "How a setting reflects the social and historical values of a work.",
   minutes: 11,
   learningGoals: [
     "2.A (SET-1) Identify and describe specific textual details that convey or reveal a setting.",

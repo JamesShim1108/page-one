@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.8", {
   summary:
-    "Four clauses and two cases that have moved the line between nation and states.",
+    "How constitutional clauses and Supreme Court decisions have changed the balance of power between the nation and the states.",
   minutes: 9,
   learningGoals: [
     "1.8.A Explain how the appropriate balance of power between national and state governments has been interpreted differently over time.",

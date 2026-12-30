@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "Watch one reaction from start to finish, draw three graphs, and look for the straight one.",
+  summary: "How to determine reaction order from graphs of concentration over time.",
   minutes: 9,
   learningGoals: [
     "5.3.A Identify the rate law expression of a chemical reaction using data that show how the concentrations of reaction species change over time.",

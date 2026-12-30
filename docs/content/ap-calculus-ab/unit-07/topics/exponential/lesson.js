@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("7.8", {
   summary:
-    "“The more there is, the faster it grows.” One sentence, one equation, and one function.",
+    "How to model exponential growth and decay with the differential equation dy/dt = ky.",
   minutes: 9,
   learningGoals: [
     "FUN-7.F Interpret the meaning of a differential equation and its variables in context.",

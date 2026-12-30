@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary: "Downhill is free. Uphill costs energy. Very large cargo needs a bag.",
+  summary:
+    "How passive transport, active transport, endocytosis, and exocytosis move materials across membranes.",
   minutes: 6,
   learningGoals: [
     "2.5.A Describe the mechanisms that organisms use to maintain solute and water balance.",

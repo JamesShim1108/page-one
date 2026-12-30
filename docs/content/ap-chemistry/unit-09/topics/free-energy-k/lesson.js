@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.5", {
-  summary: "ΔG° and K are two ways to say the same thing.",
+  summary: "How ΔG° is related to the equilibrium constant.",
   minutes: 7,
   learningGoals: [
     "9.5.A Explain whether a process is thermodynamically favored using the relationships between K, ΔG°, and T.",

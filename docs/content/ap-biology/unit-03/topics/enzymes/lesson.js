@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary:
-    "Your cells do in a thousandth of a second what would take years without help.",
+  summary: "How enzymes lower activation energy and speed up biological reactions.",
   minutes: 6,
   learningGoals: ["3.1.A Explain how enzymes affect the rate of biological reactions."],
   bigIdea:

@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.12", {
   summary:
-    "The same Court, and the same clause, have both denied rights and protected them.",
+    "How the Supreme Court has both restricted and protected the rights of minority groups.",
   minutes: 7,
   learningGoals: [
     "3.12.A Explain how the government has at times restricted, and at other times protected, the civil rights of minority groups.",

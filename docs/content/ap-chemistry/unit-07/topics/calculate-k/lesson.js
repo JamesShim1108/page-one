@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.4", {
   summary:
-    "Measure what is in the flask at equilibrium, put it into the expression, and you have K.",
+    "How to calculate an equilibrium constant from measured concentrations or pressures.",
   minutes: 7,
   learningGoals: [
     "7.4.A Calculate Kc or Kp based on experimental observations of concentrations or pressures at equilibrium.",

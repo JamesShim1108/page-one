@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary:
-    "For one special kind of reaction, you may take the rate law straight from the equation.",
+  summary: "How to write the rate law of an elementary reaction from its equation.",
   minutes: 5,
   learningGoals: [
     "5.4.A Represent an elementary reaction as a rate law expression using stoichiometry.",

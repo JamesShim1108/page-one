@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "One curve shows what an economy can do, what it is wasting, and what each choice costs.",
+    "How the production possibilities curve represents scarcity, efficiency, and opportunity cost.",
   minutes: 10,
   learningGoals: [
     "MOD-1.B Define the PPC, use it to explain opportunity cost, efficiency, and growth, and calculate opportunity cost from a graph or a table.",

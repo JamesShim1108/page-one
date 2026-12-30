@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary: "Two events are independent if news about one is no news about the other.",
+  summary:
+    "How to determine whether events are independent, and how to find the probability of a union.",
   minutes: 8,
   learningGoals: [
     "2.7.A Calculate probabilities for independent events and for the union of two events.",

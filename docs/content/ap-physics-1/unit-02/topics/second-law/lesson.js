@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary: "Add the forces, divide by the mass, and you know how the motion changes.",
+  summary: "How Newton’s second law relates net force, mass, and acceleration.",
   minutes: 11,
   learningGoals: [
     "2.5.A Describe the conditions under which a system’s velocity changes, and find its acceleration.",

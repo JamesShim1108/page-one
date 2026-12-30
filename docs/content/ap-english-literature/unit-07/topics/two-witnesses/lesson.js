@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("7.4", {
   summary:
-    "The doctor says that nothing is the matter. The patient writes down what he says. Whose story are you reading?",
+    "How to support an interpretation of an ambiguous text, examined in a story by Gilman.",
   minutes: 9,
   learningGoals: [
     "4.D (NAR-1) Explain how a narrator’s reliability affects a narrative.",
