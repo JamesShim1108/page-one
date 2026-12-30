@@ -142,7 +142,7 @@ export const bank = build("2.6", [
       ["Slowing down as it moves down", null],
       [
         "Moving down at a constant speed",
-        "Then the scale would read exactly your weight.",
+        "Then the scale would read exactly the person’s weight.",
       ],
       ["Falling freely", "Then the scale would read zero."],
       [

@@ -74,7 +74,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "X = 3.0/10.0 = 0.30, and 0.30 × 5.0 = 1.5 atm.",
-    "A mole fraction compares one part with the entire rather than with the other part.",
+    "A mole fraction compares one part with the whole rather than with the other part.",
   ),
   question(
     "relationships",

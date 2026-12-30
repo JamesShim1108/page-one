@@ -28,7 +28,7 @@ export const bank = build("1.6", [
     ],
     "A",
     "Each piece of data stands for one country.",
-    "Consider the units with colors rather than at how much the map covers.",
+    "Consider the units with colors rather than how much the map covers.",
   ),
   question(
     "four-scales",

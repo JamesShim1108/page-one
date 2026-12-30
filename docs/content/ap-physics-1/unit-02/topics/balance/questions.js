@@ -30,7 +30,7 @@ export const bank = build("2.4", [
     [
       ["45 N", "This multiplies mass and velocity. That is not a force."],
       ["300 N", "This is the weight of the box."],
-      ["0 N", "Then the box would speed up under your push."],
+      ["0 N", "Then the box would speed up under the worker’s push."],
       ["90 N", null],
     ],
     "B",

@@ -72,7 +72,7 @@ export const bank = build("3.1", [
     ],
     "D",
     "Species B uses four types of food, and no single one constitutes more than 32 percent.",
-    "Consider how the diet is spread out, not at any one food.",
+    "Consider how the diet is distributed, not any one food.",
     birds,
   ),
   question(

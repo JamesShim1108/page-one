@@ -209,7 +209,7 @@ export const bank = build("8.3", [
         "This discards what is interesting.",
       ],
       [
-        "List as many meanings as you can think of, one after another.",
+        "List as many meanings as possible, one after another.",
         "A list gives the reader no direction.",
       ],
       [

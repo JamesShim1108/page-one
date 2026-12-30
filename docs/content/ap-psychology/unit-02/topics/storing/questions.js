@@ -116,7 +116,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "Infantile amnesia is normal and is linked to the development of the brain and of language.",
-    "No one was injured. This occurs to nearly everyone.",
+    "No one was injured. This happens to nearly everyone.",
   ),
   question(
     "rehearsal",

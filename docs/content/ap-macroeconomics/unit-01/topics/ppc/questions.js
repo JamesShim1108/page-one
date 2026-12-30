@@ -46,14 +46,14 @@ export const bank = build("1.2", [
     "easy",
     "Dana has a free evening and could work and earn $60, attend a concert valued at $45, or remain at home, which is valued at $20. Dana attends the concert. What is its opportunity cost?",
     [
-      ["$45", "This is the value of what you chose."],
+      ["$45", "This is the value of what Dana chose."],
       ["$60", null],
-      ["$20", "This is the third best choice. Take the best one that you gave up."],
-      ["$80", "You could do only one of the other two, so do not add them."],
+      ["$20", "This is the third best choice. Use the best option that was given up."],
+      ["$80", "Only one of the other two was possible, so do not add them."],
     ],
     "D",
     "The opportunity cost is the value of the next best choice, which was to work.",
-    "Which choice would you have made if there were no concert?",
+    "Which option would Dana have chosen if there were no concert?",
   ),
   question(
     "points",

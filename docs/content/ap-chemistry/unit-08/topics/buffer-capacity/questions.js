@@ -81,7 +81,7 @@ export const bank = build("8.10", [
     ],
     "D",
     "The ratio is the same, but both concentrations are halved.",
-    "Consider the ratio, and then at the amounts.",
+    "Consider the ratio, and then the amounts.",
   ),
   question(
     "amount",

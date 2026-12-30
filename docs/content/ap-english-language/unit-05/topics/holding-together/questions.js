@@ -126,7 +126,7 @@ export const bank = build("5.2", [
     ],
     "D",
     "The same opening word tells the listener that another example of the same mistake is on its way.",
-    "Consider the first word of each sentence and at what follows it.",
+    "Consider the first word of each sentence and what follows it.",
     war,
   ),
   question(

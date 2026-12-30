@@ -119,8 +119,8 @@ export const bank = build("1.5", [
       ["$6", "This omits the pay."],
     ],
     "A",
-    "You give up $80 of pay and $6 for the bus.",
-    "List everything that changes if you go.",
+    "Lee gives up $80 of pay and $6 for the bus.",
+    "List everything that changes if Lee goes.",
   ),
   question(
     "choose",

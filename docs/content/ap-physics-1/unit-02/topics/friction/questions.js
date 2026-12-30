@@ -45,18 +45,18 @@ export const bank = build("2.7", [
     [
       ["Static friction from the ground", null],
       [
-        "The force of your leg muscles on your body",
-        "This force is internal. Only an external force can speed you up.",
+        "The force of the leg muscles on the body",
+        "This force is internal. Only an external force can accelerate the person.",
       ],
       ["The normal force from the ground", "On level ground it points straight up."],
       [
         "Kinetic friction from the ground",
-        "Your shoe does not slide on the ground while it pushes.",
+        "The shoe does not slide on the ground while it pushes.",
       ],
     ],
     "D",
-    "Your shoe pushes the ground backward, and static friction from the ground pushes your shoe forward.",
-    "Does the bottom of your shoe slide?",
+    "The shoe pushes the ground backward, and static friction from the ground pushes the shoe forward.",
+    "Does the bottom of the shoe slide?",
   ),
   question(
     "ramp",

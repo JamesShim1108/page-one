@@ -90,7 +90,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "One O₂ is left in the After box, and no H₂ is left. Therefore, there was more O₂ than the reaction needed.",
-    "Consider what is left at the end rather than at which one there was more of at the start.",
+    "Consider what is left at the end rather than which one was more abundant at the start.",
     box,
   ),
   question(

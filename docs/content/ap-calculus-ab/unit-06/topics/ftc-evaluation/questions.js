@@ -92,7 +92,7 @@ export const bank = build("6.7", [
     ],
     "A",
     "1/x² has a vertical asymptote at x = 0, which is inside [−1, 1], so the theorem does not apply.",
-    "The same function can be fine on one interval rather than on another. Check the interval.",
+    "The theorem may apply to a function on one interval but not on another. Check the interval.",
   ),
   question(
     "the-theorem",

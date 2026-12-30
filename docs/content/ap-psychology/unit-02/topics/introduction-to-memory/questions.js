@@ -85,7 +85,7 @@ export const bank = build("2.3", [
       ["Semantic memory", "This holds facts in long-term memory."],
     ],
     "B",
-    "Echoic memory keeps sounds for a few seconds, long enough for you to go back to what you heard.",
+    "Echoic memory keeps sounds for a few seconds, long enough for Maya to return to what she heard.",
     "Both are sensory memories. Echo is for sound, and icon is for images.",
   ),
   question(

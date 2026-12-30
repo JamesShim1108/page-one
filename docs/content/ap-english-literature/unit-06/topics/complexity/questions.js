@@ -34,20 +34,20 @@ export const bank = build("6.5", [
     "easy",
     "The literary argument question on the exam provides a prompt but no passage. What must the student supply?",
     [
-      ["a printed copy of the novel or the play", "You may not bring one."],
+      ["a printed copy of the novel or the play", "Students may not bring one."],
       [
-        "a list of quotations that you have learned by heart",
+        "a list of quotations that the student has memorized",
         "Exact quotations help but are not needed.",
       ],
       [
-        "the name of the critic whom you agree with most, and of the book he wrote",
-        "You do not need a critic.",
+        "the name of the critic whom the student most agrees with, and of the book he wrote",
+        "A critic is not required.",
       ],
-      ["a longer work that you know well enough to discuss in detail", null],
+      ["a longer work that the student knows well enough to discuss in detail", null],
     ],
     "A",
     "You may refer to scenes, choices, and turning points in your own words. What matters is that they are specific and that you explain them.",
-    "What will you have in your head when you open the booklet?",
+    "What must a student already know before opening the booklet?",
   ),
   question(
     "choose",
@@ -186,10 +186,7 @@ export const bank = build("6.5", [
     "medium",
     "A student has written a page on The Great Gatsby that only summarizes the plot. What is the most efficient way to improve it?",
     [
-      [
-        "After each event, add a sentence that says what it shows about your claim.",
-        null,
-      ],
+      ["After each event, add a sentence that says what it shows about the claim.", null],
       [
         "Cross out the title of the novel and begin again with a different work.",
         "There is no time, and the habit would remain.",

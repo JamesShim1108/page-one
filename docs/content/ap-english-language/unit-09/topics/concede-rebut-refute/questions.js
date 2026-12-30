@@ -188,11 +188,11 @@ export const bank = build("9.1", [
     [
       ["Grant it, and explain why sleep matters more or how lights could help.", null],
       [
-        "Leave the point out, because it does not help your side of the question.",
+        "Leave the point out, because it does not help the writer’s side of the question.",
         "Many readers will think of it themselves.",
       ],
       [
-        "Change your thesis, because an argument with one weakness has already failed.",
+        "Change the thesis, because an argument with one weakness has already failed.",
         "Most good positions have costs.",
       ],
       [
@@ -202,7 +202,7 @@ export const bank = build("9.1", [
     ],
     "D",
     "When a critic is right about a fact, concede the fact and argue about what it is worth.",
-    "Can you win by denying something that everyone can see?",
+    "Can a writer win by denying something that everyone can see?",
   ),
   question(
     "credit",

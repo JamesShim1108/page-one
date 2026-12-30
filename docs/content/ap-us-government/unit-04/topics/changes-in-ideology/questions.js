@@ -46,7 +46,7 @@ export const bank = build("4.3", [
       ["A shared experience when a group is young", null],
       ["Reaching the age of retirement", "This is a stage of life."],
       ["Having children and paying for school", "This is a stage of life."],
-      ["Moving from one state to another", "This occurs to single people at any age."],
+      ["Moving from one state to another", "This applies to single people at any age."],
     ],
     "B",
     "Large events mark the people who are forming their views at the time.",

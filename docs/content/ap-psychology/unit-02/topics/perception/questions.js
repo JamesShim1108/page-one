@@ -125,10 +125,7 @@ export const bank = build("2.1", [
         "Relative size",
         "This cue uses size to judge distance. The question is why the bus’s size seems not to change.",
       ],
-      [
-        "Change blindness",
-        "You can see the bus perfectly well, and it has not been altered.",
-      ],
+      ["Change blindness", "The bus is fully visible, and it has not been altered."],
       ["Apparent movement", "The bus is actually moving."],
       ["Perceptual constancy", null],
     ],

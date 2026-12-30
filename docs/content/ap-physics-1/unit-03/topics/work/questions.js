@@ -121,7 +121,7 @@ export const bank = build("3.2", [
     [
       [
         "Positive, because the book gains height",
-        "Your work is positive. The net work includes the work of gravity.",
+        "The student’s work is positive. The net work includes the work of gravity.",
       ],
       ["Zero, because the kinetic energy does not change", null],
       [
@@ -130,11 +130,11 @@ export const bank = build("3.2", [
       ],
       [
         "Negative, because gravity acts against the motion",
-        "Gravity does negative work, but you do just as much positive work.",
+        "Gravity does negative work, but the student does just as much positive work.",
       ],
     ],
     "A",
-    "W_net = ΔK = 0. Your positive work and the negative work of gravity cancel.",
+    "W_net = ΔK = 0. The student’s positive work and the negative work of gravity cancel.",
     "Which change does the net work equal?",
   ),
   question(

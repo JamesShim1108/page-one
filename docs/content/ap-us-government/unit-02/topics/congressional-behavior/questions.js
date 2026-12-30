@@ -150,7 +150,7 @@ export const bank = build("2.3", [
     ],
     "D",
     "The two branches are held by different parties, and the president’s time is almost up.",
-    "Consider who controls what, and at the calendar.",
+    "Consider who controls what, and the election calendar.",
   ),
   question(
     "models",

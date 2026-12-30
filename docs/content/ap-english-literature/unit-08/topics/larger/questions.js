@@ -193,11 +193,11 @@ export const bank = build("8.5", [
         "This is almost never enough.",
       ],
       [
-        "Cross out your essay and argue that the poem is hopeless.",
+        "Cross out the essay and argue that the poem is hopeless.",
         "There may be a better way.",
       ],
       [
-        "Hope that your reader will not notice the last word of the poem.",
+        "Hope that the reader will not notice the last word of the poem.",
         "The last word is the first thing a reader will think of.",
       ],
     ],

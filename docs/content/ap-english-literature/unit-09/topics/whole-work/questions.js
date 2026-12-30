@@ -11,16 +11,19 @@ export const bank = build("9.5", [
     "The literary argument question often asks students to connect one part of a work to “the work as a whole.” What does this mean?",
     [
       [
-        "You should tell the whole of the story, so that nothing will be left out.",
+        "Students should tell the whole of the story, so that nothing will be left out.",
         "This would be a summary.",
       ],
-      ["You should say how the part helps the entire work to mean what it means.", null],
       [
-        "You should write about every one of the characters at least once.",
+        "Students should say how the part helps the entire work to mean what it means.",
+        null,
+      ],
+      [
+        "Students should write about every one of the characters at least once.",
         "This would leave no time for ideas.",
       ],
       [
-        "You should give the number of chapters or acts that the work contains.",
+        "Students should give the number of chapters or acts that the work contains.",
         "This is a fact with no use here.",
       ],
     ],
@@ -63,15 +66,15 @@ export const bank = build("9.5", [
         null,
       ],
       [
-        "to write the introduction as quickly as you can, before you have time to worry",
+        "to write the introduction as quickly as possible, before there is time to worry",
         "You may find yourself with an introduction to another essay.",
       ],
       [
-        "to count the lines in the booklet and work out how many you will fill",
+        "to count the lines in the booklet and work out how many to fill",
         "The number of lines is not a goal.",
       ],
       [
-        "to copy out the whole question, so that you will not forget what it says",
+        "to copy out the whole question, so as not to forget what it says",
         "It is printed in front of you.",
       ],
     ],
@@ -142,7 +145,7 @@ export const bank = build("9.5", [
     "Halfway through the literary argument essay, a student cannot recall the name of a minor character. What should the student do?",
     [
       [
-        "Leave the scene out, even if it is the best evidence that you have, and find another scene in which you can remember everyone’s name.",
+        "Leave the scene out, even if it is the best evidence available, and find another scene in which every name is remembered.",
         "The scene matters more than the name.",
       ],
       [
@@ -150,8 +153,8 @@ export const bank = build("9.5", [
         null,
       ],
       [
-        "Stop writing, and think about the name until it comes back to you.",
-        "You do not have the time.",
+        "Stop writing, and think about the name until it comes back.",
+        "There is not enough time.",
       ],
       [
         "Make up a name that sounds right, and hope that the reader will not know.",
@@ -251,7 +254,7 @@ export const bank = build("9.5", [
     "A student has three minutes remaining, and the essay has no conclusion. What is the best course of action?",
     [
       [
-        "Write “The End,” so that the reader will know that you have finished.",
+        "Write “The End,” so that the reader will know that the essay is finished.",
         "This adds nothing.",
       ],
       [
@@ -259,16 +262,16 @@ export const bank = build("9.5", [
         "The reader has already read it.",
       ],
       [
-        "Begin a new body paragraph on a scene that you have not mentioned yet.",
-        "You will not be able to finish it.",
+        "Begin a new body paragraph on a scene that has not been mentioned yet.",
+        "There is not enough time to finish it.",
       ],
       [
-        "Write one sentence that says what your last piece of evidence means for the whole work.",
+        "Write one sentence that says what the last piece of evidence means for the whole work.",
         null,
       ],
     ],
     "A",
     "No point on the rubric is for a conclusion as such. One good sentence about the entire work can strengthen the line of reasoning.",
-    "What is the most useful sentence that you could add?",
+    "What is the most useful sentence that could be added?",
   ),
 ]);

@@ -38,9 +38,12 @@ export const bank = build("2.5", [
     "A 10 kg box is on a level floor. A downward force of 30 N is applied to it, and it remains at rest. What is the normal force on the box?",
     [
       ["130 N", null],
-      ["70 N", "This would be correct if you pulled up with 30 N."],
-      ["30 N", "This is only your push."],
-      ["100 N", "This is the weight alone. The floor also has to balance your push."],
+      ["70 N", "This would be correct if the applied force were 30 N upward."],
+      ["30 N", "This is only the applied force."],
+      [
+        "100 N",
+        "This is the weight alone. The floor also has to balance the applied force.",
+      ],
     ],
     "D",
     "The vertical forces balance: F_N = 100 + 30 = 130 N.",
@@ -52,7 +55,7 @@ export const bank = build("2.5", [
     "medium",
     "A 2 kg block and a 6 kg block touch each other on a smooth table. A 16 N force pushes the 2 kg block toward the 6 kg block, and both move. What force does the 2 kg block exert on the 6 kg block?",
     [
-      ["16 N", "Part of your push goes into speeding up the 2 kg block."],
+      ["16 N", "Part of the applied force accelerates the 2 kg block."],
       ["4 N", "This is the net force on the 2 kg block."],
       ["12 N", null],
       ["8 N", "This shares the push equally, but the masses are not equal."],

@@ -37,7 +37,7 @@ export const bank = build("4.7", [
     "easy",
     "In Mg + Cl₂ → MgCl₂, what happens to magnesium?",
     [
-      ["It gains electrons and is reduced.", "This occurs to chlorine."],
+      ["It gains electrons and is reduced.", "This is what happens to chlorine."],
       ["It gains electrons and is oxidized.", "Oxidation is a loss of electrons."],
       ["It loses electrons and is oxidized.", null],
       ["It loses electrons and is reduced.", "Reduction is a gain of electrons."],

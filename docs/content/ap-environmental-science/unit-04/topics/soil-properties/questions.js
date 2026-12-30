@@ -47,7 +47,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "Large particles leave large pores, so sandy soil has a high permeability.",
-    "Consider the size of each space rather than at the number of spaces.",
+    "Consider the size of each space rather than the number of spaces.",
   ),
   question(
     "texture",

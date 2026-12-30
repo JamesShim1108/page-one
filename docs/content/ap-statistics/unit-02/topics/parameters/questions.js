@@ -75,11 +75,11 @@ export const bank = build("2.9", [
     [
       ["$2", "This is the mean amount won before the cost."],
       ["−$1", null],
-      ["$7", "This is the gain when you win."],
-      ["−$3", "This is the gain when you lose."],
+      ["$7", "This is the gain when the player wins."],
+      ["−$3", "This is the gain when the player loses."],
     ],
     "A",
-    "10(0.2) + 0(0.8) − 3 = −1. Over many games, you lose about $1 a game.",
+    "10(0.2) + 0(0.8) − 3 = −1. Over many games, the player loses about $1 per game.",
     "Find the mean amount won, and then take away the cost.",
   ),
   question(

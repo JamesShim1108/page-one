@@ -102,7 +102,7 @@ export const bank = build("1.2", [
     [
       [
         "45 km/h",
-        "This is the average of the two speeds, but you spent twice as long at the slower one.",
+        "This is the average of the two speeds, but the car spent twice as long at the slower one.",
       ],
       ["40 km/h", null],
       ["90 km/h", "This adds the speeds. The average must lie between them."],
