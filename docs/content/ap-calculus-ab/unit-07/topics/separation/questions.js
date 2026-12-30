@@ -70,7 +70,7 @@ export const bank = build("7.6", [
       ],
     ],
     "A",
-    "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+    "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. Therefore, |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
     "Where does the constant go when you raise e to both sides?",
   ),
   question(
@@ -85,7 +85,7 @@ export const bank = build("7.6", [
       ["y = −1/(sin x + C)", null],
     ],
     "C",
-    "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C).",
+    "y⁻² dy = cos x dx gives −1/y = sin x + C. Therefore, y = −1/(sin x + C).",
     "What is the integral of y⁻²? Watch the sign.",
   ),
   question(
@@ -133,7 +133,7 @@ export const bank = build("7.6", [
       ["y = ln x + C", "This omits the 1 + y²."],
     ],
     "C",
-    "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+    "dy/(1 + y²) = dx/x gives arctan y = ln x + C. Therefore, y = tan(ln x + C).",
     "Which function has the derivative 1/(1 + y²)?",
   ),
 ]);

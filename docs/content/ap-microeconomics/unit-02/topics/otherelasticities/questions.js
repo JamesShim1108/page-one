@@ -41,7 +41,7 @@ export const bank = build("2.5", [
       ["Substitutes", null],
     ],
     "B",
-    "When one gets more expensive, people buy more of the other.",
+    "When one becomes more expensive, people buy more of the other.",
     "What does the plus sign say?",
   ),
   question(
@@ -53,7 +53,7 @@ export const bank = build("2.5", [
       ["Sugar", null],
       ["Instant soup", "Its sales did not react to the price of coffee."],
       ["Theater tickets", "Consider the last column."],
-      ["Tea", "Its sales rose when coffee got more expensive."],
+      ["Tea", "Its sales rose when coffee became more expensive."],
     ],
     "D",
     "Its cross-price elasticity is −3 ÷ 10 = −0.3.",
@@ -73,7 +73,7 @@ export const bank = build("2.5", [
     ],
     "D",
     "9 ÷ 5 = 1.8, so theater tickets are a normal good and may be called a luxury.",
-    "The change in quantity goes on top.",
+    "The change in quantity belongs in the numerator.",
     survey,
   ),
   question(
@@ -82,7 +82,7 @@ export const bank = build("2.5", [
     "medium",
     "A recession is expected to cut incomes. Which good should a store order more of?",
     [
-      ["Tea", "Its sales fall a little when incomes fall."],
+      ["Tea", "Its sales fall slightly when incomes fall."],
       ["Sugar", "Its sales do not depend on income here."],
       ["Theater tickets", "Their sales would fall the most."],
       ["Instant soup", null],

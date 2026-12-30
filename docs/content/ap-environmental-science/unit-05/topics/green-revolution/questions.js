@@ -106,7 +106,7 @@ export const bank = build("5.3", [
         "It rose by 0.2 tons, compared with 0.9 in the earlier period.",
       ],
       ["Less water was used for irrigation.", "It rose from 90 to 120 km³."],
-      ["Yield fell while fertilizer rose.", "Yield rose a little, from 2.8 to 3.0."],
+      ["Yield fell while fertilizer rose.", "Yield rose slightly, from 2.8 to 3.0."],
       ["Fertilizer rose a great deal, but yield rose only a little.", null],
     ],
     "A",

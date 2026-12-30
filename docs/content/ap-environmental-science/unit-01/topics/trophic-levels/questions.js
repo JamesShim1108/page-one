@@ -103,7 +103,7 @@ export const bank = build("1.9", [
       ],
     ],
     "D",
-    "Fungi and bacteria break down complex molecules, and producers can absorb what they release.",
+    "Fungi and bacteria decompose complex molecules, and producers can absorb what they release.",
     "“Break down” does not mean “destroy.” Every atom is still there.",
   ),
   question(

@@ -158,7 +158,7 @@ export const bank = build("4.5", [
       ["Social-cognitive theory", null],
       [
         "Humanistic theory",
-        "It would look at whether she is accepted without conditions.",
+        "It would examine whether she is accepted without conditions.",
       ],
     ],
     "A",

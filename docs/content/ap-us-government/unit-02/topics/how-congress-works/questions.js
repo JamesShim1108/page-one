@@ -49,7 +49,7 @@ export const bank = build("2.2", [
       ["They pass both chambers in a few weeks.", "Only a small share pass at all."],
     ],
     "B",
-    "Committees choose which bills will get a hearing.",
+    "Committees choose which bills will receive a hearing.",
     "Consider the first place that a bill goes.",
   ),
   question(
@@ -131,7 +131,7 @@ export const bank = build("2.2", [
       ["The majority chooses the Speaker and the committee chairs.", null],
     ],
     "A",
-    "Those leaders decide which bills get a hearing and a vote.",
+    "Those leaders decide which bills receive a hearing and a vote.",
     "Consider who controls the agenda.",
   ),
   question(

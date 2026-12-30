@@ -107,7 +107,7 @@ export const bank = build("9.8", [
     [
       ["Toward half-cell 2, where Ag⁺ is used up", "Positive ions move there."],
       ["Toward half-cell 1, where Ni²⁺ forms", null],
-      ["They do not move.", "Then charge would build up."],
+      ["They do not move.", "Then charge would accumulate."],
       ["Toward both equally", "The two types of ions go in opposite directions."],
     ],
     "A",

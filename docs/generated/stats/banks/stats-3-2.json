@@ -501,15 +501,15 @@
         "0.90"
       ],
       "correctAnswer": 2,
-      "explanation": "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the safe guess when you plan a survey.",
+      "explanation": "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the conservative choice when you plan a survey.",
       "choiceExplanations": [
         "p(1 − p) is 0.09.",
         "p(1 − p) is 0.21.",
-        "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the safe guess when you plan a survey.",
+        "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the conservative choice when you plan a survey.",
         "p(1 − p) is 0.09, the same as for 0.10."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Try p(1 − p) for each one.",
+      "distinguisher": "Test p(1 − p) for each one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

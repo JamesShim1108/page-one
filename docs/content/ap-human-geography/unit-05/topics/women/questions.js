@@ -42,7 +42,7 @@ export const bank = build("5.12", [
       ["They cannot own or inherit the land they work", null],
     ],
     "C",
-    "Without land in her own name, a farmer may not be able to get a loan.",
+    "Without land in her own name, a farmer may not be able to obtain a loan.",
     "What would a bank ask for before lending money?",
   ),
   question(
@@ -61,7 +61,7 @@ export const bank = build("5.12", [
     ],
     "B",
     "The type of production affects who does what. Women may move into processing, packing, or unpaid work.",
-    "Who usually gets the training and the loan for a tractor?",
+    "Who usually receives the training and the loan for a tractor?",
   ),
   question(
     "barriers",

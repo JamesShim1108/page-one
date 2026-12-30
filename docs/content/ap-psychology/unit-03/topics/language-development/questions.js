@@ -29,7 +29,7 @@ export const bank = build("3.5", [
     ],
     "B",
     "A morpheme is the smallest part of language that carries meaning, such as “un-” or “cat.”",
-    "Morpheme goes with meaning. Phoneme goes with sound, as in “phone.”",
+    "Morpheme corresponds to meaning. Phoneme corresponds to sound, as in “phone.”",
   ),
   question(
     "stages",

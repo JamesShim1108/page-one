@@ -168,7 +168,7 @@ export const items = [
     acceptedAnswers: ["2.5", "5/2"],
     compute: "R(5, 2)",
     explanation:
-      "The mixture has 0.15(40) = 6 grams of salt. Adding x grams changes both the salt and the total: 6 + x = 0.20(40 + x). So 0.8x = 2, and x = 2.5.",
+      "The mixture has 0.15(40) = 6 grams of salt. Adding x grams changes both the salt and the total: 6 + x = 0.20(40 + x). Therefore, 0.8x = 2, and x = 2.5.",
   }),
   typed("016", "one-variable-data", "medium", {
     stem: "The mean of a list of 9 numbers is 20. Each number in the list is multiplied by 3, and then 4 is added to each result. What is the mean of the new list?",
@@ -371,7 +371,7 @@ export const items = [
     stem: "Which expression is equivalent to (x + 5)(x − 2)?",
     options: [
       ["x² − 10", "This omits the two middle terms."],
-      ["x² − 3x − 10", "The middle terms are −2x and +5x, which add up to +3x."],
+      ["x² − 3x − 10", "The middle terms are −2x and +5x, which total +3x."],
       ["x² + 7x − 10", "This adds 5 and 2, but the 2 is negative."],
       ["x² + 3x − 10", null],
     ],
@@ -506,7 +506,7 @@ export const items = [
     acceptedAnswers: ["3/4", "6/8", ".75", "0.75"],
     compute: "R(3, 4)",
     explanation:
-      "BC is opposite angle A, and AC is adjacent to it. So tan A = 6/8 = 3/4.",
+      "BC is opposite angle A, and AC is adjacent to it. Therefore, tan A = 6/8 = 3/4.",
   }),
   typed("038", "right-triangles-trig", "medium", {
     stem: "In right triangle ABC, angle C is the right angle, sin A = 8/17, and BC = 24. What is the length of AC?",

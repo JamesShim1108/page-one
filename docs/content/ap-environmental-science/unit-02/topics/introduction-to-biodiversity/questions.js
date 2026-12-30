@@ -160,7 +160,7 @@ export const bank = build("2.1", [
       ],
       [
         "Feed the bobcats on each side of the road",
-        "Food may keep them alive, but the two groups would still be cut off from each other.",
+        "Food may keep them alive, but the two groups would still be isolated from each other.",
       ],
       [
         "Move all of the bobcats to the smaller side of the forest",

@@ -161,7 +161,7 @@ export const bank = build("5.4", [
       ],
     ],
     "C",
-    "The first revolution began farming. The second used machines, new rotations, and better breeding to get more from it.",
+    "The first revolution began farming. The second used machines, new rotations, and better breeding to obtain more from it.",
     "One of them began something. What did the other one do?",
   ),
 ]);

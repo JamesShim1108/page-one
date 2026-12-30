@@ -90,7 +90,7 @@ export const bank = build("2.7", [
     [
       ["0", "The numerator approaches 0, but the denominator does as well."],
       ["1", "This is ln e, the value being subtracted."],
-      ["e", "The derivative of ln x is 1/x, so the input goes in the denominator."],
+      ["e", "The derivative of ln x is 1/x, so the input belongs in the denominator."],
       ["1/e", null],
     ],
     "C",

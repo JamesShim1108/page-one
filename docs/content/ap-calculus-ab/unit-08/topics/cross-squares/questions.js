@@ -69,7 +69,7 @@ export const bank = build("8.7", [
     [
       [
         "∫[0, 2] (2x − x²) dx",
-        "This adds up the sides of the squares rather than their areas.",
+        "This sums the sides of the squares rather than their areas.",
       ],
       [
         "∫[0, 2] ((2x)² − (x²)²) dx",
@@ -104,7 +104,7 @@ export const bank = build("8.7", [
     "The base of a solid is the region bounded by y = x², y = 4, and the y-axis, with x ≥ 0. Cross sections perpendicular to the y-axis are squares. What is its volume?",
     [
       ["256/15", "This is for squares perpendicular to the x-axis."],
-      ["16/3", "This adds up the sides, √y, and does not square them."],
+      ["16/3", "This sums the sides, √y, and does not square them."],
       ["8", null],
       ["32/3", "The side of each square is √y rather than 2√y."],
     ],

@@ -91,7 +91,7 @@ export const bank = build("8.2", [
     "Which is the displacement of the particle with v(t) = 2t − 6 from t = 0 to t = 5?",
     [
       ["13", "This is the total distance."],
-      ["5", "The particle ends up behind where it started, so the sign is negative."],
+      ["5", "The particle finishes behind where it started, so the sign is negative."],
       ["4", "This is the change from t = 3 to t = 5."],
       ["−5", null],
     ],

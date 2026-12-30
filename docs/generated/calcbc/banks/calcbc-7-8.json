@@ -302,7 +302,7 @@
         "The rate is positive, so y grows."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The starting value goes in front, and k goes in the exponent.",
+      "distinguisher": "The starting value is the leading factor, and k belongs in the exponent.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -444,11 +444,11 @@
         "It approaches 70."
       ],
       "correctAnswer": 1,
-      "explanation": "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term goes to zero.",
+      "explanation": "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term approaches zero.",
       "choiceExplanations": [
         "At H = 0, the tea would be colder than the room, and dH/dt would be positive.",
-        "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term goes to zero.",
-        "The rate goes to zero as H nears 20.",
+        "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term approaches zero.",
+        "The rate approaches zero as H nears 20.",
         "This is the difference at the start."
       ],
       "nearMissIndex": 2,

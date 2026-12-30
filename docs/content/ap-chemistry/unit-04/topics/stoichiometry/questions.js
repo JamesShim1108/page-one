@@ -34,7 +34,7 @@ export const bank = build("4.5", [
       ["The reactant that is left at the end", "This is the reactant in excess."],
     ],
     "B",
-    "When one reactant runs out, no more product can form.",
+    "When one reactant is depleted, no more product can form.",
     "It “limits” the product because the reaction stops when it is gone.",
   ),
   question(
@@ -50,7 +50,7 @@ export const bank = build("4.5", [
     ],
     "A",
     "(15.0 ÷ 20.0) × 100% = 75.0%.",
-    "What you got goes on top. What you expected goes on the bottom.",
+    "The amount obtained belongs in the numerator. The amount expected belongs in the denominator.",
   ),
   question(
     "through-moles",

@@ -292,7 +292,7 @@ export const items = [
     options: [
       [
         "0.95",
-        "This is the share of the people without the condition who get a correct result.",
+        "This is the share of the people without the condition who receive a correct result.",
       ],
       ["0.29", null],
       ["0.05", "This is the rate of mistakes among people without the condition."],
@@ -307,14 +307,14 @@ export const items = [
       choicePoints: { A: [95], B: [29], C: [5], D: [2] },
     },
     explanation:
-      "Of the 400 people, 8 have the condition, and all 8 test positive. Of the other 392, 5% is about 20, and these also test positive. So about 8 of 28 positive results are correct, and 8/28 is about 0.29.",
+      "Of the 400 people, 8 have the condition, and all 8 test positive. Of the other 392, 5% is about 20, and these also test positive. Therefore, about 8 of 28 positive results are correct, and 8/28 is about 0.29.",
   }),
   typed("015", "probability", "hard", {
     stem: "At a school, 60% of the students are juniors and the rest are seniors. Of the juniors, 25% have a job. Of the seniors, 45% have a job. If one of the students who have a job is selected at random, what is the probability that the student is a senior?",
     acceptedAnswers: ["6/11", ".5454", ".5455", "0.545"],
     compute: "R(40 * 45, 40 * 45 + 60 * 25)",
     explanation:
-      "Imagine 100 students. Of 60 juniors, 15 have a job. Of 40 seniors, 18 have a job. So 18 of the 33 students with a job are seniors, and 18/33 = 6/11.",
+      "Imagine 100 students. Of 60 juniors, 15 have a job. Of 40 seniors, 18 have a job. Therefore, 18 of the 33 students with a job are seniors, and 18/33 = 6/11.",
   }),
 
   // ---------- Inference ----------

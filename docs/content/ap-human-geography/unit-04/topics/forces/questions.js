@@ -134,7 +134,7 @@ export const bank = build("4.10", [
       ["A stronger sense of a shared culture", "This is a result of centripetal forces."],
     ],
     "D",
-    "If a group feels left out, it may turn to its own identity and leaders.",
+    "If a group feels excluded, it may turn to its own identity and leaders.",
     "What might people do if they no longer feel that they belong?",
   ),
   question(

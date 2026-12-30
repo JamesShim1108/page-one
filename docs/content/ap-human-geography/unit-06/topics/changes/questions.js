@@ -19,7 +19,7 @@ export const bank = build("6.10", [
       ["Setting aside land for a new railway", "This is not related."],
     ],
     "A",
-    "Maps from the 1930s marked many Black neighborhoods in red. Families there could not get loans to buy or repair homes.",
+    "Maps from the 1930s marked many Black neighborhoods in red. Families there could not obtain loans to buy or repair homes.",
     "Who drew the lines, and what did they then refuse to do?",
   ),
   question(

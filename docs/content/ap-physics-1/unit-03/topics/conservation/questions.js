@@ -43,7 +43,7 @@ export const bank = build("3.4", [
       ["The student counts the effect of gravity twice.", null],
       [
         "The rock gains potential energy as it falls.",
-        "The potential energy of the rock–Earth system goes down.",
+        "The potential energy of the rock–Earth system decreases.",
       ],
       ["Kinetic energy cannot come from gravity.", "It does: ΔK = mgh."],
       [

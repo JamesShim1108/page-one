@@ -7,7 +7,7 @@ export const bank = build("9.5", [
     "easy",
     "A reaction has ΔG° > 0. What can be concluded about K?",
     [
-      ["K > 1", "This goes with a negative ΔG°."],
+      ["K > 1", "This corresponds to a negative ΔG°."],
       ["K < 1", null],
       ["K is negative", "K is always positive."],
       ["K = 0", "K is small but never 0."],

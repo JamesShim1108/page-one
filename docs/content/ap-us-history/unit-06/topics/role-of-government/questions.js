@@ -33,7 +33,7 @@ export const bank = topicBank("6.12", [
       ["set the wages and hours of railroad workers", "It dealt with rates."],
       ["collect tariffs on foreign trade", "This was the work of the customs service."],
     ],
-    "It was the first federal agency set up to regulate a private industry.",
+    "It was the first federal agency established to regulate a private industry.",
     "The build choice is close because Congress did support railroads, but the commission was meant to control them.",
   ),
   mc(

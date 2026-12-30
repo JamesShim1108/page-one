@@ -118,7 +118,7 @@ export const bank = build("3.2", [
       ],
     ],
     "D",
-    "With P, the rate rises from 20 to 98 when there is plenty of substrate, almost as high as with no inhibitor.",
+    "With P, the rate rises from 20 to 98 when there is ample substrate, almost as high as with no inhibitor.",
     "What happens to each one when substrate crowds in?",
     blocked,
   ),

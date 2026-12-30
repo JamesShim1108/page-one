@@ -158,7 +158,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "gave Florida and Louisiana to the United States in return for American neutrality in the war with Britain",
-        "Spain did not give up these lands in 1795.",
+        "Spain did not relinquish these lands in 1795.",
       ],
       [
         "closed the Mississippi River to American shipping in order to pressure the United States to ally with Spain",

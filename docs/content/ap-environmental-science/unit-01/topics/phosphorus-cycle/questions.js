@@ -66,7 +66,7 @@ export const bank = build("1.6", [
     ],
     "C",
     "Phosphorus alone raised algae from 4 to 19 mg per liter, so its shortage was what held growth back.",
-    "The tank with both grew most, because nitrogen became limiting once there was plenty of phosphorus.",
+    "The tank with both grew most, because nitrogen became limiting once there was ample phosphorus.",
     tanks,
   ),
   question(
@@ -90,7 +90,7 @@ export const bank = build("1.6", [
       ],
     ],
     "B",
-    "Without a control, no one could tell how much algae would have grown anyway.",
+    "Without a control, no one could tell how much algae would have grown regardless.",
     "A control is one group in the experiment. A variable is the thing that is changed.",
     tanks,
   ),

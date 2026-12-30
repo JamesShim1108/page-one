@@ -102,7 +102,7 @@ export const bank = build("6.3", [
     [
       ["20", null],
       ["46", "This is the sum with n = 1."],
-      ["50", "30/n goes to 0 as n grows. It does not become 30."],
+      ["50", "30/n approaches 0 as n grows. It does not become 30."],
       ["120", "The sum already includes the widths, so do not multiply by 6."],
     ],
     "B",

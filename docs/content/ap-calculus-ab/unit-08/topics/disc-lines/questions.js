@@ -64,7 +64,7 @@ export const bank = build("8.10", [
       ],
       ["256π/15", "This revolves the region under the curve around the x-axis."],
       ["32π/5", null],
-      ["32/5", "This adds up x⁴ but omits the π from the area of a circle."],
+      ["32/5", "This sums x⁴ but omits the π from the area of a circle."],
     ],
     "A",
     "The radius is 4 − (4 − x²) = x². The integral of πx⁴ from 0 to 2 is 32π/5.",

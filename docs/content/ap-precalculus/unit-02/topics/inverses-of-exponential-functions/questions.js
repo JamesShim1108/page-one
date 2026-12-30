@@ -14,7 +14,7 @@ export const bank = {
       choices: ["(64, 3)", "(3, 64)", "(−3, 64)", "(4, 3)"],
       correctAnswer: 0,
       explanation:
-        "If (s, t) is on g(x) = bˣ, then (t, s) is on f(x) = log_b x. So (64, 3) is on the graph of f.",
+        "If (s, t) is on g(x) = bˣ, then (t, s) is on f(x) = log_b x. Therefore, (64, 3) is on the graph of f.",
       sourceIds: ["ced", "ced-topic-2-10"],
       choiceExplanations: [
         "log₄ 64 = 3, so (64, 3) is on f.",
@@ -134,7 +134,7 @@ export const bank = {
       choices: ["4", "27", "6", "54"],
       correctAnswer: 0,
       explanation:
-        "The inputs are multiplied by 3 each time, and the outputs increase by 1. So h(81) = 4.",
+        "The inputs are multiplied by 3 each time, and the outputs increase by 1. Therefore, h(81) = 4.",
       sourceIds: ["ced", "ced-topic-2-10"],
       choiceExplanations: [
         "Multiplying the input by 3 adds 1 to the output: 3 + 1 = 4.",

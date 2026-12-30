@@ -86,7 +86,10 @@ export const bank = build("4.7", [
     "Differentiable functions f and g have f(3) = 0, g(3) = 0, f′(3) = 6, and g′(3) = −2. Both derivatives are continuous. What is the limit of f(x)/g(x) as x approaches 3?",
     [
       ["0", "f(3) = 0, but g(3) = 0 as well."],
-      ["−1/3", "This is g′(3)/f′(3). The derivative of the top goes on top."],
+      [
+        "−1/3",
+        "This is g′(3)/f′(3). The derivative of the top belongs in the numerator.",
+      ],
       ["3", "Check the sign of g′(3)."],
       ["−3", null],
     ],

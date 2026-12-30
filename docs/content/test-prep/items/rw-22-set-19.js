@@ -33,12 +33,12 @@ export const items = [
       ["exceedingly simple", null],
       [
         "exceedingly complicated",
-        "A complicated set of ideas would not go with a short list or with such quick progress.",
+        "A complicated set of ideas would not be consistent with a short list or with such quick progress.",
       ],
       ["exceedingly expensive", "The text does not address cost."],
       ["exceedingly ancient", "The movement has grown “in so short a time.”"],
     ],
-    "The principles “are not many, and they are” something that goes with being few. A short list of simple ideas also helps to explain such quick progress.",
+    "The principles “are not many, and they are” something that is consistent with being few. A short list of simple ideas also helps to explain such quick progress.",
   ),
   item(
     "002",
@@ -110,7 +110,7 @@ export const items = [
     [
       [
         "graceful",
-        "The text concerns his mood, and “unsatisfied” does not go with grace.",
+        "The text concerns his mood, and “unsatisfied” is not consistent with grace.",
       ],
       ["purposeless", null],
       ["determined", "He wishes “there were something to do,” so he has no aim."],
@@ -466,7 +466,7 @@ export const items = [
         "Nothing in the text concerns the length of a trial.",
       ],
     ],
-    "People who see trials every day no longer really see them. “Therefore” calls for a cure: new people, to whom it is not “the usual man in the usual place.” This is an argument for juries.",
+    "People who see trials every day no longer actually see them. “Therefore” calls for a cure: new people, to whom it is not “the usual man in the usual place.” This is an argument for juries.",
   ),
   item(
     "020",

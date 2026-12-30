@@ -26,7 +26,7 @@ export const bank = build("1.2", [
         "Site Y",
         "It has cold winters and moderate rain, like a temperate seasonal forest.",
       ],
-      ["Site Z", "It is hot, but it gets very little rain, like a desert."],
+      ["Site Z", "It is hot, but it receives very little rain, like a desert."],
     ],
     "C",
     "Site X is warm in every month and receives a great deal of rain.",
@@ -111,7 +111,7 @@ export const bank = build("1.2", [
     [
       [
         "Sunlight disappears at high altitude, so few plants can grow.",
-        "High places receive plenty of sunlight.",
+        "High places receive ample sunlight.",
       ],
       [
         "The soil becomes richer with altitude.",
@@ -196,7 +196,7 @@ export const bank = build("1.2", [
       ],
     ],
     "A",
-    "Biomes shift uphill as the climate warms. A species near the top may run out of space.",
+    "Biomes shift uphill as the climate warms. A species near the top may have no space remaining.",
     "Follow the climate that the plant needs. It moves up rather than down.",
   ),
 ]);

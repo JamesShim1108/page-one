@@ -63,7 +63,7 @@ export const bank = build("4.1", [
       ["Volcanic ash that settles on the ground", "Ash is a result of an eruption."],
     ],
     "B",
-    "Plates keep moving while the fault is stuck. When it slips, the stored energy is released.",
+    "Plates keep moving while the fault is locked. When it slips, the stored energy is released.",
     "Consider energy stored in the rock and let go all at once.",
   ),
   question(

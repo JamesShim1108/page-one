@@ -125,7 +125,7 @@ export const bank = build("4.2", [
       ["3 < t < 4", "The particle is speeding up here, but it is moving right."],
     ],
     "C",
-    "On 1 < t < 2 the graph is below the axis and falling. So v and a are both negative.",
+    "On 1 < t < 2 the graph is below the axis and falling. Therefore, v and a are both negative.",
     "Moving left: the graph is below the axis. Speeding up: it is moving away from the axis.",
     velocityGraph,
   ),

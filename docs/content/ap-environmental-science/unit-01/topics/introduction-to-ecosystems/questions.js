@@ -145,7 +145,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "In a mutualism, each species depends on the benefit it gets from the other.",
-    "The sugar is a cost, but the tree gets more from the trade than it gives.",
+    "The sugar is a cost, but the tree receives more from the trade than it gives.",
   ),
   question(
     "ecosystems",

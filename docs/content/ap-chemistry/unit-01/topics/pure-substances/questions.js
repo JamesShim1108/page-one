@@ -79,7 +79,7 @@ export const bank = build("1.3", [
       ["P₅O₂", "This switches the subscripts."],
     ],
     "C",
-    "Multiply both numbers by 2 to get 2 and 5, which are whole numbers.",
+    "Multiply both numbers by 2 to obtain 2 and 5, which are whole numbers.",
     "A ratio that ends in .5 calls for doubling rather than for rounding.",
   ),
   question(

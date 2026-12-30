@@ -213,7 +213,7 @@ export const bank = topicBank("3.2", [
         "The colonies hoped to keep the Iroquois as allies against the French.",
       ],
     ],
-    why: "Benjamin Franklin and other delegates proposed a union at Albany, but the colonial assemblies were unwilling to give up power.",
+    why: "Benjamin Franklin and other delegates proposed a union at Albany, but the colonial assemblies were unwilling to relinquish power.",
     d: "The royal-governor choice is close because Britain did later direct the war, but the Albany Plan came from the colonies.",
   },
   {

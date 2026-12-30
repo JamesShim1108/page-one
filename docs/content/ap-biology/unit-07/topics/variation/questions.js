@@ -81,7 +81,7 @@ export const bank = build("7.11", [
       ["To make the population smaller", "The aim was for it to grow."],
     ],
     "A",
-    "The Florida panthers were inbred. New alleles made it less likely that a cub would get two copies of a harmful one.",
+    "The Florida panthers were inbred. New alleles made it less likely that a cub would receive two copies of a harmful one.",
     "What does a small, inbred population need most?",
   ),
   question(

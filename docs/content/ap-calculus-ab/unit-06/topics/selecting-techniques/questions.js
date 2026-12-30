@@ -57,7 +57,7 @@ export const entries = [
     ],
     "B",
     "x² + 8x + 17 = (x + 4)² + 1, which gives arctan(x + 4) + C.",
-    "For an arctangent, something positive must be left over after the square.",
+    "For an arctangent, something positive must remain after the square.",
   ),
   question(
     "questions",

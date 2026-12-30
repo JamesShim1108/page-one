@@ -161,6 +161,6 @@ export const bank = build("1.2", [
     ],
     "D",
     "The village keeps what it saves, so its property right gives it a reason to think about the future.",
-    "Who gets the fish that is thrown back today?",
+    "Who receives the fish that is thrown back today?",
   ),
 ]);

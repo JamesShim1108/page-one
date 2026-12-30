@@ -110,7 +110,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "For H⁺ + OH⁻ ⇌ H₂O, K is about 10¹⁴.",
-    "What type of K goes with “complete”?",
+    "What type of K corresponds to “complete”?",
   ),
   question(
     "read",

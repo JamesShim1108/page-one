@@ -40,7 +40,7 @@ export const bank = build("8.4", [
     ],
     "B",
     "The more crowded the population, the easier it is for the disease to spread.",
-    "Which one gets worse when the population is crowded?",
+    "Which one worsens when the population is crowded?",
   ),
   question(
     "logistic",
@@ -118,7 +118,7 @@ export const bank = build("8.4", [
       ["The birds are above ground.", "This does not change with density."],
     ],
     "A",
-    "With more birds fishing in the same water, each gets less. This is a density-dependent factor.",
+    "With more birds fishing in the same water, each receives less. This is a density-dependent factor.",
     "What does a pair have to share with its neighbors?",
   ),
   question(
@@ -178,7 +178,7 @@ export const bank = build("8.4", [
       ["Raise 5, 20, and 50 tadpoles in tanks of the same size", null],
     ],
     "A",
-    "Only the number in each tank changes. Each tadpole should get the same amount of food, or food becomes a second variable.",
+    "Only the number in each tank changes. Each tadpole should receive the same amount of food, or food becomes a second variable.",
     "Change the crowding, and keep everything else the same.",
   ),
 ]);

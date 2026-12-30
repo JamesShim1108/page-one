@@ -61,7 +61,7 @@ export const bank = build("10.9", [
       ["Convergent by the alternating series test", "The test needs a limit of 0."],
     ],
     "D",
-    "The terms get close to 1 and −1, so the series fails the nth term test.",
+    "The terms approach 1 and −1, so the series fails the nth term test.",
     "Start with the limit of the terms.",
   ),
   question(

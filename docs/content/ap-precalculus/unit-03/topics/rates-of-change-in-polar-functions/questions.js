@@ -116,7 +116,7 @@ export const bank = {
       choices: ["θ = π/8", "θ = π/2", "θ = π/4", "θ = π/3"],
       correctAnswer: 2,
       explanation:
-        "r is positive and changes from increasing to decreasing where sin(2θ) is largest, at 2θ = π/2. So θ = π/4, where r = 3, is relatively farthest from the origin.",
+        "r is positive and changes from increasing to decreasing where sin(2θ) is largest, at 2θ = π/2. Therefore, θ = π/4, where r = 3, is relatively farthest from the origin.",
       sourceIds: ["ced", "ced-topic-3-15"],
       choiceExplanations: [
         "At π/8, r = 2 + √2/2 ≈ 2.71, still increasing.",

@@ -104,7 +104,7 @@ export const bank = build("8.13", [
     ],
     "A",
     "dy/dx = (eˣ − e^(−x))/2, and 1 + (dy/dx)² = ((eˣ + e^(−x))/2)². The length is the integral of (eˣ + e^(−x))/2, which is (e − 1/e)/2.",
-    "Expand 1 + (dy/dx)². It turns out to be a perfect square.",
+    "Expand 1 + (dy/dx)². It is in fact a perfect square.",
   ),
   question(
     "formula",

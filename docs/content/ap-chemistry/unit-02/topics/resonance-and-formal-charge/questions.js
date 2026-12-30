@@ -86,7 +86,7 @@ export const bank = build("2.6", [
     "medium",
     "The table gives the formal charges in two valid diagrams of the same molecule. Which diagram is preferred, and why?",
     [
-      ["Diagram 2, because its charges add up to 0", "Both sets add up to 0."],
+      ["Diagram 2, because its charges add up to 0", "Both sets total 0."],
       [
         "Diagram 2, because it has more types of charge",
         "Formal charges should be as close to 0 as possible.",
@@ -123,7 +123,7 @@ export const bank = build("2.6", [
       ],
       [
         "(+1, 0, −2), because the charges add up to −1",
-        "All three add up to −1, and these charges are the largest.",
+        "All three total −1, and these charges are the largest.",
       ],
       ["(−1, 0, 0), because the −1 is on oxygen", null],
       [

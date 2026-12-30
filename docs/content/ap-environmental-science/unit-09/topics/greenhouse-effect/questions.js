@@ -82,7 +82,7 @@ export const bank = build("9.3", [
       ["It destroys other greenhouse gases.", "Water vapor adds to the effect."],
     ],
     "A",
-    "It falls as rain after about ten days, so extra vapor does not build up over the years.",
+    "It falls as rain after about ten days, so extra vapor does not accumulate over the years.",
     "What happens to water vapor after a few days?",
   ),
   question(

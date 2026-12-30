@@ -153,7 +153,7 @@ export const bank = build("6.1", [
       ["No private firm will build a flood wall.", "People can enjoy it without paying."],
     ],
     "D",
-    "Buyers get more for less, and resources move to a better use.",
+    "Buyers receive more for less, and resources move to a better use.",
     "In which case do resources go where they are worth the most?",
   ),
   question(

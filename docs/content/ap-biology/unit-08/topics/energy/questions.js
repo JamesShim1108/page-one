@@ -109,7 +109,7 @@ export const bank = build("8.2", [
     "medium",
     "Which organisms turn nitrogen gas from the air into a form that plants can use?",
     [
-      ["Animals", "They get nitrogen from their food."],
+      ["Animals", "They obtain nitrogen from their food."],
       ["Certain bacteria", null],
       [
         "Fungi that break down wood",
@@ -122,7 +122,7 @@ export const bank = build("8.2", [
     ],
     "D",
     "Nitrogen-fixing bacteria make ammonia from N₂. Some live in the roots of beans and clover.",
-    "The job is done by microorganisms in the soil.",
+    "This process is carried out by microorganisms in the soil.",
   ),
   question(
     "cycles",
@@ -181,7 +181,7 @@ export const bank = build("8.2", [
       ],
     ],
     "C",
-    "These bacteria are chemosynthetic. They get energy from small inorganic molecules, such as hydrogen sulfide, and are the producers of the community.",
+    "These bacteria are chemosynthetic. They obtain energy from small inorganic molecules, such as hydrogen sulfide, and are the producers of the community.",
     "Someone must be the producer. What could it use in place of light?",
   ),
   question(
@@ -196,7 +196,7 @@ export const bank = build("8.2", [
       ["200 kcal", null],
     ],
     "B",
-    "Producers have 20,000, primary consumers get 2,000, and secondary consumers get 200.",
+    "Producers have 20,000, primary consumers receive 2,000, and secondary consumers receive 200.",
     "Count the steps from producers to secondary consumers. There are two.",
   ),
 ]);

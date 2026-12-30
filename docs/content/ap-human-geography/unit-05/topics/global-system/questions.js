@@ -41,7 +41,7 @@ export const bank = build("5.9", [
       ["Country G", null],
     ],
     "C",
-    "Cacao makes up 64 percent of its exports.",
+    "Cacao constitutes 64 percent of its exports.",
     "Find the largest percent.",
     exports,
   ),

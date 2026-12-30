@@ -144,7 +144,7 @@ export const bank = build("2.2", [
     ],
     "C",
     "The product of the charges is 4 for MgO and 1 for the others, and Mg²⁺ and O²⁻ are fairly small.",
-    "Compare charge before size. Small ions cannot make up for a charge that is four times as great.",
+    "Compare charge before size. Small ions cannot compensate for a charge that is four times as great.",
   ),
   question(
     "covalent-bonds",

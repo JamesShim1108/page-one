@@ -68,7 +68,7 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "(x − 2)(x − 3) = x² − 5x + 6, and x² − 5x + 7 − (x² − 5x + 6) = 1. So x² − 5x + 7 = (x − 2)(x − 3) + 1.",
+        "(x − 2)(x − 3) = x² − 5x + 6, and x² − 5x + 7 − (x² − 5x + 6) = 1. Therefore, x² − 5x + 7 = (x − 2)(x − 3) + 1.",
       sourceIds: ["ced", "ced-topic-1-11"],
       choiceExplanations: [
         "The remainder is what is left after subtracting (x − 2)(x − 3), not the constant term of the dividend.",
@@ -256,7 +256,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "For long-run behavior, pick the form that separates out the term approaching 0.",
+        "For long-run behavior, choose the form that separates out the term approaching 0.",
     },
   ],
   quizzes: [

@@ -42,7 +42,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "Adhesion is the attraction between water and a different surface.",
-    "Cohesion is between water molecules. Here, the water sticks to a wall.",
+    "Cohesion is between water molecules. Here, the water adheres to a wall.",
   ),
   question(
     "heat",
@@ -168,7 +168,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "High specific heat lets the lake take in or release a great deal of heat while its temperature changes only a little.",
+    "High specific heat lets the lake take in or release a great deal of heat while its temperature changes only slightly.",
     "“Changes slowly” is not the same as “never changes.”",
   ),
   question(

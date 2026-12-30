@@ -370,7 +370,7 @@ export const items = [
         "The speed of the water is not part of the explanation.",
       ],
     ],
-    "The rocks upstream resist wear, and those downstream do not. A ledge forms because one side goes down faster than the other.",
+    "The rocks upstream resist wear, and those downstream do not. A ledge forms because one side erodes faster than the other.",
   ),
 
   // ---------- Craft and structure ----------

@@ -9,7 +9,7 @@ export const bank = build("1.2", [
     [
       ["5.0 m/s", "This is the average speed, 400 m ÷ 80 s."],
       ["2.5 m/s east", null],
-      ["2.5 m/s west", "She ends up to the east of her starting point."],
+      ["2.5 m/s west", "She finishes to the east of her starting point."],
       [
         "4.7 m/s east",
         "This averages 6.0 and 3.3. The two parts did not take the same time.",

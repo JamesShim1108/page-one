@@ -65,7 +65,7 @@ export const bank = build("7.6", [
       ["To determine which species is the best", "Evolution has no best species."],
     ],
     "C",
-    "The more recently two species shared an ancestor, the less time there has been for differences to build up.",
+    "The more recently two species shared an ancestor, the less time there has been for differences to accumulate.",
     "Fewer differences point to what?",
   ),
   question(
@@ -176,7 +176,7 @@ export const bank = build("7.6", [
     ],
     "C",
     "It has features of both, and it comes from a time between them. This is what common descent predicts.",
-    "Put the three in order by age, and look at the limbs.",
+    "Put the three in order by age, and examine the limbs.",
   ),
   question(
     "sequences",
@@ -197,6 +197,6 @@ export const bank = build("7.6", [
     ],
     "B",
     "Similar looks can evolve separately. Matches at many places in the DNA are much harder to explain by chance.",
-    "Which type of evidence is harder to fool?",
+    "Which type of evidence is harder to mislead?",
   ),
 ]);

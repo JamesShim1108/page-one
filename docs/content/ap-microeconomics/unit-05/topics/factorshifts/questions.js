@@ -66,7 +66,7 @@ export const bank = build("5.2", [
       ["It shifts left, because the machines are substitutes.", null],
       [
         "It shifts right, because the machines are complements.",
-        "They do the same job as a cashier.",
+        "They perform the same function as a cashier.",
       ],
     ],
     "D",
@@ -134,7 +134,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "Better conditions shift labor supply to the right.",
-    "Would you accept a little less pay for a better place to work?",
+    "Would you accept slightly less pay for a better place to work?",
   ),
   question(
     "both",

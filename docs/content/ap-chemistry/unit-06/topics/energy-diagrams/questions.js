@@ -42,7 +42,7 @@ export const bank = build("6.2", [
     ],
     "B",
     "P is 45 kJ/mol higher than Q.",
-    "Which one goes up?",
+    "Which one increases?",
     levels,
   ),
   question(
@@ -110,7 +110,7 @@ export const bank = build("6.2", [
     ],
     "C",
     "For speed, you need the activation energy, which is not shown.",
-    "What does the hill in the middle tell you?",
+    "What does the hill in the middle indicate?",
   ),
   question(
     "levels",
@@ -142,7 +142,7 @@ export const bank = build("6.2", [
       ["15 kJ, from the system to the surroundings", "Multiply by the number of moles."],
       [
         "60 kJ, from the system to the surroundings",
-        "The reverse reaction goes up, so it takes energy in.",
+        "The reverse reaction increases, so it takes energy in.",
       ],
     ],
     "D",

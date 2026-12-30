@@ -24,7 +24,7 @@ export const bank = build("4.7", [
     [
       ["0", "This is for the element sulfur by itself."],
       ["+2", "Each O is −2, and there are two of them."],
-      ["−4", "The sign is wrong. The numbers must add up to 0."],
+      ["−4", "The sign is wrong. The numbers must sum to 0."],
       ["+4", null],
     ],
     "B",
@@ -77,7 +77,7 @@ export const bank = build("4.7", [
     ],
     "B",
     "2(Cr) + 7(−2) = −2, so 2(Cr) = +12 and each Cr is +6.",
-    "The numbers must add up to the charge of the ion. Then divide by the number of atoms.",
+    "The numbers must sum to the charge of the ion. Then divide by the number of atoms.",
   ),
   question(
     "solubility",

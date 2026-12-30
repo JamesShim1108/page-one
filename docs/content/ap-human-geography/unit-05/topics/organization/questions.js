@@ -73,7 +73,7 @@ export const bank = build("5.7", [
     "medium",
     "What does the table show?",
     [
-      ["The total area of farmland grew quickly", "It fell a little, from 1,000 to 900."],
+      ["The total area of farmland grew quickly", "It fell slightly, from 1,000 to 900."],
       ["Small farms became more important over time", "The average size grew."],
       ["There are fewer farms, and they are much larger", null],
       ["The number of farms remained about the same", "It fell from 6.0 to 2.0 million."],

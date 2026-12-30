@@ -384,11 +384,11 @@
         "y = 2y² + C"
       ],
       "correctAnswer": 2,
-      "explanation": "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+      "explanation": "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. Therefore, |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
       "choiceExplanations": [
         "The constant is added right after you integrate, and it becomes a factor.",
         "The 4 belongs in the exponent.",
-        "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+        "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. Therefore, |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
         "This integrates 4y with respect to y and still has y on both sides."
       ],
       "nearMissIndex": 0,
@@ -414,12 +414,12 @@
         "y = −1/(sin x + C)"
       ],
       "correctAnswer": 3,
-      "explanation": "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C).",
+      "explanation": "y⁻² dy = cos x dx gives −1/y = sin x + C. Therefore, y = −1/(sin x + C).",
       "choiceExplanations": [
         "This omits the y².",
         "The integral of cos x is sin x.",
         "The integral of y⁻² is −1/y.",
-        "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C)."
+        "y⁻² dy = cos x dx gives −1/y = sin x + C. Therefore, y = −1/(sin x + C)."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What is the integral of y⁻²? Watch the sign.",
@@ -504,9 +504,9 @@
         "y = ln x + C"
       ],
       "correctAnswer": 0,
-      "explanation": "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+      "explanation": "dy/(1 + y²) = dx/x gives arctan y = ln x + C. Therefore, y = tan(ln x + C).",
       "choiceExplanations": [
-        "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+        "dy/(1 + y²) = dx/x gives arctan y = ln x + C. Therefore, y = tan(ln x + C).",
         "The constant is added before you take the tangent.",
         "The integral of 1/x is ln x.",
         "This omits the 1 + y²."

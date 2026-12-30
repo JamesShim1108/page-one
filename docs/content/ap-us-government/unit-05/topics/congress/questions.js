@@ -51,7 +51,7 @@ export const bank = build("5.9", [
       ["The president’s party lost seats in most of the midterms shown.", null],
       [
         "Losses have become larger in each and every midterm since 1994.",
-        "They go up and down.",
+        "They fluctuate.",
       ],
     ],
     "D",

@@ -109,7 +109,7 @@ export const bank = build("5.5", [
       ],
     ],
     "A",
-    "Roots need oxygen for respiration. They normally get it from air in the soil.",
+    "Roots need oxygen for respiration. They normally obtain it from air in the soil.",
     "What is normally in the spaces between bits of soil?",
   ),
   question(

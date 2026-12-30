@@ -52,7 +52,7 @@ export const bank = build("8.9", [
     "medium",
     "What is the pH of a buffer with 0.40 M NH₃ and 0.20 M NH₄⁺? (pKa of NH₄⁺ = 9.25)",
     [
-      ["8.95", "NH₃ is the base, so it goes on top."],
+      ["8.95", "NH₃ is the base, so it belongs in the numerator."],
       ["9.25", "The two concentrations differ."],
       ["9.55", null],
       ["11.25", "Take the logarithm of 2."],

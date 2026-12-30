@@ -84,7 +84,7 @@ export const bank = build("5.10", [
       ["Candidates and reporters pay more attention to it.", null],
     ],
     "C",
-    "Early results decide who gets coverage and money afterward.",
+    "Early results decide who receives coverage and money afterward.",
     "What do candidates do in the first states?",
   ),
   question(

@@ -32,7 +32,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "At each point, the method finds the slope from the differential equation and goes along that line for one step.",
-    "What does a differential equation tell you at a point?",
+    "What does a differential equation specify at a point?",
   ),
   question(
     "step",

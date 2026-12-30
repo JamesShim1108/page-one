@@ -58,7 +58,7 @@ export const bank = build("5.7", [
       ["The people who benefit organize to protect it.", null],
     ],
     "B",
-    "Each of them would lose a lot, while each taxpayer saves only a little.",
+    "Each of them would lose a great deal, while each taxpayer saves only a little.",
     "Who would care most if the program ended?",
   ),
   question(

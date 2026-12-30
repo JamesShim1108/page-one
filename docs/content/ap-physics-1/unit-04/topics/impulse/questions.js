@@ -136,7 +136,7 @@ export const bank = build("4.2", [
     [
       [
         "The heavy cart has more momentum, because it has more mass.",
-        "Both get the same impulse.",
+        "Both receive the same impulse.",
       ],
       [
         "Both have the same momentum and the same kinetic energy.",

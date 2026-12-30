@@ -58,7 +58,7 @@ export const bank = build("1.1", [
       ["Why did the price of eggs go up last month?", "This is about one market."],
     ],
     "D",
-    "Macroeconomics looks at the entire economy: total output, jobs, and the price level.",
+    "Macroeconomics examines the entire economy: total output, jobs, and the price level.",
     "Identify the question about the entire economy.",
   ),
   question(
@@ -115,7 +115,7 @@ export const bank = build("1.1", [
       ],
     ],
     "C",
-    "A positive statement can be tested with data, whether or not it turns out to be true.",
+    "A positive statement can be tested with data, whether or not it is in fact true.",
     "Which one could be shown to be false?",
   ),
   question(

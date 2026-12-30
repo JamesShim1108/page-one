@@ -167,7 +167,7 @@ export const bank = build("4.6", [
     [
       [
         "Measure nitrogen once in a stream that has trees along it.",
-        "There is nothing to compare it with.",
+        "There is no basis for comparison.",
       ],
       [
         "Compare streams with and without trees in similar farm areas, before and after planting.",

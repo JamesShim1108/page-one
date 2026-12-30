@@ -148,7 +148,7 @@ export const bank = build("6.1", [
       ["By sending young people to work on farms", "This would slow it down."],
     ],
     "C",
-    "China set up special economic zones in the 1980s. Shenzhen grew from a small town to a city of many millions.",
+    "China established special economic zones in the 1980s. Shenzhen grew from a small town to a city of many millions.",
     "Which policy would bring jobs to a city?",
   ),
 ]);

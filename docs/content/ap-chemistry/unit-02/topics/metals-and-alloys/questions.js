@@ -129,7 +129,7 @@ export const bank = build("2.4", [
       ],
     ],
     "D",
-    "Atoms in the gaps get in the way of moving layers, so more force is needed to change the shape.",
+    "Atoms in the gaps interfere with moving layers, so more force is needed to change the shape.",
     "Hardness is about how easily the layers move past each other.",
   ),
   question(

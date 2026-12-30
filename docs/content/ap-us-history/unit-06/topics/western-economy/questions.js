@@ -166,7 +166,7 @@ export const bank = topicBank("6.2", [
       ],
       [
         "They were opposed to the use of cooperatives",
-        "They set up cooperatives of their own.",
+        "They established cooperatives of their own.",
       ],
       ["They were made up mostly of factory workers", "Their members were farmers."],
     ],

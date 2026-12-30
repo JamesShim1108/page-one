@@ -50,7 +50,7 @@ export const bank = build("5.1", [
       ["Two separate plots, one for each variable", "This would hide the relationship."],
     ],
     "A",
-    "The variable that explains or predicts goes on the x-axis. The response goes on the y-axis.",
+    "The variable that explains or predicts belongs on the x-axis. The response belongs on the y-axis.",
     "Which variable is used to predict the other?",
   ),
   question(
@@ -59,13 +59,13 @@ export const bank = build("5.1", [
     "easy",
     "As the price of a used car increases, its age tends to decrease. What is the direction of this association?",
     [
-      ["Positive", "Here, one goes up as the other goes down."],
+      ["Positive", "Here, one increases as the other decreases."],
       ["Linear", "This describes the form."],
       ["Strong", "This describes how close the points are to the pattern."],
       ["Negative", null],
     ],
     "C",
-    "In a negative association, larger values of one variable go with smaller values of the other.",
+    "In a negative association, larger values of one variable correspond to smaller values of the other.",
     "Do the two variables move in the same direction?",
   ),
   question(
@@ -104,7 +104,7 @@ export const bank = build("5.1", [
       ["There is no association between the two variables", "There is a clear pattern."],
     ],
     "A",
-    "More hours of study go with higher scores. The point at 8 hours is far below the pattern.",
+    "More hours of study correspond to higher scores. The point at 8 hours is far below the pattern.",
     "Go through direction, form, strength, and unusual features.",
     study,
   ),

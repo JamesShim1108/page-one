@@ -121,7 +121,7 @@ export const bank = build("4.5", [
     "Most nerve cells in an adult never divide again. In which state are they?",
     [
       ["G0", null],
-      ["G1", "A cell in G1 is getting ready to copy its DNA."],
+      ["G1", "A cell in G1 is preparing to copy its DNA."],
       ["S", "They are not copying their DNA."],
       ["Prophase", "They would be in the middle of dividing."],
     ],

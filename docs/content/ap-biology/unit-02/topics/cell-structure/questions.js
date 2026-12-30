@@ -26,7 +26,7 @@ export const bank = build("2.1", [
     ],
     "D",
     "Every cell must build proteins.",
-    "Which job must every cell do, even the simplest?",
+    "Which function must every cell perform, even the simplest?",
   ),
   question(
     "shipping",
@@ -139,7 +139,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "Each of these is made of membrane, and they trade material by vesicles.",
-    "Identify the odd one out: a part with its own separate origin or with no membrane.",
+    "Identify the exception: a part with its own separate origin or with no membrane.",
   ),
   question(
     "predict",

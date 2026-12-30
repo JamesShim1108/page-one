@@ -23,7 +23,7 @@ export const bank = build("5.1", [
     "A voter says, “Unemployment has fallen since she took office, so I will vote for her again.” Which model does this fit?",
     [
       ["Retrospective voting", null],
-      ["Prospective voting", "This looks at what a candidate may do later."],
+      ["Prospective voting", "This examines what a candidate may do later."],
       ["Straight-ticket voting", "The voter does not mention a party."],
       [
         "Rational choice voting",

@@ -11,7 +11,7 @@ export const items = [
   choice("001", "lines-angles-triangles", "medium", {
     stem: "Two parallel lines are crossed by a third line. Two angles between the parallel lines, on the same side of the third line, measure (3x + 14)° and (2x + 26)°. What is the value of x?",
     options: [
-      ["12", "This sets the two angles equal, but they add up to 180°."],
+      ["12", "This sets the two angles equal, but they total 180°."],
       ["28", null],
       ["98", "This is the measure of the first angle rather than x."],
       ["36", "This omits the 14 and the 26."],
@@ -19,14 +19,14 @@ export const items = [
     near: "A",
     values: ["(180 - 14 - 26) / 5", ["12", "28", "98", "36"]],
     explanation:
-      "Two angles between parallel lines, on the same side of the third line, add up to 180°. So 5x + 40 = 180, and x = 28.",
+      "Two angles between parallel lines, on the same side of the third line, total 180°. Therefore, 5x + 40 = 180, and x = 28.",
   }),
   typed("002", "lines-angles-triangles", "medium", {
     stem: "In triangle ABC, the measure of angle A is 47°. Side BC is extended past C to point D, and angle ACD measures 121°. What is the measure, in degrees, of angle B?",
     acceptedAnswers: ["74"],
     compute: "121 - 47",
     explanation:
-      "An exterior angle of a triangle equals the sum of the two angles that are not next to it. So 121 = 47 + B, and B = 74.",
+      "An exterior angle of a triangle equals the sum of the two angles that are not next to it. Therefore, 121 = 47 + B, and B = 74.",
   }),
   choice("003", "lines-angles-triangles", "hard", {
     stem: "Triangle PQR is similar to triangle STU, where P, Q, and R correspond to S, T, and U. PQ = 9, QR = 15, and TU = 40. If the perimeter of triangle PQR is 36, what is the perimeter of triangle STU?",
@@ -69,7 +69,7 @@ export const items = [
     acceptedAnswers: ["9"],
     compute: "(90 - 27) / 7",
     explanation:
-      "The sine of an angle equals the cosine of the angle that completes it to 90°. So 4x + 10 + 3x + 17 = 90, 7x = 63, and x = 9.",
+      "The sine of an angle equals the cosine of the angle that completes it to 90°. Therefore, 4x + 10 + 3x + 17 = 90, 7x = 63, and x = 9.",
   }),
   choice("007", "right-triangles-trig", "hard", {
     stem: "An equilateral triangle has a height of 12√3 inches. What is the perimeter, in inches, of the triangle?",
@@ -195,14 +195,14 @@ export const items = [
     near: "B",
     values: ["40 - 40 * 0.15 / 0.24", ["9", "25", "15", "3.6"]],
     explanation:
-      "The salt remains at 0.15(40) = 6 liters. If this is 24% of the new volume, the new volume is 6/0.24 = 25 liters. So 40 − 25 = 15 liters evaporate.",
+      "The salt remains at 0.15(40) = 6 liters. If this is 24% of the new volume, the new volume is 6/0.24 = 25 liters. Therefore, 40 − 25 = 15 liters evaporate.",
   }),
   typed("018", "ratios-rates", "medium", {
     stem: "The ratio of red tiles to blue tiles in a floor is 4 to 7. There are 81 more blue tiles than red tiles. How many red tiles are there?",
     acceptedAnswers: ["108"],
     compute: "81 / 3 * 4",
     explanation:
-      "The difference is 7 − 4 = 3 parts, and 3 parts make 81 tiles. So one part is 27 tiles, and the red tiles number 4(27) = 108.",
+      "The difference is 7 − 4 = 3 parts, and 3 parts make 81 tiles. Therefore, one part is 27 tiles, and the red tiles number 4(27) = 108.",
   }),
   choice("019", "ratios-rates", "hard", {
     stem: "Pump A fills a tank in 6 hours. Pump B fills the same tank in 10 hours. How long, in hours, does it take both pumps working together to fill the tank?",
@@ -301,7 +301,7 @@ export const items = [
     acceptedAnswers: ["30"],
     compute: "6 * 20 - 5 * 18",
     explanation:
-      "The five numbers add up to 5(18) = 90. The six numbers add up to 6(20) = 120. The sixth number is 120 − 90 = 30.",
+      "The five numbers total 5(18) = 90. The six numbers total 6(20) = 120. The sixth number is 120 − 90 = 30.",
   }),
   choice("025", "one-variable-data", "hard", {
     stem: "Data set X has 25 values, all from 40 to 60. Data set Y has the same 25 values and one more value, 210. Which statement about the two data sets must be true?",
@@ -543,7 +543,7 @@ export const items = [
     near: "A",
     values: ["6 * (-2 / 3)", ["4", "-9", "-6", "-4"]],
     explanation:
-      "The second equation must be a multiple of the first. −9 times −2/3 is 6, and 21 times −2/3 is −14. So k = 6(−2/3) = −4.",
+      "The second equation must be a multiple of the first. −9 times −2/3 is 6, and 21 times −2/3 is −14. Therefore, k = 6(−2/3) = −4.",
   }),
   typed("039", "linear-systems", "hard", {
     stem: "A theater sold 420 tickets for a total of $5,040. Adult tickets cost $15, and student tickets cost $9. How many adult tickets were sold?",

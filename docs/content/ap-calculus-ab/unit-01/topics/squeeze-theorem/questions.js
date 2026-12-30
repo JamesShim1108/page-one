@@ -65,7 +65,7 @@ export const bank = build("1.8", [
     ],
     "B",
     "Rewrite as (7/2) · sin(7x)/(7x). The second factor approaches 1.",
-    "Build 7x under the sine, and see what constant is left over.",
+    "Build 7x under the sine, and see what constant remains.",
   ),
   question(
     "conditions",

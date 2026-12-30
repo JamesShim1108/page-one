@@ -246,7 +246,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Audience shapes comparisons: Polo picks a reference his readers understood.",
+        "Audience shapes comparisons: Polo chooses a reference his readers understood.",
       stimulusId: "polo-zayton",
       stimulusBlocks: [excerpts.poloZayton],
     },

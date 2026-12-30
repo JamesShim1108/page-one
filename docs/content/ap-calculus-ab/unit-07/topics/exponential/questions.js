@@ -14,7 +14,7 @@ export const bank = build("7.8", [
     ],
     "A",
     "The solution to dy/dt = ky with y(0) = y₀ is y = y₀e^(kt).",
-    "The starting value goes in front, and k goes in the exponent.",
+    "The starting value is the leading factor, and k belongs in the exponent.",
   ),
   question(
     "model",
@@ -90,11 +90,11 @@ export const bank = build("7.8", [
         "At H = 0, the tea would be colder than the room, and dH/dt would be positive.",
       ],
       ["It approaches 20, the temperature of the room.", null],
-      ["It falls without end.", "The rate goes to zero as H nears 20."],
+      ["It falls without end.", "The rate approaches zero as H nears 20."],
       ["It approaches 70.", "This is the difference at the start."],
     ],
     "C",
-    "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term goes to zero.",
+    "When H = 20, dH/dt = 0. The solution is H = 20 + 70e^(−kt), and the last term approaches zero.",
     "At which temperature does the tea stop cooling?",
   ),
   question(

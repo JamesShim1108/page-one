@@ -143,7 +143,7 @@ export const bank = build("5.8", [
       ],
     ],
     "C",
-    "The steps add up to the overall equation, and the slow step predicts k[A][B].",
+    "The steps sum to the overall equation, and the slow step predicts k[A][B].",
     "Check the sum, and then the rate law.",
   ),
 ]);

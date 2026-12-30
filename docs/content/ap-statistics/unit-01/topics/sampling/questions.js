@@ -107,7 +107,7 @@ export const bank = build("1.11", [
       ["Ignore the repeat, and choose another random number instead.", null],
       [
         "Start again with a new list of names.",
-        "The list is fine. Only the repeat needs to be replaced.",
+        "The list is acceptable. Only the repeat needs to be replaced.",
       ],
       [
         "Use person 119 instead of the repeat.",

@@ -18,7 +18,7 @@ export const bank = build("1.8", [
       ],
       [
         "Maryland could close the bank, but it could not tax it.",
-        "States could not get in the way of the bank at all.",
+        "States could not interfere with the bank at all.",
       ],
     ],
     "C",
@@ -38,7 +38,7 @@ export const bank = build("1.8", [
     ],
     "B",
     "Congress had claimed that guns near schools affected trade among the states.",
-    "Lopez goes with Commerce. McCulloch goes with the other two.",
+    "Lopez corresponds to Commerce. McCulloch goes with the other two.",
   ),
   question(
     "four-clauses",

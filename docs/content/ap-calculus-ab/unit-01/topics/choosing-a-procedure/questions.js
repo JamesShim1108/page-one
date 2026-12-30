@@ -19,7 +19,7 @@ export const bank = build("1.7", [
       ["Divide every term by x²", "This helps with limits as x→∞ rather than as x→2."],
     ],
     "C",
-    "Substitution gives 0/0. That tells you to factor, and (x − 2)²/(x − 2) approaches 0.",
+    "Substitution gives 0/0. This result indicates that you should factor, and (x − 2)²/(x − 2) approaches 0.",
     "A zero denominator settles nothing until you check the numerator.",
   ),
   question(
@@ -28,7 +28,7 @@ export const bank = build("1.7", [
     "easy",
     "What is lim x→4 (x² − 1)/(x + 1)?",
     [
-      ["5", "This cancels incorrectly to get x + 1."],
+      ["5", "This cancels incorrectly to obtain x + 1."],
       ["15", "This is the numerator only."],
       ["3", null],
       ["0/0, so the expression must be factored", "Substitution gives 15/5, not 0/0."],

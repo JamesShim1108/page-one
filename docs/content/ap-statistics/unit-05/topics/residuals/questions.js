@@ -51,7 +51,7 @@ export const bank = build("5.4", [
       ["A straight line that goes up", "This cannot happen with a least-squares line."],
     ],
     "B",
-    "With no pattern left over, the line has captured the form.",
+    "With no pattern remaining, the line has captured the form.",
     "What should be left after the line has done its work?",
   ),
   question(

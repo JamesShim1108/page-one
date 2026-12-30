@@ -85,10 +85,10 @@ export const bank = build("9.6", [
       ["M is more soluble, because its ΔG° is larger.", "A positive ΔG° means K < 1."],
       ["N is more soluble, because its Ksp > 1.", null],
       ["Both have Ksp > 1.", "Only N does."],
-      ["Neither one dissolves at all.", "Even M dissolves a little."],
+      ["Neither one dissolves at all.", "Even M dissolves slightly."],
     ],
     "A",
-    "A negative ΔG° goes with K > 1.",
+    "A negative ΔG° corresponds to K > 1.",
     "Which K is greater than 1?",
   ),
   question(

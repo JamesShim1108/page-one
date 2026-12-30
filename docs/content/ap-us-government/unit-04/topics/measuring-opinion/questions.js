@@ -176,11 +176,11 @@ export const bank = build("4.5", [
       ["Weight the answers of people under 35 so that they count more", null],
       [
         "Ask the older people how the young people would have answered the question",
-        "This would only collect guesses.",
+        "This would only collect speculation.",
       ],
     ],
     "A",
     "Weighting makes the sample match the population. Here each young person’s answer would count about twice.",
-    "Compare 15% with 30%, and ask how to make up the difference.",
+    "Compare 15% with 30%, and ask how to offset the difference.",
   ),
 ]);

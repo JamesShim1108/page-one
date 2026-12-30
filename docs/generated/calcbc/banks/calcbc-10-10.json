@@ -298,11 +298,11 @@
         "1/4"
       ],
       "correctAnswer": 1,
-      "explanation": "The first term left out has n = 4, and its size is 1/4².",
+      "explanation": "The first term omitted has n = 4, and its size is 1/4².",
       "choiceExplanations": [
         "This is the last term that you used.",
-        "The first term left out has n = 4, and its size is 1/4².",
-        "This is the fifth term. The first one left out is the fourth.",
+        "The first term omitted has n = 4, and its size is 1/4².",
+        "This is the fifth term. The first one omitted is the fourth.",
         "This is the second term."
       ],
       "nearMissIndex": 3,
@@ -358,9 +358,9 @@
         "1/6"
       ],
       "correctAnswer": 0,
-      "explanation": "The first term left out is 1/4! = 1/24.",
+      "explanation": "The first term omitted is 1/4! = 1/24.",
       "choiceExplanations": [
-        "The first term left out is 1/4! = 1/24.",
+        "The first term omitted is 1/4! = 1/24.",
         "This is the term for n = 5.",
         "Take 4! rather than 4.",
         "This is the term for n = 3, which you used."
@@ -420,7 +420,7 @@
       "correctAnswer": 3,
       "explanation": "S is between S₄ = 0.70 and S₅ = 0.75.",
       "choiceExplanations": [
-        "The next term is positive, so the total goes up.",
+        "The next term is positive, so the total increases.",
         "This is S₅.",
         "The sum lies between two totals in a row.",
         "S is between S₄ = 0.70 and S₅ = 0.75."
@@ -453,10 +453,10 @@
         "Then the bound is 1/101. One fewer is enough.",
         "After n terms, the bound is 1/(n + 1). This is 1/100 when n = 99.",
         "Then the bound is 1/11.",
-        "The first term left out would be 1/102."
+        "The first term omitted would be 1/102."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Which term should be the first one left out?",
+      "distinguisher": "Which term should be the first one omitted?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

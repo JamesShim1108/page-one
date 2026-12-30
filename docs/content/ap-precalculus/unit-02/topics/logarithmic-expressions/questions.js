@@ -12,7 +12,8 @@ export const bank = {
       prompt: "Which equation is equivalent to log₆ 216 = 3?",
       choices: ["3⁶ = 216", "6³ = 216", "216³ = 6", "6 · 3 = 216"],
       correctAnswer: 1,
-      explanation: "log_b c = a if and only if bᵃ = c. So log₆ 216 = 3 means 6³ = 216.",
+      explanation:
+        "log_b c = a if and only if bᵃ = c. Therefore, log₆ 216 = 3 means 6³ = 216.",
       sourceIds: ["ced", "ced-topic-2-9"],
       choiceExplanations: [
         "The base is 6, so 6 is raised to the power 3, not 3 to the power 6.",

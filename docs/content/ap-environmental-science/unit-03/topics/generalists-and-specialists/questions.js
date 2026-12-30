@@ -67,11 +67,11 @@ export const bank = build("3.1", [
       ["Species B is a generalist, because it eats many foods.", null],
       [
         "Species B is a specialist, because it eats fish.",
-        "Fish make up less than a quarter of its diet.",
+        "Fish constitute less than a quarter of its diet.",
       ],
     ],
     "D",
-    "Species B uses four types of food, and no single one makes up more than 32 percent.",
+    "Species B uses four types of food, and no single one constitutes more than 32 percent.",
     "Consider how the diet is spread out, not at any one food.",
     birds,
   ),

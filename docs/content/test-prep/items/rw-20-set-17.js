@@ -109,7 +109,7 @@ export const items = [
         "“Although” leads us to expect a compliment rather than a second complaint.",
       ],
     ],
-    "“Although” sets the experts’ view against the fact that the inventions could not be used. The word must be a compliment that goes with “suggestive.”",
+    "“Although” sets the experts’ view against the fact that the inventions could not be used. The word must be a compliment that is consistent with “suggestive.”",
   ),
   item(
     "006",
@@ -143,12 +143,12 @@ export const items = [
       ["ancient", "The age of the information is never raised."],
       [
         "reliable",
-        "“However” calls for a weakness that the “habit of priceless value” makes up for.",
+        "“However” calls for a weakness that the “habit of priceless value” compensates for.",
       ],
       ["scanty", null],
       [
         "complete",
-        "If the information were complete, the habit would have nothing to make up for.",
+        "If the information were complete, the habit would have nothing to compensate for.",
       ],
     ],
     "“However” introduces a drawback: even if the boy has learned few facts, he has gained a habit of “priceless value.” The word must mean “small in amount.”",

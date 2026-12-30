@@ -27,7 +27,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "The probabilities add to 1, and 1 − (0.45 + 0.38 + 0.12) = 0.05.",
-    "What must all four add up to?",
+    "What must the four values sum to?",
     blood,
   ),
   question(

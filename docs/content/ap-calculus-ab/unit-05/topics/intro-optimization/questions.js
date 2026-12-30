@@ -10,7 +10,7 @@ export const bank = build("5.10", [
       ["The area is as large as possible.", "This describes the objective."],
       [
         "The garden is a square.",
-        "This turns out to be true of the best garden, but it is not given.",
+        "This is in fact true of the best garden, but it is not given.",
       ],
       ["The width is greater than the length.", "Nothing in the problem says this."],
       ["The garden uses 200 feet of fence in all.", null],
@@ -76,7 +76,7 @@ export const bank = build("5.10", [
       ["0 < x < 2", "The volume is greatest at 2, but larger cuts are possible."],
     ],
     "B",
-    "The base has side 12 − 2x, which must be positive. So x < 6, and a cut must have x > 0.",
+    "The base has side 12 − 2x, which must be positive. Therefore, x < 6, and a cut must have x > 0.",
     "Each side of the sheet loses a length x at both ends.",
   ),
   question(

@@ -13,7 +13,7 @@ export const bank = build("6.2", [
       ["The tax on imports", "This is a tariff."],
     ],
     "A",
-    "It tells how much of one currency you must give to get one unit of the other.",
+    "It tells how much of one currency you must give to obtain one unit of the other.",
     "It is a price. What is being bought?",
   ),
   question(

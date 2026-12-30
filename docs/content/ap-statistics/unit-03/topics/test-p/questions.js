@@ -145,7 +145,7 @@ export const bank = build("3.7", [
       ["0.001", null],
     ],
     "C",
-    "p̂ = 0.16, and the standard deviation is √(0.10 × 0.90/225) = 0.02. So z = 0.06/0.02 = 3, and the area above 3 is about 0.0013.",
+    "p̂ = 0.16, and the standard deviation is √(0.10 × 0.90/225) = 0.02. Therefore, z = 0.06/0.02 = 3, and the area above 3 is about 0.0013.",
     "Find p̂, the standard deviation, and then z.",
   ),
 ]);

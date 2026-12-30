@@ -157,7 +157,7 @@ export const items = [
     near: "A",
     values: ["(2 * 2 - 3) * (4 + 8 - 1)", ["59", "11", "41", "77"]],
     explanation:
-      "Multiply by 2x to get 2x³ + 8x² − 2x. Multiply by −3 to get −3x² − 12x + 3. Add the like terms.",
+      "Multiply by 2x to obtain 2x³ + 8x² − 2x. Multiply by −3 to obtain −3x² − 12x + 3. Add the like terms.",
   }),
   typed("012", "equivalent-expressions", "hard", {
     stem: "For x > 2, the expression 3/(x − 2) − 1/(x + 2) is equivalent to (ax + b)/(x² − 4), where a and b are constants. What is the value of a + b?",
@@ -279,7 +279,7 @@ export const items = [
     acceptedAnswers: ["2100"],
     compute: "(48 * 2400 + 12 * 900) / 60",
     explanation:
-      "The populations are 48(2,400) = 115,200 and 12(900) = 10,800, which add to 126,000. Divide by 60 square miles to get 2,100.",
+      "The populations are 48(2,400) = 115,200 and 12(900) = 10,800, which add to 126,000. Divide by 60 square miles to obtain 2,100.",
   }),
   choice("023", "percentages", "medium", {
     stem: "At a school, 40% of the students play a sport, and 30% of those who play a sport play more than one. If 54 students play more than one sport, how many students are at the school?",
@@ -335,7 +335,7 @@ export const items = [
       ["The means are equal, and set A has the greater standard deviation.", null],
       [
         "Set A has the greater mean, and the standard deviations are equal.",
-        "Both sets add up to 40.",
+        "Both sets total 40.",
       ],
       [
         "The means are equal, and set B has the greater standard deviation.",
@@ -345,7 +345,7 @@ export const items = [
     near: "A",
     verification: idea("B"),
     explanation:
-      "Each set adds up to 40, so each mean is 8. In set B, three values sit at the mean. In set A only one does, so its values are more spread out.",
+      "Each set totals 40, so each mean is 8. In set B, three values sit at the mean. In set A only one does, so its values are more spread out.",
   }),
   choice("027", "two-variable-data", "medium", {
     stem: "The scatterplot shows the length, in centimeters, of a plant over 10 weeks, with a line of best fit. If the trend continues, what length does the line predict for week 14?",
@@ -595,7 +595,7 @@ export const items = [
     near: "A",
     values: ["180 - 2 * (180 - 116)", ["64", "58", "52", "116"]],
     explanation:
-      "Angle ACB = 180° − 116° = 64°. Because AB = AC, angle B is also 64°. So angle A = 180° − 128° = 52°.",
+      "Angle ACB = 180° − 116° = 64°. Because AB = AC, angle B is also 64°. Therefore, angle A = 180° − 128° = 52°.",
   }),
   choice("039", "right-triangles-trig", "medium", {
     stem: "A straight ramp rises 2 feet from one end to the other. The sine of the angle between the ramp and the level ground is 0.08. How long is the ramp, in feet?",
@@ -615,7 +615,7 @@ export const items = [
     acceptedAnswers: ["35"],
     compute: "(90 + 15) / 3",
     explanation:
-      "The cosine of an acute angle equals the sine of the angle that completes it to 90°. So x + (2x − 15) = 90, 3x = 105, and x = 35.",
+      "The cosine of an acute angle equals the sine of the angle that completes it to 90°. Therefore, x + (2x − 15) = 90, 3x = 105, and x = 35.",
   }),
   choice("041", "circles", "medium", {
     stem: "A circle in the xy-plane has its center at (4, −1) and passes through the point (7, 3). Which equation represents the circle?",

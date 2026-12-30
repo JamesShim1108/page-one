@@ -73,7 +73,7 @@ export const bank = build("5.3", [
     ],
     "B",
     "Party control shapes who sets the agenda and what comes to a vote.",
-    "Identify the job that parties do inside the government.",
+    "Identify the role that parties play inside the government.",
   ),
   question(
     "linkage",

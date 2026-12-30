@@ -471,7 +471,7 @@ export const items = [
       ["By contrast,", null],
       [
         "As a result,",
-        "The turning head does not cause the still eyes but makes up for them.",
+        "The turning head does not cause the still eyes but compensates for them.",
       ],
     ],
     "The first sentence is about great movement, and the second is about almost none.",

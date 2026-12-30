@@ -53,7 +53,7 @@ export const bank = topicBank("3.3", [
         "The Declaratory Act did not end the Navigation Acts.",
       ],
     ],
-    why: "By repealing the tax but asserting its authority, Parliament made clear that it would not give up its claim to govern the colonies.",
+    why: "By repealing the tax but asserting its authority, Parliament made clear that it would not relinquish its claim to govern the colonies.",
     d: "The promise choice is close because repeal looked like a concession, but Parliament insisted on its power.",
   },
   {

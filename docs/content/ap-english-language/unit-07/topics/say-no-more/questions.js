@@ -125,7 +125,7 @@ export const bank = build("7.1", [
       ["“I agree to this Constitution with all its faults, if they are such”", null],
       [
         "“I think it will astonish our enemies, who are waiting with confidence”",
-        "This looks at the effect on others.",
+        "This examines the effect on others.",
       ],
       ["“I think a general Government necessary for us”", "This is a reason to agree."],
     ],
@@ -155,7 +155,7 @@ export const bank = build("7.1", [
       ],
     ],
     "D",
-    "The review speaks of two groups, and it found hardly any effect in one of them. The claim should be the same size as the evidence.",
+    "The review speaks of two groups, and it found almost no effect in one of them. The claim should be the same size as the evidence.",
     "Which claim is exactly as large as the finding?",
     d,
   ),

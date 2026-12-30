@@ -149,6 +149,6 @@ export const bank = build("1.12", [
     ],
     "B",
     "A logarithm needs a positive input: 9 − x² > 0 when −3 < x < 3.",
-    "The logarithm of 0 is undefined, so the endpoints are left out. For a square root, they would be included.",
+    "The logarithm of 0 is undefined, so the endpoints are excluded. For a square root, they would be included.",
   ),
 ]);

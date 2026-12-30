@@ -53,7 +53,7 @@ export const bank = build("5.5", [
     ],
     "C",
     "Energies spread out toward higher values, and the area remains the same.",
-    "The average energy goes up, but the number of molecules does not.",
+    "The average energy increases, but the number of molecules does not.",
   ),
   question(
     "distribution",

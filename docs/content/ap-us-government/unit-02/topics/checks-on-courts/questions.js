@@ -163,7 +163,7 @@ export const bank = build("2.11", [
       ["The Court began to uphold New Deal laws while the plan was debated.", null],
     ],
     "C",
-    "The plan did not pass, and the rulings changed anyway. Historians disagree about how much one caused the other.",
+    "The plan did not pass, and the rulings changed nonetheless. Historians disagree about how much one caused the other.",
     "Identify a change in what the Court did.",
   ),
 ]);

@@ -114,7 +114,7 @@ export const bank = build("4.3", [
     ],
     "D",
     "Lime is basic, so it makes acidic soil less acidic.",
-    "Compare 4.8 with 6.5. The pH must go up.",
+    "Compare 4.8 with 6.5. The pH must increase.",
   ),
   question(
     "texture",

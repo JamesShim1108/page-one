@@ -90,7 +90,7 @@ export const bank = build("5.3", [
         "The sixth adds 4 × 25 = $100.",
       ],
       ["5, because the fifth now adds $125", null],
-      ["3, because fewer people want a mowed lawn", "Do not guess. Use the new MRP."],
+      ["3, because fewer people want a mowed lawn", "Avoid estimating. Use the new MRP."],
     ],
     "D",
     "The fifth adds 5 × 25 = $125, and the sixth adds $100.",
@@ -133,7 +133,7 @@ export const bank = build("5.3", [
       ],
       [
         "It hires janitors where MRP is above the wage.",
-        "It goes on until they are equal.",
+        "It continues until they are equal.",
       ],
     ],
     "A",
@@ -148,7 +148,7 @@ export const bank = build("5.3", [
     [
       [
         "Hire fewer workers, because MRP falls with each one",
-        "Falling is fine as long as it is above the wage.",
+        "Falling is acceptable as long as it is above the wage.",
       ],
       ["Raise the wage to $90", "Nobody asks it to pay more than the market wage."],
       ["Hire more workers, because MRP is above the wage", null],
@@ -158,7 +158,7 @@ export const bank = build("5.3", [
       ],
     ],
     "B",
-    "It goes on until the MRP has fallen to $70.",
+    "It continues until the MRP has fallen to $70.",
     "Compare MRP with MRC.",
   ),
   question(

@@ -127,7 +127,7 @@ export const bank = build("6.4", [
       ["2.4 rad/s", "This adds the mass to the inertia."],
     ],
     "A",
-    "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+    "The person adds 50(4) = 200 kg·m². Therefore, 200(3) = 400ω, and ω = 1.5 rad/s.",
     "How much inertia does the person add?",
   ),
   question(

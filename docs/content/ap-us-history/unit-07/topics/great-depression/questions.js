@@ -98,7 +98,7 @@ export const bank = topicBank("7.9", [
     [
       [
         "a complete refusal to take any type of action at all",
-        "He set up loans and public works.",
+        "He established loans and public works.",
       ],
       [
         "the largest program of direct payments in the nation’s history",

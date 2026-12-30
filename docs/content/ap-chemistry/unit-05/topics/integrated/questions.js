@@ -14,7 +14,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "The first-order equation, ln[A]ₜ = −kt + ln[A]₀, is the equation of a line.",
-    "Which order goes with a logarithm?",
+    "Which order corresponds to a logarithm?",
   ),
   question(
     "half-life",
@@ -59,7 +59,7 @@ export const bank = build("5.3", [
     ],
     "D",
     "For second order, 1/[X] rises along a line with slope k.",
-    "Which order goes with 1/[X]?",
+    "Which order corresponds to 1/[X]?",
   ),
   question(
     "equations",

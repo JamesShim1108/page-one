@@ -49,7 +49,7 @@ export const bank = build("3.2", [
       ],
     ],
     "D",
-    "One person’s spending is another person’s income, and this goes on in smaller and smaller rounds.",
+    "One person’s spending is another person’s income, and this continues in smaller and smaller rounds.",
     "What does the person who receives the dollar do?",
   ),
   question(

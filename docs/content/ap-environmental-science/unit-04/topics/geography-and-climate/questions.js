@@ -90,7 +90,7 @@ export const bank = build("4.8", [
       ["From the west, because station 2 gets far more rain than station 3", null],
       [
         "From the east, because station 4 gets the least rain",
-        "The windward side gets the most rain.",
+        "The windward side receives the most rain.",
       ],
       [
         "The direction cannot be found from rainfall.",

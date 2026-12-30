@@ -181,6 +181,6 @@ export const bank = build("3.15", [
     ],
     "C",
     "Each part becomes (10d)²/(10E) = 10 × d²/E. The same pattern in a larger sample is stronger evidence.",
-    "Try it with one cell: (24 − 16)²/16 and (240 − 160)²/160.",
+    "Test this with one cell: (24 − 16)²/16 and (240 − 160)²/160.",
   ),
 ]);

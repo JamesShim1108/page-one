@@ -108,7 +108,7 @@ export const bank = build("7.3", [
     ],
     "B",
     "It moves 3 cm four times: to the middle, to the other end, to the middle, and back.",
-    "Follow the object, and add up each part.",
+    "Follow the object, and add each part.",
   ),
   question(
     "three",

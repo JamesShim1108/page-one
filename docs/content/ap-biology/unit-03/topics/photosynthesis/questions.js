@@ -41,7 +41,7 @@ export const bank = build("3.4", [
       ["From water", null],
     ],
     "A",
-    "Water is split in the light reactions to replace electrons, and oxygen is left over.",
+    "Water is split in the light reactions to replace electrons, and oxygen remains.",
     "Which molecule is split when light is captured?",
   ),
   question(
@@ -95,9 +95,9 @@ export const bank = build("3.4", [
       ],
       [
         "The Calvin cycle uses light directly.",
-        "It goes on for a short time after the light is off.",
+        "It continues for a short time after the light is off.",
       ],
-      ["The Calvin cycle does not need ATP or NADPH.", "It slows as they run out."],
+      ["The Calvin cycle does not need ATP or NADPH.", "It slows as they are depleted."],
       ["The Calvin cycle runs until its ATP and NADPH run out.", null],
     ],
     "B",

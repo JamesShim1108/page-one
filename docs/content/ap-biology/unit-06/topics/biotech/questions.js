@@ -128,7 +128,7 @@ export const bank = build("6.8", [
     [
       [
         "No, because his bands are not the same as the child’s",
-        "A child gets only half of its bands from the father.",
+        "A child receives only half of its bands from the father.",
       ],
       ["Yes, because he has the child’s other band", null],
       [

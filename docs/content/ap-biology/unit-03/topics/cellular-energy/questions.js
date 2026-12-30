@@ -96,12 +96,12 @@ export const bank = build("3.3", [
     "Which enzyme is most likely missing in the mutant cells?",
     [
       ["The one that changes W to X", "Plenty of X is made."],
-      ["The one that changes Y to Z", "Y would build up, and there is none."],
+      ["The one that changes Y to Z", "Y would accumulate, and there is none."],
       ["The one that changes Z to W", "This is not a step in the pathway."],
       ["The one that changes X to Y", null],
     ],
     "B",
-    "X builds up to 95, and there is no Y or Z. The line is blocked right after X.",
+    "X accumulates to 95, and there is no Y or Z. The line is blocked right after X.",
     "Find where the material piles up.",
     steps,
   ),
@@ -174,7 +174,7 @@ export const bank = build("3.3", [
       ["17 units are left over, and much of this is lost as heat.", null],
     ],
     "C",
-    "31 − 14 = 17. Because energy is left over, the pair can go forward.",
+    "31 − 14 = 17. Because energy remains, the pair can go forward.",
     "Subtract the cost from the payment.",
   ),
 ]);

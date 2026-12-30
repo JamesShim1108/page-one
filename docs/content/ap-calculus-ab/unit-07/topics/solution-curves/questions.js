@@ -26,7 +26,7 @@ export const bank = build("7.4", [
       ],
       [
         "It ends, and does not go any farther.",
-        "A solution goes on in both directions as long as it is defined.",
+        "A solution continues in both directions as long as it is defined.",
       ],
     ],
     "A",
@@ -80,7 +80,7 @@ export const bank = build("7.4", [
     ],
     "A",
     "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
-    "Find the constant solutions first. Then look at the sign of the slope between them.",
+    "Find the constant solutions first. Then examine the sign of the slope between them.",
   ),
   question(
     "family",

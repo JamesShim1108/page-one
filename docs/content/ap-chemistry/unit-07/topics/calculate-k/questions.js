@@ -23,7 +23,7 @@ export const bank = build("7.4", [
     "For 2 NO₂ ⇌ N₂O₄, the equilibrium pressures are 0.50 atm NO₂ and 1.7 atm N₂O₄. What is Kp?",
     [
       ["3.4", "Square the pressure of NO₂."],
-      ["0.15", "The product, N₂O₄, goes on top."],
+      ["0.15", "The product, N₂O₄, belongs in the numerator."],
       ["0.85", "Divide by 0.25. Do not multiply by 0.50."],
       ["6.8", null],
     ],
@@ -100,7 +100,7 @@ export const bank = build("7.4", [
       ["0.050", "The change in HI is 0.20, and only half as much H₂ forms."],
       ["0.13", "Square 0.80, and multiply 0.10 by 0.10."],
       ["0.016", null],
-      ["64", "HI is the reactant, so it goes on the bottom."],
+      ["64", "HI is the reactant, so it belongs in the denominator."],
     ],
     "A",
     "[H₂] = [I₂] = 0.10 M, so K = (0.10)(0.10)/(0.80)² = 0.016.",

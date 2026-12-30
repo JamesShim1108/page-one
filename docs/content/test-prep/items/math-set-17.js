@@ -269,7 +269,7 @@ export const items = [
       choicePoints: { A: [13], B: [12], C: [-11], D: [15] },
     },
     explanation:
-      "There are no real solutions when b² − 4(4)(9) is negative, which means b² < 144. So b must be between −12 and 12.",
+      "There are no real solutions when b² − 4(4)(9) is negative, which means b² < 144. Therefore, b must be between −12 and 12.",
   }),
   typed("023", "nonlinear-equations", "hard", {
     stem: "|2x − 9| = 15\n\nWhat is the sum of the solutions to the given equation?",
@@ -317,7 +317,7 @@ export const items = [
       ["1", "This counts only the high point at (0, 3)."],
       ["2", "This counts only the two outer points."],
       ["3", null],
-      ["4", "A line a little lower than y = 3 would meet the curve four times."],
+      ["4", "A line slightly lower than y = 3 would meet the curve four times."],
     ],
     near: "D",
     // The curve is at 3 when (x² − 4)² = 16, so x² = 0 or x² = 8.
@@ -339,7 +339,7 @@ export const items = [
     acceptedAnswers: ["80"],
     compute: "68 * 100 / 85",
     explanation:
-      "The price after the discount is 85% of the old price. So 0.85p = 68, and p = 80. Adding 15% of 68 would give too little, because the 15% was taken from the larger price.",
+      "The price after the discount is 85% of the old price. Therefore, 0.85p = 68, and p = 80. Adding 15% of 68 would give too little, because the 15% was taken from the larger price.",
   }),
   choice("029", "ratios-rates", "medium", {
     stem: "A car travels at a constant speed of 66 feet per second. What is its speed in miles per hour? (1 mile = 5,280 feet)",
@@ -352,7 +352,7 @@ export const items = [
     near: "C",
     values: ["R(66 * 3600, 5280)", ["45", "R(484, 5)", "R(3, 4)", "66"]],
     explanation:
-      "In one hour there are 3,600 seconds, so the car goes 66(3,600) = 237,600 feet. Divide by 5,280 feet per mile to get 45 miles.",
+      "In one hour there are 3,600 seconds, so the car goes 66(3,600) = 237,600 feet. Divide by 5,280 feet per mile to obtain 45 miles.",
   }),
   typed("030", "circles", "medium", {
     stem: "A circle has a radius of 12 inches. An arc of the circle has a length of 5π inches. What is the measure, in degrees, of the central angle for this arc?",

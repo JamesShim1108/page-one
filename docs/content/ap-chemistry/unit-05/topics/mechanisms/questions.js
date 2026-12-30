@@ -75,7 +75,7 @@ export const bank = build("5.7", [
       ],
     ],
     "B",
-    "It sits in a valley of the energy profile and sometimes can be detected.",
+    "It lies in a valley of the energy profile and sometimes can be detected.",
     "Which one is in a valley, and which one is on a peak?",
   ),
   question(

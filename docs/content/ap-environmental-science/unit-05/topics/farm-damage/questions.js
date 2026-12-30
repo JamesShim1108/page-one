@@ -53,7 +53,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "Decomposers need oxygen. Tilling gives them more, and they release carbon dioxide as they work.",
-    "What do decomposers do when they get more oxygen?",
+    "What do decomposers do when they receive more oxygen?",
   ),
   question(
     "slash",

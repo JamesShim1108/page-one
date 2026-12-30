@@ -43,7 +43,7 @@ export const bank = build("3.9", [
       ["Was the law passed by both houses?", "This concerns how laws are made."],
     ],
     "B",
-    "It looks at the substance of a law and not only at how it is carried out.",
+    "It examines the substance of a law and not only how it is carried out.",
     "“Substance” is what a thing is made of.",
   ),
   question(

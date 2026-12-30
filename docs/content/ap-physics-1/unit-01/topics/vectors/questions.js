@@ -59,7 +59,7 @@ export const bank = build("1.1", [
     ],
     "D",
     "The speeds are 14 m/s and 9 m/s. The minus sign says that ball A moves down.",
-    "What does the minus sign tell you, and what does the number tell you?",
+    "What does the minus sign indicate, and what does the number indicate?",
   ),
   question(
     "arrows",
@@ -79,7 +79,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "Each centimeter stands for 20 ÷ 4 = 5 m/s. So 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
+    "Each centimeter stands for 20 ÷ 4 = 5 m/s. Therefore, 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
     "Check both the length and the way it points.",
   ),
   question(
@@ -148,7 +148,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "Distance adds up the entire path, so it equals the length of the track.",
+    "Distance includes the entire path, so it equals the length of the track.",
     "Which quantity cares about the path?",
   ),
   question(

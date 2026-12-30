@@ -82,7 +82,7 @@ export const bank = build("1.8", [
       ],
     ],
     "D",
-    "Fluorine is at the top of group 17, and iodine is lower. So for halogens, reactivity decreases down the group.",
+    "Fluorine is at the top of group 17, and iodine is lower. Therefore, for halogens, reactivity decreases down the group.",
     "One clear counterexample is enough to disprove “always.”",
   ),
   question(
@@ -146,6 +146,6 @@ export const bank = build("1.8", [
     ],
     "D",
     "Each mole of M loses 3 mol of electrons, so the ion is M³⁺. With O²⁻, the formula is M₂O₃.",
-    "Divide the electrons by the moles of metal to get the charge.",
+    "Divide the electrons by the moles of metal to obtain the charge.",
   ),
 ]);

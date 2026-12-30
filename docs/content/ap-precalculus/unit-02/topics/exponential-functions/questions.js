@@ -153,7 +153,7 @@ export const bank = {
       choices: ["g(x) = 6(1.5)ˣ", "g(x) = 6 + (7/6)ˣ", "g(x) = 6 + 2x", "g(x) = 2ˣ + 5"],
       correctAnswer: 3,
       explanation:
-        "Subtracting 5 gives 1, 2, 4, 8, which are proportional with ratio 2. So g(x) = 2ˣ + 5. Check: g(3) = 8 + 5 = 13.",
+        "Subtracting 5 gives 1, 2, 4, 8, which are proportional with ratio 2. Therefore, g(x) = 2ˣ + 5. Check: g(3) = 8 + 5 = 13.",
       sourceIds: ["ced", "ced-topic-2-3"],
       choiceExplanations: [
         "6(1.5)ˣ gives 6, 9, 13.5, 20.25.",

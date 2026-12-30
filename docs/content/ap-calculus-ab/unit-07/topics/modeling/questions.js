@@ -100,7 +100,7 @@ export const bank = build("7.1", [
     "hard",
     "For dP/dt = 0.3P − 60, for which values of P is the population decreasing?",
     [
-      ["P > 200", "Try P = 300: 90 − 60 is positive."],
+      ["P > 200", "Test P = 300: 90 − 60 is positive."],
       ["P < 60", "The rate is also negative for values such as P = 100."],
       ["P < 200", null],
       ["P < 0.3", "This uses the constant rather than the point where the rate is zero."],
@@ -121,7 +121,7 @@ export const bank = build("7.1", [
       ["grams", "k times grams has to give grams per day."],
     ],
     "B",
-    "The left side is in grams per day, and y is in grams. So k is in 1/day.",
+    "The left side is in grams per day, and y is in grams. Therefore, k is in 1/day.",
     "Units must match on both sides. What times grams gives grams per day?",
   ),
 ]);

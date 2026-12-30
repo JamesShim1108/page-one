@@ -183,7 +183,7 @@ export const bank = build("2.3", [
       ],
     ],
     "B",
-    "When young adults leave, they take their future children with them, and older people make up more of those who remain.",
+    "When young adults leave, they take their future children with them, and older people constitute more of those who remain.",
     "Local composition is shaped by who moves in and out.",
   ),
 ]);

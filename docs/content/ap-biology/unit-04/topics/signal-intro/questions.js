@@ -49,7 +49,7 @@ export const bank = build("4.2", [
       ["It adds a phosphate to another molecule.", null],
       [
         "It removes a phosphate from another molecule.",
-        "This is the job of a phosphatase.",
+        "This is the function of a phosphatase.",
       ],
       ["It carries the ligand into the cell.", "The ligand usually remains outside."],
       ["It builds new receptors in the membrane.", "Ribosomes make proteins."],

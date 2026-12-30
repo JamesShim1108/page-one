@@ -14,7 +14,7 @@ export const bank = build("4.7", [
     ],
     "A",
     "Savers and investors plan for years and care about buying power.",
-    "Which rate goes with saving and investment?",
+    "Which rate corresponds to saving and investment?",
   ),
   question(
     "curves",

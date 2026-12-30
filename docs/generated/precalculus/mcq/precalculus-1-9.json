@@ -572,7 +572,7 @@
         "g has a hole at x = −1, because no output value is listed there."
       ],
       "correctAnswer": 0,
-      "explanation": "From the left, the output values are negative and grow in magnitude, and from the right they are positive and grow in magnitude. So lim x→−1⁻ g(x) = −∞ and lim x→−1⁺ g(x) = ∞.",
+      "explanation": "From the left, the output values are negative and grow in magnitude, and from the right they are positive and grow in magnitude. Therefore, lim x→−1⁻ g(x) = −∞ and lim x→−1⁺ g(x) = ∞.",
       "sourceIds": [
         "ced",
         "ced-topic-1-9"
@@ -700,7 +700,7 @@
       "choiceExplanations": [
         "The limit is ∞, not 0. Slower speeds take more time.",
         "This reverses the input and output. The limit describes T as s approaches 0.",
-        "T(1) = 120, but T keeps increasing as s gets closer to 0.",
+        "T(1) = 120, but T keeps increasing as s approaches 0.",
         "T(s) increases without bound as s approaches 0 from the right."
       ],
       "nearMissIndex": 1,

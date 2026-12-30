@@ -99,7 +99,7 @@ export const bank = build("2.9", [
     ],
     "A",
     "Both ratios are 28 ÷ 40 = 70 for every 100. But Jova’s dependents are mostly children, and Kell’s are mostly old.",
-    "Consider which column makes up most of the dependents.",
+    "Consider which column constitutes most of the dependents.",
     groups,
   ),
   question(

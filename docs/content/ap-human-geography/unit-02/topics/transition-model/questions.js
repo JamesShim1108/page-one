@@ -114,7 +114,7 @@ export const bank = build("2.5", [
       ["It grew by about 0.3 percent.", "There were more deaths than births."],
       [
         "It shrank by about 3 percent.",
-        "The rates are per 1,000. Divide by 10 to get a percent.",
+        "The rates are per 1,000. Divide by 10 to obtain a percent.",
       ],
       ["It remained the same.", "The two rates were not equal."],
     ],

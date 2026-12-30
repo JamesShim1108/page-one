@@ -161,6 +161,6 @@ export const bank = build("3.1", [
     ],
     "D",
     "A census measures the entire population, so nothing must be estimated.",
-    "Who was left out of the survey?",
+    "Who was excluded from the survey?",
   ),
 ]);

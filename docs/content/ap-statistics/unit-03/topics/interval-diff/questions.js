@@ -29,7 +29,7 @@ export const bank = build("3.10", [
     ],
     "C",
     "The point estimate is 0.55 − 0.40 = 0.15.",
-    "What is the best single guess for the difference?",
+    "What is the best single estimate for the difference?",
   ),
   question(
     "watch-out",
@@ -67,7 +67,7 @@ export const bank = build("3.10", [
     "medium",
     "Random samples of 50 cats and 50 dogs are taken at a large shelter. In all, 8 cats and 22 dogs have a chip. Why is a two-sample z-interval not appropriate?",
     [
-      ["The sample sizes are equal.", "Equal sizes are fine."],
+      ["The sample sizes are equal.", "Equal sizes are acceptable."],
       ["The two proportions are different.", "This is what the interval measures."],
       ["There are fewer than 10 cats with a chip.", null],
       [

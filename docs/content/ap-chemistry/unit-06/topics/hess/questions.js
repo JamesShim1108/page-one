@@ -61,7 +61,7 @@ export const bank = build("6.9", [
       ["−1,000 kJ/mol", "Add the values. Do not multiply them."],
     ],
     "D",
-    "The two reactions add up to the target: −50 + 20 = −30.",
+    "The two reactions sum to the target: −50 + 20 = −30.",
     "Add the equations. What cancels?",
   ),
   question(
@@ -104,10 +104,7 @@ export const bank = build("6.9", [
         "Nothing, because energy is conserved",
         "The values belong to the equations as written.",
       ],
-      [
-        "Reverse both signs, and double both values",
-        "Each reaction gets its own change.",
-      ],
+      ["Reverse both signs, and double both values", "Each reaction has its own change."],
       ["Change the sign of the first, and double the second", null],
       ["Square the second value", "Multiply it by 2."],
     ],

@@ -37,7 +37,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "Each user keeps the gain and shares the cost, so each one has a reason to take more.",
-    "Who gets the gain, and who pays the cost?",
+    "Who receives the gain, and who pays the cost?",
   ),
   question(
     "idea",

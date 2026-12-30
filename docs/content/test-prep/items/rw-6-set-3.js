@@ -458,7 +458,7 @@ export const items = [
       ],
       ["the displacement which was actually the consequence of our own motion.", null],
     ],
-    "People on a smoothly moving ship think that the shore is moving. In the same way, people on a turning Earth would think that the stars are moving, when the motion is really their own.",
+    "People on a smoothly moving ship think that the shore is moving. In the same way, people on a turning Earth would think that the stars are moving, when the motion is actually their own.",
   ),
   item(
     "019",

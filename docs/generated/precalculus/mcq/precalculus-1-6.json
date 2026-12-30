@@ -416,7 +416,7 @@
         "The sign of the leading term of p is negative, and the degree of the leading term is even; therefore, lim x→−∞ p(x) = −∞ and lim x→∞ p(x) = −∞."
       ],
       "correctAnswer": 1,
-      "explanation": "The leading term is −3x⁵: negative sign, odd degree. For large positive x, −3x⁵ is very negative, and for large negative x it is very positive. So lim x→−∞ p(x) = ∞ and lim x→∞ p(x) = −∞.",
+      "explanation": "The leading term is −3x⁵: negative sign, odd degree. For large positive x, −3x⁵ is very negative, and for large negative x it is very positive. Therefore, lim x→−∞ p(x) = ∞ and lim x→∞ p(x) = −∞.",
       "sourceIds": [
         "ced",
         "ced-topic-1-6"
@@ -458,7 +458,7 @@
         "This is the end behavior of an odd-degree polynomial with a negative leading coefficient."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Even degree means both ends match. The sign of the leading coefficient picks ∞ or −∞.",
+      "distinguisher": "Even degree means both ends match. The sign of the leading coefficient determines ∞ or −∞.",
       "skillLabel": "Describe function characteristics",
       "skillCode": "3.A"
     },

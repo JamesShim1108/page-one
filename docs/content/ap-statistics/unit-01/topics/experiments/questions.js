@@ -106,7 +106,7 @@ export const bank = build("1.13", [
       ],
     ],
     "B",
-    "Many colds get better in five days with no treatment, and people may feel better simply because they were treated.",
+    "Many colds improve in five days with no treatment, and people may feel better simply because they were treated.",
     "Determine what would have happened without the syrup.",
   ),
   question(

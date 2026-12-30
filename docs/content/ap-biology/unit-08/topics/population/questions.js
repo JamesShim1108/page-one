@@ -60,7 +60,7 @@ export const bank = build("8.3", [
       ["When it has reached its carrying capacity", "Growth is near zero by then."],
     ],
     "C",
-    "With plenty of food and space and few enemies, a population can grow at its maximum rate. This does not last.",
+    "With ample food and space and few enemies, a population can grow at its maximum rate. This does not last.",
     "What would have to be true for every new individual to survive and reproduce?",
   ),
   question(
@@ -125,11 +125,11 @@ export const bank = build("8.3", [
       ["A line graph with time on the x-axis", null],
       [
         "A line graph with time on the y-axis",
-        "The independent variable goes on the x-axis.",
+        "The independent variable belongs on the x-axis.",
       ],
     ],
     "A",
-    "Time is the independent variable and goes on the x-axis. The number of cells goes on the y-axis.",
+    "Time is the independent variable and belongs on the x-axis. The number of cells belongs on the y-axis.",
     "What did the researchers set, and what did they measure?",
     yeast,
   ),

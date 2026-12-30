@@ -137,7 +137,7 @@ export const bank = build("2.5", [
         "Molecules cross only from the inside to the outside.",
         "Nothing favors one direction.",
       ],
-      ["Molecules can cross only if the cell uses ATP.", "Passive movement goes on."],
+      ["Molecules can cross only if the cell uses ATP.", "Passive movement continues."],
     ],
     "B",
     "There is movement but no net movement. This is equilibrium.",

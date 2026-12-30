@@ -18,7 +18,7 @@ export const bank = build("6.6", [
       ["4,440 kJ", "Multiply by 0.500. Do not divide."],
       ["1,110 kJ", null],
       ["222 kJ", "Check the decimal point."],
-      ["2,220 kJ", "This goes with a whole mole of C₃H₈."],
+      ["2,220 kJ", "This corresponds to a whole mole of C₃H₈."],
     ],
     "D",
     "0.500 × 2,220 = 1,110 kJ.",
@@ -31,7 +31,7 @@ export const bank = build("6.6", [
     "easy",
     "How much heat is released when 5 mol of O₂ is used up?",
     [
-      ["11,100 kJ", "2,220 kJ goes with all 5 mol of O₂."],
+      ["11,100 kJ", "2,220 kJ corresponds to all 5 mol of O₂."],
       ["444 kJ", "This is for 1 mol of O₂."],
       ["6,660 kJ", "This multiplies by the 3 of CO₂."],
       ["2,220 kJ", null],
@@ -78,7 +78,7 @@ export const bank = build("6.6", [
     "medium",
     "How many moles of CO₂ form when 740 kJ is released?",
     [
-      ["3.00 mol", "This goes with 2,220 kJ."],
+      ["3.00 mol", "This corresponds to 2,220 kJ."],
       ["0.333 mol", "This is the amount of C₃H₈. Multiply by 3."],
       ["9.00 mol", "Divide 740 by 2,220 first."],
       ["1.00 mol", null],
@@ -134,6 +134,6 @@ export const bank = build("6.6", [
     ],
     "C",
     "Al is limiting: 1.00 mol of Al is half of the 2 mol in the equation, and 852 ÷ 2 = 426 kJ.",
-    "Which reactant runs out first?",
+    "Which reactant is depleted first?",
   ),
 ]);

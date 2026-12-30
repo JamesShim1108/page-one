@@ -97,7 +97,7 @@ export const bank = build("3.14", [
       ],
     ],
     "C",
-    "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+    "χ² sums the gaps between observed and expected counts, so small gaps give a small value.",
     "What does χ² measure?",
   ),
   question(

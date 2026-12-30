@@ -43,7 +43,7 @@ export const bank = build("8.9", [
       ["Water that has passed through trash", null],
     ],
     "C",
-    "It picks up chemicals on the way, so it must be collected and treated.",
+    "It acquires chemicals on the way, so it must be collected and treated.",
     "What happens to rain that falls on trash?",
   ),
   question(
@@ -58,7 +58,7 @@ export const bank = build("8.9", [
       ["Nitrogen", "It does not burn."],
     ],
     "C",
-    "Bacteria make methane as they break down trash without oxygen.",
+    "Bacteria make methane as they decompose trash without oxygen.",
     "It is also the main part of natural gas.",
   ),
   question(
@@ -84,7 +84,7 @@ export const bank = build("8.9", [
     [
       ["They release radon as they become old.", "Radon comes from rock."],
       ["They attract birds that carry plague.", "Fleas on rodents carry plague."],
-      ["They turn into toxic leachate overnight.", "They break down very slowly."],
+      ["They turn into toxic leachate overnight.", "They decompose very slowly."],
       ["Mosquitoes breed in the water inside them.", null],
     ],
     "B",

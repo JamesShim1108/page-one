@@ -244,7 +244,7 @@ export const items = [
     acceptedAnswers: ["18"],
     compute: "(12 * 12) / (4 * 2)",
     explanation:
-      "There is exactly one real solution when b² − 4ac = 0. So 144 − 4(2)k = 0, and k = 18.",
+      "There is exactly one real solution when b² − 4ac = 0. Therefore, 144 − 4(2)k = 0, and k = 18.",
   }),
 
   // ---------- Percentages and rates ----------

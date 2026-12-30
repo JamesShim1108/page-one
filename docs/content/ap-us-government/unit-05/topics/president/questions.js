@@ -42,7 +42,7 @@ export const bank = build("5.8", [
     ],
     "A",
     "Reyes wins North and South: 20 + 15 = 35.",
-    "Find the winner of each state, and add up the electors.",
+    "Find the winner of each state, and total the electors.",
     result,
   ),
   question(
@@ -112,11 +112,11 @@ export const bank = build("5.8", [
     "medium",
     "How does winner-take-all affect where presidential candidates campaign?",
     [
-      ["They spend equal time in every state.", "Most states get few visits."],
+      ["They spend equal time in every state.", "Most states receive few visits."],
       ["They focus on states where the race is close.", null],
       [
         "They visit only the states with the most people.",
-        "Large states that are not close get little attention.",
+        "Large states that are not close receive little attention.",
       ],
       [
         "They remain in the states that they are sure to win.",
@@ -125,7 +125,7 @@ export const bank = build("5.8", [
     ],
     "A",
     "A small change in votes can move all of a swing state’s electors.",
-    "Where could one more visit change who gets the electors?",
+    "Where could one more visit change who receives the electors?",
   ),
   question(
     "debate",
@@ -148,7 +148,7 @@ export const bank = build("5.8", [
       ],
     ],
     "D",
-    "Each state gets two electors for its senators, whatever its size.",
+    "Each state receives two electors for its senators, whatever its size.",
     "Equality means that each vote counts the same.",
   ),
   question(

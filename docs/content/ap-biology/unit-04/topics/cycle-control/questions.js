@@ -33,7 +33,7 @@ export const bank = build("4.6", [
       ],
     ],
     "A",
-    "The cell goes on only if conditions have been met. Otherwise, it stops and repairs the problem.",
+    "The cell proceeds only if conditions have been met. Otherwise, it stops and repairs the problem.",
     "Think of a guard at a gate rather than of an engine.",
   ),
   question(
@@ -149,7 +149,7 @@ export const bank = build("4.6", [
       ],
     ],
     "A",
-    "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
+    "Protein X switches protein Y on. If X is not removed, Y continues adding phosphates, and the normal order of the cycle is upset.",
     "Determine what the drop from 100 to 3 normally does to protein Y.",
     levels,
   ),
@@ -177,7 +177,7 @@ export const bank = build("4.6", [
       ],
     ],
     "A",
-    "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is stuck there may start its own death.",
+    "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is arrested there may start its own death.",
     "Use the clue in the question: in which stage did the cells stop?",
   ),
 ]);

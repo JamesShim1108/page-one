@@ -14,7 +14,7 @@ export const bank = topicBank("6.8", [
     1,
     "southern and eastern Europe",
     [
-      ["Ireland and Germany", "They made up most of the earlier arrivals."],
+      ["Ireland and Germany", "They constituted most of the earlier arrivals."],
       ["West Africa and the Caribbean", "Few people came from there in this period."],
       ["England and Scotland", "People still came, but their share fell."],
     ],

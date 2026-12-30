@@ -104,7 +104,7 @@ export const bank = {
       choices: ["1", "2", "3", "4"],
       correctAnswer: 1,
       explanation:
-        "The horizontal line y = 0.3 meets the unit circle twice above the x-axis, once in Quadrant I and once in Quadrant II. So sin θ = 0.3 has two solutions on one period.",
+        "The horizontal line y = 0.3 meets the unit circle twice above the x-axis, once in Quadrant I and once in Quadrant II. Therefore, sin θ = 0.3 has two solutions on one period.",
       sourceIds: ["ced", "ced-topic-3-4"],
       choiceExplanations: [
         "There is a solution in Quadrant I, and the reflection over the y-axis gives a second in Quadrant II.",
@@ -211,7 +211,7 @@ export const bank = {
       choiceExplanations: [
         "17π/6 shares its terminal ray with 5π/6 in Quadrant II, where sine is positive.",
         "√3/2 is the size of cos(5π/6), not sin(5π/6).",
-        "Subtract 2π to get 5π/6; sin(5π/6) = 1/2.",
+        "Subtract 2π to obtain 5π/6; sin(5π/6) = 1/2.",
         "−√3/2 is cos(5π/6).",
       ],
       nearMissIndex: 0,

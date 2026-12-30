@@ -100,7 +100,7 @@ export const bank = build("6.1", [
     ],
     "B",
     "CA + CFA = 0, so CFA = −(−40) = $40 billion.",
-    "What do the two accounts add up to?",
+    "What do the two accounts total?",
     year,
   ),
   question(
@@ -113,7 +113,7 @@ export const bank = build("6.1", [
       ["It is a net seller of assets.", null],
       [
         "It has a deficit in its other account as well.",
-        "Then the two could not add up to zero.",
+        "Then the two could not total zero.",
       ],
       [
         "Its currency has no value in other countries.",

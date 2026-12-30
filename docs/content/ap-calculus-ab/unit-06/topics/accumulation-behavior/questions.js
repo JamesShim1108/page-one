@@ -48,7 +48,7 @@ export const bank = build("6.5", [
       ["g is constant.", "That would need f to be 0."],
     ],
     "B",
-    "g′ = f, and a negative derivative means that g goes down.",
+    "g′ = f, and a negative derivative means that g decreases.",
     "The sign of f gives the direction of g. It does not give the sign of g.",
   ),
   question(

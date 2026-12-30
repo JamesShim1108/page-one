@@ -21,7 +21,7 @@ export const bank = {
         "√3 is tan(π/3).",
       ],
       nearMissIndex: 0,
-      distinguisher: "Secant goes with cosine.",
+      distinguisher: "Secant corresponds to cosine.",
     },
     {
       id: "precalculus-3-11-q02",
@@ -41,7 +41,7 @@ export const bank = {
         "−2√3/3 is sec(7π/6), the reciprocal of cosine.",
       ],
       nearMissIndex: 1,
-      distinguisher: "Cosecant goes with sine, and keeps its sign.",
+      distinguisher: "Cosecant corresponds to sine, and keeps its sign.",
     },
     {
       id: "precalculus-3-11-q03",

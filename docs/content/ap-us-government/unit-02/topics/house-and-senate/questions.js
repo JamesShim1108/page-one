@@ -105,7 +105,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "A representative who ignores voters will soon hear from them.",
-    "Consider how often voters get a say.",
+    "Consider how often voters have a say.",
   ),
   question(
     "powers",

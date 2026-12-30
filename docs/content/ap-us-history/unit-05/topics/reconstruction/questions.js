@@ -178,7 +178,7 @@ export const bank = topicBank("5.10", [
       ],
       [
         "Johnson ruled the South by the army, and Congress returned it to civilian rule",
-        "Congress set up military districts.",
+        "Congress established military districts.",
       ],
     ],
     why: "Johnson's plan restored the Southern governments quickly, while the Reconstruction Acts placed the South under the army and required Black suffrage.",

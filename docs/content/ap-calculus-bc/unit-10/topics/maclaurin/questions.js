@@ -52,7 +52,7 @@ export const bank = build("10.14", [
     "medium",
     "What is the sum of 1 + 2 + 2²/2! + 2³/3! + ⋯?",
     [
-      ["2e", "The 2 is in the place of x, so it goes in the exponent."],
+      ["2e", "The 2 is in the place of x, so it belongs in the exponent."],
       ["1/(1 − 2)", "This is not a geometric series. It has factorials."],
       ["e²", null],
       ["The series diverges.", "The series for eˣ converges for every x."],

@@ -88,7 +88,7 @@ export const bank = build("8.6", [
     ],
     "A",
     "With 1 species, 78% was lost. With 16, 21% was lost.",
-    "As the first column goes up, what does the second do?",
+    "As the first column increases, what does the second do?",
     prairie,
   ),
   question(

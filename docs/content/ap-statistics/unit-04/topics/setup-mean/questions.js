@@ -107,7 +107,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "A paired test is a one-sample test on the differences, so you check the graph of the differences.",
-    "Which list of numbers does the test really use?",
+    "Which list of numbers does the test actually use?",
   ),
   question(
     "procedure",

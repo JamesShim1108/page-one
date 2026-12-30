@@ -22,7 +22,7 @@ export const bank = build("1.7", [
     ],
     "A",
     "In order: 3, 6, 9, 11, 14, 21. The average of 9 and 11 is 10.",
-    "Order first, and then look at the middle.",
+    "Order first, and then examine the middle.",
   ),
   question(
     "choosing",

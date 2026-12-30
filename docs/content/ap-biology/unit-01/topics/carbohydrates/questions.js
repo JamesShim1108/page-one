@@ -42,7 +42,7 @@ export const bank = build("1.4", [
     ],
     "C",
     "Animals store glucose as glycogen, mostly in the liver and the muscles.",
-    "Starch and glycogen do the same job in different organisms.",
+    "Starch and glycogen perform the same function in different organisms.",
   ),
   question(
     "three-polymers",
@@ -55,7 +55,7 @@ export const bank = build("1.4", [
         "To store energy in the cells of a muscle",
         "This is glycogen, which has many branches.",
       ],
-      ["To carry genetic information", "This is the job of nucleic acids."],
+      ["To carry genetic information", "This is the function of nucleic acids."],
       ["To store energy in a seed", "This is starch, which is coiled."],
     ],
     "D",

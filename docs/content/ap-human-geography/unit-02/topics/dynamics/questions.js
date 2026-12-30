@@ -76,7 +76,10 @@ export const bank = build("2.4", [
     "medium",
     "What is Gala’s rate of natural increase?",
     [
-      ["28%", "The rates are per 1,000. Divide the difference by 10 to get a percent."],
+      [
+        "28%",
+        "The rates are per 1,000. Divide the difference by 10 to obtain a percent.",
+      ],
       ["5.6%", "This adds births and deaths."],
       ["2.8%", null],
       ["2.6%", "This includes migration."],

@@ -89,7 +89,7 @@ export const bank = build("9.8", [
     ],
     "A",
     "(1/2) ∫[0, 2π] (1 + 2sin θ + sin² θ) dθ = (1/2)(2π + 0 + π) = 3π/2.",
-    "Expand the square. Over a full turn, sin θ adds up to 0.",
+    "Expand the square. Over a full turn, the values of sin θ sum to 0.",
   ),
   question(
     "wedge",

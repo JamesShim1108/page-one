@@ -76,7 +76,7 @@ export const bank = build("2.5", [
       ["Both lose, because prices rose.", "What one side loses here, the other gains."],
     ],
     "A",
-    "The bank wanted 4% after inflation and really earns 6 − 7 = −1%. Wealth has moved to the borrower.",
+    "The bank wanted 4% after inflation and actually earns 6 − 7 = −1%. Wealth has moved to the borrower.",
     "What does the bank earn after inflation?",
   ),
   question(

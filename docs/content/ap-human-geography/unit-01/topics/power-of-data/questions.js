@@ -97,7 +97,7 @@ export const bank = build("1.3", [
       ],
     ],
     "A",
-    "Its share of the total population increased, so its share of the seats goes up as well.",
+    "Its share of the total population increased, so its share of the seats increases as well.",
     "Compare how each state changed.",
     states,
   ),

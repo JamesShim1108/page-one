@@ -111,7 +111,7 @@ export const bank = build("3.8", [
     ],
     "B",
     "The more people share a supply of water, the less there is for each person.",
-    "Natural events come at any density. Shortages get worse with crowding.",
+    "Natural events come at any density. Shortages worsen with crowding.",
   ),
   question(
     "rule-of-70",
@@ -123,7 +123,7 @@ export const bank = build("3.8", [
       ["600,000", "This is the population after 20 years."],
       [
         "720,000",
-        "This adds 3.5% of 300,000 each year and does not let the growth build up.",
+        "This adds 3.5% of 300,000 each year and does not let the growth accumulate.",
       ],
       ["2,400,000", "This is three doublings. There is time for two."],
     ],

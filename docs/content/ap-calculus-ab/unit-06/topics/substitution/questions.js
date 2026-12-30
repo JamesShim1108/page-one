@@ -59,7 +59,7 @@ export const bank = build("6.9", [
     ],
     "A",
     "x dx = (1/2) du. When x = 0, u = 1, and when x = 2, u = 5.",
-    "Put each old limit into u = x² + 1 to get the new one.",
+    "Substitute each original limit into u = x² + 1 to obtain the new one.",
   ),
   question(
     "choosing-u",

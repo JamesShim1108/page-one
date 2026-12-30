@@ -176,7 +176,7 @@ export const bank = topicBank("3.4", [
       ],
       [
         "the colonies should form a national government with the power to tax citizens and to regulate trade among the states and with foreign nations",
-        "The Declaration announced independence and did not set up a government.",
+        "The Declaration announced independence and did not establish a government.",
       ],
       [
         "the king should be given greater powers over the colonial assemblies in order to keep the peace",
@@ -199,7 +199,7 @@ export const bank = topicBank("3.4", [
     wrong: [
       [
         "Courts used the Declaration as the source of authority for the structure of the three branches of government",
-        "The Constitution, not the Declaration, set up the structure of government.",
+        "The Constitution, not the Declaration, established the structure of government.",
       ],
       [
         "Congress used the Declaration to justify its power to collect taxes under the Articles of Confederation",

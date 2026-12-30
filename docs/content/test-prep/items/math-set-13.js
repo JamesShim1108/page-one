@@ -12,7 +12,7 @@ export const items = [
     stem: "If x/5 = 12, what is the value of x/3?",
     acceptedAnswers: ["20"],
     compute: "12 * 5 / 3",
-    explanation: "Multiply by 5 to get x = 60. Then x/3 = 20.",
+    explanation: "Multiply by 5 to obtain x = 60. Then x/3 = 20.",
   }),
   typed("002", "linear-equations-one", "hard", {
     stem: "2(ax − 3) + 4x = 10x + 5\n\nIn the given equation, a is a constant. The equation has no solution. What is the value of a?",
@@ -56,7 +56,7 @@ export const items = [
       choicePoints: { A: [-2, 4], B: [2, 4], C: [-0.5, 4], D: [2, 4] },
     },
     explanation:
-      "The slope is (4 − 10)/(0 + 3) = −2, and y is 4 when x is 0. So y = −2x + 4, which is the same as 2x + y = 4.",
+      "The slope is (4 − 10)/(0 + 3) = −2, and y is 4 when x is 0. Therefore, y = −2x + 4, which is the same as 2x + y = 4.",
   }),
   typed("005", "linear-functions", "medium", {
     stem: "The function C(f) = (5/9)(f − 32) gives the temperature in degrees Celsius that is equal to f degrees Fahrenheit. A temperature rises by 27 degrees Fahrenheit. By how many degrees Celsius does it rise?",
@@ -77,7 +77,7 @@ export const items = [
     acceptedAnswers: ["17"],
     compute: "22 / 2 + 3 * 2",
     explanation:
-      "The second equation must be 2 times the first. So b = 2(3) = 6 and 2a = 22, or a = 11. The sum is 17.",
+      "The second equation must be 2 times the first. Therefore, b = 2(3) = 6 and 2a = 22, or a = 11. The sum is 17.",
   }),
   typed("008", "linear-systems", "medium", {
     stem: "A parking lot holds only cars and motorcycles. There are 34 vehicles, and together they have 112 wheels. Each car has 4 wheels, and each motorcycle has 2. How many motorcycles are in the lot?",
@@ -91,7 +91,7 @@ export const items = [
     acceptedAnswers: ["6"],
     compute: "2 - -3 + 1",
     explanation:
-      "Subtract 9 to get −6 < −2x ≤ 6. Dividing by −2 reverses the signs: 3 > x ≥ −3. The integers are −3, −2, −1, 0, 1, and 2.",
+      "Subtract 9 to obtain −6 < −2x ≤ 6. Dividing by −2 reverses the signs: 3 > x ≥ −3. The integers are −3, −2, −1, 0, 1, and 2.",
   }),
   choice("010", "linear-inequalities", "medium", {
     stem: "The graph of y = −x + 4 is shown in the xy-plane. The solutions to y < −x + 4 are all of the points on one side of this line. Which point is a solution to the inequality?",
@@ -270,7 +270,7 @@ export const items = [
     stem: "The expression x² + 10x + 7 is equivalent to (x + 5)² − k, where k is a constant. What is the value of k?",
     acceptedAnswers: ["18"],
     compute: "5 ** 2 - 7",
-    explanation: "(x + 5)² = x² + 10x + 25. To get 7 in place of 25, subtract 18.",
+    explanation: "(x + 5)² = x² + 10x + 25. To obtain 7 in place of 25, subtract 18.",
   }),
   choice("021", "equivalent-expressions", "medium", {
     stem: "Which expression is equivalent to 3x² − 12?",
@@ -293,7 +293,7 @@ export const items = [
       variables: ["x"],
     },
     explanation:
-      "Factor out 3 to get 3(x² − 4). Then x² − 4 is a difference of squares, (x − 2)(x + 2).",
+      "Factor out 3 to obtain 3(x² − 4). Then x² − 4 is a difference of squares, (x − 2)(x + 2).",
   }),
   typed("022", "nonlinear-equations", "hard", {
     stem: "The equation x² − 6x + k = 0 has no real solutions, where k is an integer constant. What is the least possible value of k?",
@@ -465,7 +465,7 @@ export const items = [
     acceptedAnswers: ["30"],
     compute: "90 / 3",
     explanation:
-      "The sine of an acute angle is equal to the cosine of the angle that adds to 90° with it. So x + 2x = 90, and x = 30.",
+      "The sine of an acute angle is equal to the cosine of the angle that adds to 90° with it. Therefore, x + 2x = 90, and x = 30.",
   }),
   typed("034", "right-triangles-trig", "medium", {
     stem: "A ladder that is 25 feet long leans against a wall. Its foot is 7 feet from the wall. The foot is then moved to 15 feet from the wall. By how many feet does the top of the ladder slide down?",

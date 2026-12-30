@@ -28,7 +28,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "People of different ages are compared at one time.",
-    "Determine whether the same people are tested again. Here each age group is made up of different people.",
+    "Determine whether the same people are tested again. Here each age group is composed of different people.",
   ),
   question(
     "three-themes",

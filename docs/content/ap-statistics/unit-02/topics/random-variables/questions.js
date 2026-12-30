@@ -28,7 +28,7 @@ export const bank = build("2.8", [
     ],
     "A",
     "1 − (0.15 + 0.30 + 0.28 + 0.09) = 0.18.",
-    "What must all of the probabilities add up to?",
+    "What must all of the probabilities sum to?",
     goals,
   ),
   question(

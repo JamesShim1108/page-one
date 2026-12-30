@@ -70,7 +70,7 @@ export const bank = build("7.1", [
       ["It starts at zero and rises without limit.", "It levels off at equilibrium."],
     ],
     "A",
-    "Products build up, so the reverse reaction becomes faster.",
+    "Products accumulate, so the reverse reaction becomes faster.",
     "How much product is there at the start?",
   ),
   question(

@@ -74,7 +74,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "Using test values, r(0) = 0.5 > 0 and r(5) = 28 > 0, while r(−3) ≈ −0.571 < 0 and r(2) = −2 < 0. So r(x) > 0 for −2 < x < 1 and for x > 4.",
+        "Using test values, r(0) = 0.5 > 0 and r(5) = 28 > 0, while r(−3) ≈ −0.571 < 0 and r(2) = −2 < 0. Therefore, r(x) > 0 for −2 < x < 1 and for x > 4.",
       sourceIds: ["ced", "ced-topic-1-8"],
       choiceExplanations: [
         "These are the intervals where r(x) < 0.",

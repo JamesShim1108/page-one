@@ -154,7 +154,7 @@ export const bank = build("2.2", [
       ],
     ],
     "B",
-    "The poor country’s GDP omits food that its people really have, so its living standard is higher than the number suggests.",
+    "The poor country’s GDP omits food that its people actually have, so its living standard is higher than the number suggests.",
     "Whose GDP is too low, and what does this do to the difference?",
   ),
 ]);

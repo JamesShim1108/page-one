@@ -129,7 +129,7 @@ export const bank = build("2.1", [
         "Change blindness",
         "You can see the bus perfectly well, and it has not been altered.",
       ],
-      ["Apparent movement", "The bus is really moving."],
+      ["Apparent movement", "The bus is actually moving."],
       ["Perceptual constancy", null],
     ],
     "A",

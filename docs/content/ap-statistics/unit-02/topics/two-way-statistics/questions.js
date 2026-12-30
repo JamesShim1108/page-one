@@ -29,7 +29,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "This is a joint relative frequency: 40/250 = 0.16.",
-    "“Of all of the adults” indicates what goes on the bottom.",
+    "“Of all of the adults” indicates what belongs in the denominator.",
     sleep,
   ),
   question(
@@ -88,7 +88,7 @@ export const bank = build("2.2", [
       ],
     ],
     "A",
-    "It asks the same question of the two groups and gets very different answers.",
+    "It asks the same question of the two groups and obtains very different answers.",
     "Find the choice that compares like with like.",
     sleep,
   ),

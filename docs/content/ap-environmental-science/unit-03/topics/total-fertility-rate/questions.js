@@ -74,7 +74,7 @@ export const bank = build("3.7", [
       ],
     ],
     "D",
-    "The extra 0.1 makes up for children who do not live to have children of their own.",
+    "The extra 0.1 compensates for children who do not live to have children of their own.",
     "Two children replace two parents only if both of the children grow up.",
   ),
   question(

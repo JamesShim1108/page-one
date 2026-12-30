@@ -123,7 +123,7 @@ export const bank = build("3.9", [
     ],
     "B",
     "Many children are born, and more of them survive, so the youngest groups are the largest.",
-    "Fast growth goes with a wide base.",
+    "Fast growth corresponds to a wide base.",
   ),
   question(
     "using-the-model",

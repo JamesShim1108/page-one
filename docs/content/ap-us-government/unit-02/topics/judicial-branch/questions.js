@@ -103,7 +103,7 @@ export const bank = build("2.8", [
       ],
     ],
     "D",
-    "Limits mean little if nobody can say when they have been crossed. Hamilton thought that this was the job of judges.",
+    "Limits mean little if nobody can say when they have been crossed. Hamilton thought that this was the responsibility of judges.",
     "A “limited” constitution says what a government may not do. Who decides when it has done so?",
     hamilton,
   ),

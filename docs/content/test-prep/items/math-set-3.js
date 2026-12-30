@@ -367,7 +367,7 @@ export const items = [
     acceptedAnswers: ["13"],
     compute: "(90 - 10 - 15) / (2 + 3)",
     explanation:
-      "When the sine of one acute angle equals the cosine of another, the angles add to 90°. So 5x + 25 = 90, and x = 13.",
+      "When the sine of one acute angle equals the cosine of another, the angles add to 90°. Therefore, 5x + 25 = 90, and x = 13.",
   }),
   typed("021", "right-triangles-trig", "easy", {
     stem: "The two legs of a right triangle have lengths of 20 and 21. What is the length of the hypotenuse?",

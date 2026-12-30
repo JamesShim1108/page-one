@@ -142,7 +142,7 @@ export const bank = build("6.5", [
       ["3.5 m/s", "Check the energy: Mgh = ½Mv² + ½Mv² = Mv²."],
     ],
     "A",
-    "For a hoop, both parts are ½Mv². So gh = v² = 25, and v = 5.0 m/s.",
+    "For a hoop, both parts are ½Mv². Therefore, gh = v² = 25, and v = 5.0 m/s.",
     "Write ½Iω² in terms of M and v.",
   ),
   question(

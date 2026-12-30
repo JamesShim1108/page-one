@@ -8,7 +8,10 @@ export const bank = build("2.2", [
     "Which expression is the definition of f′(x)?",
     [
       ["lim h→0 (f(x + h) − f(x))/h", null],
-      ["lim x→0 (f(x + h) − f(x))/h", "The width h must shrink to 0. Here x goes to 0."],
+      [
+        "lim x→0 (f(x + h) − f(x))/h",
+        "The width h must shrink to 0. Here x approaches 0.",
+      ],
       [
         "lim h→0 (f(x + h) + f(x))/h",
         "A change in output is a difference rather than a sum.",
@@ -64,7 +67,7 @@ export const bank = build("2.2", [
       ["f(x) = x⁴ at x = 3", null],
     ],
     "B",
-    "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. So f(x) = x⁴ and a = 3.",
+    "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. Therefore, f(x) = x⁴ and a = 3.",
     "The definition is built from f. The formula for f′ is what comes out of it.",
   ),
   question(

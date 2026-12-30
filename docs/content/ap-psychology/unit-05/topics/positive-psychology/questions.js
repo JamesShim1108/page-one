@@ -243,7 +243,7 @@ export const bank = build("5.2", [
       ],
     ],
     "A",
-    "The comparison group also did something new, and the gain lasted for a year. So novelty is not a good explanation.",
+    "The comparison group also did something new, and the gain lasted for a year. Therefore, novelty is not a good explanation.",
     "The critic makes two points: short-term, and new. The evidence must answer both.",
   ),
 ]);

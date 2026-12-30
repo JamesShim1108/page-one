@@ -158,6 +158,6 @@ export const bank = build("8.6", [
     ],
     "C",
     "For the integral to be 0, f − g must be positive in some places and negative in others. Since it is continuous, it is 0 somewhere in between.",
-    "How can something that is not zero add up to zero?",
+    "How can something that is not zero sum to zero?",
   ),
 ]);

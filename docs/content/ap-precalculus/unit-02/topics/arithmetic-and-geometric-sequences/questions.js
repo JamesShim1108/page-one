@@ -157,7 +157,7 @@ export const bank = {
       choices: ["12", "4", "8", "3"],
       correctAnswer: 3,
       explanation:
-        "From n = 3 to n = 7 there are 4 steps, and the terms change by 32 − 20 = 12. So d = 12/4 = 3.",
+        "From n = 3 to n = 7 there are 4 steps, and the terms change by 32 − 20 = 12. Therefore, d = 12/4 = 3.",
       sourceIds: ["ced", "ced-topic-2-1"],
       choiceExplanations: [
         "12 is the total change over 4 steps, not the change per step.",

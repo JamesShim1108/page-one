@@ -116,7 +116,7 @@ export const bank = build("1.6", [
       ],
       [
         "Samples 2 and 3, because their bases add up to 100%",
-        "Every sample adds up to 100%.",
+        "Every sample totals 100%.",
       ],
       ["Sample 1, because A equals T and G equals C", null],
     ],

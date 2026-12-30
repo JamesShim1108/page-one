@@ -46,7 +46,7 @@ export const bank = build("10.7", [
       ],
     ],
     "B",
-    "The terms get close to 1/2 and −1/2, so the nth term test applies.",
+    "The terms approach 1/2 and −1/2, so the nth term test applies.",
     "Find the limit of n/(2n + 1).",
   ),
   question(
@@ -100,7 +100,7 @@ export const bank = build("10.7", [
     "medium",
     "Let bₙ = (ln n)/n. From which value of n on is bₙ decreasing?",
     [
-      ["n = 1", "ln 1 = 0 and (ln 2)/2 ≈ 0.35, so it goes up first."],
+      ["n = 1", "ln 1 = 0 and (ln 2)/2 ≈ 0.35, so it increases first."],
       ["It never decreases.", "ln x grows much more slowly than x."],
       ["n = 3", null],
       ["n = 10", "It decreases earlier than this."],
@@ -116,7 +116,7 @@ export const bank = build("10.7", [
     "For which values of p does Σ (−1)ⁿ/nᵖ converge?",
     [
       ["p > 0 only", null],
-      ["p ≥ 1 only", "Try p = 1/2."],
+      ["p ≥ 1 only", "Test p = 1/2."],
       ["All values of p", "At p = 0, the terms are 1 and −1."],
       ["p > 1 only", "This is the rule without the alternating signs."],
     ],

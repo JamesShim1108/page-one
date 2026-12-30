@@ -66,7 +66,7 @@ export const bank = build("1.1", [
       ],
     ],
     "D",
-    "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+    "As h approaches 0, 6 + h approaches 6. That is the instantaneous rate.",
     "h never equals 0. The question is what 6 + h approaches as h shrinks.",
   ),
   question(

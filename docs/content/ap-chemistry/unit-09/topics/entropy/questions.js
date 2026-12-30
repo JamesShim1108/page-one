@@ -10,7 +10,7 @@ export const bank = build("9.1", [
       ["Freezing at 0°C", "The entropy falls."],
       ["Boiling at 100°C", null],
       ["Heating the liquid from 10 to 20°C", "The change is small."],
-      ["Melting at 0°C", "A liquid has only a little more freedom than a solid."],
+      ["Melting at 0°C", "A liquid has only slightly more freedom than a solid."],
     ],
     "A",
     "A gas is far more spread out than a liquid.",

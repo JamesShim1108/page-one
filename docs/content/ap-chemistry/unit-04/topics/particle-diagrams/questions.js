@@ -89,7 +89,7 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
+    "One O₂ is left in the After box, and no H₂ is left. Therefore, there was more O₂ than the reaction needed.",
     "Consider what is left at the end rather than at which one there was more of at the start.",
     box,
   ),
@@ -106,7 +106,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "6 H₂ ÷ 3 = 2, so the reaction happens twice. It makes 4 NH₃, uses 2 N₂, and leaves 2 N₂.",
-    "Always include the reactant that is left over.",
+    "Always include the reactant that remains.",
   ),
   question(
     "reading-a-diagram",
@@ -174,7 +174,7 @@ export const bank = build("4.3", [
       ],
     ],
     "D",
-    "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ left over, with 8 O atoms in each box.",
+    "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ remaining, with 8 O atoms in each box.",
     "Check each element. The products follow the equation, but there was not enough O₂.",
   ),
 ]);

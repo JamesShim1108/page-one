@@ -76,7 +76,7 @@ export const bank = build("4.9", [
     ],
     "A",
     "The benefit begins with those who produce and then reaches workers.",
-    "Notice who gets help first.",
+    "Notice who receives help first.",
   ),
   question(
     "marketplace",

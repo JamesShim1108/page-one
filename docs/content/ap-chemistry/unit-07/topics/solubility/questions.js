@@ -10,7 +10,7 @@ export const bank = build("7.11", [
       ["[Pb²⁺][Cl⁻]", "Two Cl⁻ form, so the exponent is 2."],
       ["[Pb²⁺][Cl⁻]²", null],
       ["[Pb²⁺]²[Cl⁻]", "The exponent belongs to Cl⁻."],
-      ["[Pb²⁺][Cl⁻]²/[PbCl₂]", "The solid is left out."],
+      ["[Pb²⁺][Cl⁻]²/[PbCl₂]", "The solid is excluded."],
     ],
     "A",
     "PbCl₂(s) ⇌ Pb²⁺ + 2 Cl⁻.",

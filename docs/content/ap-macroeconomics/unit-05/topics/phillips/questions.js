@@ -104,7 +104,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "SRAS shifts left, so inflation and unemployment both rise.",
-    "Can both get worse if you stay on the same curve?",
+    "Can both worsen if you stay on the same curve?",
   ),
   question(
     "long",
@@ -121,7 +121,7 @@ export const bank = build("5.2", [
       ["It stays, because policy moves along it.", "Expectations change over time."],
     ],
     "A",
-    "Workers ask for higher wages, which raises costs. Each rate of unemployment now goes with more inflation.",
+    "Workers ask for higher wages, which raises costs. Each rate of unemployment now corresponds to more inflation.",
     "What do workers learn from several years of inflation?",
   ),
   question(

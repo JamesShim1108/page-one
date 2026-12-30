@@ -76,7 +76,7 @@ export const bank = build("1.2", [
       ],
     ],
     "B",
-    "This is what the limit statement says. The point x = 3 itself is left out.",
+    "This is what the limit statement says. The point x = 3 itself is excluded.",
     "The words “except possibly” are what separate a limit from a function value.",
   ),
   question(

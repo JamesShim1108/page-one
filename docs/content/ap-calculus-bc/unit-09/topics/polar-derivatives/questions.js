@@ -7,7 +7,7 @@ export const bank = build("9.7", [
     "easy",
     "What are the rectangular coordinates of the polar point (4, π/6)?",
     [
-      ["(2, 2√3)", "Cosine goes with x, and sine goes with y."],
+      ["(2, 2√3)", "Cosine corresponds to x, and sine corresponds to y."],
       ["(2√3, 2)", null],
       ["(2√3, −2)", "The sine of π/6 is positive."],
       ["(4√3, 4)", "Multiply 4 by √3/2 and by 1/2."],

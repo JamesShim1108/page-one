@@ -78,7 +78,7 @@ export const bank = build("3.5", [
     [
       [
         "It grows, because the car moves faster.",
-        "With the same power, a larger speed goes with a smaller force.",
+        "With the same power, a larger speed corresponds to a smaller force.",
       ],
       [
         "It remains the same, because the power is constant.",

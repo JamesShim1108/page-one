@@ -42,8 +42,8 @@ export const bank = build("5.3", [
       ["The predicted value of the response", null],
     ],
     "C",
-    "The hat means “predicted.” Real values are usually a little higher or lower.",
-    "What does the hat tell you?",
+    "The hat means “predicted.” Real values are usually slightly higher or lower.",
+    "What does the hat indicate?",
   ),
   question(
     "range",
@@ -67,7 +67,7 @@ export const bank = build("5.3", [
     "A model for the height of children was made with ages from 2 to 10. It predicts a height of 11 feet for a 45-year-old. What explains this unreasonable prediction?",
     [
       ["The slope should have been negative", "Children do grow taller with age."],
-      ["The arithmetic must be wrong", "The line really gives such a value."],
+      ["The arithmetic must be wrong", "The line actually gives such a value."],
       ["The age of 45 is far beyond the data", null],
       ["The model should have used weight", "This would not fix the problem."],
     ],
@@ -115,7 +115,7 @@ export const bank = build("5.3", [
       ["9.6", "This omits part of the subtraction."],
       ["27", "This adds 30 and 78 and divides by 4."],
       ["12", null],
-      ["342", "This puts 78 in for x."],
+      ["342", "This substitutes 78 for x."],
     ],
     "A",
     "78 = 30 + 4x, so 48 = 4x and x = 12.",

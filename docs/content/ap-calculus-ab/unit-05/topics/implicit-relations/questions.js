@@ -146,7 +146,7 @@ export const bank = build("5.12", [
       ["There are none, because no point with y = 0 is on the curve.", null],
     ],
     "A",
-    "dy/dx = 0 only if y = 0. But then xy² = 0, which is not 4.",
+    "dy/dx = 0 only if y = 0. However, then xy² = 0, which is not 4.",
     "A zero of the numerator counts only if the point is on the curve.",
   ),
 ]);

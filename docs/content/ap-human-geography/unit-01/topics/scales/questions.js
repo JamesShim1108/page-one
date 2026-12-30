@@ -158,7 +158,7 @@ export const bank = build("1.6", [
       ["Growth is concentrated in cities, which draw people from the countryside.", null],
     ],
     "C",
-    "Cities gain more than the countryside loses, so the total still goes up.",
+    "Cities gain more than the countryside loses, so the total still increases.",
     "Identify a process that makes one place grow and another shrink.",
   ),
   question(

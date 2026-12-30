@@ -144,7 +144,7 @@ export const bank = build("7.7", [
         "Its workers now earn much more than their parents did",
         "The table has no data on wages.",
       ],
-      ["It has lost most of its jobs since 1970", "The total fell only a little."],
+      ["It has lost most of its jobs since 1970", "The total fell only slightly."],
     ],
     "C",
     "Service jobs rose from 48 to 88 percent. This change is called economic restructuring.",

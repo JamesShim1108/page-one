@@ -26,7 +26,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "Hair salons and restaurants are the usual examples.",
-    "Each firm is a little different, and there are many of them.",
+    "Each firm is slightly different, and there are many of them.",
   ),
   question(
     "mr",

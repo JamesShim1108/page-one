@@ -79,7 +79,7 @@ export const items = [
     acceptedAnswers: ["2"],
     compute: "(9 - 1) / (3 + 1)",
     explanation:
-      "The second inequality gives y ≥ 9 − x. For some y to work, 9 − x must be no more than 3x + 1. So 8 ≤ 4x, and x ≥ 2.",
+      "The second inequality gives y ≥ 9 − x. For some y to work, 9 − x must be no more than 3x + 1. Therefore, 8 ≤ 4x, and x ≥ 2.",
   }),
 
   // ---------- Linear equations in two variables ----------
@@ -417,7 +417,7 @@ export const items = [
     ],
     near: "B",
     explanation:
-      "Slope is the change in y for each increase of 1 in x. Here y is minutes and x is miles, so each additional weekly mile goes with a predicted time that is 0.6 minute less.",
+      "Slope is the change in y for each increase of 1 in x. Here y is minutes and x is miles, so each additional weekly mile corresponds to a predicted time that is 0.6 minute less.",
     verification: {
       kind: "predicate",
       variables: ["x", "c", "p"],

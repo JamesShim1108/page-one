@@ -26,7 +26,7 @@ export const bank = build("4.3", [
       ["She moves at 4.5 m/s to the right.", "The heavier skater must be slower."],
       [
         "She remains at rest, because she is heavier.",
-        "She gets an impulse of the same size.",
+        "She receives an impulse of the same size.",
       ],
       ["She moves at 2 m/s to the right.", null],
     ],

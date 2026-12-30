@@ -20,7 +20,7 @@ export const items = [
     acceptedAnswers: ["11"],
     compute: "(25 - 9) / 2 + 3",
     explanation:
-      "Subtract 9 to get 2(x − 3) = 16. Divide by 2 to get x − 3 = 8, so x = 11.",
+      "Subtract 9 to obtain 2(x − 3) = 16. Divide by 2 to obtain x − 3 = 8, so x = 11.",
   }),
   choice("002", "linear-equations-one", "easy", {
     stem: "A gym charges $20 to join and $12 for each class. Rosa paid a total of $128. Which equation can be used to find c, the number of classes that she took?",
@@ -254,7 +254,7 @@ export const items = [
     stem: "√(x + 5) = 6\n\nWhat value of x is the solution to the given equation?",
     acceptedAnswers: ["31"],
     compute: "6 * 6 - 5",
-    explanation: "Square both sides to get x + 5 = 36, so x = 31. Check: √36 = 6.",
+    explanation: "Square both sides to obtain x + 5 = 36, so x = 31. Check: √36 = 6.",
   }),
   choice("017", "nonlinear-equations", "easy", {
     stem: "If |x − 4| = 9, which of these is a possible value of x?",
@@ -382,7 +382,7 @@ export const items = [
     acceptedAnswers: ["20"],
     compute: "(500 - 44 * 5) / (44 - 30)",
     explanation:
-      "Let w be the original weight: 0.30w + 5 = 0.44(w + 5). So 5 − 2.2 = 0.14w, and w = 2.8/0.14 = 20.",
+      "Let w be the original weight: 0.30w + 5 = 0.44(w + 5). Therefore, 5 − 2.2 = 0.14w, and w = 2.8/0.14 = 20.",
   }),
   choice("028", "one-variable-data", "easy", {
     stem: "The bar graph shows how many hours Dana practiced the piano on each of 5 days. What is the mean number of hours that she practiced per day?",
@@ -408,7 +408,7 @@ export const items = [
     acceptedAnswers: ["21"],
     compute: "7 * 15 - 6 * 14",
     explanation:
-      "The first 6 scores add up to 84, and all 7 add up to 105. The seventh is 105 − 84 = 21.",
+      "The first 6 scores total 84, and all 7 total 105. The seventh is 105 − 84 = 21.",
   }),
   choice("030", "one-variable-data", "easy", {
     stem: "The table shows waiting times for two bus routes. Which statement about the waiting times is true?",
@@ -477,7 +477,7 @@ export const items = [
     near: "B",
     verification: idea("A"),
     explanation:
-      "The points fall from the upper left to the lower right, so warmer days go with fewer cups of soup.",
+      "The points fall from the upper left to the lower right, so warmer days correspond to fewer cups of soup.",
   }),
   typed("032", "two-variable-data", "medium", {
     stem: "The line of best fit for a set of data is y = −1.4x + 62. One of the points in the data set is (15, 44). How much greater is the actual value of y at this point than the value that the line predicts?",
@@ -607,7 +607,7 @@ export const items = [
     stem: "The measures of the three angles of a triangle are x°, 2x°, and 3x°. What is the value of x?",
     acceptedAnswers: ["30"],
     compute: "180 / 6",
-    explanation: "The measures add up to 180°, so 6x = 180 and x = 30.",
+    explanation: "The measures total 180°, so 6x = 180 and x = 30.",
   }),
   choice("040", "lines-angles-triangles", "medium", {
     stem: "In the figure, line DE is parallel to line BC. AD = 6, DB = 3, and DE = 8. What is the length of BC?",

@@ -16,7 +16,7 @@ export const items = [
     ],
     near: "A",
     values: ["36 / 4", ["8", "9", "32", "144"]],
-    explanation: "Divide both sides by 4 to get x + 1 = 9, with no need to find x.",
+    explanation: "Divide both sides by 4 to obtain x + 1 = 9, with no need to find x.",
   }),
   typed("002", "linear-equations-one", "easy", {
     stem: "A streaming service charges $6 to join and $4 for each month after that. Noor has paid $50 in all. For how many months has she paid?",
@@ -259,7 +259,7 @@ export const items = [
     stem: "The list shows the number of books that 5 students read over the summer: 3, 8, 4, 6, 9. What is the mean number of books?",
     acceptedAnswers: ["6"],
     compute: "(3 + 8 + 4 + 6 + 9) / 5",
-    explanation: "The numbers add up to 30, and 30 ÷ 5 = 6.",
+    explanation: "The numbers total 30, and 30 ÷ 5 = 6.",
   }),
   choice("021", "statistical-claims", "easy", {
     stem: "A researcher wants to know if a new kind of soil makes tomato plants grow taller. She has 60 similar plants. Which plan would best let her decide if the soil causes a difference in height?",

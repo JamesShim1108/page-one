@@ -70,12 +70,12 @@ export const bank = build("5.4", [
         "1/4",
         "This is the chance that any child is a color-blind son. The question concerns sons only.",
       ],
-      ["0", "He gets his X from his mother, who is a carrier."],
+      ["0", "He receives his X from his mother, who is a carrier."],
       ["1/2", null],
       ["1", "She has one normal allele as well."],
     ],
     "A",
-    "A son gets his only X from his mother. Half of her eggs carry the allele.",
+    "A son receives his only X from his mother. Half of her eggs carry the allele.",
     "Where does a son’s X chromosome come from?",
   ),
   question(
@@ -86,7 +86,7 @@ export const bank = build("5.4", [
     [
       [
         "Males receive the allele from both parents.",
-        "A male gets an X only from his mother.",
+        "A male receives an X only from his mother.",
       ],
       [
         "The allele becomes dominant in males.",
@@ -200,7 +200,7 @@ export const bank = build("5.4", [
       ["The gene is on the X chromosome.", null],
     ],
     "A",
-    "A son gets his only X from his white-eyed mother. A daughter also gets an X with the red allele from her father.",
+    "A son receives his only X from his white-eyed mother. A daughter also receives an X with the red allele from her father.",
     "Follow the X chromosomes from each parent to each child.",
   ),
 ]);

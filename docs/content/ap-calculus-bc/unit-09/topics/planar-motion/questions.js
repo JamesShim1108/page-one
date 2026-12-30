@@ -35,7 +35,7 @@ export const bank = build("9.6", [
     ],
     "A",
     "Distance is the integral of speed.",
-    "What do you integrate to get a distance?",
+    "What do you integrate to obtain a distance?",
   ),
   question(
     "words",

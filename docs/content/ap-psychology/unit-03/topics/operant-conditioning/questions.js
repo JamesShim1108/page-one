@@ -76,7 +76,7 @@ export const bank = build("3.8", [
     ],
     "D",
     "The trainer rewards steps that get closer and closer to the goal.",
-    "Look for a standard that rises. Each reward asks for a little more than the last.",
+    "Look for a standard that rises. Each reward asks for slightly more than the last.",
   ),
   question(
     "schedules",
@@ -172,7 +172,7 @@ export const bank = build("3.8", [
       ],
     ],
     "B",
-    "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+    "Ivy receives candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
     "Take one person at a time, and ask what that person’s behavior leads to.",
   ),
   question(

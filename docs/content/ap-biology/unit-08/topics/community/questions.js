@@ -52,7 +52,7 @@ export const bank = build("8.5", [
       ["Mutualism", null],
     ],
     "B",
-    "Both gain. The bees get food, and the plants are pollinated.",
+    "Both gain. The bees receive food, and the plants are pollinated.",
     "+ for the bee, and what for the plant?",
   ),
   question(
@@ -73,7 +73,7 @@ export const bank = build("8.5", [
       ["The age and the size of the animals", "These are not part of species diversity."],
     ],
     "C",
-    "Ten species with ten of each are more diverse than ten species of which one makes up nearly all.",
+    "Ten species with ten of each are more diverse than ten species of which one constitutes nearly all.",
     "Would you call a forest diverse if 99 of 100 trees were pines?",
   ),
   question(

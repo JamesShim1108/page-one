@@ -110,7 +110,7 @@ export const bank = build("3.5", [
     ],
     "C",
     "Average kinetic energy is proportional to the kelvin temperature, and 600/200 = 3.",
-    "Energy goes with T. Speed goes with the square root of T, because KE = ½mv².",
+    "Energy corresponds to T. Speed corresponds to the square root of T, because KE = ½mv².",
   ),
   question(
     "energy-and-speed",

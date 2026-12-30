@@ -90,7 +90,7 @@ export const bank = build("9.4", [
     [
       ["The reaction goes in reverse.", "Q < K, so the forward direction is favored."],
       ["The forward reaction is favored but very slow.", null],
-      ["K must be wrong, because nothing occurs.", "K does not tell you about speed."],
+      ["K must be wrong, because nothing occurs.", "K does not indicate speed."],
       ["The mixture is at equilibrium.", "Q and K are very different."],
     ],
     "C",

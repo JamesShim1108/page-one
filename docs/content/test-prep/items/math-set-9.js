@@ -254,7 +254,7 @@ export const items = [
     acceptedAnswers: ["11"],
     compute: "4 * 4 - 5",
     explanation:
-      "Complete the square: x² − 8x + 16 = 16 − 5, so (x − 4)² = 11 and x = 4 ± √11. So k = 11.",
+      "Complete the square: x² − 8x + 16 = 16 − 5, so (x − 4)² = 11 and x = 4 ± √11. Therefore, k = 11.",
   }),
 
   // ---------- Linear ----------

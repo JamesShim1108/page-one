@@ -25,7 +25,7 @@ export const bank = build("2.7", [
       ],
       [
         "Encoding failure",
-        "She has learned the new address, but the old one gets in the way.",
+        "She has learned the new address, but the old one interferes.",
       ],
       ["Source amnesia", "She is not confused about where she learned something."],
       ["Proactive interference", null],
@@ -94,7 +94,7 @@ export const bank = build("2.7", [
       ["Retroactive interference", null],
       [
         "Proactive interference",
-        "The old skill would have to get in the way of the new one.",
+        "The old skill would have to interfere with the new one.",
       ],
       ["Encoding failure", "She learned the old steps well."],
       [

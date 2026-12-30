@@ -116,7 +116,7 @@ export const bank = build("2.8", [
       ["−3/2", null],
     ],
     "A",
-    "f(2) = 3, f′(2) = 1/2, g(2) = 3, and g′(2) = −1. So (1/2)(3) + (3)(−1) = −3/2.",
+    "f(2) = 3, f′(2) = 1/2, g(2) = 3, and g′(2) = −1. Therefore, (1/2)(3) + (3)(−1) = −3/2.",
     "You need two heights and two slopes from the graph.",
     stimulus(
       graph(

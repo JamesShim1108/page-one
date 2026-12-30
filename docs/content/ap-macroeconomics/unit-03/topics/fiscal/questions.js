@@ -59,7 +59,7 @@ export const bank = build("3.8", [
     ],
     "A",
     "The tax multiplier is −4 in this case, so 240 ÷ 4 = $60 billion.",
-    "Which multiplier goes with taxes?",
+    "Which multiplier corresponds to taxes?",
   ),
   question(
     "graph",

@@ -88,7 +88,7 @@ export const bank = build("2.3", [
       ],
     ],
     "D",
-    "The first column goes up while the second goes down, which fits the idea of gridlock.",
+    "The first column increases while the second decreases, which fits the idea of gridlock.",
     "Describe the pattern without claiming a cause.",
     votes,
   ),

@@ -214,7 +214,7 @@ export const bank = build("5.5", [
       ],
       [
         "Feed one tadpole meat and measure its jaws.",
-        "There is nothing to compare it with.",
+        "There is no basis for comparison.",
       ],
       [
         "Feed all of the tadpoles the same food at two temperatures.",

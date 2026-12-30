@@ -80,7 +80,7 @@ export const bank = build("5.4", [
       ["$12", null],
       ["$30", "This is the total cost of three workers."],
       ["$1", "This is the change in the wage."],
-      ["$10", "This is the wage. The first two get a raise as well."],
+      ["$10", "This is the wage. The first two receive a raise as well."],
     ],
     "D",
     "3 × 10 − 2 × 9 = 30 − 18 = $12.",
@@ -100,7 +100,7 @@ export const bank = build("5.4", [
     ],
     "D",
     "The fourth worker’s MFC is 44 − 30 = $14, equal to the MRP, and the wage for four is $11.",
-    "Find MFC for each worker, and stop where it equals MRP. Then look at the wage column.",
+    "Find MFC for each worker, and stop where it equals MRP. Then examine the wage column.",
     mill,
   ),
   question(

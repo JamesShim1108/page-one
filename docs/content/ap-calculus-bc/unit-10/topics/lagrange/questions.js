@@ -24,7 +24,7 @@ export const bank = build("10.12", [
     [
       [
         "The value of f‴ at the center",
-        "Go one degree higher, and look at the entire interval.",
+        "Go one degree higher, and examine the entire interval.",
       ],
       ["The largest value of |f(x)| between a and x", "Use a derivative of f."],
       [

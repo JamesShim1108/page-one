@@ -10,7 +10,7 @@ export const bank = build("10.5", [
       ["p ≥ 1", "At p = 1, it is the harmonic series, which diverges."],
       ["p > 1", null],
       ["p < 1", "These values make the terms shrink too slowly."],
-      ["p > 0", "Try p = 1/2."],
+      ["p > 0", "Test p = 1/2."],
     ],
     "D",
     "The border is at 1, and 1 itself does not work.",

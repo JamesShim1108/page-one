@@ -58,7 +58,7 @@ export const bank = build("9.5", [
       ["⟨e, 4⟩", "This is r′(1)."],
     ],
     "A",
-    "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+    "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to obtain ⟨e + 1, 3⟩.",
     "New position = old position + change.",
   ),
   question(
@@ -73,7 +73,7 @@ export const bank = build("9.5", [
       ["⟨−7, 2⟩", null],
     ],
     "A",
-    "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩.",
+    "From 0 to 2, the change is ⟨12, 8⟩. Therefore, r(0) = ⟨5 − 12, 10 − 8⟩.",
     "Find the change, and undo it.",
   ),
   question(

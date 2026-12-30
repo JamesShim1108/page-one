@@ -124,7 +124,7 @@ export const bank = build("9.3", [
       ["2", "This omits the factor of √2."],
     ],
     "D",
-    "The squares of the derivatives add up to 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",
+    "The squares of the derivatives total 2e^(2t), so the integrand is √2 eᵗ. The length is √2(3 − 1) = 2√2.",
     "Expand both squares. The middle terms cancel.",
   ),
 ]);

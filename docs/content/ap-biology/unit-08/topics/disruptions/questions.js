@@ -46,7 +46,7 @@ export const bank = build("8.7", [
     "easy",
     "Fertilizer washes into a lake, and algae grow thickly. Later, fish die. What is this called?",
     [
-      ["Biomagnification", "This concerns a poison that builds up along a food chain."],
+      ["Biomagnification", "This concerns a poison that accumulates along a food chain."],
       ["Nitrogen fixation", "This is done by bacteria and does not kill fish."],
       ["Speciation", "No new species has formed."],
       ["Eutrophication", null],

@@ -61,7 +61,7 @@ export const bank = build("7.7", [
       ],
     ],
     "B",
-    "The gases can travel hundreds of kilometers. Places downwind get the acid.",
+    "The gases can travel hundreds of kilometers. Places downwind receive the acid.",
     "What moves the gases?",
   ),
   question(
@@ -87,7 +87,7 @@ export const bank = build("7.7", [
     [
       ["Lake A lies on limestone, and Lake B lies on granite.", "This is reversed."],
       ["Lake A is farther from the sun.", "This makes no sense for two lakes on Earth."],
-      ["Lake B gets no rain for most of the year.", "Both lakes get the same rain."],
+      ["Lake B gets no rain for most of the year.", "Both lakes receive the same rain."],
       ["Lake B lies on limestone, and Lake A lies on granite.", null],
     ],
     "C",

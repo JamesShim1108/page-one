@@ -46,7 +46,7 @@ export const bank = build("4.4", [
     "Where is the ozone layer that protects life from ultraviolet light?",
     [
       ["In the troposphere", "Ozone here is a pollutant."],
-      ["In the exosphere", "There is hardly any gas here."],
+      ["In the exosphere", "There is almost no gas here."],
       ["In the stratosphere", null],
       ["In the mesosphere", "This layer is above the ozone layer."],
     ],

@@ -148,7 +148,7 @@ export const bank = build("4.5", [
       ],
     ],
     "C",
-    "It is a demilitarized zone, set up by the armistice of 1953. Policy created it, not culture, because Koreans live on both sides.",
+    "It is a demilitarized zone, established by the armistice of 1953. Policy created it, not culture, because Koreans live on both sides.",
     "What does “demilitarized” mean?",
   ),
 ]);

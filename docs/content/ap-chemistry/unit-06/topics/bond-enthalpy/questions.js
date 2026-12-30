@@ -108,7 +108,7 @@ export const bank = build("6.7", [
       ["Mass is not conserved in the calculation.", "This is not the problem."],
     ],
     "C",
-    "A C–H bond in one molecule is a little stronger or weaker than in another.",
+    "A C–H bond in one molecule is slightly stronger or weaker than in another.",
     "What does “average” mean in the table?",
   ),
   question(

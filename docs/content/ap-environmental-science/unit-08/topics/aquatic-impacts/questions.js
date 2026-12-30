@@ -89,7 +89,7 @@ export const bank = build("8.2", [
     ],
     "A",
     "With less waste to feed on, the bacteria decline and use less oxygen.",
-    "What happens to the bacteria when their food runs out?",
+    "What happens to the bacteria when their food is depleted?",
     river,
   ),
   question(

@@ -133,7 +133,7 @@ export const bank = build("8.3", [
       ],
       [
         "The buoyant force on the ship grows, and the ship rises.",
-        "It does rise a little, but it still floats, so the buoyant force still equals its weight.",
+        "It does rise slightly, but it still floats, so the buoyant force still equals its weight.",
       ],
       ["The ship rises a little, and the buoyant force remains the same.", null],
       [

@@ -234,7 +234,7 @@ export const items = [
       ],
       ["decide if the doubtful pieces were real or fake.", null],
     ],
-    "The forger’s mix of metals is not likely to match the real one. So finding out the mix would separate the real coins from the fakes.",
+    "The forger’s mix of metals is not likely to match the real one. Therefore, finding out the mix would separate the real coins from the fakes.",
   ),
   item(
     "010",
@@ -580,7 +580,7 @@ export const items = [
       ],
       [
         "In 1969, the physicist Denis Osborne published a paper with a student who had noticed something about ice cream.",
-        "The claim itself is left out.",
+        "The claim itself is excluded.",
       ],
       [
         "Some later experiments found, as Mpemba had, that hot water can freeze sooner than cold water.",

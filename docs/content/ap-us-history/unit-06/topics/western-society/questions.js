@@ -70,7 +70,7 @@ export const bank = topicBank("6.3", [
         "This was closer to the policy of the 1830s.",
       ],
     ],
-    "Its supporters thought that private land would lead people to give up tribal life.",
+    "Its supporters thought that private land would lead people to relinquish tribal life.",
     "The full control choice is close because it is about land, but the law took power from the tribes.",
     { kc: ["KC-6.2.II.D"] },
   ),

@@ -188,7 +188,7 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "Factor out b: sin(2θ + π) = sin(2(θ + π/2)). So c = π/2, and the phase shift is −c = −π/2, which is π/2 units to the left.",
+        "Factor out b: sin(2θ + π) = sin(2(θ + π/2)). Therefore, c = π/2, and the phase shift is −c = −π/2, which is π/2 units to the left.",
       sourceIds: ["ced", "ced-topic-3-6"],
       choiceExplanations: [
         "π is the constant before b is factored out.",

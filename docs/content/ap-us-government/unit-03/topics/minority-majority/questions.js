@@ -42,7 +42,7 @@ export const bank = build("3.12", [
     [
       ["When a law sorts people by income", "This needs only a reasonable basis."],
       ["When a law sorts people by race", null],
-      ["When a law raises taxes on business", "Tax laws get a light review."],
+      ["When a law raises taxes on business", "Tax laws receive a light review."],
       ["When a law is passed by a small margin", "The vote does not matter."],
     ],
     "D",

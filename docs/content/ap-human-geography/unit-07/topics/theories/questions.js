@@ -110,7 +110,7 @@ export const bank = build("7.5", [
       ["Its export income follows the price of one product", null],
       [
         "The country sells many different products",
-        "One product makes up most of its exports.",
+        "One product constitutes most of its exports.",
       ],
       ["The price of cacao had no effect on it", "The two rose and fell together."],
     ],

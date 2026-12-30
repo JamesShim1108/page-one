@@ -123,7 +123,7 @@ export const bank = build("3.1", [
       ["The enzyme shifts its shape as the substrate binds.", null],
     ],
     "B",
-    "The active site closes a little around the substrate, as a glove does around a hand.",
+    "The active site closes slightly around the substrate, as a glove does around a hand.",
     "What moves when the two meet?",
   ),
   question(

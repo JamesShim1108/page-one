@@ -56,7 +56,7 @@ export const bank = build("1.8", [
     ],
     "D",
     "Productivity is held back by whatever is in shortest supply, and in a desert that is water.",
-    "Plenty of one resource cannot make up for a shortage of another.",
+    "Plenty of one resource cannot compensate for a shortage of another.",
   ),
   question(
     "light-in-water",
@@ -88,7 +88,7 @@ export const bank = build("1.8", [
       ["22,500 kcal/m²/yr", null],
     ],
     "C",
-    "If 60% is used, NPP is 40% of GPP. So GPP = 9,000/0.40 = 22,500 kcal/m²/yr.",
+    "If 60% is used, NPP is 40% of GPP. Therefore, GPP = 9,000/0.40 = 22,500 kcal/m²/yr.",
     "NPP is the part that is left, so divide by the share that is left.",
   ),
   question(

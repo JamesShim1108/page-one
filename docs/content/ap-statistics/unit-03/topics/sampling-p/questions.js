@@ -133,7 +133,7 @@ export const bank = build("3.2", [
       ["0.90", "p(1 − p) is 0.09, the same as for 0.10."],
     ],
     "D",
-    "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the safe guess when you plan a survey.",
-    "Try p(1 − p) for each one.",
+    "p(1 − p) is largest at 0.50, where it is 0.25. This is why 0.50 is the conservative choice when you plan a survey.",
+    "Test p(1 − p) for each one.",
   ),
 ]);

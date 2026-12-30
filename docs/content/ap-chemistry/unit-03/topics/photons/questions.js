@@ -20,7 +20,7 @@ export const bank = build("3.12", [
     ],
     "D",
     "E = hc/λ, so a larger wavelength gives a smaller energy.",
-    "Energy goes up with frequency and down with wavelength.",
+    "Energy increases with frequency and decreases with wavelength.",
   ),
   question(
     "two-equations",

@@ -38,7 +38,7 @@ export const bank = build("3.4", [
     ],
     "A",
     "LRAS is at potential output, where unemployment is at its natural rate.",
-    "Which rate of unemployment goes with LRAS?",
+    "Which rate of unemployment corresponds to LRAS?",
   ),
   question(
     "ppc",

@@ -146,6 +146,6 @@ export const bank = build("3.9", [
     ],
     "B",
     "The variance is p(1 − p)(1/n₁ + 1/n₂), and 1/200 + 1/200 is smaller than 1/300 + 1/100.",
-    "Try 1/n₁ + 1/n₂ for each plan.",
+    "Test 1/n₁ + 1/n₂ for each plan.",
   ),
 ]);

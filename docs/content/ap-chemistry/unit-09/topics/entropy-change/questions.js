@@ -132,7 +132,7 @@ export const bank = build("9.2", [
       ["+40.1 J/K", null],
       ["+4.01 × 10³ J/K", "Convert grams to moles before you multiply."],
       ["+642 J/K", "The sample is less than 1 mol, so the answer is less than 160.5."],
-      ["+160.5 J/K", "This goes with 100.1 g."],
+      ["+160.5 J/K", "This corresponds to 100.1 g."],
     ],
     "D",
     "25.0/100.1 = 0.250 mol, and 0.250 × 160.5 = 40.1 J/K.",

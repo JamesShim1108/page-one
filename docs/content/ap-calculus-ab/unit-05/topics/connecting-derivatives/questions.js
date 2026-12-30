@@ -58,7 +58,7 @@ export const bank = build("5.9", [
     ],
     "A",
     "f′ changes from increasing to decreasing at 5, so f changes from concave up to concave down.",
-    "Extrema of f′ go with points of inflection of f.",
+    "Extrema of f′ correspond to points of inflection of f.",
   ),
   question(
     "the-chain",

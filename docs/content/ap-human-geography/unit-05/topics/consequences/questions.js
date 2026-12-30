@@ -131,7 +131,7 @@ export const bank = build("5.10", [
         "In many regions, they do much of the work.",
       ],
       ["It may leave them less land for the family’s food", null],
-      ["It ends all of the work that women do at home", "Work at home goes on."],
+      ["It ends all of the work that women do at home", "Work at home continues."],
     ],
     "A",
     "In many places, women grow the food and men sell the cash crops. When cash crops spread, the best land may be taken for them.",

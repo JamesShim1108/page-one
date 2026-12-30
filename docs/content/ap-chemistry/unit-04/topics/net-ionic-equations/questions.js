@@ -151,7 +151,7 @@ export const bank = build("4.2", [
       ],
     ],
     "A",
-    "A weak acid ionizes only a little, so it is written as a whole molecule. Na⁺ is the only spectator.",
+    "A weak acid ionizes only slightly, so it is written as a whole molecule. Na⁺ is the only spectator.",
     "Write each substance in the form that most of its particles have.",
   ),
 ]);

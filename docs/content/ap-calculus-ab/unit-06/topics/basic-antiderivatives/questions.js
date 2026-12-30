@@ -75,7 +75,7 @@ export const bank = build("6.8", [
         "The derivative of ln(1 + x²) has an extra factor of 2x.",
       ],
       ["3 arctan x − tan x + C", null],
-      ["3 arcsin x − tan x + C", "arcsin goes with 1/√(1 − x²)."],
+      ["3 arcsin x − tan x + C", "arcsin corresponds to 1/√(1 − x²)."],
       [
         "3 arctan x − sec x tan x + C",
         "This is the derivative of sec x. The derivative of tan x is sec² x.",

@@ -159,7 +159,7 @@ export const bank = build("4.4", [
       ],
     ],
     "A",
-    "Being valued only under conditions gets in the way of growth.",
+    "Being valued only under conditions interferes with growth.",
     "Identify acceptance, growth, and how a person sees himself.",
   ),
   question(
@@ -175,7 +175,7 @@ export const bank = build("4.4", [
     ],
     "D",
     "He sees his own fault in other people.",
-    "Determine who really has the trait. If it is the speaker, think of projection.",
+    "Determine who actually has the trait. If it is the speaker, think of projection.",
   ),
   question(
     "the-unconscious",

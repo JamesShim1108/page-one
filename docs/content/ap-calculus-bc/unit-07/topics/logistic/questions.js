@@ -128,6 +128,6 @@ export const bank = build("7.9", [
     ],
     "C",
     "The rate is greatest at N = 500: 0.004(500)(500) = 1,000.",
-    "Find the N that gives the fastest growth, and put it back into the equation.",
+    "Find the N that gives the fastest growth, and substitute it into the equation.",
   ),
 ]);

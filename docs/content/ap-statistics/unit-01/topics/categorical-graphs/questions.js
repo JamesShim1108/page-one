@@ -79,7 +79,7 @@ export const bank = build("1.4", [
       ["A pie chart cannot show percents.", "It can, when the parts make one whole."],
     ],
     "D",
-    "The percents would add up to more than 100, so they are not parts of one whole.",
+    "The percents would total more than 100, so they are not parts of one whole.",
     "Consider “Choose all that apply.”",
   ),
   question(
@@ -148,7 +148,7 @@ export const bank = build("1.4", [
       ["The two grades have different numbers of students.", null],
       [
         "The students chose more than one pet.",
-        "Each column adds up to 1, so each student chose one.",
+        "Each column totals 1, so each student chose one.",
       ],
     ],
     "D",

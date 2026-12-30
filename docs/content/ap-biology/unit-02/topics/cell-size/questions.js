@@ -91,7 +91,7 @@ export const bank = build("2.2", [
     "Four cells have the same volume. Which shape would exchange materials the fastest?",
     [
       ["A sphere", "A sphere has the least surface for its volume."],
-      ["A cube", "It has a little more surface than a sphere."],
+      ["A cube", "It has slightly more surface than a sphere."],
       ["A short, thick cylinder", "It is close to a cube."],
       ["A thin, flat sheet", null],
     ],
@@ -157,6 +157,6 @@ export const bank = build("2.2", [
     ],
     "A",
     "Surface depends on the side squared (2² = 4), and volume depends on the side cubed (2³ = 8).",
-    "Try it with sides of 1 and 2.",
+    "Test this with sides of 1 and 2.",
   ),
 ]);

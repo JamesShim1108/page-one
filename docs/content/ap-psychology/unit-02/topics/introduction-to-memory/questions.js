@@ -183,7 +183,7 @@ export const bank = build("2.3", [
       ],
     ],
     "A",
-    "Attention selects a small part of what the senses pick up. The rest fades within seconds.",
+    "Attention selects a small part of what the senses detect. The rest fades within seconds.",
     "Rehearsal comes later. It works on information that is already in short-term memory.",
   ),
   question(

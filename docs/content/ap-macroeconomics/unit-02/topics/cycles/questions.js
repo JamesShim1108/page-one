@@ -68,7 +68,7 @@ export const bank = build("2.7", [
     ],
     "A",
     "Real GDP falls from the peak at B to the trough at C.",
-    "Identify the stretch that goes down.",
+    "Identify the stretch that decreases.",
     cycle,
   ),
   question(

@@ -79,7 +79,7 @@ export const bank = topicBank("6.14", [
         "Congress had barred Chinese laborers.",
       ],
     ],
-    "Italians, Poles, and Russian Jews made up a growing share after 1880.",
+    "Italians, Poles, and Russian Jews constituted a growing share after 1880.",
     "The northern and western choice is close because these regions had sent most of the earlier immigrants.",
     { r: "continuity", kc: ["KC-6.2.I"] },
   ),

@@ -94,7 +94,7 @@ export const bank = build("5.11", [
       ["It promises them a minimum price", null],
     ],
     "C",
-    "Buyers pay a little more, and farms must meet rules about pay and the environment.",
+    "Buyers pay slightly more, and farms must meet rules about pay and the environment.",
     "What is the greatest worry of someone who sells one crop on the world market?",
   ),
   question(

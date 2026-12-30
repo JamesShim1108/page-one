@@ -187,7 +187,7 @@ export const bank = topicBank("3.7", [
         "The ordinance provided for admission of new states on equal terms.",
       ],
     ],
-    why: "The ordinance set up a process for governing the territory north of the Ohio River and admitting new states, and it set principles for education, property, and slavery.",
+    why: "The ordinance established a process for governing the territory north of the Ohio River and admitting new states, and it set principles for education, property, and slavery.",
     d: "The slavery choice is close because slavery was debated, but the ordinance banned it in the Northwest Territory.",
   },
   {

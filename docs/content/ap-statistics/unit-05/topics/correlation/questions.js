@@ -153,7 +153,7 @@ export const bank = build("5.2", [
       ["The point must be a mistake", "It may be a true value."],
     ],
     "C",
-    "Report the correlation with and without such a point, and look at the graph.",
+    "Report the correlation with and without such a point, and examine the graph.",
     "How much did r change when one point was taken away?",
   ),
 ]);

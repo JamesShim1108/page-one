@@ -20,7 +20,7 @@ export const items = [
     acceptedAnswers: ["45"],
     compute: "18 + 12 + 15",
     explanation:
-      "The left side is 8x − 12 − 3x − 15 = 5x − 27. So 5x = 18 + 27 = 45. There is no need to find x.",
+      "The left side is 8x − 12 − 3x − 15 = 5x − 27. Therefore, 5x = 18 + 27 = 45. There is no need to find x.",
   }),
   choice("002", "linear-equations-one", "hard", {
     stem: "In the equation a(3x − 4) = 12x + b, a and b are constants. The equation has infinitely many solutions. What is the value of b?",
@@ -152,7 +152,7 @@ export const items = [
       },
     },
     explanation:
-      "Take out 3xy to get 3xy(4x² − 9y²). The part in parentheses is a difference of squares, (2x + 3y)(2x − 3y).",
+      "Take out 3xy to obtain 3xy(4x² − 9y²). The part in parentheses is a difference of squares, (2x + 3y)(2x − 3y).",
   }),
   choice("012", "equivalent-expressions", "hard", {
     stem: "For x > 0, which expression is equivalent to ∛(x⁵) · √(x³)?",
@@ -179,7 +179,7 @@ export const items = [
     acceptedAnswers: ["10"],
     compute: "2 * 1 * 5",
     explanation:
-      "The solutions add up to 12/2 = 6. Two numbers that add up to 6 and differ by 4 are 1 and 5. Their product is c/2 = 5, so c = 10.",
+      "The solutions total 12/2 = 6. Two numbers that total 6 and differ by 4 are 1 and 5. Their product is c/2 = 5, so c = 10.",
   }),
   choice("015", "nonlinear-equations", "hard", {
     stem: "The graphs of y = x² − 4x + 9 and y = 2x + k meet at exactly one point, where k is a constant. What is the value of k?",
@@ -256,7 +256,7 @@ export const items = [
     acceptedAnswers: ["2.7", "27/10"],
     compute: "R(18 * 150, 1000)",
     explanation:
-      "2.5 hours is 150 minutes, and 18(150) = 2,700 liters. Divide by 1,000 to get 2.7 cubic meters.",
+      "2.5 hours is 150 minutes, and 18(150) = 2,700 liters. Divide by 1,000 to obtain 2.7 cubic meters.",
   }),
   choice("021", "percentages", "medium", {
     stem: "After a 15% discount, a jacket costs $76.50. What was the price before the discount?",
@@ -367,7 +367,7 @@ export const items = [
     acceptedAnswers: ["9"],
     compute: "9 * 8 / 3 - 9 - 6",
     explanation:
-      "If 9 pens are 3/8 of the total, the total is 24. So there are 24 − 9 − 6 = 9 black pens.",
+      "If 9 pens are 3/8 of the total, the total is 24. Therefore, there are 24 − 9 − 6 = 9 black pens.",
   }),
   choice("028", "probability", "hard", {
     stem: "The table shows the results of a survey of 180 people about pets. If a person who has a dog is chosen at random, what is the probability that the person does not have a cat?",
@@ -520,7 +520,7 @@ export const items = [
     acceptedAnswers: ["75"],
     compute: "180 / 12 * 5",
     explanation:
-      "The parts add up to 12, so one part is 180/12 = 15°. The difference is 7 − 2 = 5 parts, or 75°.",
+      "The parts total 12, so one part is 180/12 = 15°. The difference is 7 − 2 = 5 parts, or 75°.",
   }),
   choice("038", "lines-angles-triangles", "hard", {
     stem: "In triangle ABC, point D is on side AB, and point E is on side AC, so that DE is parallel to BC. AD = 8, DB = 12, and the area of triangle ADE is 28. What is the area of triangle ABC?",

@@ -142,7 +142,7 @@ export const bank = build("2.7", [
       ],
     ],
     "C",
-    "Mayfly larvae are an indicator species. Their presence suggests clean water with plenty of oxygen.",
+    "Mayfly larvae are an indicator species. Their presence suggests clean water with ample oxygen.",
     "The presence of a sensitive species is a good sign. Its absence would be a warning.",
   ),
   question(

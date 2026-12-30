@@ -184,7 +184,7 @@ export const bank = build("7.3", [
     ],
     "C",
     "A period would let the critic rest. The semicolon keeps the sentence open, and the second “not” falls at once.",
-    "Try it with a period. Which is more forceful?",
+    "Test this with a period. Which is more forceful?",
     r,
   ),
   question(

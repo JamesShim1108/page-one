@@ -41,7 +41,7 @@ export const bank = build("3.3", [
       ["The sample is too large.", "Large samples help."],
       [
         "The sample proportion is less than 0.5.",
-        "Any value of p̂ is fine if the counts are large enough.",
+        "Any value of p̂ is acceptable if the counts are large enough.",
       ],
       ["The population is not normal.", "This is not a condition for a proportion."],
     ],

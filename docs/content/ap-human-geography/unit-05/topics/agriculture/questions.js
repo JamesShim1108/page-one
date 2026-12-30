@@ -100,7 +100,7 @@ export const bank = build("5.1", [
     [
       ["Place 1", "It is hot and wet all year, which suits plantation crops."],
       ["Place 3", null],
-      ["Place 4", "It gets only 6 inches of rain a year, which suits herding."],
+      ["Place 4", "It receives only 6 inches of rain a year, which suits herding."],
       ["Place 2", "Its summers are dry, which suits olives and grapes."],
     ],
     "D",

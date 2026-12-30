@@ -130,7 +130,7 @@ export const bank = build("6.2", [
     [
       [
         "The fragments on the lagging strand are not joined.",
-        "This is the job of ligase.",
+        "This is the function of ligase.",
       ],
       ["The hydrogen bonds between the bases cannot break.", "Helicase breaks them."],
       ["The DNA ahead of the fork becomes too tightly twisted.", null],
@@ -180,10 +180,7 @@ export const bank = build("6.2", [
         "All of the cells have some short fragments.",
         "This is true but does not show whether the ligase works.",
       ],
-      [
-        "Normal cells have few short fragments at 42 °C.",
-        "This tells you about normal cells.",
-      ],
+      ["Normal cells have few short fragments at 42 °C.", "This describes normal cells."],
     ],
     "C",
     "If the mutant had no working ligase at 30 °C, fragments would pile up, as they do at 42 °C. It has 6, and normal cells have 5.",

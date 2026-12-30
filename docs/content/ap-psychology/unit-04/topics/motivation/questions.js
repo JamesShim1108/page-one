@@ -127,7 +127,7 @@ export const bank = build("4.6", [
       ["A promised prize can weaken intrinsic motivation.", null],
     ],
     "C",
-    "Only the children who drew in order to get a prize drew less when there was no prize, 8 minutes compared with 15.",
+    "Only the children who drew in order to obtain a prize drew less when there was no prize, 8 minutes compared with 15.",
     "Compare the promised prize with the surprise. The prize is the same, but the reason for drawing is not.",
     drawing,
   ),

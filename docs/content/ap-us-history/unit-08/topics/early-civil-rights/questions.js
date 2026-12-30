@@ -192,7 +192,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "The Court says that separation “generates a feeling of inferiority.”",
-    "The money choice is close because schools for Black children did get less, but the Court rested its decision on the harm of separation itself.",
+    "The money choice is close because schools for Black children did receive less, but the Court rested its decision on the harm of separation itself.",
     { ...T, kc: ["KC-8.2.I.B.i"] },
   ),
   mc(

@@ -151,7 +151,7 @@ export const bank = build("6.6", [
       ["K = 8 × 10⁹ J and E = 0", "This is the case of escape, not of a circular orbit."],
     ],
     "D",
-    "In a circular orbit K = GMm/(2r), which is half the size of U. So E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
+    "In a circular orbit K = GMm/(2r), which is half the size of U. Therefore, E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
     "Use GMm/r² = mv²/r to compare K with U.",
   ),
 ]);

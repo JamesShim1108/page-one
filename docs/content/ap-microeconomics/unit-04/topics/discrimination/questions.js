@@ -100,9 +100,9 @@ export const bank = build("4.3", [
     [
       [
         "It is as large as under perfect competition.",
-        "Total surplus is, but look at who gets it.",
+        "Total surplus is, but consider who gets it.",
       ],
-      ["It is half of the total surplus.", "Buyers get less than that."],
+      ["It is half of the total surplus.", "Buyers receive less than that."],
       [
         "It rises for the buyers who have the lowest willingness to pay.",
         "They pay exactly what the good is worth to them.",

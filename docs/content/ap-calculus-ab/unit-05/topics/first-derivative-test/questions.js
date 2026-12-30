@@ -161,7 +161,7 @@ export const bank = build("5.4", [
       ],
     ],
     "D",
-    "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. So f has a relative maximum at 0, where the graph has a cusp.",
+    "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. Therefore, f has a relative maximum at 0, where the graph has a cusp.",
     "Critical points include places where f′ does not exist.",
   ),
 ]);

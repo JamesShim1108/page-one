@@ -38,7 +38,7 @@ export const bank = build("1.3", [
     ],
     "D",
     "A producer with a comparative advantage gives up less of other goods to make this one.",
-    "Which word goes with “comparative”: more, or cheaper?",
+    "Which word corresponds to “comparative”: more, or cheaper?",
   ),
   question(
     "advantage",
@@ -129,7 +129,7 @@ export const bank = build("1.3", [
     [
       [
         "1 roll of cloth for 1.5 tons of wheat",
-        "Nor could get 2 tons by giving up a roll at home.",
+        "Nor could obtain 2 tons by giving up a roll at home.",
       ],
       ["1 roll of cloth for 2.5 tons of wheat", null],
       ["1 roll of cloth for 1 ton of wheat", "This is below what Nor can get at home."],

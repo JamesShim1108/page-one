@@ -41,7 +41,7 @@ export const bank = build("4.1", [
     "easy",
     "Which structure lets small molecules pass directly from one plant cell to the next?",
     [
-      ["A gap junction", "This does the same job in animal cells."],
+      ["A gap junction", "This performs the same function in animal cells."],
       ["A cell plate", "This forms when a plant cell divides."],
       ["A ribosome", "This makes proteins."],
       ["A plasmodesma", null],
@@ -80,7 +80,7 @@ export const bank = build("4.1", [
       ],
     ],
     "D",
-    "There is almost no light at 10 nM and a great deal at 100 nM. The signal builds up as the cells become more crowded.",
+    "There is almost no light at 10 nM and a great deal at 100 nM. The signal accumulates as the cells become more crowded.",
     "Find the column that rises before the light does.",
     glow,
   ),

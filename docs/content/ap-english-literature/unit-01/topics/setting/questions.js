@@ -12,13 +12,10 @@ export const bank = build("1.2", [
     "easy",
     "Which detail reveals the most about the customs of a setting?",
     [
-      ["Rain had fallen since noon.", "This tells you about the weather."],
-      ["The road ran beside a river.", "This tells you about the place."],
+      ["Rain had fallen since noon.", "This describes the weather."],
+      ["The road ran beside a river.", "This describes the place."],
       ["No one sat until the grandfather had sat.", null],
-      [
-        "The clock in the hall was always ten minutes slow.",
-        "This tells you about an object.",
-      ],
+      ["The clock in the hall was always ten minutes slow.", "This describes an object."],
     ],
     "A",
     "It shows a rule about age and respect that everyone follows.",

@@ -9,11 +9,11 @@ export const bank = build("10.10", [
     [
       ["1/9", "This is the last term that you used."],
       ["1/16", null],
-      ["1/25", "This is the fifth term. The first one left out is the fourth."],
+      ["1/25", "This is the fifth term. The first one omitted is the fourth."],
       ["1/4", "This is the second term."],
     ],
     "D",
-    "The first term left out has n = 4, and its size is 1/4².",
+    "The first term omitted has n = 4, and its size is 1/4².",
     "Which term comes next?",
   ),
   question(
@@ -43,7 +43,7 @@ export const bank = build("10.10", [
       ["1/6", "This is the term for n = 3, which you used."],
     ],
     "D",
-    "The first term left out is 1/4! = 1/24.",
+    "The first term omitted is 1/4! = 1/24.",
     "What is the next value of n?",
   ),
   question(
@@ -76,7 +76,7 @@ export const bank = build("10.10", [
     "medium",
     "For an alternating series that meets the conditions, S₄ = 0.70 and a₅ = 0.05. Which must be true of the sum S?",
     [
-      ["0.65 ≤ S ≤ 0.70", "The next term is positive, so the total goes up."],
+      ["0.65 ≤ S ≤ 0.70", "The next term is positive, so the total increases."],
       ["S = 0.75", "This is S₅."],
       ["S > 0.75", "The sum lies between two totals in a row."],
       ["0.70 ≤ S ≤ 0.75", null],
@@ -94,11 +94,11 @@ export const bank = build("10.10", [
       ["100", "Then the bound is 1/101. One fewer is enough."],
       ["99", null],
       ["10", "Then the bound is 1/11."],
-      ["101", "The first term left out would be 1/102."],
+      ["101", "The first term omitted would be 1/102."],
     ],
     "A",
     "After n terms, the bound is 1/(n + 1). This is 1/100 when n = 99.",
-    "Which term should be the first one left out?",
+    "Which term should be the first one omitted?",
   ),
   question(
     "howmany",

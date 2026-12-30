@@ -206,7 +206,7 @@ export const items = [
     near: "A",
     values: ["-(3 * 12) / 4", ["-3", "-1", "-9", "9"]],
     explanation:
-      "Three more roses cost 3 × $12 = $36. To make up for it, the gardener must buy 36/4 = 9 fewer tulips.",
+      "Three more roses cost 3 × $12 = $36. To compensate for it, the gardener must buy 36/4 = 9 fewer tulips.",
   }),
 
   // ---------- Right triangles and trigonometry ----------

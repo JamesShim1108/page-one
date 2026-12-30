@@ -134,7 +134,7 @@ export const bank = build("6.2", [
         "Sprawl usually has a great deal of parking.",
       ],
       ["Longer roads and pipes must serve fewer people per mile", null],
-      ["Farmland becomes cheaper near the city", "Its price usually goes up."],
+      ["Farmland becomes cheaper near the city", "Its price usually increases."],
     ],
     "A",
     "Low density makes buses, water, and power more expensive for each home.",

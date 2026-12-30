@@ -45,7 +45,7 @@ export const items = [
         "A pasture can be crowded with sheep but not “buried in” them.",
       ],
     ],
-    "The travelers “cannot now go” higher, although the pastures there are said to be better. “Still buried” points to something left over from an earlier season that will be gone later.",
+    "The travelers “cannot now go” higher, although the pastures there are said to be better. “Still buried” points to something remaining from an earlier season that will be gone later.",
   ),
   item(
     "002",
@@ -356,7 +356,7 @@ export const items = [
         "The next sentence implies that more than 90 percent of earthquakes happen there.",
       ],
     ],
-    "Fewer than 10 percent of earthquakes occur inside plates. So more than 90 percent occur at the boundaries.",
+    "Fewer than 10 percent of earthquakes occur inside plates. Therefore, more than 90 percent occur at the boundaries.",
   ),
 
   // ---------- Data ----------

@@ -38,7 +38,7 @@ export const bank = build("8.7", [
     "Which indicator is best for the titration of a weak acid with a strong base, with an equivalence point at pH 8.9?",
     [
       ["Phenolphthalein, pKa = 9.3", null],
-      ["Bromothymol blue, pKa = 7.1", "Its color changes a little too early."],
+      ["Bromothymol blue, pKa = 7.1", "Its color changes slightly too early."],
       ["Methyl red, pKa = 5.0", "It changes in the buffer region."],
       ["Methyl orange, pKa = 3.5", "It changes color far too early."],
     ],

@@ -63,7 +63,7 @@ export const bank = build("8.11", [
       ["To kill all of the bacteria in the tank", "The plant needs these bacteria."],
     ],
     "B",
-    "With more oxygen, bacteria break down organic matter faster.",
+    "With more oxygen, bacteria decompose organic matter faster.",
     "What do these bacteria need?",
   ),
   question(
@@ -146,7 +146,7 @@ export const bank = build("8.11", [
       ],
     ],
     "D",
-    "Metals such as lead and cadmium could enter crops and build up in the people who eat them.",
+    "Metals such as lead and cadmium could enter crops and accumulate in the people who eat them.",
     "Which part could harm people who eat the crops?",
   ),
 ]);

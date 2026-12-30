@@ -164,6 +164,6 @@ export const bank = build("1.5", [
     ],
     "A",
     "Mangrove roots slow the waves. Without them, the coast has less protection.",
-    "Determine what job the trees were doing before they were cut.",
+    "Determine what function the trees were performing before they were cut.",
   ),
 ]);

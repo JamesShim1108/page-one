@@ -86,7 +86,7 @@ export const bank = build("5.11", [
     ],
     "C",
     "S′(r) = 4πr − 32π/r² = 0 gives r³ = 8, so r = 2. S″(r) > 0 for all r > 0, so this is the minimum.",
-    "Multiply S′(r) = 0 by r² to get 4πr³ = 32π.",
+    "Multiply S′(r) = 0 by r² to obtain 4πr³ = 32π.",
   ),
   question(
     "full-solution",

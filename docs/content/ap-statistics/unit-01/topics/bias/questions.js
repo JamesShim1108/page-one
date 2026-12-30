@@ -32,7 +32,7 @@ export const bank = build("1.12", [
     ],
     "B",
     "Part of the population has no chance of being in the sample.",
-    "They were left out before anyone was chosen.",
+    "They were excluded before anyone was chosen.",
   ),
   question(
     "direction",
@@ -94,7 +94,7 @@ export const bank = build("1.12", [
       ],
     ],
     "C",
-    "Adults who never go to a gym are left out, and they probably exercise less.",
+    "Adults who never go to a gym are excluded, and they probably exercise less.",
     "Compare the people in the sample with the people who are missing.",
   ),
   question(

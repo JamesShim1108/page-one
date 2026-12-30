@@ -429,7 +429,7 @@ export const items = [
       ["It uses a familiar object to explain a balance between making and losing.", null],
       [
         "It shows that the amount of ¹⁴C above the earth has been falling steadily.",
-        "The sand is replaced as fast as it runs out, so the amount remains the same.",
+        "The sand is replaced as fast as it is depleted, so the amount remains the same.",
       ],
       [
         "It describes what happened to ¹⁴C after the first atomic bomb.",

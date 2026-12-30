@@ -80,7 +80,7 @@ export const bank = build("6.7", [
     [
       [
         "It makes the gene too short to be transcribed.",
-        "One base makes hardly any difference to the length.",
+        "One base makes almost no difference to the length.",
       ],
       ["It always creates a start codon.", "It might or might not."],
       ["Every codon after it is read differently.", null],

@@ -127,7 +127,7 @@ export const bank = build("6.9", [
     ],
     "A",
     "People who most need the bus were probably not there. The sample is not representative.",
-    "Who was asked, and who was left out?",
+    "Who was asked, and who was excluded?",
   ),
   question(
     "kinds",

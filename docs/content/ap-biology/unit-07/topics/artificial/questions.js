@@ -174,7 +174,7 @@ export const bank = build("7.3", [
       ],
       [
         "They would remain the same, because breeding cannot be undone.",
-        "Selection goes on, now by the environment.",
+        "Selection continues, now by the environment.",
       ],
     ],
     "B",
@@ -218,7 +218,7 @@ export const bank = build("7.3", [
       ["A line graph of mean height, with error bars", null],
     ],
     "A",
-    "Generation goes on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean.",
+    "Generation belongs on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean.",
     "You need time on one axis and one number for each generation on the other.",
   ),
 ]);

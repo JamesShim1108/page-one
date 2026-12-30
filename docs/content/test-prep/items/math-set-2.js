@@ -85,7 +85,7 @@ export const items = [
     acceptedAnswers: ["2"],
     compute: "(1 + (-2 - 4) * (9 / 6)) + (1 + (10 - 4) * (9 / 6))",
     explanation:
-      "From x = 4, go down 6 to reach −2 and up 6 to reach 10. So g(−2) = 1 − 9 = −8 and g(10) = 1 + 9 = 10. The sum is 2, which is twice g(4) because 4 is halfway between −2 and 10.",
+      "From x = 4, go down 6 to reach −2 and up 6 to reach 10. Therefore, g(−2) = 1 − 9 = −8 and g(10) = 1 + 9 = 10. The sum is 2, which is twice g(4) because 4 is halfway between −2 and 10.",
   }),
   choice("004", "linear-equations-two", "easy", {
     stem: "The graph of a line in the xy-plane is shown. Which equation represents the line?",
@@ -309,7 +309,7 @@ export const items = [
     near: "D",
     values: ["15 / 3", ["3", "5", "12", "15"]],
     explanation:
-      "Distribute: 3kx + 12 = 15x + 9. There is no solution when the x-terms match and the constants differ. So 3k = 15 and k = 5, which leaves 12 = 9, never true.",
+      "Distribute: 3kx + 12 = 15x + 9. There is no solution when the x-terms match and the constants differ. Therefore, 3k = 15 and k = 5, which leaves 12 = 9, never true.",
   }),
 
   // ---------- Advanced Math ----------
@@ -439,7 +439,7 @@ export const items = [
     near: "A",
     values: ["2 * 2 + 5 * 5", ["7", "10", "29", "49"]],
     explanation:
-      "Let u = √x, so x = u². Then u² − 7u + 10 = 0 factors as (u − 2)(u − 5) = 0. So √x = 2 or √x = 5, which gives x = 4 or x = 25. Both check, and 4 + 25 = 29.",
+      "Let u = √x, so x = u². Then u² − 7u + 10 = 0 factors as (u − 2)(u − 5) = 0. Therefore, √x = 2 or √x = 5, which gives x = 4 or x = 25. Both check, and 4 + 25 = 29.",
   }),
   typed("020", "nonlinear-equations", "medium", {
     stem: "|2x − 9| = 15\n\nWhat is the positive solution to the given equation?",
@@ -601,7 +601,7 @@ export const items = [
     options: [
       [
         "Increasing linear, because the number goes up each week",
-        "Any growing pattern goes up; a linear one increases by equal amounts, and these rise by 100, 150, and 225.",
+        "Any growing pattern increases; a linear one increases by equal amounts, and these rise by 100, 150, and 225.",
       ],
       [
         "Increasing linear, because the weeks are evenly spaced",
@@ -662,7 +662,7 @@ export const items = [
     ],
     near: "D",
     explanation:
-      "Both classes have a mean of 3. In Class 1 most students are at or next to 3, but in Class 2 ten students are at 1 or 5, as far from 3 as possible. So Class 2 is more spread out.",
+      "Both classes have a mean of 3. In Class 1 most students are at or next to 3, but in Class 2 ten students are at 1 or 5, as far from 3 as possible. Therefore, Class 2 is more spread out.",
     verification: {
       kind: "predicate",
       variables: ["d"],
@@ -714,7 +714,7 @@ export const items = [
     acceptedAnswers: ["216"],
     compute: "1.5 * 12 * 12",
     explanation:
-      "One square foot is 12 inches by 12 inches, or 144 square inches. So 1.5 square feet is 1.5 × 144 = 216 square inches.",
+      "One square foot is 12 inches by 12 inches, or 144 square inches. Therefore, 1.5 square feet is 1.5 × 144 = 216 square inches.",
   }),
   choice("033", "ratios-rates", "medium", {
     stem: "The density of a type of oak wood is 0.75 gram per cubic centimeter. A block of this wood has a volume of 240 cubic centimeters. What is the mass, in grams, of the block?",
@@ -737,7 +737,7 @@ export const items = [
     acceptedAnswers: ["8000"],
     compute: "(8400 * 100 * 100) / (140 * 75)",
     explanation:
-      "If May had m visitors, June had 1.4m and July had 0.75(1.4m) = 1.05m. So 1.05m = 8,400 and m = 8,000.",
+      "If May had m visitors, June had 1.4m and July had 0.75(1.4m) = 1.05m. Therefore, 1.05m = 8,400 and m = 8,000.",
   }),
   choice("035", "percentages", "medium", {
     stem: "The value of a is 60% of the value of b. The value of b is what percent of the value of a, to the nearest whole percent? Both values are positive.",

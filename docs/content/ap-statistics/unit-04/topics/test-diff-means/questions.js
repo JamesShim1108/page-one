@@ -131,7 +131,7 @@ export const bank = build("4.10", [
     "hard",
     "A two-sided test of H₀: μ₁ − μ₂ = 0 gives a p-value of 0.02. What must be true of the 95% confidence interval for μ₁ − μ₂ from the same data?",
     [
-      ["It contains 0", "This would go with a p-value above 0.05."],
+      ["It contains 0", "This would correspond to a p-value above 0.05."],
       ["Its center is 0.02", "The center is x̄₁ − x̄₂."],
       ["It does not contain 0", null],
       ["It is exactly 0.02 wide", "The p-value does not give the width."],

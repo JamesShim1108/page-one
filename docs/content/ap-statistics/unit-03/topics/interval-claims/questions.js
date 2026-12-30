@@ -145,7 +145,7 @@ export const bank = build("3.4", [
     "hard",
     "A student writes, “We are 95% confident that p̂ is between 0.40 and 0.48.” What is the error?",
     [
-      ["The interval should be written with percents.", "Either form is fine."],
+      ["The interval should be written with percents.", "Either form is acceptable."],
       [
         "The student should have written “95% certain.”",
         "“Confident” is the usual word.",

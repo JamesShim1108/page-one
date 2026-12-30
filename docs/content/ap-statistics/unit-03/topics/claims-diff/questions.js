@@ -117,7 +117,7 @@ export const bank = build("3.11", [
       ["Report that the treatment works.", "Zero is still plausible."],
       [
         "Change the confidence level until 0 is left out.",
-        "Choosing the level to get an answer is not honest.",
+        "Choosing the level to obtain an answer is not honest.",
       ],
     ],
     "D",

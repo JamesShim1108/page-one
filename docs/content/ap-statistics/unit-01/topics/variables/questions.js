@@ -41,7 +41,7 @@ export const bank = build("1.2", [
     ],
     "A",
     "It is a number that describes a sample.",
-    "Sample goes with statistic, and population goes with parameter.",
+    "Sample corresponds to statistic, and population corresponds to parameter.",
   ),
   question(
     "units-and-variables",

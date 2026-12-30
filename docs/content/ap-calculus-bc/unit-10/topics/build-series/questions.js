@@ -91,7 +91,7 @@ export const bank = build("10.15", [
       ["x − x³ + x⁵/2", "Divide by the new power each time."],
     ],
     "A",
-    "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+    "Integrate 1 − t² + t⁴/2 to obtain x − x³/3 + x⁵/10.",
     "Find the series for e^(−t²) first.",
   ),
   question(

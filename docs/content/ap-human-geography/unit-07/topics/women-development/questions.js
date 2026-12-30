@@ -26,7 +26,7 @@ export const bank = build("7.4", [
       ],
       [
         "Women are no longer needed for any work on farms or at home",
-        "Much of this work goes on.",
+        "Much of this work continues.",
       ],
     ],
     "A",

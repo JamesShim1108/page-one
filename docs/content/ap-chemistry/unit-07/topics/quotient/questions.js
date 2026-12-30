@@ -22,9 +22,9 @@ export const bank = build("7.3", [
     "easy",
     "Which is the expression for Kp of CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
     [
-      ["(P of CO₂)/[CaCO₃]", "Solids are left out."],
-      ["[CaO](P of CO₂)/[CaCO₃]", "Both solids are left out."],
-      ["1/(P of CO₂)", "CO₂ is a product, so it goes on top."],
+      ["(P of CO₂)/[CaCO₃]", "Solids are excluded."],
+      ["[CaO](P of CO₂)/[CaCO₃]", "Both solids are excluded."],
+      ["1/(P of CO₂)", "CO₂ is a product, so it belongs in the numerator."],
       ["P of CO₂", null],
     ],
     "A",

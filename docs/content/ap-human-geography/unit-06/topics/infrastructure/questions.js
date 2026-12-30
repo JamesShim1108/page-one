@@ -71,7 +71,7 @@ export const bank = build("6.7", [
     ],
     "A",
     "Where pipes, roads, and power lines go is a political choice, and it shapes who can prosper.",
-    "Who gets the better service at the lower price?",
+    "Who receives the better service at the lower price?",
   ),
   question(
     "effects",

@@ -103,7 +103,7 @@ export const bank = {
         "This is the reciprocal, log₂₀ 4.",
       ],
       nearMissIndex: 2,
-      distinguisher: "The base goes in the denominator of the change of base.",
+      distinguisher: "The base belongs in the denominator of the change of base.",
     },
     {
       id: "precalculus-2-13-q06",
@@ -136,7 +136,7 @@ export const bank = {
       choices: ["x = −5", "x = ±5", "x = 8", "x = 5"],
       correctAnswer: 3,
       explanation:
-        "ln ((x + 3)(x − 3)) = ln 16, so x² − 9 = 16 and x = ±5. x = −5 is extraneous, because ln (−2) and ln (−8) are undefined. So x = 5.",
+        "ln ((x + 3)(x − 3)) = ln 16, so x² − 9 = 16 and x = ±5. x = −5 is extraneous, because ln (−2) and ln (−8) are undefined. Therefore, x = 5.",
       sourceIds: ["ced", "ced-topic-2-13"],
       choiceExplanations: [
         "−5 makes both arguments negative.",

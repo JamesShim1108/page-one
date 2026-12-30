@@ -32,7 +32,7 @@ export const items = [
     near: "A",
     values: ["6 / 2", ["6", "R(11, 2)", "3", "0"]],
     explanation:
-      "The left side is 2kx + 10. When 2k = 6, the x terms cancel and leave 10 = 11, which is never true. So k = 3.",
+      "The left side is 2kx + 10. When 2k = 6, the x terms cancel and leave 10 = 11, which is never true. Therefore, k = 3.",
   }),
   typed("003", "linear-equations-two", "medium", {
     stem: "A line in the xy-plane passes through the points (2, 7) and (6, −1). What is the y-coordinate of its y-intercept?",
@@ -51,7 +51,8 @@ export const items = [
     ],
     near: "B",
     values: ["(12 + 2 * 3) / 3", ["6", "18", "2", "9"]],
-    explanation: "(12 − k)/(k − 3) = 2 gives 12 − k = 2k − 6. So 3k = 18, and k = 6.",
+    explanation:
+      "(12 − k)/(k − 3) = 2 gives 12 − k = 2k − 6. Therefore, 3k = 18, and k = 6.",
   }),
   choice("005", "linear-functions", "medium", {
     stem: "A tank holds 480 liters of water and is drained at a constant rate. After 6 minutes, 390 liters are left. How many minutes does it take to empty the full tank?",
@@ -273,7 +274,7 @@ export const items = [
     near: "C",
     values: ["8 * 14 - 7 * 12", ["2", "16", "26", "28"]],
     explanation:
-      "The eight numbers add up to 112, and the seven add up to 84. The difference is 28.",
+      "The eight numbers total 112, and the seven total 84. The difference is 28.",
   }),
   choice("026", "one-variable-data", "hard", {
     stem: "A teacher adds 5 points to every score on a quiz. How do the mean and the standard deviation of the scores change?",
@@ -476,7 +477,7 @@ export const items = [
     near: "B",
     values: ["8 * (6 + 9) / 6", ["20", "12", "17", "16"]],
     explanation:
-      "Triangles ADE and ABC are similar, and AB/AD = 15/6. So BC = 8(15/6) = 20.",
+      "Triangles ADE and ABC are similar, and AB/AD = 15/6. Therefore, BC = 8(15/6) = 20.",
   }),
   choice("039", "right-triangles-trig", "medium", {
     stem: "In a right triangle, angle A is acute and sin A = 8/17. What is the value of tan A?",

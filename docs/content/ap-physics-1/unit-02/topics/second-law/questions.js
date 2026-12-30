@@ -59,7 +59,7 @@ export const bank = build("2.5", [
     ],
     "D",
     "The two together accelerate at 16/8 = 2 m/s². The 6 kg block needs 6 × 2 = 12 N.",
-    "Find the acceleration of both, and then look at the 6 kg block alone.",
+    "Find the acceleration of both, and then examine the 6 kg block alone.",
   ),
   question(
     "law",

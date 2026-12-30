@@ -182,7 +182,7 @@ export const bank = build("8.1", [
       ],
     ],
     "C",
-    "A warm week in the fall could fool a bird that relied on temperature. The length of the day is a reliable sign of what is coming.",
+    "A warm week in the fall could mislead a bird that relied on temperature. The length of the day is a reliable sign of what is coming.",
     "Which cue can be trusted from one year to the next?",
   ),
   question(

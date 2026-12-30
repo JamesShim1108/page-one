@@ -28,7 +28,7 @@ export const bank = build("5.7", [
     ],
     "A",
     "The graph is flat at 3 and concave down, so f(3) is a relative maximum.",
-    "A negative second derivative goes with a maximum. Picture the shape.",
+    "A negative second derivative corresponds to a maximum. Picture the shape.",
   ),
   question(
     "the-test",

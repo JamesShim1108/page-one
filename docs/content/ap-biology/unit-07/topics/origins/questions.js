@@ -161,7 +161,7 @@ export const bank = build("7.12", [
     [
       [
         "It shows that proteins came before RNA.",
-        "It would then be odd for RNA to do this job.",
+        "It would then be unusual for RNA to perform this function.",
       ],
       ["It supports the idea, since RNA can act as a catalyst.", null],
       [

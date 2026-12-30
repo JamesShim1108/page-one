@@ -143,6 +143,6 @@ export const bank = build("6.6", [
     ],
     "D",
     "1/8 = 1/2 × 1/2 × 1/2, so three half-lives must pass. 3 × 6 = 18 hours.",
-    "How many times must you halve 1 to get 1/8?",
+    "How many times must you halve 1 to obtain 1/8?",
   ),
 ]);

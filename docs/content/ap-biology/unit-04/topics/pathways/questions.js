@@ -43,7 +43,7 @@ export const bank = build("4.3", [
       ["Divide into two new cells", "The response concerns fuel."],
     ],
     "B",
-    "The body is getting ready to act, and the muscles need glucose from the blood.",
+    "The body is preparing to act, and the muscles need glucose from the blood.",
     "Would a frightened animal store its fuel or spend it?",
   ),
   question(
@@ -57,7 +57,10 @@ export const bank = build("4.3", [
         "The ligand enters the cell another way.",
         "A ligand that cannot cross the membrane still cannot.",
       ],
-      ["The pathway runs all the time.", "This would need a receptor that is stuck on."],
+      [
+        "The pathway runs all the time.",
+        "This would need a receptor that is permanently active.",
+      ],
       ["The cell does not respond to the ligand.", null],
     ],
     "C",

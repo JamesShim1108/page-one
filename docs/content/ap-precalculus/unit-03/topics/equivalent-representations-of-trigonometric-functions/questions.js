@@ -170,7 +170,7 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "Replace sin²θ with 1 − cos²θ: 2 − 2 cos²θ + cos θ − 1 = 0, so 2 cos²θ − cos θ − 1 = 0, which factors as (2 cos θ + 1)(cos θ − 1) = 0. So cos θ = −1/2, giving 2π/3 and 4π/3, or cos θ = 1, giving 0.",
+        "Replace sin²θ with 1 − cos²θ: 2 − 2 cos²θ + cos θ − 1 = 0, so 2 cos²θ − cos θ − 1 = 0, which factors as (2 cos θ + 1)(cos θ − 1) = 0. Therefore, cos θ = −1/2, giving 2π/3 and 4π/3, or cos θ = 1, giving 0.",
       sourceIds: ["ced", "ced-topic-3-12"],
       choiceExplanations: [
         "cos θ = 1 or −1/2.",

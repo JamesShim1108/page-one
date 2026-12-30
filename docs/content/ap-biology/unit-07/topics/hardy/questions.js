@@ -45,7 +45,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "p + q = 1, so q = 1 − 0.7 = 0.3.",
-    "There are only two alleles, and their frequencies add up to 1.",
+    "There are only two alleles, and their frequencies sum to 1.",
   ),
   question(
     "conditions",

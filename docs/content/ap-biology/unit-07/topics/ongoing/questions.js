@@ -58,7 +58,7 @@ export const bank = build("7.8", [
     [
       ["The virus keeps evolving.", null],
       ["Vaccines turn into the virus.", "They do not."],
-      ["The virus stops changing in winter.", "It goes on changing."],
+      ["The virus stops changing in winter.", "It continues changing."],
       [
         "The body forgets every vaccine within a few weeks.",
         "Protection lasts longer than this.",
@@ -112,7 +112,7 @@ export const bank = build("7.8", [
       ["Compare it with clinics that did not use the drug", null],
       [
         "Give the drug to more patients in the same clinic",
-        "There would still be nothing to compare it with.",
+        "There would still be no basis for comparison.",
       ],
       ["Measure the use of the drug again in 2020", "This has been done."],
     ],

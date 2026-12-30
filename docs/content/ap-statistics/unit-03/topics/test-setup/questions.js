@@ -111,7 +111,7 @@ export const bank = build("3.5", [
     [
       [
         "The alternative must always be two-sided.",
-        "One-sided tests are fine if they are planned.",
+        "One-sided tests are acceptable if they are planned.",
       ],
       ["The alternative should contain p̂.", "It should contain p."],
       ["The student should have used the null p > p₀.", "The null has an equal sign."],

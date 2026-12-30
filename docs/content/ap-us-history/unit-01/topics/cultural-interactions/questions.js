@@ -178,7 +178,7 @@ export const bank = topicBank("1.6", [
       ],
       [
         "Las Casas argued that Spain had no right to any land in the Americas, while Sepúlveda argued that Spain should leave",
-        "Neither man argued that Spain should give up the Americas.",
+        "Neither man argued that Spain should relinquish the Americas.",
       ],
       [
         "Las Casas argued for enslaving Native peoples to protect them, while Sepúlveda argued for freeing them to farm",
@@ -377,7 +377,7 @@ export const bank = topicBank("1.6", [
       ],
       [
         "Las Casas's claim that Spanish colonists had no right to hold any land in the Americas",
-        "Las Casas condemned abuse, but he did not argue that Spain should give up its claims.",
+        "Las Casas condemned abuse, but he did not argue that Spain should relinquish its claims.",
       ],
     ],
     why: "Harriot hoped to share Christian teachings with Native peoples, as Spanish missionaries did in their colonies.",

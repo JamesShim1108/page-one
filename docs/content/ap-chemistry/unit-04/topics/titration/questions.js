@@ -87,7 +87,7 @@ export const bank = build("4.6", [
       ["20.0 mL, the mean of trials 2 to 4, which agree closely", null],
       [
         "20.7 mL, the mean of all four trials, because more data is better",
-        "The rough trial went past the endpoint, so it should be left out.",
+        "The rough trial went past the endpoint, so it should be excluded.",
       ],
       [
         "22.6 mL, from trial 1, because the first trial is the most natural",

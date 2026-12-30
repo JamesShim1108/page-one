@@ -96,7 +96,7 @@ export const bank = {
       choices: ["y = 0.5(1)ˣ", "y = 10(3.162)ˣ", "y = 1(0.5)ˣ", "y = 3.162(10)ˣ"],
       correctAnswer: 1,
       explanation:
-        "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. So y ≈ 10(3.162)ˣ.",
+        "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. Therefore, y ≈ 10(3.162)ˣ.",
       sourceIds: ["ced", "ced-topic-2-15"],
       choiceExplanations: [
         "The slope and intercept are logarithms; undo them with powers of 10.",

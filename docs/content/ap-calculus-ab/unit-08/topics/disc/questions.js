@@ -10,7 +10,7 @@ export const bank = build("8.9", [
       ["∫[a, b] (f(x))² dx", "This gives square slices. Each slice here is a circle."],
       ["π ∫[a, b] (f(x))² dx", null],
       ["π ∫[a, b] f(x) dx", "The radius must be squared."],
-      ["2π ∫[a, b] f(x) dx", "This adds up distances around circles."],
+      ["2π ∫[a, b] f(x) dx", "This sums distances around circles."],
     ],
     "A",
     "Each slice is a disc with radius f(x) and area π(f(x))².",
@@ -118,7 +118,7 @@ export const bank = build("8.9", [
       ["9", "This is k²."],
     ],
     "C",
-    "The volume is πk² times the integral of x from 0 to 2, or 2πk². So k² = 9, and k = 3.",
+    "The volume is πk² times the integral of x from 0 to 2, or 2πk². Therefore, k² = 9, and k = 3.",
     "Remember that k is squared as well.",
   ),
 ]);

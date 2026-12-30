@@ -176,7 +176,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "Farmland works like water around an island. Few new species reach the reserve, and small populations die out.",
-    "The theory applies to any patch of habitat that is cut off from others.",
+    "The theory applies to any patch of habitat that is isolated from others.",
   ),
   question(
     "size-and-distance",

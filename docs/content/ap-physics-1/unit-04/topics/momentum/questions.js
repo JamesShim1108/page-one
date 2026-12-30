@@ -142,7 +142,7 @@ export const bank = build("4.1", [
       ["4 times as large", "Then A would have to be as fast as B, but it is slower."],
     ],
     "D",
-    "The same K with 4 times the mass means half the speed. So p_A = (4m)(v/2) = 2mv.",
+    "The same K with 4 times the mass means half the speed. Therefore, p_A = (4m)(v/2) = 2mv.",
     "Find the ratio of the speeds first.",
   ),
 ]);

@@ -388,12 +388,12 @@
         "The integral diverges."
       ],
       "correctAnswer": 2,
-      "explanation": "An antiderivative is −(1/2)e^(−x²). It goes to 0, and at x = 1 it is −1/(2e).",
+      "explanation": "An antiderivative is −(1/2)e^(−x²). It approaches 0, and at x = 1 it is −1/(2e).",
       "choiceExplanations": [
         "This is the value from 0 to infinity.",
         "The substitution gives a factor of 1/2.",
-        "An antiderivative is −(1/2)e^(−x²). It goes to 0, and at x = 1 it is −1/(2e).",
-        "e^(−x²) goes to 0 as x grows."
+        "An antiderivative is −(1/2)e^(−x²). It approaches 0, and at x = 1 it is −1/(2e).",
+        "e^(−x²) approaches 0 as x grows."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Let u = −x².",
@@ -448,10 +448,10 @@
         "f(x) = e^(−x)"
       ],
       "correctAnswer": 1,
-      "explanation": "It goes up and down again and again, so it is not decreasing.",
+      "explanation": "It rises and falls repeatedly, so it is not decreasing.",
       "choiceExplanations": [
         "It is positive, continuous, and decreasing.",
-        "It goes up and down again and again, so it is not decreasing.",
+        "It rises and falls repeatedly, so it is not decreasing.",
         "It meets all three conditions.",
         "It is positive, continuous, and decreasing."
       ],

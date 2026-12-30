@@ -68,7 +68,7 @@ export const bank = build("5.2", [
       ],
     ],
     "C",
-    "When chromosomes or chromatids do not separate, some gametes get an extra one and others are missing one.",
+    "When chromosomes or chromatids do not separate, some gametes receive an extra one and others are missing one.",
     "Break up the word: “non,” “dis,” “junction.”",
   ),
   question(
@@ -169,7 +169,7 @@ export const bank = build("5.2", [
       ],
     ],
     "B",
-    "Without crossing over, each chromosome is passed on in one piece, so alleles that sit on the same chromosome go together.",
+    "Without crossing over, each chromosome is passed on in one piece, so alleles that are located on the same chromosome go together.",
     "What does crossing over do to alleles that are neighbors?",
   ),
   question(

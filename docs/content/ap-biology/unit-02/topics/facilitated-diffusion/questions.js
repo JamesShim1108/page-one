@@ -146,7 +146,7 @@ export const bank = build("2.6", [
       ],
       [
         "B has stopped moving the substance after it levels off.",
-        "It goes on at its highest rate.",
+        "It continues at its highest rate.",
       ],
     ],
     "B",

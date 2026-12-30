@@ -23,7 +23,7 @@ export const bank = build("4.2", [
     "A bank wants to earn a real return of 2% and expects inflation of 3%. What nominal rate does it charge?",
     [
       ["1%", "Add expected inflation, and do not subtract it."],
-      ["3%", "This only makes up for inflation."],
+      ["3%", "This only compensates for inflation."],
       ["2%", "This leaves inflation out."],
       ["5%", null],
     ],
@@ -59,7 +59,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "After the fact, use actual inflation: 6 − 5 = 1%.",
-    "Which inflation rate really happened?",
+    "Which inflation rate actually happened?",
   ),
   question(
     "expect",
@@ -132,7 +132,7 @@ export const bank = build("4.2", [
       ],
       [
         "Year 1, because the nominal rate is higher",
-        "Most of the 10% only makes up for inflation.",
+        "Most of the 10% only compensates for inflation.",
       ],
     ],
     "D",

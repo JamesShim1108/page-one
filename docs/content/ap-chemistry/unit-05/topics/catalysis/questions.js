@@ -58,7 +58,7 @@ export const bank = build("5.11", [
       ["Radioactive catalysis", "This is not one of the kinds."],
     ],
     "A",
-    "H₂ sticks to the metal, and its bond becomes weaker.",
+    "H₂ adheres to the metal, and its bond becomes weaker.",
     "Where does the reaction happen?",
   ),
   question(

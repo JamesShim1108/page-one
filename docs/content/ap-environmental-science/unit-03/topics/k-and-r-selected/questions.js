@@ -20,7 +20,7 @@ export const bank = build("3.2", [
     "Which trait is typical of an r-selected species?",
     [
       ["Many offspring at one time", null],
-      ["A long life span", "A long life goes with K-selected species."],
+      ["A long life span", "A long life corresponds to K-selected species."],
       ["A great deal of care for the young", "This is typical of K-selected species."],
       ["Reproducing late in life", "r-selected species reproduce early."],
     ],

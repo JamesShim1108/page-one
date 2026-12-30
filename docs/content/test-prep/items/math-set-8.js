@@ -86,7 +86,7 @@ export const items = [
     acceptedAnswers: ["5"],
     compute: "3 + 2",
     explanation:
-      "The solution is the point where the lines cross, (3, 2). So x + y = 3 + 2 = 5.",
+      "The solution is the point where the lines cross, (3, 2). Therefore, x + y = 3 + 2 = 5.",
   }),
   choice("003", "linear-equations-two", "medium", {
     stem: "Line m is shown in the xy-plane. Which equation defines line m?",
@@ -539,7 +539,7 @@ export const items = [
     acceptedAnswers: ["12"],
     compute: "(15 * 20) / Math.sqrt(15 * 15 + 20 * 20)",
     explanation:
-      "AC = √(15² + 20²) = 25. The area of triangle ABC is (1/2)(15)(20) = 150, and it is also (1/2)(25)(BD). So BD = 300/25 = 12.",
+      "AC = √(15² + 20²) = 25. The area of triangle ABC is (1/2)(15)(20) = 150, and it is also (1/2)(25)(BD). Therefore, BD = 300/25 = 12.",
   }),
 
   // ---------- Circles ----------

@@ -163,7 +163,7 @@ export const bank = build("5.1", [
       ["17", null],
     ],
     "A",
-    "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. So f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it.",
+    "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. Therefore, f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it.",
     "Start from f(0) = 2, and then add the greatest change, 3 · 5.",
   ),
 ]);

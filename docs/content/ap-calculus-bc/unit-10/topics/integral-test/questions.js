@@ -76,10 +76,10 @@ export const bank = build("10.4", [
       ["1/2", "This is the value from 0 to infinity."],
       ["1/e", "The substitution gives a factor of 1/2."],
       ["1/(2e)", null],
-      ["The integral diverges.", "e^(−x²) goes to 0 as x grows."],
+      ["The integral diverges.", "e^(−x²) approaches 0 as x grows."],
     ],
     "A",
-    "An antiderivative is −(1/2)e^(−x²). It goes to 0, and at x = 1 it is −1/(2e).",
+    "An antiderivative is −(1/2)e^(−x²). It approaches 0, and at x = 1 it is −1/(2e).",
     "Let u = −x².",
   ),
   question(
@@ -112,7 +112,7 @@ export const bank = build("10.4", [
       ["f(x) = e^(−x)", "It is positive, continuous, and decreasing."],
     ],
     "C",
-    "It goes up and down again and again, so it is not decreasing.",
+    "It rises and falls repeatedly, so it is not decreasing.",
     "Which graph has waves?",
   ),
   question(

@@ -32,7 +32,7 @@ export const bank = build("10.8", [
     ],
     "A",
     "(n + 1)! = (n + 1) · n!.",
-    "Try n = 3: 4!/3! = 24/6.",
+    "Test n = 3: 4!/3! = 24/6.",
   ),
   question(
     "test",
@@ -42,7 +42,7 @@ export const bank = build("10.8", [
     [
       ["1/3", null],
       ["1", "The factor of 1/3 does not go away."],
-      ["0", "(n + 1)/n goes to 1 rather than to 0."],
+      ["0", "(n + 1)/n approaches 1 rather than 0."],
       ["3", "The next term is on top."],
     ],
     "D",
@@ -76,13 +76,13 @@ export const bank = build("10.8", [
       ["The limit is 5, so it diverges.", "The factorial gives a factor of 1/(n + 1)."],
       [
         "The limit is infinite, so it diverges.",
-        "This is the ratio of aₙ to aₙ₊₁. The next term goes on top.",
+        "This is the ratio of aₙ to aₙ₊₁. The next term belongs in the numerator.",
       ],
       ["The limit is 1, so the test is inconclusive.", "Simplify the ratio again."],
       ["The limit is 0, so it converges.", null],
     ],
     "B",
-    "The ratio is 5/(n + 1), which goes to 0.",
+    "The ratio is 5/(n + 1), which approaches 0.",
     "Write 5ⁿ⁺¹/(n + 1)! · n!/5ⁿ.",
   ),
   question(

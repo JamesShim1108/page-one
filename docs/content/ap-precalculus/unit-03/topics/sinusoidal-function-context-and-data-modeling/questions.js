@@ -62,7 +62,7 @@ export const bank = {
       choices: ["c = −2π/3", "c = 4", "c = −4", "c = 2π/3"],
       correctAnswer: 2,
       explanation:
-        "Sine increases through its midline when its input is 0. So (π/6)(4 + c) = 0, which gives c = −4: the graph is shifted 4 units to the right.",
+        "Sine increases through its midline when its input is 0. Therefore, (π/6)(4 + c) = 0, which gives c = −4: the graph is shifted 4 units to the right.",
       sourceIds: ["ced", "ced-topic-3-7"],
       choiceExplanations: [
         "−2π/3 = −(π/6)(4) mixes in the factor b; c is measured in units of t.",

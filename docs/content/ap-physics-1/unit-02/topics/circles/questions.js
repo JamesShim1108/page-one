@@ -70,7 +70,7 @@ export const bank = build("2.9", [
       ["1.0 m/s", "This divides g by r before the root."],
     ],
     "D",
-    "At the least speed, gravity alone turns the car: mg = mv²/r. So v = √(10 × 10) = 10 m/s.",
+    "At the least speed, gravity alone turns the car: mg = mv²/r. Therefore, v = √(10 × 10) = 10 m/s.",
     "What is the normal force at the least possible speed?",
   ),
   question(
@@ -88,7 +88,7 @@ export const bank = build("2.9", [
       ["750 N", null],
     ],
     "B",
-    "F_N − mg = mv²/r. So F_N = 500 + 50(100)/20 = 750 N.",
+    "F_N − mg = mv²/r. Therefore, F_N = 500 + 50(100)/20 = 750 N.",
     "At the bottom, the center is above the person.",
   ),
   question(

@@ -48,7 +48,7 @@ export const bank = build("8.4", [
       ],
       [
         "The speed is greater, and the pressure is greater.",
-        "At the same height, a greater speed goes with a lower pressure.",
+        "At the same height, a greater speed corresponds to a lower pressure.",
       ],
     ],
     "D",

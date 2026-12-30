@@ -26,7 +26,7 @@ export const bank = build("2.1", [
     ],
     "D",
     "Oxygen (3.4) attracts the shared electrons more strongly than hydrogen (2.2) does.",
-    "Any two different atoms differ a little. For C–H, the difference is too small to count.",
+    "Any two different atoms differ slightly. For C–H, the difference is too small to count.",
   ),
   question(
     "electronegativity",

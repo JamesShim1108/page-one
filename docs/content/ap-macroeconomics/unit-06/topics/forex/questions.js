@@ -110,7 +110,7 @@ export const bank = build("6.3", [
     ],
     "B",
     "Americans sold dollars in order to buy euros.",
-    "What did Americans give up to get the euros?",
+    "What did Americans give up to obtain the euros?",
     euro,
   ),
   question(

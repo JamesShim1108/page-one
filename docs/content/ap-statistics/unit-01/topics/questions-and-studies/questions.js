@@ -42,7 +42,7 @@ export const bank = build("1.10", [
     [
       ["A census", null],
       ["An experiment", "No treatments are assigned."],
-      ["A random sample", "No one was left out, so this is not a sample."],
+      ["A random sample", "No one was excluded, so this is not a sample."],
       ["A retrospective study", "This looks back at past data for chosen units."],
     ],
     "C",

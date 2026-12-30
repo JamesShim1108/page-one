@@ -205,7 +205,7 @@ export const bank = build("4.2", [
       ],
     ],
     "A",
-    "The thesis should promise the argument that she can really make. The strongest point usually gains from coming last.",
+    "The thesis should promise the argument that she can actually make. The strongest point usually gains from coming last.",
     "Fix the promise so that it fits the essay, not the reverse.",
   ),
   question(

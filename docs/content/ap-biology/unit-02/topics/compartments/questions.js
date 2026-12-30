@@ -154,7 +154,7 @@ export const bank = build("2.9", [
       ["Eukaryotic cells do not need to exchange materials.", "All cells do."],
     ],
     "D",
-    "A large cell has a low surface area-to-volume ratio. Inner membranes help to make up for it.",
+    "A large cell has a low surface area-to-volume ratio. Inner membranes help to compensate for it.",
     "Connect this to cell size.",
   ),
 ]);

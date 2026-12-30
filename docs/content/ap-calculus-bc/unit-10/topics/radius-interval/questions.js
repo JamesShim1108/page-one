@@ -43,7 +43,7 @@ export const bank = build("10.13", [
       ["Only x = 0", "This would be Σ n!xⁿ."],
     ],
     "B",
-    "The ratio is |x|/(n + 1), which goes to 0 for every x.",
+    "The ratio is |x|/(n + 1), which approaches 0 for every x.",
     "Use the ratio test.",
   ),
   question(
@@ -59,7 +59,7 @@ export const bank = build("10.13", [
     ],
     "A",
     "|x − 1| < 4. At x = 5, Σ 1/n diverges. At x = −3, Σ (−1)ⁿ/n converges.",
-    "Put in each endpoint, and look at the series of numbers.",
+    "Substitute each endpoint, and examine the series of numbers.",
   ),
   question(
     "ends",

@@ -24,7 +24,10 @@ export const bank = build("4.4", [
     [
       ["r = −2", "This gives a radius rather than a rate."],
       ["dr/dt = 2", "This says that the radius is growing."],
-      ["dt/dr = −2", "The changing quantity goes on top and time goes on the bottom."],
+      [
+        "dt/dr = −2",
+        "The changing quantity belongs in the numerator and time belongs in the denominator.",
+      ],
       ["dr/dt = −2", null],
     ],
     "B",
@@ -43,7 +46,7 @@ export const bank = build("4.4", [
       ["2x + 2y = 0", "Both terms need the chain rule."],
     ],
     "B",
-    "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
+    "Both x and y depend on t, so each term has its own rate. The constant 25 becomes 0.",
     "With respect to t, x² gives 2x · dx/dt and not only 2x.",
   ),
   question(

@@ -74,7 +74,7 @@ export const bank = build("1.13", [
     ],
     "C",
     "Multiplying by the conjugate gives 1/(√(x + 1) + 1), which approaches 1/2.",
-    "The conjugate ends up in the denominator, so the limit is 1/2 rather than 2.",
+    "The conjugate appears in the denominator, so the limit is 1/2 rather than 2.",
   ),
   question(
     "solve-for-a-parameter",

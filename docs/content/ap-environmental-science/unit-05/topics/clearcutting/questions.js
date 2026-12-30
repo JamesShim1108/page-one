@@ -178,6 +178,6 @@ export const bank = build("5.2", [
     ],
     "B",
     "Trees store carbon. Burning them returns it to the air, and they are no longer there to absorb more.",
-    "What element makes up much of the mass of wood?",
+    "What element constitutes much of the mass of wood?",
   ),
 ]);

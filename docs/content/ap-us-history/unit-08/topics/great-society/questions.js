@@ -202,7 +202,7 @@ export const bank = topicBank("8.9", [
     [
       [
         "The National Security Act of 1947",
-        "This set up the CIA and the Defense Department.",
+        "This established the CIA and the Defense Department.",
       ],
       ["The Neutrality Act of 1935", "This was about foreign wars."],
       [

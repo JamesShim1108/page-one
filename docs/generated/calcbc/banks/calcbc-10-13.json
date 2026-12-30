@@ -358,9 +358,9 @@
         "Only x = 0"
       ],
       "correctAnswer": 0,
-      "explanation": "The ratio is |x|/(n + 1), which goes to 0 for every x.",
+      "explanation": "The ratio is |x|/(n + 1), which approaches 0 for every x.",
       "choiceExplanations": [
-        "The ratio is |x|/(n + 1), which goes to 0 for every x.",
+        "The ratio is |x|/(n + 1), which approaches 0 for every x.",
         "The factorial makes the terms shrink for larger x as well.",
         "Negative values of x work as well.",
         "This would be Σ n!xⁿ."
@@ -396,7 +396,7 @@
         "The endpoints are switched."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Put in each endpoint, and look at the series of numbers.",
+      "distinguisher": "Substitute each endpoint, and examine the series of numbers.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

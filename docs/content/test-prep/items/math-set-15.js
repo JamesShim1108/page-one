@@ -229,7 +229,7 @@ export const items = [
     acceptedAnswers: ["14"],
     compute: "10 + (1 - 7) / ((7 - 19) / (10 - 2))",
     explanation:
-      "The slope is (7 − 19)/(10 − 2) = −1.5. From (10, 7), y must fall by 6 more, which takes 6/1.5 = 4 more units of x. So x = 14.",
+      "The slope is (7 − 19)/(10 − 2) = −1.5. From (10, 7), y must fall by 6 more, which takes 6/1.5 = 4 more units of x. Therefore, x = 14.",
   }),
   typed("019", "probability", "hard", {
     stem: "A jar holds only red marbles and blue marbles. If one marble is selected at random, the probability that it is red is 3/8. After 6 red marbles are added, the probability of selecting a red marble at random is 1/2. How many marbles were in the jar before the 6 were added?",
@@ -391,14 +391,14 @@ export const items = [
     acceptedAnswers: ["-18"],
     compute: "-2 * 3 * (-2 + 8) / 2",
     explanation:
-      "Two points of a parabola with the same height are equally far from its axis, so the axis is at x = (−2 + 8)/2 = 3. It is also at x = −b/6. So b = −18.",
+      "Two points of a parabola with the same height are equally far from its axis, so the axis is at x = (−2 + 8)/2 = 3. It is also at x = −b/6. Therefore, b = −18.",
   }),
   typed("033", "nonlinear-functions", "medium", {
     stem: "The function f is defined by f(x) = 2ˣ. If f(a) = 5, where a is a constant, what is the value of f(a + 3)?",
     acceptedAnswers: ["40"],
     compute: "5 * 2 ** 3",
     explanation:
-      "Adding 3 to the exponent multiplies the value by 2³ = 8. So f(a + 3) = 8 · f(a) = 40.",
+      "Adding 3 to the exponent multiplies the value by 2³ = 8. Therefore, f(a + 3) = 8 · f(a) = 40.",
   }),
   choice("034", "nonlinear-functions", "medium", {
     stem: "The graph of the exponential function f is shown. Which equation defines f?",
@@ -507,7 +507,7 @@ export const items = [
     acceptedAnswers: ["20"],
     compute: "8 * 15 / 6",
     explanation:
-      "Triangles ADE and ACB share angle A, and angle ADE equals angle C, so they are similar. Side AD matches AC, and AE matches AB. So 6/15 = 8/AB, and AB = 20.",
+      "Triangles ADE and ACB share angle A, and angle ADE equals angle C, so they are similar. Side AD matches AC, and AE matches AB. Therefore, 6/15 = 8/AB, and AB = 20.",
   }),
   typed("039", "right-triangles-trig", "hard", {
     stem: "In right triangle ABC, angle C is the right angle, the length of AB is 26, and sin A = 5/13. What is the area of triangle ABC?",

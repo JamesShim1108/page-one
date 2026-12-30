@@ -124,7 +124,7 @@ export const bank = build("4.5", [
       ],
     ],
     "A",
-    "Funland gets 7 rather than 5, and Rideworld gets 10 rather than 9.",
+    "Funland receives 7 rather than 5, and Rideworld receives 10 rather than 9.",
     "Test each cell. Does either player want to move?",
     parks,
   ),

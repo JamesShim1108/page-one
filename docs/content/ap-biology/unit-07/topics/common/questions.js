@@ -178,7 +178,7 @@ export const bank = build("7.7", [
     ],
     "C",
     "Genes had already moved from the mitochondria to the nucleus. When the organelle was lost, they stayed behind.",
-    "What do the leftover genes tell you about the past?",
+    "What do the leftover genes reveal about the past?",
   ),
   question(
     "shared",

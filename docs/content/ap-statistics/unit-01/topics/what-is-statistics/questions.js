@@ -17,7 +17,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "The sample is the part of the population that gives you data.",
-    "Determine which trees the ranger really measured.",
+    "Determine which trees the ranger actually measured.",
   ),
   question(
     "population-and-sample",
@@ -119,7 +119,7 @@ export const bank = build("1.1", [
       ],
       [
         "She should not have collected any data about colds.",
-        "Collecting it is fine. The trouble is how she used it.",
+        "Collecting it is acceptable. The trouble is how she used it.",
       ],
       [
         "She should have kept searching for a second result.",

@@ -111,7 +111,7 @@ export const bank = build("2.2", [
     ],
     "B",
     "The harvest fell by 50 tons, and the owner spent $12,000 on hives that had not been needed before.",
-    "The hives helped to some degree, but the harvest shows that they did not make up the entire loss.",
+    "The hives helped to some degree, but the harvest shows that they did not offset the entire loss.",
     orchard,
   ),
   question(

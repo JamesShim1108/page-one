@@ -55,7 +55,7 @@ export const bank = build("8.4", [
     "medium",
     "0.020 mol of NaOH is added to 0.020 mol of a weak acid, HA. What is the pH of the solution at 25°C?",
     [
-      ["Exactly 7", "A⁻ reacts a little with water."],
+      ["Exactly 7", "A⁻ reacts slightly with water."],
       ["Below 7", "No HA is left to make it acidic."],
       ["Above 7", null],
       ["Equal to pKa", "This is so at the halfway point."],

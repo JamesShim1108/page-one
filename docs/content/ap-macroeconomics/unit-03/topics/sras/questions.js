@@ -64,7 +64,7 @@ export const bank = build("3.3", [
       ],
     ],
     "C",
-    "Along SRAS, a higher price level goes with more output, and firms hire to produce it.",
+    "Along SRAS, a higher price level corresponds to more output, and firms hire to produce it.",
     "What do firms need in order to produce more?",
   ),
   question(

@@ -115,7 +115,7 @@ export const bank = build("3.6", [
       ["Liters per minute", "These are the units of W′(t)."],
       ["Liters squared per minute", "Only the unit of time is repeated."],
       ["Liters per minute per minute", null],
-      ["Minutes per liter", "The output unit goes on top."],
+      ["Minutes per liter", "The output unit belongs in the numerator."],
     ],
     "A",
     "W″ is the rate of change of W′, so its units are (liters per minute) per minute.",

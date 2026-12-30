@@ -168,7 +168,7 @@ export const bank = build("2.6", [
       ],
       [
         "Boserup, who said that people improve their farming when they need to",
-        "The case concerns who gets the food rather than how it is grown.",
+        "The case concerns who receives the food rather than how it is grown.",
       ],
       [
         "Neo-Malthusians, who say that the planet will soon run short of resources",

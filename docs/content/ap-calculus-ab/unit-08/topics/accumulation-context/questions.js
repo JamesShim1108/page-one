@@ -52,7 +52,7 @@ export const bank = build("8.3", [
       ["E(3) − L(3)", "This is how fast the number is changing at t = 3."],
     ],
     "C",
-    "The number changes at a rate of E − L, and the integral adds up the change.",
+    "The number changes at a rate of E − L, and the integral sums the change.",
     "In minus out, added up over time.",
   ),
   question(

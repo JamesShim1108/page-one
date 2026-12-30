@@ -276,7 +276,7 @@ export const items = [
     acceptedAnswers: ["33"],
     compute: "6 * 22 / 4",
     explanation:
-      "The triangles are similar, because the sun’s rays meet the ground at the same angle. So h/22 = 6/4, and h = 33.",
+      "The triangles are similar, because the sun’s rays meet the ground at the same angle. Therefore, h/22 = 6/4, and h = 33.",
   }),
   choice("021", "lines-angles-triangles", "hard", {
     stem: "In triangles ABC and DEF, angle A is congruent to angle D, and AB = DE. Which additional piece of information is NOT enough to prove that the triangles are congruent?",
@@ -492,7 +492,7 @@ export const items = [
     acceptedAnswers: ["162"],
     compute: "6 * Math.sqrt(54 / 6) ** 3",
     explanation:
-      "f(0) = a = 6. Then 6b² = 54, so b² = 9 and b = 3. So f(3) = 6(27) = 162.",
+      "f(0) = a = 6. Then 6b² = 54, so b² = 9 and b = 3. Therefore, f(3) = 6(27) = 162.",
   }),
   choice("038", "area-volume", "easy", {
     stem: "A rectangular garden is 12 feet long and 9 feet wide. A path that is 2 feet wide goes all the way around the outside of the garden. What is the area, in square feet, of the garden and the path together?",

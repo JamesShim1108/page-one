@@ -40,7 +40,7 @@ export const bank = build("3.7", [
       ["All wheat farmers agree on a price.", "They act on their own."],
     ],
     "A",
-    "Buyers can get the same wheat from thousands of others at the market price.",
+    "Buyers can obtain the same wheat from thousands of others at the market price.",
     "What would happen if one farm asked for more?",
   ),
   question(

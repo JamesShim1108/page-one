@@ -28,7 +28,7 @@ export const bank = build("5.6", [
       ["A free rider", null],
     ],
     "C",
-    "He gets the benefit without sharing in the cost.",
+    "He receives the benefit without sharing in the cost.",
     "He rides without paying the fare.",
   ),
   question(
@@ -42,7 +42,7 @@ export const bank = build("5.6", [
       ["A political party", "It does not nominate candidates."],
       [
         "A conference committee",
-        "This is made up of members of the House and the Senate.",
+        "This is composed of members of the House and the Senate.",
       ],
     ],
     "B",
@@ -83,7 +83,7 @@ export const bank = build("5.6", [
     ],
     "D",
     "These are selective benefits, which only members receive.",
-    "Can a nonmember get the towing?",
+    "Can a nonmember receive the towing?",
   ),
   question(
     "tools",

@@ -109,7 +109,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "The military words are comic, but the missiles are rotten food. The reader smiles and then thinks again.",
-    "Determine what the “missiles” really are.",
+    "Determine what the “missiles” actually are.",
     boxes,
   ),
   question(

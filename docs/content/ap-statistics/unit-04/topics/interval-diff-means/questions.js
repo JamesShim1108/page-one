@@ -131,6 +131,6 @@ export const bank = build("4.7", [
     ],
     "C",
     "Fewer degrees of freedom mean wider tails and a larger t*, so the margin of error is larger. This is the cautious choice.",
-    "What happens to t* when df goes down?",
+    "What happens to t* when df decreases?",
   ),
 ]);

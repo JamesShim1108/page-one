@@ -59,7 +59,7 @@ export const bank = build("2.14", [
     ],
     "A",
     "The head of an agency decides what comes first.",
-    "Who picks the people in charge?",
+    "Who selects the people in charge?",
   ),
   question(
     "president",
