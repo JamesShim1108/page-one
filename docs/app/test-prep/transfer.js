@@ -38,6 +38,9 @@ export function cleanProgress(value) {
       clean.items[id] = {
         skill: item.skill,
         tries: whole(item.tries),
+        ...(Number.isInteger(item.misses)
+          ? { misses: Math.min(whole(item.misses), whole(item.tries)) }
+          : {}),
         streak: whole(item.streak, 100),
         correct: item.correct === true,
         last: time(item.last),

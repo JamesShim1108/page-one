@@ -311,6 +311,12 @@ export function coursePage({ course, units, exams = [] }) {
     <ol class="unit-list">${units.map((unit) => unitRow(unit)).join("")}</ol>
     ${multipleChoiceRow(course, units)}
     ${mockExamList(exams)}
+    ${
+      course.readyTopicCount
+        ? `<h2 class="list-title">Weak spots</h2><div class="set-list"><a href="#/weak-spots?course=${esc(course.id)}" class="set-row is-ready">
+    <div><h3>What to work on</h3><p>The sections that you miss most in each topic, and practice tests made from those questions.</p></div></a></div>`
+        : ""
+    }
   </div>`;
 }
 

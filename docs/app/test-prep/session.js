@@ -4,6 +4,7 @@
 //   missed:   questions last answered incorrectly
 //   endless:  generated math questions for one skill, until the student stops
 //   random:   any question on the test, checked as soon as a choice is tapped
+//   retest:   an untimed test of the questions missed most, scored at the end
 //   module:   a timed set drawn by the test's domain mix, scored at the end
 // Answers live in this tab only. What each answer says about a skill is saved by
 // progress.js in this browser.
@@ -23,7 +24,13 @@ import {
   PACE_LIMIT,
   skillLevel,
 } from "./progress.js";
-import { buildSmartSet, REASON_LABELS, SMART_SIZES, testSkills } from "./smart-set.js";
+import {
+  buildSmartSet,
+  interleave,
+  REASON_LABELS,
+  SMART_SIZES,
+  testSkills,
+} from "./smart-set.js";
 import { generateForSkill, templatesFor } from "./generators.js";
 import {
   filterBar,
@@ -32,6 +39,9 @@ import {
   randomTally,
   readFilters,
 } from "./random-problem.js";
+import { WEAK_TEST_SIZE, weakTestIds } from "../weak-spots/rank.js";
+import { testRecords } from "../weak-spots/records.js";
+import { weakSpotsPath } from "../weak-spots/views.js";
 import {
   drawModule,
   formatClock,
@@ -113,7 +123,15 @@ export function createTestPrepSession({
     skill: params.get("skill") || "",
   };
   const wanted = params.get("mode");
-  const mode = wanted === "module" ? "module" : "practice";
+  // A retest runs like a module, with answers at the end, but has no timer or estimate.
+  const retest = wanted === "retest";
+  const mode = wanted === "module" || retest ? "module" : "practice";
+  const retestIds = () =>
+    interleave(
+      weakTestIds(testRecords(items, test, progress.value, scope)).map((id) =>
+        byId.get(id),
+      ),
+    ).map((item) => item.id);
   const kind = LIVE_MODES.includes(wanted) ? wanted : "scope";
   // These two go on until the student stops, one new question at a time.
   const unending = kind === "endless" || kind === "random";
@@ -124,8 +142,9 @@ export function createTestPrepSession({
   });
   const skillsById = new Map(testSkills(test).map((skill) => [skill.id, skill]));
   const byId = new Map(items.map((item) => [item.id, item]));
-  const label =
-    mode === "module"
+  const label = retest
+    ? `Weak spots: ${scope.domain || scope.section || scope.skill ? scopeLabel(test, scope) : test.title}`
+    : mode === "module"
       ? `${scopeLabel(test, { section: scope.section })} module`
       : kind === "smart"
         ? `${scope.section ? `${scopeLabel(test, { section: scope.section })} ` : ""}mixed set`.replace(
@@ -163,6 +182,7 @@ export function createTestPrepSession({
     return next?.generate ? newQuestion(next.generate)?.id : next?.id;
   }
   function pickIds() {
+    if (retest) return retestIds();
     if (mode === "module") return [];
     if (kind === "random") {
       const first = nextRandom([]);
@@ -203,10 +223,10 @@ export function createTestPrepSession({
   // Shared position and module state
   let ids = [...practiceIds];
   let index = 0;
-  let phase = mode === "module" ? "intro" : "active";
+  let phase = mode === "module" && !retest ? "intro" : "active";
   let responses = {};
   let flags = new Set();
-  let timed = true;
+  let timed = !retest;
   let timerHidden = false;
   let deadline = 0;
   let timeUp = false;
@@ -288,7 +308,11 @@ export function createTestPrepSession({
       .join("")}</ol>`;
   }
 
+  const moduleBar = () =>
+    retest ? "" : `<div class="tp-module-bar"><span>${esc(label)}</span>${clock()}</div>`;
+
   function moduleActive() {
+    if (!ids.length) return emptyPractice();
     const item = current();
     const last = index === ids.length - 1;
     const flagged = flags.has(item.id);
@@ -302,7 +326,7 @@ export function createTestPrepSession({
         ? button("review", `Review answers ${arrow}`)
         : button("next", `Next ${arrow}`),
     ].join("");
-    return `<div class="tp-module-bar"><span>${esc(label)}</span>${clock()}</div>
+    return `${moduleBar()}
       ${itemView(item, { response: responses[item.id] ?? "", problem: item.format === "grid-in" && responses[item.id] ? gridInEntryProblem(responses[item.id]) : null }, { number: index + 1, total: ids.length, mode: "test", footer })}`;
   }
 
@@ -310,19 +334,28 @@ export function createTestPrepSession({
     const unanswered = ids.filter(
       (id) => String(responses[id] ?? "").trim() === "",
     ).length;
-    return `<div class="tp-module-bar"><span>${esc(label)}</span>${clock()}</div>
+    return `${moduleBar()}
       <section class="question-card tp-module-review" aria-labelledby="tp-review-title">
         <h2 id="tp-review-title">Check your work</h2>
         <p>${unanswered ? `${unanswered} ${unanswered === 1 ? "question is" : "questions are"} unanswered.` : "Every question has an answer."} ${flags.size ? `${flags.size} flagged for review.` : ""} Choose a number to return to it.</p>
         ${navigator()}
         <p class="muted tp-nav-legend"><span class="tp-key is-answered"></span> Answered <span class="tp-key is-flagged"></span> Flagged</p>
-        <div class="actions">${button("back", "Back to questions", { secondary: true })}${button("submit", "Submit module")}</div>
+        <div class="actions">${button("back", "Back to questions", { secondary: true })}${button("submit", retest ? "Submit test" : "Submit module")}</div>
       </section>`;
   }
 
   function moduleResults() {
     const set = ids.map((id) => byId.get(id));
     const summary = { ...summarize(test, set, responses), responses };
+    if (retest)
+      return `<section class="tp-results" aria-labelledby="tp-results-title">
+      <h2 id="tp-results-title" tabindex="-1">${summary.correct} of ${summary.total} correct</h2>
+      <p class="muted">A question leaves this test when you get it right twice in a row. ${progress.saved ? "Your weak spots are updated on this device." : "This browser is not saving progress, so your weak spots will not update."}</p>
+      ${nextStep(summary)}
+      ${groupTable("By skill", summary.bySkill)}
+      <h3>Review every question</h3>${reviewList(summary)}
+      <div class="actions">${button("restart", "Make a new test")}${link(weakSpotsPath(test.id, scope.domain), "Back to weak spots", "btn secondary")}</div>
+    </section>`;
     const estimate = sectionEstimate(test, summary.correct, summary.total);
     return `<section class="tp-results" aria-labelledby="tp-results-title">
       <h2 id="tp-results-title" tabindex="-1">${timeUp ? "Time is up. " : ""}${summary.correct} of ${summary.total} correct</h2>
@@ -338,6 +371,8 @@ export function createTestPrepSession({
   }
 
   function emptyPractice() {
+    if (retest)
+      return `<section class="empty-state"><h2>No missed questions here.</h2><p>Questions you miss will make up this test, up to ${WEAK_TEST_SIZE} at a time.</p>${link(weakSpotsPath(test.id, scope.domain), "Back to weak spots", "btn")}</section>`;
     if (kind === "missed")
       return `<section class="empty-state"><h2>Nothing to redo.</h2><p>Questions you miss will wait here until you get them right.</p>${link(`/test-practice/${test.id}?mode=smart`, "Start a mixed set", "btn")}</section>`;
     return `<section class="empty-state"><h2>No practice items here yet.</h2><p>Items for this skill are still being written.</p>${link(`/test-prep/${test.id}`, "Back to skills", "btn")}</section>`;
@@ -487,8 +522,11 @@ export function createTestPrepSession({
         : phase === "results"
           ? practiceResults()
           : practiceActive();
-    const eyebrow =
-      mode === "module" ? `${test.title} · Timed module` : `${test.title} · Practice`;
+    const eyebrow = retest
+      ? `${test.title} · Practice test`
+      : mode === "module"
+        ? `${test.title} · Timed module`
+        : `${test.title} · Practice`;
     return `<div class="container tp-page tp-session" data-tp-phase="${esc(phase)}">${crumbs(test, label)}
       <div class="page-intro tp-session-intro"><p class="eyebrow">${esc(eyebrow)}</p><h1 id="tp-module-title">${esc(label)}</h1></div>
       ${body}
@@ -500,6 +538,14 @@ export function createTestPrepSession({
   function act(action, target) {
     if (action === "start") return startModule();
     if (action === "restart") {
+      if (retest) {
+        ids = retestIds();
+        index = 0;
+        responses = {};
+        flags = new Set();
+        phase = "active";
+        return focusAfter(QUESTION_TOP);
+      }
       if (mode === "module") {
         phase = "intro";
         deadline = 0;
@@ -716,7 +762,8 @@ export function createTestPrepSession({
     root.addEventListener("submit", onSubmit);
 
     let timer = 0;
-    const live = mode === "module" && ["active", "review"].includes(phase);
+    const live =
+      mode === "module" && ids.length > 0 && ["active", "review"].includes(phase);
     if (live && deadline) {
       timer = setInterval(() => {
         const remaining = deadline - Date.now();

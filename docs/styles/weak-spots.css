@@ -1,0 +1,160 @@
+/* Weak spots: a tab for each topic beside the sections that need work. */
+.weak-chooser {
+  max-width: 26rem;
+  margin-bottom: 2rem;
+}
+.weak-layout {
+  display: grid;
+  grid-template-columns: 18rem minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+.weak-menu > summary {
+  display: none;
+}
+.weak-menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.weak-tab,
+.weak-group summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.75rem;
+}
+.weak-tab {
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.weak-tab:hover {
+  background: var(--soft);
+}
+.weak-tab[aria-current="page"] {
+  background: var(--soft);
+  box-shadow: inset 3px 0 0 var(--green);
+  font-weight: 650;
+}
+.weak-group {
+  border-top: 1px solid var(--line);
+}
+.weak-group summary {
+  padding-block: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.weak-group summary::-webkit-details-marker {
+  display: none;
+}
+.weak-group ul {
+  padding-bottom: 0.8rem;
+}
+.weak-code {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.weak-count {
+  flex: none;
+  min-width: 1.6rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  background: var(--amber-bg);
+  color: var(--amber);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+.weak-panel > h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.875rem;
+  line-height: 1.3;
+}
+.weak-lead {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+}
+.weak-test {
+  margin-bottom: 2.25rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sheet);
+}
+.weak-test h3 {
+  margin: 0 0 0.4rem;
+}
+.weak-test p:last-child {
+  margin: 1rem 0 0;
+}
+.weak-list {
+  margin: 0.5rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.weak-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.weak-row h4 {
+  margin: 0;
+  font: 600 1.12rem/1.35 var(--serif);
+}
+.weak-row p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+.weak-row > a {
+  flex: none;
+}
+.weak-tally {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.weak-bar {
+  flex: none;
+  width: 6rem;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+.weak-bar i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+}
+.weak-rest {
+  margin: 0.6rem 0 0;
+}
+@media (max-width: 900px) {
+  .weak-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .weak-menu > summary {
+    display: list-item;
+    padding: 0.75rem 0;
+    color: var(--green);
+    font-weight: 650;
+    cursor: pointer;
+  }
+}
+@media (max-width: 700px) {
+  .weak-tab,
+  .weak-group summary {
+    padding-block: 0.75rem;
+  }
+  .weak-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}

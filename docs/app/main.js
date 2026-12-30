@@ -414,6 +414,30 @@ async function selectPage(route, data, generation) {
           "Short sessions are unavailable",
           "Choose a ready course to continue.",
         ));
+  } else if (route.type === "weak-spots") {
+    const { createWeakSpotsController } = await import("./weak-spots/controller.js");
+    if (generation !== routeGeneration) return null;
+    const weakSpots = await createWeakSpotsController({
+      content,
+      attemptStore,
+      route,
+      navigate,
+      repaint,
+      recent: recentWork,
+    });
+    if (generation !== routeGeneration) return null;
+    selected.session = weakSpots;
+    selected.quiz = weakSpots.quiz;
+    selected.title = weakSpots.title;
+    selected.description =
+      "The sections to work on most, with practice tests made from the questions that you miss.";
+    selected.html = weakSpots.page;
+    // On a phone the topic list starts closed, so that the results come first.
+    selected.enhance = () => {
+      if (matchMedia("(max-width: 900px)").matches)
+        main.querySelector(".weak-menu")?.removeAttribute("open");
+      return () => {};
+    };
   } else if (route.type === "print") {
     const print = await createPrintController({
       content,
@@ -818,6 +842,7 @@ async function render(focus = false) {
         ["nav-history", route.type === "history"],
         ["nav-search", route.type === "search"],
         ["nav-session", route.type === "session"],
+        ["nav-weak-spots", route.type === "weak-spots"],
         ["nav-review", route.type === "review"],
         ["nav-settings", route.type === "settings"],
       ]) {

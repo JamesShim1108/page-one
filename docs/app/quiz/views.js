@@ -308,13 +308,17 @@ export function quizOpening(title) {
 export function quizPage(data, attempt, engine, storageState, conflict = null, ui = {}) {
   const { quiz, unit, topic } = data;
   const routes = ui.routes || data.routes || {};
-  const label = topic ? `Topic ${topic.code}` : `Unit ${unit.number}`;
+  const label =
+    data.personal?.label || (topic ? `Topic ${topic.code}` : `Unit ${unit.number}`);
   const sharePath = routeFor(routes, "share", `/quiz/${quiz.id}`, quiz.id);
-  const printLink = link(
-    `/print?course=${encodeURIComponent(data.course?.id || quiz.courseId || "")}&kind=quiz&quiz=${encodeURIComponent(quiz.id)}`,
-    "Print preview",
-    "text-link",
-  );
+  const share = (options) => (data.personal ? "" : sharePanel(options));
+  const printLink = data.personal
+    ? ""
+    : link(
+        `/print?course=${encodeURIComponent(data.course?.id || quiz.courseId || "")}&kind=quiz&quiz=${encodeURIComponent(quiz.id)}`,
+        "Print preview",
+        "text-link",
+      );
   const questionReportContext = (question, questionId) => ({
     type: "question",
     courseId: data.course?.id || quiz.courseId || attempt?.courseId || "",
@@ -329,7 +333,7 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
   if (attempt?.status === "abandoned")
     return `<div class="quiz-page">${pageCrumbs(data, "Paused attempt")}<div class="empty-state quiz-paused">
       <p class="eyebrow">${esc(label)} · ${attempt.feedbackMode === "test" ? "Test" : "Practice"}</p><h1>Quiz paused</h1>
-      <p>Your answers are saved in this browser. You can go on or start again.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}
+      <p>Your answers are saved in this browser. You can go on or start again.</p>${share({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}
       <div class="actions"><button type="button" class="btn" data-action="continue" data-quiz="${esc(quiz.id)}">Continue attempt ${arrow}</button>${quizButton("Start new attempt", "start-practice", quiz.id, { secondary: true })}</div>
       ${link(routeFor(routes, "history", `/history?course=${encodeURIComponent(attempt.courseId || quiz.courseId || "")}&quiz=${encodeURIComponent(quiz.id)}`, attempt.courseId || quiz.courseId || "", quiz.id), "Other attempts", "text-link")}
     </div></div>`;
@@ -342,7 +346,7 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
       <div class="quiz-way"><h2>Test</h2><p>Change your answers until you finish. Then see the results.</p>${quizButton("Start test", "start-test", quiz.id, { secondary: true })}</div>
     </div>
     ${quiz.quizType === "unit" ? '<p class="muted">These questions also appear in the topic quizzes.</p>' : ""}
-    <details class="lesson-tools quiz-tools"><summary>Print or share</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}</details>
+    <details class="lesson-tools quiz-tools"><summary>Print or share</summary>${share({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}${printLink}</details>
   </div>`;
   const storageNote =
     storageState === "conflict"
@@ -371,10 +375,10 @@ export function quizPage(data, attempt, engine, storageState, conflict = null, u
   );
   return `<div class="quiz-page">${pageCrumbs(data, attempt.selectionKind === "review" ? "Targeted practice" : "Quiz")}
     <div class="quiz-context"><p>${attempt.selectionKind === "review" ? "Review session" : esc(opening.name)}, ${esc(modeLabel)}</p>
-      ${link(backPath, quiz.section === "mcq" ? "Back to multiple choice" : topic ? "Back to lesson" : "Back to session")}
+      ${link(backPath, data.personal ? data.personal.back : quiz.section === "mcq" ? "Back to multiple choice" : topic ? "Back to lesson" : "Back to session")}
     </div>${storageNote}<div id="quiz-shell">${questionView(attempt, engine, data.bank.assets, false, { ...ui, reportContext: questionReportContext })}</div>${ui.finishOpen ? finishPreviewView(attempt, engine) : ""}
     <p class="question-footnote">${saveNote}</p>
-    <details class="lesson-tools quiz-tools"><summary>Print, share, or see other attempts</summary>${sharePanel({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}<p class="quiz-tool-links">${printLink} ${link(historyPath, "Other attempts", "text-link")}</p></details>
+    <details class="lesson-tools quiz-tools"><summary>${data.personal ? "Other attempts" : "Print, share, or see other attempts"}</summary>${share({ path: sharePath, title: quiz.title, label: "Share this quiz without answers." })}<p class="quiz-tool-links">${printLink} ${link(historyPath, data.personal ? "See them in your history" : "Other attempts", "text-link")}</p></details>
   </div>`;
 }
 
@@ -535,7 +539,8 @@ export function resultsPage(
   </div></div>`;
   }
   const result = engine.summarize(attempt);
-  const label = topic ? `Topic ${topic.code}` : `Unit ${unit.number}`;
+  const label =
+    data.personal?.label || (topic ? `Topic ${topic.code}` : `Unit ${unit.number}`);
   const activeFilters = [
     ...new Set(
       (Array.isArray(filters) ? filters : String(filters).split(","))
@@ -572,11 +577,12 @@ export function resultsPage(
     quiz.id,
   );
   const sharePath = routeFor(routes, "share", `/quiz/${quiz.id}`, quiz.id);
+  const share = (options) => (data.personal ? "" : sharePanel(options));
   return `<div class="results-wrap">${pageCrumbs(data, "Results")}
     <header class="result-head"><p class="eyebrow">${attempt.selectionKind === "review" ? "Targeted practice" : esc(label)} · ${attempt.feedbackMode === "test" ? "Test" : "Practice"} results</p>
       <div class="result-score" aria-label="${result.correct} out of ${result.total} correct">${result.correct}<span> / ${result.total}</span></div>
       <p>${result.percent}% correct · ${result.answered} answered · ${result.total - result.answered} unanswered</p><p class="result-meta">Attempt date: ${esc(resultDate(attempt.completedAt || attempt.startedAt))} · Content revision: ${esc(attempt.contentRevision || "unknown")}</p><h1>Results</h1>
-      <p>Read the explanations below for the ones that you missed.</p>${sharePanel({ path: sharePath, title: quiz.title, label: "This opens the quiz, without your answers." })}${reportButton({ type: "results", courseId: data.course?.id || attempt.courseId || quiz.courseId || "", topicId: topic?.id || "", itemId: quiz.id, title: quiz.title, revision: attempt.contentRevision || data.contentRevision || "", path: sharePath })}
+      <p>Read the explanations below for the ones that you missed.</p>${share({ path: sharePath, title: quiz.title, label: "This opens the quiz, without your answers." })}${reportButton({ type: "results", courseId: data.course?.id || attempt.courseId || quiz.courseId || "", topicId: topic?.id || "", itemId: quiz.id, title: quiz.title, revision: attempt.contentRevision || data.contentRevision || "", path: sharePath })}
     </header>
     ${attempt.selectionKind === "review" ? '<p class="result-explainer">These results cover only targeted practice. Untested areas are not assessed here.</p>' : ""}
     <section class="result-facts" aria-label="Attempt facts"><div><strong>${result.correct}</strong><span>Correct</span></div><div><strong>${result.incorrect}</strong><span>Incorrect</span></div><div><strong>${result.total - result.answered}</strong><span>Unanswered</span></div><div><strong>${Object.values(attempt.flags || {}).filter(Boolean).length}</strong><span>Flagged</span></div><div><strong>${Object.values(attempt.confidence || {}).filter(Boolean).length}</strong><span>Uncertain</span></div></section>
@@ -584,7 +590,7 @@ export function resultsPage(
     <section class="result-filters" aria-labelledby="result-filter-title"><div class="section-heading"><h2 id="result-filter-title">Review answers</h2><span>${reviewIds.length} shown of ${attempt.ids.length}</span></div><nav aria-label="Filter review answers">${filterLinks(data, attempt, activeFilters, topicFilter, routes)}</nav>${activeFilters.length ? `${link(clearPath, "Clear filters", "text-link")}` : ""}</section>
     ${reviewIds.length ? `<section class="review-list">${reviewIds.map((id) => resultQuestionView(data, attempt, engine, id, attempt.ids.indexOf(id), currentResultPath, sharePath)).join("")}</section>` : `<div class="empty-state result-empty-state"><h2>No questions match</h2><p>Choose another filter or clear the current one.</p>${link(clearPath, "Show all answers", "btn secondary")}</div>`}
     ${reviewPlanView(data, attempt, engine, plan, currentResultPath)}
-    <div class="actions">${link(reviewPath, `Review connections ${arrow}`, "btn")}
+    <div class="actions">${link(reviewPath, data.personal ? data.personal.back : `Review connections ${arrow}`, "btn")}
       ${quizButton("Start new attempt", "start-practice", quiz.id, { secondary: true })}
       ${unit.writingQuizzes.map((item) => link(`/writing/${item.id}`, "Try the writing quiz", "text-link")).join("")}
     </div><p class="reuse-note">A new attempt keeps this result unchanged. ${link(historyPath, "View other attempts", "text-link")}</p>

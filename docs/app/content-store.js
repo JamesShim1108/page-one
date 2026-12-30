@@ -73,6 +73,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
         "settings",
         "history",
         "review",
+        "weak-spots",
         "search",
         "session",
         "print",
