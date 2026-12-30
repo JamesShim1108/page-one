@@ -58,10 +58,13 @@ export const bank = build("4.8", [
     "medium",
     "A 95% interval for the difference in mean test score, new method − old method, is (−1.5, 8.2). A salesperson says, “The interval is mostly positive, so the new method is better.” What is the best reply?",
     [
-      ["He is right, since 8.2 is much greater than 1.5 is", "Size does not decide it."],
-      ["He is right, since the middle is positive", "The middle is only the estimate."],
-      ["He is wrong, since 0 is a plausible difference", null],
-      ["He is wrong, since the interval is too narrow", "It is wide."],
+      [
+        "He is correct, since 8.2 is much greater than 1.5 is",
+        "Size does not decide it.",
+      ],
+      ["He is correct, since the middle is positive", "The middle is only the estimate."],
+      ["He is incorrect, since 0 is a plausible difference", null],
+      ["He is incorrect, since the interval is too narrow", "It is wide."],
     ],
     "A",
     "The interval contains 0, so there is not convincing evidence of a difference.",
@@ -74,12 +77,12 @@ export const bank = build("4.8", [
     "A 95% interval for the difference in mean weight loss, plan A − plan B, is (0.4, 1.1) pounds. A magazine writes, “Plan A is FAR better.” What is the best comment?",
     [
       [
-        "The headline is right, since 0 is not in the interval",
+        "The headline is correct, since 0 is not in the interval",
         "This shows a difference rather than a large one.",
       ],
-      ["The headline is wrong, since the plans are equal", "0 is not plausible."],
+      ["The headline is incorrect, since the plans are equal", "0 is not plausible."],
       [
-        "The headline is right, since 1.1 is more than twice 0.4",
+        "The headline is correct, since 1.1 is more than twice 0.4",
         "These are the ends of the interval.",
       ],
       ["Plan A does better on average, but by about a pound at most", null],

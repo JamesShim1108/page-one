@@ -144,7 +144,7 @@ export const bank = build("9.8", [
     "control",
     7,
     "hard",
-    "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant for good?",
+    "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant permanently?",
     [
       ["Remove all of the goats and stop new ones from landing", null],
       ["Bring in wolves to hunt the goats", "Wolves could eat native animals as well."],

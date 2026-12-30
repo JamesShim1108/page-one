@@ -70,7 +70,7 @@ export const bank = build("1.1", [
       ["An arrow 4 cm long that points right", "The length must grow with the speed."],
       [
         "An arrow 6 cm long that points left",
-        "The length is right, but this arrow points the wrong way.",
+        "The length is correct, but this arrow points in the wrong direction.",
       ],
       ["An arrow 6 cm long that points right", null],
       [
@@ -90,7 +90,7 @@ export const bank = build("1.1", [
     [
       [
         "Displacement +15 m, distance 115 m",
-        "The distance is right. Add the displacements again: 40 − 65 + 10.",
+        "The distance is correct. Add the displacements again: 40 − 65 + 10.",
       ],
       [
         "Displacement −15 m, distance 15 m",
@@ -122,7 +122,7 @@ export const bank = build("1.1", [
         "The choice of direction holds for the entire problem.",
       ],
       [
-        "Nothing is wrong, because gravity always has a positive sign.",
+        "There is no error, because gravity always has a positive sign.",
         "The sign depends on the direction that she chose as positive.",
       ],
     ],

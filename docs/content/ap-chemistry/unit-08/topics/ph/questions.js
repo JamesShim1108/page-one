@@ -55,7 +55,7 @@ export const bank = build("8.1", [
       ["2.70", "Subtract this pOH from 14."],
       ["12.00", "Use log 2.0 as well: pOH is 2.70."],
       ["11.30", null],
-      ["11.00", "This would be right for [OH⁻] = 1.0 × 10⁻³ M."],
+      ["11.00", "This would be correct for [OH⁻] = 1.0 × 10⁻³ M."],
     ],
     "D",
     "pOH = −log(2.0 × 10⁻³) = 2.70, and 14.00 − 2.70 = 11.30.",
@@ -114,7 +114,7 @@ export const bank = build("8.1", [
     [
       ["[OH⁻] is 10⁻¹³ M, which is very small but not zero.", null],
       ["[OH⁻] is 10⁻⁷ M, as in pure water.", "Added H₃O⁺ pushes the equilibrium back."],
-      ["The student is right.", "The product of the two is never zero."],
+      ["The student is correct.", "The product of the two is never zero."],
       [
         "[OH⁻] is 0.1 M, the same as [H₃O⁺].",
         "Then the product would be far larger than Kw.",

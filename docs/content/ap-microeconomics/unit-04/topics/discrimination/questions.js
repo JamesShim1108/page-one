@@ -107,7 +107,7 @@ export const bank = build("4.3", [
         "It rises for the buyers who have the lowest willingness to pay.",
         "They pay exactly what the good is worth to them.",
       ],
-      ["It is zero, because nobody pays less than the good is worth.", null],
+      ["It is zero, because no one pays less than the good is worth.", null],
     ],
     "B",
     "The seller captures the entire gap between value and cost.",
@@ -156,7 +156,7 @@ export const bank = build("4.3", [
       ["Children, because rules like this protect them", "They paid $6 before."],
       ["Both groups, because one price is fairer", "Compare $8 with both old prices."],
       [
-        "Nobody, because the pool loses money",
+        "No one, because the pool loses money",
         "The pool loses, but one group pays less.",
       ],
     ],

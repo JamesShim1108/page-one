@@ -18,7 +18,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "President Eisenhower compared the nations of Asia with a row of dominoes.",
-    "The French choice is close because the United States did help France to fight there, but its aim was containment.",
+    "The “French” choice is plausible because the United States did help France to fight there, but its aim was containment.",
     { r: "causation" },
   ),
   mc(
@@ -37,7 +37,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "President Johnson later used it as the basis for sending more than half a million troops.",
-    "The China choice is close because leaders did fear a war with China, but the resolution was about North Vietnam.",
+    "The “China” choice is plausible because leaders did fear a war with China, but the resolution was about North Vietnam.",
     { kc: ["KC-8.1.II.C.ii"] },
   ),
   mc(
@@ -62,7 +62,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "It was hard to tell civilians from fighters, and bombing turned many people against the South’s government.",
-    "The Soviet Union choice is close because Soviet and Chinese aid was important, but they did not send a great army.",
+    "The “Soviet Union” choice is plausible because Soviet and Chinese aid was important, but they did not send a great army.",
   ),
   mc(
     "q04",
@@ -86,7 +86,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "People had been told that the enemy was near defeat, and then saw fighting at the American embassy.",
-    "The battlefield choice is close because the attacks were a surprise, but they failed as a military plan.",
+    "The “battlefield” choice is plausible because the attacks were a surprise, but they failed as a military plan.",
     { r: "causation" },
   ),
   mc(
@@ -108,7 +108,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "At the same time, he widened the bombing, and in 1970 he sent troops into Cambodia.",
-    "The more American troops choice is close because this had been Johnson’s course, but Nixon reduced the number.",
+    "The “more American troops” choice is plausible because this had been Johnson’s course, but Nixon reduced the number.",
   ),
   mc(
     "q06",
@@ -129,7 +129,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "President Nixon vetoed it, and Congress passed it over his veto.",
-    "The more power choice is close because the act does deal with the president and war, but it sets limits.",
+    "The “more power” choice is plausible because the act does deal with the president and war, but it sets limits.",
     { r: "causation", kc: ["KC-8.1.II.C.ii"] },
   ),
   mc(
@@ -148,7 +148,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "The secret study was printed in newspapers in 1971.",
-    "The deaths choice is close because losses did turn people against the war, but the claim is about trust.",
+    "The “deaths” choice is plausible because losses did turn people against the war, but the claim is about trust.",
     { kc: ["KC-8.1.II.C.ii"] },
   ),
   mc(
@@ -170,7 +170,7 @@ export const bank = topicBank("8.8", [
       ],
     ],
     "In each case, a Communist north faced a southern government with American support.",
-    "The Communist victory choice is close because it is true of one of the two, but South Korea survived.",
+    "The “Communist victory” choice is plausible because it is true of one of the two, but South Korea survived.",
     { r: "comparison", kc: ["KC-8.1.I.B.ii"] },
   ),
 ]);

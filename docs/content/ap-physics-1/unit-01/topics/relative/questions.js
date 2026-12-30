@@ -25,7 +25,7 @@ export const bank = build("1.4", [
     "medium",
     "Two trains move toward each other on parallel tracks at 35 m/s and 25 m/s relative to the ground. What is the speed of one train as seen from the other?",
     [
-      ["10 m/s", "This would be right if they moved in the same direction."],
+      ["10 m/s", "This would be correct if they moved in the same direction."],
       ["30 m/s", "This is the average of the two speeds."],
       ["35 m/s", "This is relative to the ground."],
       ["60 m/s", null],
@@ -98,7 +98,7 @@ export const bank = build("1.4", [
     "frames",
     3,
     "medium",
-    "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is right?",
+    "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is correct?",
     [
       [
         "Dana, because the book does not slide on the seat",
@@ -149,7 +149,7 @@ export const bank = build("1.4", [
       ],
       [
         "The ball follows an arc and lands behind the car.",
-        "The arc is right, but the ball and the car move forward at the same rate.",
+        "The arc is correct, but the ball and the car move forward at the same rate.",
       ],
       [
         "The ball rises straight up and lands behind the car.",

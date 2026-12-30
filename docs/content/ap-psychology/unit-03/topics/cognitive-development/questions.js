@@ -194,6 +194,6 @@ export const bank = build("3.4", [
     ],
     "C",
     "If babies are surprised by a vanished object, they may understand object permanence earlier than he thought.",
-    "Match the size of the claim to the evidence. The ages may be wrong even if the order is right.",
+    "Match the size of the claim to the evidence. The ages may be wrong even if the order is correct.",
   ),
 ]);

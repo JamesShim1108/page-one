@@ -194,7 +194,7 @@ export const bank = build("5.3", [
     "Two trained clinicians interview the same 50 people and agree on the diagnosis for 47 of them. What does this demonstrate about the way they diagnose?",
     [
       ["It is reliable.", null],
-      ["It is valid.", "They could agree and still both be wrong."],
+      ["It is valid.", "They could agree and still both be incorrect."],
       ["It is free of cultural bias.", "Two clinicians can share the same bias."],
       ["It is an experiment.", "No variable was manipulated."],
     ],

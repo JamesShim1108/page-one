@@ -31,7 +31,7 @@ export const bank = build("3.6", [
     ],
     "D",
     "Then sales do not even cover the costs that it could avoid by closing.",
-    "Which costs disappear if the firm closes for a while?",
+    "Which costs disappear if the firm closes for a time?",
   ),
   question(
     "tonight",
@@ -120,7 +120,7 @@ export const bank = build("3.6", [
     "exit",
     3,
     "medium",
-    "A movie theater remains open in September, although it loses money every day. In May, when its lease ends, it closes for good. What is the best explanation?",
+    "A movie theater remains open in September, although it loses money every day. In May, when its lease ends, it closes permanently. What is the best explanation?",
     [
       [
         "It made a mistake in September.",

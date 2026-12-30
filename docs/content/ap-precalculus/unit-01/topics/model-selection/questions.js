@@ -103,7 +103,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-13"],
       choiceExplanations: [
         "Negative times are before the throw, and large times give negative heights.",
-        "The start is right, but times after t ≈ 3.101 give heights below the ground.",
+        "The start is correct, but times after t ≈ 3.101 give heights below the ground.",
         "The domain starts at the throw and ends when h(t) = 0.",
         "The ball is still in the air after reaching its maximum height.",
       ],

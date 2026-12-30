@@ -125,7 +125,7 @@ export const bank = build("2.8", [
         "There the spring is squeezed the most, so the force is largest.",
       ],
       [
-        "Nowhere, because the block never stops for good",
+        "Nowhere, because the block never stops permanently",
         "The force depends on the position. It is zero at one point.",
       ],
       ["At the relaxed position, where the block is moving", null],

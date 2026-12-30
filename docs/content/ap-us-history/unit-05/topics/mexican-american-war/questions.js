@@ -29,7 +29,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Mexico claimed that Texas ended at the Nueces, the United States claimed the Rio Grande, and Polk sent troops into the disputed land.",
-    d: "The Alamo choice is close because it was a famous clash between Texans and Mexico, but it occurred in 1836, ten years before the war.",
+    d: "The “Alamo” choice is plausible because it was a famous clash between Texans and Mexico, but it occurred in 1836, ten years before the war.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Texas was annexed in 1845, and the dispute over its southern boundary led to the movement of troops.",
-    d: "The Oregon war choice is close because Polk faced two boundary disputes, but only the dispute with Mexico led to fighting.",
+    d: "The “Oregon war” choice is plausible because Polk faced two boundary disputes, but only the dispute with Mexico led to fighting.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Mexico accepted the Rio Grande border and ceded the Mexican Cession, and the United States paid $15 million.",
-    d: "The return of land choice is close because some wars end with the return of territory, but Mexico gave up its northern lands.",
+    d: "The “return of land” choice is plausible because some wars end with the return of territory, but Mexico gave up its northern lands.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Wilmot's proposal passed the House but not the Senate, and it divided Northerners from Southerners.",
-    d: "The settlers' vote choice is close because it was another plan offered in the same debate, but Wilmot would have banned slavery outright.",
+    d: "The “settlers' vote” choice is plausible because it was another plan offered in the same debate, but Wilmot would have banned slavery outright.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Lawsuits, taxes, and violence took land from many Mexican families, and they faced prejudice from newcomers.",
-    d: "The state governments choice is close because some Mexican Americans held office in the early years, but settlers from the United States soon held most of the power.",
+    d: "The “state governments” choice is plausible because some Mexican Americans held office in the early years, but settlers from the United States soon held most of the power.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "The war brought new settlers and conflict, and Native peoples lost land and the ability to support themselves as before.",
-    d: "The treaty guarantee choice is close because the treaty protected the property of Mexican citizens, but it did not protect Native lands.",
+    d: "The “treaty guarantee” choice is plausible because the treaty protected the property of Mexican citizens, but it did not protect Native lands.",
   },
   {
     id: "q07",
@@ -184,7 +184,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Each acquisition doubled or greatly enlarged the nation, and each reopened the dispute over whether slavery would spread.",
-    d: "The bought from European powers choice is close because the Louisiana Purchase was a purchase, but the Mexican Cession followed a war with Mexico.",
+    d: "The “bought from European powers” choice is plausible because the Louisiana Purchase was a purchase, but the Mexican Cession followed a war with Mexico.",
   },
   {
     id: "q08",
@@ -210,7 +210,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Many Whigs and antislavery Northerners believed that the war would extend slavery and benefit slaveholders.",
-    d: "The Mexican invasion choice is close because Polk claimed that Mexico had invaded, but the opposition came from fears about the effects of the war on slavery.",
+    d: "The “Mexican invasion” choice is plausible because Polk claimed that Mexico had invaded, but the opposition came from fears about the effects of the war on slavery.",
   },
   {
     id: "t01",
@@ -236,7 +236,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Polk accuses Mexico of “commencing an offensive war,” while Thoreau calls the war “the work of comparatively a few individuals.”",
-    d: "The people demanded choice is close because Polk wrote of a nation aroused, but the excerpt blames Mexico rather than the people.",
+    d: "The “people demanded” choice is plausible because Polk wrote of a nation aroused, but the excerpt blames Mexico rather than the people.",
     stim: war,
   },
   {
@@ -262,7 +262,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Thoreau writes that “this people must cease to hold slaves, and to make war on Mexico,” which ties his opposition to the war to his opposition to slavery.",
-    d: "The soldier choice is close because the passage is about the war, but Thoreau was a writer who protested it and did not fight in it.",
+    d: "The “soldier” choice is plausible because the passage is about the war, but Thoreau was a writer who protested it and did not fight in it.",
     stim: war,
   },
   {
@@ -289,7 +289,7 @@ export const bank = topicBank("5.3", [
       ],
     ],
     why: "Polk describes the American army on “the east bank of the Rio Grande, within the limits of Texas,” and Mexico disputed that boundary.",
-    d: "The treaty choice is close because a treaty would settle a border, but the border was in dispute and Mexico had not agreed to the Rio Grande.",
+    d: "The “treaty” choice is plausible because a treaty would settle a border, but the border was in dispute and Mexico had not agreed to the Rio Grande.",
     stim: war,
   },
 ]);

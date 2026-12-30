@@ -22,7 +22,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "The government also backed cheap home loans and paid for veterans to study.",
-    "The tariffs choice is close because trade policy did matter, but the trend was toward freer trade.",
+    "The “tariffs” choice is plausible because trade policy did matter, but the trend was toward freer trade.",
     { r: "causation", lo: "D" },
   ),
   mc(
@@ -41,7 +41,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "At its peak in 1957, more than four million babies were born in a year.",
-    "The immigrants choice is close because it also made the population grow, but it came later and from another cause.",
+    "The “immigrants” choice is plausible because it also made the population grow, but it came later and from another cause.",
     { lo: "D" },
   ),
   mc(
@@ -66,7 +66,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "The government would not back loans in many Black neighborhoods, a practice called redlining.",
-    "The equal terms choice is close because this is what the law seemed to promise, but it did not work this way.",
+    "The “equal terms” choice is plausible because this is what the law seemed to promise, but it did not work this way.",
     { lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
@@ -85,7 +85,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "It paid for more than 40,000 miles of road.",
-    "The neighborhoods choice is close because planners did claim that cities would gain, but many poor neighborhoods were torn apart.",
+    "The “neighborhoods” choice is plausible because planners did claim that cities would gain, but many poor neighborhoods were torn apart.",
     { r: "causation", lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
@@ -104,7 +104,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "Defense jobs, lower wages, and air conditioning helped to draw people and companies.",
-    "The lost the most choice is close because the map of population did shift, but people were moving to this region.",
+    "The “lost the most” choice is plausible because the map of population did shift, but people were moving to this region.",
     { lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
@@ -126,7 +126,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "Every president elected from 1964 to 2004 came from a Sun Belt state or had made his career there.",
-    "The Northeast choice is close because seats do move with the census, but they moved the other way.",
+    "The “Northeast” choice is plausible because seats do move with the census, but they moved the other way.",
     { r: "causation", lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
@@ -151,7 +151,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "Michael Harrington’s book The Other America used such numbers to reach a wide public.",
-    "The average choice is close because it is national data on income, but an average can rise while many people stay poor.",
+    "The “average” choice is plausible because it is national data on income, but an average can rise while many people stay poor.",
     { lo: "D" },
   ),
   mc(
@@ -173,7 +173,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "An advertisement shows hopes and ideals, and who is missing from it can be evidence as well.",
-    "The residents choice is close because it is about life in the suburb, but the source was made by a seller rather than by a resident.",
+    "The “residents” choice is plausible because it is about life in the suburb, but the source was made by a seller rather than by a resident.",
     { lo: "E", kc: ["KC-8.3.I.B"] },
   ),
   mc(
@@ -195,7 +195,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "The number of births in a year rose by about 1.2 million, and homes with televisions went from almost none to 30.7 million.",
-    "The highest in 1970 choice is close because televisions were highest in that year, but births were not.",
+    "The “highest in 1970” choice is plausible because televisions were highest in that year, but births were not.",
     { ...T, lo: "D" },
   ),
   mc(
@@ -217,7 +217,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "Many couples had put off having children during the Depression and the war.",
-    "The law choice is close because the government did support families in other ways, but not with a payment for each birth.",
+    "The “law” choice is plausible because the government did support families in other ways, but not with a payment for each birth.",
     { ...T, r: "causation", lo: "D" },
   ),
   mc(
@@ -236,7 +236,7 @@ export const bank = topicBank("8.4", [
       ],
     ],
     "Most homes watched the same three networks.",
-    "The local radio choice is close because radio did become more local, but it turned to music and lost its place in the evening.",
+    "The “local radio” choice is plausible because radio did become more local, but it turned to music and lost its place in the evening.",
     { ...T, r: "causation", lo: "E", kc: ["KC-8.3.II.A"] },
   ),
 ]);

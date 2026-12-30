@@ -27,7 +27,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Lincoln wanted to restore the Southern states quickly, and he asked only a small share of voters to accept the Union and the end of slavery.",
-    d: "The majority oath choice is close because it was also a loyalty oath, but it was the requirement of the stricter Wade–Davis Bill.",
+    d: "The “majority oath” choice is plausible because it was also a loyalty oath, but it was the requirement of the stricter Wade–Davis Bill.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The Codes tried to keep Black workers on the plantations under conditions close to slavery, and they angered Northerners.",
-    d: "The right to vote choice is close because Reconstruction later brought the vote to Black men, but the Codes aimed to deny it.",
+    d: "The “right to vote” choice is plausible because Reconstruction later brought the vote to Black men, but the Codes aimed to deny it.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Many Republicans believed that Johnson's plan had returned power to the old leaders without protecting the freed people.",
-    d: "The Johnson request choice is close because the president had a role in Reconstruction, but he opposed the Acts and Congress passed them over his veto.",
+    d: "The “Johnson request” choice is plausible because the president had a role in Reconstruction, but he opposed the Acts and Congress passed them over his veto.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The Amendment overturned the Dred Scott ruling on citizenship and set a standard of equal protection for all persons.",
-    d: "The right to vote choice is close because the three amendments are often taught together, but the Fifteenth Amendment dealt with voting.",
+    d: "The “right to vote” choice is plausible because the three amendments are often taught together, but the Fifteenth Amendment dealt with voting.",
   },
   {
     id: "q05",
@@ -129,7 +129,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The Amendment aimed to protect the vote of Black men, but it left room for states to use other tests.",
-    d: "The sex choice is close because women's suffrage leaders wanted it included, but the Amendment did not mention sex.",
+    d: "The “sex” choice is plausible because women's suffrage leaders wanted it included, but the Amendment did not mention sex.",
   },
   {
     id: "q06",
@@ -155,7 +155,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Stanton and Anthony had worked for both causes and were disappointed that the amendment did not include women.",
-    d: "The Black men choice is close because they were concerned with Black rights, but they had favored them and objected to the omission of women.",
+    d: "The “Black men” choice is plausible because they were concerned with Black rights, but they had favored them and objected to the omission of women.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Johnson's plan restored the Southern governments quickly, while the Reconstruction Acts placed the South under the army and required Black suffrage.",
-    d: "The reversed choice is close because both plans dealt with Black voting, but Johnson opposed it and Congress required it.",
+    d: "The “reversed” choice is plausible because both plans dealt with Black voting, but Johnson opposed it and Congress required it.",
   },
   {
     id: "q08",
@@ -207,7 +207,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Black voters elected Black officials, such as Hiram Revels, who served in the Senate from Mississippi.",
-    d: "The majority of seats choice is close because Black officeholders were numerous in some states, but they did not hold a majority in every one.",
+    d: "The “majority of seats” choice is plausible because Black officeholders were numerous in some states, but they did not hold a majority in every one.",
   },
   {
     id: "q09",
@@ -233,7 +233,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Radical Republicans in Congress clashed with Johnson over the Reconstruction Acts and the Tenure of Office Act, and the House voted to impeach him.",
-    d: "The assassination choice is close because Johnson came to office after Lincoln's death, but the impeachment concerned his conflict with Congress.",
+    d: "The “assassination” choice is plausible because Johnson came to office after Lincoln's death, but the impeachment concerned his conflict with Congress.",
   },
   {
     id: "t01",
@@ -258,7 +258,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The last column lists a gap for each amendment: forced labor for crime, the limits of the vote, and the omission of women.",
-    d: "The equal rights choice is close because the amendments did extend rights, but the table shows what each one left open.",
+    d: "The “equal rights” choice is plausible because the amendments did extend rights, but the table shows what each one left open.",
     stim: excerpts.originalAmendmentsTable,
   },
   {
@@ -284,7 +284,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "Women's suffrage leaders disagreed about whether to support amendments that gave the vote to Black men and left out women.",
-    d: "The Thirteenth Amendment choice is close because it is another detail in the table, but it concerns forced labor rather than the vote.",
+    d: "The “Thirteenth Amendment” choice is plausible because it is another detail in the table, but it concerns forced labor rather than the vote.",
     stim: excerpts.originalAmendmentsTable,
   },
   {
@@ -312,7 +312,7 @@ export const bank = topicBank("5.10", [
       ],
     ],
     why: "The Black Codes and later convict labor used the exception to hold freed people to forced work.",
-    d: "The Civil Rights Act choice is close because it responded to the Black Codes, but it was a reaction to them rather than an effect of the exception.",
+    d: "The “Civil Rights Act” choice is plausible because it responded to the Black Codes, but it was a reaction to them rather than an effect of the exception.",
     stim: excerpts.originalAmendmentsTable,
   },
 ]);

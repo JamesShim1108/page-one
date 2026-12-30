@@ -46,7 +46,10 @@ export const bank = build("3.7", [
         "They will fall, because output is too high.",
         "High output means that workers are in demand.",
       ],
-      ["They will remain the same for good.", "They are sticky only in the short run."],
+      [
+        "They will remain the same permanently.",
+        "They are sticky only in the short run.",
+      ],
       [
         "They will fall to the natural rate.",
         "The natural rate is a rate of unemployment.",

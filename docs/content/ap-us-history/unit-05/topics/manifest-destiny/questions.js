@@ -27,7 +27,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "Supporters of expansion said that the nation's institutions and mission justified its spread to the Pacific.",
-    d: "The European colonies choice is close because both ideas concern the hemisphere, but it describes the Monroe Doctrine rather than a mission to expand.",
+    d: "The “European colonies” choice is plausible because both ideas concern the hemisphere, but it describes the Monroe Doctrine rather than a mission to expand.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "News of gold set off the Gold Rush, and people came from the United States, Latin America, Europe, and China.",
-    d: "The Homestead Act choice is close because that law also drew settlers west, but it came in 1862, after the Gold Rush had begun.",
+    d: "The “Homestead Act” choice is plausible because that law also drew settlers west, but it came in 1862, after the Gold Rush had begun.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "The Mormons had been attacked in the Midwest and moved west to practice their faith in safety.",
-    d: "The gold choice is close because the West drew many settlers in these years, but the Mormons moved a year before the discovery and for religious refuge.",
+    d: "The “gold” choice is plausible because the West drew many settlers in these years, but the Mormons moved a year before the discovery and for religious refuge.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "The law gave land to families who lived on it and worked it, and it brought many settlers to the Plains.",
-    d: "The railroad companies choice is close because another law of the same year gave land to railroads, but the Homestead Act gave land to settlers.",
+    d: "The “railroad companies” choice is plausible because another law of the same year gave land to railroads, but the Homestead Act gave land to settlers.",
   },
   {
     id: "q05",
@@ -129,7 +129,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "The government supported the building of a transcontinental railroad, completed in 1869, which joined East and West.",
-    d: "The 160 acres choice is close because it is another law of 1862 that promoted settlement, but it describes the Homestead Act.",
+    d: "The “160 acres” choice is plausible because it is another law of 1862 that promoted settlement, but it describes the Homestead Act.",
   },
   {
     id: "q06",
@@ -155,7 +155,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "American merchants and the navy wanted Japanese ports open, and the Treaty of Kanagawa (1854) opened two of them.",
-    d: "The annexation choice is close because the age was one of expansion, but Perry's mission aimed at trade rather than at territory.",
+    d: "The “annexation” choice is plausible because the age was one of expansion, but Perry's mission aimed at trade rather than at territory.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "Faith in American institutions, together with the desire for land and trade, made expansion seem natural to many Americans.",
-    d: "The Panic of 1837 choice is close because the downturn affected many Americans, but settlers kept moving west and support for expansion grew.",
+    d: "The “Panic of 1837” choice is plausible because the downturn affected many Americans, but settlers kept moving west and support for expansion grew.",
   },
   {
     id: "q08",
@@ -208,7 +208,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "Annexing Texas brought a border dispute with Mexico, while the Oregon boundary was settled at the 49th parallel in 1846.",
-    d: "The reversed choice is close because it names the same two places, but it assigns the methods of acquisition to the wrong place.",
+    d: "The “reversed” choice is plausible because it names the same two places, but it assigns the methods of acquisition to the wrong place.",
   },
   {
     id: "t01",
@@ -234,7 +234,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "Polk writes of a “peaceful acquisition” made “with the consent of that member” that would open new markets.",
-    d: "The conquest choice is close because the nation's critics called annexation a seizure, but Polk's paragraph rejects that description.",
+    d: "The “conquest” choice is plausible because the nation's critics called annexation a seizure, but Polk's paragraph rejects that description.",
     stim: excerpts.polkAnnexation,
   },
   {
@@ -260,7 +260,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "The paragraph addresses “foreign powers” and tells them that annexation was an agreement rather than a conquest.",
-    d: "The Congress choice is close because the policy needed approval, but Congress had already voted and the paragraph speaks to foreign powers.",
+    d: "The “Congress” choice is plausible because the policy needed approval, but Congress had already voted and the paragraph speaks to foreign powers.",
     stim: excerpts.polkAnnexation,
   },
   {
@@ -287,7 +287,7 @@ export const bank = topicBank("5.2", [
       ],
     ],
     why: "In the 1840s American families were traveling to Oregon, and Polk used their presence to support the American claim.",
-    d: "The gold choice is close because both events involved migration to the Pacific, but the Gold Rush began three years after Polk spoke.",
+    d: "The “gold” choice is plausible because both events involved migration to the Pacific, but the Gold Rush began three years after Polk spoke.",
     stim: excerpts.polkAnnexation,
   },
 ]);

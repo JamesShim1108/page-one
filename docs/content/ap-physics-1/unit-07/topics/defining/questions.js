@@ -33,7 +33,7 @@ export const bank = build("7.1", [
     [
       [
         "5 m/s² to the right",
-        "The size is right, but the force points back to equilibrium.",
+        "The size is correct, but the force points back to equilibrium.",
       ],
       ["10 m/s² to the left", "This is the force in newtons. Divide it by the mass."],
       ["25 m/s² to the left", "This omits the displacement."],

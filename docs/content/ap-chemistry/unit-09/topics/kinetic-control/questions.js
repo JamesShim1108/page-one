@@ -9,7 +9,7 @@ export const bank = build("9.4", [
     [
       ["The reaction is not favored.", "ΔG° is negative, so it is."],
       ["Its activation energy is very high.", null],
-      ["The value of ΔG° must be wrong.", "ΔG° does not address speed."],
+      ["The value of ΔG° must be incorrect.", "ΔG° does not address speed."],
       ["The reaction is at equilibrium.", "With such a ΔG°, products would be present."],
     ],
     "C",
@@ -90,7 +90,7 @@ export const bank = build("9.4", [
     [
       ["The reaction goes in reverse.", "Q < K, so the forward direction is favored."],
       ["The forward reaction is favored but very slow.", null],
-      ["K must be wrong, because nothing occurs.", "K does not indicate speed."],
+      ["K must be incorrect, because nothing occurs.", "K does not indicate speed."],
       ["The mixture is at equilibrium.", "Q and K are very different."],
     ],
     "C",

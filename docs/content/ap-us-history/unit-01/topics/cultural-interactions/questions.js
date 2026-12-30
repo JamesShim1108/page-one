@@ -28,7 +28,7 @@ export const bank = topicBank("1.6", [
       ],
     ],
     why: "Many Europeans assumed land could be bought and owned outright, while many Native peoples saw agreements as sharing use of land, not giving it up forever.",
-    d: "The near miss reverses the two views; individual ownership was the European assumption.",
+    d: "The closest incorrect choice reverses the two views; individual ownership was the European assumption.",
   },
   {
     id: "q02",
@@ -159,7 +159,7 @@ export const bank = topicBank("1.6", [
       ],
     ],
     why: "Las Casas, a Dominican friar, wrote about the abuse of Native peoples and urged the Crown to protect them.",
-    d: "The near miss describes Sepúlveda, who took the opposite side in the debate with Las Casas.",
+    d: "The closest incorrect choice describes Sepúlveda, who took the opposite side in the debate with Las Casas.",
   },
   {
     id: "q07",

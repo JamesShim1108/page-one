@@ -89,7 +89,7 @@ export const writingQuizzes = [
       },
       {
         id: "e1",
-        ask: "After the industry reaches long-run equilibrium, the demand for umbrellas falls for good. In the short run, firms keep producing. What must be true of the market price, average total cost, and average variable cost?",
+        ask: "After the industry reaches long-run equilibrium, the demand for umbrellas falls permanently. In the short run, firms keep producing. What must be true of the market price, average total cost, and average variable cost?",
         points: [
           [
             "Loss with production",

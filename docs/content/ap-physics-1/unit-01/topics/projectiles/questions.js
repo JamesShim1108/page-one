@@ -157,7 +157,10 @@ export const bank = build("1.5", [
     [
       ["2D", null],
       ["4D", "The time depends on the square root of the height."],
-      ["16D", "Squaring the height goes the wrong way. Solve h = ½gt² for t."],
+      [
+        "16D",
+        "Squaring the height is the reverse of the correct step. Solve h = ½gt² for t.",
+      ],
       ["D", "A higher cliff gives more time, so the ball goes farther."],
     ],
     "B",

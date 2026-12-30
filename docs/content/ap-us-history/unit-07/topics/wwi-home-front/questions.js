@@ -25,7 +25,7 @@ export const bank = topicBank("7.6", [
       ["set the prices of food and fuel", "Other wartime agencies did this."],
     ],
     "Eugene Debs, a Socialist leader, was sentenced to ten years for a speech.",
-    "The spies choice is close because espionage means spying, but most of the people charged had only spoken or written.",
+    "The “spies” choice is plausible because espionage means spying, but most of the people charged had only spoken or written.",
   ),
   mc(
     "q02",
@@ -43,7 +43,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "Charles Schenck had mailed leaflets against the draft, and the Court let his conviction stand.",
-    "The criticized choice is close because critics were jailed, but the Court tied its rule to danger in wartime.",
+    "The “criticized” choice is plausible because critics were jailed, but the Court tied its rule to danger in wartime.",
   ),
   mc(
     "q03",
@@ -67,7 +67,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "The attorney general, A. Mitchell Palmer, answered with raids on suspected radicals.",
-    "The Congress choice is close because people did fear Communists, but they were not a force in Congress.",
+    "The “Congress” choice is plausible because people did fear Communists, but they were not a force in Congress.",
     { r: "causation" },
   ),
   mc(
@@ -86,7 +86,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "Chicago, Detroit, and New York were among the main destinations.",
-    "The Great Plains choice is close because the Exodusters had gone to Kansas in 1879, but this movement was to cities.",
+    "The “Great Plains” choice is plausible because the Exodusters had gone to Kansas in 1879, but this movement was to cities.",
     { kc: ["KC-7.2.II.C"] },
   ),
   mc(
@@ -111,7 +111,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "The draft then took many of the men who were already working there.",
-    "The law choice is close because such an order did come in the next world war, but not in this one.",
+    "The “law” choice is plausible because such an order did come in the next world war, but not in this one.",
     { r: "causation", kc: ["KC-7.2.II.B.i"] },
   ),
   mc(
@@ -133,7 +133,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "The violence in Chicago and other cities that year came to be called the Red Summer.",
-    "The separated choice is close because it is clear evidence of racism, but it is about the region that people were leaving.",
+    "The “separated” choice is plausible because it is clear evidence of racism, but it is about the region that people were leaving.",
     { kc: ["KC-7.2.II.C"] },
   ),
   mc(
@@ -155,7 +155,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "German Americans were a first target, and suspicion spread to others.",
-    "The more immigrants choice is close because the numbers had reached a peak just before the war, but the war itself reduced them.",
+    "The “more immigrants” choice is plausible because the numbers had reached a peak just before the war, but the war itself reduced them.",
     { kc: ["KC-7.2.II.A.i"] },
   ),
   mc(
@@ -180,7 +180,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "Government posters and speeches told Americans to be on guard against enemies at home.",
-    "The lack of teachers choice is close because influenza did close schools that year, but it does not explain why one language was dropped.",
+    "The “lack of teachers” choice is plausible because influenza did close schools that year, but it does not explain why one language was dropped.",
     { kc: ["KC-7.2.I.C"] },
   ),
   mc(
@@ -199,7 +199,7 @@ export const bank = topicBank("7.6", [
       ["Growth in all three cities had stopped by 1920", "Each grew again by 1930."],
     ],
     "It rose from 5,741 to 120,066.",
-    "The Chicago choice is close because Chicago was a major destination, but the table shows more people in New York.",
+    "The “Chicago” choice is plausible because Chicago was a major destination, but the table shows more people in New York.",
     { ...T, kc: ["KC-7.2.II.C"] },
   ),
   mc(
@@ -224,7 +224,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "War work opened the way, and letters and newspapers brought others.",
-    "The federal government choice is close because the war effort did create jobs, but people chose to move on their own.",
+    "The “federal government” choice is plausible because the war effort did create jobs, but people chose to move on their own.",
     { ...T, r: "causation", kc: ["KC-7.2.II.C"] },
   ),
   mc(
@@ -243,7 +243,7 @@ export const bank = topicBank("7.6", [
       ],
     ],
     "Black writers and musicians from many places came together in New York.",
-    "The cars choice is close because car factories did bring workers to Detroit, but the rise in cars came from cheaper production.",
+    "The “cars” choice is plausible because car factories did bring workers to Detroit, but the rise in cars came from cheaper production.",
     { ...T, r: "causation", kc: ["KC-7.2.II.C"] },
   ),
 ]);

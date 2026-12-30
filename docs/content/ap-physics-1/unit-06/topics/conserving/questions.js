@@ -140,7 +140,7 @@ export const bank = build("6.4", [
       ["2.0 m/s", "The string pulls partly along the motion while the radius shrinks."],
       [
         "4.5 m/s",
-        "This squares the ratio of the radii. That would be right for ω, not for v.",
+        "This squares the ratio of the radii. That would be correct for ω, not for v.",
       ],
       ["1.3 m/s", "Pulling the puck inward does work on it, so it speeds up."],
     ],

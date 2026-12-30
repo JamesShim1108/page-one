@@ -22,7 +22,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Within weeks, sit-ins had spread to dozens of cities, and the students founded their own group, SNCC.",
-    "The lawyers choice is close because lawyers later defended the students, but the action was direct and began outside of court.",
+    "The “lawyers” choice is plausible because lawyers later defended the students, but the action was direct and began outside of court.",
   ),
   mc(
     "q02",
@@ -46,7 +46,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "He made the case in 1963 in a letter from a jail in Birmingham, Alabama.",
-    "The avoid all conflict choice is close because nonviolence sounds like peace and quiet, but its aim was to force a change.",
+    "The “avoid all conflict” choice is plausible because nonviolence sounds like peace and quiet, but its aim was to force a change.",
   ),
   mc(
     "q03",
@@ -70,7 +70,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "President Kennedy sent a bill to Congress in June, and it passed in 1964 after his death.",
-    "The Supreme Court choice is close because court rulings did help the movement, but here television and newspapers mattered most.",
+    "The “Supreme Court” choice is plausible because court rulings did help the movement, but here television and newspapers mattered most.",
     { r: "causation" },
   ),
   mc(
@@ -92,7 +92,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "It covered race, color, religion, sex, and national origin.",
-    "The right to vote choice is close because voting was the next goal, and the Voting Rights Act followed in 1965.",
+    "The “right to vote” choice is plausible because voting was the next goal, and the Voting Rights Act followed in 1965.",
     { lo: "M", kc: ["KC-8.2.I.B.ii"] },
   ),
   mc(
@@ -111,7 +111,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "In Mississippi, the share of Black adults who were registered rose from about 7 percent to about 60 percent in three years.",
-    "The voting age choice is close because it also widened the vote, but it was for all young people and came later.",
+    "The “voting age” choice is plausible because it also widened the vote, but it was for all young people and came later.",
     { r: "causation", lo: "M", kc: ["KC-8.2.I.B.ii"] },
   ),
   mc(
@@ -133,7 +133,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Gideon gave poor defendants a lawyer, and Miranda required the police to tell suspects their rights.",
-    "The more freedom choice is close because critics wished for this, but the rulings went the other way.",
+    "The “more freedom” choice is plausible because critics wished for this, but the rulings went the other way.",
     { lo: "M", kc: ["KC-8.2.III.B.ii"] },
   ),
   mc(
@@ -155,7 +155,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Stokely Carmichael and the Black Panthers questioned whether nonviolence was enough.",
-    "The white liberals choice is close because the earlier movement had many white allies, but Black Power broke with this idea.",
+    "The “white liberals” choice is plausible because the earlier movement had many white allies, but Black Power broke with this idea.",
     { kc: ["KC-8.2.I.C"] },
   ),
   mc(
@@ -177,7 +177,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "The laws of 1964 and 1965 had been aimed mostly at the South.",
-    "The segregation choice is close because Northern cities were divided by race, but by custom, prices, and housing policy.",
+    "The “segregation” choice is plausible because Northern cities were divided by race, but by custom, prices, and housing policy.",
     { r: "causation", kc: ["KC-8.2.I.C"] },
   ),
   mc(
@@ -202,7 +202,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "He says that their actions “awakened the conscience of this Nation.”",
-    "The federal government choice is close because the speech asks for a federal law, but he says that others made it possible.",
+    "The “federal government” choice is plausible because the speech asks for a federal law, but he says that others made it possible.",
     { ...T },
   ),
   mc(
@@ -221,7 +221,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Police had attacked marchers in Selma, Alabama, one week before.",
-    "The 1875 act choice is close because it also promised equal rights, but the Supreme Court had struck it down in 1883.",
+    "The “1875 act” choice is plausible because it also promised equal rights, but the Supreme Court had struck it down in 1883.",
     { ...T, r: "causation", lo: "M", kc: ["KC-8.2.I.B.ii"] },
   ),
   mc(
@@ -240,7 +240,7 @@ export const bank = topicBank("8.10", [
       ],
     ],
     "Television stations showed the beating of the marchers on the evening of March 7, 1965.",
-    "The Rosa Parks choice is close because it is one of the best-known events of the movement, but it occurred ten years earlier.",
+    "The “Rosa Parks” choice is plausible because it is one of the best-known events of the movement, but it occurred ten years earlier.",
     { ...T },
   ),
 ]);

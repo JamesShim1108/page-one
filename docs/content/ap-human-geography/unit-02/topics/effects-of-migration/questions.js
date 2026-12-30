@@ -138,7 +138,7 @@ export const bank = build("2.12", [
         null,
       ],
       [
-        "One of the two statements must be wrong, since migration has a single effect.",
+        "One of the two statements must be incorrect, since migration has a single effect.",
         "It has many effects.",
       ],
       [

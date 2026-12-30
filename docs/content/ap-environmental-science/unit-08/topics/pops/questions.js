@@ -133,7 +133,7 @@ export const bank = build("8.7", [
     [
       ["It saves lives now and carries a risk over time.", null],
       [
-        "It can never be right, because DDT has no benefits.",
+        "It can never be correct, because DDT has no benefits.",
         "It kills the mosquitoes that carry malaria.",
       ],
       [

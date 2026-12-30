@@ -163,7 +163,7 @@ export const bank = build("5.6", [
     [
       ["One new disease could spread through the entire crop.", null],
       [
-        "Every insect pest in the region disappears for good.",
+        "Every insect pest in the region disappears permanently.",
         "Pests can adapt, and new ones can arrive.",
       ],
       ["Soil turns to salt.", "Salinization comes from irrigation."],

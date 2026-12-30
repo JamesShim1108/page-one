@@ -25,7 +25,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Revivals spread in the early 1800s and taught that individuals could choose salvation.",
-    d: "The rationalist movement choice is close because it concerns religion, but the Awakening responded to rationalism.",
+    d: "The “rationalist movement” choice is plausible because it concerns religion, but the Awakening responded to rationalism.",
   },
   {
     id: "q02",
@@ -51,7 +51,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Finney held revivals in western New York and Northern cities and linked salvation to efforts for personal and social improvement.",
-    d: "The Unitarian choice is close because it also concerns a nineteenth-century minister, but Finney was a revivalist.",
+    d: "The “Unitarian” choice is plausible because it also concerns a nineteenth-century minister, but Finney was a revivalist.",
   },
   {
     id: "q03",
@@ -77,7 +77,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Ordinary Americans who valued independent choice and faced rapid social change turned to revivals.",
-    d: "The collapse choice is close because denominations competed after the Revolution, but Methodists and Baptists gained members.",
+    d: "The “collapse” choice is plausible because denominations competed after the Revolution, but Methodists and Baptists gained members.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Moving away from familiar communities left people looking for moral order and fellowship.",
-    d: "The city bans choice is close because some leaders feared revivals, but revival meetings grew in cities.",
+    d: "The “city bans” choice is plausible because some leaders feared revivals, but revival meetings grew in cities.",
   },
   {
     id: "q05",
@@ -129,7 +129,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "The Awakening encouraged believers to work for moral improvement, which inspired temperance, abolition, and other reforms.",
-    d: "The end of slavery choice is close because many abolitionists were religious, but the Awakening did not end slavery in the South.",
+    d: "The “end of slavery” choice is plausible because many abolitionists were religious, but the Awakening did not end slavery in the South.",
   },
   {
     id: "q06",
@@ -156,7 +156,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Revival preachers appealed to feeling and personal conversion, while rationalists emphasized reason.",
-    d: "The reversed emphasis choice is close because it names the same two ideas, but the Awakening stressed emotion.",
+    d: "The “reversed emphasis” choice is plausible because it names the same two ideas, but the Awakening stressed emotion.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Camp meetings gave frontier families a chance to hear preachers and take part in revivals.",
-    d: "The assemblies choice is close because Kentucky had a government, but Cane Ridge was a revival.",
+    d: "The “assemblies” choice is plausible because Kentucky had a government, but Cane Ridge was a revival.",
   },
   {
     id: "q08",
@@ -207,7 +207,7 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Western New York was called the burned-over district because revivals swept it repeatedly, and new religious movements arose there.",
-    d: "The earlier Great Awakening choice is close because the names are similar, but it came a century before.",
+    d: "The “earlier Great Awakening” choice is plausible because the names are similar, but it came a century before.",
   },
   {
     id: "q09",
@@ -232,6 +232,6 @@ export const bank = topicBank("4.10", [
       ],
     ],
     why: "Black churches gave free African Americans leadership, community, and independence from white-led congregations.",
-    d: "The state laws choice is close because segregation was widespread, but founders acted by their own choice.",
+    d: "The “state laws” choice is plausible because segregation was widespread, but founders acted by their own choice.",
   },
 ]);

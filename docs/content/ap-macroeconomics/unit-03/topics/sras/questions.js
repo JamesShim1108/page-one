@@ -20,7 +20,7 @@ export const bank = build("3.3", [
     ],
     "A",
     "When prices rise and wages do not, each unit earns more, so firms make more.",
-    "What remains fixed for a while when prices rise?",
+    "What remains fixed for a time when prices rise?",
   ),
   question(
     "shift",
@@ -145,17 +145,17 @@ export const bank = build("3.3", [
     "hard",
     "In one year, the price level rises and real GDP falls. A senator says, “Demand must have increased.” What does the model indicate?",
     [
-      ["He is wrong, because a rise in AD would have raised output as well.", null],
+      ["He is incorrect, because a rise in AD would have raised output as well.", null],
       [
-        "He is right, because AD and SRAS always shift together.",
+        "He is correct, because AD and SRAS always shift together.",
         "Each curve has its own causes.",
       ],
       [
-        "He is wrong, because prices can never rise when output falls.",
+        "He is incorrect, because prices can never rise when output falls.",
         "They do after a negative supply shock.",
       ],
       [
-        "He is right, because prices rise only when AD increases.",
+        "He is correct, because prices rise only when AD increases.",
         "A shift of SRAS can also raise prices.",
       ],
     ],

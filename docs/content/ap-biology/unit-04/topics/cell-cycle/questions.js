@@ -55,7 +55,7 @@ export const bank = build("4.5", [
       ["Only animal cells divide their cytoplasm.", "Both do."],
       [
         "Plant cells pinch inward, and animal cells build a plate.",
-        "This has them the wrong way around.",
+        "This reverses them.",
       ],
       [
         "Plant cells divide before their DNA is copied.",

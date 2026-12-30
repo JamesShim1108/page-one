@@ -43,7 +43,7 @@ export const bank = build("3.3", [
     "A city says that no march may begin before 7 a.m. What type of rule is this?",
     [
       ["A time, place, and manner rule", null],
-      ["A rule against defamation of the city", "Nobody is accused of lying."],
+      ["A rule against defamation of the city", "No one is accused of lying."],
       [
         "A ban on symbolic speech in public",
         "Marches may still be held later in the day.",

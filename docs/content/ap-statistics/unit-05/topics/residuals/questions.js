@@ -61,7 +61,7 @@ export const bank = build("5.4", [
     "The model ŷ = 12 + 3x predicts sales, in hundreds of dollars, from ads. A store with x = 6 had sales of 28. What is its residual?",
     [
       ["−30", "This is the negative of the prediction."],
-      ["2", "This subtracts in the wrong order."],
+      ["2", "This subtracts in the incorrect order."],
       ["−2", null],
       ["10", "This subtracts 3(6) = 18 and omits the 12."],
     ],
@@ -102,7 +102,7 @@ export const bank = build("5.4", [
     [
       ["The beagle weighs 4 pounds", "The residual is a difference."],
       ["The beagle weighs 4 pounds more than predicted", null],
-      ["The model is wrong for every beagle by 4 pounds", "It concerns this one dog."],
+      ["The model errs by 4 pounds for every beagle", "It concerns this one dog."],
       [
         "The beagle weighs 4 pounds less than predicted",
         "A positive residual means more.",

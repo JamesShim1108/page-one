@@ -121,7 +121,7 @@ export const bank = build("5.5", [
       ["30,000 L", "This is the amount that is lost."],
       ["90,000 L", "This is the amount that is pumped."],
       ["60,000 L", null],
-      ["45,000 L", "This would be right if half were lost."],
+      ["45,000 L", "This would be correct if half were lost."],
     ],
     "A",
     "One third of 90,000 L is lost, so two thirds reach the crop: 90,000 × 2/3 = 60,000 L.",

@@ -34,7 +34,7 @@ export const bank = build("5.4", [
     "easy",
     "Which is an example of a compulsion?",
     [
-      ["Washing one’s hands again and again to feel safe", null],
+      ["Washing one’s hands repeatedly to feel safe", null],
       [
         "Thinking all day that one’s hands are covered with germs",
         "This is an unwanted thought, an obsession.",

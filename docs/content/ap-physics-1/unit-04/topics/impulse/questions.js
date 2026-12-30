@@ -10,7 +10,7 @@ export const bank = build("4.2", [
       ["240 kg·m/s", "The mass is not needed. The impulse is force times time."],
       ["60 kg·m/s", null],
       ["6.7 kg·m/s", "This divides the force by the time."],
-      ["15 kg·m/s", "This is the change in velocity, 15 m/s, with the wrong unit."],
+      ["15 kg·m/s", "This is the change in velocity, 15 m/s, with the incorrect unit."],
     ],
     "A",
     "Δp = FΔt = 20(3) = 60 kg·m/s.",
@@ -23,7 +23,7 @@ export const bank = build("4.2", [
     "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall exert on the ball?",
     [
       ["−1 N·s", "This uses 8 − 6. The ball turned around, so the change is larger."],
-      ["+7 N·s", "The size is right, but the wall pushes the ball to the left."],
+      ["+7 N·s", "The size is correct, but the wall pushes the ball to the left."],
       ["−4 N·s", "This only stops the ball. The wall also sends it back."],
       ["−7 N·s", null],
     ],

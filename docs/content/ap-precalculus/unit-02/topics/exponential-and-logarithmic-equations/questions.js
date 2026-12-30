@@ -78,7 +78,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-13"],
       choiceExplanations: [
         "e^(5x) = (e⁵)ˣ, which has base e⁵ ≈ 148.4, not 5.",
-        "Divide-by-ln 5 gives the wrong base.",
+        "Divide-by-ln 5 gives the incorrect base.",
         "5 = e^(ln 5), so 5ˣ = e^((ln 5)x).",
         "A coefficient of ln 5 does not change eˣ into 5ˣ.",
       ],
@@ -121,7 +121,7 @@ export const bank = {
         "(0.5)³ = 1/8, not 8.",
         "The exponent −3 is correct, but a decreasing function reverses the inequality.",
         "(0.5)ˣ is decreasing, so larger outputs come from smaller inputs: x ≤ −3.",
-        "This uses 2³ = 8 with the wrong base and the wrong direction.",
+        "This uses 2³ = 8 with the incorrect base and the wrong direction.",
       ],
       nearMissIndex: 1,
       distinguisher: "Base less than 1: the inequality reverses.",

@@ -143,7 +143,7 @@ export const bank = build("9.2", [
       ],
     ],
     "C",
-    "It is commentary on what happened in Elm Falls, so it belongs right after the evidence.",
+    "It is commentary on what happened in Elm Falls, so it belongs immediately after the evidence.",
     "Which fact does this sentence explain?",
     d,
   ),

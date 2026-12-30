@@ -29,7 +29,7 @@ export const bank = build("3.8", [
     "A test uses α = 0.01. If the null hypothesis is true, what is the probability of a Type I error?",
     [
       ["0.99", "This is the probability of a correct decision when the null is true."],
-      ["0.05", "This would be right if α were 0.05."],
+      ["0.05", "This would be correct if α were 0.05."],
       ["0.01", null],
       [
         "It cannot be found without the power.",

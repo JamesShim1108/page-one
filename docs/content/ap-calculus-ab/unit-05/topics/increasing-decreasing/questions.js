@@ -67,7 +67,7 @@ export const bank = build("5.3", [
     "On which intervals is f(x) = x³ + 3x² − 24x increasing?",
     [
       ["−4 < x < 2", "f′(0) = −24 is negative."],
-      ["x < −2 and x > 4", "These use the wrong signs for the critical points."],
+      ["x < −2 and x > 4", "These use the incorrect signs for the critical points."],
       ["x > −1", "This is where f″(x) = 6x + 6 is positive."],
       ["x < −4 and x > 2", null],
     ],

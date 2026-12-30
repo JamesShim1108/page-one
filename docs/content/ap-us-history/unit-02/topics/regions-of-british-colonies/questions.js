@@ -80,7 +80,7 @@ export const bank = topicBank("2.3", [
       ],
     ],
     why: "Rocky soil and short growing seasons led colonists to combine small farms with fishing, lumber, shipbuilding, and trade.",
-    d: "The grain-export choice is close because New England farmed, but its family farms did not support large exports of wheat.",
+    d: "The “grain-export” choice is plausible because New England farmed, but its family farms did not support large exports of wheat.",
   },
   {
     id: "q04",
@@ -186,7 +186,7 @@ export const bank = topicBank("2.3", [
       ],
     ],
     why: "The Atlantic made close supervision difficult, so colonists built assemblies and town meetings to govern themselves.",
-    d: "Defense did lead assemblies to raise money later, but they began long before the wars the near miss describes.",
+    d: "Defense did lead assemblies to raise money later, but they began long before the wars the closest incorrect choice describes.",
   },
   {
     id: "q08",
@@ -211,7 +211,7 @@ export const bank = topicBank("2.3", [
       ],
     ],
     why: "Penn offered Quakers a place to worship and welcomed migrants from many places, which made Pennsylvania diverse.",
-    d: "The Puritan choice is close because both groups were religious dissenters, but Penn's colony was open and tolerant.",
+    d: "The “Puritan” choice is plausible because both groups were religious dissenters, but Penn's colony was open and tolerant.",
   },
   {
     id: "t01",
@@ -236,7 +236,7 @@ export const bank = topicBank("2.3", [
       ],
     ],
     why: "The table shows tobacco, fish and lumber, grain, and rice and indigo, produced by different labor systems.",
-    d: "The near miss misreads the table, which lists exports for every region.",
+    d: "The closest incorrect choice misreads the table, which lists exports for every region.",
     stim: excerpts.originalRegionsTable,
   },
   {

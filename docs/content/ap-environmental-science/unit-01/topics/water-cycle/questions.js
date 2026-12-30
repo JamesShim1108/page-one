@@ -161,7 +161,7 @@ export const bank = build("1.7", [
       ],
       ["The amount of groundwater falls, because infiltration refills it slowly.", null],
       [
-        "The amount of water on Earth decreases, because groundwater is used up for good.",
+        "The amount of water on Earth decreases, because groundwater is used up permanently.",
         "Water is moved to another reservoir rather than destroyed.",
       ],
       [

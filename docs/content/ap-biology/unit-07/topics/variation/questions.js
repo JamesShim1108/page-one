@@ -112,7 +112,7 @@ export const bank = build("7.11", [
       ["The two fields had the same loss.", "The means are far apart."],
       ["The difference is probably not due to chance.", null],
       ["Field 2 will always lose 22%.", "One study cannot show this."],
-      ["The measurements were wrong.", "Error bars do not show mistakes."],
+      ["The measurements were incorrect.", "Error bars do not show mistakes."],
     ],
     "C",
     "81 ± 6 is 75 to 87, and 22 ± 5 is 17 to 27. The ranges do not overlap.",
@@ -203,7 +203,7 @@ export const bank = build("7.11", [
       ["Both will remain in the population.", null],
     ],
     "A",
-    "The direction of selection keeps changing, so neither allele is removed for good.",
+    "The direction of selection keeps changing, so neither allele is removed permanently.",
     "Does the same type of beak win every year?",
   ),
 ]);

@@ -80,7 +80,7 @@ export const bank = build("1.3", [
     "firing",
     1,
     "medium",
-    "Right after a neuron fires, a new stimulus arrives, but the neuron does not fire again for a brief moment. Which idea explains the delay?",
+    "Immediately after a neuron fires, a new stimulus arrives, but the neuron does not fire again for a brief moment. Which idea explains the delay?",
     [
       ["The resting potential", "This is the charge of a neuron that is ready to fire."],
       ["The refractory period", null],

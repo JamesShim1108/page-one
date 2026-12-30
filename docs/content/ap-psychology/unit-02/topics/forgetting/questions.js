@@ -82,7 +82,7 @@ export const bank = build("2.7", [
       ["Proactive interference", "Old learning is not blocking something new."],
     ],
     "A",
-    "He remembers the information but is wrong about where it came from.",
+    "He remembers the information but is incorrect about where it came from.",
     "The story is remembered well. Only its source is lost.",
   ),
   question(
@@ -99,7 +99,7 @@ export const bank = build("2.7", [
       ["Encoding failure", "She learned the old steps well."],
       [
         "The misinformation effect",
-        "Nobody gave her misleading information after an event.",
+        "No one gave her misleading information after an event.",
       ],
     ],
     "B",
@@ -178,7 +178,7 @@ export const bank = build("2.7", [
     "false-memories",
     4,
     "hard",
-    "A lawyer argues that a witness must be right because she is completely certain. Which evidence best challenges this argument?",
+    "A lawyer argues that a witness must be correct because she is completely certain. Which evidence best challenges this argument?",
     [
       [
         "Studies in which people were confident about details that had been suggested to them after the event",

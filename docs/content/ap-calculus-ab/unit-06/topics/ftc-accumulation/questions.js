@@ -120,7 +120,7 @@ export const bank = build("6.4", [
         "F(x) = ∫[7, x] sin(t³) dt + 2",
         "This gives F(7) = 2. The 2 and the 7 have traded places.",
       ],
-      ["F(x) = ∫[2, x] sin(t³) dt", "The derivative is right, but F(2) is 0 here."],
+      ["F(x) = ∫[2, x] sin(t³) dt", "The derivative is correct, but F(2) is 0 here."],
       ["F(x) = 7 + ∫[2, x] sin(t³) dt", null],
       [
         "F(x) = 7 − cos(x³) + cos 8",

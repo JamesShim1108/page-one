@@ -178,7 +178,7 @@ export const bank = build("1.6", [
         "This is the just-noticeable difference.",
       ],
       [
-        "The tone that people stop noticing after a while",
+        "The tone that people stop noticing after some time",
         "This describes sensory adaptation.",
       ],
     ],

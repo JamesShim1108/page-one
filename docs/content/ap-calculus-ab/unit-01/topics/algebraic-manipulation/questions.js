@@ -129,7 +129,7 @@ export const bank = build("1.6", [
     [
       ["3", "Then the numerator at x = 3 is −3, and the function is unbounded."],
       ["6", null],
-      ["−6", "This has the wrong sign: 9 − 15 − 6 is −12, not 0."],
+      ["−6", "This has the incorrect sign: 9 − 15 − 6 is −12, not 0."],
       [
         "The limit exists for every k.",
         "Unless the numerator is 0 at x = 3, the function is unbounded there.",

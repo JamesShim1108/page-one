@@ -18,7 +18,7 @@ export const bank = topicBank("9.4", [
       ["It had little effect, since few businesses used it", "Most used it long before."],
     ],
     "Orders, designs, and payments could now move in seconds.",
-    "The factory jobs choice is close because technology did create many jobs, but mostly in other fields.",
+    "The “factory jobs” choice is plausible because technology did create many jobs, but mostly in other fields.",
   ),
   mc(
     "q02",
@@ -36,7 +36,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "It went from about one worker in five to about one in ten.",
-    "The remained the same choice is close because unions kept much of their strength among government workers, but the total fell.",
+    "The “remained the same” choice is plausible because unions kept much of their strength among government workers, but the total fell.",
     { kc: ["KC-9.2.I.C"] },
   ),
   mc(
@@ -55,7 +55,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Production of many goods rose while the number of workers fell.",
-    "The strikes choice is close because employers often blamed unions for high costs, but strikes were fewer than before.",
+    "The “strikes” choice is plausible because employers often blamed unions for high costs, but strikes were fewer than before.",
     { r: "causation", kc: ["KC-9.2.I.C"] },
   ),
   mc(
@@ -77,7 +77,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Economists call this a growth in inequality.",
-    "The same rate choice is close because it describes the years after World War II, and this pattern is what changed.",
+    "The “same rate” choice is plausible because it describes the years after World War II, and this pattern is what changed.",
     { kc: ["KC-9.2.I.D"] },
   ),
   mc(
@@ -96,7 +96,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Each one entered homes and changed how people received news and kept in touch.",
-    "The Bessemer choice is close because it also changed the economy, but families did not use it.",
+    "The “Bessemer” choice is plausible because it also changed the economy, but families did not use it.",
     { r: "comparison" },
   ),
   mc(
@@ -118,7 +118,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Critics warned that factories would move south, and some did.",
-    "The protect choice is close because jobs were at the center of the debate, but free trade means less protection.",
+    "The “protect” choice is plausible because jobs were at the center of the debate, but free trade means less protection.",
     { r: "causation", kc: ["KC-9.2.I.A"] },
   ),
   mc(
@@ -137,7 +137,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Only pay adjusted for prices shows what workers could buy.",
-    "The not adjusted choice is close because it covers the right years and the right workers, but it hides the effect of inflation.",
+    "The “not adjusted” choice is plausible because it covers the right years and the right workers, but it hides the effect of inflation.",
     { kc: ["KC-9.2.I.D"] },
   ),
   mc(
@@ -156,7 +156,7 @@ export const bank = topicBank("9.4", [
       ],
     ],
     "Cars, clothes, and phones were often designed in one country and made in several others.",
-    "The less dependent choice is close because the nation did produce more of its own oil after 2008, but imports of goods had grown.",
+    "The “less dependent” choice is plausible because the nation did produce more of its own oil after 2008, but imports of goods had grown.",
     { kc: ["KC-9.2.I.A"] },
   ),
 ]);

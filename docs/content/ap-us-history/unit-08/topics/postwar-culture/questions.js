@@ -18,7 +18,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "Books such as The Organization Man described workers who gave up their own views to fit in.",
-    "The changed too fast choice is close because older people did object to new music, but the main critics feared conformity.",
+    "The “changed too fast” choice is plausible because older people did object to new music, but the main critics feared conformity.",
   ),
   mc(
     "q02",
@@ -36,7 +36,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "By 1960, almost nine homes in ten had a set.",
-    "The radio choice is close because radio had done the same in an earlier period, but this was thirty years before.",
+    "The “radio” choice is plausible because radio had done the same in an earlier period, but this was thirty years before.",
     { r: "causation" },
   ),
   mc(
@@ -58,7 +58,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "They wrote about travel, jazz, drugs, and freedom, and they influenced the young people of the 1960s.",
-    "The television choice is close because both shaped the culture of the decade, but in opposite directions.",
+    "The “television” choice is plausible because both shaped the culture of the decade, but in opposite directions.",
   ),
   mc(
     "q04",
@@ -76,7 +76,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "White singers such as Elvis Presley reached audiences that would not have bought records by Black artists.",
-    "The hymns choice is close because church music did matter, but it was the gospel music of Black churches.",
+    "The “hymns” choice is plausible because church music did matter, but it was the gospel music of Black churches.",
     { r: "causation" },
   ),
   mc(
@@ -95,7 +95,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "Its fans, its dancing, and its Black roots all crossed lines that adults wanted to keep.",
-    "The law choice is close because some stations did ban the music, but this was a choice rather than a law for all.",
+    "The “law” choice is plausible because some stations did ban the music, but this was a choice rather than a law for all.",
   ),
   mc(
     "q06",
@@ -116,7 +116,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "By 1960, about three in ten married women worked for pay.",
-    "The average age choice is close because it is real data on women’s lives, but it supports the common picture.",
+    "The “average age” choice is plausible because it is real data on women’s lives, but it supports the common picture.",
   ),
   mc(
     "q07",
@@ -134,7 +134,7 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "Radio and film did in the 1920s what television did in the 1950s.",
-    "The television choice is close because it is true of the 1950s, but the earlier decade depended on radio and film.",
+    "The “television” choice is plausible because it is true of the 1950s, but the earlier decade depended on radio and film.",
     { r: "comparison" },
   ),
   mc(
@@ -156,6 +156,6 @@ export const bank = topicBank("8.5", [
       ],
     ],
     "A source can be weak evidence for what it claims and strong evidence for what its author felt.",
-    "The real effect choice is close because this is what the minister claims, but the claim is not the same as proof.",
+    "The “real effect” choice is plausible because this is what the minister claims, but the claim is not the same as proof.",
   ),
 ]);

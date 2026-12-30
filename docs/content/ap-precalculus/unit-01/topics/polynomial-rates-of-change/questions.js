@@ -23,7 +23,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-4"],
       choiceExplanations: [
         "The leading term is −7x⁴, so the degree is 4 and the leading coefficient is −7.",
-        "The degree is right, but the sign is lost. The coefficient of x⁴ is −7.",
+        "The degree is correct, but the sign is lost. The coefficient of x⁴ is −7.",
         "2x³ is not the term with the greatest power. Order the terms from highest power to lowest.",
         "5 is the constant term, not the coefficient of the leading term.",
       ],

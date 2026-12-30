@@ -101,13 +101,13 @@ export const bank = build("1.8", [
         "Cosine always is.",
       ],
       [
-        "Nothing is wrong.",
+        "There is no error.",
         "For x = −0.1, the inequality says 0.1 ≤ −0.1, which is false in the outer terms.",
       ],
     ],
     "D",
     "Multiplying by a negative number reverses an inequality. The correct bounds are −|x| ≤ x cos(1/x) ≤ |x|.",
-    "The conclusion is right, but an exam reader needs an inequality that is true on both sides of 0.",
+    "The conclusion is correct, but an exam reader needs an inequality that is true on both sides of 0.",
   ),
   question(
     "two-famous-limits",

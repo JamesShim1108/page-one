@@ -116,7 +116,7 @@ export const bank = build("2.6", [
         "Glucose is polar and needs a protein.",
       ],
       [
-        "All transport through a protein needs ATP, so the student is right.",
+        "All transport proteins need ATP, so the student is correct.",
         "Facilitated diffusion does not.",
       ],
       [

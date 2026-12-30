@@ -87,7 +87,7 @@ export const bank = build("1.15", [
     [
       [
         "A graph can never cross its horizontal asymptote.",
-        "Many graphs do, such as (sin x)/x, which crosses y = 0 again and again.",
+        "Many graphs do, such as (sin x)/x, which crosses y = 0 repeatedly.",
       ],
       [
         "Every rational function has one.",

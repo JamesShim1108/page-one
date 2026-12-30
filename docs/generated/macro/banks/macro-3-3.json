@@ -305,7 +305,7 @@
         "They want less, and this concerns AD."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "What remains fixed for a while when prices rise?",
+      "distinguisher": "What remains fixed for a time when prices rise?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -501,10 +501,10 @@
       "skill": "manipulation",
       "prompt": "In one year, the price level rises and real GDP falls. A senator says, “Demand must have increased.” What does the model indicate?",
       "choices": [
-        "He is wrong, because a rise in AD would have raised output as well.",
-        "He is right, because AD and SRAS always shift together.",
-        "He is wrong, because prices can never rise when output falls.",
-        "He is right, because prices rise only when AD increases."
+        "He is incorrect, because a rise in AD would have raised output as well.",
+        "He is correct, because AD and SRAS always shift together.",
+        "He is incorrect, because prices can never rise when output falls.",
+        "He is correct, because prices rise only when AD increases."
       ],
       "correctAnswer": 0,
       "explanation": "Higher prices with lower output mean that SRAS shifted left.",

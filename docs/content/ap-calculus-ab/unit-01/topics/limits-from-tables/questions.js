@@ -76,7 +76,7 @@ export const bank = build("1.4", [
     ],
     "C",
     "The left side approaches −1 and the right side approaches 1.",
-    "Name the right reason: what fails is the match between the sides, not the value at 1.",
+    "Name the correct reason: what fails is the match between the sides, not the value at 1.",
     h,
   ),
   question(

@@ -98,7 +98,7 @@ export const bank = build("5.9", [
     [
       ["40 tons", "This may come from 0.4 × 100."],
       ["400 tons", "This may come from the 0.4 alone. Divide 1 by 0.004."],
-      ["200 tons", "This would be right for ore with 0.5% copper."],
+      ["200 tons", "This would be correct for ore with 0.5% copper."],
       ["250 tons", null],
     ],
     "A",

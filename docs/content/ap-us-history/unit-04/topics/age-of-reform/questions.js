@@ -27,7 +27,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Temperance reformers tried to change individual behavior and improve society through voluntary action.",
-    d: "The federal law choice is close because later reformers pressed for prohibition laws, but the Society relied on persuasion.",
+    d: "The “federal law” choice is plausible because later reformers pressed for prohibition laws, but the Society relied on persuasion.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Mann argued that free public schools would educate citizens and promote opportunity.",
-    d: "The asylums choice is close because both were reformers in Massachusetts in the same years, but Dix worked on asylums.",
+    d: "The “asylums” choice is plausible because both were reformers in Massachusetts in the same years, but Dix worked on asylums.",
   },
   {
     id: "q03",
@@ -77,7 +77,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "These communities sought to show that people could live in more equal and cooperative ways.",
-    d: "The temperance laws choice is close because many utopians were reformers, but their aim was to build model communities.",
+    d: "The “temperance laws” choice is plausible because many utopians were reformers, but their aim was to build model communities.",
   },
   {
     id: "q04",
@@ -103,7 +103,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Revivalist preaching encouraged believers to improve themselves and their communities, and many turned to reform.",
-    d: "The declining religion choice is close because it also links religion to reform, but religion was growing.",
+    d: "The “declining religion” choice is plausible because it also links religion to reform, but religion was growing.",
   },
   {
     id: "q05",
@@ -128,7 +128,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Gradual emancipation laws in the North contributed to a growing free African American population.",
-    d: "The Congress choice is close because Congress did regulate slavery in territories, but states abolished it in the North.",
+    d: "The “Congress” choice is plausible because Congress did regulate slavery in territories, but states abolished it in the North.",
   },
   {
     id: "q06",
@@ -154,7 +154,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Garrison and the American Anti-Slavery Society (1833) called slavery a sin and demanded its immediate end.",
-    d: "The colonization choice is close because it concerns early antislavery opinion, but Garrison attacked that approach.",
+    d: "The “colonization” choice is plausible because it concerns early antislavery opinion, but Garrison attacked that approach.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "The Society's plan to colonize free Black people in Africa was rejected by most African Americans and by radical abolitionists.",
-    d: "The reversed positions choice is close because it names the same two programs, but they are assigned to the wrong groups.",
+    d: "The “reversed positions” choice is plausible because it names the same two programs, but they are assigned to the wrong groups.",
   },
   {
     id: "q08",
@@ -206,7 +206,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "The Declaration of Sentiments was modeled on the Declaration of Independence and listed the ways that women were denied rights.",
-    d: "The voting rights choice is close because suffrage was a demand at Seneca Falls, but women did not gain the vote then.",
+    d: "The “voting rights” choice is plausible because suffrage was a demand at Seneca Falls, but women did not gain the vote then.",
   },
   {
     id: "q09",
@@ -233,7 +233,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "Women learned how to organize and speak in reform groups and then questioned their own lack of rights.",
-    d: "The ban choice is close because women faced limits in these groups, but they were not banned from joining.",
+    d: "The “ban” choice is plausible because women faced limits in these groups, but they were not banned from joining.",
   },
   {
     id: "t01",
@@ -259,7 +259,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "The excerpt says that man “has never permitted her” to vote and has compelled her to submit to laws she had no voice in forming.",
-    d: "The state elections choice is close because the excerpt discusses voting, but it says that women had never voted.",
+    d: "The “state elections” choice is plausible because the excerpt discusses voting, but it says that women had never voted.",
     stim: excerpts.senecaSentiments,
   },
   {
@@ -286,7 +286,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "The authors support their claim with specific injuries, such as denying women the franchise and imposing laws they had no voice in forming.",
-    d: "The factory statistics choice is close because the excerpt is about women's status, but it lists rights denied rather than wages.",
+    d: "The “factory statistics” choice is plausible because the excerpt is about women's status, but it lists rights denied rather than wages.",
     stim: excerpts.senecaSentiments,
   },
   {
@@ -312,7 +312,7 @@ export const bank = topicBank("4.11", [
       ],
     ],
     why: "By echoing the Declaration, the authors used a familiar American text to argue that its promise of equality should include women.",
-    d: "The loyalty choice is close because the excerpt copies the style of a document about a king, but its aim was women's equality.",
+    d: "The “loyalty” choice is plausible because the excerpt copies the style of a document about a king, but its aim was women's equality.",
     stim: excerpts.senecaSentiments,
   },
 ]);

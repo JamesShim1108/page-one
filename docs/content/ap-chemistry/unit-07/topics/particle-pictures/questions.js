@@ -104,8 +104,8 @@ export const bank = build("7.8", [
     [
       ["It should show mostly reactants.", "A large K favors products."],
       ["It should show at least one reactant particle.", null],
-      ["Nothing is wrong.", "At equilibrium, some reactant is always left."],
-      ["It should show equal numbers of both.", "This would be right for K = 1."],
+      ["There is no error.", "At equilibrium, some reactant is always left."],
+      ["It should show equal numbers of both.", "This would be correct for K = 1."],
     ],
     "D",
     "A reversible reaction never uses up all of its reactants.",

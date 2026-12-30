@@ -28,7 +28,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Leveling off is not repeating; a periodic pattern starts over again and again.",
+        "Leveling off is not repeating; a periodic pattern repeats indefinitely.",
     },
     {
       id: "precalculus-3-1-q02",

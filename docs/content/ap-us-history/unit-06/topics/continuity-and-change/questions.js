@@ -21,7 +21,7 @@ export const bank = topicBank("6.14", [
       ["Tariffs on foreign goods were ended by Congress", "Tariffs remained high."],
     ],
     "Trusts and holding companies joined many firms into one.",
-    "The federal government choice is close because the government did begin to regulate railroads, but it did not own them.",
+    "The “federal government” choice is plausible because the government did begin to regulate railroads, but it did not own them.",
     { r: "continuity" },
   ),
   mc(
@@ -40,7 +40,7 @@ export const bank = topicBank("6.14", [
       ["Cotton mills opened in the Carolinas and Georgia", "This is a change."],
     ],
     "Sharecropping kept many families dependent on landowners through the entire period.",
-    "The segregation choice is close because it reflects a lasting belief in white supremacy, but the laws themselves were a change.",
+    "The “segregation” choice is plausible because it reflects a lasting belief in white supremacy, but the laws themselves were a change.",
     { r: "continuity", kc: ["KC-6.1.II"] },
   ),
   mc(
@@ -62,7 +62,7 @@ export const bank = topicBank("6.14", [
       ["Andrew Carnegie was born in Scotland", "This is not relevant."],
     ],
     "It accepts part of the claim and shows its limits.",
-    "The new goods choice is close because it is about living standards, but it supports the claim and does not modify it.",
+    "The “new goods” choice is plausible because it is about living standards, but it supports the claim and does not modify it.",
   ),
   mc(
     "q04",
@@ -80,7 +80,7 @@ export const bank = topicBank("6.14", [
       ],
     ],
     "Italians, Poles, and Russian Jews constituted a growing share after 1880.",
-    "The northern and western choice is close because these regions had sent most of the earlier immigrants.",
+    "The “northern and western” choice is plausible because these regions had sent most of the earlier immigrants.",
     { r: "continuity", kc: ["KC-6.2.I"] },
   ),
   mc(
@@ -99,7 +99,7 @@ export const bank = topicBank("6.14", [
       ["how to divide the lands taken from Spain in 1898", "This came later."],
     ],
     "Hamilton and Jefferson, and then Clay and Jackson, had fought over the same question.",
-    "The lands from Spain choice is close because it was also a debate about government power, but it came at the end of the period.",
+    "The “lands from Spain” choice is plausible because it was also a debate about government power, but it came at the end of the period.",
     { kc: ["KC-6.3.II"] },
   ),
   mc(
@@ -124,7 +124,7 @@ export const bank = topicBank("6.14", [
       ],
     ],
     "It takes a position on the extent of change and gives a line of reasoning.",
-    "The many changes choice is close because it uses the words of the prompt, but it could be said of any group in any period.",
+    "The “many changes” choice is plausible because it uses the words of the prompt, but it could be said of any group in any period.",
     { kc: ["KC-6.1.III"] },
   ),
   mc(
@@ -143,7 +143,7 @@ export const bank = topicBank("6.14", [
       ["The number of large companies had fallen sharply", "It had grown."],
     ],
     "Companies that crossed state lines could be regulated only by Congress.",
-    "The business leaders choice is close because a few railroad leaders did accept regulation, but the pressure came from farmers and shippers.",
+    "The “business leaders” choice is plausible because a few railroad leaders did accept regulation, but the pressure came from farmers and shippers.",
     { r: "causation", kc: ["KC-6.3.II"] },
   ),
   mc(
@@ -162,7 +162,7 @@ export const bank = topicBank("6.14", [
       ["laws that protected the rights of freed people", "Both limited those rights."],
     ],
     "Both were meant to keep white control over Black Southerners, though Reconstruction came in between.",
-    "The same laws choice is close because the aim was alike, but Reconstruction broke the line between them.",
+    "The “same laws” choice is plausible because the aim was alike, but Reconstruction broke the line between them.",
     { r: "continuity", kc: ["KC-6.2"] },
   ),
 ]);

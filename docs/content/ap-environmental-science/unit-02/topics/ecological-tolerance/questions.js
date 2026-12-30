@@ -151,15 +151,15 @@ export const bank = build("2.4", [
     "A company claims, “Our warm water is harmless, because the river’s fish can survive at 25°C.” The fish reproduce well only between 11°C and 21°C. What is the best response?",
     [
       [
-        "The claim is right, because survival is all that matters to a population.",
+        "The claim is correct, because survival is all that matters to a population.",
         "A population also has to reproduce.",
       ],
       [
-        "The claim is wrong, because every fish dies at 25°C.",
+        "The claim is incorrect, because every fish dies at 25°C.",
         "The fish can survive at that temperature.",
       ],
       [
-        "The claim is right, because warm water holds more oxygen.",
+        "The claim is correct, because warm water holds more oxygen.",
         "Warm water holds less oxygen than cold water does.",
       ],
       ["The claim is weak, because fish that survive may not reproduce.", null],

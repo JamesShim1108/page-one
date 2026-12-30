@@ -240,7 +240,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "Alexandria was a major port for Europeans buying spices, so the comparison made China's trade vivid to his audience.",
-        "The audience point is right, but Polo uses Alexandria to show Zayton was much larger.",
+        "The audience point is accurate, but Polo uses Alexandria to show Zayton was much larger.",
         "Polo gives a striking estimate, not figures from records.",
         "Polo was a Venetian merchant, not a Chinese official.",
       ],
@@ -308,7 +308,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "Zheng He was Muslim, and the voyages were diplomatic and commercial, not missionary.",
-        "Displaying power is right, but the voyages did not establish colonies.",
+        "The reference to displaying power is accurate, but the voyages did not establish colonies.",
         "The fleets sailed the Indian Ocean as far as East Africa; reaching Europe was not their goal.",
         "The fleets carried gifts, sought recognition of the Ming emperor, and expanded knowledge of distant regions.",
       ],

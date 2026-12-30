@@ -10,7 +10,7 @@ export const bank = build("5.3", [
       ["25 N·m", "This divides the force by the distance."],
       ["16 N·m", null],
       ["21 N·m", "This adds the force and the distance."],
-      ["0 N·m", "That would be right for a push straight toward the hinges."],
+      ["0 N·m", "That would be correct for a push straight toward the hinges."],
     ],
     "A",
     "τ = rF sin 90° = 0.80(20) = 16 N·m.",
@@ -85,7 +85,7 @@ export const bank = build("5.3", [
       ],
       [
         "120 N·m, clockwise",
-        "The size is right. Compare 600 with 480 to find the direction.",
+        "The size is correct. Compare 600 with 480 to find the direction.",
       ],
       [
         "100 N·m, clockwise",
@@ -124,7 +124,7 @@ export const bank = build("5.3", [
       ],
       [
         "At the right end, and it gives a clockwise torque",
-        "The direction is right, but the mass is not all at the end.",
+        "The direction is correct, but the mass is not all at the end.",
       ],
       ["At its middle, and it gives a clockwise torque", null],
       [

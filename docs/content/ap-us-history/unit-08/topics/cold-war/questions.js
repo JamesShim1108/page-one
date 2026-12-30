@@ -25,7 +25,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "The diplomat George Kennan had argued for patience and firm pressure.",
-    "The invade choice is close because both ideas were hostile to Soviet power, but containment meant holding a line.",
+    "The “invade” choice is plausible because both ideas were hostile to Soviet power, but containment meant holding a line.",
   ),
   mc(
     "q02",
@@ -46,7 +46,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "It gave about $13 billion to rebuild western Europe between 1948 and 1952.",
-    "The Germany choice is close because this had been the idea after World War I, but leaders now thought that it had been a mistake.",
+    "The “Germany” choice is plausible because this had been the idea after World War I, but leaders now thought that it had been a mistake.",
     { kc: ["KC-8.1.I.A"] },
   ),
   mc(
@@ -68,7 +68,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "It was a clear break with Washington’s advice to avoid permanent alliances.",
-    "The United Nations choice is close because both were built for security, but NATO was a military alliance of a few nations.",
+    "The “United Nations” choice is plausible because both were built for security, but NATO was a military alliance of a few nations.",
     { r: "causation", kc: ["KC-8.1.I.A"] },
   ),
   mc(
@@ -90,7 +90,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "The line was close to where it had been before the war began in 1950.",
-    "The allied choice is close because American troops nearly reached China, but Chinese forces pushed them back.",
+    "The “allied” choice is plausible because American troops nearly reached China, but Chinese forces pushed them back.",
     { kc: ["KC-8.1.I.B.i"] },
   ),
   mc(
@@ -112,7 +112,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "President Kennedy answered with a naval blockade, and the missiles were removed.",
-    "The Castro choice is close because his revolution led to the alliance with Moscow, but the crisis came from the missiles.",
+    "The “Castro” choice is plausible because his revolution led to the alliance with Moscow, but the crisis came from the missiles.",
     { r: "causation", kc: ["KC-8.1.I.C"] },
   ),
   mc(
@@ -131,7 +131,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "President Nixon visited both nations in 1972 and signed a treaty to limit missiles.",
-    "The wheat choice is close because the United States did sell grain to the Soviet Union, but as trade rather than in return for a new system.",
+    "The “wheat” choice is plausible because the United States did sell grain to the Soviet Union, but as trade rather than in return for a new system.",
     { kc: ["KC-8.1.I.C"] },
   ),
   mc(
@@ -156,7 +156,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "Aid, wars in other countries, an arms race, and talks were all tools of one long policy.",
-    "The at war choice is close because the two sides backed opposite sides in several wars, but they avoided a direct fight.",
+    "The “at war” choice is plausible because the two sides backed opposite sides in several wars, but they avoided a direct fight.",
     { r: "continuity", kc: ["KC-8.1.I.C"] },
   ),
   mc(
@@ -181,7 +181,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "Each side wanted to show the world that its system produced better science.",
-    "The blockade choice is close because no shots were fired by the ships, but it was still an act of force.",
+    "The “blockade” choice is plausible because no shots were fired by the ships, but it was still an act of force.",
     { kc: ["KC-8.1.I.C"] },
   ),
   mc(
@@ -203,7 +203,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "He describes one way of life based on the majority and one forced on it by a minority.",
-    "The rich choice is close because he calls for economic aid, but the aid is meant to protect freedom.",
+    "The “rich” choice is plausible because he calls for economic aid, but the aid is meant to protect freedom.",
     { ...T, kc: ["KC-8.1.I.B.i"] },
   ),
   mc(
@@ -219,7 +219,7 @@ export const bank = topicBank("8.2", [
       ["The building of a wall through the city of Berlin", "This came in 1961."],
     ],
     "Britain had said that it could no longer pay to support the two countries.",
-    "The Korea choice is close because it is the best-known use of the policy, but it came three years after the speech.",
+    "The “Korea” choice is plausible because it is the best-known use of the policy, but it came three years after the speech.",
     { ...T, kc: ["KC-8.1.I.B.i"] },
   ),
   mc(
@@ -238,7 +238,7 @@ export const bank = topicBank("8.2", [
       ],
     ],
     "Truman had promised to help “free peoples” who were under attack.",
-    "The draft choice is close because it also concerns the armed forces, but it was a step away from such wars.",
+    "The “draft” choice is plausible because it also concerns the armed forces, but it was a step away from such wars.",
     { ...T, r: "causation", kc: ["KC-8.1.I.B.i"] },
   ),
 ]);

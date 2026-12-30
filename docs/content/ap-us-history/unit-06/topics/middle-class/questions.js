@@ -18,7 +18,7 @@ export const bank = topicBank("6.10", [
       ["The end of private colleges in the North", "New colleges were founded."],
     ],
     "Office work grew with the size of business.",
-    "The law choice is close because higher pay could raise families into the middle class, but no such law existed.",
+    "The “law” choice is plausible because higher pay could raise families into the middle class, but no such law existed.",
     { r: "causation" },
   ),
   mc(
@@ -40,7 +40,7 @@ export const bank = topicBank("6.10", [
       ["Women gained equal pay with men by law", "They were paid less."],
     ],
     "The typewriter and the department store opened new types of jobs.",
-    "The equal pay choice is close because women did enter new fields, but at lower wages than men.",
+    "The “equal pay” choice is plausible because women did enter new fields, but at lower wages than men.",
   ),
   mc(
     "q03",
@@ -55,7 +55,7 @@ export const bank = topicBank("6.10", [
       ["paying the travel costs of students from Europe", "It had no such provision."],
     ],
     "States sold the land to pay for colleges that taught farming and engineering.",
-    "The rich families choice is close because private gifts did build many colleges, but the act used public land.",
+    "The “rich families” choice is plausible because private gifts did build many colleges, but the act used public land.",
   ),
   mc(
     "q04",
@@ -76,7 +76,7 @@ export const bank = topicBank("6.10", [
       ["keep their fortunes within their families", "He thought that this did harm."],
     ],
     "Libraries, universities, and concert halls were built with such gifts.",
-    "The taxes choice is close because Carnegie did favor a tax on large estates, but the core of the idea was giving by the rich themselves.",
+    "The “taxes” choice is plausible because Carnegie did favor a tax on large estates, but the core of the idea was giving by the rich themselves.",
     { kc: ["KC-6.3.I.B"] },
   ),
   mc(
@@ -92,7 +92,7 @@ export const bank = topicBank("6.10", [
       ["the wish of most workers to move to farms", "The movement was toward cities."],
     ],
     "Streetcars and trains carried crowds to the beach for a small fare.",
-    "The theaters choice is close because it is about leisure, but there was no such law.",
+    "The “theaters” choice is plausible because it is about leisure, but there was no such law.",
   ),
   mc(
     "q06",
@@ -110,7 +110,7 @@ export const bank = topicBank("6.10", [
       ["Bicycles became popular with women", "This shows wider access."],
     ],
     "After 1887, owners agreed not to sign Black players.",
-    "The bicycles choice is close because the cost of a bicycle did limit who had one, but this evidence shows women gaining freedom.",
+    "The “bicycles” choice is plausible because the cost of a bicycle did limit who had one, but this evidence shows women gaining freedom.",
   ),
   mc(
     "q07",
@@ -128,7 +128,7 @@ export const bank = topicBank("6.10", [
       ["closed when public high schools opened", "Many still exist."],
     ],
     "They gave an education to people who were shut out elsewhere.",
-    "The federal government choice is close because the act of 1890 did send some public money to Black colleges, but it was not their only support.",
+    "The “federal government” choice is plausible because the act of 1890 did send some public money to Black colleges, but it was not their only support.",
     { r: "comparison" },
   ),
   mc(
@@ -150,7 +150,7 @@ export const bank = topicBank("6.10", [
       ["the end of small farms in the South", "This was not related."],
     ],
     "Stores and advertisements encouraged people to want new things.",
-    "The city centers choice is close because the stores did change city centers, but they made them busier.",
+    "The “city centers” choice is plausible because the stores did change city centers, but they made them busier.",
     { r: "causation" },
   ),
 ]);

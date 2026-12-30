@@ -88,7 +88,7 @@ export const bank = build("3.9", [
       ["At least 10 failures in each group", "The large counts condition still applies."],
     ],
     "D",
-    "Nobody was sampled from a larger population, so the 10% condition does not apply.",
+    "No one was sampled from a larger population, so the 10% condition does not apply.",
     "Which condition is about sampling without replacement?",
   ),
   question(

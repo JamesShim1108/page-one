@@ -140,7 +140,7 @@ export const bank = build("3.8", [
         "Higher spending raises output in the short run.",
       ],
       [
-        "Output rises for good, because G is higher.",
+        "Output rises permanently, because G is higher.",
         "In the long run, output returns to Yf.",
       ],
     ],

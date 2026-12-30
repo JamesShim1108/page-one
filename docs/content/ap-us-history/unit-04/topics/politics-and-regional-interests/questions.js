@@ -28,7 +28,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Northern manufacturers sought a tariff to make British goods more expensive and to protect their growing industries.",
-    d: "The Southern choice is close because planters cared about trade policy, but they favored low tariffs.",
+    d: "The “Southern” choice is plausible because planters cared about trade policy, but they favored low tariffs.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Clay's plan aimed to unify the national economy by sheltering industry, providing stable credit, and improving transportation.",
-    d: "The ban on spending choice is close because it keeps two of the three elements, but the plan called for federal funding of internal improvements.",
+    d: "The “ban on spending” choice is plausible because it keeps two of the three elements, but the plan called for federal funding of internal improvements.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Southerners sold crops abroad and bought manufactured goods, so a tariff seemed to benefit the North at their expense.",
-    d: "The fixed-price choice is close because Southerners did sell cotton to Northern mills, but the tariff did not set prices.",
+    d: "The “fixed-price” choice is plausible because Southerners did sell cotton to Northern mills, but the tariff did not set prices.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The compromise kept the Senate balanced and drew a line at 36°30′ across the rest of the Louisiana Purchase.",
-    d: "The all-free choice is close because the compromise did ban slavery in most of the northern territory, but not in Missouri rather than in the south.",
+    d: "The “all-free” choice is plausible because the compromise did ban slavery in most of the northern territory, but not in Missouri rather than in the south.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The Senate was evenly divided between free and slave states, so adding a state of either kind threatened to shift the balance.",
-    d: "The power-to-admit choice is close because the debate involved congressional authority, but the question was whether to restrict slavery in Missouri.",
+    d: "The “power-to-admit” choice is plausible because the debate involved congressional authority, but the question was whether to restrict slavery in Missouri.",
   },
   {
     id: "q06",
@@ -160,7 +160,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Without Federalist opposition, regional interests competed inside a single dominant party.",
-    d: "The Federalist comeback choice is close because the party had been strong in New England earlier, but it faded after the war.",
+    d: "The “Federalist comeback” choice is plausible because the party had been strong in New England earlier, but it faded after the war.",
   },
   {
     id: "q07",
@@ -187,7 +187,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Regional economies shaped positions on the tariff, and the Northeast and South usually stood on opposite sides.",
-    d: "The reversal choice is close because it names the same two products, but the Northeast manufactured and the South grew cotton.",
+    d: "The “reversal” choice is plausible because it names the same two products, but the Northeast manufactured and the South grew cotton.",
   },
   {
     id: "q08",
@@ -213,7 +213,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "Both presidents thought that a constitutional amendment would be needed before the federal government could build such projects, so many were left to states and private companies.",
-    d: "The Western economy choice is close because the projects mainly benefited the West, but the vetoes rested on constitutional doubts.",
+    d: "The “Western economy” choice is plausible because the projects mainly benefited the West, but the vetoes rested on constitutional doubts.",
   },
   {
     id: "t01",
@@ -239,7 +239,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The table shows that Missouri entered as a slave state and Maine as a free state, which kept the number of states equal in the Senate.",
-    d: "The whole-purchase choice is close because the compromise did ban slavery in part of the purchase, but not all of it.",
+    d: "The “whole-purchase” choice is plausible because the compromise did ban slavery in part of the purchase, but not all of it.",
     stim: excerpts.originalMissouriTable,
   },
   {
@@ -267,7 +267,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The compromise preserved the Senate balance, but it only postponed the larger conflict over slavery in new lands.",
-    d: "The permanent settlement choice is close because the line seemed final, but each new acquisition revived the question.",
+    d: "The “permanent settlement” choice is plausible because the line seemed final, but each new acquisition revived the question.",
     stim: excerpts.originalMissouriTable,
   },
   {
@@ -294,7 +294,7 @@ export const bank = topicBank("4.3", [
       ],
     ],
     why: "The Louisiana Purchase and westward settlement made it necessary to decide where slavery could go, and Missouri forced the issue.",
-    d: "The Gibbons choice is close because it came in the same decade, but it did not concern slavery.",
+    d: "The “Gibbons” choice is plausible because it came in the same decade, but it did not concern slavery.",
     stim: excerpts.originalMissouriTable,
   },
 ]);

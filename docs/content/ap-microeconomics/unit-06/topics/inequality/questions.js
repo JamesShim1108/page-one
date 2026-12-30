@@ -65,7 +65,7 @@ export const bank = build("6.5", [
       ["One household has all of the income.", "This would be 1."],
       ["Every household has the same income.", null],
       ["The country has no wealthy people.", "They could all be equally rich."],
-      ["Nobody in the country has any income.", "The number shows how income is shared."],
+      ["No one in the country has any income.", "The number shows how income is shared."],
     ],
     "A",
     "With perfect equality, the Lorenz curve lies on the line, and the gap is zero.",

@@ -96,7 +96,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "No. This was an observational study, and nobody was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
+          "No. This was an observational study, and no one was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
         review: ["2.1", "association", "Is there an association?"],
       },
     ],

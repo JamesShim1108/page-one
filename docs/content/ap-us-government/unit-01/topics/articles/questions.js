@@ -109,7 +109,7 @@ export const bank = build("1.4", [
     ],
     "D",
     "One state could stop a change that the other 12 wanted.",
-    "Two of the wrong answers name offices that did not exist yet.",
+    "Two of the incorrect answers name offices that did not exist yet.",
   ),
   question(
     "the-fix",

@@ -100,7 +100,7 @@ export const bank = build("9.6", [
       ["It makes both ΔH and ΔS more positive.", "Strong attractions release energy."],
       ["It has no effect on ΔS.", "The water loses freedom."],
       ["It makes both ΔH and ΔS more negative.", null],
-      ["It makes ΔH more positive and ΔS more positive.", "Both parts are wrong."],
+      ["It makes ΔH more positive and ΔS more positive.", "Both parts are incorrect."],
     ],
     "A",
     "More energy is released, but the water is less free.",

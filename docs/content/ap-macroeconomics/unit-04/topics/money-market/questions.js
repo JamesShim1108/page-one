@@ -87,7 +87,7 @@ export const bank = build("4.5", [
       ["Demand shifts right, and the rate rises.", null],
       [
         "Supply shifts left, and the rate rises.",
-        "The result is right, but the wrong curve is moving.",
+        "The result is correct, but the incorrect curve is moving.",
       ],
     ],
     "A",

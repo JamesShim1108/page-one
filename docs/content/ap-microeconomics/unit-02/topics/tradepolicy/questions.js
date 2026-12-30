@@ -77,7 +77,7 @@ export const bank = build("2.9", [
       ["The entire country, because money goes abroad", "Total surplus rises."],
       ["Home toy makers, because the price falls", null],
       [
-        "Nobody, because trade is good for a country",
+        "No one, because trade is good for a country",
         "The total rises, but not everyone’s share.",
       ],
     ],

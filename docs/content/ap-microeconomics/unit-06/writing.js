@@ -168,7 +168,7 @@ export const writingQuizzes = [
         points: [
           [
             "Both traits",
-            "Earn the point for neither, because one household’s protection takes nothing from another’s and nobody in town can be excluded.",
+            "Earn the point for neither, because one household’s protection takes nothing from another’s and no one in town can be excluded.",
           ],
         ],
         answer:

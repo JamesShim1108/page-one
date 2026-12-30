@@ -382,7 +382,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "The term is right, but Neo-Confucianism kept family duty, including filial piety, at its center.",
+        "The term is accurate, but Neo-Confucianism kept family duty, including filial piety, at its center.",
       stimulusId: "original-song-exams",
       stimulusBlocks: [excerpts.originalSongExams],
     },
@@ -411,7 +411,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Selective borrowing is right, but Japan's power had moved to warrior families who did not govern through examinations.",
+        "The reference to selective borrowing is accurate, but Japan's power had moved to warrior families who did not govern through examinations.",
       stimulusId: "original-east-asia-adaptation",
       stimulusBlocks: [excerpts.originalEastAsiaAdaptation],
     },

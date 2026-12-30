@@ -21,7 +21,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Its Port Huron Statement of 1962 spoke for students who were raised in comfort and uneasy about the world.",
-    "The Republican choice is close because young conservatives were also organizing in these years, but in another group.",
+    "The “Republican” choice is plausible because young conservatives were also organizing in these years, but in another group.",
   ),
   mc(
     "q02",
@@ -39,7 +39,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Students could put off the draft for a time, and many felt that the system was unfair.",
-    "The voting age choice is close because the vote was an issue for the young, but they wanted it lowered.",
+    "The “voting age” choice is plausible because the vote was an issue for the young, but they wanted it lowered.",
     { r: "causation" },
   ),
   mc(
@@ -58,7 +58,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "For the New Left, liberals were part of the problem.",
-    "The spending choice is close because it is a common criticism of the Great Society, but it came from the right.",
+    "The “spending” choice is plausible because it is a common criticism of the Great Society, but it came from the right.",
     { kc: ["KC-8.2.III.D"] },
   ),
   mc(
@@ -77,7 +77,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Some joined communes, and hundreds of thousands went to the Woodstock festival in 1969.",
-    "The Senate choice is close because some young people did work in politics, but the counterculture turned away from it.",
+    "The “Senate” choice is plausible because some young people did work in politics, but the counterculture turned away from it.",
     { kc: ["KC-8.3.II.B.ii"] },
   ),
   mc(
@@ -102,7 +102,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "A change outside the group is what the claim needs.",
-    "The farms choice is close because it is a good example of the new way of life, but it does not show an effect on others.",
+    "The “farms” choice is plausible because it is a good example of the new way of life, but it does not show an effect on others.",
     { kc: ["KC-8.3.II.B.ii"] },
   ),
   mc(
@@ -121,7 +121,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Students had thought that the war was ending, and then it spread to another country.",
-    "The tuition choice is close because it is about campus life, but the protest was about the war.",
+    "The “tuition” choice is plausible because it is about campus life, but the protest was about the war.",
   ),
   mc(
     "q07",
@@ -142,7 +142,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Nixon spoke of a “silent majority” that did not protest.",
-    "The within a month choice is close because the marches did put pressure on leaders, but the change was slow.",
+    "The “within a month” choice is plausible because the marches did put pressure on leaders, but the change was slow.",
     { r: "causation", kc: ["KC-8.3.II.B.ii"] },
   ),
   mc(
@@ -161,7 +161,7 @@ export const bank = topicBank("8.12", [
       ],
     ],
     "Both rejected the middle-class life of their time and looked for freedom in travel, music, and drugs.",
-    "The Progressives choice is close because they were reformers as well, but they wanted to improve society rather than to drop out of it.",
+    "The “Progressives” choice is plausible because they were reformers as well, but they wanted to improve society rather than to drop out of it.",
     { r: "comparison" },
   ),
 ]);

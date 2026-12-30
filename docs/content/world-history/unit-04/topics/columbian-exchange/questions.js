@@ -31,7 +31,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "No prior exposure is right, but the cause was the long separation of the hemispheres, not village life; the Americas had large cities.",
+        "The reference to a lack of prior exposure is accurate, but the cause was the long separation of the hemispheres, not village life; the Americas had large cities.",
     },
     {
       id: "world-4-3-q02",
@@ -191,7 +191,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Lack of exposure is right, but it resulted from the hemispheres' long separation, not diet.",
+        "The reference to lack of exposure is accurate, but it resulted from the hemispheres' long separation, not diet.",
       stimulusId: "original-disease",
       stimulusBlocks: [excerpts.originalDisease],
     },

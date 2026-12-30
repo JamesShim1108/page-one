@@ -16,7 +16,7 @@ export const bank = build("3.9", [
     "In a paper chromatogram, a spot moves 3.0 cm, and the solvent moves 7.5 cm. What is the Rf value of the spot?",
     [
       ["0.40", null],
-      ["2.5", "This divides the wrong way. Rf is never greater than 1."],
+      ["2.5", "This inverts the division. Rf is never greater than 1."],
       ["4.5", "This subtracts the distances."],
       ["0.29", "This divides by the sum of the distances."],
     ],

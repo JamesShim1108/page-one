@@ -28,7 +28,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Some northern states ended or began to end slavery, which showed that the Revolution's ideals of liberty reached some Americans.",
-    d: "The Congress choice is close because the Declaration spoke of equality, but Congress did not end slavery in 1776.",
+    d: "The “Congress” choice is plausible because the Declaration spoke of equality, but Congress did not end slavery in 1776.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "The offer was a military measure, but it showed how the war created opportunities for enslaved people to seek freedom.",
-    d: "The abolition choice is close because the offer promised freedom, but it was limited to those who left rebel owners and joined the British.",
+    d: "The “abolition” choice is plausible because the offer promised freedom, but it was limited to those who left rebel owners and joined the British.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Slavery was less central to the economy of the North, and several northern states acted on antislavery ideals, while Southern slaveholders defended the institution.",
-    d: "The reversed-pattern choice is close because both regions debated slavery, but it interchanges the actions of the two regions.",
+    d: "The “reversed-pattern” choice is plausible because both regions debated slavery, but it interchanges the actions of the two regions.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Republican motherhood connected women's work in the home to the survival of the republic, because mothers would raise citizens with civic virtue.",
-    d: "The voting choice is close because the ideal raised women's civic importance, but it did not give them political rights.",
+    d: "The “voting” choice is plausible because the ideal raised women's civic importance, but it did not give them political rights.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Women had contributed to the Revolutionary cause, Enlightenment writers stressed education, and women argued for a greater role.",
-    d: "The Constitution choice is close because it relates to citizenship, but the Constitution did not enfranchise women.",
+    d: "The “Constitution” choice is plausible because it relates to citizenship, but the Constitution did not enfranchise women.",
   },
   {
     id: "q06",
@@ -161,7 +161,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Republican motherhood gave women a recognized civic role but did not change their lack of political rights.",
-    d: "The household choice is close because women's roles were tied to the family, but the ideal supported girls' education.",
+    d: "The “household” choice is plausible because women's roles were tied to the family, but the ideal supported girls' education.",
   },
   {
     id: "q07",
@@ -188,7 +188,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "The American Revolution and the Declaration of Independence reverberated in France, Haiti, and Latin America, inspiring later independence movements.",
-    d: "The Canada choice is close because it is another British colony in North America, but Canada did not declare independence then.",
+    d: "The “Canada” choice is plausible because it is another British colony in North America, but Canada did not declare independence then.",
   },
   {
     id: "q08",
@@ -216,7 +216,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "The success of American independence and the ideals of the Declaration encouraged colonial peoples elsewhere, even though each movement had its own causes.",
-    d: "The armies choice is close because the United States had an interest in the region, but it did not send troops.",
+    d: "The “armies” choice is plausible because the United States had an interest in the region, but it did not send troops.",
   },
   {
     id: "t01",
@@ -243,7 +243,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "The Declaration of Independence opens by stating general principles about equality and rights before listing the colonists' grievances.",
-    d: "The plan-of-government choice is close because the Declaration touches on the purpose of government, but the document announces independence.",
+    d: "The “plan-of-government” choice is plausible because the Declaration touches on the purpose of government, but the document announces independence.",
     stim: excerpts.declarationEquality,
   },
   {
@@ -270,7 +270,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "The excerpt states that all men are created equal and have unalienable rights to life, liberty, and the pursuit of happiness.",
-    d: "The property choice is close because Revolutionary leaders debated property, but the excerpt speaks of equality in rights.",
+    d: "The “property” choice is plausible because Revolutionary leaders debated property, but the excerpt speaks of equality in rights.",
     stim: excerpts.declarationEquality,
   },
   {
@@ -299,7 +299,7 @@ export const bank = topicBank("3.6", [
       ],
     ],
     why: "Some northern states responded to the language of equality and liberty by ending slavery or adopting plans to end it gradually.",
-    d: "The Alien and Sedition Acts choice is close because it concerns rights and liberty, but the laws limited speech and so do not apply the excerpt's ideas.",
+    d: "The “Alien and Sedition Acts” choice is plausible because it concerns rights and liberty, but the laws limited speech and so do not apply the excerpt's ideas.",
     stim: excerpts.declarationEquality,
   },
 ]);

@@ -27,7 +27,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Northern Democrats nominated Douglas and Southern Democrats nominated Breckinridge, which divided the party's vote.",
-    d: "The united behind Douglas choice is close because Douglas was the leading Democrat, but Southern Democrats refused to support him.",
+    d: "The “united behind Douglas” choice is plausible because Douglas was the leading Democrat, but Southern Democrats refused to support him.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Lincoln carried the free states, and a divided opposition gave him a majority of the electoral vote without Southern support.",
-    d: "The popular vote choice is close because Lincoln's victory was lawful, but he won about 40 percent of the popular vote rather than a majority.",
+    d: "The “popular vote” choice is plausible because Lincoln's victory was lawful, but he won about 40 percent of the popular vote rather than a majority.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Southern leaders feared that the new administration would stop the spread of slavery and would reduce the South's place in the Union.",
-    d: "The immediate end choice is close because Lincoln opposed slavery, but he pledged not to interfere with it in the states where it existed.",
+    d: "The “immediate end” choice is plausible because Lincoln opposed slavery, but he pledged not to interfere with it in the states where it existed.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Many in the Upper South opposed secession until the president asked them to send troops against other Southern states.",
-    d: "The election of Lincoln choice is close because it caused the first states to leave, but these four remained until Lincoln called for troops.",
+    d: "The “election of Lincoln” choice is plausible because it caused the first states to leave, but these four remained until Lincoln called for troops.",
   },
   {
     id: "q05",
@@ -127,7 +127,7 @@ export const bank = topicBank("5.7", [
       ["Ohio, Indiana, Illinois, and Iowa", "Those states had abolished slavery."],
     ],
     why: "Four slave states remained loyal, and Lincoln worked to keep them because of their location and resources.",
-    d: "The Virginia, Tennessee, Arkansas, and North Carolina choice is close because they were also slave states of the Upper South, but they seceded.",
+    d: "The “Virginia, Tennessee, Arkansas, and North Carolina” choice is plausible because they were also slave states of the Upper South, but they seceded.",
   },
   {
     id: "q06",
@@ -154,7 +154,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Lincoln argued that no state could lawfully leave the Union, and Southern leaders claimed a right to secede.",
-    d: "The reversed choice is close because it names the same two views, but it gives each side the position of the other.",
+    d: "The “reversed” choice is plausible because it names the same two views, but it gives each side the position of the other.",
   },
   {
     id: "q07",
@@ -180,7 +180,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Senator Crittenden proposed amendments to protect slavery in the territories south of the line, in the hope of keeping the South in the Union.",
-    d: "The Compromise of 1850 choice is close because both plans sought to preserve the Union, but the Crittenden plan came as the Southern states were seceding.",
+    d: "The “Compromise of 1850” choice is plausible because both plans sought to preserve the Union, but the Crittenden plan came as the Southern states were seceding.",
   },
   {
     id: "q08",
@@ -206,7 +206,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "South Carolina and six other states of the Deep South formed a new government and chose Davis as president.",
-    d: "The all fifteen slave states choice is close because the Confederacy later grew to eleven states, but it began with seven and had Davis as its president.",
+    d: "The “all fifteen slave states” choice is plausible because the Confederacy later grew to eleven states, but it began with seven and had Davis as its president.",
   },
   {
     id: "t01",
@@ -231,7 +231,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Lincoln says that “in your hands . . . is the momentous issue of civil war,” and that the government “will not assail you.”",
-    d: "The declare war choice is close because the speech came as the Union broke apart, but Lincoln said that the Southerners would be the aggressors.",
+    d: "The “declare war” choice is plausible because the speech came as the Union broke apart, but Lincoln said that the Southerners would be the aggressors.",
     stim: excerpts.lincolnFirstInaugural,
   },
   {
@@ -258,7 +258,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Lincoln says, “I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists.”",
-    d: "The territories choice is close because the Republican platform did oppose the spread of slavery, but the paragraph speaks only of slavery in the states.",
+    d: "The “territories” choice is plausible because the Republican platform did oppose the spread of slavery, but the paragraph speaks only of slavery in the states.",
     stim: excerpts.lincolnFirstInaugural,
   },
   {
@@ -284,7 +284,7 @@ export const bank = topicBank("5.7", [
       ],
     ],
     why: "Seven states had already seceded when Lincoln spoke, and he denied that they had a right to do so.",
-    d: "The abolitionists choice is close because some followers of William Lloyd Garrison called for disunion, but Lincoln was answering the secession of the Southern states.",
+    d: "The “abolitionists” choice is plausible because some followers of William Lloyd Garrison called for disunion, but Lincoln was answering the secession of the Southern states.",
     stim: excerpts.lincolnFirstInaugural,
   },
 ]);

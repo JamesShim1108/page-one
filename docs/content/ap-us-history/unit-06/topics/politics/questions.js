@@ -19,7 +19,7 @@ export const bank = topicBank("6.13", [
       ["The need to win close national elections", "Both parties shared this need."],
     ],
     "Republicans wanted high tariffs to protect industry, and most Democrats wanted lower ones.",
-    "The patronage choice is close because reformers argued about it, but the dispute ran inside both parties.",
+    "The “patronage” choice is plausible because reformers argued about it, but the dispute ran inside both parties.",
     { r: "comparison", kc: ["KC-6.3.II.A"] },
   ),
   mc(
@@ -38,7 +38,7 @@ export const bank = topicBank("6.13", [
       ["ran the city without any corruption", "Graft was common."],
     ],
     "A boss could offer work, coal, or a place to live in return for votes.",
-    "The without corruption choice is close because bosses claimed to serve the people, but their methods were often corrupt.",
+    "The “without corruption” choice is plausible because bosses claimed to serve the people, but their methods were often corrupt.",
     { kc: ["KC-6.2.I.D"] },
   ),
   mc(
@@ -63,7 +63,7 @@ export const bank = topicBank("6.13", [
       ],
     ],
     "The killing of James Garfield turned public opinion against the spoils system.",
-    "The fraud choice is close because corruption was a wider concern, but the act dealt with how jobs were filled.",
+    "The “fraud” choice is plausible because corruption was a wider concern, but the act dealt with how jobs were filled.",
     { r: "causation", kc: ["KC-6.3.II.A"] },
   ),
   mc(
@@ -85,7 +85,7 @@ export const bank = topicBank("6.13", [
       ["They hoped to pay higher tariffs", "Most of them opposed high tariffs."],
     ],
     "Higher prices would make fixed debts easier to pay.",
-    "The value choice is close because it is about the money supply, but a dollar that rose in value made debts harder to pay.",
+    "The “value” choice is plausible because it is about the money supply, but a dollar that rose in value made debts harder to pay.",
   ),
   mc(
     "q05",
@@ -106,7 +106,7 @@ export const bank = topicBank("6.13", [
       ["He had supported the gold standard", "He attacked it."],
     ],
     "Many workers feared higher prices and trusted the tariff to protect their jobs.",
-    "The South and the Plains choice is close because it names regions that mattered, but he carried most of them.",
+    "The “South and the Plains” choice is plausible because it names regions that mattered, but he carried most of them.",
     { r: "causation" },
   ),
   mc(
@@ -122,7 +122,7 @@ export const bank = topicBank("6.13", [
       ["The People’s Party was formed in Omaha in 1892", "This shows only how it began."],
     ],
     "The Sixteenth and Seventeenth Amendments were added in 1913.",
-    "The railroads choice is close because it was a demand in the platform, but it never became law.",
+    "The “railroads” choice is plausible because it was a demand in the platform, but it never became law.",
   ),
   mc(
     "q07",
@@ -140,7 +140,7 @@ export const bank = topicBank("6.13", [
       ["had never held a public office", "He had been a state senator."],
     ],
     "He drew a line between stealing and taking an opportunity, and he put himself on the good side of it.",
-    "The end corruption choice is close because he did criticize outright theft, but he did so to excuse his own profits.",
+    "The “end corruption” choice is plausible because he did criticize outright theft, but he did so to excuse his own profits.",
     { kc: ["KC-6.2.I.D"] },
   ),
   mc(
@@ -156,7 +156,7 @@ export const bank = topicBank("6.13", [
       ["the reform of the slaughterhouses in Chicago", "This came after 1900."],
     ],
     "Republicans reminded Northern voters that Democrats had been the party of secession.",
-    "The war with Spain choice is close because it is about a war, but the memory was of the 1860s.",
+    "The “war with Spain” choice is plausible because it is about a war, but the memory was of the 1860s.",
     { kc: ["KC-6.3.II.A"] },
   ),
   mc(
@@ -181,7 +181,7 @@ export const bank = topicBank("6.13", [
       ],
     ],
     "They write that “the fruits of the toil of millions are boldly stolen” to build fortunes for a few.",
-    "The two major parties choice is close because the parties are named in the excerpt, but the authors attack them.",
+    "The “two major parties” choice is plausible because the parties are named in the excerpt, but the authors attack them.",
     T,
   ),
   mc(
@@ -203,7 +203,7 @@ export const bank = topicBank("6.13", [
       ],
     ],
     "A new party needed more votes than farmers alone could give.",
-    "The cause choice is close because farmers and workers did have different interests, but the platform tries to unite them.",
+    "The “cause” choice is plausible because farmers and workers did have different interests, but the platform tries to unite them.",
     T,
   ),
   mc(
@@ -225,7 +225,7 @@ export const bank = topicBank("6.13", [
       ],
     ],
     "Hard times on the farm after 1870 turned the Alliances into a political party.",
-    "The money supply choice is close because money was a main concern of the authors, but the debate had not ended.",
+    "The “money supply” choice is plausible because money was a main concern of the authors, but the debate had not ended.",
     { ...T, r: "causation" },
   ),
 ]);

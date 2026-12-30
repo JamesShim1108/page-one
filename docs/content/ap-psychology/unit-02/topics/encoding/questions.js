@@ -21,7 +21,7 @@ export const bank = build("2.4", [
       ["Chunking", "He is not combining several items into one unit."],
       ["An acronym", "He is not making a word from first letters."],
       ["The method of loci", null],
-      ["Maintenance rehearsal", "He is not repeating the list over and over."],
+      ["Maintenance rehearsal", "He is not repeating the list repeatedly."],
     ],
     "A",
     "The method of loci places each item at a spot along a familiar route.",
@@ -59,7 +59,7 @@ export const bank = build("2.4", [
     [
       ["The primacy effect", "This is better memory for the first items."],
       ["The spacing effect", "This concerns spreading practice over time."],
-      ["The method of loci", "Nobody tied the names to places."],
+      ["The method of loci", "No one tied the names to places."],
       ["The recency effect", null],
     ],
     "A",
@@ -111,7 +111,7 @@ export const bank = build("2.4", [
       ],
     ],
     "A",
-    "The groups differed by only 3 points right after studying and by 26 points two weeks later.",
+    "The groups differed by only 3 points immediately after studying and by 26 points two weeks later.",
     "Read both columns. The advantage of one session is small and does not last.",
     spacing,
   ),
@@ -199,11 +199,11 @@ export const bank = build("2.4", [
         "This appeals to authority and gives no evidence.",
       ],
       [
-        "Cramming never works, because nobody can learn anything in one session.",
+        "Cramming never works, because no one can learn anything in one session.",
         "People do learn in one session. The problem is how much they keep.",
       ],
       [
-        "Recall right after studying is misleading, because it fades quickly after cramming.",
+        "Recall immediately after studying is misleading, because it fades quickly after cramming.",
         null,
       ],
       [

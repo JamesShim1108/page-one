@@ -137,11 +137,17 @@ export const bank = build("7.6", [
     "hard",
     "The plant installs both devices, and its owner says, “Now our plant does not affect the climate.” What do the data show?",
     [
-      ["The owner is wrong, because CO₂ has not changed.", null],
-      ["The owner is right, because the smoke is clear.", "Carbon dioxide has no color."],
-      ["The owner is wrong, because particulates rose.", "They fell with both devices."],
+      ["The owner is incorrect, because CO₂ has not changed.", null],
       [
-        "The owner is right, because SO₂ has fallen.",
+        "The owner is correct, because the smoke is clear.",
+        "Carbon dioxide has no color.",
+      ],
+      [
+        "The owner is incorrect, because particulates rose.",
+        "They fell with both devices.",
+      ],
+      [
+        "The owner is correct, because SO₂ has fallen.",
         "SO₂ causes acid rain and is not the primary cause of warming.",
       ],
     ],

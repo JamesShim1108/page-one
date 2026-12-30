@@ -37,10 +37,10 @@ export const bank = {
         "7π/6 is π/6 past π, so its terminal ray is in Quadrant III, where sine is negative. sin(7π/6) = −sin(π/6) = −1/2.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "The size is right, but sine is negative in Quadrant III.",
+        "The size is correct, but sine is negative in Quadrant III.",
         "Quadrant III, related to π/6: −1/2.",
         "−√3/2 is cos(7π/6), the x-coordinate.",
-        "√3/2 is cos(π/6), with neither the right function nor the right sign.",
+        "√3/2 is cos(π/6), with neither the right function nor the correct sign.",
       ],
       nearMissIndex: 2,
       distinguisher: "For angles related to π/6, sine is 1/2 in size and cosine is √3/2.",
@@ -59,7 +59,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
         "Quadrant II gives a negative x-coordinate of size √2/2.",
-        "The size is right, but the x-coordinate is negative in Quadrant II.",
+        "The size is correct, but the x-coordinate is negative in Quadrant II.",
         "1/2 corresponds to multiples of π/6 and π/3, not π/4.",
         "√3/2 corresponds to multiples of π/6, not π/4.",
       ],
@@ -167,13 +167,13 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The size √3/2 is right, but 5π/3 is in Quadrant IV, where P is below the x-axis and the sine is negative.",
+        "The size √3/2 is correct, but 5π/3 is in Quadrant IV, where P is below the x-axis and the sine is negative.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
         "The same acute angle gives the same size, but the quadrant decides the sign.",
         "1/2 is the size of cos(5π/3), not sin(5π/3).",
         "Quadrant IV makes the y-coordinate negative.",
-        "−1/2 has the right sign but belongs to angles related to π/6.",
+        "−1/2 has the correct sign but belongs to angles related to π/6.",
       ],
       nearMissIndex: 0,
       distinguisher: "Reference values give the size; quadrants give the sign.",

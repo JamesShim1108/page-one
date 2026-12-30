@@ -458,7 +458,7 @@ export const items = [
   choice("022", "nonlinear-equations", "medium", {
     stem: "y = x² − 4x + 1\ny = −2\n\nIf (x, y) is a solution to the given system of equations, which could be the value of x?",
     options: [
-      ["−3", "This has the wrong sign; x² − 4x + 3 factors as (x − 1)(x − 3)."],
+      ["−3", "This has the incorrect sign; x² − 4x + 3 factors as (x − 1)(x − 3)."],
       ["−2", "This is the value of y, not x."],
       ["2", "This is the x-value of the parabola’s vertex, where y = −3."],
       ["3", null],

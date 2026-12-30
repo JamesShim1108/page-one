@@ -300,7 +300,7 @@ export const items = [
       ],
       ["She repeats her gestures with more energy.", null],
     ],
-    "She points from the sky to eyes again and again, gets up on her knees, wrings her hands, and nods “violently.” Her gestures grow stronger as she keeps trying.",
+    "She points from the sky to eyes repeatedly, gets up on her knees, wrings her hands, and nods “violently.” Her gestures grow stronger as she keeps trying.",
   ),
   item(
     "013",

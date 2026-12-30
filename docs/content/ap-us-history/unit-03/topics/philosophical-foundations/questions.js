@@ -27,7 +27,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Enlightenment writers argued that people should be judged by their abilities and reason and that government should serve the people.",
-    d: "The Parliament choice is close because it sounds like a traditional view of authority, but the Enlightenment encouraged questioning such claims.",
+    d: "The “Parliament” choice is plausible because it sounds like a traditional view of authority, but the Enlightenment encouraged questioning such claims.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Locke's idea that governments exist to protect natural rights, and that people may resist a government that violates them, was widely read in the colonies.",
-    d: "The divine-right choice is close because many Europeans believed it, but Locke argued against it.",
+    d: "The “divine-right” choice is plausible because many Europeans believed it, but Locke argued against it.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Many ministers preached that Americans were blessed with liberty, and religious dissent had taught colonists to question authority.",
-    d: "The Church of England choice is close because it was the established church in some colonies, but many colonists belonged to other churches.",
+    d: "The “Church of England” choice is plausible because it was the established church in some colonies, but many colonists belonged to other churches.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "A republic places power in the people and their representatives, rather than in a monarch or a hereditary aristocracy.",
-    d: "The direct-democracy choice is close because both rely on the people, but a republic works through representatives.",
+    d: "The “direct-democracy” choice is plausible because both rely on the people, but a republic works through representatives.",
   },
   {
     id: "q05",
@@ -132,7 +132,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Colonists who feared that power tends to corrupt liberty saw new taxes and controls as signs of a design against their freedom.",
-    d: "The landowner choice is close because property mattered in colonial politics, but the republican concern was power without consent.",
+    d: "The “landowner” choice is plausible because property mattered in colonial politics, but the republican concern was power without consent.",
   },
   {
     id: "q06",
@@ -158,7 +158,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Paine's pamphlet, published in January 1776, was widely read and helped turn many colonists toward independence.",
-    d: "The petition choice is close because many colonists still hoped for reconciliation, but Paine argued against it.",
+    d: "The “petition” choice is plausible because many colonists still hoped for reconciliation, but Paine argued against it.",
   },
   {
     id: "q07",
@@ -184,7 +184,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "The Declaration stated that people have unalienable rights, that governments rest on consent, and that people may change a government that violates those rights.",
-    d: "The national-government choice is close because the nation later needed one, but the Declaration only declared independence.",
+    d: "The “national-government” choice is plausible because the nation later needed one, but the Declaration only declared independence.",
   },
   {
     id: "q08",
@@ -211,7 +211,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "The Declaration's ideals shaped Americans' understanding of the nation's founding principles and gave reformers language to use.",
-    d: "The courts choice is close because the Declaration is a founding document, but the Constitution created the structure of government.",
+    d: "The “courts” choice is plausible because the Declaration is a founding document, but the Constitution created the structure of government.",
   },
   {
     id: "t01",
@@ -237,7 +237,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Paine wrote in plain language for ordinary colonists, and his pamphlet argued against reconciliation with Britain.",
-    d: "The Parliament choice is close because the excerpt criticizes British rule, but the intended readers were colonists.",
+    d: "The “Parliament” choice is plausible because the excerpt criticizes British rule, but the intended readers were colonists.",
     stim: excerpts.paineDistance,
   },
   {
@@ -264,7 +264,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Paine argues that distance and ignorance make British government of the colonies impractical and absurd.",
-    d: "The protection choice is close because Paine mentions small islands needing protection, but he uses the point to say a continent should not be ruled by an island.",
+    d: "The “protection” choice is plausible because Paine mentions small islands needing protection, but he uses the point to say a continent should not be ruled by an island.",
     stim: excerpts.paineDistance,
   },
   {
@@ -291,7 +291,7 @@ export const bank = topicBank("3.4", [
       ],
     ],
     why: "Paine argues that delay and distance make British government impractical, and evidence of slow communication supports this claim.",
-    d: "The Commons choice is close because it concerns representation, but it did not happen and would weaken Paine's case.",
+    d: "The “Commons” choice is plausible because it concerns representation, but it did not happen and would weaken Paine's case.",
     stim: excerpts.paineDistance,
   },
 ]);

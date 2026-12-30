@@ -138,7 +138,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Display of wealth is right, but neither Shah Jahan nor Louis XIV shared power with an assembly.",
+        "The reference to display of wealth is accurate, but neither Shah Jahan nor Louis XIV shared power with an assembly.",
     },
     {
       id: "world-3-2-q06",
@@ -252,7 +252,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "The devshirme is right, but it took Christian boys and excluded the purchase of office by nobles.",
+        "The devshirme is accurate, but it took Christian boys and excluded the purchase of office by nobles.",
       stimulusId: "busbecq-merit",
       stimulusBlocks: [excerpts.busbecqMerit],
     },
@@ -371,7 +371,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Global flows are right, but silver moved into China; China paid with goods such as silk and porcelain.",
+        "The reference to global flows is accurate, but silver moved into China; China paid with goods such as silk and porcelain.",
       stimulusId: "original-tax-systems",
       stimulusBlocks: [excerpts.originalTaxes],
     },
@@ -580,7 +580,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Resistance is right, but the English conflict was led by Parliament and its supporters, not the Catholic Church.",
+        "The reference to resistance is accurate, but the English conflict was led by Parliament and its supporters, not the Catholic Church.",
       stimulusId: "original-divine-right",
       stimulusBlocks: [excerpts.originalDivineRight],
     },
@@ -609,7 +609,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Authority is right, but Askia Muhammad supported Timbuktu's scholars rather than rejecting them.",
+        "The reference to authority is accurate, but Askia Muhammad supported Timbuktu's scholars rather than rejecting them.",
       stimulusId: "original-songhai-islam",
       stimulusBlocks: [excerpts.originalSongaiIslam],
     },

@@ -31,7 +31,7 @@ export const bank = build("3.4", [
       ["The output of the current year", "Actual output can be above or below LRAS."],
       [
         "The highest output ever reached",
-        "An economy can go above its potential for a while.",
+        "An economy can go above its potential for a time.",
       ],
       ["The output at which prices are lowest", "LRAS does not depend on prices."],
       ["The output at full employment", null],
@@ -133,7 +133,7 @@ export const bank = build("3.4", [
     "hard",
     "Output is above full employment this year. Does this mean that LRAS was drawn incorrectly?",
     [
-      ["No, because people can work overtime for a while.", null],
+      ["No, because people can work overtime for a time.", null],
       [
         "Yes, because LRAS moves to wherever output is.",
         "LRAS moves only when capacity changes.",
@@ -145,7 +145,7 @@ export const bank = build("3.4", [
       ["Yes, because output can never be to the right of LRAS.", "It can, for a time."],
     ],
     "D",
-    "LRAS is what an economy can keep up. Long hours and skipped repairs can push output past it, but not for good.",
+    "LRAS is what an economy can keep up. Long hours and skipped repairs can push output past it, but not permanently.",
     "Is LRAS a wall, or a level that can be kept up?",
   ),
 ]);

@@ -169,7 +169,7 @@ export const bank = build("4.3", [
         "There are 12 H atoms in each box.",
       ],
       [
-        "Nothing is wrong, because the numbers match the coefficients of the equation.",
+        "There is no error, because the numbers match the coefficients of the equation.",
         "The “after” box has 12 O atoms, but the “before” box has only 8.",
       ],
     ],

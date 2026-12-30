@@ -94,7 +94,7 @@ export const bank = build("4.5", [
       ["4π", "This is dV/dh at h = 4. Divide dV/dt by it."],
       ["2/π", null],
       ["1/(2π)", "This omits the 8 cubic feet per minute at the end: 8/(4π)."],
-      ["π/2", "This divides by the wrong number. Solve 8 = 4π · dh/dt."],
+      ["π/2", "This divides by the incorrect number. Solve 8 = 4π · dh/dt."],
     ],
     "C",
     "dV/dt = (π/4)h² · dh/dt. At h = 4, 8 = 4π · dh/dt, so dh/dt = 2/π.",

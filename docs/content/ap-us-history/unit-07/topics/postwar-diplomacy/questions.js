@@ -24,7 +24,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "It made about half of the world’s goods and was the only nation with the atomic bomb.",
-    "The fewer soldiers choice is close because American losses were small next to those of the Soviet Union, but this alone does not explain its power.",
+    "The “fewer soldiers” choice is plausible because American losses were small next to those of the Soviet Union, but this alone does not explain its power.",
     { r: "causation" },
   ),
   mc(
@@ -43,7 +43,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "The United States joined at once, with a permanent seat on the Security Council.",
-    "The national governments choice is close because critics feared this, but the UN leaves its members independent.",
+    "The “national governments” choice is plausible because critics feared this, but the UN leaves its members independent.",
   ),
   mc(
     "q03",
@@ -64,7 +64,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "The vote in 1945 was 89 to 2.",
-    "The refused choice is close because it is true of the League, but the lesson that many drew from the 1930s was to take part.",
+    "The “refused” choice is plausible because it is true of the League, but the lesson that many drew from the 1930s was to take part.",
     { r: "comparison" },
   ),
   mc(
@@ -89,7 +89,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "Stalin also promised free elections in Poland, and he did not keep his word.",
-    "The Soviet Union choice is close because its part in the war was discussed, but it agreed to enter the war against Japan.",
+    "The “Soviet Union” choice is plausible because its part in the war was discussed, but it agreed to enter the war against Japan.",
   ),
   mc(
     "q05",
@@ -107,7 +107,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "Soviet armies held the region, and Stalin wanted friendly governments on his border.",
-    "The trial choice is close because the Allies did have to agree on it, but it was one of the things that they did together.",
+    "The “trial” choice is plausible because the Allies did have to agree on it, but it was one of the things that they did together.",
     { r: "causation" },
   ),
   mc(
@@ -123,7 +123,7 @@ export const bank = topicBank("7.14", [
       ["return nations to the high tariffs of 1930", "They aimed at more trade."],
     ],
     "The International Monetary Fund and the World Bank came out of the meeting, and the dollar was at the center.",
-    "The high tariffs choice is close because the memory of 1930 was on everyone’s mind, but as a mistake to avoid.",
+    "The “high tariffs” choice is plausible because the memory of 1930 was on everyone’s mind, but as a mistake to avoid.",
   ),
   mc(
     "q07",
@@ -144,7 +144,7 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "The nation helped to write a new constitution for Japan and to govern part of Germany.",
-    "The came home choice is close because most soldiers did leave, but the claim is about those who stayed.",
+    "The “came home” choice is plausible because most soldiers did leave, but the claim is about those who stayed.",
   ),
   mc(
     "q08",
@@ -162,6 +162,6 @@ export const bank = topicBank("7.14", [
       ],
     ],
     "After 1919, the Senate had turned down such a role.",
-    "The winning side choice is close because it was a source of influence, but it does not separate the two years.",
+    "The “winning side” choice is plausible because it was a source of influence, but it does not separate the two years.",
   ),
 ]);

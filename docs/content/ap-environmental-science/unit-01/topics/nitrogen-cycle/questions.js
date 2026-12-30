@@ -65,7 +65,7 @@ export const bank = build("1.5", [
       ["Ammonification", null],
       [
         "Assimilation",
-        "Plants could go on taking up the nitrogen that is still in the soil for a while.",
+        "Plants could go on taking up the nitrogen that is still in the soil for a time.",
       ],
       ["Denitrification", "Denitrifying bacteria could go on until the nitrate ran out."],
     ],

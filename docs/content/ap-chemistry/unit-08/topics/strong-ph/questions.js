@@ -110,7 +110,7 @@ export const bank = build("8.2", [
     "dilute",
     6,
     "hard",
-    "A student calculates that 1.0 × 10⁻⁹ M HCl has a pH of 9.00. Why can this not be right?",
+    "A student calculates that 1.0 × 10⁻⁹ M HCl has a pH of 9.00. Why can this not be correct?",
     [
       ["Water itself gives more H₃O⁺ than this acid does.", null],
       ["The pH of an acid is always 1.", "It depends on the concentration."],

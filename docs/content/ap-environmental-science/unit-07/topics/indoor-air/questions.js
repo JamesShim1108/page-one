@@ -104,7 +104,7 @@ export const bank = build("7.5", [
       ],
       [
         "Home 2: install a pipe that vents gas from under the floor",
-        "The fix is right, but this home is below 4 pCi/L.",
+        "The fix is correct, but this home is below 4 pCi/L.",
       ],
     ],
     "A",

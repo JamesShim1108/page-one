@@ -22,7 +22,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "She showed how chemicals such as DDT built up in animals and in people.",
-    "The nuclear choice is close because fallout from bomb tests had also raised fears, but her subject was farm chemicals.",
+    "The “nuclear” choice is plausible because fallout from bomb tests had also raised fears, but her subject was farm chemicals.",
     { kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -44,7 +44,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "In 1969, oil covered beaches in Santa Barbara, and a river in Cleveland caught fire.",
-    "The factory owners choice is close because some companies did prefer one national rule to fifty state rules, but the push came from the public.",
+    "The “factory owners” choice is plausible because some companies did prefer one national rule to fifty state rules, but the push came from the public.",
     { r: "causation", kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -63,7 +63,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "The first movement had worried about running out of forests, and the later one about poisoned air and water.",
-    "The national parks choice is close because it is a real link between the two, but the question asks for a difference.",
+    "The “national parks” choice is plausible because it is a real link between the two, but the question asks for a difference.",
     { r: "comparison", kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -82,7 +82,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "The price of oil increased about four times, and drivers waited in long lines.",
-    "The Iran choice is close because the revolution in Iran did cause a second oil shock, but this was six years later.",
+    "The “Iran” choice is plausible because the revolution in Iran did cause a second oil shock, but this was six years later.",
   ),
   mc(
     "q05",
@@ -100,7 +100,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "President Carter called the energy problem “the moral equivalent of war.”",
-    "The highways choice is close because Congress did set a national speed limit of 55 miles an hour, but the roads were not closed.",
+    "The “highways” choice is plausible because Congress did set a national speed limit of 55 miles an hour, but the roads were not closed.",
     { r: "causation" },
   ),
   mc(
@@ -119,7 +119,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "Both the economy and the Cold War gave presidents a reason to care about the region.",
-    "The Good Neighbor choice is close because it is a policy toward a region, but it was another region and another time.",
+    "The “Good Neighbor” choice is plausible because it is a policy toward a region, but it was another region and another time.",
   ),
   mc(
     "q07",
@@ -143,7 +143,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "The vote and the signature together show support from both sides.",
-    "The Earth Day choice is close because it shows how popular the cause was, but it does not mention either party.",
+    "The “Earth Day” choice is plausible because it shows how popular the cause was, but it does not mention either party.",
     { kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -165,7 +165,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "The mix of rising prices and slow growth was called stagflation.",
-    "The factories choice is close because the crisis did change the car business, but foreign makers gained the most.",
+    "The “factories” choice is plausible because the crisis did change the car business, but foreign makers gained the most.",
     { r: "causation" },
   ),
   mc(
@@ -190,7 +190,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "He speaks of “a debt to nature” that “is being called.”",
-    "The always been free choice is close because he says that people think this way, but he goes on to correct them.",
+    "The “always been free” choice is plausible because he says that people think this way, but he goes on to correct them.",
     { ...T, kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -206,7 +206,7 @@ export const bank = topicBank("8.13", [
       ["The closing of the national parks to save money", "The parks were not closed."],
     ],
     "The first Earth Day occurred three months after the speech.",
-    "The cars choice is close because cars were a primary cause of smog, but there were more of them each year.",
+    "The “cars” choice is plausible because cars were a primary cause of smog, but there were more of them each year.",
     { ...T, kc: ["KC-8.2.II.D"] },
   ),
   mc(
@@ -225,7 +225,7 @@ export const bank = topicBank("8.13", [
       ],
     ],
     "The Environmental Protection Agency began its work in December 1970.",
-    "The amendment choice is close because Nixon did speak of clean air as a “birthright,” but the change was made through laws.",
+    "The “amendment” choice is plausible because Nixon did speak of clean air as a “birthright,” but the change was made through laws.",
     { ...T, r: "causation", kc: ["KC-8.2.II.D"] },
   ),
 ]);

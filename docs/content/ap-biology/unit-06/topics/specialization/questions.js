@@ -54,7 +54,7 @@ export const bank = build("6.6", [
     [
       ["Before or after the gene, and even far away", null],
       [
-        "Only right next to the start codon of a gene",
+        "Only directly adjacent to the start codon of a gene",
         "It can be a long way from the gene.",
       ],
       ["On the tRNA", "It is not RNA."],

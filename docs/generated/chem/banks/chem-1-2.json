@@ -523,10 +523,10 @@
       "skill": "argumentation",
       "prompt": "A student says that the average atomic mass of bromine, 79.90 amu, shows that most bromine atoms have a mass of 80 amu. The spectrum has peaks at 79 amu (51%) and 81 amu (49%). Which response is best?",
       "choices": [
-        "The student is right, because the average rounds to 80.",
-        "The student is wrong, because the average should be 160.",
-        "The student is right, because the two peaks combine into one at 80.",
-        "The student is wrong, because no bromine atoms have a mass of 80. The average falls between two isotopes."
+        "The student is correct, because the average rounds to 80.",
+        "The student is incorrect, because the average should be 160.",
+        "The student is correct, because the two peaks combine into one at 80.",
+        "The student is incorrect, because no bromine atoms have a mass of 80. The average falls between two isotopes."
       ],
       "correctAnswer": 3,
       "explanation": "About half of the atoms are near 79 and half near 81. The average is near 80 even though no atom has that mass.",

@@ -130,7 +130,7 @@ export const bank = build("1.5", [
         "Group averages do not describe every student.",
       ],
       [
-        "Staying awake erases memories for good",
+        "Staying awake erases memories permanently",
         "The awake group still recalled 21 words on average.",
       ],
       [

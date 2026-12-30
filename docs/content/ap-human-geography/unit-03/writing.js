@@ -160,11 +160,11 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for stating that a pidgin is a simple mix that is nobody’s first language, and a creole is a mix that people grow up speaking.",
+            "Earn the point for stating that a pidgin is a simple mix that is no one’s first language, and a creole is a mix that people grow up speaking.",
           ],
         ],
         answer:
-          "A pidgin is a simple mix of languages that people use for trade, and nobody grows up with it. A creole is a mixed language that has become the first language of a community.",
+          "A pidgin is a simple mix of languages that people use for trade, and no one grows up with it. A creole is a mixed language that has become the first language of a community.",
         review: ["3.5", "new-languages", "When languages meet"],
       },
       {

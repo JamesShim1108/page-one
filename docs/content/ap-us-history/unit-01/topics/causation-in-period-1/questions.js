@@ -114,7 +114,7 @@ export const bank = topicBank("1.7", [
       ],
     ],
     why: "Population loss created labor shortages, which led colonists and the Crown to rely more heavily on enslaved Africans.",
-    d: "The near miss uses the right events but reverses their order, which changes the causal story.",
+    d: "The closest incorrect choice uses the right events but reverses their order, which changes the causal story.",
   },
   {
     id: "q05",
@@ -253,7 +253,7 @@ export const bank = topicBank("1.7", [
       ],
     ],
     why: "Interpretation A emphasizes epidemics, and Interpretation B emphasizes Native allies who acted for their own reasons.",
-    d: "Weapons appear in neither passage as the primary cause, so the near miss misstates both arguments.",
+    d: "Weapons appear in neither passage as the primary cause, so the closest incorrect choice misstates both arguments.",
     stim: [excerpts.originalConquestDisease, excerpts.originalConquestAllies],
   },
   {

@@ -160,7 +160,7 @@ export const bank = topicBank("2.5", [
       ],
     ],
     why: "Pueblo communities rose together, killed hundreds of colonists and priests, and expelled the Spanish until their return in 1692 and 1693.",
-    d: "The near miss exaggerates the revolt's permanence, since the Spanish returned and kept New Mexico.",
+    d: "The closest incorrect choice exaggerates the revolt's permanence, since the Spanish returned and kept New Mexico.",
   },
   {
     id: "q07",
@@ -239,7 +239,7 @@ export const bank = topicBank("2.5", [
       ],
     ],
     why: "The author, Mary Rowlandson, was a colonist who lived in Lancaster, and she describes the attack from the viewpoint of a victim.",
-    d: "The neutral-report choice is close because the passage records events, but its language shows a personal and hostile point of view.",
+    d: "The “neutral-report” choice is plausible because the passage records events, but its language shows a personal and hostile point of view.",
     stim: excerpts.rowlandsonLancaster,
   },
   {

@@ -22,7 +22,7 @@ export const bank = build("3.4", [
     "easy",
     "A style begins in New York, then appears in Chicago and Los Angeles, and later in small towns. Which type is this?",
     [
-      ["Relocation", "Nobody had to move."],
+      ["Relocation", "No one had to move."],
       ["Contagious", "It skipped the small places near New York."],
       ["Stimulus", "The style did not change."],
       ["Hierarchical", null],
@@ -102,7 +102,7 @@ export const bank = build("3.4", [
     [
       [
         "Relocation, and then stimulus",
-        "Nobody moved, and nothing says that the form changed.",
+        "No one moved, and nothing says that the form changed.",
       ],
       ["Contagious, and then reverse hierarchical", null],
       ["Hierarchical, and then relocation", "It did not begin at the top."],

@@ -119,7 +119,7 @@ export const bank = build("3.5", [
     ],
     "B",
     "When the electrons cannot leave, the entire chain backs up, and the gradient fades.",
-    "What happens to a line when nobody can get out at the end?",
+    "What happens to a line when no one can get out at the end?",
   ),
   question(
     "chain",
@@ -149,16 +149,16 @@ export const bank = build("3.5", [
     "A student says, “Plants do not need mitochondria, because their chloroplasts make ATP.” What is the best response?",
     [
       [
-        "The student is right, because plant cells have no mitochondria.",
+        "The student is correct, because plant cells have no mitochondria.",
         "They have both organelles.",
       ],
-      ["The student is wrong, because that ATP is spent on sugar.", null],
+      ["The student is incorrect, because that ATP is spent on sugar.", null],
       [
-        "The student is right, except for plants that live in the dark.",
+        "The student is correct, except for plants that live in the dark.",
         "All plants carry out respiration all the time.",
       ],
       [
-        "The student is wrong, because chloroplasts do not make any ATP.",
+        "The student is incorrect, because chloroplasts do not make any ATP.",
         "They do make it, in the light reactions.",
       ],
     ],

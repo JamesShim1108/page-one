@@ -36,7 +36,7 @@ export const bank = build("3.3", [
     [
       ["Placemaking", null],
       ["Colonialism", "No outside power is taking control."],
-      ["Relocation diffusion", "Nobody has moved."],
+      ["Relocation diffusion", "No one has moved."],
       ["Ethnocentrism", "They are not judging another culture."],
     ],
     "B",
@@ -89,7 +89,7 @@ export const bank = build("3.3", [
     "medium",
     "At the scale of the world, a map shows a country as Buddhist. At a local scale, it shows many Muslim and Hindu villages. What does this demonstrate?",
     [
-      ["One of the two maps must be wrong.", "Both can be right."],
+      ["One of the two maps must be incorrect.", "Both can be correct."],
       ["The pattern depends on the scale of the map.", null],
       [
         "The religion of the country changes from day to day.",

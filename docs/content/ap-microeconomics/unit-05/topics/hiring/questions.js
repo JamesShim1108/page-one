@@ -120,7 +120,7 @@ export const bank = build("5.3", [
     "taker",
     3,
     "medium",
-    "The only cable company in a city hires janitors in a market with thousands of employers. Which of the following statements is right?",
+    "The only cable company in a city hires janitors in a market with thousands of employers. Which of the following statements is correct?",
     [
       [
         "It is a wage maker, because it is a monopoly.",
@@ -150,7 +150,7 @@ export const bank = build("5.3", [
         "Hire fewer workers, because MRP falls with each one",
         "Falling is acceptable as long as it is above the wage.",
       ],
-      ["Raise the wage to $90", "Nobody asks it to pay more than the market wage."],
+      ["Raise the wage to $90", "No one asks it to pay more than the market wage."],
       ["Hire more workers, because MRP is above the wage", null],
       [
         "Keep the number that it has, because it earns $20 on the last one",

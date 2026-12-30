@@ -141,7 +141,7 @@ export const bank = {
         "A transformation of an exponential function can model the data.",
         "The data cannot be modeled by any exponential function.",
         "A linear model is appropriate, because the plot becomes linear.",
-        "The semi-log plot must be wrong, because exponential data are always linear on it.",
+        "The semi-log plot must be incorrect, because exponential data are always linear on it.",
       ],
       correctAnswer: 0,
       explanation:

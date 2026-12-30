@@ -125,18 +125,21 @@ export const bank = build("1.3", [
     "A student says, “Fats must be polymers, because they are large and are made by dehydration synthesis.” What is the best response?",
     [
       [
-        "The student is right, because every very large molecule in a cell is a polymer.",
+        "The student is correct, because every very large molecule in a cell is a polymer.",
         "Size alone does not make a polymer.",
       ],
       [
-        "The student is wrong, because fats are made by hydrolysis.",
+        "The student is incorrect, because fats are made by hydrolysis.",
         "Fatty acids are joined to glycerol by dehydration synthesis.",
       ],
       [
-        "The student is right, because glycerol repeats along the chain.",
+        "The student is correct, because glycerol repeats along the chain.",
         "A fat has one glycerol.",
       ],
-      ["The student is wrong, because a fat has no repeating chain of monomers.", null],
+      [
+        "The student is incorrect, because a fat has no repeating chain of monomers.",
+        null,
+      ],
     ],
     "B",
     "The reaction is the right one, but a polymer needs a repeating unit, and a fat has one glycerol and up to three fatty acids.",

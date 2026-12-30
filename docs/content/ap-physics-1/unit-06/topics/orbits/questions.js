@@ -145,7 +145,7 @@ export const bank = build("6.6", [
       ["K = 4 × 10⁹ J and E = −4 × 10⁹ J", null],
       [
         "K = 4 × 10⁹ J and E = 4 × 10⁹ J",
-        "The first part is right. Add U with its sign.",
+        "The first part is correct. Add U with its sign.",
       ],
       ["K = −4 × 10⁹ J and E = −12 × 10⁹ J", "Kinetic energy is never negative."],
       ["K = 8 × 10⁹ J and E = 0", "This is the case of escape, not of a circular orbit."],

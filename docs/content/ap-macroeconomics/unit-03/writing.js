@@ -176,7 +176,7 @@ export const writingQuizzes = [
         ],
         answer:
           "As people lose income, they pay less tax. Their disposable income falls by less than their pay does, so consumption and AD fall by less.",
-        review: ["3.9", "how", "Nobody has to decide"],
+        review: ["3.9", "how", "No one has to decide"],
       },
       {
         id: "d1",
@@ -192,7 +192,7 @@ export const writingQuizzes = [
     alternate:
       "In (c), unemployment benefits work as well: more people receive them when jobs are lost, so consumption is held up.",
     errors: [
-      "Shifting LRAS. The drought lasts one year, so the country’s capacity does not change for good.",
+      "Shifting LRAS. The drought lasts one year, so the country’s capacity does not change permanently.",
       "Shifting AD in (a) because “food is a consumer good.” The shock is to costs.",
       "Stating in (b) that inflation always comes with more output. That is true for a shift of AD only.",
     ],

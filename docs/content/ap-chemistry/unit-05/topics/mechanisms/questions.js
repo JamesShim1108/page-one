@@ -120,7 +120,7 @@ export const bank = build("5.7", [
       ],
       ["It must have only one step.", "This does not follow."],
       ["It agrees with the evidence so far.", null],
-      ["It must be wrong if it has an intermediate.", "Most mechanisms have one."],
+      ["It must be incorrect if it has an intermediate.", "Most mechanisms have one."],
     ],
     "A",
     "Data can rule out a mechanism, but agreement does not prove one.",

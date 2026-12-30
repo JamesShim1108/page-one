@@ -99,8 +99,11 @@ export const bank = build("3.1", [
     "medium",
     "The active site of an enzyme has several negatively charged R groups. Which substrate is most likely to bind there?",
     [
-      ["One with a positive charge in the right place", null],
-      ["One with a negative charge in the right place", "Like charges repel each other."],
+      ["One with a positive charge in the correct place", null],
+      [
+        "One with a negative charge in the correct place",
+        "Like charges repel each other.",
+      ],
       ["One that is entirely nonpolar", "It would not be drawn to a charged site."],
       ["One that is much larger than the site", "It would not fit."],
     ],

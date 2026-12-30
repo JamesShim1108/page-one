@@ -140,19 +140,19 @@ export const bank = build("1.2", [
     "A student says that the average atomic mass of bromine, 79.90 amu, shows that most bromine atoms have a mass of 80 amu. The spectrum has peaks at 79 amu (51%) and 81 amu (49%). Which response is best?",
     [
       [
-        "The student is right, because the average rounds to 80.",
+        "The student is correct, because the average rounds to 80.",
         "The spectrum has no peak at 80.",
       ],
       [
-        "The student is wrong, because the average should be 160.",
+        "The student is incorrect, because the average should be 160.",
         "Averages lie between the masses, so 160 is not possible.",
       ],
       [
-        "The student is right, because the two peaks combine into one at 80.",
+        "The student is correct, because the two peaks combine into one at 80.",
         "The spectrum shows two separate peaks.",
       ],
       [
-        "The student is wrong, because no bromine atoms have a mass of 80. The average falls between two isotopes.",
+        "The student is incorrect, because no bromine atoms have a mass of 80. The average falls between two isotopes.",
         null,
       ],
     ],

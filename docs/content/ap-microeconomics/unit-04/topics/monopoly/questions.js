@@ -38,7 +38,7 @@ export const bank = build("4.2", [
       ["It reads the price on demand, above its best quantity.", null],
       [
         "It picks the highest price on the demand curve.",
-        "Nobody would buy at that price.",
+        "No one would buy at that price.",
       ],
       ["It reads the price where MC meets demand.", "This is the efficient price."],
     ],

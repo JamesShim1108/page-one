@@ -153,7 +153,7 @@ export const bank = build("3.7", [
     "long",
     3,
     "hard",
-    "A constant-cost industry is in long-run equilibrium. Demand falls for good. Compared with the start, what are the price and the number of firms in the new long-run equilibrium?",
+    "A constant-cost industry is in long-run equilibrium. Demand falls permanently. Compared with the start, what are the price and the number of firms in the new long-run equilibrium?",
     [
       ["The price is the same, and the number of firms is smaller.", null],
       [

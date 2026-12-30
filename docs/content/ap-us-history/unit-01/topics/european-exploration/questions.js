@@ -154,7 +154,7 @@ export const bank = topicBank("1.3", [
       ],
     ],
     why: "Funding for both wealth and missions shows that the same expansion served economic and religious goals.",
-    d: "The near miss links missions to money, but it reverses who paid; the claim needs evidence of rulers pursuing both goals at once.",
+    d: "The closest incorrect choice links missions to money, but it reverses who paid; the claim needs evidence of rulers pursuing both goals at once.",
   },
   {
     id: "q07",
@@ -232,7 +232,7 @@ export const bank = topicBank("1.3", [
       ],
     ],
     why: "The table lists voyages sponsored by Portugal, Spain, England, and France between 1488 and 1534.",
-    d: "The near miss misreads the table, which shows Spain with a single voyage.",
+    d: "The closest incorrect choice misreads the table, which shows Spain with a single voyage.",
     stim: excerpts.originalVoyagesTable,
   },
   {

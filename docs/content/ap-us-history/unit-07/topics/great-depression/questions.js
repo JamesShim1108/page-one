@@ -25,7 +25,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "Farm debt, weak banks, unequal incomes, and too many goods made the fall much worse.",
-    "The only cause choice is close because the crash did set off panic, but the economy was already weak.",
+    "The “only cause” choice is plausible because the crash did set off panic, but the economy was already weak.",
     { kc: ["KC-7.1.I.C"] },
   ),
   mc(
@@ -44,7 +44,7 @@ export const bank = topicBank("7.9", [
       ["Banks employed most of the workers in the nation", "Few people worked in banks."],
     ],
     "Fear of losing money led to runs, and runs made more banks fail.",
-    "The federal government choice is close because Washington did step in later, but only by insuring deposits.",
+    "The “federal government” choice is plausible because Washington did step in later, but only by insuring deposits.",
     { r: "causation", kc: ["KC-7.1.I.C"] },
   ),
   mc(
@@ -66,7 +66,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "Less pay meant less spending, which meant still less pay.",
-    "The pension choice is close because it is about help for those without work, but no such help existed yet.",
+    "The “pension” choice is plausible because it is about help for those without work, but no such help existed yet.",
     { r: "causation" },
   ),
   mc(
@@ -85,7 +85,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "World trade fell sharply, and American farmers and factories lost customers.",
-    "The cutting choice is close because it is about the price of imports, but a tariff makes imports cost more.",
+    "The “cutting” choice is plausible because it is about the price of imports, but a tariff makes imports cost more.",
     { kc: ["KC-7.1.I.C"] },
   ),
   mc(
@@ -107,7 +107,7 @@ export const bank = topicBank("7.9", [
       ["a plan to put the banks under public ownership", "He did not propose this."],
     ],
     "He thought that aid from Washington would weaken character and local charity.",
-    "The refusal choice is close because many people at the time saw him that way, but he did more than earlier presidents had.",
+    "The “refusal” choice is plausible because many people at the time saw him that way, but he did more than earlier presidents had.",
     { kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -126,7 +126,7 @@ export const bank = topicBank("7.9", [
       ["Franklin Roosevelt won the election of 1932", "This does not compare groups."],
     ],
     "Unemployment among Black workers was much higher than among white workers.",
-    "The 25 percent choice is close because it shows how deep the crisis was, but one national figure hides differences.",
+    "The “25 percent” choice is plausible because it shows how deep the crisis was, but one national figure hides differences.",
     { kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -145,7 +145,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "With no roots to hold it, dry soil blew away in great storms.",
-    "The flood choice is close because both strip away soil, but the problem was a lack of water.",
+    "The “flood” choice is plausible because both strip away soil, but the problem was a lack of water.",
     { r: "causation", kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -164,7 +164,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "The FDIC and the Securities and Exchange Commission both date from the 1930s.",
-    "The leaving alone choice is close because it was the policy in the earlier panics, but the 1930s broke with it.",
+    "The “leaving alone” choice is plausible because it was the policy in the earlier panics, but the 1930s broke with it.",
     { kc: ["KC-7.1.I.C"] },
   ),
   mc(
@@ -183,7 +183,7 @@ export const bank = topicBank("7.9", [
       ["The highest rate of unemployment came in 1938", "The highest was in 1933."],
     ],
     "The three rates are 14.3, 24.9, and 3.2 percent.",
-    "The fell in every period choice is close because the general direction was down, but 1938 was a setback.",
+    "The “fell in every period” choice is plausible because the general direction was down, but 1938 was a setback.",
     { ...T, kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -202,7 +202,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "Factories ran day and night, and millions of people joined the armed forces.",
-    "The New Deal choice is close because it had reduced unemployment earlier, but the rate was still 14.6 percent in 1940.",
+    "The “New Deal” choice is plausible because it had reduced unemployment earlier, but the rate was still 14.6 percent in 1940.",
     { ...T, r: "causation", kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -221,7 +221,7 @@ export const bank = topicBank("7.9", [
       ],
     ],
     "They show a fall from 24.9 to 14.3 percent, and then a rate that was still at 14.6 percent.",
-    "The 1942 choice is close because it shows when the Depression ended, but it does not show what the New Deal did.",
+    "The “1942” choice is plausible because it shows when the Depression ended, but it does not show what the New Deal did.",
     { ...T, kc: ["KC-7.1.III"] },
   ),
 ]);

@@ -48,7 +48,7 @@ export const bank = build("2.4", [
       ["80 N", "This omits that there are two cords."],
       [
         "20 N",
-        "This would be right for two vertical cords. Here only part of each tension points up.",
+        "This would be correct for two vertical cords. Here only part of each tension points up.",
       ],
     ],
     "D",
@@ -155,7 +155,7 @@ export const bank = build("2.4", [
       ["Tension 40 N, normal force 30 N", "The sine and the cosine are switched."],
       [
         "Tension 30 N, normal force 50 N",
-        "The tension is right. The ramp balances only the part of the weight into it.",
+        "The tension is correct. The ramp balances only the part of the weight into it.",
       ],
       [
         "Tension 50 N, normal force 50 N",

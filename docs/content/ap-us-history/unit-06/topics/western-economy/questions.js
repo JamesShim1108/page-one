@@ -28,7 +28,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "The Homestead Act and the Pacific Railway Acts transferred huge areas of public land.",
-    "The built and owned choice is close because the government paid part of the cost, but the companies owned the lines.",
+    "The “built and owned” choice is plausible because the government paid part of the cost, but the companies owned the lines.",
     { kc: ["KC-6.2.II.A"] },
   ),
   mc(
@@ -53,7 +53,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "Output grew faster than demand, so each bushel sold for less.",
-    "The city families choice is close because a fall in demand can also lower a price, but demand was growing.",
+    "The “city families” choice is plausible because a fall in demand can also lower a price, but demand was growing.",
     { r: "causation" },
   ),
   mc(
@@ -78,7 +78,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "By acting together, members could avoid middlemen and share the cost of storage.",
-    "The buy the railroads choice is close because farmers did complain about railroads, but cooperatives were about stores and grain elevators.",
+    "The “buy the railroads” choice is plausible because farmers did complain about railroads, but cooperatives were about stores and grain elevators.",
     { kc: ["KC-6.1.III.B"] },
   ),
   mc(
@@ -103,7 +103,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "States such as Illinois limited what railroads and grain elevators could charge.",
-    "The shortage choice is close because farmers did depend on railroads, but the complaint was about rates rather than about a lack of track.",
+    "The “shortage” choice is plausible because farmers did depend on railroads, but the complaint was about rates rather than about a lack of track.",
     { kc: ["KC-6.1.III.B"] },
   ),
   mc(
@@ -125,7 +125,7 @@ export const bank = topicBank("6.2", [
       ["The number of settlers on the Great Plains fell sharply", "It rose."],
     ],
     "Goods could cross the country in days, so the West became part of one large market.",
-    "The less dependent choice is close because it is about Eastern buyers, but railroads tied the regions more closely.",
+    "The “less dependent” choice is plausible because it is about Eastern buyers, but railroads tied the regions more closely.",
     { r: "causation", kc: ["KC-6.1.I.A"] },
   ),
   mc(
@@ -150,7 +150,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "A debt is a fixed number of dollars, and each bushel brought in fewer of them.",
-    "The banks choice is close because it also links loans with prices, but the size of the debt remained the same while income fell.",
+    "The “banks” choice is plausible because it also links loans with prices, but the size of the debt remained the same while income fell.",
   ),
   mc(
     "q07",
@@ -171,7 +171,7 @@ export const bank = topicBank("6.2", [
       ["They were made up mostly of factory workers", "Their members were farmers."],
     ],
     "The Alliances backed candidates and helped to create the People’s Party.",
-    "The first groups choice is close because the Alliances were larger, but the Grange was founded in 1867.",
+    "The “first groups” choice is plausible because the Alliances were larger, but the Grange was founded in 1867.",
     { r: "comparison", kc: ["KC-6.1.III.B"] },
   ),
   mc(
@@ -193,7 +193,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "It shows that the government and large companies had a central part.",
-    "The Black Hills choice is close because many people took part in the rush, but each came on his or her own.",
+    "The “Black Hills” choice is plausible because many people took part in the rush, but each came on his or her own.",
     { kc: ["KC-6.1.I.A"] },
   ),
   mc(
@@ -218,7 +218,7 @@ export const bank = topicBank("6.2", [
       ],
     ],
     "The harvest went from 254 to 542 million bushels, and the price fell from $1.04 to $0.51.",
-    "The each year choice is close because the price fell over the entire period, but the table omits the years in between.",
+    "The “each year” choice is plausible because the price fell over the entire period, but the table omits the years in between.",
     T,
   ),
   mc(
@@ -240,7 +240,7 @@ export const bank = topicBank("6.2", [
       ["The end of the use of machines on farms", "The use of machines increased."],
     ],
     "Farmers whose income fell joined together to demand help with credit, rates, and money.",
-    "The Homestead Act choice is close because it brought more farmers to the Plains, but it came before the fall in prices.",
+    "The “Homestead Act” choice is plausible because it brought more farmers to the Plains, but it came before the fall in prices.",
     { ...T, r: "causation", kc: ["KC-6.1.III.B"] },
   ),
   mc(
@@ -262,7 +262,7 @@ export const bank = topicBank("6.2", [
       ["Laws that required each farmer to grow wheat", "There were no such laws."],
     ],
     "Machines let one family farm more land, and railroads carried the grain to market.",
-    "The soldiers choice is close because returning soldiers can add workers, but it is from the wrong time.",
+    "The “soldiers” choice is plausible because returning soldiers can add workers, but it is from the wrong time.",
     T,
   ),
 ]);

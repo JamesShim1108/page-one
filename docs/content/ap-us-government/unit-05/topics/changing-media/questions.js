@@ -134,7 +134,7 @@ export const bank = build("5.13", [
       ["Their existing views grow stronger.", null],
     ],
     "B",
-    "Hearing the same view again and again tends to confirm it.",
+    "Hearing the same view repeatedly tends to confirm it.",
     "Nothing challenges what they believe.",
   ),
   question(

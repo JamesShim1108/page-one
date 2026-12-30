@@ -121,7 +121,10 @@ export const bank = build("2.7", [
     "Actual output is $480 billion, and potential output is $500 billion. What is the output gap, and what kind is it?",
     [
       ["$20 billion, an inflationary gap", "Actual output is below potential."],
-      ["−$20 billion, an inflationary gap", "The number is right, but the name is not."],
+      [
+        "−$20 billion, an inflationary gap",
+        "The number is correct, but the name is not.",
+      ],
       ["$980 billion, a recessionary gap", "Subtract, and do not add."],
       ["−$20 billion, a recessionary gap", null],
     ],

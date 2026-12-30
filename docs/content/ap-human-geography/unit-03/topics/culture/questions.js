@@ -152,6 +152,6 @@ export const bank = build("3.1", [
     ],
     "C",
     "Critics worry that relativism gives no way to object to harm. Supporters answer that understanding does not require approval.",
-    "What might go wrong if nobody ever judged a practice?",
+    "What might go wrong if no one ever judged a practice?",
   ),
 ]);

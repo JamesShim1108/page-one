@@ -97,7 +97,7 @@ export const bank = build("10.14", [
     "medium",
     "A student puts x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and gets −1/2 = 1 + 3 + 9 + ⋯. What went wrong?",
     [
-      ["1/(1 − 3) is not −1/2.", "This part is right."],
+      ["1/(1 − 3) is not −1/2.", "This part is correct."],
       ["The series should alternate.", "Its terms are all powers of x."],
       ["The series is equal to the function only for −1 < x < 1.", null],
       ["The student left out the factorials.", "This series has none."],

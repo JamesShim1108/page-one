@@ -69,7 +69,7 @@ export const bank = build("1.2", [
       ["It leads some buyers to switch and some growers to plant more.", null],
       [
         "It has no effect until the government announces it.",
-        "Nobody must announce a price.",
+        "No one must announce a price.",
       ],
     ],
     "A",

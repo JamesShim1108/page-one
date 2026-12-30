@@ -90,7 +90,7 @@ export const bank = build("2.9", [
       ],
       [
         "Jova needs care for older people, and Kell needs schools.",
-        "This has the two countries the wrong way around.",
+        "This reverses the two countries.",
       ],
       [
         "Neither has any needs, because each has 40 million workers.",

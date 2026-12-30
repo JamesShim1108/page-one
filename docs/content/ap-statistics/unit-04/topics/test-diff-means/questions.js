@@ -22,7 +22,7 @@ export const bank = build("4.10", [
     "easy",
     "A difference in sample means is 6, and its standard error is 2.4. What is the test statistic for H₀: μ₁ − μ₂ = 0?",
     [
-      ["0.4", "This divides the wrong way."],
+      ["0.4", "This inverts the division."],
       ["2.5", null],
       ["3.6", "This subtracts."],
       ["14.4", "This multiplies."],

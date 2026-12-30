@@ -21,7 +21,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "It also stood for traditional social values and a strong defense.",
-    "The unions choice is close because some union members did vote for Reagan, but the movement did not aim to strengthen unions.",
+    "The “unions” choice is plausible because some union members did vote for Reagan, but the movement did not aim to strengthen unions.",
     { kc: ["KC-9.1"] },
   ),
   mc(
@@ -40,7 +40,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "For more than forty years, policy had been built around one rival.",
-    "The attacks choice is close because they changed foreign policy as well, but ten years later.",
+    "The “attacks” choice is plausible because they changed foreign policy as well, but ten years later.",
     { r: "causation", kc: ["KC-9.3"] },
   ),
   mc(
@@ -59,7 +59,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "Hospitals, stores, offices, and restaurants came to employ most workers.",
-    "The union choice is close because it also concerns work, but the change went the other way.",
+    "The “union” choice is plausible because it also concerns work, but the change went the other way.",
     { kc: ["KC-9.2"] },
   ),
   mc(
@@ -78,7 +78,7 @@ export const bank = topicBank("9.1", [
       ["Ronald Reagan’s tax cut of 1981", "This was a result of the election."],
     ],
     "Each of these came before the election and helps to explain it.",
-    "The tax cut choice is close because it is tied to Reagan, but it is an effect rather than context.",
+    "The “tax cut” choice is plausible because it is tied to Reagan, but it is an effect rather than context.",
     { kc: ["KC-9.1.I"] },
   ),
   mc(
@@ -97,7 +97,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "By 2000, about one person in nine had been born in another country.",
-    "The end of all limits choice is close because the old quotas did end, but other limits took their place.",
+    "The “end of all limits” choice is plausible because the old quotas did end, but other limits took their place.",
     { kc: ["KC-9.2.II"] },
   ),
   mc(
@@ -116,7 +116,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "Social Security and Medicare were at the center of the argument.",
-    "The privacy choice is close because the role of government is part of it, but the technology was new.",
+    "The “privacy” choice is plausible because the role of government is part of it, but the technology was new.",
     { r: "continuity", kc: ["KC-9.1.I"] },
   ),
   mc(
@@ -141,7 +141,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "The figure covers most adults and shows a change over time.",
-    "The 1950s choice is close because it is part of the history of computers, but it is about the time before the change.",
+    "The “1950s” choice is plausible because it is part of the history of computers, but it is about the time before the change.",
     { kc: ["KC-9.2.I"] },
   ),
   mc(
@@ -160,7 +160,7 @@ export const bank = topicBank("9.1", [
       ],
     ],
     "The United States sent troops to Afghanistan in 2001 and to Iraq in 2003.",
-    "The containment choice is close because it had guided policy for decades, but its target was gone.",
+    "The “containment” choice is plausible because it had guided policy for decades, but its target was gone.",
     { kc: ["KC-9.3.II"] },
   ),
 ]);

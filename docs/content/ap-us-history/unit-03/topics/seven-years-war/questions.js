@@ -28,7 +28,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "As colonists moved west, they came into conflict with French trading networks and with Native nations who wanted to keep their lands.",
-    d: "The fur-trade choice is close because the fur trade was part of the conflict, but Britain did not try to end it.",
+    d: "The “fur-trade” choice is plausible because the fur trade was part of the conflict, but Britain did not try to end it.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "Both Britain and France claimed the Ohio Valley, and the first fighting of the war occurred there in 1754.",
-    d: "The St. Lawrence choice is close because Quebec later fell to the British, but the war began over the Ohio Valley.",
+    d: "The St. Lawrence choice is plausible because Quebec later fell to the British, but the war began over the Ohio Valley.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "Victory brought a large new territory to defend and a large debt, so officials decided that the colonies should share the cost.",
-    d: "The punishment choice is close because colonists later felt punished, but the cause was the cost of the war.",
+    d: "The “punishment” choice is plausible because colonists later felt punished, but the cause was the cost of the war.",
     near: 1,
   },
   {
@@ -108,7 +108,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "Britain emerged with Canada, the land east of the Mississippi, and Florida, which made its North American empire much larger.",
-    d: "The Florida-exchange choice is close because Florida was exchanged, but it went to Britain, not to France.",
+    d: "The “Florida-exchange” choice is plausible because Florida was exchanged, but it went to Britain, not to France.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "The Crown wanted to reduce conflict with Native nations, many of whom feared the loss of their land, by limiting settlement west of the mountains.",
-    d: "The revenue choice is close because Britain needed money, but the proclamation was a security measure and restricted settlement.",
+    d: "The “revenue” choice is plausible because Britain needed money, but the proclamation was a security measure and restricted settlement.",
   },
   {
     id: "q06",
@@ -161,7 +161,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "With the French gone, Native nations lost a trading partner and counterweight, and they feared that colonists would move onto their lands.",
-    d: "The proclamation choice is close because the proclamation was linked to the war, but it followed the first attacks and was meant to limit settlement.",
+    d: "The “proclamation” choice is plausible because the proclamation was linked to the war, but it followed the first attacks and was meant to limit settlement.",
   },
   {
     id: "q07",
@@ -188,7 +188,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "The line was hard to enforce, and the restriction added to colonial opposition to British policy.",
-    d: "The welcome choice is close because the proclamation did reduce the risk of conflict, but it blocked expectations of land.",
+    d: "The “welcome” choice is plausible because the proclamation did reduce the risk of conflict, but it blocked expectations of land.",
   },
   {
     id: "q08",
@@ -214,7 +214,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "Benjamin Franklin and other delegates proposed a union at Albany, but the colonial assemblies were unwilling to relinquish power.",
-    d: "The royal-governor choice is close because Britain did later direct the war, but the Albany Plan came from the colonies.",
+    d: "The “royal-governor” choice is plausible because Britain did later direct the war, but the Albany Plan came from the colonies.",
   },
   {
     id: "t01",
@@ -240,7 +240,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "The passage describes the territory Britain gained, the debt it carried, and the policies that followed, including the Proclamation of 1763.",
-    d: "The colonist choice is close because the passage mentions that colonists expected western lands, but it does not say they won the war alone.",
+    d: "The “colonist” choice is plausible because the passage mentions that colonists expected western lands, but it does not say they won the war alone.",
     stim: excerpts.originalSevenYearsWar,
   },
   {
@@ -268,7 +268,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "The passage states that British officials wished to avoid new wars with American Indians, who now feared the loss of their land.",
-    d: "The taxation choice is close because the passage says colonists should pay for defense, but it gives a different reason for the Proclamation.",
+    d: "The “taxation” choice is plausible because the passage says colonists should pay for defense, but it gives a different reason for the Proclamation.",
     stim: excerpts.originalSevenYearsWar,
   },
   {
@@ -295,7 +295,7 @@ export const bank = topicBank("3.2", [
       ],
     ],
     why: "The debt and the larger empire were the costs of victory, and they pushed Britain toward new policies for the colonies.",
-    d: "The French-threat choice is close because it comes from the same sentence, but it describes a benefit, not a problem.",
+    d: "The “French-threat” choice is plausible because it comes from the same sentence, but it describes a benefit, not a problem.",
     stim: excerpts.originalSevenYearsWar,
   },
 ]);

@@ -21,7 +21,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "The statement names a change and a continuity, and both can be shown.",
-    "The all inequality choice is close because the legal victories were real, but laws alone did not close the gaps.",
+    "The “all inequality” choice is plausible because the legal victories were real, but laws alone did not close the gaps.",
     { r: "continuity", kc: ["KC-8.2.I"] },
   ),
   mc(
@@ -43,7 +43,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "Methods and targets shifted, and containment stayed.",
-    "The China choice is close because the United States did refuse to recognize the Communist government for thirty years, but this changed in the 1970s.",
+    "The “China” choice is plausible because the United States did refuse to recognize the Communist government for thirty years, but this changed in the 1970s.",
     { r: "continuity", kc: ["KC-8.1"] },
   ),
   mc(
@@ -62,7 +62,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "In 1964, about three in four people told pollsters that they trusted Washington to do right most of the time. By 1980, it was about one in four.",
-    "The low at first choice is close because it does describe a change, but in the wrong direction.",
+    "The “low at first” choice is plausible because it does describe a change, but in the wrong direction.",
     { r: "continuity", kc: ["KC-8.2.III"] },
   ),
   mc(
@@ -84,7 +84,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "It weighs change against continuity and gives a reason.",
-    "The many things choice is close because it mentions both change and continuity, but it says nothing specific.",
+    "The “many things” choice is plausible because it mentions both change and continuity, but it says nothing specific.",
     { kc: ["KC-8.2"] },
   ),
   mc(
@@ -103,7 +103,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "Television, the draft, and a long war with no clear end all played a part.",
-    "The war in Asia choice is close because it is a true statement about Vietnam, but it is what the two wars had in common.",
+    "The “war in Asia” choice is plausible because it is a true statement about Vietnam, but it is what the two wars had in common.",
     { r: "comparison", kc: ["KC-8.1.II"] },
   ),
   mc(
@@ -125,7 +125,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "Each fact shows something in 1980 that had not been so in 1945.",
-    "The few women choice is close because it is a useful fact for an essay, but it supports continuity.",
+    "The “few women” choice is plausible because it is a useful fact for an essay, but it supports continuity.",
     { kc: ["KC-8.3"] },
   ),
   mc(
@@ -144,7 +144,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "He ran on lower taxes, smaller government, and a stronger military.",
-    "The Miranda choice is close because anger over such rulings did help conservatives, but the ruling itself was not part of the turn.",
+    "The “Miranda” choice is plausible because anger over such rulings did help conservatives, but the ruling itself was not part of the turn.",
     { kc: ["KC-8.2.III"] },
   ),
   mc(
@@ -169,7 +169,7 @@ export const bank = topicBank("8.15", [
       ],
     ],
     "Both groups warned that aid would weaken character and give Washington too much power.",
-    "The health care choice is close because it compares the same two programs, but it shows a change.",
+    "The “health care” choice is plausible because it compares the same two programs, but it shows a change.",
     { r: "continuity", kc: ["KC-8.2.III"] },
   ),
 ]);

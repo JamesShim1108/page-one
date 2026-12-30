@@ -223,7 +223,7 @@
         "Energy cannot be created."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "What happens to a room that nobody tidies?",
+      "distinguisher": "What happens to a room that no one tidies?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -335,12 +335,12 @@
         "The one that changes X to Y"
       ],
       "correctAnswer": 3,
-      "explanation": "X accumulates to 95, and there is no Y or Z. The line is blocked right after X.",
+      "explanation": "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X.",
       "choiceExplanations": [
         "Plenty of X is made.",
         "Y would accumulate, and there is none.",
         "This is not a step in the pathway.",
-        "X accumulates to 95, and there is no Y or Z. The line is blocked right after X."
+        "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Find where the material piles up.",
@@ -392,10 +392,10 @@
       "skill": "argumentation",
       "prompt": "A student says, “Living things become more ordered as they grow, so they break the laws of energy.” What is the best response?",
       "choices": [
-        "The student is right, and life cannot be explained by science.",
-        "The student is wrong, because living things do not become more ordered.",
-        "The student is wrong, because living things take in energy.",
-        "The student is right, but only about organisms that eat other organisms."
+        "The student is correct, and life cannot be explained by science.",
+        "The student is incorrect, because living things do not become more ordered.",
+        "The student is incorrect, because living things take in energy.",
+        "The student is correct, but only about organisms that eat other organisms."
       ],
       "correctAnswer": 2,
       "explanation": "The order inside is paid for by energy from outside, and the surroundings become more disordered.",

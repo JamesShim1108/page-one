@@ -133,7 +133,7 @@ export const bank = build("3.8", [
       ["Assimilation and placelessness", "The shop has changed to fit the place."],
       [
         "Relocation diffusion and ethnocentrism",
-        "Neither fits: no people moved, and nobody is judging.",
+        "Neither fits: no people moved, and no one is judging.",
       ],
       ["Stimulus diffusion and local custom", null],
       [

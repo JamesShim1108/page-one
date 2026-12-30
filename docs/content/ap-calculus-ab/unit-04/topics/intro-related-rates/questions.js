@@ -41,7 +41,10 @@ export const bank = build("4.4", [
     "If x and y are both functions of t and x² + y² = 25, which equation is true?",
     [
       ["2x · dx/dt + 2y · dy/dt = 0", null],
-      ["2x + 2y · dy/dt = 0", "This would be right for d/dx. Here x also depends on t."],
+      [
+        "2x + 2y · dy/dt = 0",
+        "This would be correct for d/dx. Here x also depends on t.",
+      ],
       ["2x · dx/dt + 2y · dy/dt = 25", "The derivative of the constant 25 is 0."],
       ["2x + 2y = 0", "Both terms need the chain rule."],
     ],
@@ -132,7 +135,7 @@ export const bank = build("4.4", [
       ["Yes, because the radius does not change with time.", null],
       [
         "Yes, because the radius may always be substituted first.",
-        "This would be wrong for a balloon, whose radius changes.",
+        "This would be incorrect for a balloon, whose radius changes.",
       ],
     ],
     "A",

@@ -155,7 +155,7 @@ export const items = [
       ],
       [
         "Emma’s father sees her faults more clearly than Mr. Knightley does.",
-        "Her father believes that everybody thinks her perfect.",
+        "Her father believes that everyone thinks her perfect.",
       ],
       [
         "Mr. Knightley speaks openly to Emma about her faults, and she keeps this from her father.",

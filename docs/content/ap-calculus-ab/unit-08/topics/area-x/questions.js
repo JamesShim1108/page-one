@@ -108,7 +108,7 @@ export const bank = build("8.4", [
       ["3/2", "Check the limits, which are −1 and 2."],
       ["9/2", null],
       ["10/3", "This is only the part from 0 to 2."],
-      ["9", "Half of this would be right. Check the arithmetic."],
+      ["9", "Half of this would be correct. Check the arithmetic."],
     ],
     "D",
     "The curves meet at −1 and 2. The integral of x + 2 − x² from −1 to 2 is 10/3 − (−7/6) = 9/2.",

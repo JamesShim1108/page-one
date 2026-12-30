@@ -314,7 +314,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Inclusion is right, but the passage says Rajput princes received high military rank.",
+        "The reference to inclusion is accurate, but the passage says Rajput princes received high military rank.",
       stimulusId: "original-mughal-akbar",
       stimulusBlocks: [excerpts.originalMughalAkbar],
     },
@@ -374,7 +374,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Gunpowder spread is right, but it moved across Eurasia from China; it did not come from the Americas.",
+        "The reference to the spread of gunpowder is accurate, but gunpowder moved across Eurasia from China and did not come from the Americas.",
       stimulusId: "original-mughal-akbar",
       stimulusBlocks: [excerpts.originalMughalAkbar],
     },

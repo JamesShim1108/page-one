@@ -144,7 +144,7 @@ export const bank = build("1.6", [
     "A country’s population is growing, but most of its rural counties are shrinking. Which explanation fits both facts?",
     [
       [
-        "The national data must be wrong, since the two facts conflict.",
+        "The national data must be incorrect, since the two facts conflict.",
         "Both can be true at the same time.",
       ],
       [

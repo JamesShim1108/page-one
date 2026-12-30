@@ -798,7 +798,7 @@ export const items = [
       ["cooled by 9°C, less than the water in any other jar.", null],
       [
         "cooled by 9°C, more than the water in any other jar.",
-        "The number is right, but 9 is the smallest drop in the graph, not the largest.",
+        "The number is correct, but 9 is the smallest drop in the graph, not the largest.",
       ],
       [
         "cooled by 14°C, the same as the water in the cotton-wrapped jar.",

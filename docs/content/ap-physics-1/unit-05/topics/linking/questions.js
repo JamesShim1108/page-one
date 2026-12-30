@@ -28,7 +28,7 @@ export const bank = build("5.2", [
       ],
       [
         "Max has 3 times the angular velocity and 3 times the speed.",
-        "The speed is right. The angular velocity is shared.",
+        "The speed is correct. The angular velocity is shared.",
       ],
       [
         "Both have the same angular velocity and the same speed.",
@@ -100,7 +100,7 @@ export const bank = build("5.2", [
       ["0.30 rad/s²", "This multiplies by the radius. Divide by it."],
       ["30 rad/s²", null],
       ["300 rad/s²", "The radius is not squared."],
-      ["3 rad/s²", "This would be right for a radius of 1 m."],
+      ["3 rad/s²", "This would be correct for a radius of 1 m."],
     ],
     "D",
     "a = rα, so α = 3/0.10 = 30 rad/s².",
@@ -138,7 +138,7 @@ export const bank = build("5.2", [
       ],
       [
         "a_T = 1 m/s² and a_c = 2 m/s²",
-        "The tangential part is right. The centripetal part is rω², with ω squared.",
+        "The tangential part is correct. The centripetal part is rω², with ω squared.",
       ],
     ],
     "D",

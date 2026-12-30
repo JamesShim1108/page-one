@@ -92,7 +92,7 @@ export const bank = build("3.6", [
     [
       ["Protect its culture from convergence", null],
       ["Speed up time-space compression", "This would let more foreign films in."],
-      ["Spread its culture by relocation", "Nobody is moving."],
+      ["Spread its culture by relocation", "No one is moving."],
       ["Make its cities placeless", "It wants to keep what is different."],
     ],
     "D",

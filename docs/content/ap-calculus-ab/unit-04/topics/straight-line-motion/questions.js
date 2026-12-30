@@ -69,7 +69,7 @@ export const bank = build("4.2", [
       ],
       [
         "It is decreasing, because the velocity is negative.",
-        "The conclusion is right, but the reason needs both signs.",
+        "The conclusion is correct, but the reason needs both signs.",
       ],
       [
         "It is increasing, because 4 is greater than 3.",

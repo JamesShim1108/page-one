@@ -107,7 +107,7 @@ export const bank = build("2.2", [
         "Priming",
         "Both groups read about the same treatment. What changed was the wording of the facts.",
       ],
-      ["Mental set", "Nobody was relying on a strategy that had worked before."],
+      ["Mental set", "No one was relying on a strategy that had worked before."],
       [
         "Divergent thinking",
         "The adults chose an option and did not generate many ideas.",
@@ -171,7 +171,7 @@ export const bank = build("2.2", [
     "solving-problems",
     4,
     "hard",
-    "Eli reads that a man is shy, tidy, and loves poetry. He concludes that the man is more likely to be a poetry professor than a truck driver. Which argument best explains why his conclusion may be wrong?",
+    "Eli reads that a man is shy, tidy, and loves poetry. He concludes that the man is more likely to be a poetry professor than a truck driver. Which argument best explains why his conclusion may be incorrect?",
     [
       [
         "Shy people cannot become professors, so the description does not fit the job.",

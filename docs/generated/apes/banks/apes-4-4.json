@@ -466,8 +466,8 @@
       "prompt": "A student says, “Carbon dioxide cannot affect climate, because it is only 0.04% of the air.” What is the best response?",
       "choices": [
         "The student is correct, because only the most common gases affect climate.",
-        "The student is wrong, because CO₂ makes up nearly as much of the air as oxygen.",
-        "The student is wrong, because CO₂ absorbs heat that nitrogen and oxygen do not.",
+        "The student is incorrect, because CO₂ makes up nearly as much of the air as oxygen.",
+        "The student is incorrect, because CO₂ absorbs heat that nitrogen and oxygen do not.",
         "The student is correct, because all of the CO₂ is in the stratosphere."
       ],
       "correctAnswer": 2,
@@ -479,7 +479,7 @@
         "CO₂ is found throughout the lower atmosphere."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The number is right. The conclusion drawn from it is wrong.",
+      "distinguisher": "The number is correct. The conclusion drawn from it is incorrect.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

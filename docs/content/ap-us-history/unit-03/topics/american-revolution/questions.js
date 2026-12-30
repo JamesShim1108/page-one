@@ -28,7 +28,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "British troops marching to seize colonial military supplies met militia at Lexington and Concord, and the shooting began the war.",
-    d: "The Saratoga choice is close because it was an early and famous Patriot victory, but it came two years later.",
+    d: "The “Saratoga” choice is plausible because it was an early and famous Patriot victory, but it came two years later.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "Congress organized the army, chose Washington, and in July 1776 declared independence after the king rejected its petition.",
-    d: "The Olive Branch choice is close because the petition was real, but it went to the king and was rejected.",
+    d: "The “Olive Branch” choice is plausible because the petition was real, but it went to the king and was rejected.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "A substantial minority of colonists opposed independence, and the war divided communities and families, especially in the South and parts of New York.",
-    d: "The royal-officials choice is close because officials were Loyalists, but the group also included many ordinary colonists.",
+    d: "The “royal-officials” choice is plausible because officials were Loyalists, but the group also included many ordinary colonists.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "The victory showed that the Patriots could defeat a British army, which persuaded France to ally with them and send money, supplies, and naval power.",
-    d: "The war-ended choice is close because Saratoga was a major victory, but the British kept fighting for years.",
+    d: "The “war-ended” choice is plausible because Saratoga was a major victory, but the British kept fighting for years.",
   },
   {
     id: "q05",
@@ -133,7 +133,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "Washington's leadership held the army together through the winter at Valley Forge and long retreats, so the Patriots could keep fighting.",
-    d: "The battle-victories choice is close because Washington won key battles, but he lost many and his main strength was persistence.",
+    d: "The “battle-victories” choice is plausible because Washington won key battles, but he lost many and his main strength was persistence.",
   },
   {
     id: "q06",
@@ -160,7 +160,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "British armies were thousands of miles from home, the colonies were too large to occupy, and British forces could not win enough colonial support to hold the places they captured.",
-    d: "The navy choice is close because sea power mattered, but the British navy was strong until France joined the war.",
+    d: "The “navy” choice is plausible because sea power mattered, but the British navy was strong until France joined the war.",
   },
   {
     id: "q07",
@@ -186,7 +186,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "French ships cut off the British by sea, and American and French troops surrounded them on land, so Cornwallis surrendered.",
-    d: "The Boston choice is close because Boston was an earlier blockade, but the Yorktown surrender came from French and American cooperation.",
+    d: "The “Boston” choice is plausible because Boston was an earlier blockade, but the Yorktown surrender came from French and American cooperation.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "The treaty ended the war, recognized the independence of the United States, and set boundaries from the Atlantic to the Mississippi River.",
-    d: "The Northwest-forts choice is close because Britain kept forts for years, but the treaty did not restore taxes.",
+    d: "The “Northwest-forts” choice is plausible because Britain kept forts for years, but the treaty did not restore taxes.",
   },
   {
     id: "t01",
@@ -238,7 +238,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "The table shows the surrender at Saratoga in 1777 followed by the Franco-American alliance in 1778.",
-    d: "The recognition choice is close because the table lists the treaty, but the treaty is dated after Yorktown.",
+    d: "The “recognition” choice is plausible because the table lists the treaty, but the treaty is dated after Yorktown.",
     near: 1,
     stim: excerpts.originalRevolutionTable,
   },
@@ -267,7 +267,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "The alliance gave the Patriots French money, supplies, troops, and ships, and the French fleet was decisive at Yorktown in 1781.",
-    d: "The recognition choice is close because the war ended with recognition, but France's role was to help win the war.",
+    d: "The “recognition” choice is plausible because the war ended with recognition, but France's role was to help win the war.",
     stim: excerpts.originalRevolutionTable,
   },
   {
@@ -294,7 +294,7 @@ export const bank = topicBank("3.5", [
       ],
     ],
     why: "French naval power cut the British off by sea at Yorktown, which is direct evidence of an ally's contribution to the victory.",
-    d: "The Valley Forge choice is close because it was part of the war, but it shows American endurance rather than foreign help.",
+    d: "The “Valley Forge” choice is plausible because it was part of the war, but it shows American endurance rather than foreign help.",
     stim: excerpts.originalRevolutionTable,
   },
 ]);

@@ -162,7 +162,7 @@ export const bank = build("2.2", [
         "Then the suburb would probably use more in total.",
       ],
       [
-        "The two facts contradict each other, so one of them is wrong.",
+        "The two facts contradict each other, so one of them is incorrect.",
         "A total and an amount for each person can point in different directions.",
       ],
     ],

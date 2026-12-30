@@ -134,7 +134,7 @@ export const bank = build("1.2", [
     "Take right as positive. A ball rolls to the right into a wall at 6 m/s and bounces back at 4 m/s. The bounce takes 0.05 s. What is the ball’s average acceleration during the bounce?",
     [
       ["−200 m/s²", null],
-      ["+200 m/s²", "The size is right, but the wall pushes the ball to the left."],
+      ["+200 m/s²", "The size is correct, but the wall pushes the ball to the left."],
       ["−80 m/s²", "This omits the 6 m/s that the ball had to lose first."],
       [
         "−40 m/s²",

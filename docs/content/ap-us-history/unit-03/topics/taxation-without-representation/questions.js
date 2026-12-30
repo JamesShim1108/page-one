@@ -28,7 +28,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The Stamp Act placed a direct tax on printed materials, which led to organized protest throughout the colonies.",
-    d: "The Sugar Act choice is close because it was the previous revenue measure, but it taxed imports rather than printed materials.",
+    d: "The “Sugar Act” choice is plausible because it was the previous revenue measure, but it taxed imports rather than printed materials.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "By repealing the tax but asserting its authority, Parliament made clear that it would not relinquish its claim to govern the colonies.",
-    d: "The promise choice is close because repeal looked like a concession, but Parliament insisted on its power.",
+    d: "The “promise” choice is plausible because repeal looked like a concession, but Parliament insisted on its power.",
   },
   {
     id: "q03",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "Colonists argued that as British subjects they could be taxed only with the consent of their representatives, and they pointed to their assemblies.",
-    d: "The Parliament-seats choice is close because the slogan mentions representation, but most colonists wanted their own assemblies to tax them.",
+    d: "The “Parliament-seats” choice is plausible because the slogan mentions representation, but most colonists wanted their own assemblies to tax them.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "British officials relied on the idea of virtual representation, and many colonists rejected it, pointing to their own assemblies.",
-    d: "The reversed-positions choice is close because both sides used the word representation, but it interchanges who held each view.",
+    d: "The “reversed-positions” choice is plausible because both sides used the word representation, but it interchanges who held each view.",
   },
   {
     id: "q06",
@@ -159,7 +159,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "Parliament punished Massachusetts by closing the port of Boston and limiting its self-government, and the colonies called these measures the Intolerable Acts.",
-    d: "The Boston Massacre choice is close because it was also a Boston crisis, but the Coercive Acts followed the Tea Party.",
+    d: "The “Boston Massacre” choice is plausible because it was also a Boston crisis, but the Coercive Acts followed the Tea Party.",
   },
   {
     id: "q07",
@@ -185,7 +185,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "Women supported the boycotts by making cloth at home and giving up imported goods, and they ran farms and shops.",
-    d: "The petition choice is close because women took part in the cause, but they did not sign official petitions as representatives.",
+    d: "The “petition” choice is plausible because women took part in the cause, but they did not sign official petitions as representatives.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The hardships strengthened the movement because people gave money, supplies, and labor to the Patriot cause.",
-    d: "The frontier choice is close because some colonists did move west, but the movement drew broad support.",
+    d: "The “frontier” choice is plausible because some colonists did move west, but the movement drew broad support.",
   },
   {
     id: "t01",
@@ -238,7 +238,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The Declaration of Independence was adopted by the Second Continental Congress in 1776, when war with Britain was already under way.",
-    d: "The Sugar Act choice is close because it also concerned colonial grievances, but the excerpt was written twelve years later, when the colonies were declaring independence.",
+    d: "The “Sugar Act” choice is plausible because it also concerned colonial grievances, but the excerpt was written twelve years later, when the colonies were declaring independence.",
     stim: excerpts.declarationGrievances,
   },
   {
@@ -265,7 +265,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The excerpt accuses the king and Parliament of imposing a foreign jurisdiction, taxing without consent, quartering troops, and denying jury trial.",
-    d: "The army choice is close because quartering troops is one of the grievances, but the excerpt lists several others.",
+    d: "The “army” choice is plausible because quartering troops is one of the grievances, but the excerpt lists several others.",
     stim: excerpts.declarationGrievances,
   },
   {
@@ -292,7 +292,7 @@ export const bank = topicBank("3.3", [
       ],
     ],
     why: "The grievances in the excerpt summarize colonial complaints about taxes, troops, trade restrictions, and legal changes after 1763.",
-    d: "The Proclamation choice is close because it was also a source of friction, but it restricted settlement and is not the context for these grievances.",
+    d: "The “Proclamation” choice is plausible because it was also a source of friction, but it restricted settlement and is not the context for these grievances.",
     stim: excerpts.declarationGrievances,
   },
 ]);

@@ -87,7 +87,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "She acts in a way that is the opposite of what she feels.",
-    "Identify behavior that is too strong and that points the wrong way.",
+    "Identify behavior that is too strong and that points in the wrong direction.",
   ),
   question(
     "defenses",
@@ -201,7 +201,7 @@ export const bank = build("4.4", [
       ],
     ],
     "B",
-    "When every possible result counts as support, no result could show that the theory is wrong.",
+    "When every possible result counts as support, no result could show that the theory is incorrect.",
     "A scientific claim must be falsifiable. Identify the example in which nothing could count against it.",
   ),
   question(

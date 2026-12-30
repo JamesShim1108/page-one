@@ -129,7 +129,7 @@ export const bank = build("3.1", [
       ["The square of the speed, with a slope equal to half of the mass", null],
       [
         "The square of the speed, with a slope equal to the mass",
-        "The axis is right. Consider the ½ in the equation.",
+        "The axis is correct. Consider the ½ in the equation.",
       ],
     ],
     "A",
@@ -156,7 +156,7 @@ export const bank = build("3.1", [
     [
       ["K/4", null],
       ["K/2", "Half the speed does not give half the energy."],
-      ["−K/4", "The size is right. The change of direction does not make it negative."],
+      ["−K/4", "The size is correct. The change of direction does not make it negative."],
       ["−K/2", "Kinetic energy is never negative, and the speed is squared."],
     ],
     "C",

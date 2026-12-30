@@ -13,7 +13,7 @@ export const bank = build("6.5", [
         "40 rad/s",
         "This doubles the speed. The top of the wheel moves at 12 m/s, but v_cm = Rω uses the center.",
       ],
-      ["6 rad/s", "This would be right for a radius of 1 m."],
+      ["6 rad/s", "This would be correct for a radius of 1 m."],
     ],
     "A",
     "v_cm = Rω, so ω = 6/0.30 = 20 rad/s.",

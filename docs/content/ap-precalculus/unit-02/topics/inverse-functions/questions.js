@@ -244,7 +244,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-8"],
       choiceExplanations: [
         "Correct formula, and the domain of F⁻¹ is the range of F.",
-        "The formula is right, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
+        "The formula is correct, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
         "This is F itself, and 0 ≤ f ≤ 40 is the domain of F, not of F⁻¹.",
         "Subtract 3.50 before dividing by 2.25.",
       ],

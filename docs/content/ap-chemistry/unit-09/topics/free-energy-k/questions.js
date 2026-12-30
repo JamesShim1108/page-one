@@ -80,7 +80,7 @@ export const bank = build("9.5", [
     "calculate",
     2,
     "medium",
-    "Which set of units is right for ΔG° = −RT ln K with R = 8.314?",
+    "Which set of units is correct for ΔG° = −RT ln K with R = 8.314?",
     [
       ["ΔG° in kJ/mol and T in °C", "R has joules and kelvins."],
       ["ΔG° in J/mol and T in K", null],

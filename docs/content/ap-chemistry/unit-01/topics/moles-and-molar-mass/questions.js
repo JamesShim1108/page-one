@@ -110,7 +110,7 @@ export const bank = build("1.1", [
     "A student claims that 10 g of hydrogen gas, H₂, has about as many molecules as 10 g of oxygen gas, O₂, because the masses are equal. Which is the best response?",
     [
       [
-        "The claim is wrong, because H₂ has about 16 times as many molecules as O₂ in equal masses.",
+        "The claim is incorrect, because H₂ has about 16 times as many molecules as O₂ in equal masses.",
         null,
       ],
       [
@@ -118,7 +118,7 @@ export const bank = build("1.1", [
         "Equal numbers of moles do, but equal masses do not.",
       ],
       [
-        "The claim is wrong, because O₂ has about 16 times as many molecules.",
+        "The claim is incorrect, because O₂ has about 16 times as many molecules.",
         "Oxygen molecules are heavier, so there are fewer of them.",
       ],
       [

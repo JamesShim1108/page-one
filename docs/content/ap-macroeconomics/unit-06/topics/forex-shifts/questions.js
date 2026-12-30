@@ -94,7 +94,7 @@ export const bank = build("6.4", [
       ["Rates fall, and the currency depreciates.", "Borrowing raises interest rates."],
       [
         "Rates fall, and the currency appreciates.",
-        "Neither the direction of rates nor the link is right.",
+        "Neither the direction of rates nor the link is correct.",
       ],
       [
         "Rates rise, and the currency depreciates.",

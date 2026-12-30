@@ -50,10 +50,10 @@ export const bank = build("3.5", [
     "direction",
     1,
     "medium",
-    "A state found that 30% of drivers used their phones last year. After a new law, officials ask if the proportion has changed. Which hypotheses are right?",
+    "A state found that 30% of drivers used their phones last year. After a new law, officials ask if the proportion has changed. Which hypotheses are correct?",
     [
       ["H₀: p = 0.30, Hₐ: p < 0.30", "The question does not say “decreased.”"],
-      ["H₀: p ≠ 0.30, Hₐ: p = 0.30", "The two are the wrong way around."],
+      ["H₀: p ≠ 0.30, Hₐ: p = 0.30", "The two are reversed."],
       ["H₀: p̂ = 0.30, Hₐ: p̂ ≠ 0.30", "Hypotheses are about p rather than about p̂."],
       ["H₀: p = 0.30, Hₐ: p ≠ 0.30", null],
     ],

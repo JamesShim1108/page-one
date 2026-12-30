@@ -239,7 +239,7 @@ export const bank = topicBank("1.2", [
       ],
     ],
     why: "The passage describes different regional societies and then says they also reshaped their environments.",
-    d: "The near miss treats maize farming as a single shared pattern, but the passage stresses variety.",
+    d: "The closest incorrect choice treats maize farming as a single shared pattern, but the passage stresses variety.",
     stim: excerpts.originalNativeSocieties,
   },
   {

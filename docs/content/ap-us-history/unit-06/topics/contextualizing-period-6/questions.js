@@ -24,7 +24,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "With Southern members gone, Congress passed a program that helped manufacturers and railroads.",
-    "The national bank choice is close because it is about the government and business, but it is from the Jacksonian era and did not help industry to grow.",
+    "The “national bank” choice is plausible because it is about the government and business, but it is from the Jacksonian era and did not help industry to grow.",
   ),
   mc(
     "q02",
@@ -45,7 +45,7 @@ export const bank = topicBank("6.1", [
       ["Most Americans had left farming by 1890", "The facts do not mention farming."],
     ],
     "Both measures rose sharply over the same years.",
-    "The only buyers choice is close because railroads did buy much of the steel, but the figures do not rule out other buyers.",
+    "The “only buyers” choice is plausible because railroads did buy much of the steel, but the figures do not rule out other buyers.",
   ),
   mc(
     "q03",
@@ -69,7 +69,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "Cities offered industrial jobs, and people came from the countryside, the South, Europe, and Asia.",
-    "The settlers choice is close because it involves migration and railroads, but the main movement to cities came from farms and from abroad.",
+    "The “settlers” choice is plausible because it involves migration and railroads, but the main movement to cities came from farms and from abroad.",
     { kc: ["KC-6.2.I"] },
   ),
   mc(
@@ -94,7 +94,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "Farmers and workers formed groups such as the Farmers’ Alliance, the Knights of Labor, and the Populist Party.",
-    "The business leaders choice is close because Congress did pass an antitrust law, but the pressure for it came from critics rather than from the companies.",
+    "The “business leaders” choice is plausible because Congress did pass an antitrust law, but the pressure for it came from critics rather than from the companies.",
     { r: "causation", kc: ["KC-6.3.II"] },
   ),
   mc(
@@ -119,7 +119,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "The two panics closed banks and businesses and put many people out of work.",
-    "The tariff choice is close because tariffs were argued over all through the period, but it was the panics that brought sudden hardship.",
+    "The “tariff” choice is plausible because tariffs were argued over all through the period, but it was the panics that brought sudden hardship.",
     { kc: ["KC-6.1.II"] },
   ),
   mc(
@@ -141,7 +141,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "It describes a broader development and leads to the topic.",
-    "The Knights choice is close because it is accurate and from the right time, but it is evidence for the body of the essay.",
+    "The “Knights” choice is plausible because it is accurate and from the right time, but it is evidence for the body of the essay.",
     { kc: ["KC-6.1.I"] },
   ),
   mc(
@@ -166,7 +166,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "Both lowered the cost of transport and tied regions into larger markets.",
-    "The turnpikes choice is close because turnpikes also moved goods, but their primary purpose was not military.",
+    "The “turnpikes” choice is plausible because turnpikes also moved goods, but their primary purpose was not military.",
     { r: "comparison" },
   ),
   mc(
@@ -191,7 +191,7 @@ export const bank = topicBank("6.1", [
       ],
     ],
     "As a few families became very rich, people asked whether this was fair, and some writers answered that it was.",
-    "The decline choice is close because critics wanted fewer giant firms, but corporations continued to grow.",
+    "The “decline” choice is plausible because critics wanted fewer giant firms, but corporations continued to grow.",
     { kc: ["KC-6.3.I"] },
   ),
 ]);

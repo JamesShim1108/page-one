@@ -22,7 +22,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "Medicaid, passed in the same year, covers many people with low incomes.",
-    "The yearly income choice is close because it was debated a few years later, but it did not become law.",
+    "The “yearly income” choice is plausible because it was debated a few years later, but it did not become law.",
     { kc: ["KC-8.2.III.B.i"] },
   ),
   mc(
@@ -47,7 +47,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "President Johnson hoped to finish what the New Deal had begun.",
-    "The did nothing choice is close because it was also a theory about poverty, but it was the opposite one.",
+    "The “did nothing” choice is plausible because it was also a theory about poverty, but it was the opposite one.",
     { kc: ["KC-8.2.III.A"] },
   ),
   mc(
@@ -66,7 +66,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "Johnson spoke of the poverty that was left in the middle of plenty.",
-    "The used the federal government choice is close because it is the heart of both programs, but the question asks for a difference.",
+    "The “used the federal government” choice is plausible because it is the heart of both programs, but the question asks for a difference.",
     { r: "comparison", kc: ["KC-8.2.III.B.i"] },
   ),
   mc(
@@ -85,7 +85,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "It gave preference to relatives of people already here and to workers with needed skills.",
-    "The college degree choice is close because skills did count, but they were only one way to enter.",
+    "The “college degree” choice is plausible because skills did count, but they were only one way to enter.",
     { lo: "K", kc: ["KC-8.3.I.C"] },
   ),
   mc(
@@ -104,7 +104,7 @@ export const bank = topicBank("8.9", [
       ["The nation soon went back to the quotas of 1924", "They were not brought back."],
     ],
     "Family members could sponsor others, and so new communities grew quickly.",
-    "The Germany choice is close because supporters did think that Europeans would use the new system most, but this did not happen.",
+    "The “Germany” choice is plausible because supporters did think that Europeans would use the new system most, but this did not happen.",
     { r: "causation", lo: "K", kc: ["KC-8.3.I.C"] },
   ),
   mc(
@@ -123,7 +123,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "Johnson tried to pay for both “guns and butter,” and prices began to rise.",
-    "The end of poverty choice is close because the poverty rate did fall a good deal, but millions were still poor.",
+    "The “end of poverty” choice is plausible because the poverty rate did fall a good deal, but millions were still poor.",
     { r: "causation", kc: ["KC-8.2.II.C"] },
   ),
   mc(
@@ -145,7 +145,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "A program that is still in use after sixty years is strong evidence of a lasting effect.",
-    "The election choice is close because the victory made the laws possible, but it is a cause rather than an effect.",
+    "The “election” choice is plausible because the victory made the laws possible, but it is a cause rather than an effect.",
     { kc: ["KC-8.2.II.C"] },
   ),
   mc(
@@ -167,7 +167,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "It came in the same two years as the Civil Rights Act and the Voting Rights Act.",
-    "The World War II choice is close because the war did begin to change views on immigration, but the law came twenty years later.",
+    "The “World War II” choice is plausible because the war did begin to change views on immigration, but the law came twenty years later.",
     { lo: "K", kc: ["KC-8.3.I.C"] },
   ),
   mc(
@@ -189,7 +189,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "He wants people to be “more concerned with the quality of their goals than the quantity of their goods.”",
-    "The number of goods choice is close because he does mention abundance, but he treats it as a base rather than as the goal.",
+    "The “number of goods” choice is plausible because he does mention abundance, but he treats it as a base rather than as the goal.",
     { ...T, kc: ["KC-8.2.III.B.i"] },
   ),
   mc(
@@ -211,7 +211,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "He calls for “an end to poverty and racial injustice.”",
-    "The National Security choice is close because it was also a large federal law of the postwar years, but it dealt with defense.",
+    "The “National Security” choice is plausible because it was also a large federal law of the postwar years, but it dealt with defense.",
     { ...T, r: "causation", kc: ["KC-8.2.III.B.i"] },
   ),
   mc(
@@ -236,7 +236,7 @@ export const bank = topicBank("8.9", [
       ],
     ],
     "Goldwater argued that federal programs took away freedom and should be cut.",
-    "The Harrington choice is close because he did criticize the program, but for doing too little.",
+    "The “Harrington” choice is plausible because he did criticize the program, but for doing too little.",
     { ...T, r: "comparison", kc: ["KC-8.2.III.A"] },
   ),
 ]);

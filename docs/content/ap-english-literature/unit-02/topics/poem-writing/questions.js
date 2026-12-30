@@ -24,7 +24,7 @@ export const bank = build("2.6", [
     "paragraph",
     7,
     "easy",
-    "What should come right after a quotation in a paragraph of analysis?",
+    "What should come immediately after a quotation in a paragraph of analysis?",
     [
       [
         "Another quotation that says the same thing",

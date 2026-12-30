@@ -18,7 +18,7 @@ export const bank = {
         "log₄ (2·32) = log₄ 64 = 3.",
         "The product property multiplies the arguments; it does not add them.",
         "log₄ 16 = 2, which divides 32 by 2 instead of multiplying.",
-        "8 = 2³ uses the wrong base.",
+        "8 = 2³ uses the incorrect base.",
       ],
       nearMissIndex: 1,
       distinguisher: "Add logarithms by multiplying their arguments.",

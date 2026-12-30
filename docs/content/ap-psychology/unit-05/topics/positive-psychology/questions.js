@@ -71,7 +71,7 @@ export const bank = build("5.2", [
       ],
       [
         "Thinking about past mistakes each night",
-        "Going over mistakes again and again is linked with lower mood.",
+        "Going over mistakes repeatedly is linked with lower mood.",
       ],
       ["Expressing gratitude", null],
     ],

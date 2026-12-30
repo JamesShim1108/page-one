@@ -44,7 +44,7 @@ export const bank = build("3.5", [
     ],
     "C",
     "The child uses the rule “add -ed” with a verb that does not follow it.",
-    "The word order is right. The error is in applying a rule too widely.",
+    "The word order is correct. The error is in applying a rule too widely.",
   ),
   question(
     "building-blocks",
@@ -175,7 +175,7 @@ export const bank = build("3.5", [
       ["The study can show a relationship, but not a cause.", null],
     ],
     "A",
-    "Nobody was assigned to hear more or fewer words, so other differences between homes could explain the result.",
+    "No one was assigned to hear more or fewer words, so other differences between homes could explain the result.",
     "An experiment needs random assignment. Here the researcher only measured what was already happening.",
   ),
 ]);

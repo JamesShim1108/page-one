@@ -10,7 +10,7 @@ export const bank = build("8.1", [
       ["0.011 kg/m³", "This multiplies the mass by the volume."],
       ["2,700 kg/m³", null],
       ["270 kg/m³", "Check the decimal point: 5.4 ÷ 0.0020."],
-      ["370 kg/m³", "This divides the wrong way and misplaces the decimal point."],
+      ["370 kg/m³", "This inverts the division and misplaces the decimal point."],
     ],
     "A",
     "ρ = m/V = 5.4/0.0020 = 2,700 kg/m³, which fits aluminum.",
@@ -66,7 +66,7 @@ export const bank = build("8.1", [
     [
       [
         "It can be compressed, and it flows without friction.",
-        "The second part is right. An ideal fluid cannot be compressed.",
+        "The second part is correct. An ideal fluid cannot be compressed.",
       ],
       [
         "It cannot be compressed, and it is very sticky.",

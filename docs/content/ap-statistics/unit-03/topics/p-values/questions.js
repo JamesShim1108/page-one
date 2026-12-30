@@ -86,7 +86,7 @@ export const bank = build("3.6", [
         "The p-value is not an estimate of p.",
       ],
       [
-        "If more than 40% own a dog, the test will be wrong 12% of the time.",
+        "If more than 40% own a dog, the test will be incorrect 12% of the time.",
         "The p-value assumes the null rather than the alternative.",
       ],
     ],
@@ -132,7 +132,7 @@ export const bank = build("3.6", [
       ],
       [
         "39 or fewer heads, or 61 or more, if the coin is fair",
-        "This would be right for a two-sided alternative.",
+        "This would be correct for a two-sided alternative.",
       ],
     ],
     "D",

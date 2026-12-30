@@ -138,7 +138,7 @@ export const bank = build("6.1", [
       ],
       [
         "The dividends are in the capital and financial account, and the purchase is not.",
-        "This is the wrong way around.",
+        "This is reversed.",
       ],
     ],
     "D",

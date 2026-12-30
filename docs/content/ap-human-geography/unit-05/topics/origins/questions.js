@@ -84,7 +84,7 @@ export const bank = build("5.3", [
     [
       [
         "It fell, because the new crops were poisonous",
-        "Some people feared this, but they were wrong.",
+        "Some people feared this, but they were incorrect.",
       ],
       ["It fell, because the farmers moved to the Americas", "Far too few people left."],
       ["It did not change, because no one ate the new crops", "They became basic foods."],

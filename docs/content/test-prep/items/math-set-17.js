@@ -157,7 +157,10 @@ export const items = [
     stem: "6x − 9y = 15\nkx + 12y = −20\n\nIn the given system of equations, k is a constant. The system has infinitely many solutions. What is the value of k?",
     options: [
       ["−6", "The second equation is −4/3 of the first, not −1 of it."],
-      ["8", "This has the wrong sign, because the second equation is −4/3 of the first."],
+      [
+        "8",
+        "This has the incorrect sign, because the second equation is −4/3 of the first.",
+      ],
       ["−8", null],
       ["−9/2", "This multiplies 6 by −3/4, which is the ratio inverted."],
     ],

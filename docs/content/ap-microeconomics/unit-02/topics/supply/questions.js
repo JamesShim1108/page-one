@@ -93,7 +93,7 @@ export const bank = build("2.2", [
     "shift",
     3,
     "medium",
-    "The price of cotton shirts rises after a famous singer wears one. A student says that supply has increased. What is right?",
+    "The price of cotton shirts rises after a famous singer wears one. A student says that supply has increased. What is correct?",
     [
       [
         "Supply has increased, because more shirts are made.",

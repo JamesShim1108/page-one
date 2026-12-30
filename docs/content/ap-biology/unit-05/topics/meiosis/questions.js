@@ -110,19 +110,19 @@ export const bank = build("5.1", [
     "A student claims, “Meiosis II is what cuts the number of chromosomes in half.” Which response is best?",
     [
       [
-        "The student is right, because meiosis II makes four cells.",
+        "The student is correct, because meiosis II makes four cells.",
         "The number of cells is not the number of chromosomes in each one.",
       ],
       [
-        "The student is right, because the chromatids separate in meiosis II.",
+        "The student is correct, because the chromatids separate in meiosis II.",
         "Separating chromatids does not change the number of sets.",
       ],
       [
-        "The student is wrong, because the homologous pairs had already been separated in meiosis I.",
+        "The student is incorrect, because the homologous pairs had already been separated in meiosis I.",
         null,
       ],
       [
-        "The student is wrong, because the DNA is copied again before meiosis II.",
+        "The student is incorrect, because the DNA is copied again before meiosis II.",
         "The DNA is not copied between the two divisions.",
       ],
     ],

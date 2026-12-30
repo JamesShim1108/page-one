@@ -108,7 +108,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Chattel slavery meant lifelong, hereditary bondage in which people were legal property, unlike a contract for a limited term.",
-    d: "The contract choice describes indentured servitude, so it is the near miss that confuses the two systems.",
+    d: "The contract choice describes indentured servitude, so it is the closest incorrect choice that confuses the two systems.",
   },
   {
     id: "q05",
@@ -135,7 +135,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Under the law, slavery passed from mother to child, so descendants of enslaved women were enslaved in perpetuity.",
-    d: "The law concerned mothers, so the near miss that mentions white fathers uses the wrong parent to describe the rule.",
+    d: "The law concerned mothers, so the closest incorrect choice that mentions white fathers uses the wrong parent to describe the rule.",
   },
   {
     id: "q06",
@@ -323,7 +323,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Interpretation A emphasizes planters' economic need for a permanent workforce, and Interpretation B emphasizes English attitudes toward Africans.",
-    d: "The laws choice is tempting because both passages mention laws, but they agree about the laws and differ about their causes.",
+    d: "The “laws” choice is plausible because both passages mention laws, but they agree about the laws and differ about their causes.",
     stim: [excerpts.originalSlaveryEconomic, excerpts.originalSlaveryPrejudice],
   },
   {

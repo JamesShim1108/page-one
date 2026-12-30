@@ -8,7 +8,7 @@ export const bank = build("5.5", [
     "Which three conditions must a collision satisfy in order to produce a reaction?",
     [
       ["Pressure, volume, and temperature", "These describe a gas."],
-      ["Contact, enough energy, and the right orientation", null],
+      ["Contact, enough energy, and the correct orientation", null],
       ["A catalyst, heat, and light", "None of these is needed for every reaction."],
       ["Mass, charge, and polarity", "These are not the conditions of the model."],
     ],
@@ -28,7 +28,7 @@ export const bank = build("5.5", [
         "Then almost every collision would work.",
       ],
       ["There are too few collisions.", "This collision did happen."],
-      ["They hit in the wrong orientation.", null],
+      ["They hit in the incorrect orientation.", null],
     ],
     "A",
     "Energy alone is not enough.",
@@ -155,6 +155,6 @@ export const bank = build("5.5", [
     ],
     "D",
     "Atoms are the same on every side, so orientation is not a problem.",
-    "Which collisions can be in the wrong orientation?",
+    "Which collisions can be in the incorrect orientation?",
   ),
 ]);

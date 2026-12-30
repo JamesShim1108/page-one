@@ -127,7 +127,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "The wealth is right, but Islam had reached West Africa centuries earlier through merchants.",
+        "The wealth is accurate, but Islam had reached West Africa centuries earlier through merchants.",
         "The pilgrimage made Mali famous in Cairo and beyond and linked Musa to Muslim scholars and rulers.",
         "Musa returned and sponsored mosques and scholarship.",
         "The journey was a religious pilgrimage, not an invasion.",

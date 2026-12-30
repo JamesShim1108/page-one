@@ -133,10 +133,13 @@ export const bank = build("2.6", [
     "In a city, 90% of drivers in accidents were wearing seat belts. A driver says, “So it is safer not to wear one.” What is the best response?",
     [
       [
-        "The driver is right, because 90% is much more than 10%.",
+        "The driver is correct, because 90% is much more than 10%.",
         "This compares the wrong groups.",
       ],
-      ["The driver is wrong, because the 90% must be a mistake.", "It can be correct."],
+      [
+        "The driver is incorrect, because the 90% must be a mistake.",
+        "It can be correct.",
+      ],
       [
         "The 90% is about drivers in accidents, not the risk for those who wear belts.",
         null,
@@ -147,7 +150,7 @@ export const bank = build("2.6", [
       ],
     ],
     "D",
-    "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everybody wears one, most drivers in accidents will as well.",
+    "It is P(belt | accident). To judge safety, you need the chance of injury given a belt and given no belt. If nearly everyone wears one, most drivers in accidents will as well.",
     "What is the group for the 90%?",
   ),
 ]);

@@ -60,7 +60,7 @@ export const bank = build("7.6", [
     [
       [
         "y = e^(4x) + C",
-        "The constant is added right after you integrate, and it becomes a factor.",
+        "The constant is added immediately after you integrate, and it becomes a factor.",
       ],
       ["y = 4eˣ + C", "The 4 belongs in the exponent."],
       ["y = Ce^(4x)", null],

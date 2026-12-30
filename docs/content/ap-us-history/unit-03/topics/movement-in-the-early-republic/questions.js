@@ -27,7 +27,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Native leaders judged which European power or American government was most likely to respect their lands and their trade, and changed their alliances when those calculations changed.",
-    d: "The order-from-Europe choice is close because Native groups allied with empires, but they did so for their own reasons.",
+    d: "The “order-from-Europe” choice is plausible because Native groups allied with empires, but they did so for their own reasons.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "The Revolution forced Native nations to choose sides, and the Iroquois Confederacy divided.",
-    d: "The united-behind-the-British choice is close because many Iroquois nations did side with Britain, but others supported the Patriots.",
+    d: "The “united-behind-the-British” choice is plausible because many Iroquois nations did side with Britain, but others supported the Patriots.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "The treaty set the boundaries of the United States without consulting Native nations, which made later conflict likely.",
-    d: "The protection choice is close because Britain had earlier tried to limit settlement in 1763, but the 1783 treaty did not.",
+    d: "The “protection” choice is plausible because Britain had earlier tried to limit settlement in 1763, but the 1783 treaty did not.",
   },
   {
     id: "q04",
@@ -106,7 +106,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Britain's continued presence in the Northwest and its support for Native resistance conflicted with American claims to the region.",
-    d: "The Atlantic-coast choice is close because Britain had armed Native allies before, but the conflict in the 1790s was in the Ohio country.",
+    d: "The “Atlantic-coast” choice is plausible because Britain had armed Native allies before, but the conflict in the 1790s was in the Ohio country.",
   },
   {
     id: "q05",
@@ -132,7 +132,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Migrants from North America and other parts of the world moved west, and Kentucky and Tennessee became states in the 1790s.",
-    d: "The Proclamation choice is close because it was an earlier limit on settlement, but it did not hold after the Revolution.",
+    d: "The “Proclamation” choice is plausible because it was an earlier limit on settlement, but it did not hold after the Revolution.",
   },
   {
     id: "q06",
@@ -159,7 +159,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Competition for land and resentment of distant authority fueled conflicts, as the Whiskey Rebellion suggested.",
-    d: "The all-agree choice is close because settlers shared some interests, but they were divided by ethnicity and by competing claims.",
+    d: "The “all-agree” choice is plausible because settlers shared some interests, but they were divided by ethnicity and by competing claims.",
   },
   {
     id: "q07",
@@ -187,7 +187,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "The growth of slavery in the Deep South and the rise of antislavery sentiment elsewhere created distinct regional attitudes.",
-    d: "The both-agreed choice is close because the Constitution allowed an end to the slave trade in 1808, but that did not end slavery.",
+    d: "The “both-agreed” choice is plausible because the Constitution allowed an end to the slave trade in 1808, but that did not end slavery.",
   },
   {
     id: "q08",
@@ -215,7 +215,7 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Eli Whitney's invention made it much easier to process short-staple cotton, which made cotton profitable and spread slavery westward.",
-    d: "The Constitution choice is close because the Constitution protected slavery, but it did not require importing more enslaved people.",
+    d: "The “Constitution” choice is plausible because the Constitution protected slavery, but it did not require importing more enslaved people.",
   },
   {
     id: "q09",
@@ -242,6 +242,6 @@ export const bank = topicBank("3.12", [
       ],
     ],
     why: "Free Black communities in the North formed churches and aid societies, which became centers of community life and antislavery action.",
-    d: "The Quaker choice is close because Quakers opposed slavery, but the Society was founded by Black leaders.",
+    d: "The “Quaker” choice is plausible because Quakers opposed slavery, but the Society was founded by Black leaders.",
   },
 ]);

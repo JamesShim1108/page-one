@@ -25,7 +25,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Free-Soilers wanted western land kept open to free workers and closed to slavery.",
-    d: "The immediate end choice is close because the Free-Soilers opposed slavery, but they sought to stop its spread rather than to end it in the states.",
+    d: "The “immediate end” choice is plausible because the Free-Soilers opposed slavery, but they sought to stop its spread rather than to end it in the states.",
   },
   {
     id: "q02",
@@ -50,7 +50,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Senator Cass and later Senator Douglas argued that the people living in a territory should settle the question for themselves.",
-    d: "The Congress ban choice is close because both ideas concerned the territories, but the Wilmot Proviso left the decision to Congress and popular sovereignty left it to settlers.",
+    d: "The “Congress ban” choice is plausible because both ideas concerned the territories, but the Wilmot Proviso left the decision to Congress and popular sovereignty left it to settlers.",
   },
   {
     id: "q03",
@@ -75,7 +75,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "The Senate had been evenly divided between free and slave states, and Southerners feared losing their veto over laws about slavery.",
-    d: "The population choice is close because California had been settled only recently, but the Gold Rush had brought enough people, and the dispute was about the balance in the Senate.",
+    d: "The “population” choice is plausible because California had been settled only recently, but the Gold Rush had brought enough people, and the dispute was about the balance in the Senate.",
   },
   {
     id: "q04",
@@ -101,7 +101,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "The Compromise admitted California as a free state, used popular sovereignty in Utah and New Mexico, and strengthened the Fugitive Slave Act.",
-    d: "The abolished in D.C. choice is close because the Compromise did affect the capital, but it ended only the slave trade there rather than slavery itself.",
+    d: "The abolished in D.C. choice is plausible because the Compromise did affect the capital, but it ended only the slave trade there rather than slavery itself.",
   },
   {
     id: "q05",
@@ -127,7 +127,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "The Act required Northerners to help capture people who had escaped, and it turned many of them against the South.",
-    d: "The fewer escapes choice is close because the Act aimed to stop escapes, but Northerners resisted it and the debate over slavery grew.",
+    d: "The “fewer escapes” choice is plausible because the Act aimed to stop escapes, but Northerners resisted it and the debate over slavery grew.",
   },
   {
     id: "q06",
@@ -154,7 +154,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Each compromise balanced free and slave states and sought to avoid a crisis over the territories.",
-    d: "The 36°30′ choice is close because the Missouri Compromise used that line, but the Compromise of 1850 did not.",
+    d: "The “36°30′” choice is plausible because the Missouri Compromise used that line, but the Compromise of 1850 did not.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Each section accepted parts of the Compromise and objected to the part that seemed to favor the other.",
-    d: "The reversed choice is close because it names the same two provisions, but it gives each section the wrong objection.",
+    d: "The “reversed” choice is plausible because it names the same two provisions, but it gives each section the wrong objection.",
   },
   {
     id: "q08",
@@ -206,7 +206,7 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "Southern delegates feared that the free states would take control of Congress and limit the spread of slavery.",
-    d: "The tariff dispute choice is close because Southern leaders had threatened to resist federal law before, but that dispute came in 1832.",
+    d: "The “tariff dispute” choice is plausible because Southern leaders had threatened to resist federal law before, but that dispute came in 1832.",
   },
   {
     id: "q09",
@@ -232,6 +232,6 @@ export const bank = topicBank("5.4", [
       ],
     ],
     why: "The novel was widely read, and it made the human cost of slavery vivid to Northern readers.",
-    d: "The repeal choice is close because the novel angered Northerners about the Act, but Congress did not repeal it until 1864.",
+    d: "The “repeal” choice is plausible because the novel angered Northerners about the Act, but Congress did not repeal it until 1864.",
   },
 ]);

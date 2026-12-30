@@ -60,7 +60,7 @@ export const bank = build("4.4", [
       ["MR is below demand.", "This is true in the short run as well."],
     ],
     "D",
-    "Price equals ATC, so economic profit is zero, and nobody wants to enter or leave.",
+    "Price equals ATC, so economic profit is zero, and no one wants to enter or leave.",
     "What is the distance between P₁ and ATC?",
     long,
   ),

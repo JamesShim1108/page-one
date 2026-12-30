@@ -9,7 +9,10 @@ export const bank = build("2.7", [
     [
       ["3 N", "This uses the mass in place of the weight."],
       ["30 N", null],
-      ["75 N", "This divides by the wrong number. Multiply the normal force by 0.20."],
+      [
+        "75 N",
+        "This divides by the incorrect number. Multiply the normal force by 0.20.",
+      ],
       ["150 N", "This is the normal force."],
     ],
     "A",

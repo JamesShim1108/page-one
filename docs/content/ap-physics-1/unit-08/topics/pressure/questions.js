@@ -10,7 +10,7 @@ export const bank = build("8.2", [
       ["100 Pa", "This multiplies the weight by the area."],
       ["400 Pa", null],
       ["4,000 Pa", "This multiplies by 10 as well. The weight is given already."],
-      ["200 Pa", "This would be right for an area of 1 m²."],
+      ["200 Pa", "This would be correct for an area of 1 m²."],
     ],
     "A",
     "P = F/A = 200/0.50 = 400 Pa.",

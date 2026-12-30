@@ -97,7 +97,7 @@ export const bank = build("9.5", [
     "medium",
     "A path has r′(t) = ⟨1, 2t⟩ and passes through (3, 5) at t = 1. What are the constants in r(t) = ⟨t + C₁, t² + C₂⟩?",
     [
-      ["C₁ = 3, C₂ = 5", "This would be right if the point were given at t = 0."],
+      ["C₁ = 3, C₂ = 5", "This would be correct if the point were given at t = 0."],
       ["C₁ = 4, C₂ = 6", "Subtract 1. Do not add it."],
       ["C₁ = 2, C₂ = 4", null],
       ["C₁ = 2, C₂ = 3", "t² = 1 at t = 1, so C₂ = 5 − 1."],

@@ -28,7 +28,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "Leaders such as Henry Grady asked for mills, railroads, and Northern investment.",
-    "The give land choice is close because Grady spoke of small farms, but he did not call for land to be redistributed.",
+    "The “give land” choice is plausible because Grady spoke of small farms, but he did not call for land to be redistributed.",
   ),
   mc(
     "q02",
@@ -49,7 +49,7 @@ export const bank = topicBank("6.4", [
       ["Most planters grew wheat in place of cotton", "Cotton remained the main crop."],
     ],
     "Sharecropping and tenant farming lasted through the period.",
-    "The mills choice is close because cotton mills did spread, but farming still employed most people.",
+    "The “mills” choice is plausible because cotton mills did spread, but farming still employed most people.",
     { r: "continuity" },
   ),
   mc(
@@ -71,7 +71,7 @@ export const bank = topicBank("6.4", [
       ["poll taxes violated the Fifteenth Amendment", "The case was not about voting."],
     ],
     "The decision gave legal support to segregation for more than half a century.",
-    "The could not separate choice is close because it was argued in the case, but only one justice agreed with it.",
+    "The “could not separate” choice is plausible because it was argued in the case, but only one justice agreed with it.",
     { kc: ["KC-6.3.II.C"] },
   ),
   mc(
@@ -96,7 +96,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "The rules sounded neutral, but officials applied them to keep Black men from the polls.",
-    "The only in the North choice is close because it names the right amendment, but the amendment covers every state.",
+    "The “only in the North” choice is plausible because it names the right amendment, but the amendment covers every state.",
     { kc: ["KC-6.3.II.C"] },
   ),
   mc(
@@ -121,7 +121,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "As a journalist, she investigated lynchings and published what she found.",
-    "The schools choice is close because it was also a response to life in the South, but it belongs to Washington.",
+    "The “schools” choice is plausible because it was also a response to life in the South, but it belongs to Washington.",
     { kc: ["KC-6.3.II.C"] },
   ),
   mc(
@@ -146,7 +146,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "A merchant lent supplies against the next harvest, charged high prices, and wanted a crop that was easy to sell.",
-    "The voting choice is close because many of the same farmers lost the vote, but the lien system was about credit.",
+    "The “voting” choice is plausible because many of the same farmers lost the vote, but the lien system was about credit.",
     { r: "causation", near: 3 },
   ),
   mc(
@@ -171,7 +171,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "With federal troops gone and courts unwilling to act, states were free to pass such laws.",
-    "The Supreme Court choice is close because the Court did weaken the amendment, but it remained in the Constitution.",
+    "The “Supreme Court” choice is plausible because the Court did weaken the amendment, but it remained in the Constitution.",
     { kc: ["KC-6.3.II.C"] },
   ),
   mc(
@@ -193,7 +193,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "A few industrial cities did not change how most people earned a living.",
-    "The Grady choice is close because it is about the New South, but it shows only a hope.",
+    "The “Grady” choice is plausible because it is about the New South, but it shows only a hope.",
   ),
   mc(
     "t01",
@@ -217,7 +217,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "Washington speaks of friendly relations. Wells writes that giving up rights for peace “did not remove the trouble.”",
-    "The armed self-defense choice is close because the two do differ on how to respond, but it gives each view to the wrong author.",
+    "The “armed self-defense” choice is plausible because the two do differ on how to respond, but it gives each view to the wrong author.",
     { ...T, r: undefined },
   ),
   mc(
@@ -242,7 +242,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "He wanted white support for schools and jobs, and a demand for the vote would have put it at risk.",
-    "The do business choice is close because he speaks about business, but he praises the South on that point.",
+    "The “do business” choice is plausible because he speaks about business, but he praises the South on that point.",
     T,
   ),
   mc(
@@ -267,7 +267,7 @@ export const bank = topicBank("6.4", [
       ],
     ],
     "In the 1890s, segregation, voting laws, and lynching all increased.",
-    "The federal efforts choice is close because it is about the same issue, but the government had stopped protecting Black voters.",
+    "The “federal efforts” choice is plausible because it is about the same issue, but the government had stopped protecting Black voters.",
     T,
   ),
 ]);

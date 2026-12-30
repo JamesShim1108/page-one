@@ -25,7 +25,7 @@ export const bank = build("6.2", [
       ["Only one of the two old strands is used as a template.", "Both are used."],
       [
         "The old strands join again after they are copied.",
-        "This was one early idea, called conservative replication. It turned out to be wrong.",
+        "This was one early idea, called conservative replication. It turned out to be incorrect.",
       ],
     ],
     "D",
@@ -134,7 +134,10 @@ export const bank = build("6.2", [
       ],
       ["The hydrogen bonds between the bases cannot break.", "Helicase breaks them."],
       ["The DNA ahead of the fork becomes too tightly twisted.", null],
-      ["New nucleotides pair with the wrong bases.", "The drug does not act on pairing."],
+      [
+        "New nucleotides pair with the incorrect bases.",
+        "The drug does not act on pairing.",
+      ],
     ],
     "A",
     "As the strands are pulled apart, the DNA in front winds up more tightly. Topoisomerase allows it to relax.",

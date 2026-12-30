@@ -149,7 +149,7 @@ export const bank = build("2.13", [
         "Agencies ask for public comments before they finish writing a rule.",
         "This makes the process more open.",
       ],
-      ["Officials whom nobody elected make decisions with the force of law.", null],
+      ["Officials whom no one elected make decisions with the force of law.", null],
     ],
     "B",
     "Voters can remove members of Congress for a bad law, but they cannot vote out the head of an agency.",

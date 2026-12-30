@@ -117,8 +117,8 @@ export const bank = build("1.6", [
     [
       ["Two groups, children and adults, are in the data.", null],
       [
-        "All of the heights were measured in the wrong units.",
-        "Wrong units would move all of the values and would not make two peaks.",
+        "All of the heights were measured in the incorrect units.",
+        "Incorrect units would move all of the values and would not make two peaks.",
       ],
       [
         "The bins are all the same width.",

@@ -36,7 +36,7 @@ export const bank = build("3.4", [
       ["The newspapers could print the Pentagon Papers.", null],
       [
         "The newspapers had to pay for libel.",
-        "Nobody claimed that the papers were false.",
+        "No one claimed that the papers were false.",
       ],
       [
         "The government could stop the papers until the war was over.",

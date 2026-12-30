@@ -27,7 +27,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Douglas applied popular sovereignty to Kansas and Nebraska, and the Act repealed the Missouri Compromise ban on slavery north of the line.",
-    d: "The banned choice is close because Kansas and Nebraska lay north of the old line where slavery had been banned, but the Act repealed that ban.",
+    d: "The “banned” choice is plausible because Kansas and Nebraska lay north of the old line where slavery had been banned, but the Act repealed that ban.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Northern anger at the repeal of the Missouri Compromise brought together Free-Soilers, antislavery Whigs, and antislavery Democrats.",
-    d: "The settled for a generation choice is close because Douglas hoped popular sovereignty would end the dispute, but the Act renewed it.",
+    d: "The “settled for a generation” choice is plausible because Douglas hoped popular sovereignty would end the dispute, but the Act renewed it.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Republicans came together to keep slavery out of the territories, not to abolish it in the states.",
-    d: "The slavery in every state choice is close because Republicans disliked slavery, but their platform aimed at stopping its spread.",
+    d: "The “slavery in every state” choice is plausible because Republicans disliked slavery, but their platform aimed at stopping its spread.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Popular sovereignty invited both sides to send settlers, and the contest for control turned violent.",
-    d: "The war with Native nations choice is close because Kansas was Native land before settlement, but the 1856 violence was between rival settlers.",
+    d: "The “war with Native nations” choice is plausible because Kansas was Native land before settlement, but the 1856 violence was between rival settlers.",
   },
   {
     id: "q05",
@@ -129,7 +129,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Chief Justice Taney wrote that Congress could not prohibit slavery in the territories and that African Americans could not be citizens.",
-    d: "The freedom choice is close because Scott had sued on that ground, but the Court ruled that he remained enslaved.",
+    d: "The “freedom” choice is plausible because Scott had sued on that ground, but the Court ruled that he remained enslaved.",
   },
   {
     id: "q06",
@@ -155,7 +155,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "The ruling denied the Republican goal of banning slavery in the territories and convinced many Northerners that a “slave power” controlled the government.",
-    d: "The accept the spread choice is close because the Court's authority was great, but Northern voters rejected the ruling and turned to the Republicans.",
+    d: "The “accept the spread” choice is plausible because the Court's authority was great, but Northern voters rejected the ruling and turned to the Republicans.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "The Whigs split over slavery, while the Republicans formed in the North and won no Southern electoral votes in 1860.",
-    d: "The opposed the spread choice is close because some Whigs were antislavery, but the party as a whole did not take that position.",
+    d: "The “opposed the spread” choice is plausible because some Whigs were antislavery, but the party as a whole did not take that position.",
   },
   {
     id: "q08",
@@ -208,7 +208,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Southerners wanted slavery protected in the territories, and Douglas's answer allowed settlers to defeat it in practice.",
-    d: "The Congress ban choice is close because Douglas's answer limited slavery, but he relied on settlers rather than Congress.",
+    d: "The “Congress ban” choice is plausible because Douglas's answer limited slavery, but he relied on settlers rather than Congress.",
   },
   {
     id: "t01",
@@ -233,7 +233,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Lincoln says that slavery has “always failed to be a bond of union” and has been “an element of division in the house.”",
-    d: "The bond of union choice is close because Lincoln uses those words, but he says slavery had failed to be one.",
+    d: "The “bond of union” choice is plausible because Lincoln uses those words, but he says slavery had failed to be one.",
     stim: excerpts.lincolnOttawa,
   },
   {
@@ -260,7 +260,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Lincoln was running against Douglas for the Senate, and he accused Douglas and his allies of putting slavery “on a new basis.”",
-    d: "The Democratic nominee choice is close because the two men were rivals in the same race, but Douglas was the Democrat and Lincoln the Republican.",
+    d: "The “Democratic nominee” choice is plausible because the two men were rivals in the same race, but Douglas was the Democrat and Lincoln the Republican.",
     stim: excerpts.lincolnOttawa,
   },
   {
@@ -287,7 +287,7 @@ export const bank = topicBank("5.6", [
       ],
     ],
     why: "Lincoln says that if the opponents of slavery “arrest the further spread of it,” the public mind will “rest in the belief that it is in the course of ultimate extinction.”",
-    d: "The lawful in all states choice is close because Lincoln names it, but he says it would follow if slavery's advocates succeeded in pushing it forward.",
+    d: "The “lawful in all states” choice is plausible because Lincoln names it, but he says it would follow if slavery's advocates succeeded in pushing it forward.",
     stim: excerpts.lincolnOttawa,
   },
 ]);

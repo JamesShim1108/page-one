@@ -22,7 +22,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "The law of 1965 had ended the quotas that favored Europe.",
-    "The Italy choice is close because it describes the last great wave of immigration, but that wave ended in the 1920s.",
+    "The “Italy” choice is plausible because it describes the last great wave of immigration, but that wave ended in the 1920s.",
     { kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -41,7 +41,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "Seats in the House move with the census every ten years.",
-    "The New York choice is close because the state is still one of the largest, but it grew more slowly than the South and West.",
+    "The “New York” choice is plausible because the state is still one of the largest, but it grew more slowly than the South and West.",
     { r: "causation" },
   ),
   mc(
@@ -60,7 +60,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "Some arrived with little schooling, and others with advanced degrees.",
-    "The farming choice is close because farms did depend on immigrant workers, but they were only a part of the total.",
+    "The “farming” choice is plausible because farms did depend on immigrant workers, but they were only a part of the total.",
     { r: "causation", kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -79,7 +79,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "About 2.7 million people gained legal status.",
-    "The ended choice is close because the law was meant to reduce unauthorized immigration, but it did not stop immigration.",
+    "The “ended” choice is plausible because the law was meant to reduce unauthorized immigration, but it did not stop immigration.",
     { kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -101,7 +101,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "President Reagan signed the act in 1986 with votes from both parties.",
-    "The some people choice is close because it shows a divided public, but it does not show how the parties were divided.",
+    "The “some people” choice is plausible because it shows a divided public, but it does not show how the parties were divided.",
     { kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -123,7 +123,7 @@ export const bank = topicBank("9.5", [
       ["A shortage of land", "Land was cheaper and easier to find there."],
     ],
     "Cities such as Phoenix, Houston, and Atlanta about doubled in size or grew even more, counting their suburbs.",
-    "The steel mills choice is close because jobs did shape migration, but the mills were closing, and people left.",
+    "The “steel mills” choice is plausible because jobs did shape migration, but the mills were closing, and people left.",
   ),
   mc(
     "q07",
@@ -144,7 +144,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "In both periods, some native-born Americans feared the change.",
-    "The same countries choice is close because Mexico was a source in both, but most people in 1900 came from Europe.",
+    "The “same countries” choice is plausible because Mexico was a source in both, but most people in 1900 came from Europe.",
     { r: "comparison", kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -166,7 +166,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "By then, about 11 million people were living in the country without legal status.",
-    "The end of the Cold War choice is close because wars in Central America had sent many people north in the 1980s, but the debate in 2006 was about a much larger movement.",
+    "The “end of the Cold War” choice is plausible because wars in Central America had sent many people north in the 1980s, but the debate in 2006 was about a much larger movement.",
     { kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -191,7 +191,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "It went from 4.7 percent to 13.9 percent.",
-    "The 1970s choice is close because growth did begin in that decade, but the gain of 4.5 million was smaller than the gains that came later.",
+    "The “1970s” choice is plausible because growth did begin in that decade, but the gain of 4.5 million was smaller than the gains that came later.",
     { ...T, kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -210,7 +210,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "Relatives of citizens and residents could now come from any part of the world.",
-    "The Bracero choice is close because it brought many workers from Mexico, but on short contracts and before the period in the table.",
+    "The “Bracero” choice is plausible because it brought many workers from Mexico, but on short contracts and before the period in the table.",
     { ...T, r: "causation", kc: ["KC-9.2.II.B"] },
   ),
   mc(
@@ -229,7 +229,7 @@ export const bank = topicBank("9.5", [
       ],
     ],
     "In 1910, it was about 14.7 percent.",
-    "The 1945 choice is close because it is also outside the table, but the quotas and the war had kept the share low.",
+    "The “1945” choice is plausible because it is also outside the table, but the quotas and the war had kept the share low.",
     { ...T, kc: ["KC-9.2.II.B"] },
   ),
 ]);

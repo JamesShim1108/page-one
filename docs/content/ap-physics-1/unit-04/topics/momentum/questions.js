@@ -73,7 +73,7 @@ export const bank = build("4.1", [
     "medium",
     "A 0.050 kg arrow has the same momentum as a 5.0 kg bowling ball that rolls at 0.60 m/s. How fast is the arrow?",
     [
-      ["0.0060 m/s", "This divides the wrong way. The lighter object must be faster."],
+      ["0.0060 m/s", "This inverts the division. The lighter object must be faster."],
       ["6.0 m/s", "The masses differ by a factor of 100, not 10."],
       ["30 m/s", "This divides 0.60 by 0.020 or so. Use p = 3.0 kg·m/s."],
       ["60 m/s", null],

@@ -97,7 +97,7 @@ export const bank = build("4.4", [
       ],
       [
         "Momentum is conserved, and the collision is inelastic.",
-        "The first part is right. Work out the kinetic energies: 0.036 J before.",
+        "The first part is correct. Work out the kinetic energies: 0.036 J before.",
       ],
       [
         "Momentum is not conserved, and the collision is elastic.",

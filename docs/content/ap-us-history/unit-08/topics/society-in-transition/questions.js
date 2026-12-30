@@ -22,7 +22,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "The House was about to impeach him, and tapes from his own office showed what he had done.",
-    "The Supreme Court choice is close because the Court did order him to hand over the tapes, but he left before he could be removed.",
+    "The “Supreme Court” choice is plausible because the Court did order him to hand over the tapes, but he left before he could be removed.",
     { kc: ["KC-8.2.III.E"] },
   ),
   mc(
@@ -44,7 +44,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "Each one suggested that leaders could not be believed or could not solve problems.",
-    "The newspapers choice is close because the press played a large part, but it did so by reporting what had gone wrong.",
+    "The “newspapers” choice is plausible because the press played a large part, but it did so by reporting what had gone wrong.",
     { r: "causation", kc: ["KC-8.2.III.E"] },
   ),
   mc(
@@ -63,7 +63,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "He lost badly, but his supporters went on to build a movement.",
-    "The Great Society choice is close because it was the main issue of the election, but he was against it.",
+    "The “Great Society” choice is plausible because it was the main issue of the election, but he was against it.",
     { kc: ["KC-8.2.III.C"] },
   ),
   mc(
@@ -85,7 +85,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "The rulings on school prayer and on abortion were among the most important.",
-    "The prayer choice is close because prayer in schools was a central issue, but it was the ban on it that upset many believers.",
+    "The “prayer” choice is plausible because prayer in schools was a central issue, but it was the ban on it that upset many believers.",
     { r: "causation", lo: "P", kc: ["KC-8.3.II.C"] },
   ),
   mc(
@@ -104,7 +104,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "It registered large numbers of voters and helped Ronald Reagan in 1980.",
-    "The keep out choice is close because many Baptist leaders had once thought this way, but Falwell changed his mind.",
+    "The “keep out” choice is plausible because many Baptist leaders had once thought this way, but Falwell changed his mind.",
     { lo: "P", kc: ["KC-8.3.II.C"] },
   ),
   mc(
@@ -126,7 +126,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "Both supporters and critics of affirmative action found something to like and to dislike.",
-    "The never choice is close because it is the position that the Court came to in 2023, but in 1978 it stopped short of this.",
+    "The “never” choice is plausible because it is the position that the Court came to in 2023, but in 1978 it stopped short of this.",
     { kc: ["KC-8.2.III.F"] },
   ),
   mc(
@@ -151,7 +151,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "A judge had ordered the city to use buses to end segregation in its schools.",
-    "The mayors choice is close because it shows a change in cities outside the South, but it is not an example of conflict.",
+    "The “mayors” choice is plausible because it shows a change in cities outside the South, but it is not an example of conflict.",
     { kc: ["KC-8.2.III.F"] },
   ),
   mc(
@@ -170,7 +170,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "The hostages were freed on the day that Ronald Reagan took office.",
-    "The war choice is close because Carter did send a rescue mission, but it failed, and no war followed.",
+    "The “war” choice is plausible because Carter did send a rescue mission, but it failed, and no war followed.",
     { kc: ["KC-8.2.III.E"] },
   ),
   mc(
@@ -192,7 +192,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "He calls it “a crisis of confidence.”",
-    "The oil choice is close because the speech was about energy, but he says that the deeper problem is one of spirit.",
+    "The “oil” choice is plausible because the speech was about energy, but he says that the deeper problem is one of spirit.",
     { ...T, kc: ["KC-8.2.III.E"] },
   ),
   mc(
@@ -217,7 +217,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "By the summer of 1979, prices were rising by more than 10 percent a year.",
-    "The early 1960s choice is close because Carter looks back to a time of confidence, but he says that it had been lost.",
+    "The “early 1960s” choice is plausible because Carter looks back to a time of confidence, but he says that it had been lost.",
     { ...T, kc: ["KC-8.2.III.E"] },
   ),
   mc(
@@ -239,7 +239,7 @@ export const bank = topicBank("8.14", [
       ],
     ],
     "His hopeful tone was a large part of his appeal.",
-    "The agreed choice is close because he did speak of a crisis, but he put the blame somewhere else.",
+    "The “agreed” choice is plausible because he did speak of a crisis, but he put the blame somewhere else.",
     { ...T, r: "causation", kc: ["KC-8.2.III.C"] },
   ),
 ]);

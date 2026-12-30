@@ -15,7 +15,7 @@ export const bank = topicBank("6.5", [
       ["allowed voices to be sent over long distances", "This was the telephone."],
     ],
     "Air blown through molten iron burned off impurities quickly and at low cost.",
-    "The coal choice is close because it is about industry and energy, but steel mills used more coal than ever.",
+    "The “coal” choice is plausible because it is about industry and energy, but steel mills used more coal than ever.",
   ),
   mc(
     "q02",
@@ -33,7 +33,7 @@ export const bank = topicBank("6.5", [
       ],
     ],
     "It showed that electricity could be sold as a service across a city.",
-    "The steam engines choice is close because electric motors later replaced many of them, but the station itself ran on steam.",
+    "The “steam engines” choice is plausible because electric motors later replaced many of them, but the station itself ran on steam.",
   ),
   mc(
     "q03",
@@ -54,7 +54,7 @@ export const bank = topicBank("6.5", [
       ["Meat became more expensive for families in Eastern cities", "It became cheaper."],
     ],
     "Dressed beef took up less space than live cattle and remained fresh on the way.",
-    "The local butchers choice is close because they were affected, but the change hurt them.",
+    "The “local butchers” choice is plausible because they were affected, but the change hurt them.",
     { r: "causation" },
   ),
   mc(
@@ -79,7 +79,7 @@ export const bank = topicBank("6.5", [
       ],
     ],
     "In each period, machines and divided labor did work that had taken years to learn.",
-    "The leave farming choice is close because each period drew people into other work, but the shift was slow.",
+    "The “leave farming” choice is plausible because each period drew people into other work, but the shift was slow.",
     { r: "comparison" },
   ),
   mc(
@@ -104,7 +104,7 @@ export const bank = topicBank("6.5", [
       ],
     ],
     "The ore came by ship and by rail from Lake Superior.",
-    "The railroad building choice is close because rails were a main use of steel, but building did not decline.",
+    "The “railroad building” choice is plausible because rails were a main use of steel, but building did not decline.",
   ),
   mc(
     "q06",
@@ -122,7 +122,7 @@ export const bank = topicBank("6.5", [
       ["giving workers control of their own hours", "Employers set the hours."],
     ],
     "A factory no longer had to stop when the sun went down.",
-    "The own hours choice is close because it is about time, but the power to set the hours stayed with the owners.",
+    "The “own hours” choice is plausible because it is about time, but the power to set the hours stayed with the owners.",
     { r: "causation" },
   ),
   mc(
@@ -147,7 +147,7 @@ export const bank = topicBank("6.5", [
       ],
     ],
     "Managers could follow prices and orders over long distances.",
-    "The sold in cities choice is close because it is about the telephone, but it does not link it with the growth of firms.",
+    "The “sold in cities” choice is plausible because it is about the telephone, but it does not link it with the growth of firms.",
   ),
   mc(
     "q08",
@@ -168,6 +168,6 @@ export const bank = topicBank("6.5", [
       ["Patents were no longer given to single inventors", "They still were."],
     ],
     "Edison’s laboratory made invention into an organized business.",
-    "The government choice is close because the patent system did encourage invention, but it did not require laboratories.",
+    "The “government” choice is plausible because the patent system did encourage invention, but it did not require laboratories.",
   ),
 ]);

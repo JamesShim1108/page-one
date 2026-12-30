@@ -146,15 +146,15 @@ export const bank = build("6.11", [
     [
       ["It depends on how the hydrogen is made.", null],
       [
-        "The mayor is wrong, because all hydrogen comes from coal.",
+        "The mayor is incorrect, because all hydrogen comes from coal.",
         "Hydrogen can be made in several ways.",
       ],
       [
-        "The mayor is right only if the buses are small.",
+        "The mayor is correct only if the buses are small.",
         "The size of the bus is not the point.",
       ],
       [
-        "The mayor is right, because nothing leaves the exhaust.",
+        "The mayor is correct, because nothing leaves the exhaust.",
         "Water leaves the exhaust, and making the fuel also counts.",
       ],
     ],

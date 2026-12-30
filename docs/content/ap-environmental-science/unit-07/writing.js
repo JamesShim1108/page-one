@@ -252,11 +252,11 @@ export const writingQuizzes = [
       },
       {
         id: "d3",
-        ask: "A resident suggests adding limestone to Lake Pine each year. Explain why this would not solve the problem for good.",
+        ask: "A resident suggests adding limestone to Lake Pine each year. Explain why this would not solve the problem permanently.",
         points: [
           [
             "Explanation",
-            "Earn the point for stating that acid would keep falling, because the source has not changed, so the limestone would have to be added again and again.",
+            "Earn the point for stating that acid would keep falling, because the source has not changed, so the limestone would have to be added repeatedly.",
           ],
         ],
         answer:

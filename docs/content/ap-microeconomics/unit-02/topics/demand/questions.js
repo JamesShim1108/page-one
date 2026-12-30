@@ -164,7 +164,7 @@ export const bank = build("2.1", [
         null,
       ],
       [
-        "The market demand curve does not change, because nobody’s tastes changed.",
+        "The market demand curve does not change, because no one’s tastes changed.",
         "The number of buyers is a reason for a shift.",
       ],
       [

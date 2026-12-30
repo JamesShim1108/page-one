@@ -41,7 +41,7 @@ export const bank = build("2.8", [
     [
       ["A price ceiling of $1,000", "The market is already below this."],
       ["A price ceiling of $800", null],
-      ["A price ceiling of $950", "At $900, nobody notices it."],
+      ["A price ceiling of $950", "At $900, no one notices it."],
       ["A price floor of $700", "The market is already above this."],
     ],
     "D",
@@ -66,7 +66,7 @@ export const bank = build("2.8", [
       ["The surplus lost on units that are no longer traded", null],
     ],
     "A",
-    "These units were worth more than they cost, and now nobody makes them.",
+    "These units were worth more than they cost, and now no one makes them.",
     "Who receives the deadweight loss?",
   ),
   question(
@@ -81,7 +81,7 @@ export const bank = build("2.8", [
       ["6", "This is the number without the floor."],
     ],
     "D",
-    "At $12, buyers want 16 − 12 = 4 pots, and nobody can make them buy more.",
+    "At $12, buyers want 16 − 12 = 4 pots, and no one can make them buy more.",
     "Which side is smaller at $12?",
     pots,
   ),
@@ -129,7 +129,7 @@ export const bank = build("2.8", [
       ],
       ["The buyers, because they respond less to price", null],
       [
-        "Nobody, because the government spends the money",
+        "No one, because the government spends the money",
         "The burden is there whatever happens to the money.",
       ],
       ["Both sides equally, because it is one tax", "The split depends on elasticity."],

@@ -72,7 +72,7 @@ export const bank = build("9.5", [
       ["It turns into solid rock.", "Thawing makes the ground softer."],
       ["It takes carbon dioxide out of the air at once.", "It releases carbon."],
       ["Microbes release methane from old plant matter.", null],
-      ["It cools the air above it for good.", "The effect is more warming."],
+      ["It cools the air above it permanently.", "The effect is more warming."],
     ],
     "A",
     "Methane and carbon dioxide trap heat, so more permafrost thaws.",

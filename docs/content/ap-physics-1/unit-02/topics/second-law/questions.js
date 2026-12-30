@@ -38,7 +38,7 @@ export const bank = build("2.5", [
     "A 10 kg box is on a level floor. A downward force of 30 N is applied to it, and it remains at rest. What is the normal force on the box?",
     [
       ["130 N", null],
-      ["70 N", "This would be right if you pulled up with 30 N."],
+      ["70 N", "This would be correct if you pulled up with 30 N."],
       ["30 N", "This is only your push."],
       ["100 N", "This is the weight alone. The floor also has to balance your push."],
     ],

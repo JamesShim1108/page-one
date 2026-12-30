@@ -101,11 +101,11 @@ export const bank = build("3.3", [
       ["y − 2 = 3(x − 1)", "This is the tangent line to f at (1, 2)."],
       [
         "y − 1 = 3(x − 2)",
-        "The point is right, but the slope must be the reciprocal of 3.",
+        "The point is correct, but the slope must be the reciprocal of 3.",
       ],
       [
         "y = (1/3)x − 2",
-        "The slope is right, but this line passes through (0, −2) rather than (2, 1).",
+        "The slope is correct, but this line passes through (0, −2) rather than (2, 1).",
       ],
       ["y − 1 = (1/3)(x − 2)", null],
     ],

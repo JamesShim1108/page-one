@@ -53,7 +53,7 @@ export const bank = topicBank("2.1", [
       ],
     ],
     why: "Spain built institutions to extract wealth and convert Native peoples, while France built a small colony that depended on trade alliances for furs.",
-    d: "The near miss has the two empires' goals reversed.",
+    d: "The closest incorrect choice has the two empires' goals reversed.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("2.1", [
       ],
     ],
     why: "All four empires hoped their colonies would produce wealth, though they pursued it in different ways.",
-    d: "Only England sent large numbers of families, so the near miss describes a difference, not a similarity.",
+    d: "Only England sent large numbers of families, so the closest incorrect choice describes a difference, not a similarity.",
   },
   {
     id: "q04",
@@ -185,7 +185,7 @@ export const bank = topicBank("2.1", [
       ],
     ],
     why: "English migrants left because of economic pressures, hope of land and mobility, and religious conflict.",
-    d: "The near miss imagines a single government program, but migrants came for varied reasons, often at their own cost.",
+    d: "The closest incorrect choice imagines a single government program, but migrants came for varied reasons, often at their own cost.",
   },
   {
     id: "q08",
@@ -211,6 +211,6 @@ export const bank = topicBank("2.1", [
       ],
     ],
     why: "English leaders hoped colonies would bring wealth and challenge Spain, and joint-stock companies like the Virginia Company pooled money for the venture.",
-    d: "The near miss uses a real Spanish defeat but places it decades after Jamestown.",
+    d: "The closest incorrect choice uses a real Spanish defeat but places it decades after Jamestown.",
   },
 ]);

@@ -21,7 +21,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "News of the camps and of the Holocaust later made this view stronger.",
-    "The communism choice is close because it became the aim of the Cold War, but this began after 1945.",
+    "The “communism” choice is plausible because it became the aim of the Cold War, but this began after 1945.",
   ),
   mc(
     "q02",
@@ -39,7 +39,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "Each captured island gave the Allies an airfield closer to Japan.",
-    "The every island choice is close because the campaign did move from island to island, but it skipped many strong points.",
+    "The “every island” choice is plausible because the campaign did move from island to island, but it skipped many strong points.",
     { kc: ["KC-7.3.III.D"] },
   ),
   mc(
@@ -61,7 +61,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "Germany now had to fight large armies in the west as well as in the east.",
-    "The first time choice is close because it was the largest landing, but Americans had fought Germans since 1942.",
+    "The “first time” choice is plausible because it was the largest landing, but Americans had fought Germans since 1942.",
     { kc: ["KC-7.3.III.D"] },
   ),
   mc(
@@ -83,7 +83,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "Leaders met often, and radar, code breaking, and mass production gave the Allies an edge.",
-    "The on its own choice is close because the Allies did disagree, above all on when to land in France, but they worked together.",
+    "The “on its own” choice is plausible because the Allies did disagree, above all on when to land in France, but they worked together.",
     { r: "causation", kc: ["KC-7.3.III.D"] },
   ),
   mc(
@@ -102,7 +102,7 @@ export const bank = topicBank("7.13", [
       ["They served only in the navy and never in the army", "Most served in the army."],
     ],
     "The gap between the cause and their treatment made the demand for civil rights stronger.",
-    "The mixed units choice is close because some units were mixed late in the war out of need, but this was rare.",
+    "The “mixed units” choice is plausible because some units were mixed late in the war out of need, but this was rare.",
     { kc: ["KC-7.3.III.C.ii"] },
   ),
   mc(
@@ -124,7 +124,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "Supporters said that an invasion would have killed far more people on both sides.",
-    "The scientists choice is close because it is about the same decision, but the scientists wanted to avoid a surprise attack on a city.",
+    "The “scientists” choice is plausible because it is about the same decision, but the scientists wanted to avoid a surprise attack on a city.",
     { kc: ["KC-7.3.III.D"] },
   ),
   mc(
@@ -146,7 +146,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "A person who explains his own decision has a reason to show it in the best light.",
-    "The many years later choice is close because Truman did also write memoirs, but this statement was made that month.",
+    "The “many years later” choice is plausible because Truman did also write memoirs, but this statement was made that month.",
     { kc: ["KC-7.3.III.D"] },
   ),
   mc(
@@ -168,7 +168,7 @@ export const bank = topicBank("7.13", [
       ],
     ],
     "Veterans came home and asked why they had fought for a freedom that they did not have.",
-    "The end of segregation choice is close because veterans did help to win it, but it took many more years.",
+    "The “end of segregation” choice is plausible because veterans did help to win it, but it took many more years.",
     { kc: ["KC-7.3.III.C.ii"] },
   ),
 ]);

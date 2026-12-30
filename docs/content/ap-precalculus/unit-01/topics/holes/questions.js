@@ -194,7 +194,7 @@ export const bank = {
         "The denominator is (x + 1)(x − 3), but the numerator is not 0 at x = −1, so x = −1 is a vertical asymptote, not a hole.",
         "Factoring gives (x + 1)(x + 2)/((x + 1)(x − 3)).",
         "The numerator is (x + 2)(x − 1), which is not 0 at x = −1, so x = −1 is a vertical asymptote.",
-        "The denominator is (x + 3)(x − 1), so the asymptote and hole are at the wrong values.",
+        "The denominator is (x + 3)(x − 1), so the asymptote and hole are at the incorrect values.",
       ],
       nearMissIndex: 0,
       distinguisher: "Factor both polynomials and look for the common factor (x + 1).",

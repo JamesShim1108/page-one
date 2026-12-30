@@ -67,7 +67,7 @@ export const bank = build("10.2", [
     "medium",
     "What is the sum of Σ[n = 1, ∞] 6(1/4)ⁿ?",
     [
-      ["8", "This would be right if the series started at n = 0."],
+      ["8", "This would be correct if the series started at n = 0."],
       ["3/2", "This is only the first term."],
       ["24", "Divide by 3/4 rather than by 1/4."],
       ["2", null],

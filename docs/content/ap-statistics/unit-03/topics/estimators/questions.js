@@ -113,7 +113,7 @@ export const bank = build("3.1", [
     ],
     "D",
     "They are close together, near 51, but far from 40.",
-    "Identify numbers that agree with each other and are wrong.",
+    "Identify numbers that agree with each other and are incorrect.",
   ),
   question(
     "bias-variability",

@@ -24,7 +24,7 @@ export const bank = build("4.7", [
     [
       ["0", "This is for the element sulfur by itself."],
       ["+2", "Each O is −2, and there are two of them."],
-      ["−4", "The sign is wrong. The numbers must sum to 0."],
+      ["−4", "The sign is incorrect. The numbers must sum to 0."],
       ["+4", null],
     ],
     "B",

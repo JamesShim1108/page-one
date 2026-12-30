@@ -23,7 +23,7 @@ export const bank = build("2.1", [
     "A 2 kg mass is at x = 0, and a 6 kg mass is at x = 8 m. Where is the center of mass?",
     [
       ["2 m", "This is too close to the smaller mass. The heavier one counts for more."],
-      ["4 m", "This is the midpoint, which is right only for equal masses."],
+      ["4 m", "This is the midpoint, which is correct only for equal masses."],
       [
         "8 m",
         "The smaller mass still counts, so the center of mass is not at the larger one.",
@@ -38,7 +38,7 @@ export const bank = build("2.1", [
     "moves",
     3,
     "medium",
-    "A firework shell flies along an arc and explodes in midair. Air resistance is negligible. What does the center of mass of all the pieces do right after the explosion?",
+    "A firework shell flies along an arc and explodes in midair. Air resistance is negligible. What does the center of mass of all the pieces do immediately after the explosion?",
     [
       ["It keeps following the same arc as before.", null],
       [

@@ -110,7 +110,7 @@ export const bank = build("4.7", [
     ],
     "A",
     "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
-    "Substitute first. Using the rule on a limit that is not 0/0 or ∞/∞ gives a wrong answer.",
+    "Substitute first. Using the rule on a limit that is not 0/0 or ∞/∞ gives an incorrect answer.",
   ),
   question(
     "the-rule",

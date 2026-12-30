@@ -22,7 +22,7 @@ export const bank = topicBank("6.9", [
       ["sent all Chinese residents back to China", "Those already here could stay."],
     ],
     "It was the first major federal law to restrict immigration by race and nationality.",
-    "The all immigrants choice is close because later laws did limit Asia and Europe, but this act was aimed at one group.",
+    "The “all immigrants” choice is plausible because later laws did limit Asia and Europe, but this act was aimed at one group.",
   ),
   mc(
     "q02",
@@ -46,7 +46,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "Economic fear joined with racism in a hard labor market.",
-    "The trade choice is close because business leaders did care about trade with China, but it was a reason to oppose exclusion.",
+    "The “trade” choice is plausible because business leaders did care about trade with China, but it was a reason to oppose exclusion.",
     { r: "causation" },
   ),
   mc(
@@ -71,7 +71,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "On this view, inequality was both natural and useful.",
-    "The equal chances choice is close because they did speak of competition, but they held that people were not equal in ability.",
+    "The “equal chances” choice is plausible because they did speak of competition, but they held that people were not equal in ability.",
     { kc: ["KC-6.3.I.A"] },
   ),
   mc(
@@ -90,7 +90,7 @@ export const bank = topicBank("6.9", [
       ["train soldiers for service in the West", "They were not military."],
     ],
     "They offered child care, English lessons, libraries, and advice.",
-    "The housing choice is close because reformers did live in the houses, but their work was to serve the neighborhood.",
+    "The “housing” choice is plausible because reformers did live in the houses, but their work was to serve the neighborhood.",
     { kc: ["KC-6.3.II.B.i"] },
   ),
   mc(
@@ -109,7 +109,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "Settlement work let educated women use their training in public life.",
-    "The Nineteenth Amendment choice is close because many settlement workers supported the vote for women, but it came later.",
+    "The “Nineteenth Amendment” choice is plausible because many settlement workers supported the vote for women, but it came later.",
     { kc: ["KC-6.3.II.B.i"] },
   ),
   mc(
@@ -134,7 +134,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "The Court relied on the Fourteenth Amendment, which makes persons born here citizens.",
-    "The Exclusion Act choice is close because the case grew out of that act, but the Court did not strike it down.",
+    "The “Exclusion Act” choice is plausible because the case grew out of that act, but the Court did not strike it down.",
   ),
   mc(
     "q07",
@@ -155,7 +155,7 @@ export const bank = topicBank("6.9", [
       ["were founded to end immigration", "Neither one had this aim."],
     ],
     "Both were part of a wider push for assimilation, though their methods were very different.",
-    "The by force choice is close because it was true of many students at Carlisle, but it was not true of Hull House.",
+    "The “by force” choice is plausible because it was true of many students at Carlisle, but it was not true of Hull House.",
     { r: "comparison" },
   ),
   mc(
@@ -180,7 +180,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "It shows that success and failure depended on chances as well as on ability.",
-    "The gave money choice is close because it is about the duties of the rich, but it does not touch the claim about fitness.",
+    "The “gave money” choice is plausible because it is about the duties of the rich, but it does not touch the claim about fitness.",
     { kc: ["KC-6.3.I.A"] },
   ),
   mc(
@@ -205,7 +205,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "“A and B decide what C shall do for D,” and no one asks C.",
-    "The own money choice is close because it is about the cost of reform, but Sumner’s complaint is that others bear it.",
+    "The “own money” choice is plausible because it is about the cost of reform, but Sumner’s complaint is that others bear it.",
     T,
   ),
   mc(
@@ -230,7 +230,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "If aid harms the worker who pays for it, then the government should do little.",
-    "The Social Gospel choice is close because it is also a view of poverty from this period, but it is the opposite view.",
+    "The “Social Gospel” choice is plausible because it is also a view of poverty from this period, but it is the opposite view.",
     { ...T, r: "causation" },
   ),
   mc(
@@ -255,7 +255,7 @@ export const bank = topicBank("6.9", [
       ],
     ],
     "Addams said that poverty came from the conditions of city life and that the community had a duty to change them.",
-    "The Carnegie choice is close because he thought that the rich should give, but he agreed with Sumner about competition.",
+    "The “Carnegie” choice is plausible because he thought that the rich should give, but he agreed with Sumner about competition.",
     T,
   ),
 ]);

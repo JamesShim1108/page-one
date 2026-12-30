@@ -403,10 +403,10 @@
       "skill": "interpret-results",
       "prompt": "A 95% interval for the difference in mean test score, new method − old method, is (−1.5, 8.2). A salesperson says, “The interval is mostly positive, so the new method is better.” What is the best reply?",
       "choices": [
-        "He is right, since 8.2 is much greater than 1.5 is",
-        "He is right, since the middle is positive",
-        "He is wrong, since 0 is a plausible difference",
-        "He is wrong, since the interval is too narrow"
+        "He is correct, since 8.2 is much greater than 1.5 is",
+        "He is correct, since the middle is positive",
+        "He is incorrect, since 0 is a plausible difference",
+        "He is incorrect, since the interval is too narrow"
       ],
       "correctAnswer": 2,
       "explanation": "The interval contains 0, so there is not convincing evidence of a difference.",
@@ -433,9 +433,9 @@
       "skill": "interpret-results",
       "prompt": "A 95% interval for the difference in mean weight loss, plan A − plan B, is (0.4, 1.1) pounds. A magazine writes, “Plan A is FAR better.” What is the best comment?",
       "choices": [
-        "The headline is right, since 0 is not in the interval",
-        "The headline is wrong, since the plans are equal",
-        "The headline is right, since 1.1 is more than twice 0.4",
+        "The headline is correct, since 0 is not in the interval",
+        "The headline is incorrect, since the plans are equal",
+        "The headline is correct, since 1.1 is more than twice 0.4",
         "Plan A does better on average, but by about a pound at most"
       ],
       "correctAnswer": 3,

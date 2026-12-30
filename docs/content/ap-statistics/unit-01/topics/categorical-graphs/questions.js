@@ -40,7 +40,7 @@ export const bank = build("1.4", [
         "Bars differ when their values differ.",
       ],
       [
-        "So that the categories are in the right order",
+        "So that the categories are in the correct order",
         "The axis does not affect the order of the categories.",
       ],
       ["So that the bars can touch one another", "Bars for categories have gaps."],

@@ -125,7 +125,7 @@ export const bank = build("4.6", [
     "ample",
     3,
     "hard",
-    "A country with ample reserves has a recessionary gap. Which policy and chain of effects is right?",
+    "A country with ample reserves has a recessionary gap. Which policy and chain of effects is correct?",
     [
       ["Lower interest on reserves → rates fall → investment rises → AD rises", null],
       [

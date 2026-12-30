@@ -28,7 +28,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "In 1954, the CIA helped to remove the elected president of Guatemala.",
-    "The freely elected choice is close because it is what American leaders said they wanted, but fear of communism often came first.",
+    "The “freely elected” choice is plausible because it is what American leaders said they wanted, but fear of communism often came first.",
   ),
   mc(
     "q02",
@@ -46,7 +46,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "The landing at the Bay of Pigs in 1961 was a disaster for President Kennedy.",
-    "The loan choice is close because land and sugar were at the center of the quarrel, but the American answer was an embargo.",
+    "The “loan” choice is plausible because land and sugar were at the center of the quarrel, but the American answer was an embargo.",
     { r: "causation" },
   ),
   mc(
@@ -65,7 +65,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "Leaders such as Nehru of India wanted aid from both sides and orders from neither.",
-    "The former rulers choice is close because economic ties to Europe did go on, but the word was about the two superpowers.",
+    "The “former rulers” choice is plausible because economic ties to Europe did go on, but the word was about the two superpowers.",
     { kc: ["KC-8.1.I.D.i"] },
   ),
   mc(
@@ -87,7 +87,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "Oil, trade routes, and votes in the United Nations were all at stake.",
-    "The colonies choice is close because critics did compare the rivalry with imperialism, but neither side planned to rule these lands directly.",
+    "The “colonies” choice is plausible because critics did compare the rivalry with imperialism, but neither side planned to rule these lands directly.",
     { r: "causation", kc: ["KC-8.1.I.D.i"] },
   ),
   mc(
@@ -106,7 +106,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "President Eisenhower thought that this would cost less than a very large army.",
-    "The same number choice is close because it describes a limited war such as Korea, which this policy was meant to prevent.",
+    "The “same number” choice is plausible because it describes a limited war such as Korea, which this policy was meant to prevent.",
     { kc: ["KC-8.1.II.C.i"] },
   ),
   mc(
@@ -128,7 +128,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "Groups such as SANE and Women Strike for Peace called for an end to testing in the open air.",
-    "The hydrogen bomb choice is close because it was a cause of fear, but the claim is about how Americans reacted.",
+    "The “hydrogen bomb” choice is plausible because it was a cause of fear, but the claim is about how Americans reacted.",
     { kc: ["KC-8.1.II.C.i"] },
   ),
   mc(
@@ -150,7 +150,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "Volunteers taught and built, and they also showed a friendly face of the United States.",
-    "The young workers choice is close because the program was for the young, but they went the other way.",
+    "The “young workers” choice is plausible because the program was for the young, but they went the other way.",
     { kc: ["KC-8.1.I.D.i"] },
   ),
   mc(
@@ -169,7 +169,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "In both periods, the United States claimed a right to act in the region for its own security.",
-    "The Good Neighbor choice is close because it deals with the same region, but its promise was not kept.",
+    "The “Good Neighbor” choice is plausible because it deals with the same region, but its promise was not kept.",
     { r: "continuity" },
   ),
   mc(
@@ -194,7 +194,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "He asks citizens to guard against the “unwarranted influence” of this combination.",
-    "The close choice is close because he is worried about the arms industry, but he calls it an “imperative need.”",
+    "The “close” choice is plausible because he is worried about the arms industry, but he calls it an “imperative need.”",
     { ...T, kc: ["KC-8.1.II.C.i"] },
   ),
   mc(
@@ -216,7 +216,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "A warning about the army is difficult to dismiss when it comes from a soldier.",
-    "The leave office choice is close because it may have made him freer to speak, but his career in the army gives the warning its force.",
+    "The “leave office” choice is plausible because it may have made him freer to speak, but his career in the army gives the warning its force.",
     { ...T, kc: ["KC-8.1.II.C.i"] },
   ),
   mc(
@@ -238,7 +238,7 @@ export const bank = topicBank("8.7", [
       ],
     ],
     "Before 1945, the nation had sent most of its soldiers home after each war.",
-    "The protests choice is close because protesters later quoted this speech, but it was given in January 1961.",
+    "The “protests” choice is plausible because protesters later quoted this speech, but it was given in January 1961.",
     { ...T, kc: ["KC-8.1.II.C.i"] },
   ),
 ]);

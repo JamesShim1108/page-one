@@ -24,7 +24,7 @@ export const bank = build("3.1", [
       ],
       ["Case study", "A case study looks closely at one person or a small group."],
       ["Cross-sectional study", null],
-      ["Experiment", "Nobody was assigned to a condition, and age cannot be assigned."],
+      ["Experiment", "No one was assigned to a condition, and age cannot be assigned."],
     ],
     "A",
     "People of different ages are compared at one time.",
@@ -199,7 +199,7 @@ export const bank = build("3.1", [
         "Without a younger group there would be nothing to compare.",
       ],
       [
-        "The study is wrong because older people trust banks much more.",
+        "The study is incorrect because older people trust banks much more.",
         "Nothing in the story supports this claim.",
       ],
       ["Older people may have lived through bank failures.", null],

@@ -18,7 +18,7 @@ export const bank = topicBank("6.7", [
       ["fewer people looked for factory work", "The industrial workforce grew."],
     ],
     "The same pay could buy more food and clothing.",
-    "The unions choice is close because unions did seek higher pay, but the major strikes of the period failed.",
+    "The “unions” choice is plausible because unions did seek higher pay, but the major strikes of the period failed.",
   ),
   mc(
     "q02",
@@ -39,7 +39,7 @@ export const bank = topicBank("6.7", [
       ],
     ],
     "The AFL organized mostly skilled workers and focused on wages, hours, and conditions.",
-    "The skilled workers choice is close because it is a real difference between the two, but it is the wrong way around.",
+    "The “skilled workers” choice is plausible because it is a real difference between the two, but it is reversed.",
     { r: "comparison", kc: ["KC-6.1.II.C"] },
   ),
   mc(
@@ -55,7 +55,7 @@ export const bank = topicBank("6.7", [
       ["The governor closed the factories of Chicago", "Factories remained open."],
     ],
     "Newspapers blamed unions and immigrants for the bomb, and many members left.",
-    "The eight-hour choice is close because the rally was part of the movement for an eight-hour day, but the bomb set it back.",
+    "The “eight-hour” choice is plausible because the rally was part of the movement for an eight-hour day, but the bomb set it back.",
     { r: "causation", kc: ["KC-6.1.II.C"] },
   ),
   mc(
@@ -77,7 +77,7 @@ export const bank = topicBank("6.7", [
       ["remained out of the conflict completely", "President Cleveland sent soldiers."],
     ],
     "Officials said that the strike blocked the mail and trade between the states.",
-    "The rents choice is close because high rents were a cause of the strike, but the government did nothing about them.",
+    "The “rents” choice is plausible because high rents were a cause of the strike, but the government did nothing about them.",
     { kc: ["KC-6.1.II.C"] },
   ),
   mc(
@@ -99,7 +99,7 @@ export const bank = topicBank("6.7", [
       ],
     ],
     "Families needed the money, and employers could pay children less.",
-    "The laws choice is close because a lack of laws was part of the cause, but no law required it.",
+    "The “laws” choice is plausible because a lack of laws was part of the cause, but no law required it.",
     { kc: ["KC-6.1.II.B.i"] },
   ),
   mc(
@@ -121,7 +121,7 @@ export const bank = topicBank("6.7", [
       ],
     ],
     "An employer could not quickly find new printers or cigar makers.",
-    "The accepted all choice is close because size can be a strength, but unskilled workers were easy to replace during a strike.",
+    "The “accepted all” choice is plausible because size can be a strength, but unskilled workers were easy to replace during a strike.",
     { kc: ["KC-6.1.II.C"] },
   ),
   mc(
@@ -143,7 +143,7 @@ export const bank = topicBank("6.7", [
       ["The price of flour fell between 1870 and 1890", "This helped most families."],
     ],
     "A rising share at the top means that the gap widened.",
-    "The ready-made clothes choice is close because it is about living standards, but it does not compare the rich with others.",
+    "The “ready-made clothes” choice is plausible because it is about living standards, but it does not compare the rich with others.",
   ),
   mc(
     "q08",
@@ -164,7 +164,7 @@ export const bank = topicBank("6.7", [
       ],
     ],
     "Railroads, Carnegie Steel, and Pullman all cut pay, and troops or armed guards took part each time.",
-    "The Knights choice is close because the Knights were the largest union in the 1880s, but they did not lead these strikes.",
+    "The “Knights” choice is plausible because the Knights were the largest union in the 1880s, but they did not lead these strikes.",
     { r: "comparison", kc: ["KC-6.1.II.C"] },
   ),
 ]);

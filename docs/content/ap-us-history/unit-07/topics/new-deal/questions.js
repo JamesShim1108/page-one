@@ -25,7 +25,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "The WPA hired millions of people to build roads, schools, and parks, and to make art.",
-    "The Labor Relations choice is close because it also dealt with workers, but it protected unions and did not give jobs.",
+    "The “Labor Relations” choice is plausible because it also dealt with workers, but it protected unions and did not give jobs.",
   ),
   mc(
     "q02",
@@ -43,7 +43,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "Workers and employers paid into it through a tax on wages.",
-    "The medical care choice is close because Medicare was later added to Social Security, but this was in 1965.",
+    "The “medical care” choice is plausible because Medicare was later added to Social Security, but this was in 1965.",
   ),
   mc(
     "q03",
@@ -64,7 +64,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "His “Share Our Wealth” plan would have put a limit on large fortunes.",
-    "The spent too much choice is close because it was a common criticism, but it came from the other side.",
+    "The “spent too much” choice is plausible because it was a common criticism, but it came from the other side.",
     { kc: ["KC-7.1.III.B"] },
   ),
   mc(
@@ -83,7 +83,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "Even many Democrats opposed the plan, and it failed.",
-    "The asked for more members choice is close because Roosevelt did say that the Court needed help, but the justices had not asked.",
+    "The “asked for more members” choice is plausible because Roosevelt did say that the Court needed help, but the justices had not asked.",
     { r: "causation", kc: ["KC-7.1.III.B"] },
   ),
   mc(
@@ -108,7 +108,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "This “New Deal coalition” lasted for more than a generation.",
-    "The Lincoln choice is close because Black voters had been loyal to the Republicans since the Civil War, but the 1930s changed this.",
+    "The “Lincoln” choice is plausible because Black voters had been loyal to the Republicans since the Civil War, but the 1930s changed this.",
     { kc: ["KC-7.1.III.C"] },
   ),
   mc(
@@ -133,7 +133,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "These were the jobs that a large share of Black Southerners held.",
-    "The voters choice is close because it is about Black Americans and the New Deal, but it points the other way.",
+    "The “voters” choice is plausible because it is about Black Americans and the New Deal, but it points the other way.",
     { kc: ["KC-7.1.III.C"] },
   ),
   mc(
@@ -155,7 +155,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "Cleveland had written that “the Government should not support the people.”",
-    "The charity choice is close because both men valued it, but the New Deal said that charity was not enough.",
+    "The “charity” choice is plausible because both men valued it, but the New Deal said that charity was not enough.",
     { kc: ["KC-7.1.III.C"] },
   ),
   mc(
@@ -177,7 +177,7 @@ export const bank = topicBank("7.10", [
       ["The end of the Depression in 1934", "It went on."],
     ],
     "The Wagner Act, Social Security, and the WPA all came that year.",
-    "The Supreme Court choice is close because the Court did shape the New Deal, but it did so by limiting it.",
+    "The “Supreme Court” choice is plausible because the Court did shape the New Deal, but it did so by limiting it.",
     { r: "causation", kc: ["KC-7.1.III.B"] },
   ),
   mc(
@@ -199,7 +199,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "He says that the test of progress is “whether we provide enough for those who have too little.”",
-    "The Depression was over choice is close because he had seen some recovery, but he uses the speech to ask for more.",
+    "The “Depression was over” choice is plausible because he had seen some recovery, but he uses the speech to ask for more.",
     { ...T },
   ),
   mc(
@@ -224,7 +224,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "The picture of need prepares listeners for his call to act.",
-    "The failed choice is close because the facts are harsh, but he says that he paints the picture “in hope.”",
+    "The “failed” choice is plausible because the facts are harsh, but he says that he paints the picture “in hope.”",
     { ...T },
   ),
   mc(
@@ -243,7 +243,7 @@ export const bank = topicBank("7.10", [
       ],
     ],
     "Republicans and Southern Democrats joined to block new programs.",
-    "The Republican president choice is close because Republicans did gain seats, but they did not win the White House until 1952.",
+    "The “Republican president” choice is plausible because Republicans did gain seats, but they did not win the White House until 1952.",
     { ...T, r: "causation", kc: ["KC-7.1.III.B"] },
   ),
 ]);

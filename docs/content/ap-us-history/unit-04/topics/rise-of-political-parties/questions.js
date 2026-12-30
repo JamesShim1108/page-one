@@ -28,7 +28,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Jefferson's election showed that the republic could transfer power from the Federalists to the Democratic-Republicans without violence.",
-    d: "The Supreme Court choice is close because the Court later became powerful, but the House of Representatives decided the 1800 tie.",
+    d: "The “Supreme Court” choice is plausible because the Court later became powerful, but the House of Representatives decided the 1800 tie.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Jefferson hoped that the loss of American trade would force Britain and France to stop seizing American ships, but the embargo hurt American merchants and was repealed in 1809.",
-    d: "The tariff choice is close because the embargo changed trade, but it halted exports and imports instead of raising duties.",
+    d: "The “tariff” choice is plausible because the embargo changed trade, but it halted exports and imports instead of raising duties.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Chief Justice Marshall's opinion established judicial review, the Court's power to judge the constitutionality of laws.",
-    d: "The commissions choice is close because the case began as a dispute over commissions, but the Court's lasting ruling concerned judicial review.",
+    d: "The “commissions” choice is plausible because the case began as a dispute over commissions, but the Court's lasting ruling concerned judicial review.",
   },
   {
     id: "q04",
@@ -106,7 +106,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "The Court held that the Constitution's implied powers allowed the bank and that a state could not tax a federal institution.",
-    d: "The state tax choice is close because the case began with a state tax, but the Court ruled against the state.",
+    d: "The “state tax” choice is plausible because the case began with a state tax, but the Court ruled against the state.",
   },
   {
     id: "q05",
@@ -133,7 +133,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Western farmers depended on the Mississippi and New Orleans, so Jefferson set aside his doubts about the Constitution to secure the region.",
-    d: "The Constitution choice is close because Jefferson wanted to follow it closely, but he was unsure that the document allowed the purchase.",
+    d: "The “Constitution” choice is plausible because Jefferson wanted to follow it closely, but he was unsure that the document allowed the purchase.",
   },
   {
     id: "q06",
@@ -159,7 +159,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Lewis and Clark mapped routes, gathered information about land and peoples, and strengthened American claims in the Northwest.",
-    d: "The settlements choice is close because the expedition built winter camps, but its purpose was to explore rather than to settle.",
+    d: "The “settlements” choice is plausible because the expedition built winter camps, but its purpose was to explore rather than to settle.",
   },
   {
     id: "q07",
@@ -186,7 +186,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "The parties that formed in the 1790s over federal power and the French Revolution continued to debate those matters in the early 1800s.",
-    d: "The Twelfth Amendment choice is close because it changed the electoral system in 1804, but elections remained contested.",
+    d: "The “Twelfth Amendment” choice is plausible because it changed the electoral system in 1804, but elections remained contested.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Americans were still working out what the Constitution meant, and the Marshall Court claimed the final say on those questions.",
-    d: "The Federalist plan choice is close because the case arose from Federalist appointments, but it did not involve removing the president.",
+    d: "The “Federalist plan” choice is plausible because the case arose from Federalist appointments, but it did not involve removing the president.",
   },
   {
     id: "t01",
@@ -237,7 +237,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Jefferson spoke to a divided nation and stressed principles that both parties shared in order to calm party feeling.",
-    d: "The join-the-party choice is close because Jefferson hoped to win over moderates, but his address stressed shared principles and did not demand a change of party.",
+    d: "The “join-the-party” choice is plausible because Jefferson hoped to win over moderates, but his address stressed shared principles and did not demand a change of party.",
     stim: excerpts.jeffersonInaugural,
   },
   {
@@ -264,7 +264,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Jefferson calls for “the support of the State governments in all their rights” and “entangling alliances with none.”",
-    d: "The strong central government choice is close because it describes the Federalist position, which Jefferson did not state in the excerpt.",
+    d: "The “strong central government” choice is plausible because it describes the Federalist position, which Jefferson did not state in the excerpt.",
     stim: excerpts.jeffersonInaugural,
   },
   {
@@ -291,7 +291,7 @@ export const bank = topicBank("4.2", [
       ],
     ],
     why: "Leaders from Washington on warned against permanent alliances, and neutrality shaped policy during the wars of the French Revolution.",
-    d: "The Monroe Doctrine choice is close because both statements concern foreign policy, but the Doctrine was announced more than twenty years later.",
+    d: "The “Monroe Doctrine” choice is plausible because both statements concern foreign policy, but the Doctrine was announced more than twenty years later.",
     stim: excerpts.jeffersonInaugural,
   },
 ]);

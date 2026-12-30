@@ -18,7 +18,7 @@ export const bank = topicBank("8.1", [
       ],
     ],
     "Only the Soviet Union had the strength to rival it.",
-    "The British Empire choice is close because Britain was giving up its world role, but the United States did not take its colonies.",
+    "The “British Empire” choice is plausible because Britain was giving up its world role, but the United States did not take its colonies.",
     { kc: ["KC-8.1"] },
   ),
   mc(
@@ -40,7 +40,7 @@ export const bank = topicBank("8.1", [
       ["opposed Social Security and unions", "Liberals supported both."],
     ],
     "Liberals built on the New Deal, and they were also firm supporters of containment.",
-    "The Soviet Union choice is close because critics did accuse liberals of being soft on communism, but leaders such as Truman and Johnson fought it.",
+    "The “Soviet Union” choice is plausible because critics did accuse liberals of being soft on communism, but leaders such as Truman and Johnson fought it.",
     { kc: ["KC-8.2.III"] },
   ),
   mc(
@@ -53,13 +53,13 @@ export const bank = topicBank("8.1", [
     [
       ["Most Americans returned to farming", "The number of farmers fell sharply."],
       [
-        "The birth rate fell to its lowest point in the nation’s history right after the war",
+        "The birth rate fell to its lowest point in the nation’s history immediately after the war",
         "It rose sharply in those years.",
       ],
       ["Most factories moved to New England", "Industry was leaving that region."],
     ],
     "Cheap loans, new highways, and a baby boom pushed the change along.",
-    "The birth rate choice is close because births did drop after the middle of the 1960s, but the years after the war were a boom.",
+    "The “birth rate” choice is plausible because births did drop after the middle of the 1960s, but the years after the war were a boom.",
     { kc: ["KC-8.3"] },
   ),
   mc(
@@ -81,7 +81,7 @@ export const bank = topicBank("8.1", [
       ],
     ],
     "Both came before the movement and help to explain its timing and strength.",
-    "The bus boycott choice is close because it is closely tied to the subject, but it is part of the movement itself.",
+    "The “bus boycott” choice is plausible because it is closely tied to the subject, but it is part of the movement itself.",
     { kc: ["KC-8.2.I"] },
   ),
   mc(
@@ -100,7 +100,7 @@ export const bank = topicBank("8.1", [
       ["had interests in Latin America", "These went back much further."],
     ],
     "NATO, founded in 1949, was the first such alliance in peacetime since the 1700s.",
-    "The talks choice is close because arms talks were important in the Cold War, but they were not new.",
+    "The “talks” choice is plausible because arms talks were important in the Cold War, but they were not new.",
     { r: "continuity", kc: ["KC-8.1.I"] },
   ),
   mc(
@@ -125,7 +125,7 @@ export const bank = topicBank("8.1", [
       ],
     ],
     "Schoolchildren practiced hiding under their desks while their parents bought new cars.",
-    "The depression choice is close because many people had feared one when the war ended, but the boom went on.",
+    "The “depression” choice is plausible because many people had feared one when the war ended, but the boom went on.",
     { kc: ["KC-8.3.I"] },
   ),
   mc(
@@ -141,7 +141,7 @@ export const bank = topicBank("8.1", [
       ["the ruling in Brown v. Board of Education", "This was about schools."],
     ],
     "Congress had never declared war in Vietnam, and in 1973 it tried to limit the president’s power.",
-    "The G.I. Bill choice is close because it also deals with war, but it came at the end of a war that Congress had declared.",
+    "The G.I. Bill choice is plausible because it also deals with war, but it came at the end of a war that Congress had declared.",
     { kc: ["KC-8.1.II"] },
   ),
   mc(
@@ -163,7 +163,7 @@ export const bank = topicBank("8.1", [
       ],
     ],
     "Marches, boycotts, and lawsuits spread from one movement to the next.",
-    "The single organization choice is close because the movements did learn from one another, but they were separate.",
+    "The “single organization” choice is plausible because the movements did learn from one another, but they were separate.",
     { r: "causation", kc: ["KC-8.2.II"] },
   ),
 ]);

@@ -22,7 +22,7 @@ export const bank = topicBank("7.4", [
       ["workers who cleaned city streets", "The word was a figure of speech."],
     ],
     "Theodore Roosevelt used the name as a complaint, and the writers were proud of it.",
-    "The Congress choice is close because it is also about politics in this era, but the muckrakers were writers.",
+    "The “Congress” choice is plausible because it is also about politics in this era, but the muckrakers were writers.",
   ),
   mc(
     "q02",
@@ -40,7 +40,7 @@ export const bank = topicBank("7.4", [
       ],
     ],
     "Teachers, doctors, social workers, and journalists filled the movement.",
-    "The poor farmers choice is close because farmers had made some of the same demands, but they had done so earlier and in another party.",
+    "The “poor farmers” choice is plausible because farmers had made some of the same demands, but they had done so earlier and in another party.",
   ),
   mc(
     "q03",
@@ -55,7 +55,7 @@ export const bank = topicBank("7.4", [
       ["a limit of two terms for each president", "This came in 1951."],
     ],
     "Before 1913, state legislatures had chosen senators.",
-    "The vote for women choice is close because it also widened democracy, but it came in 1920 with the Nineteenth Amendment.",
+    "The “vote for women” choice is plausible because it also widened democracy, but it came in 1920 with the Nineteenth Amendment.",
     { kc: ["KC-7.1.II.B"] },
   ),
   mc(
@@ -77,7 +77,7 @@ export const bank = topicBank("7.4", [
       ],
     ],
     "Many Progressives supported segregation or said nothing about it.",
-    "The managers choice is close because it did reduce the voice of some voters, but segregation is the clearer example of exclusion.",
+    "The “managers” choice is plausible because it did reduce the voice of some voters, but segregation is the clearer example of exclusion.",
     { kc: ["KC-7.1.II.D"] },
   ),
   mc(
@@ -96,7 +96,7 @@ export const bank = topicBank("7.4", [
       ],
     ],
     "The initiative gave voters more direct power, and the city manager gave more power to experts.",
-    "The income tax choice is close because people did argue over it, but it was not a question of voters or experts.",
+    "The “income tax” choice is plausible because people did argue over it, but it was not a question of voters or experts.",
     { kc: ["KC-7.1.II.D"] },
   ),
   mc(
@@ -115,7 +115,7 @@ export const bank = topicBank("7.4", [
       ["farmers should be given free land", "This was not their quarrel."],
     ],
     "Pinchot, a conservationist, wanted wise use. Muir, a preservationist, wanted wild places kept as they were.",
-    "The parks choice is close because the two men did argue about land in a park, but both wanted parks.",
+    "The “parks” choice is plausible because the two men did argue about land in a park, but both wanted parks.",
     { lo: "E", kc: ["KC-7.1.II.C"] },
   ),
   mc(
@@ -134,7 +134,7 @@ export const bank = topicBank("7.4", [
       ["A request by packers for less inspection", "The law gave more inspection."],
     ],
     "Upton Sinclair’s The Jungle came out that year.",
-    "The packers choice is close because large packers did accept inspection in the end, but public anger came first.",
+    "The “packers” choice is plausible because large packers did accept inspection in the end, but public anger came first.",
     { r: "causation", kc: ["KC-7.1.II.B"] },
   ),
   mc(
@@ -156,7 +156,7 @@ export const bank = topicBank("7.4", [
       ["thought that natural resources would never run out", "Both feared overuse."],
     ],
     "They disagreed on what the government should allow on the land that it protected.",
-    "The dams choice is close because some conservationists did support dams, but preservationists did not.",
+    "The “dams” choice is plausible because some conservationists did support dams, but preservationists did not.",
     { r: "comparison", lo: "E", kc: ["KC-7.1.II.C"] },
   ),
   mc(
@@ -175,7 +175,7 @@ export const bank = topicBank("7.4", [
       ["The rise of labor unions in the cities", "Unions are not mentioned."],
     ],
     "Sinclair describes spoiled meat, dirt, and poison that went into the sausage.",
-    "The low prices choice is close because the passage is about the meat business, but it shows what buyers were sold.",
+    "The “low prices” choice is plausible because the passage is about the meat business, but it shows what buyers were sold.",
     { ...T },
   ),
   mc(
@@ -200,7 +200,7 @@ export const bank = topicBank("7.4", [
       ],
     ],
     "The disgusting details are chosen for their effect on readers who ate such meat.",
-    "The wasting nothing choice is close because the plant does use everything, but the author presents this as a horror.",
+    "The “wasting nothing” choice is plausible because the plant does use everything, but the author presents this as a horror.",
     { ...T },
   ),
   mc(
@@ -222,7 +222,7 @@ export const bank = topicBank("7.4", [
       ],
     ],
     "Congress passed the Meat Inspection Act and the Pure Food and Drug Act in 1906.",
-    "The ban choice is close because Congress did use its power over trade between states, but to inspect meat.",
+    "The “ban” choice is plausible because Congress did use its power over trade between states, but to inspect meat.",
     { ...T, r: "causation", kc: ["KC-7.1.II.B"] },
   ),
 ]);

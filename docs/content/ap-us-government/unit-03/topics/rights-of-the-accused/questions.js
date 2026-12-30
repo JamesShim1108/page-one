@@ -152,7 +152,7 @@ export const bank = build("3.8", [
         "It affects the evidence rather than the officer’s pay.",
       ],
       [
-        "It makes certain that nobody who is guilty of a serious crime goes free.",
+        "It makes certain that no one who is guilty of a serious crime goes free.",
         "Critics say the reverse.",
       ],
     ],

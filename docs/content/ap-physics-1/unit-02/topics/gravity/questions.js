@@ -38,7 +38,7 @@ export const bank = build("2.6", [
     "A 60 kg person stands on a scale in an elevator that accelerates upward at 2 m/s². What does the scale read?",
     [
       ["720 N", null],
-      ["480 N", "This would be right for an acceleration of 2 m/s² downward."],
+      ["480 N", "This would be correct for an acceleration of 2 m/s² downward."],
       ["120 N", "This is the net force on the person."],
       ["600 N", "This is the weight. The scale also has to accelerate the person."],
     ],

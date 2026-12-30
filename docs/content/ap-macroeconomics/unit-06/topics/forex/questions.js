@@ -134,10 +134,7 @@ export const bank = build("6.3", [
     "medium",
     "A Brazilian company buys an American software license and pays in dollars. What does this add to?",
     [
-      [
-        "The demand for Brazil’s currency and the supply of dollars",
-        "This is the wrong way around.",
-      ],
+      ["The demand for Brazil’s currency and the supply of dollars", "This is reversed."],
       ["The supply of both currencies", "It is a purchase of dollars."],
       ["The supply of Brazil’s currency and the demand for dollars", null],
       ["The demand for both currencies", "The company gives up its own currency."],

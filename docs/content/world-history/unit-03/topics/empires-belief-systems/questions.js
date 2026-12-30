@@ -112,7 +112,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Conflict is right, but the Ottomans were Sunni, which is why the Safavids' Shi'ism alarmed them.",
+        "The reference to conflict is accurate, but the Ottomans were Sunni, which is why the Safavids' Shi'ism alarmed them.",
     },
     {
       id: "world-3-3-q05",
@@ -140,7 +140,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The blending is right, but Guru Nanak rejected caste distinctions in worship.",
+        "The blending is accurate, but Guru Nanak rejected caste distinctions in worship.",
     },
     {
       id: "world-3-3-q06",

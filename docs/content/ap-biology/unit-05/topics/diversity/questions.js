@@ -125,7 +125,7 @@ export const bank = build("5.2", [
       ],
     ],
     "C",
-    "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong as well.",
+    "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are abnormal, so all four gametes are abnormal as well.",
     "If only one of the second divisions had gone wrong, how many gametes would be normal?",
     error,
   ),

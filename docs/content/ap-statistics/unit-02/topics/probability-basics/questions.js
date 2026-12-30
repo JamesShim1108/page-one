@@ -116,18 +116,21 @@ export const bank = build("2.4", [
     "A student says, “A person either wins the lottery or does not, so the probability of winning is 1/2.” What is the best response?",
     [
       [
-        "The student is right, because there are two outcomes.",
+        "The student is correct, because there are two outcomes.",
         "Two outcomes do not have to be equally likely.",
       ],
       [
-        "The student is wrong, because the probability must be 0.",
+        "The student is incorrect, because the probability must be 0.",
         "It is very small but not 0.",
       ],
       [
-        "The student is wrong, because the outcomes cannot be listed.",
+        "The student is incorrect, because the outcomes cannot be listed.",
         "They can be listed.",
       ],
-      ["The student is wrong, because the two outcomes are not equally likely.", null],
+      [
+        "The student is incorrect, because the two outcomes are not equally likely.",
+        null,
+      ],
     ],
     "C",
     "Counting outcomes works only when each one has the same chance.",

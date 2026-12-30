@@ -115,7 +115,7 @@ export const bank = build("3.3", [
     [
       [
         "It shows that the kitchen is cold.",
-        "They move right after Hale’s remark, and the timing gives the reason.",
+        "They move immediately after Hale’s remark, and the timing gives the reason.",
       ],
       ["It shows them taking a side without a word.", null],
       [

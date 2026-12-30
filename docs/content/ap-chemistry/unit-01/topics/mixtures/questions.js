@@ -104,11 +104,11 @@ export const bank = build("1.4", [
         "The percentage must lie between the values of the parts, which are 0% and 39.3%.",
       ],
       [
-        "The claim is wrong, because adding KCl would lower the percentage of Na below 39.3%.",
+        "The claim is incorrect, because adding KCl would lower the percentage of Na below 39.3%.",
         null,
       ],
       [
-        "The claim is wrong, because NaCl and KCl cannot be mixed.",
+        "The claim is incorrect, because NaCl and KCl cannot be mixed.",
         "They can be mixed in any proportion.",
       ],
     ],

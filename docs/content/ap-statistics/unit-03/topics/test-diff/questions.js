@@ -10,7 +10,7 @@ export const bank = build("3.13", [
       ["0.006", "This is 0.12 × 0.05."],
       ["0.17", "This is 0.12 + 0.05."],
       ["2.4", null],
-      ["0.42", "This divides the wrong way."],
+      ["0.42", "This inverts the division."],
     ],
     "D",
     "z = 0.12/0.05 = 2.4.",
@@ -132,7 +132,7 @@ export const bank = build("3.13", [
     [
       [
         "Coffee causes poor sleep in adults.",
-        "Nobody was assigned at random to drink coffee.",
+        "No one was assigned at random to drink coffee.",
       ],
       [
         "Coffee drinkers in the samples slept poorly, but nothing can be said about others.",

@@ -224,7 +224,7 @@ export const bank = {
         "Models can be compared based on contextual clues. Both models increase without bound, but the dish holds at most 10,000 cells, so neither applies far into the future.",
       sourceIds: ["ced", "ced-topic-2-6"],
       choiceExplanations: [
-        "Reproduction suggests exponential growth for a while, but the limit of 10,000 cells is also a clue.",
+        "Reproduction suggests exponential growth for a time, but the limit of 10,000 cells is also a clue.",
         "A linear model also increases without bound.",
         "The contextual limit of 10,000 rules out unbounded models far from the data.",
         "Fitting the data does not make a model applicable outside it.",

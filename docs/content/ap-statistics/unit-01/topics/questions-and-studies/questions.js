@@ -81,7 +81,7 @@ export const bank = build("1.10", [
     [
       [
         "Gardening causes better health for adults in the state.",
-        "Nobody was assigned to garden.",
+        "No one was assigned to garden.",
       ],
       ["Gardening is linked to better reported health among adults in the state.", null],
       [

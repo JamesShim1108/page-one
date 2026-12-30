@@ -81,7 +81,7 @@ export const bank = build("6.5", [
     "What is a constitutively expressed gene?",
     [
       ["One that is on only when a signal arrives", "This is an inducible gene."],
-      ["One that has been silenced for good", "A gene that is expressed is on."],
+      ["One that has been silenced permanently", "A gene that is expressed is on."],
       ["One that is found only in bacteria", "Eukaryotes have many of them."],
       ["One that is on all the time", null],
     ],

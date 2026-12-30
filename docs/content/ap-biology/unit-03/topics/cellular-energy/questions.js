@@ -30,7 +30,7 @@ export const bank = build("3.3", [
     ],
     "D",
     "Order is lost unless energy keeps coming in.",
-    "What happens to a room that nobody tidies?",
+    "What happens to a room that no one tidies?",
   ),
   question(
     "coupling",
@@ -101,7 +101,7 @@ export const bank = build("3.3", [
       ["The one that changes X to Y", null],
     ],
     "B",
-    "X accumulates to 95, and there is no Y or Z. The line is blocked right after X.",
+    "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X.",
     "Find where the material piles up.",
     steps,
   ),
@@ -112,16 +112,16 @@ export const bank = build("3.3", [
     "A student says, “Living things become more ordered as they grow, so they break the laws of energy.” What is the best response?",
     [
       [
-        "The student is right, and life cannot be explained by science.",
+        "The student is correct, and life cannot be explained by science.",
         "Life obeys the same laws as everything else.",
       ],
       [
-        "The student is wrong, because living things do not become more ordered.",
+        "The student is incorrect, because living things do not become more ordered.",
         "They do build ordered structures.",
       ],
-      ["The student is wrong, because living things take in energy.", null],
+      ["The student is incorrect, because living things take in energy.", null],
       [
-        "The student is right, but only about organisms that eat other organisms.",
+        "The student is correct, but only about organisms that eat other organisms.",
         "The laws hold for all organisms.",
       ],
     ],

@@ -188,19 +188,19 @@ export const bank = build("2.8", [
     "Someone claims, “This group’s average score is lower, so I know that this person from the group will score low.” Which response reasons best from what psychologists know?",
     [
       [
-        "The claim is right, because an average describes every member of a group.",
+        "The claim is correct, because an average describes every member of a group.",
         "An average describes a group as a whole rather than each member.",
       ],
       [
-        "The claim is right, because group differences in scores are genetic.",
+        "The claim is correct, because group differences in scores are genetic.",
         "Environmental factors such as poverty and schooling affect scores, and this does not follow from an average.",
       ],
       [
-        "The claim is wrong, because intelligence tests never give the same result twice.",
+        "The claim is incorrect, because intelligence tests never give the same result twice.",
         "Many intelligence tests are highly reliable.",
       ],
       [
-        "The claim is wrong, because scores vary far more within groups than between them.",
+        "The claim is incorrect, because scores vary far more within groups than between them.",
         null,
       ],
     ],

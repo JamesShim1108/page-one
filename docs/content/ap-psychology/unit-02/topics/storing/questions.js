@@ -73,7 +73,7 @@ export const bank = build("2.5", [
       ],
     ],
     "A",
-    "Short-term memory holds about seven items or fewer. Nobody has found the limit of long-term memory.",
+    "Short-term memory holds about seven items or fewer. No one has found the limit of long-term memory.",
     "Sensory memory takes in a great deal but loses it almost at once.",
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "Infantile amnesia is normal and is linked to the development of the brain and of language.",
-    "Nobody was injured. This occurs to nearly everyone.",
+    "No one was injured. This occurs to nearly everyone.",
   ),
   question(
     "rehearsal",

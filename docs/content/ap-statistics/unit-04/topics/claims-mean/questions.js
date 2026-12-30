@@ -102,7 +102,7 @@ export const bank = build("4.3", [
     [
       ["2", "This divides by 4 and forgets the square root."],
       ["4", null],
-      ["16", "This goes the wrong way."],
+      ["16", "This is in the opposite direction."],
       ["8", "A larger sample makes it narrower."],
     ],
     "D",

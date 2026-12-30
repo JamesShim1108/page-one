@@ -26,7 +26,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "By 1754 the colonies were growing, they governed themselves through assemblies, and their expansion brought them into conflict with France and Native nations in the interior.",
-    d: "The dependence choice is close because Britain still ruled the colonies, but colonial assemblies already handled taxes and local government.",
+    d: "The “dependence” choice is plausible because Britain still ruled the colonies, but colonial assemblies already handled taxes and local government.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "The rivalry over the interior led to the Seven Years' War, in which Britain defeated France and its Native allies.",
-    d: "King George's War is the near miss because it was also an imperial conflict, but the Seven Years' War is the one that decided the contest.",
+    d: "King George's War is the closest incorrect choice because it was also an imperial conflict, but the Seven Years' War is the one that decided the contest.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "Colonists expected to govern themselves and tax themselves through their assemblies, so measures imposed from London collided with long-held expectations.",
-    d: "The independence choice is close because the resistance ended in independence, but in 1763 colonists were still claiming the rights of British subjects.",
+    d: "The “independence” choice is plausible because the resistance ended in independence, but in 1763 colonists were still claiming the rights of British subjects.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "Victory removed France but left Britain with new costs, so officials looked to the colonies for revenue and enforcement of imperial rules.",
-    d: "The reduced-spending choice is close because Britain wanted to save money, but it responded by taxing the colonies rather than ending control.",
+    d: "The “reduced-spending” choice is plausible because Britain wanted to save money, but it responded by taxing the colonies rather than ending control.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "Many leaders concluded that the Articles gave Congress too little power to handle the nation's debts, trade, and order, so they met in Philadelphia.",
-    d: "The Treaty of Paris choice is close because the treaty ended the war, but it did not shape the design of the new government.",
+    d: "The “Treaty of Paris” choice is plausible because the treaty ended the war, but it did not shape the design of the new government.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "The Revolution ended Crown rule, but it left slavery in place, and slavery remained central to the economy of the South.",
-    d: "The governor choice is close because states kept executives, but the Crown's appointment of governors ended.",
+    d: "The “governor” choice is plausible because states kept executives, but the Crown's appointment of governors ended.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "Leaders disagreed about federal power, the economy, and relations with Britain and France, and the disagreements produced the first two parties.",
-    d: "The Articles choice is close because it involved the power of the national government, but it belonged to the 1780s.",
+    d: "The “Articles” choice is plausible because it involved the power of the national government, but it belonged to the 1780s.",
   },
   {
     id: "q08",
@@ -210,6 +210,6 @@ export const bank = topicBank("3.1", [
       ],
     ],
     why: "Britain kept forts in the Northwest, Spain controlled New Orleans and the lower Mississippi, and the wars of the French Revolution threatened neutral trade.",
-    d: "The France choice is close because France was involved in the 1790s, but its involvement was at sea, not in the Ohio country.",
+    d: "The “France” choice is plausible because France was involved in the 1790s, but its involvement was at sea, not in the Ohio country.",
   },
 ]);

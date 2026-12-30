@@ -176,7 +176,7 @@ export const bank = build("4.1", [
         "Light and color are clues, but the first wire returned to its first state.",
       ],
       [
-        "Only the second wire changed chemically, because its mass and color changed for good.",
+        "Only the second wire changed chemically, because its mass and color changed permanently.",
         null,
       ],
       [

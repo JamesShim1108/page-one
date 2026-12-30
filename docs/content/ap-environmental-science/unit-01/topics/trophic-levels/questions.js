@@ -31,7 +31,7 @@ export const bank = build("1.9", [
         "Both energy and matter are recycled.",
         "Energy that leaves as heat cannot return to producers as food.",
       ],
-      ["Neither energy nor matter is recycled.", "Atoms are used again and again."],
+      ["Neither energy nor matter is recycled.", "Atoms are used repeatedly."],
     ],
     "C",
     "Energy enters as light and leaves as heat. Atoms move from the environment to organisms and back.",
@@ -146,7 +146,7 @@ export const bank = build("1.9", [
     ],
     "C",
     "By the first law of thermodynamics, energy is conserved. It leaves the food web as heat, so new energy must come in.",
-    "“Lost to the food web” is right, and “destroyed” is wrong.",
+    "“Lost to the food web” is correct, and “destroyed” is incorrect.",
   ),
   question(
     "energy-and-matter",

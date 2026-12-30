@@ -136,7 +136,7 @@ export const bank = build("1.2", [
     "sympathetic-and-parasympathetic",
     1,
     "medium",
-    "Coach Ruiz tells players not to eat a large meal right before a championship game. Which fact best supports this advice?",
+    "Coach Ruiz tells players not to eat a large meal immediately before a championship game. Which fact best supports this advice?",
     [
       [
         "Parasympathetic activity widens the pupils",

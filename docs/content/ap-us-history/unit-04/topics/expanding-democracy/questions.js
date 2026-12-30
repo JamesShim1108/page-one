@@ -27,7 +27,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "New states entered with few restrictions and older states revised their constitutions, so most white men could vote without owning property.",
-    d: "The literacy test choice is close because it also replaced property tests in some states later, but not in the 1840s.",
+    d: "The “literacy test” choice is plausible because it also replaced property tests in some states later, but not in the 1840s.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Conventions replaced congressional caucuses and gave parties a more open way to name candidates.",
-    d: "The first party choice is close because the Anti-Masonic Party was a new party, but the Federalists and Democratic-Republicans came earlier.",
+    d: "The “first party” choice is plausible because the Anti-Masonic Party was a new party, but the Federalists and Democratic-Republicans came earlier.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Men who paid taxes and served in the militia argued that they deserved a vote, and competing parties sought their support.",
-    d: "The landowners choice is close because some wealthy leaders supported change, but the pressure came from workers and the West.",
+    d: "The “landowners” choice is plausible because some wealthy leaders supported change, but the pressure came from workers and the West.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Since no candidate won a majority, the House decided the election, and the appointment of Clay looked like a deal to Jackson's supporters.",
-    d: "The Senate choice is close because the Senate counts electoral votes, but no one had a majority in 1824.",
+    d: "The “Senate” choice is plausible because the Senate counts electoral votes, but no one had a majority in 1824.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Mass campaigns and a larger electorate raised participation to a very high level by 1840.",
-    d: "The steady-turnout choice is close because turnout was about half in 1828, but it was lower in 1824 and higher in 1840.",
+    d: "The “steady-turnout” choice is plausible because turnout was about half in 1828, but it was lower in 1824 and higher in 1840.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "As white men gained the vote, states such as Pennsylvania took it from free Black men, and women and American Indians remained outside.",
-    d: "The federal ban choice is close because Congress did set some rules for territories, but voting rights were set by the states.",
+    d: "The “federal ban” choice is plausible because Congress did set some rules for territories, but voting rights were set by the states.",
   },
   {
     id: "q07",
@@ -184,7 +184,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Democracy grew for white men, but free Black men lost or never gained equal voting rights in many states.",
-    d: "The reversed-rights choice is close because it uses the same two groups, but white men had broader rights.",
+    d: "The “reversed-rights” choice is plausible because it uses the same two groups, but white men had broader rights.",
   },
   {
     id: "q08",
@@ -210,7 +210,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "As more men could vote, parties turned to mass campaigns to win them.",
-    d: "The declining interest choice is close because campaigns were designed to raise interest, but participation was growing.",
+    d: "The “declining interest” choice is plausible because campaigns were designed to raise interest, but participation was growing.",
   },
   {
     id: "t01",
@@ -236,7 +236,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "Tocqueville says that after each concession the democracy gains strength and its demands increase, until universal suffrage is reached.",
-    d: "The safe-stopping choice is close because it addresses the same process, but Tocqueville says that stopping is not possible.",
+    d: "The “safe-stopping” choice is plausible because it addresses the same process, but Tocqueville says that stopping is not possible.",
     stim: excerpts.tocquevilleSuffrage,
   },
   {
@@ -262,7 +262,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "An observer from another society could notice patterns that Americans took for granted, though his account reflects his own point of view.",
-    d: "The official choice is close because he wrote about politics, but he was a French visitor rather than a participant in American government.",
+    d: "The “official” choice is plausible because he wrote about politics, but he was a French visitor rather than a participant in American government.",
     stim: excerpts.tocquevilleSuffrage,
   },
   {
@@ -290,7 +290,7 @@ export const bank = topicBank("4.7", [
       ],
     ],
     why: "The extension of the vote to white men without property is the trend that Tocqueville describes.",
-    d: "The women's vote choice is close because it also describes an extension of voting, but it did not occur in this period.",
+    d: "The “women's vote” choice is plausible because it also describes an extension of voting, but it did not occur in this period.",
     stim: excerpts.tocquevilleSuffrage,
   },
 ]);

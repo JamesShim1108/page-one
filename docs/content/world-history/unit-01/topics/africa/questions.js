@@ -29,7 +29,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Mali's empire is right, but the Hausa cities were independent, not Malian provinces.",
+        "The reference to Mali's empire is accurate, but the Hausa cities were independent, not Malian provinces.",
         "No single dynasty united West Africa; Mali and the Hausa cities were separate.",
         "Mali expanded into an empire under one ruler, while Hausa city-states such as Kano governed themselves.",
         "Both were inland states linked to Saharan and regional trade.",
@@ -95,7 +95,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "Musa visited Cairo as a pilgrim, not as a claimant to Egypt's throne.",
-        "Wealth is right, but many subjects kept local religious practices.",
+        "The reference to wealth is accurate, but many subjects kept local religious practices.",
         "The Abbasid caliphate in Baghdad had ended in 1258, decades before the pilgrimage.",
         "The pilgrimage advertised Mali's riches and strengthened ties with the Islamic world.",
       ],
@@ -127,7 +127,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "African builders are right, but the cities had their own rulers, often of local origin.",
+        "The reference to African builders is accurate, but the cities had their own rulers, often of local origin.",
         "Swahili cities were African urban societies that absorbed influences through trade.",
         "The older claim that outsiders founded these cities is not supported by evidence.",
         "Swahili is a Bantu language; Arabic contributed vocabulary, not replacement.",
@@ -474,7 +474,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Long-distance connection is right, but Great Zimbabwe's goods moved toward the Swahili coast and the Indian Ocean, not across the Sahara.",
+        "The reference to long-distance connection is accurate, but Great Zimbabwe's goods moved toward the Swahili coast and the Indian Ocean, not across the Sahara.",
       stimulusId: "original-great-zimbabwe",
       stimulusBlocks: [excerpts.originalGreatZimbabwe],
     },
@@ -534,7 +534,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Order is right, but Ibn Battuta says Mali did not confiscate the property of foreigners who died there.",
+        "The reference to order is accurate, but Ibn Battuta says Mali did not confiscate the property of foreigners who died there.",
       stimulusId: "battuta-mali",
       stimulusBlocks: [excerpts.battutaMali],
     },

@@ -22,7 +22,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "He called the Soviet Union an “evil empire” in 1983.",
-    "The Strategic Defense choice is close because the plan was never completed, but Reagan was its strongest supporter.",
+    "The “Strategic Defense” choice is plausible because the plan was never completed, but Reagan was its strongest supporter.",
   ),
   mc(
     "q02",
@@ -40,7 +40,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "Once people could speak freely, the changes went further than he had planned.",
-    "The end communism choice is close because this was the result, but it was not his purpose.",
+    "The “end communism” choice is plausible because this was the result, but it was not his purpose.",
     { kc: ["KC-9.3.I.B"] },
   ),
   mc(
@@ -65,7 +65,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "The CED names American spending, Reagan’s diplomacy, and changes inside the Soviet bloc.",
-    "The single speech choice is close because the speech in Berlin is famous, but the wall fell more than two years later, for many reasons.",
+    "The “single speech” choice is plausible because the speech in Berlin is famous, but the wall fell more than two years later, for many reasons.",
     { r: "causation", kc: ["KC-9.3.I.B"] },
   ),
   mc(
@@ -87,7 +87,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "It was the first treaty that reduced the number of nuclear weapons and did not only limit their growth.",
-    "The Berlin Wall choice is close because it was addressed to Gorbachev, but it was a speech rather than an agreement.",
+    "The “Berlin Wall” choice is plausible because it was addressed to Gorbachev, but it was a speech rather than an agreement.",
     { kc: ["KC-9.3.I.B"] },
   ),
   mc(
@@ -106,7 +106,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "The fighting on the ground lasted only one hundred hours.",
-    "The oil fields choice is close because oil was one reason that the world cared, but the goal was to free Kuwait.",
+    "The “oil fields” choice is plausible because oil was one reason that the world cared, but the goal was to free Kuwait.",
     { kc: ["KC-9.3.I.C"] },
   ),
   mc(
@@ -125,7 +125,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "These were called humanitarian or peacekeeping missions.",
-    "The Soviet Union choice is close because this would have been the reason ten years earlier, but the Cold War was over.",
+    "The “Soviet Union” choice is plausible because this would have been the reason ten years earlier, but the Cold War was over.",
     { r: "causation", kc: ["KC-9.3.I.C"] },
   ),
   mc(
@@ -147,7 +147,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "Congress had banned such aid to the rebels, who were called the Contras.",
-    "The government of Nicaragua choice is close because it names the two countries, but the money went to those who were fighting that government.",
+    "The “government of Nicaragua” choice is plausible because it names the two countries, but the money went to those who were fighting that government.",
     { r: "causation" },
   ),
   mc(
@@ -166,7 +166,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "With the main rival gone, they asked why troops and money were still needed abroad.",
-    "The Truman choice is close because it is about the size of the American role, but it is the policy that such critics wanted to leave behind.",
+    "The “Truman” choice is plausible because it is about the size of the American role, but it is the policy that such critics wanted to leave behind.",
     { kc: ["KC-9.3.I.C"] },
   ),
   mc(
@@ -185,7 +185,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "He calls it “one sign” that “would be unmistakable.”",
-    "The treaty choice is close because talks between the two were going on at the time, but here he asks for an act.",
+    "The “treaty” choice is plausible because talks between the two were going on at the time, but here he asks for an act.",
     { ...T },
   ),
   mc(
@@ -204,7 +204,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "Reagan asks whether the changes are “profound” or only “token gestures.”",
-    "The building choice is close because the wall is the subject of the speech, but it had stood for twenty-six years.",
+    "The “building” choice is plausible because the wall is the subject of the speech, but it had stood for twenty-six years.",
     { ...T },
   ),
   mc(
@@ -223,7 +223,7 @@ export const bank = topicBank("9.3", [
       ],
     ],
     "In 1953, 1956, and 1968, Soviet tanks had crushed such movements in eastern Europe.",
-    "The agreement choice is close because the Western allies had rights in Berlin, but events in the East opened the wall.",
+    "The “agreement” choice is plausible because the Western allies had rights in Berlin, but events in the East opened the wall.",
     { ...T, r: "causation", kc: ["KC-9.3.I.B"] },
   ),
 ]);

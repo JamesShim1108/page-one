@@ -155,7 +155,7 @@ export const bank = build("8.2", [
       ],
       [
         "At t = 2, because the velocity has its greatest value there",
-        "The particle is still moving right after that.",
+        "The particle is still moving immediately after that.",
       ],
     ],
     "B",

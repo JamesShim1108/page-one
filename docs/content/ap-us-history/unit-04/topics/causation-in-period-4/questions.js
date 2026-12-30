@@ -27,7 +27,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Long-term changes in who could vote and how Americans earned a living created the conditions for mass parties.",
-    d: "The nomination choice is close because it affected parties directly, but it was a single event rather than a long-term cause.",
+    d: "The “nomination” choice is plausible because it affected parties directly, but it was a single event rather than a long-term cause.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "South Carolina acted in response to recent tariffs that it believed harmed its economy.",
-    d: "The cotton gin choice is close because the gin helped shape the Southern economy, but it was a long-term factor.",
+    d: "The “cotton gin” choice is plausible because the gin helped shape the Southern economy, but it was a long-term factor.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "McCulloch v. Maryland and Gibbons v. Ogden supported national supremacy and a national economy.",
-    d: "The states' final say choice is close because it describes a major dispute of the period, but the Marshall Court ruled for national authority.",
+    d: "The “states' final say” choice is plausible because it describes a major dispute of the period, but the Marshall Court ruled for national authority.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "National pride grew after the war, and the Federalist Party, which had opposed it, lost influence.",
-    d: "The Canada choice is close because some Americans had hoped to take Canada, but the treaty restored the prewar borders.",
+    d: "The “Canada” choice is plausible because some Americans had hoped to take Canada, but the treaty restored the prewar borders.",
   },
   {
     id: "q05",
@@ -132,7 +132,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Canals, railroads, and cotton exports linked Americans, but the Northern and Southern economies developed in different directions.",
-    d: "The same goods choice is close because markets did unify, but regions specialized in different goods.",
+    d: "The “same goods” choice is plausible because markets did unify, but regions specialized in different goods.",
   },
   {
     id: "q06",
@@ -158,7 +158,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Debates about the bank, tariffs, and internal improvements echoed the arguments of Hamilton and Jefferson.",
-    d: "The same parties choice is close because parties persisted, but their names and makeup changed.",
+    d: "The “same parties” choice is plausible because parties persisted, but their names and makeup changed.",
   },
   {
     id: "q07",
@@ -185,7 +185,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "The purchase of 1803 doubled the nation's size, and the Doctrine of 1823 set a policy toward European powers.",
-    d: "The reversed actions choice is close because it names the same two events, but it assigns the effects to the wrong event.",
+    d: "The “reversed actions” choice is plausible because it names the same two events, but it assigns the effects to the wrong event.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Each new addition of land raised the question of the spread of slavery and showed the divisions between the sections.",
-    d: "The lasting agreement choice is close because the compromise seemed to settle the issue, but it was only temporary.",
+    d: "The “lasting agreement” choice is plausible because the compromise seemed to settle the issue, but it was only temporary.",
   },
   {
     id: "q09",
@@ -238,6 +238,6 @@ export const bank = topicBank("4.14", [
       ],
     ],
     why: "Revivals encouraged believers to join reform societies, which makes reform an effect of the Awakening.",
-    d: "The anxiety choice is close because it is linked to the Awakening, but it came before the revivals.",
+    d: "The “anxiety” choice is plausible because it is linked to the Awakening, but it came before the revivals.",
   },
 ]);

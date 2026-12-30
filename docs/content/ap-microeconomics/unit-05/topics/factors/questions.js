@@ -24,7 +24,7 @@ export const bank = build("5.1", [
     [
       ["Steel is an inferior good.", "Incomes are not mentioned."],
       ["Demand for steel is derived from demand for cars.", null],
-      ["Cars and steel are substitutes.", "Nobody buys steel in place of a car."],
+      ["Cars and steel are substitutes.", "No one buys steel in place of a car."],
       [
         "Steel becomes more expensive to make.",
         "Fewer cars do not raise the cost of steel.",

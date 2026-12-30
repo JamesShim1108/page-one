@@ -83,7 +83,7 @@ export const bank = build("4.4", [
     "hypotheses",
     2,
     "medium",
-    "A report says that adults in a town watch 3.2 hours of TV a day on average. A researcher thinks that the figure is wrong but does not know in which direction. Which alternative hypothesis should she use?",
+    "A report says that adults in a town watch 3.2 hours of TV a day on average. A researcher thinks that the figure is incorrect but does not know in which direction. Which alternative hypothesis should she use?",
     [
       ["μ > 3.2", "This looks in only one direction."],
       ["μ ≠ 3.2", null],
@@ -92,7 +92,7 @@ export const bank = build("4.4", [
     ],
     "D",
     "“Wrong” could mean higher or lower, so the test is two-sided.",
-    "Does she say in which direction the figure is wrong?",
+    "Does she say in which direction the figure is incorrect?",
   ),
   question(
     "paired",

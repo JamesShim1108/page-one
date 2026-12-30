@@ -185,7 +185,7 @@ export const bank = build("5.7", [
       ],
     ],
     "D",
-    "It links an event, a shift in opinion, and an action by Congress in the right order.",
+    "It links an event, a shift in opinion, and an action by Congress in the correct order.",
     "You need the event, the opinion, and the policy.",
   ),
 ]);

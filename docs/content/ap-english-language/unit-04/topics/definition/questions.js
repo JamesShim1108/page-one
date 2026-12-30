@@ -24,7 +24,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "It is “the amount of what I will call life which is required to be exchanged for it.”",
-    "Find the words right after “the cost of a thing is.”",
+    "Find the words immediately after “the cost of a thing is.”",
     cost,
   ),
   question(

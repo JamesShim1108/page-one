@@ -39,7 +39,7 @@ export const bank = build("9.7", [
     [
       ["(dr/dθ)cos θ − r sin θ", null],
       ["(dr/dθ)sin θ + r cos θ", "This is dy/dθ."],
-      ["−r sin θ", "This would be right only if r were constant."],
+      ["−r sin θ", "This would be correct only if r were constant."],
       ["(dr/dθ)(−sin θ)", "Use the product rule."],
     ],
     "B",

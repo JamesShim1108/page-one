@@ -113,11 +113,11 @@ export const bank = build("6.2", [
       ["Dalen, with 0.18 EJ per million people", null],
       [
         "Faro, with 0.02 EJ per million people",
-        "The figure is right, but it is the lowest of the three.",
+        "The figure is correct, but it is the lowest of the three.",
       ],
       [
         "Esto, with 0.05 EJ per million people",
-        "The figure is right, but Dalen’s is larger.",
+        "The figure is correct, but Dalen’s is larger.",
       ],
     ],
     "C",

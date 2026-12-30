@@ -125,7 +125,7 @@ export const bank = build("3.3", [
       ],
       ["The gas should be made of whole NH₃ molecules.", null],
       [
-        "Nothing is wrong, because boiling breaks bonds.",
+        "There is no error, because boiling breaks bonds.",
         "Boiling overcomes forces between molecules and leaves the N–H bonds whole.",
       ],
     ],

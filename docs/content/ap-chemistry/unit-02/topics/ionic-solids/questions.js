@@ -145,7 +145,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "Br⁻ has four shells and Li⁺ has one, so Br⁻ is much larger. The alternating pattern and the ratio are correct.",
-    "Check pattern, ratio, and size. Two of the three are right in this drawing.",
+    "Check pattern, ratio, and size. Two of the three are correct in this drawing.",
   ),
   question(
     "properties",

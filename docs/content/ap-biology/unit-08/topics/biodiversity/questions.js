@@ -159,7 +159,7 @@ export const bank = build("8.6", [
     ],
     "B",
     "The two areas should differ only in the sea stars. Then any difference in the number of species can be linked to them.",
-    "What would have happened if nobody had touched anything?",
+    "What would have happened if no one had touched anything?",
     tidepool,
   ),
   question(
@@ -189,7 +189,7 @@ export const bank = build("8.6", [
     [
       ["Fish cannot live in ponds.", "Many can."],
       ["Mosquitoes are the main producers in a pond.", "They are consumers."],
-      ["Adding a species always raises diversity for good.", "It may lower it."],
+      ["Adding a species always raises diversity permanently.", "It may lower it."],
       ["The fish may eat or crowd out other species as well.", null],
     ],
     "C",

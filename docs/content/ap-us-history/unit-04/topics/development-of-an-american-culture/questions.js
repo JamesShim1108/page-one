@@ -25,7 +25,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Americans drew on their own experience and landscape, borrowed from Europe, and kept regional sensibilities.",
-    d: "The Native American traditions choice is close because American subjects mattered, but artists continued to rely on European forms.",
+    d: "The “Native American traditions” choice is plausible because American subjects mattered, but artists continued to rely on European forms.",
   },
   {
     id: "q02",
@@ -50,7 +50,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Hudson River School artists expressed the Romantic view that nature was a source of beauty and national pride.",
-    d: "The founders choice is close because American artists did paint portraits, but the Hudson River School focused on landscape.",
+    d: "The “founders” choice is plausible because American artists did paint portraits, but the Hudson River School focused on landscape.",
   },
   {
     id: "q03",
@@ -75,7 +75,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Romantic writers and artists valued feeling, imagination, and the individual over strict rules and rationalism.",
-    d: "The reason and order choice is close because the Enlightenment shaped the founding era, but Romanticism reacted against it.",
+    d: "The “reason and order” choice is plausible because the Enlightenment shaped the founding era, but Romanticism reacted against it.",
   },
   {
     id: "q04",
@@ -101,7 +101,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Emerson's “Self-Reliance” urged people to trust themselves, and Thoreau also valued nature and independence from society's demands.",
-    d: "The scientific reasoning choice is close because the age valued science, but Transcendentalists emphasized intuition.",
+    d: "The “scientific reasoning” choice is plausible because the age valued science, but Transcendentalists emphasized intuition.",
   },
   {
     id: "q05",
@@ -127,7 +127,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "After the War of 1812, national pride encouraged artists to look for American themes.",
-    d: "The federal law choice is close because government sometimes commissioned art, but the shift came from national feeling.",
+    d: "The “federal law” choice is plausible because government sometimes commissioned art, but the shift came from national feeling.",
   },
   {
     id: "q06",
@@ -153,7 +153,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Columns and pediments linked the young republic to classical models that Americans admired.",
-    d: "The Capitol rule choice is close because federal buildings influenced style, but no rule required copying.",
+    d: "The “Capitol rule” choice is plausible because federal buildings influenced style, but no rule required copying.",
   },
   {
     id: "q07",
@@ -179,7 +179,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Transcendentalism grew out of Romanticism and shared its stress on individualism and nature.",
-    d: "The reason and classical rules choice is close because the Enlightenment came before both, but both rejected its strictness.",
+    d: "The “reason and classical rules” choice is plausible because the Enlightenment came before both, but both rejected its strictness.",
   },
   {
     id: "q08",
@@ -205,7 +205,7 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Many Americans believed that people and institutions could be improved, which inspired reformers.",
-    d: "The fixed human nature choice is close because it reflects the older Calvinist view, but Romantics believed in improvement.",
+    d: "The “fixed human nature” choice is plausible because it reflects the older Calvinist view, but Romantics believed in improvement.",
   },
   {
     id: "q09",
@@ -230,6 +230,6 @@ export const bank = topicBank("4.9", [
       ],
     ],
     why: "Webster's spelling books and dictionary supported a sense of American cultural independence.",
-    d: "The new language choice is close because Webster wanted a national tongue, but it was a form of English.",
+    d: "The “new language” choice is plausible because Webster wanted a national tongue, but it was a form of English.",
   },
 ]);

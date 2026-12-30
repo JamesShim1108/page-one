@@ -71,7 +71,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), you could write about the number of posts and the courts’ power. Appeals courts decide most federal cases for good, since the Supreme Court takes so few, and senators know this.",
+      "In (c), you could write about the number of posts and the courts’ power. Appeals courts decide most federal cases permanently, since the Supreme Court takes so few, and senators know this.",
     errors: [
       "Describing only one group in (b). A difference needs two.",
       "Repeating numbers in (c). A conclusion says why.",

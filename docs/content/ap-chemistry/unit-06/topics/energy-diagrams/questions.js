@@ -137,7 +137,7 @@ export const bank = build("6.2", [
       ["60 kJ, from the surroundings to the system", null],
       [
         "30 kJ, from the surroundings to the system",
-        "This would be right for half as much reaction.",
+        "This would be correct for half as much reaction.",
       ],
       ["15 kJ, from the system to the surroundings", "Multiply by the number of moles."],
       [

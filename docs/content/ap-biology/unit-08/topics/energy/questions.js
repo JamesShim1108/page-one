@@ -36,13 +36,10 @@ export const bank = build("8.2", [
     "Which of the following statements about energy and matter in an ecosystem is correct?",
     [
       ["Both are recycled.", "Energy leaves as heat and is not used again."],
-      [
-        "Energy is recycled, and matter flows through.",
-        "This has them the wrong way around.",
-      ],
+      ["Energy is recycled, and matter flows through.", "This reverses them."],
       [
         "Neither one is recycled.",
-        "Carbon, nitrogen, and other matter are used again and again.",
+        "Carbon, nitrogen, and other matter are used repeatedly.",
       ],
       ["Matter is recycled, and energy flows through.", null],
     ],

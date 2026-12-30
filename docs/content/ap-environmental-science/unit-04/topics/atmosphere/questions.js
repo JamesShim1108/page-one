@@ -124,11 +124,11 @@ export const bank = build("4.4", [
         "Nitrogen and oxygen absorb almost no heat.",
       ],
       [
-        "The student is wrong, because CO₂ makes up nearly as much of the air as oxygen.",
+        "The student is incorrect, because CO₂ makes up nearly as much of the air as oxygen.",
         "Oxygen is 21%, about 500 times as much.",
       ],
       [
-        "The student is wrong, because CO₂ absorbs heat that nitrogen and oxygen do not.",
+        "The student is incorrect, because CO₂ absorbs heat that nitrogen and oxygen do not.",
         null,
       ],
       [
@@ -138,7 +138,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "What matters is how a gas acts with heat radiation. A small amount of a strong absorber has a large effect.",
-    "The number is right. The conclusion drawn from it is wrong.",
+    "The number is correct. The conclusion drawn from it is incorrect.",
   ),
   question(
     "layers",

@@ -58,7 +58,7 @@ export const bank = build("3.5", [
       ["When AD, SRAS, and LRAS all meet", null],
       ["When unemployment is zero", "The natural rate is above zero."],
       ["When the budget is balanced", "The budget is not on this graph."],
-      ["When the price level stops changing", "This can happen in a gap for a while."],
+      ["When the price level stops changing", "This can happen in a gap for a time."],
     ],
     "C",
     "Then current output equals full-employment output, and there is no gap.",

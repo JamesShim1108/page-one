@@ -26,7 +26,7 @@ export const bank = build("6.3", [
       ["Everyone in the public wants it.", "Popular goods can be private."],
     ],
     "A",
-    "One person’s use takes nothing from others, and nobody can be kept out.",
+    "One person’s use takes nothing from others, and no one can be kept out.",
     "Ask the two questions.",
   ),
   question(
@@ -35,7 +35,7 @@ export const bank = build("6.3", [
     "easy",
     "Which good could be a fishing ground in the open ocean?",
     [
-      ["W", "Nobody can be kept out of the open ocean."],
+      ["W", "No one can be kept out of the open ocean."],
       ["Y", "A fish that is caught is gone for others."],
       ["Z", "Is there less for you after I catch a fish?"],
       ["X", null],
@@ -58,7 +58,7 @@ export const bank = build("6.3", [
     ],
     "D",
     "It is a public good, so people can use it without paying.",
-    "In which case can nobody be made to pay, and nothing is used up?",
+    "In which case can no one be made to pay, and nothing is used up?",
     kinds,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("6.3", [
     "Any farmer may let cows graze on a village field at no cost. What is most likely to happen?",
     [
       [
-        "Too few cows graze there, because nobody owns the field.",
+        "Too few cows graze there, because no one owns the field.",
         "Each farmer gains from one more cow.",
       ],
       [

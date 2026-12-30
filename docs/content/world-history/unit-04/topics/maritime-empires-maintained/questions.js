@@ -28,7 +28,8 @@ export const bank = {
         "It did not require wages.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Labor is right, but the encomienda was not a wage system.",
+      distinguisher:
+        "The reference to labor is accurate, but the encomienda was not a wage system.",
     },
     {
       id: "world-4-5-q02",
