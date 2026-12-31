@@ -1,0 +1,588 @@
+/* The book that gets shorter. Red pen is used only for what the student got wrong. */
+.book-page {
+  --pen: #a03a2a;
+  padding-bottom: 4.5rem;
+}
+.book-stack {
+  /* One line for each page, inside an outline of the first size. */
+  --line-height: 2.4px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  height: calc(var(--start) * var(--line-height) + 18px);
+  border: 1px dashed var(--line);
+  border-radius: 4px;
+}
+.book-stack > span {
+  box-sizing: border-box;
+  height: calc(var(--pages) * var(--line-height) + 18px);
+  margin: -1px;
+  border: solid #96402c;
+  border-width: 9px 0 9px 9px;
+  border-radius: 7px 2px 2px 7px;
+  background: repeating-linear-gradient(
+    #fffdf6 0 calc(var(--line-height) - 1px),
+    #cfc6b2 calc(var(--line-height) - 1px) var(--line-height)
+  );
+  box-shadow: 0 12px 22px -12px rgb(23 40 34 / 0.55);
+  transition: height 0.6s var(--ease-settle);
+}
+.book-head {
+  display: grid;
+  grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
+  gap: clamp(1.75rem, 5vw, 4.5rem);
+  align-items: end;
+  padding: 0.5rem 0 2.5rem;
+}
+.book-head h1,
+.book-topic-head h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  line-height: 1.1;
+}
+.book-count {
+  margin: 0.9rem 0 0;
+  font: 600 1.6rem/1.1 var(--serif);
+}
+.book-count strong {
+  font-size: clamp(4rem, 9vw, 6.5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+.book-lead {
+  max-width: 34em;
+  margin: 0.9rem 0 1.3rem;
+  font-size: 1.12rem;
+}
+.book-page .actions {
+  flex-wrap: wrap;
+}
+.book-when {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+}
+.book-rules {
+  margin-bottom: 2.75rem;
+  border-block: 1px solid var(--line);
+}
+.book-rules summary,
+.book-unit summary,
+.book-section summary {
+  min-height: 48px;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+.book-rules ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem 2rem;
+  margin: 0.25rem 0 1rem;
+  padding: 0;
+  counter-reset: rule;
+  list-style: none;
+}
+.book-rules li {
+  counter-increment: rule;
+}
+.book-rules li::before {
+  content: counter(rule);
+  display: block;
+  margin-bottom: 0.3rem;
+  font: 700 1.5rem/1 var(--serif);
+}
+.book-rules > p {
+  margin: 0 0 1.2rem;
+  color: var(--muted);
+}
+.book-unit {
+  border-bottom: 1px solid var(--line);
+}
+.book-unit summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.95rem;
+  list-style: none;
+}
+.book-unit summary::-webkit-details-marker {
+  display: none;
+}
+.book-unit summary > span {
+  font: 600 1.2rem/1.3 var(--serif);
+}
+.book-unit summary b {
+  flex: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+.book-unit ul,
+.book-again {
+  margin: 0 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+.book-unit li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 11.5rem;
+  gap: 0.35rem 1.25rem;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.book-unit li a:hover {
+  background: var(--soft);
+}
+.book-code {
+  display: inline-block;
+  min-width: 2.2rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.book-tally {
+  color: var(--muted);
+  font-size: var(--text-lg);
+  text-align: right;
+}
+/* A tall mark is a full page, a short one is folded, and a dot is finished. */
+.book-marks {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 24px;
+}
+.book-marks i {
+  width: 11px;
+  height: 22px;
+  border: 1px solid var(--muted);
+  border-radius: 1px 3px 1px 1px;
+  background: var(--sheet);
+}
+.book-marks .is-folded {
+  height: 6px;
+  border-color: var(--green);
+  background: var(--green);
+}
+.book-marks .is-cleared {
+  width: 5px;
+  height: 5px;
+  margin-inline: 3px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--line);
+}
+.book-foot {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 2rem 3rem;
+  margin-top: 3rem;
+}
+.book-foot h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.35rem;
+}
+.book-foot p {
+  margin: 0 0 0.5rem;
+}
+
+/* ---- One topic of the book ---- */
+.book-topic-head {
+  padding-bottom: 1.6rem;
+}
+.book-topic-head > p {
+  max-width: 44em;
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+}
+.book-topic-head .actions {
+  margin-top: 1.2rem;
+}
+.book-paper {
+  padding: clamp(18px, 3.6vw, 48px);
+  background: var(--sheet);
+  box-shadow: 0 14px 34px -22px rgb(23 62 52 / 0.5);
+}
+/* The text and its margin. The margin is part of the page, as on paper. */
+.book-section {
+  display: grid;
+  grid-template-columns: minmax(0, 40rem) minmax(0, 16rem);
+  gap: 1rem clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+  padding-bottom: 2.4rem;
+  scroll-margin-top: 6rem;
+}
+.book-section + .book-section {
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--line);
+}
+.book-section:last-child {
+  padding-bottom: 0;
+}
+.book-section:focus {
+  outline: none;
+}
+.book-section h2 {
+  margin: 0 0 0.8rem;
+  font: 600 1.55rem/1.25 var(--serif);
+}
+.book-text > p,
+.book-section details > p {
+  margin: 0 0 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.book-under {
+  grid-column: 1;
+}
+.book-margin {
+  grid-column: 2;
+  padding-top: 2.9rem;
+}
+.book-note {
+  margin: 0 0 1.1rem;
+  color: var(--pen);
+  font: italic 400 1.08rem/1.42 var(--serif);
+}
+.book-note span {
+  display: block;
+  opacity: 0.85;
+}
+.book-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+.book-status p {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+.book-section.is-folded {
+  gap: 0.5rem clamp(1.5rem, 4vw, 3.5rem);
+}
+.book-section.is-folded h2 {
+  margin: 0 0 0.3rem;
+  color: var(--muted);
+  font: 600 1rem/1.4 var(--sans);
+}
+.book-section.is-folded .book-takeaway {
+  margin: 0;
+  font: 600 1.3rem/1.42 var(--serif);
+}
+.book-section.is-folded .book-when {
+  margin-top: 0.5rem;
+}
+.book-section.is-folded .book-margin {
+  padding-top: 1.7rem;
+}
+.book-section.is-cleared {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  color: var(--muted);
+}
+.book-section.is-cleared h2 {
+  margin: 0;
+  font: 500 1rem/1.4 var(--sans);
+}
+.book-section.is-cleared p {
+  margin: 0;
+}
+.book-question.question-card {
+  max-width: 46rem;
+  margin: 0;
+  background: var(--paper);
+}
+.book-question.question-card h3 {
+  font: 500 1.2rem/1.5 var(--sans);
+  margin-bottom: 1.1rem;
+}
+.book-question .answer-feedback h3 {
+  margin: 0 0 0.5rem;
+  color: var(--green);
+  font: 650 1rem/1.4 var(--sans);
+}
+.book-question .answer-feedback.wrong h3 {
+  color: var(--red);
+}
+.book-question .answer-feedback:focus {
+  outline: none;
+}
+.book-question .answer-feedback .actions {
+  margin-top: 1rem;
+}
+.book-question > .actions {
+  margin-top: 1.3rem;
+}
+.book-checks .book-question.question-card {
+  background: var(--sheet);
+}
+/* The page folds down to its one sentence. */
+.answer-feedback .book-folding {
+  padding: 0.85rem 1rem;
+  background: var(--sheet);
+  font: 600 1.15rem/1.4 var(--serif);
+  animation: book-fold 0.7s var(--ease-settle);
+}
+@keyframes book-fold {
+  from {
+    padding-block: 5rem;
+    color: transparent;
+  }
+}
+.book-near {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1.75rem;
+}
+.book-near a {
+  max-width: 22rem;
+  min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.book-near a:hover {
+  text-decoration: underline;
+}
+.book-near a:last-child {
+  text-align: right;
+}
+.book-near a > span {
+  display: block;
+  color: var(--muted);
+  font-size: var(--text-md);
+  font-weight: 500;
+}
+.book-again {
+  margin-bottom: 1.6rem;
+}
+.book-again a {
+  display: inline-block;
+  padding: 0.45rem 0;
+}
+
+/* ---- On the home page and the course page ---- */
+.thick-cover {
+  --edge: calc(2px + var(--left) * 11px);
+  position: relative;
+  display: block;
+}
+.thick-cover::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 3px;
+  bottom: 3px;
+  left: calc(100% - 4px);
+  width: calc(var(--edge) + 4px);
+  border-radius: 0 2px 2px 0;
+  background: repeating-linear-gradient(90deg, #fffdf6 0 1.5px, #bfb59d 1.5px 2.5px);
+  box-shadow: 2px 5px 9px -4px rgb(23 40 34 / 0.5);
+}
+.shelf a:has(.thick-cover) {
+  isolation: isolate;
+}
+@media (hover: hover) {
+  .shelf a:hover .thick-cover::after {
+    transform: translateY(-5px);
+  }
+}
+.thick-cover::after {
+  transition: transform var(--dur-base) var(--ease-settle);
+}
+.book-due {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0 0 1.75rem;
+  padding: 0.7rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+.book-row {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr) auto;
+  gap: 1.75rem;
+  align-items: center;
+  margin: 0 0 3.25rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--sheet);
+  box-shadow: 0 14px 34px -24px rgb(23 62 52 / 0.55);
+  text-decoration: none;
+}
+.book-row .book-stack {
+  --line-height: 1px;
+}
+.book-row .book-stack > span {
+  height: calc(var(--pages) * var(--line-height) + 12px);
+  border-width: 5px 0 5px 6px;
+  background: repeating-linear-gradient(#fffdf6 0 2px, #cfc6b2 2px 3px);
+}
+.book-row .book-stack {
+  height: calc(var(--start) * var(--line-height) + 12px);
+}
+.book-row strong {
+  display: block;
+  font: 600 1.6rem/1.25 var(--serif);
+}
+.book-row:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* ---- The one-page sheet: 7.1 by 9.7 inches fits inside the margins of both Letter and
+   A4 paper. The preview is the same page, scaled to the screen. ---- */
+.one-page-frame {
+  overflow: hidden;
+}
+.one-page {
+  box-sizing: content-box;
+  display: flex;
+  flex-direction: column;
+  width: 7.1in;
+  height: 9.7in;
+  padding: 0.4in;
+  overflow: hidden;
+  background: #fff;
+  color: #161616;
+  font: 400 8.6pt/1.32 var(--sans);
+  transform: scale(var(--scale, 1));
+  transform-origin: 0 0;
+}
+.one-page header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 5pt;
+  border-bottom: 1.5pt solid #161616;
+}
+.one-page header strong {
+  font: 700 21pt/1 var(--serif);
+}
+.one-page header span {
+  text-align: right;
+}
+.one-page-columns {
+  flex: 1 1 0;
+  min-height: 0;
+  columns: 2;
+  column-gap: 0.25in;
+  column-fill: auto;
+  padding-top: 6pt;
+}
+.one-page h3 {
+  margin: 0 0 2.5pt;
+  font: 700 9.6pt/1.25 var(--serif);
+  break-after: avoid;
+}
+.one-page ul {
+  margin: 0 0 6pt;
+  padding: 0;
+  list-style: none;
+}
+.one-page li {
+  margin-bottom: 3.4pt;
+  break-inside: avoid;
+}
+.one-page em {
+  color: #a03a2a;
+  font: italic 400 9.2pt/1.28 var(--serif);
+}
+.one-page footer {
+  padding-top: 4pt;
+  border-top: 0.5pt solid #161616;
+}
+
+@media (max-width: 1000px) {
+  .book-rules ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .book-section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .book-margin,
+  .book-under {
+    grid-column: 1;
+  }
+  .book-margin,
+  .book-section.is-folded .book-margin {
+    padding-top: 0;
+  }
+}
+@media (max-width: 700px) {
+  .book-head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .book-head .book-stack {
+    --line-height: 2px;
+    max-width: 15rem;
+  }
+  .book-rules ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .book-rules li {
+    display: grid;
+    grid-template-columns: 1.6rem minmax(0, 1fr);
+  }
+  .book-page .actions .btn {
+    width: 100%;
+  }
+  .book-unit li a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-inline: 0;
+  }
+  .book-unit .book-tally {
+    display: none;
+  }
+  .book-question.question-card {
+    padding: 1.1rem;
+  }
+  .book-row {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 1.1rem;
+    margin-bottom: 2.5rem;
+    padding: 1rem 1.1rem;
+  }
+  .book-row > .arrow-icon,
+  .book-row > svg {
+    display: none;
+  }
+}
+@media print {
+  .one-page-frame ~ *,
+  [data-route="book"] .book-topic-head {
+    display: none !important;
+  }
+  [data-route="book"] .book-page,
+  .one-page-frame {
+    max-width: none;
+    height: auto !important;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+  .one-page {
+    padding: 0;
+    transform: none;
+    break-inside: avoid;
+    print-color-adjust: exact;
+  }
+}

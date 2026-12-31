@@ -33,6 +33,7 @@ import { resolveGlossary, selectGlossary } from "./lib/glossary.mjs";
 import { resolveExam, validateExamFormat } from "./lib/exams.mjs";
 import { compileTestPrep } from "./lib/test-prep.mjs";
 import { compilePractice } from "./lib/practice.mjs";
+import { compileBook } from "./lib/book.mjs";
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -1228,6 +1229,7 @@ export async function compileContent(root = projectRoot) {
     // Mock exams assemble existing questions and prompts into the course's exam format.
     const examSummaries = [];
     const examWritingIds = new Set();
+    const examQuestionIds = new Set();
     const examsRoot = join(courseRoot, "exams");
     if (await exists(examsRoot)) {
       requireValue(
@@ -1272,9 +1274,12 @@ export async function compileContent(root = projectRoot) {
             ...(Object.keys(examAssets).length ? { assets: examAssets } : {}),
           });
           examSummaries.push({ ...summary, revision });
-          for (const section of payload.sections)
+          for (const section of payload.sections) {
             for (const prompt of section.prompts || [])
               prompt.options.forEach((option) => examWritingIds.add(option.id));
+            for (const question of section.questions || [])
+              examQuestionIds.add(question.id);
+          }
         } else examSummaries.push(summary);
       }
     }
@@ -1285,6 +1290,31 @@ export async function compileContent(root = projectRoot) {
         folder,
         `${id} is examOnly but no ready mock exam uses it`,
       );
+    // Optional: the course's reading as a book that gets shorter.
+    const bookFile = join(courseRoot, "book.js");
+    const bookSettings = await optionalModule(bookFile, "book", null);
+    const book = bookSettings
+      ? compileBook({
+          book: bookSettings,
+          course,
+          units: units
+            .filter(({ unit }) => unit.status === "ready")
+            .map(({ unit, topics: unitTopics }) => ({
+              unit,
+              topics: unitTopics.filter(({ lesson }) => lesson.status === "ready"),
+            })),
+          reservedIds: new Set([
+            ...examQuestionIds,
+            ...units.flatMap(({ unit }) =>
+              (unit.quizzes || [])
+                .filter((quiz) => quiz.practiceTest === true)
+                .flatMap((quiz) => quiz.selections || [])
+                .flatMap((selection) => selection.questionIds || []),
+            ),
+          ]),
+          location: bookFile,
+        })
+      : null;
     const catalogEntry = {
       ...course,
       ...(examSummaries.length ? { examCount: examSummaries.length } : {}),
@@ -1300,7 +1330,17 @@ export async function compileContent(root = projectRoot) {
       indexPath: `${course.id}/index.json`,
       routesPath: `${course.id}/routes.json`,
       customPracticePath: `${course.id}/custom-practice.json`,
+      ...(book
+        ? {
+            book: {
+              path: `${course.id}/book.json`,
+              words: book.words,
+              sections: book.sections,
+            },
+          }
+        : {}),
     };
+    if (book) emit(catalogEntry.book.path, book);
     if (course.status === "ready" && readyTopics.length) {
       searchRecords.unshift({
         id: course.id,

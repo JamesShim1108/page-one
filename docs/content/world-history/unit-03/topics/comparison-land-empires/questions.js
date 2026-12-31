@@ -338,6 +338,92 @@ export const bank = {
       stimulusId: "original-legitimacy-compare",
       stimulusBlocks: [excerpts.originalLegitimacyCompare],
     },
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-3-4-b1",
+      topicId: "world-3-4",
+      concept: "compare-expansion",
+      difficulty: "Apply",
+      skill: "connections",
+      reasoning: "comparison",
+      prompt: "Which comparison of the Ottoman and Mughal armies is most accurate?",
+      choices: [
+        "The Ottomans used cannons, while the Mughals refused gunpowder weapons",
+        "The Ottomans relied on Rajput allies, while the Mughals relied on Janissaries",
+        "The Ottomans built a salaried infantry, while the Mughals relied more on cavalry",
+        "The Ottomans fought only with cavalry, while the Mughals fought only on foot",
+      ],
+      correctAnswer: 2,
+      explanation:
+        "The Janissaries were a large salaried infantry, and the Mughals leaned on cavalry and Rajput allies.",
+      sourceIds: ["ced-topic-3-4"],
+      choiceExplanations: [
+        "The Ottomans did use cannons, but the Mughals also used field cannons at Panipat.",
+        "This reverses the two: the Janissaries were Ottoman, and the Rajput alliances were Mughal.",
+        "The Janissaries were a large salaried infantry, and the Mughals leaned on cavalry and Rajput allies.",
+        "Both empires combined foot soldiers, cavalry, and artillery.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "Both empires used gunpowder; the difference was in how each army was organized.",
+    },
+    {
+      id: "world-3-4-b2",
+      topicId: "world-3-4",
+      concept: "compare-legitimacy",
+      difficulty: "Apply",
+      skill: "connections",
+      reasoning: "causation",
+      prompt:
+        "Why did the Ottoman, Mughal, and Qing dynasties give positions to local elites?",
+      choices: [
+        "It let the dynasties rule without keeping any army",
+        "It won the help of peoples who far outnumbered the rulers",
+        "It made all subjects legally equal, whatever their religion or rank",
+        "It gave power back to the rulers whom the dynasties had conquered",
+      ],
+      correctAnswer: 1,
+      explanation:
+        "Each dynasty was a ruling minority, so the cooperation of local elites made its rule more stable.",
+      sourceIds: ["ced-topic-3-4"],
+      choiceExplanations: [
+        "Winning over elites reduced resistance, but each dynasty still depended on military force.",
+        "Each dynasty was a ruling minority, so the cooperation of local elites made its rule more stable.",
+        "Including some elites did not end differences in law, taxes, or rank.",
+        "Local elites served the dynasty; they did not take its place.",
+      ],
+      nearMissIndex: 0,
+      distinguisher: "Cooperation supported force, but it did not replace it.",
+    },
+    {
+      id: "world-3-4-b3",
+      topicId: "world-3-4",
+      concept: "compare-religion",
+      difficulty: "Core",
+      skill: "developments",
+
+      prompt:
+        "Which statement best describes most Christians and Jews under Ottoman rule?",
+      choices: [
+        "They kept their own religious leaders but paid an extra tax",
+        "They had the same legal rights and paid the same taxes as Muslims",
+        "They were required to convert to Shi'a Islam or leave the empire",
+        "They paid no special taxes but could not worship or keep their own courts",
+      ],
+      correctAnswer: 0,
+      explanation:
+        "These communities had their own leaders and courts for family matters, and non-Muslims paid the jizya.",
+      sourceIds: ["ced-topic-3-4"],
+      choiceExplanations: [
+        "These communities had their own leaders and courts for family matters, and non-Muslims paid the jizya.",
+        "They could practice their faith, but they paid the jizya and faced legal limits.",
+        "Pressure to convert to Shi'ism came from the Safavids, not from the Sunni Ottomans.",
+        "This reverses the arrangement: worship and family courts continued, and a special tax was due.",
+      ],
+      nearMissIndex: 1,
+      distinguisher:
+        "Being allowed to practice a religion is not the same as having equal rights.",
+    },
   ],
   quizzes: [
     {

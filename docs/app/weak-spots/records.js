@@ -26,7 +26,8 @@ function wasGraded(attempt, question, response) {
   );
 }
 
-export function courseRecords(attempts = []) {
+// Every graded answer in these attempts, oldest first.
+export function gradedAnswers(attempts = []) {
   const answers = [];
   for (const attempt of attempts)
     for (const question of attempt.questionSnapshot?.questions || []) {
@@ -35,13 +36,17 @@ export function courseRecords(attempts = []) {
       answers.push({
         question,
         quizId: attempt.quizId,
+        choice: response.selectedChoiceIndex,
         correct: grader.isCorrect(attempt, question.id),
         at: time(response.checkedAt, attempt.completedAt, attempt.startedAt),
       });
     }
-  answers.sort((left, right) => left.at - right.at);
+  return answers.sort((left, right) => left.at - right.at);
+}
+
+export function courseRecords(attempts = []) {
   const records = new Map();
-  for (const { question, quizId, correct, at } of answers) {
+  for (const { question, quizId, correct, at } of gradedAnswers(attempts)) {
     const record = records.get(question.id) || {
       id: question.id,
       topicId: question.topicId || "",

@@ -1267,6 +1267,66 @@
       "skillLabel": "Making connections",
       "skillCode": "5",
       "reasoningLabel": "Causation"
+    },
+    {
+      "id": "world-3-3-b1",
+      "topicId": "world-3-3",
+      "concept": "sunni-shia",
+      "difficulty": "Core",
+      "skill": "connections",
+      "reasoning": "comparison",
+      "prompt": "How did official religion in the Safavid Empire differ from that of the Ottoman Empire?",
+      "choices": [
+        "The Safavids supported Sunni Islam, while the Ottomans supported Shi'a Islam",
+        "The Safavids had no official religion, while the Ottomans required conversion to Islam",
+        "The Safavids and the Ottomans were both Shi'a, but they followed different legal schools",
+        "The Safavids supported Shi'a Islam, while the Ottomans supported Sunni Islam"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ismail I made Twelver Shi'ism the state religion of Persia, and the Ottoman rulers were Sunni.",
+      "sourceIds": [
+        "ced-topic-3-3"
+      ],
+      "choiceExplanations": [
+        "This reverses the two empires.",
+        "Ismail I made Twelver Shi'ism the state religion, and the Ottomans let Christian and Jewish communities continue.",
+        "The Safavids were Shi'a, but the Ottomans were Sunni.",
+        "Ismail I made Twelver Shi'ism the state religion of Persia, and the Ottoman rulers were Sunni."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Tie each dynasty to one place: Shi'a Persia under the Safavids, and Sunni Ottoman lands.",
+      "skillLabel": "Making connections",
+      "skillCode": "5",
+      "reasoningLabel": "Comparison"
+    },
+    {
+      "id": "world-3-3-b2",
+      "topicId": "world-3-3",
+      "concept": "sikhism",
+      "difficulty": "Apply",
+      "skill": "argumentation",
+      "prompt": "What does the compiling of the Adi Granth in 1604 best show about Sikhism?",
+      "choices": [
+        "It had joined Hinduism and accepted the same scriptures",
+        "It was building a scripture and institutions of its own",
+        "It had given up the belief in one God that Guru Nanak taught",
+        "It had become the official religion of the Mughal Empire"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A separate scripture is evidence that Sikhism was developing as a distinct religion.",
+      "sourceIds": [
+        "ced-topic-3-3"
+      ],
+      "choiceExplanations": [
+        "Sikhism had links to Hindu bhakti devotion, but the Adi Granth was a scripture of its own.",
+        "A separate scripture is evidence that Sikhism was developing as a distinct religion.",
+        "Devotion to one God remained central to Sikh teaching.",
+        "The Mughal emperors were Muslim, and Sikhism was not their state religion."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Shared ideas do not make one religion part of another; a separate scripture points to a separate faith.",
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

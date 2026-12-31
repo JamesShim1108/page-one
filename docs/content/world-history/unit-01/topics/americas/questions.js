@@ -728,6 +728,36 @@ export const bank = {
       stimulusBlocks: [excerpts.m2Inca],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-1-4-b1",
+      topicId: "world-1-4",
+      concept: "americas-environment",
+      difficulty: "Apply",
+      skill: "contextualization",
+
+      prompt:
+        "Some Southwestern North American communities developed ways to collect and store water. This is best explained by",
+      choices: [
+        "steep mountain slopes that had to be cut into level fields",
+        "shallow lakes in which farmers built raised garden plots",
+        "a dry climate in which water was scarce",
+        "yearly river floods that covered the fields with rich soil",
+      ],
+      correctAnswer: 2,
+      explanation:
+        "Scarce water was the main limit on farming in the Southwest, so communities learned to collect and conserve it.",
+      sourceIds: ["ced-topic-1-4"],
+      choiceExplanations: [
+        "Steep slopes explain the terraces of the Andes, not the storage of water in the Southwest.",
+        "Shallow lakes explain the chinampas of central Mexico, where water was plentiful.",
+        "Scarce water was the main limit on farming in the Southwest, so communities learned to collect and conserve it.",
+        "The Southwest had too little water for farming, not a reliable yearly flood.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "Match each method to its place: terraces answered slopes, and water storage answered dry land.",
+    },
   ],
   quizzes: [
     {

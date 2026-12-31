@@ -450,6 +450,36 @@ export const bank = {
       stimulusBlocks: [excerpts.m1Factories],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-5-8-b1",
+      topicId: "world-5-8",
+      concept: "state-reforms",
+      difficulty: "Apply",
+      skill: "argumentation",
+
+      prompt:
+        "What did China's defeat by Japan in 1895 suggest about the Self-Strengthening Movement?",
+      choices: [
+        "It had moved too fast in replacing Confucian institutions",
+        "It had stopped China from building arsenals or modern ships",
+        "It had already turned China into a constitutional monarchy",
+        "It had not been enough to match a reformed Japan",
+      ],
+      correctAnswer: 3,
+      explanation:
+        "China had new arsenals and shipyards, but the defeat exposed the limits of its reforms.",
+      sourceIds: ["ced-topic-5-8"],
+      choiceExplanations: [
+        "The movement kept Confucian institutions and changed military technology.",
+        "Building arsenals and shipyards was the main work of the movement.",
+        "The movement did not change the form of China's government.",
+        "China had new arsenals and shipyards, but the defeat exposed the limits of its reforms.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "The problem was not too much political change; the movement had left institutions largely as they were.",
+    },
   ],
   quizzes: [
     {

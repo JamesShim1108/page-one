@@ -65,6 +65,7 @@ const activeOfflinePack = offlinePackId();
 if (activeOfflinePack) void announceOfflinePack(activeOfflinePack);
 const writingStores = new Map();
 let termsStore = null;
+let bookStore = null;
 const main = document.getElementById("main");
 let currentPage = () => "",
   currentQuiz = null,
@@ -178,6 +179,26 @@ async function markAvailability(records) {
   });
 }
 
+// A course that has a book shows how much of it is left. If this fails, the page appears
+// without it.
+async function bookProgress(courses) {
+  const found = new Map();
+  try {
+    const withBooks = courses.filter((course) => course.book);
+    if (!withBooks.length) return found;
+    const { bookStatus } = await import("./book/status.js");
+    await bookStore?.flush();
+    for (const course of withBooks)
+      found.set(
+        course.id,
+        await bookStatus({ content, adapter: persistence, attemptStore, course }),
+      );
+  } catch {
+    return new Map();
+  }
+  return found;
+}
+
 function repaint() {
   currentWriting?.flush();
   stopPageEnhancements();
@@ -289,14 +310,41 @@ async function selectPage(route, data, generation) {
       return () => cleanups.forEach((cleanup) => cleanup());
     };
   if (route.type === "home") {
+    const books = await bookProgress(data.courses);
+    if (generation !== routeGeneration) return null;
     selected.html = () =>
-      homePage(data, { resume: recentWork.resume(), items: recentWork.list() });
+      homePage(data, { resume: recentWork.resume(), items: recentWork.list() }, books);
     selected.enhance = () => enhanceHome(main);
   } else if (route.type === "courses") {
     selected.html = () => courseListPage(data);
     selected.title = "Courses";
-  } else if (route.type === "course") selected.html = () => coursePage(data);
-  else if (route.type === "mcq") {
+  } else if (route.type === "course") {
+    const books = await bookProgress([data.course]);
+    if (generation !== routeGeneration) return null;
+    selected.html = () => coursePage({ ...data, book: books.get(data.course.id) });
+  } else if (route.type === "book") {
+    const { createBookStore } = await import("./book/store.js");
+    const { createBookController } = await import("./book/controller.js");
+    // Each visit reads the saved answers again, after the last one has been written.
+    await bookStore?.flush();
+    if (generation !== routeGeneration) return null;
+    bookStore = createBookStore({ adapter: persistence, courseId: data.course.id });
+    const book = await createBookController({
+      content,
+      data,
+      store: bookStore,
+      attemptStore,
+      route,
+      repaint,
+    });
+    if (generation !== routeGeneration) return null;
+    selected.session = book;
+    selected.title = book.title;
+    selected.description =
+      "The reading in this course, as a book that gets shorter as you show that you know it.";
+    selected.html = book.page;
+    selected.enhance = book.enhance;
+  } else if (route.type === "mcq") {
     selected.html = () => mcqPage(data, attemptStore.peek);
     selected.title = `${data.unit ? `Unit ${data.unit.number} ` : ""}Multiple choice · ${data.course.shortTitle}`;
   } else if (route.type === "settings") {
@@ -825,6 +873,7 @@ async function render(focus = false) {
         "guide",
         "writing",
         "print",
+        "book",
       ].includes(route.type);
       for (const [id, active] of [
         ["nav-courses", courseRoute],
@@ -897,7 +946,9 @@ function focusDestination(route, data, focus) {
                 "resources",
                 ...(data?.unit?.writingQuizzes?.length ? ["writing"] : []),
               ]
-            : [];
+            : route.type === "book"
+              ? [section]
+              : [];
   const validSection = section && allowed.includes(section);
   let element = null;
   if (block && validSection) {

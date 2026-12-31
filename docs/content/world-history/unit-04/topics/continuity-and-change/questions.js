@@ -234,6 +234,35 @@ export const bank = {
       stimulusId: "original-continuity-1450-1750",
       stimulusBlocks: [excerpts.originalContinuity4],
     },
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-4-8-b1",
+      topicId: "world-4-8",
+      concept: "what-changed",
+      difficulty: "Core",
+      skill: "connections",
+      reasoning: "continuity",
+      prompt: "Which feature of world trade was new in the period from 1450 to 1750?",
+      choices: [
+        "Merchants sailed across the Indian Ocean with the help of monsoon winds",
+        "Caravans carried silk overland from China toward the Mediterranean",
+        "Regular sea routes joined the Americas to Africa, Asia, and Europe",
+        "Steamships carried factory goods across the Atlantic on fixed schedules",
+      ],
+      correctAnswer: 2,
+      explanation:
+        "For the first time, sea routes linked the Americas with the rest of the world.",
+      sourceIds: ["ced-topic-4-8"],
+      choiceExplanations: [
+        "Indian Ocean trade was centuries old; Europeans joined it in this period.",
+        "The Silk Roads had linked these regions long before 1450.",
+        "For the first time, sea routes linked the Americas with the rest of the world.",
+        "Steamships and factory production belong to the period after 1750.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "Europeans were new to the Indian Ocean, but the trade itself was not.",
+    },
   ],
   quizzes: [
     {
