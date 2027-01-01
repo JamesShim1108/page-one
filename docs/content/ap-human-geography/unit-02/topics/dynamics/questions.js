@@ -184,4 +184,30 @@ export const bank = build("2.4", [
     "The crude rate counts everyone. A country with many people over 75 will have more deaths even if it is very healthy.",
     "“Crude” means that age is not taken into account.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "causes",
+    2,
+    "medium",
+    "More girls in a country finish secondary school than in the past. Which change is most likely to follow?",
+    [
+      [
+        "The death rate rises, because fewer people work on farms.",
+        "Education is linked to better health and a lower death rate.",
+      ],
+      [
+        "Neither rate changes, because schooling affects only migration.",
+        "The schooling of girls is one of the strongest causes of a lower birth rate.",
+      ],
+      [
+        "The birth rate rises, because families have more income for children.",
+        "As education and income rise, families usually have fewer children.",
+      ],
+      ["The birth rate falls, because women tend to marry later.", null],
+    ],
+    "C",
+    "Women with more schooling tend to marry later, have more work options, and have fewer children.",
+    "Name the rate first, and then the reason.",
+    { bookOnly: true },
+  ),
 ]);

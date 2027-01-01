@@ -157,4 +157,27 @@ export const bank = build("1.2", [
     "Different samples contain different books, so their means differ.",
     "The parameter is one fixed number. The statistic depends on who or what was chosen.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "units-and-variables",
+    3,
+    "easy",
+    "A data set lists the population, the region, and the mean temperature of each of 50 cities. What are the observational units?",
+    [
+      ["The 50 cities", null],
+      [
+        "The population, the region, and the temperature",
+        "These are the variables. They are recorded for each unit.",
+      ],
+      [
+        "The people who live in the cities",
+        "No data were collected about single people.",
+      ],
+      ["The regions of the country", "Region is a variable that describes each city."],
+    ],
+    "B",
+    "The data were collected from each city, so each city is one row of the data set.",
+    "Ask what one row of the table would stand for.",
+    { bookOnly: true },
+  ),
 ]);

@@ -513,6 +513,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-5-b1",
+      "topicId": "phys1-1-5",
+      "concept": "components",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A rope pulls with a force of 100 N at an angle of 30° from the vertical. What is the vertical component? (sin 30° = 0.50 and cos 30° = 0.87)",
+      "choices": [
+        "115 N",
+        "50 N",
+        "87 N",
+        "100 N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The angle is measured from the vertical, so the vertical side touches it: 100 cos 30° = 87 N.",
+      "choiceExplanations": [
+        "This divides by the cosine. A component cannot be larger than the vector.",
+        "This uses the sine, which gives the horizontal component here.",
+        "The angle is measured from the vertical, so the vertical side touches it: 100 cos 30° = 87 N.",
+        "This is the whole force. The vertical component is smaller."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find which side touches the angle. That side takes the cosine.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

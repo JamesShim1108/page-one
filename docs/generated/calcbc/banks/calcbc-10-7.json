@@ -523,6 +523,66 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-7-b1",
+      "topicId": "calcbc-10-7",
+      "concept": "why",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "The terms of an alternating series shrink in size toward 0. What do its partial sums do?",
+      "choices": [
+        "They go back and forth around the sum, in steps of equal size.",
+        "They go to 0, as the terms do.",
+        "They rise toward the sum and never go past it.",
+        "They go back and forth around the sum, in shorter and shorter steps."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each term changes direction and is smaller than the last, so the sum is trapped between the totals.",
+      "choiceExplanations": [
+        "The steps are the terms, and the terms shrink.",
+        "The terms go to 0. The partial sums go to the sum of the series.",
+        "This describes a series of positive terms.",
+        "Each term changes direction and is smaller than the last, so the sum is trapped between the totals."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Each term is one step. Think about its direction and its length.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-10-7-b2",
+      "topicId": "calcbc-10-7",
+      "concept": "why",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "An alternating series has terms that decrease in size to 0. Its partial sums include S₃ = 0.83 and S₄ = 0.58. Which statement about its sum S must be true?",
+      "choices": [
+        "S > 0.83, because more terms are still to be added",
+        "0.58 < S < 0.83",
+        "S < 0.58, because the partial sums are decreasing",
+        "S = 0.705, halfway between S₃ and S₄"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each step goes back over the last one but not as far, so the sum lies between any two neighboring partial sums.",
+      "choiceExplanations": [
+        "S₃ is already past the sum, and each later step is shorter.",
+        "Each step goes back over the last one but not as far, so the sum lies between any two neighboring partial sums.",
+        "The next term is positive, so S₅ is more than 0.58.",
+        "The sum lies between the two totals, but not always in the middle."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The sum is always trapped between two totals in a row.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

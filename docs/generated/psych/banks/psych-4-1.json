@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-4-1-b1",
+      "topicId": "psych-4-1",
+      "concept": "attributions",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "After one low grade, a student says, “I am bad at everything, and it will always be this way.” Which term describes this?",
+      "choices": [
+        "A pessimistic explanatory style",
+        "A situational attribution",
+        "An optimistic explanatory style",
+        "Diffusion of responsibility"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The student sees the cause as lasting and as a sign that everything will go badly.",
+      "choiceExplanations": [
+        "The student sees the cause as lasting and as a sign that everything will go badly.",
+        "The student blames something inside the self, not the circumstances.",
+        "With this style, the grade would be temporary and have a specific cause.",
+        "This is a reason that people in a crowd do not help."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the cause is described as temporary or lasting, and as specific or general.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

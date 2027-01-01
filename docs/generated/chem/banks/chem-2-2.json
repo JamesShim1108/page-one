@@ -588,6 +588,36 @@
       ],
       "skillLabel": "Representing data and phenomena",
       "skillCode": "3"
+    },
+    {
+      "id": "chem-2-2-b1",
+      "topicId": "chem-2-2",
+      "concept": "ionic-attraction",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Both NaF and KBr contain ions with charges of 1+ and 1−. Why is the attraction between the ions stronger in NaF?",
+      "choices": [
+        "The ions in NaF have more electrons.",
+        "The ions in NaF are smaller, so their centers are closer.",
+        "The ions in NaF are larger, so they touch more.",
+        "The ions in NaF have greater charges, so they attract more."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The charges are equal, so the distance decides. A shorter distance gives a stronger attraction.",
+      "choiceExplanations": [
+        "Na⁺ and F⁻ have fewer electrons than K⁺ and Br⁻.",
+        "The charges are equal, so the distance decides. A shorter distance gives a stronger attraction.",
+        "Na⁺ and F⁻ are the smaller ions.",
+        "The charges are the same in both compounds."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the charges first. If they are equal, compare the sizes.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

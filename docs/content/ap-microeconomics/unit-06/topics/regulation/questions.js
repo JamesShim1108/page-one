@@ -191,4 +191,30 @@ export const bank = build("6.4", [
     "MC falls to $4. 40 − 2Q = 4 gives Q = 18, and the price is 40 − 18 = $22.",
     "Lower MC by $6, and set it equal to MR.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "antitrust",
+    1,
+    "medium",
+    "The two largest grocery chains in a region want to merge. Why might the government block the merger?",
+    [
+      [
+        "Antitrust laws forbid all mergers.",
+        "Most mergers are allowed. The concern is a loss of competition.",
+      ],
+      [
+        "The new firm would have less market power than each chain has now.",
+        "Joining two rivals increases market power.",
+      ],
+      [
+        "A merger always raises average total cost.",
+        "A merger can lower costs. The concern is higher prices for buyers.",
+      ],
+      ["The new firm could have enough market power to raise prices.", null],
+    ],
+    "A",
+    "Antitrust laws protect competition. Fewer large rivals make higher prices easier.",
+    "Ask what happens to competition after the merger.",
+    { bookOnly: true },
+  ),
 ]);

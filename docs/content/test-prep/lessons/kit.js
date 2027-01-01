@@ -39,6 +39,10 @@ export const check = (prompt, options, explanation, equals) => ({
   ...(equals ? { answer: equals() } : {}),
 });
 
+// A check that cannot be answered without the lesson's reading. The book shows the reading
+// above it.
+export const aboutReading = (question) => ({ ...question, needsReading: true });
+
 // A worked example. The student opens one step at a time and can predict the next one.
 // steps: [[what to do, why or what it gives], ...]
 export const example = (title, prompt, steps) => ({

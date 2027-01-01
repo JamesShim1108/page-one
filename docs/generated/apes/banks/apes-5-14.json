@@ -624,6 +624,36 @@
       ],
       "skillLabel": "Concept explanation",
       "skillCode": "1"
+    },
+    {
+      "id": "apes-5-14-b1",
+      "topicId": "apes-5-14",
+      "concept": "steps",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How does integrated pest management (IPM) treat synthetic pesticides?",
+      "choices": [
+        "It never uses them.",
+        "It uses them in small amounts when other methods are not enough.",
+        "It uses them first and other methods later.",
+        "It uses them on a fixed schedule each week."
+      ],
+      "correctAnswer": 1,
+      "explanation": "IPM combines several methods and keeps chemicals for cases in which the others fail.",
+      "choiceExplanations": [
+        "This describes organic farming more closely than IPM.",
+        "IPM combines several methods and keeps chemicals for cases in which the others fail.",
+        "IPM begins with counting pests and with biological and physical methods.",
+        "IPM sprays only when the pest count calls for it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Do not confuse IPM with organic farming.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

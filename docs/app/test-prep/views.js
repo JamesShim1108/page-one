@@ -18,6 +18,7 @@ import {
 } from "./progress.js";
 import { targetPace } from "./practice.js";
 import { lessonStatus, readLessons } from "./lesson-progress.js";
+import { bookLinks, bookRow } from "../book/cover.js";
 import { icon } from "../icons.js";
 import { mountTransfer, transferPanel } from "./transfer.js";
 
@@ -117,12 +118,19 @@ function testDay(tests) {
   </section>`;
 }
 
-export function testPrepIndexPage({ testPrep }) {
+export function testPrepIndexPage({ testPrep, books = new Map() }) {
   const allSourceIds = testPrep.sources.map((source) => source.id);
   return `<div class="container tp-page">${crumbs()}
     <div class="page-intro"><h1>PSAT and SAT</h1>
       <p>Select the test you plan to take. Each has lessons, random problems, practice sets, and a full test.</p></div>
     <ul class="tp-test-rows">${testPrep.tests.map(testCard).join("")}</ul>
+    ${
+      books.size
+        ? `<section class="tp-books" aria-labelledby="tp-books-title"><h2 id="tp-books-title">A book that gets shorter</h2>
+      <p>Each test also has its lessons in one book. A section folds to its main points when you answer correctly about it on two different days, and the last page is the one you print for the test.</p>
+      ${bookLinks(testPrep.tests, books)}</section>`
+        : ""
+    }
     ${testDay(testPrep.tests)}
     ${notice(testPrep, allSourceIds, scaleNote(testPrep.tests.find((test) => test.scale.family === "psat89")))}
   </div>`;
@@ -308,6 +316,7 @@ export function testPrepTestPage({
   lessons = readLessons(null),
   now = Date.now(),
   transfer = {},
+  book = null,
 }) {
   const scale = scaleLabel(test);
   const others = testPrep.tests.filter((item) => item.id !== test.id);
@@ -315,6 +324,7 @@ export function testPrepTestPage({
     <div class="page-intro tp-test-intro"><h1>${esc(test.title)}</h1><p>${esc(test.description)}</p>
       <p class="tp-scale" role="note">${esc(test.audience)}. Scored ${esc(scale.total)}, or ${esc(scale.section)} for each section. ${esc(scaleNote(test))}</p></div>
     <div class="tp-top">${todayCard(test, items, progress, now)}${waysIn(test, lessons)}</div>
+    ${bookRow(test.id, book, `All the ${esc(test.title)} lessons`)}
     ${patternsCard(test, progress)}
     ${test.sections.map((section) => sectionBlock(test, section, progress)).join("")}
     ${howItWorks()}
@@ -716,7 +726,7 @@ function choicesView(item, state, locked, { eliminator = false, eliminated = [] 
   </fieldset>`;
 }
 
-function gridInView(item, state, locked, mode) {
+export function gridInView(item, state, locked, mode) {
   const inputId = `${itemDomId(item)}-entry`;
   const rulesId = `${itemDomId(item)}-rules`;
   const problemId = `${itemDomId(item)}-problem`;
@@ -765,6 +775,10 @@ function feedbackView(item, state) {
     <p><strong>Why:</strong> ${esc(item.explanation)}</p>${rationales}
   </div>`;
 }
+
+// What stands above the question: a text, a table, or a figure.
+export const stimulusView = (item) =>
+  `${passageView(item)}${tableView(item.table)}${figureView(item.figure)}`;
 
 export function itemView(
   item,
@@ -823,7 +837,7 @@ export function itemView(
           : ""));
   return `<form class="question-card tp-item" id="${esc(itemDomId(item))}" data-tp-item="${esc(item.id)}" data-tp-mode="${esc(mode)}" data-tp-section="${esc(item.sectionId || "")}" novalidate>
     <p class="question-meta">${esc(meta)}${tag ? ` <span class="tp-tag">${esc(tag)}</span>` : ""}</p>
-    ${passageView(item)}${tableView(item.table)}${figureView(item.figure)}
+    ${stimulusView(item)}
     <${heading} id="${esc(itemDomId(item))}-stem" class="tp-stem">${esc(keepShortMath(item.stem))}</${heading}>
     ${item.format === "grid-in" ? gridInView(item, state, locked, mode) : choicesView(item, state, locked, { eliminator, eliminated })}
     ${mode === "test" ? "" : feedbackView(item, state)}${checked ? after : before}

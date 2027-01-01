@@ -180,4 +180,30 @@ export const bank = build("5.2", [
     "Trees store carbon. Burning them returns it to the air, and they are no longer there to absorb more.",
     "What element constitutes much of the mass of wood?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "floods",
+    7,
+    "medium",
+    "A company wants to harvest timber on a hillside above a town and keep the flood risk low. Which method is best?",
+    [
+      ["Selective cutting, which leaves some trees to hold the soil", null],
+      [
+        "Clearcutting, which gives the rain more bare soil to soak into",
+        "Bare soil absorbs less rain, so more water runs off.",
+      ],
+      [
+        "Clearcutting, which costs the company less",
+        "The cost is lower, but the flood risk is higher.",
+      ],
+      [
+        "Burning the slope first and then cutting",
+        "Burning removes the cover that slows the water.",
+      ],
+    ],
+    "B",
+    "The trees that remain slow the rain and hold the soil, so less water reaches the town at once.",
+    "Ask what is left on the hillside after the harvest.",
+    { bookOnly: true },
+  ),
 ]);

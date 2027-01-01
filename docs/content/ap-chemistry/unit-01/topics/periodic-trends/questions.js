@@ -199,4 +199,58 @@ export const bank = build("1.7", [
     "X is chlorine and Y is rubidium. Chlorine’s nucleus attracts shared electrons much more strongly.",
     "More protons do not help if distance and shielding cancel their pull.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "two-questions",
+    6,
+    "medium",
+    "Why does potassium have a larger atomic radius than sodium, although it has more protons?",
+    [
+      ["Its valence electron is in a higher shell and is more shielded.", null],
+      [
+        "Its extra protons push the electrons farther out.",
+        "Protons attract electrons. They do not push them away.",
+      ],
+      [
+        "Its effective nuclear charge is much lower because it has fewer protons.",
+        "Potassium has more protons than sodium.",
+      ],
+      [
+        "Its electrons repel one another only in the fourth shell.",
+        "Electrons repel one another in every shell.",
+      ],
+    ],
+    "B",
+    "Potassium has one more shell. The greater distance and shielding outweigh the larger nuclear charge.",
+    "Going down a group, count the shells.",
+    { bookOnly: true },
+  ),
+  question(
+    "electronegativity",
+    6,
+    "medium",
+    "Which explanation of why oxygen is more electronegative than sulfur would earn credit on the exam?",
+    [
+      [
+        "Oxygen has more protons, so its nucleus attracts shared electrons more strongly.",
+        "Sulfur has more protons: 16, compared with 8.",
+      ],
+      [
+        "Oxygen has more valence electrons, so it needs fewer electrons.",
+        "Both elements have 6 valence electrons.",
+      ],
+      [
+        "Oxygen is above sulfur, and electronegativity increases up a group.",
+        "This states the trend and does not give a reason for it.",
+      ],
+      [
+        "Oxygen has fewer shells, so its nucleus attracts shared electrons more strongly.",
+        null,
+      ],
+    ],
+    "C",
+    "With fewer shells, the shared electrons are closer to the nucleus and less shielded.",
+    "A trend is not a reason. Name the distance or the charge.",
+    { bookOnly: true },
+  ),
 ]);

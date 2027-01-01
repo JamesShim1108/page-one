@@ -590,6 +590,36 @@
       ],
       "skillLabel": "Concepts and processes",
       "skillCode": "1"
+    },
+    {
+      "id": "hug-6-5-b1",
+      "topicId": "hug-6-5",
+      "concept": "bidrent",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "According to bid-rent theory, why are houses with large yards usually far from the center of a city?",
+      "choices": [
+        "Land costs less there, so households can buy more of it.",
+        "The edge is the easiest place for everyone to reach.",
+        "Land costs more there, so only large houses pay.",
+        "Shops and offices bid the most for land at the edge."
+      ],
+      "correctAnswer": 0,
+      "explanation": "As access falls, the price of land falls, so people can afford space.",
+      "choiceExplanations": [
+        "As access falls, the price of land falls, so people can afford space.",
+        "The center is the easiest place to reach.",
+        "Land costs less as the distance from the center grows.",
+        "They bid the most for land at the center."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Follow the price of land as you move away from the center.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

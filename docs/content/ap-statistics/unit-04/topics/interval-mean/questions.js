@@ -144,4 +144,30 @@ export const bank = build("4.2", [
     "The 10% condition is about sampling without replacement. Random assignment meets the randomization condition here.",
     "Were the people sampled, or were treatments assigned?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "choose",
+    2,
+    "medium",
+    "Which study calls for a one-sample t-interval for a mean difference?",
+    [
+      ["Each of 25 runners is timed in two kinds of shoes.", null],
+      [
+        "25 runners are timed in one kind of shoe, and 25 others in another kind.",
+        "These are two separate groups, so a two-sample interval fits.",
+      ],
+      [
+        "The heights of 25 runners are measured once.",
+        "This gives one list, but there are no pairs to subtract.",
+      ],
+      [
+        "25 runners are asked whether they like their shoes.",
+        "This is a categorical variable, so a proportion fits.",
+      ],
+    ],
+    "B",
+    "Each runner gives a pair of times. Subtracting within the pairs gives one list of differences.",
+    "Ask whether each person gives one number or two.",
+    { bookOnly: true },
+  ),
 ]);

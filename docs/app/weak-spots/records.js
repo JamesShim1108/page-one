@@ -37,6 +37,7 @@ export function gradedAnswers(attempts = []) {
         question,
         quizId: attempt.quizId,
         choice: response.selectedChoiceIndex,
+        values: response.values,
         correct: grader.isCorrect(attempt, question.id),
         at: time(response.checkedAt, attempt.completedAt, attempt.startedAt),
       });

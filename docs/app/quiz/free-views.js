@@ -9,7 +9,7 @@ import { TRIES_BEFORE_SOLUTION_OFFER } from "./free.js";
 const partLetter = (index) => String.fromCharCode(97 + index);
 const fieldDomId = (field) => `free-${field.id}`;
 
-function solutionView(question) {
+export function solutionView(question) {
   const steps = Array.isArray(question.solution) ? question.solution.filter(Boolean) : [];
   if (!steps.length)
     return question.explanation ? `<p>${esc(question.explanation)}</p>` : "";
@@ -129,7 +129,8 @@ function feedbackView(question, ctx) {
   return "";
 }
 
-// The answer area of a typed question: boxes, math keys, and feedback.
+// The answer area of a typed question: boxes, math keys, and feedback. `area` is the same
+// without the feedback.
 export function freeQuestionBody(attempt, question, response, id) {
   const practice = attempt.feedbackMode === "practice";
   const ctx = {
@@ -155,10 +156,8 @@ export function freeQuestionBody(attempt, question, response, id) {
     !ctx.locked && textFields.length
       ? `<div class="free-keys">${mathKeysToggle(fieldDomId(textFields[0]))}</div>`
       : "";
-  return {
-    ctx,
-    markup: `<div class="free-answer-area" role="group" aria-label="Your answer">${partsView(question, ctx)}</div>${keys}${feedbackView(question, ctx)}`,
-  };
+  const area = `<div class="free-answer-area" role="group" aria-label="Your answer">${partsView(question, ctx)}</div>${keys}`;
+  return { ctx, area, markup: `${area}${feedbackView(question, ctx)}` };
 }
 
 // ---------- Results review ----------

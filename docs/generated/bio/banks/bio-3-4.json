@@ -473,6 +473,66 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-3-4-b1",
+      "topicId": "bio-3-4",
+      "concept": "history",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Which organisms first released large amounts of oxygen into the atmosphere of Earth?",
+      "choices": [
+        "Land plants",
+        "Cyanobacteria",
+        "Animals",
+        "Fungi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Photosynthesis first arose in prokaryotes, and the kind that cyanobacteria carry out releases oxygen.",
+      "choiceExplanations": [
+        "Plants appeared much later.",
+        "Photosynthesis first arose in prokaryotes, and the kind that cyanobacteria carry out releases oxygen.",
+        "Animals use oxygen and do not release it.",
+        "Fungi do not carry out photosynthesis."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Photosynthesis is far older than plants.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "bio-3-4-b2",
+      "topicId": "bio-3-4",
+      "concept": "history",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Rocks show that oxygen in the atmosphere rose sharply long before the first plants. Which claim does this evidence support?",
+      "choices": [
+        "Plants must have lived earlier than any fossil shows.",
+        "The first animals released the oxygen.",
+        "Oxygen in the air does not come from living things.",
+        "Photosynthesis that releases oxygen began in prokaryotes."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Something released oxygen before there were plants. Cyanobacteria carry out this kind of photosynthesis.",
+      "choiceExplanations": [
+        "Prokaryotes can release oxygen, so early plants are not needed to explain the rise.",
+        "Animals take in oxygen.",
+        "Photosynthesis is the main source of the oxygen in the air.",
+        "Something released oxygen before there were plants. Cyanobacteria carry out this kind of photosynthesis."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what was alive at the time and could make oxygen.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Analyze data",
       "skillCode": "3"
+    },
+    {
+      "id": "stats-4-7-b1",
+      "topicId": "stats-4-7",
+      "concept": "conditions",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Random samples of 45 and 50 are taken from two large populations, and one graph shows some skewness. Can a two-sample t-interval be used?",
+      "choices": [
+        "No, because any skewness rules out a t-interval",
+        "No, because the sample sizes are different",
+        "Yes, because the samples have 95 values together",
+        "Yes, because each sample has at least 30 values"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Both samples are random, each is less than 10% of its population, and each has at least 30 values.",
+      "choiceExplanations": [
+        "With 30 or more values, the distribution of the sample mean is close to normal.",
+        "The two sizes do not have to be equal.",
+        "The answer is yes, but each sample has to pass the check by itself.",
+        "Both samples are random, each is less than 10% of its population, and each has at least 30 values."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Do every check twice, once for each sample.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

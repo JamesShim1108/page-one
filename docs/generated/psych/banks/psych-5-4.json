@@ -660,6 +660,66 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-5-4-b1",
+      "topicId": "psych-5-4",
+      "concept": "before-you-start",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which main feature separates bipolar disorders from depressive disorders?",
+      "choices": [
+        "A loss of contact with reality",
+        "Periods of mania",
+        "Unwanted thoughts and repeated acts",
+        "Periods of sadness"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bipolar disorders include mania. Depressive disorders do not.",
+      "choiceExplanations": [
+        "This is the main feature of schizophrenic spectrum disorders.",
+        "Bipolar disorders include mania. Depressive disorders do not.",
+        "This is the main feature of obsessive-compulsive and related disorders.",
+        "Both categories can include these."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for a feature that only one of the two categories has.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-5-4-b2",
+      "topicId": "psych-5-4",
+      "concept": "trauma-and-body",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "After a traumatic event, a man cannot remember his own name or his past, and tests find no injury to his brain. Which disorder fits best?",
+      "choices": [
+        "Dissociative identity disorder",
+        "Bulimia nervosa",
+        "Posttraumatic stress disorder",
+        "Dissociative amnesia"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In dissociative amnesia, a person cannot recall important facts about his or her own life.",
+      "choiceExplanations": [
+        "In this disorder, a person has two or more distinct identities.",
+        "This is an eating disorder.",
+        "In this disorder, the event keeps returning in flashbacks. It is not a loss of identity.",
+        "In dissociative amnesia, a person cannot recall important facts about his or her own life."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the memory returns too often or is blocked out.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -163,4 +163,27 @@ export const bank = build("3.5", [
     "Add $2 to every marginal cost.",
     jam,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "fixed",
+    2,
+    "medium",
+    "A firm maximizes its profit at 200 units and earns $500 a month. Its monthly rent falls by $100. What is its best choice now?",
+    [
+      ["200 units, for a profit of $600", null],
+      [
+        "More than 200 units, because the rent is lower",
+        "Rent does not change MR or MC, so the best quantity stays the same.",
+      ],
+      [
+        "200 units, for a profit of $500",
+        "The quantity is correct, but lower rent raises the profit.",
+      ],
+      ["Fewer than 200 units, for a profit of $600", "MR = MC still holds at 200 units."],
+    ],
+    "B",
+    "A fixed cost changes how much profit there is, but not the quantity at which it is largest.",
+    "Check whether MR or MC has changed.",
+    { bookOnly: true },
+  ),
 ]);

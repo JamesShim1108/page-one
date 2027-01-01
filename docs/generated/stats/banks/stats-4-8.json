@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-4-8-b1",
+      "topicId": "stats-4-8",
+      "concept": "cause",
+      "difficulty": "hard",
+      "skill": "interpret-results",
+      "prompt": "Sixty volunteers are assigned at random to a new or an old training plan. The interval for the difference in mean improvement (new − old) is entirely above 0. What can be claimed?",
+      "choices": [
+        "The new plan caused more improvement, for all adults.",
+        "The new plan caused more improvement, for people like these volunteers.",
+        "The new plan is linked to more improvement, but it cannot be called the cause.",
+        "Nothing can be claimed, because volunteers were used."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Random assignment allows a claim about cause. Without random sampling, the result applies only to similar people.",
+      "choiceExplanations": [
+        "The volunteers were not a random sample of all adults.",
+        "Random assignment allows a claim about cause. Without random sampling, the result applies only to similar people.",
+        "The plans were assigned at random, so a claim about cause is justified.",
+        "Using volunteers limits who the result applies to. It does not remove the result."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask two questions: was there random assignment, and was there random sampling?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

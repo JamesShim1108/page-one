@@ -34,7 +34,7 @@ const VIEWS = {
     `<blockquote class="tp-lesson-reading"><p>${lines(block.text)}</p></blockquote>`,
   figure: (block) => figureView(block.figure),
 };
-const blockView = (block) =>
+export const blockView = (block) =>
   VIEWS[block.type] ? VIEWS[block.type](block) : renderBlocks([block]);
 
 // state: { picked: [option positions tried], solved }
@@ -76,17 +76,21 @@ export function partsView(lesson, states) {
     .join("");
 }
 
+// Opens the next step of a worked example. Returns false when something else was clicked.
+export function showNextStep(event) {
+  const more = event.target.closest?.("[data-tp-next-line]");
+  if (!more) return false;
+  const box = more.closest("[data-tp-example]");
+  const next = box.querySelector("li[hidden]");
+  next.hidden = false;
+  next.focus({ preventScroll: true });
+  if (!box.querySelector("li[hidden]")) more.remove();
+  return true;
+}
+
 export function mountParts(root, lesson, states, onSolved) {
   const onClick = (event) => {
-    const more = event.target.closest?.("[data-tp-next-line]");
-    if (more) {
-      const box = more.closest("[data-tp-example]");
-      const next = box.querySelector("li[hidden]");
-      next.hidden = false;
-      next.focus({ preventScroll: true });
-      if (!box.querySelector("li[hidden]")) more.remove();
-      return;
-    }
+    if (showNextStep(event)) return;
     const button = event.target.closest?.("[data-tp-option]");
     const card = button?.closest("[data-tp-check]");
     if (!card) return;
@@ -130,7 +134,7 @@ export function pickQuiz(items, test, skillId, progress, random = Math.random) {
 
 /**
  * One question at a time, checked as soon as a choice is tapped.
- * record(item, correct) saves an answer, and done(right, total) runs after the last one.
+ * record(item, correct, response) saves an answer, and done(right, total) runs after the last one.
  */
 export function createLessonQuiz({ items, record, done, after }) {
   let index = 0;
@@ -170,7 +174,7 @@ export function createLessonQuiz({ items, record, done, after }) {
     const grade = () => {
       const next = checkItem(items[index], states[index]);
       states[index] = next;
-      if (next.checked) record(items[index], next.result.correct);
+      if (next.checked) record(items[index], next.result.correct, next.response);
       redraw(next.checked ? ".answer-feedback" : "[data-tp-entry]");
     };
     let tapped = false;

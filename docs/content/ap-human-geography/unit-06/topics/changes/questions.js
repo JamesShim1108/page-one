@@ -145,4 +145,55 @@ export const bank = build("6.10", [
     "On the exam, give a benefit, a cost, and, if you can, a real neighborhood.",
     "Identify the word “but.”",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "informal",
+    2,
+    "medium",
+    "A city gives the residents of a squatter settlement legal title to their land. What is the most likely effect?",
+    [
+      [
+        "More homes are built without permission on the same plots.",
+        "Residents with a title now have permission and a reason to protect their plot.",
+      ],
+      ["Residents spend more on improving their homes.", null],
+      [
+        "Residents leave, because the land is now worth less.",
+        "A legal title usually makes land worth more.",
+      ],
+      [
+        "The settlement is no longer at risk of landslides.",
+        "A title changes the law, not the slope of the hill.",
+      ],
+    ],
+    "C",
+    "A family that is sure that it can stay is more likely to invest in its house.",
+    "Ask what changes when a family no longer fears removal.",
+    { bookOnly: true },
+  ),
+  question(
+    "government",
+    2,
+    "medium",
+    "A bus line stops at each town’s border, because every town runs its own transit. Which step would deal with the cause of the problem?",
+    [
+      ["Create one regional transit agency for all the towns", null],
+      [
+        "Give each town more money for its own buses",
+        "The lines would still stop at each border.",
+      ],
+      [
+        "Divide the largest city into several towns",
+        "This would add more borders and more agencies.",
+      ],
+      [
+        "Ask riders to pay a separate fare in each town",
+        "This accepts the divided system and does not change it.",
+      ],
+    ],
+    "B",
+    "The problem is fragmentation. A regional body can plan across borders.",
+    "Ask which step reduces the number of separate decisions.",
+    { bookOnly: true },
+  ),
 ]);

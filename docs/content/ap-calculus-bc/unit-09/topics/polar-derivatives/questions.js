@@ -124,4 +124,21 @@ export const bank = build("9.7", [
     "r is negative and becoming more negative, so |r| is growing.",
     "The distance from the pole is |r|.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "convert",
+    1,
+    "medium",
+    "What are the rectangular coordinates of the polar point (−2, π/3)?",
+    [
+      ["(−1, √3)", "The negative r multiplies both coordinates."],
+      ["(−√3, −1)", "This switches the sine and the cosine."],
+      ["(1, √3)", "This uses r = 2. A negative r points the opposite way."],
+      ["(−1, −√3)", null],
+    ],
+    "C",
+    "x = −2 cos(π/3) = −1, and y = −2 sin(π/3) = −√3.",
+    "Put the negative r in both formulas.",
+    { bookOnly: true },
+  ),
 ]);

@@ -564,6 +564,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "psych-2-1-b1",
+      "topicId": "psych-2-1",
+      "concept": "constancy-and-movement",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A row of small lights flashes on and off in order, and a viewer sees one light travel along the row. What is this an example of?",
+      "choices": [
+        "Apparent movement",
+        "Sensory adaptation",
+        "Size constancy",
+        "Shape constancy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nothing moves, but lights that flash one after another seem to travel.",
+      "choiceExplanations": [
+        "Nothing moves, but lights that flash one after another seem to travel.",
+        "This is a weaker response to a stimulus that does not change.",
+        "Constancy keeps an object’s size stable as its distance changes.",
+        "This keeps an object’s shape stable as the angle changes."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the object stayed stable or whether motion was added.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

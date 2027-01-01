@@ -146,4 +146,30 @@ export const bank = build("2.5", [
     "Purchases of rice grow more slowly than income, and purchases of beef grow faster.",
     "Which grows faster than income?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "use",
+    2,
+    "medium",
+    "The cross-price elasticity between A and B is −2.4. Between A and C, it is +0.3. What do these numbers show?",
+    [
+      [
+        "A and B are inferior goods, and A and C are normal goods.",
+        "Those terms come from the income elasticity.",
+      ],
+      ["A and B are strong complements, and A and C are weak substitutes.", null],
+      [
+        "A and B are unrelated, and A and C are strong substitutes.",
+        "A number near 0 means a weak link. −2.4 is far from 0.",
+      ],
+      [
+        "A and B are strong substitutes, and A and C are weak complements.",
+        "A negative number means complements, and a positive one means substitutes.",
+      ],
+    ],
+    "D",
+    "The sign shows the kind of link, and the size shows its strength.",
+    "Read the sign first, and then the size.",
+    { bookOnly: true },
+  ),
 ]);

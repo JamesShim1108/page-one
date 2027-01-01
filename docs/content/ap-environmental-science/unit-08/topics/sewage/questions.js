@@ -149,4 +149,30 @@ export const bank = build("8.11", [
     "Metals such as lead and cadmium could enter crops and accumulate in the people who eat them.",
     "Which part could harm people who eat the crops?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "sludge",
+    1,
+    "medium",
+    "How can a sewage treatment plant get energy from its sludge?",
+    [
+      ["Bacteria digest it without oxygen, and the plant collects methane.", null],
+      [
+        "Sunlight breaks it down, and the plant collects oxygen.",
+        "Oxygen is not a fuel, and digestion happens in closed tanks.",
+      ],
+      [
+        "Chlorine is added to it, and the reaction makes electricity.",
+        "Chlorine kills germs in the water. It does not make power.",
+      ],
+      [
+        "Heavy metals in it are burned as fuel.",
+        "Heavy metals do not burn for energy, and they make sludge unsafe for fields.",
+      ],
+    ],
+    "B",
+    "Digestion without oxygen produces methane, which can be burned for power.",
+    "Ask which gas bacteria make without oxygen.",
+    { bookOnly: true },
+  ),
 ]);

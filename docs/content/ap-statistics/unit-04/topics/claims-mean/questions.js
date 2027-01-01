@@ -145,4 +145,30 @@ export const bank = build("4.3", [
     "10% of 200 is 20. No one knows which ones they are.",
     "What percent will miss?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "interpret",
+    4,
+    "medium",
+    "A 95% confidence interval for the mean weight of all the apples in an orchard is (148, 156) grams. What does the interval describe?",
+    [
+      [
+        "The weights of 95% of the apples in the orchard",
+        "Single apples vary much more than the mean does.",
+      ],
+      [
+        "The weights of 95% of the apples in the sample",
+        "The interval is about a mean, not about single apples.",
+      ],
+      ["Plausible values for the mean weight of all the apples in the orchard", null],
+      [
+        "Plausible values for the mean weight of only those apples in the sample",
+        "The mean of the sample is known. It is 152 grams.",
+      ],
+    ],
+    "A",
+    "A confidence interval for a mean estimates the population mean.",
+    "Ask two questions: single values or a mean, and sample or population?",
+    { bookOnly: true },
+  ),
 ]);

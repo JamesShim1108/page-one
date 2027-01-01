@@ -750,6 +750,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-3-5-b1",
+      "topicId": "macro-3-5",
+      "concept": "draw",
+      "difficulty": "medium",
+      "skill": "graphing-and-visuals",
+      "prompt": "How does an AD–AS graph show an inflationary gap?",
+      "choices": [
+        "LRAS is drawn as a horizontal line.",
+        "AD and SRAS cross to the left of LRAS.",
+        "AD, SRAS, and LRAS all cross at one point.",
+        "AD and SRAS cross to the right of LRAS."
+      ],
+      "correctAnswer": 3,
+      "explanation": "In an inflationary gap, output is above the full-employment level, which LRAS marks.",
+      "choiceExplanations": [
+        "LRAS is always vertical at the full-employment output.",
+        "This is a recessionary gap, with output below full employment.",
+        "This is long-run equilibrium, with no gap.",
+        "In an inflationary gap, output is above the full-employment level, which LRAS marks."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Compare short-run output with the position of LRAS.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Graphing and visuals",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

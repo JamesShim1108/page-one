@@ -133,4 +133,30 @@ export const bank = build("3.2", [
     "Purchases: 5 × 60 = +300. Taxes: −4 × 60 = −240. Together: +$60 billion.",
     "Find the two effects, and then add them.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "limits",
+    1,
+    "medium",
+    "A $20 billion tax cut raises total spending by less than the multiplier formula predicts. Which explanation is best?",
+    [
+      ["People spent some of the money on imports.", null],
+      [
+        "Taxes are counted as part of GDP.",
+        "Taxes are transfers to the government. They are not spending on output.",
+      ],
+      [
+        "The multiplier works only for government purchases.",
+        "There is a tax multiplier too. It is smaller, but it is not zero.",
+      ],
+      [
+        "Tax cuts do not change consumption.",
+        "Tax cuts raise disposable income, and consumption rises with it.",
+      ],
+    ],
+    "D",
+    "Money spent on imports leaves the country, so it does not create more income at home.",
+    "The formula gives the largest possible effect. Look for a leak.",
+    { bookOnly: true },
+  ),
 ]);

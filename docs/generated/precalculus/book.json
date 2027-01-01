@@ -1,0 +1,1992 @@
+{
+  "schemaVersion": 1,
+  "courseId": "precalculus",
+  "words": 23280,
+  "sections": 135,
+  "units": [
+    {
+      "id": "precalculus-1",
+      "number": 1,
+      "title": "Polynomial and Rational Functions",
+      "topics": [
+        {
+          "id": "precalculus-1-1",
+          "code": "1.1",
+          "title": "Change in Tandem",
+          "sections": [
+            {
+              "id": "function-basics",
+              "title": "1.1.A · A function maps each input value to exactly one output value.",
+              "takeaway": "Each input value has exactly one output value. Images are output values, and preimages are sets of input values.",
+              "words": 267,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-1-1-p01",
+                "precalculus-1-1-p02",
+                "precalculus-1-1-p06",
+                "precalculus-1-1-p07"
+              ]
+            },
+            {
+              "id": "increasing-decreasing",
+              "title": "1.1.A · Increasing and decreasing compare output values as input values increase.",
+              "takeaway": "State the interval, then say how the output values change as the input values increase.",
+              "words": 249,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-1-p04"
+              ]
+            },
+            {
+              "id": "construct-graph",
+              "title": "1.1.B · A verbal description of a context can be turned into a graph.",
+              "takeaway": "Sketch by features: where the graph increases or decreases, how it bends, and where it meets the axes.",
+              "words": 140,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-1-1-p09",
+                "precalculus-1-1-p10"
+              ]
+            },
+            {
+              "id": "concavity",
+              "title": "1.1.B · Concavity describes whether the rate of change is increasing or decreasing.",
+              "takeaway": "Concave up means the rate of change is increasing. Concave down means the rate of change is decreasing.",
+              "words": 268,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-1-1-p05"
+              ]
+            },
+            {
+              "id": "zeros",
+              "title": "1.1.B · A zero is an input value where the output value is zero.",
+              "takeaway": "A zero is an input value. The output value at a zero is 0.",
+              "words": 129,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-1-p03",
+                "precalculus-1-1-p08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-2",
+          "code": "1.2",
+          "title": "Rates of Change",
+          "sections": [
+            {
+              "id": "average-rate",
+              "title": "1.2.A · The average rate of change is a ratio of changes over an interval.",
+              "takeaway": "Average rate of change = (change in output values)/(change in input values), stated for an interval and with units.",
+              "words": 238,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-1-2-p01",
+                "precalculus-1-2-p02",
+                "precalculus-1-2-p05",
+                "precalculus-1-2-p06",
+                "precalculus-1-2-p09"
+              ]
+            },
+            {
+              "id": "rate-at-a-point",
+              "title": "1.2.A · Average rates of change over small intervals approximate the rate of change at a point.",
+              "takeaway": "To estimate the rate of change at a point, use the average rate of change over a small interval containing the point.",
+              "words": 162,
+              "foldedWords": 22,
+              "questionIds": [
+                "precalculus-1-2-p04"
+              ]
+            },
+            {
+              "id": "comparing-rates",
+              "title": "1.2.A · Compare rates of change at two points with small intervals near each point.",
+              "takeaway": "Use intervals of the same small length near each point, then compare the two average rates of change.",
+              "words": 145,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-1-2-p07"
+              ]
+            },
+            {
+              "id": "sign-and-meaning",
+              "title": "1.2.B · The sign of a rate of change describes how two quantities vary together.",
+              "takeaway": "Interpret a rate of change with its sign, its size, its units, and its interval or point.",
+              "words": 139,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-1-2-p03",
+                "precalculus-1-2-p08",
+                "precalculus-1-2-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-3",
+          "code": "1.3",
+          "title": "Rates of Change in Linear and Quadratic Functions",
+          "sections": [
+            {
+              "id": "linear-rates",
+              "title": "1.3.A · For a linear function, the average rate of change is constant.",
+              "takeaway": "A linear function has the same average rate of change over every interval.",
+              "words": 136,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-3-p01",
+                "precalculus-1-3-p08"
+              ]
+            },
+            {
+              "id": "quadratic-rates",
+              "title": "1.3.A · For a quadratic function, the average rates of change are given by a linear function.",
+              "takeaway": "A quadratic function's average rates of change over equal-length intervals change by a constant amount.",
+              "words": 164,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-3-p02",
+                "precalculus-1-3-p05",
+                "precalculus-1-3-p06",
+                "precalculus-1-3-p09"
+              ]
+            },
+            {
+              "id": "secant-lines",
+              "title": "1.3.A · The average rate of change over [a, b] is the slope of a secant line.",
+              "takeaway": "Average rate of change over [a, b] and the slope of the secant line are the same number.",
+              "words": 136,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-1-3-p03",
+                "precalculus-1-3-p07"
+              ]
+            },
+            {
+              "id": "concavity-from-rates",
+              "title": "1.3.B · The change in the average rates of change reveals concavity.",
+              "takeaway": "Increasing average rates of change mean concave up, and decreasing ones mean concave down.",
+              "words": 186,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-3-p04",
+                "precalculus-1-3-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-4",
+          "code": "1.4",
+          "title": "Polynomial Functions and Rates of Change",
+          "sections": [
+            {
+              "id": "polynomial-terms",
+              "title": "1.4.A · A polynomial function has a degree, a leading term, and a leading coefficient.",
+              "takeaway": "Write the terms from highest to lowest power: the first term is the leading term, and its power is the degree.",
+              "words": 153,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-1-4-p01",
+                "precalculus-1-4-p05",
+                "precalculus-1-4-p10"
+              ]
+            },
+            {
+              "id": "extrema",
+              "title": "1.4.A · Relative extrema occur where a polynomial switches between increasing and decreasing.",
+              "takeaway": "A relative extremum is greatest or least nearby. An absolute extremum is greatest or least over the whole domain.",
+              "words": 273,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-1-4-p02",
+                "precalculus-1-4-p03",
+                "precalculus-1-4-p06"
+              ]
+            },
+            {
+              "id": "extrema-and-zeros",
+              "title": "1.4.A · Between two distinct real zeros there is a relative extremum.",
+              "takeaway": "Two distinct real zeros guarantee at least one relative extremum between them, not exactly one.",
+              "words": 106,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-4-p04",
+                "precalculus-1-4-p07"
+              ]
+            },
+            {
+              "id": "inflection",
+              "title": "1.4.A · Points of inflection occur where the rate of change changes from increasing to decreasing, or the reverse.",
+              "takeaway": "An extremum is a change in direction. A point of inflection is a change in concavity.",
+              "words": 135,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-1-4-p08",
+                "precalculus-1-4-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-5",
+          "code": "1.5",
+          "title": "Polynomial Functions and Complex Zeros",
+          "sections": [
+            {
+              "id": "zeros-and-factors",
+              "title": "1.5.A · A real number a is a zero of p if and only if (x − a) is a linear factor of p.",
+              "takeaway": "Real zeros give linear factors, x-intercepts, and the endpoints of the intervals where p(x) > 0 or p(x) < 0.",
+              "words": 262,
+              "foldedWords": 20,
+              "questionIds": [
+                "precalculus-1-5-p01",
+                "precalculus-1-5-p05",
+                "precalculus-1-5-p10"
+              ]
+            },
+            {
+              "id": "multiplicity",
+              "title": "1.5.A · A repeated linear factor gives a zero with multiplicity.",
+              "takeaway": "Even multiplicity: same sign on both sides and tangent to the x-axis. Odd multiplicity: the sign changes and the graph crosses.",
+              "words": 193,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-1-5-p02",
+                "precalculus-1-5-p07"
+              ]
+            },
+            {
+              "id": "conjugate-zeros",
+              "title": "1.5.A · Non-real zeros come in conjugate pairs.",
+              "takeaway": "Non-real zeros come in conjugate pairs, and every zero counts toward the degree.",
+              "words": 126,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-5-p03",
+                "precalculus-1-5-p06"
+              ]
+            },
+            {
+              "id": "degree-from-differences",
+              "title": "1.5.A · The degree is the least n for which the nth differences are constant.",
+              "takeaway": "Count how many rows of differences it takes to reach a constant row.",
+              "words": 138,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-5-p09"
+              ]
+            },
+            {
+              "id": "even-and-odd",
+              "title": "1.5.B · Even functions satisfy f(−x) = f(x); odd functions satisfy f(−x) = −f(x).",
+              "takeaway": "Evaluate f(−x): equal to f(x) means even, equal to −f(x) means odd, otherwise neither.",
+              "words": 166,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-5-p04",
+                "precalculus-1-5-p08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-6",
+          "code": "1.6",
+          "title": "Polynomial Functions and End Behavior",
+          "sections": [
+            {
+              "id": "unbounded-notation",
+              "title": "1.6.A · End behavior is written with limit notation.",
+              "takeaway": "The input direction goes under lim, and the output behavior goes after the equals sign.",
+              "words": 159,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-6-p01",
+                "precalculus-1-6-p09"
+              ]
+            },
+            {
+              "id": "leading-term",
+              "title": "1.6.A · The leading term dominates for input values of large magnitude.",
+              "takeaway": "A polynomial has the end behavior of its leading term.",
+              "words": 131,
+              "foldedWords": 10,
+              "questionIds": [
+                "precalculus-1-6-p02",
+                "precalculus-1-6-p06"
+              ]
+            },
+            {
+              "id": "four-cases",
+              "title": "1.6.A · The degree and the sign of the leading coefficient give four cases.",
+              "takeaway": "Even degree: both ends go the same way. Odd degree: the ends go opposite ways. The sign of the leading coefficient sets the direction as x → ∞.",
+              "words": 127,
+              "foldedWords": 28,
+              "questionIds": [
+                "precalculus-1-6-p03",
+                "precalculus-1-6-p04",
+                "precalculus-1-6-p05",
+                "precalculus-1-6-p07",
+                "precalculus-1-6-p08",
+                "precalculus-1-6-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-7",
+          "code": "1.7",
+          "title": "Rational Functions and End Behavior",
+          "sections": [
+            {
+              "id": "rational-quotient",
+              "title": "1.7.A · A rational function is a quotient of two polynomial functions.",
+              "takeaway": "A rational function is p(x)/q(x), undefined wherever q(x) = 0.",
+              "words": 105,
+              "foldedWords": 10,
+              "questionIds": [
+                "precalculus-1-7-p03",
+                "precalculus-1-7-p09"
+              ]
+            },
+            {
+              "id": "compare-degrees",
+              "title": "1.7.A · The end behavior comes from the quotient of the leading terms.",
+              "takeaway": "Divide the leading terms. The result tells you which case you are in.",
+              "words": 197,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-7-p01",
+                "precalculus-1-7-p05"
+              ]
+            },
+            {
+              "id": "horizontal-asymptotes",
+              "title": "1.7.A · A horizontal asymptote y = b means the output values get and stay arbitrarily close to b.",
+              "takeaway": "State a horizontal asymptote with limit notation for both directions when both apply.",
+              "words": 178,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-7-p02",
+                "precalculus-1-7-p07",
+                "precalculus-1-7-p08"
+              ]
+            },
+            {
+              "id": "slant-asymptotes",
+              "title": "1.7.A · When the quotient of the leading terms is linear, the graph has a slant asymptote.",
+              "takeaway": "A linear quotient of the leading terms gives the slope of the slant asymptote. Long division gives the exact line.",
+              "words": 166,
+              "foldedWords": 20,
+              "questionIds": [
+                "precalculus-1-7-p04",
+                "precalculus-1-7-p06",
+                "precalculus-1-7-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-8",
+          "code": "1.8",
+          "title": "Rational Functions and Zeros",
+          "sections": [
+            {
+              "id": "numerator-zeros",
+              "title": "1.8.A · The real zeros of a rational function are the real zeros of the numerator in its domain.",
+              "takeaway": "Find the real zeros of the numerator, then discard any that are not in the domain.",
+              "words": 141,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-1-8-p01",
+                "precalculus-1-8-p02"
+              ]
+            },
+            {
+              "id": "sign-analysis",
+              "title": "1.8.A · The real zeros of the numerator and denominator divide the number line into intervals of constant sign.",
+              "takeaway": "Mark every real zero of the numerator and denominator, test one value in each interval, and watch for even multiplicity.",
+              "words": 169,
+              "foldedWords": 20,
+              "questionIds": [
+                "precalculus-1-8-p03",
+                "precalculus-1-8-p05",
+                "precalculus-1-8-p06"
+              ]
+            },
+            {
+              "id": "inequalities",
+              "title": "1.8.A · Real zeros are endpoints, and denominator zeros are asymptotes, for rational inequalities.",
+              "takeaway": "Use the sign intervals, then decide each endpoint with the endpoint rules.",
+              "words": 166,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-1-8-p04",
+                "precalculus-1-8-p07",
+                "precalculus-1-8-p08",
+                "precalculus-1-8-p09",
+                "precalculus-1-8-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-9",
+          "code": "1.9",
+          "title": "Rational Functions and Vertical Asymptotes",
+          "sections": [
+            {
+              "id": "where-asymptotes",
+              "title": "1.9.A · A vertical asymptote occurs at a real zero of the denominator that is not a zero of the numerator.",
+              "takeaway": "Compare the multiplicity of each real zero of the denominator with its multiplicity in the numerator.",
+              "words": 248,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-1-9-p01",
+                "precalculus-1-9-p02",
+                "precalculus-1-9-p05",
+                "precalculus-1-9-p08"
+              ]
+            },
+            {
+              "id": "one-sided-limits",
+              "title": "1.9.A · One-sided limits describe the output values on each side of a vertical asymptote.",
+              "takeaway": "Find the sign of the numerator and the denominator just left and just right of the asymptote.",
+              "words": 158,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-1-9-p03",
+                "precalculus-1-9-p04",
+                "precalculus-1-9-p07",
+                "precalculus-1-9-p10"
+              ]
+            },
+            {
+              "id": "multiplicity-effect",
+              "title": "1.9.A · The multiplicity of the denominator's zero decides whether the two sides match.",
+              "takeaway": "Odd multiplicity: opposite directions. Even multiplicity: the same direction. The sign of the rest of the expression picks ∞ or −∞.",
+              "words": 136,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-1-9-p06",
+                "precalculus-1-9-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-10",
+          "code": "1.10",
+          "title": "Rational Functions and Holes",
+          "sections": [
+            {
+              "id": "hole-condition",
+              "title": "1.10.A · A hole occurs when the numerator's multiplicity is at least the denominator's.",
+              "takeaway": "Numerator multiplicity ≥ denominator multiplicity gives a hole. Otherwise there is a vertical asymptote.",
+              "words": 121,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-10-p01",
+                "precalculus-1-10-p06",
+                "precalculus-1-10-p09"
+              ]
+            },
+            {
+              "id": "hole-location",
+              "title": "1.10.A · The hole is at (c, L), where lim x→c r(x) = L.",
+              "takeaway": "Remove the common factor, then evaluate what remains at c to find L.",
+              "words": 221,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-10-p03",
+                "precalculus-1-10-p04",
+                "precalculus-1-10-p05",
+                "precalculus-1-10-p08",
+                "precalculus-1-10-p10"
+              ]
+            },
+            {
+              "id": "hole-or-asymptote",
+              "title": "1.10.A · One function can have both a hole and a vertical asymptote.",
+              "takeaway": "Check every real zero of the denominator separately.",
+              "words": 152,
+              "foldedWords": 8,
+              "questionIds": [
+                "precalculus-1-10-p02",
+                "precalculus-1-10-p07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-11",
+          "code": "1.11",
+          "title": "Equivalent Representations of Polynomial and Rational Expressions",
+          "sections": [
+            {
+              "id": "choose-form",
+              "title": "1.11.A · Factored form and standard form reveal different information.",
+              "takeaway": "Decide what you need to find, then rewrite in the form that shows it.",
+              "words": 163,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-11-p01",
+                "precalculus-1-11-p02",
+                "precalculus-1-11-p08"
+              ]
+            },
+            {
+              "id": "long-division",
+              "title": "1.11.B · Polynomial long division gives f(x) = g(x)q(x) + r(x).",
+              "takeaway": "The quotient gives the slant asymptote, and the remainder term approaches 0 at the ends.",
+              "words": 231,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-11-p03",
+                "precalculus-1-11-p05",
+                "precalculus-1-11-p06",
+                "precalculus-1-11-p07"
+              ]
+            },
+            {
+              "id": "binomial-theorem",
+              "title": "1.11.C · The binomial theorem uses a row of Pascal's triangle to expand (a + b)ⁿ.",
+              "takeaway": "Use row n for the coefficients, and raise the whole of a and b, signs included, to their powers.",
+              "words": 171,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-1-11-p04",
+                "precalculus-1-11-p09",
+                "precalculus-1-11-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-12",
+          "code": "1.12",
+          "title": "Transformations of Functions",
+          "sections": [
+            {
+              "id": "shifts",
+              "title": "1.12.A · Additive transformations translate the graph.",
+              "takeaway": "f(x + h) translates horizontally by −h units. f(x) + k translates vertically by k units.",
+              "words": 206,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-1-12-p01",
+                "precalculus-1-12-p02"
+              ]
+            },
+            {
+              "id": "dilations-reflections",
+              "title": "1.12.A · Multiplicative transformations dilate the graph and may reflect it.",
+              "takeaway": "a·f(x) dilates vertically by |a|. f(bx) dilates horizontally by 1/|b|. A negative a or b adds a reflection.",
+              "words": 179,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-1-12-p03",
+                "precalculus-1-12-p05"
+              ]
+            },
+            {
+              "id": "combining",
+              "title": "1.12.A · Additive and multiplicative transformations can be combined.",
+              "takeaway": "Work from the inside out: find the input to f, then apply the dilation and translation of the output.",
+              "words": 193,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-1-12-p04",
+                "precalculus-1-12-p06",
+                "precalculus-1-12-p07",
+                "precalculus-1-12-p10"
+              ]
+            },
+            {
+              "id": "domain-and-range",
+              "title": "1.12.A · A transformation can change the domain, the range, and the asymptotes.",
+              "takeaway": "Transform the asymptotes, the domain, and the range along with the points.",
+              "words": 132,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-1-12-p08",
+                "precalculus-1-12-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-13",
+          "code": "1.13",
+          "title": "Function Model Selection and Assumption Articulation",
+          "sections": [
+            {
+              "id": "choose-type",
+              "title": "1.13.A · The pattern of change in a data set or context points to a function type.",
+              "takeaway": "Describe how the output values change, then choose the function type that changes the same way.",
+              "words": 155,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-1-13-p01"
+              ]
+            },
+            {
+              "id": "differences-and-degree",
+              "title": "1.13.A · A polynomial of degree n models roughly constant nonzero nth differences.",
+              "takeaway": "Name the constant difference, the level at which it appears, and the equal-length intervals.",
+              "words": 149,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-13-p02",
+                "precalculus-1-13-p05",
+                "precalculus-1-13-p06"
+              ]
+            },
+            {
+              "id": "piecewise-models",
+              "title": "1.13.A · A piecewise-defined function models different behavior on different intervals.",
+              "takeaway": "Use a piecewise-defined model when the rate or pattern changes at a known input value.",
+              "words": 125,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-13-p04",
+                "precalculus-1-13-p07",
+                "precalculus-1-13-p08"
+              ]
+            },
+            {
+              "id": "assumptions-restrictions",
+              "title": "1.13.B · Models have assumptions and domain and range restrictions.",
+              "takeaway": "State the assumption, the domain, and the range in the language of the context.",
+              "words": 219,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-1-13-p03",
+                "precalculus-1-13-p09",
+                "precalculus-1-13-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-1-14",
+          "code": "1.14",
+          "title": "Function Model Construction and Application",
+          "sections": [
+            {
+              "id": "build-from-conditions",
+              "title": "1.14.A · A model can be constructed from restrictions in a context.",
+              "takeaway": "Write one equation per condition, then solve for the constants.",
+              "words": 210,
+              "foldedWords": 10,
+              "questionIds": [
+                "precalculus-1-14-p01",
+                "precalculus-1-14-p02",
+                "precalculus-1-14-p09"
+              ]
+            },
+            {
+              "id": "build-from-parent",
+              "title": "1.14.A · A model can be constructed with transformations of a parent function.",
+              "takeaway": "Translations place the vertex or asymptotes; one more point fixes the dilation.",
+              "words": 141,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-1-14-p03",
+                "precalculus-1-14-p08"
+              ]
+            },
+            {
+              "id": "regression-technology",
+              "title": "1.14.A · A model of a data set can be constructed with technology and regressions.",
+              "takeaway": "Choose the regression type yourself, keep full precision, and report three decimal places.",
+              "words": 160,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-14-p05",
+                "precalculus-1-14-p06"
+              ]
+            },
+            {
+              "id": "rational-models",
+              "title": "1.14.B · Inversely proportional quantities are modeled by rational functions.",
+              "takeaway": "Inverse proportionality gives a rational model k/x or k/x². Asymptotes describe long-run values.",
+              "words": 185,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-1-14-p04",
+                "precalculus-1-14-p07"
+              ]
+            },
+            {
+              "id": "interpret-model",
+              "title": "1.14.C · A model is applied to answer questions, with appropriate units.",
+              "takeaway": "Every answer in context names the quantity, the units, and the interval or input value.",
+              "words": 161,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-1-14-p10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precalculus-2",
+      "number": 2,
+      "title": "Exponential and Logarithmic Functions",
+      "topics": [
+        {
+          "id": "precalculus-2-1",
+          "code": "2.1",
+          "title": "Change in Arithmetic and Geometric Sequences",
+          "sections": [
+            {
+              "id": "sequences",
+              "title": "2.1.A · A sequence is a function from the whole numbers to the real numbers.",
+              "takeaway": "A sequence takes whole-number inputs, so its graph is a set of separate points.",
+              "words": 100,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-1-p02",
+                "precalculus-2-1-p08"
+              ]
+            },
+            {
+              "id": "arithmetic",
+              "title": "2.1.A · An arithmetic sequence has a common difference.",
+              "takeaway": "Arithmetic: aₙ = a₀ + dn, or aₙ = aₖ + d(n − k) from any known term.",
+              "words": 183,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-2-1-p01",
+                "precalculus-2-1-p04",
+                "precalculus-2-1-p06",
+                "precalculus-2-1-p09"
+              ]
+            },
+            {
+              "id": "geometric",
+              "title": "2.1.B · A geometric sequence has a common ratio.",
+              "takeaway": "Geometric: gₙ = g₀rⁿ, or gₙ = gₖr^(n − k). Check ratios, not differences.",
+              "words": 196,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-1-p03",
+                "precalculus-2-1-p05",
+                "precalculus-2-1-p07",
+                "precalculus-2-1-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-2",
+          "code": "2.2",
+          "title": "Change in Linear and Exponential Functions",
+          "sections": [
+            {
+              "id": "linear-and-arithmetic",
+              "title": "2.2.A · Linear functions are comparable to arithmetic sequences.",
+              "takeaway": "f(x) = b + mx and f(x) = yᵢ + m(x − xᵢ) match aₙ = a₀ + dn and aₙ = aₖ + d(n − k).",
+              "words": 142,
+              "foldedWords": 27,
+              "questionIds": [
+                "precalculus-2-2-p02"
+              ]
+            },
+            {
+              "id": "exponential-and-geometric",
+              "title": "2.2.A · Exponential functions are comparable to geometric sequences.",
+              "takeaway": "f(x) = abˣ and f(x) = yᵢb^(x − xᵢ) match gₙ = g₀rⁿ and gₙ = gₖr^(n − k).",
+              "words": 162,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-2-2-p03",
+                "precalculus-2-2-p05",
+                "precalculus-2-2-p08"
+              ]
+            },
+            {
+              "id": "linear-vs-exponential",
+              "title": "2.2.B · Linear functions add; exponential functions multiply.",
+              "takeaway": "Equal differences mean linear. Equal ratios (not 0 or 1) mean exponential.",
+              "words": 217,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-2-p01",
+                "precalculus-2-2-p04",
+                "precalculus-2-2-p06",
+                "precalculus-2-2-p07",
+                "precalculus-2-2-p09",
+                "precalculus-2-2-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-3",
+          "code": "2.3",
+          "title": "Exponential Functions",
+          "sections": [
+            {
+              "id": "general-form",
+              "title": "2.3.A · The general form of an exponential function is f(x) = abˣ.",
+              "takeaway": "a is the initial value, b is the base; a > 0 with b > 1 is growth, and a > 0 with 0 < b < 1 is decay.",
+              "words": 162,
+              "foldedWords": 30,
+              "questionIds": [
+                "precalculus-2-3-p01",
+                "precalculus-2-3-p05",
+                "precalculus-2-3-p06"
+              ]
+            },
+            {
+              "id": "monotonic-and-concavity",
+              "title": "2.3.A · Exponential functions are always increasing or always decreasing.",
+              "takeaway": "No turning points and no inflection points: one direction, one concavity.",
+              "words": 241,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-3-p02",
+                "precalculus-2-3-p07",
+                "precalculus-2-3-p08",
+                "precalculus-2-3-p10"
+              ]
+            },
+            {
+              "id": "end-behavior",
+              "title": "2.3.A · End behavior: unbounded on one side, approaching zero on the other.",
+              "takeaway": "One end goes to ±∞; the other gets arbitrarily close to 0.",
+              "words": 131,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-3-p03",
+                "precalculus-2-3-p04",
+                "precalculus-2-3-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-4",
+          "code": "2.4",
+          "title": "Exponential Function Manipulation",
+          "sections": [
+            {
+              "id": "product-property",
+              "title": "2.4.A · The product property: a horizontal translation is a vertical dilation.",
+              "takeaway": "b^(x + k) = bᵏ·bˣ: shift left by k, or stretch by bᵏ. Same graph.",
+              "words": 127,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-4-p01",
+                "precalculus-2-4-p05",
+                "precalculus-2-4-p09"
+              ]
+            },
+            {
+              "id": "power-property",
+              "title": "2.4.A · The power property: a horizontal dilation is a change of base.",
+              "takeaway": "b^(cx) = (b^c)ˣ: a horizontal dilation changes the base to b^c.",
+              "words": 112,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-4-p02",
+                "precalculus-2-4-p06",
+                "precalculus-2-4-p07",
+                "precalculus-2-4-p08",
+                "precalculus-2-4-p10"
+              ]
+            },
+            {
+              "id": "negative-and-roots",
+              "title": "2.4.A · Negative exponents and unit-fraction exponents.",
+              "takeaway": "b⁻ⁿ = 1/bⁿ and b^(1/k) is the kth root of b.",
+              "words": 113,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-4-p03",
+                "precalculus-2-4-p04"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-5",
+          "code": "2.5",
+          "title": "Exponential Function Context and Data Modeling",
+          "sections": [
+            {
+              "id": "proportional-growth",
+              "title": "2.5.A · Exponential functions model proportional growth patterns.",
+              "takeaway": "Look for a constant ratio, after subtracting a constant if needed.",
+              "words": 135,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-5-p01",
+                "precalculus-2-5-p05"
+              ]
+            },
+            {
+              "id": "building-models",
+              "title": "2.5.A · Build an exponential model from a ratio and initial value, or from two points.",
+              "takeaway": "Two input-output pairs give two equations; divide them to eliminate a.",
+              "words": 203,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-5-p02",
+                "precalculus-2-5-p06",
+                "precalculus-2-5-p09"
+              ]
+            },
+            {
+              "id": "using-models",
+              "title": "2.5.B · Growth factors, percent change, and equivalent forms.",
+              "takeaway": "b = 1 + r for growth and 1 − r for decay; rewrite the exponent to change the time unit.",
+              "words": 214,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-2-5-p03",
+                "precalculus-2-5-p04",
+                "precalculus-2-5-p07",
+                "precalculus-2-5-p08",
+                "precalculus-2-5-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-6",
+          "code": "2.6",
+          "title": "Competing Function Model Validation",
+          "sections": [
+            {
+              "id": "competing-models",
+              "title": "2.6.A · Several function types can model the same data.",
+              "takeaway": "More than one model can fit; context and residuals decide which is most appropriate.",
+              "words": 154,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-6-p03",
+                "precalculus-2-6-p04",
+                "precalculus-2-6-p09",
+                "precalculus-2-6-p10"
+              ]
+            },
+            {
+              "id": "residuals",
+              "title": "2.6.B · A model is appropriate if its residual plot appears without pattern.",
+              "takeaway": "Residual = actual − predicted. Pattern means the model misses something; no pattern means appropriate.",
+              "words": 137,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-6-p01",
+                "precalculus-2-6-p05",
+                "precalculus-2-6-p06",
+                "precalculus-2-6-p07"
+              ]
+            },
+            {
+              "id": "errors",
+              "title": "2.6.B · Errors show where a model underestimates or overestimates.",
+              "takeaway": "Positive residual: model underestimates. Negative residual: model overestimates.",
+              "words": 186,
+              "foldedWords": 8,
+              "questionIds": [
+                "precalculus-2-6-p02",
+                "precalculus-2-6-p08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-7",
+          "code": "2.7",
+          "title": "Composition of Functions",
+          "sections": [
+            {
+              "id": "evaluate",
+              "title": "2.7.A · The outputs of g become the inputs of f.",
+              "takeaway": "Inside first: find g(x), then use it as the input of f.",
+              "words": 212,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-7-p01",
+                "precalculus-2-7-p05",
+                "precalculus-2-7-p10"
+              ]
+            },
+            {
+              "id": "order-and-identity",
+              "title": "2.7.A · Composition is not commutative; the identity function changes nothing.",
+              "takeaway": "f(g(x)) and g(f(x)) usually differ; composing with x leaves a function unchanged.",
+              "words": 129,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-7-p02",
+                "precalculus-2-7-p06"
+              ]
+            },
+            {
+              "id": "construct",
+              "title": "2.7.B · Build f(g(x)) by substituting g(x) for every x in f.",
+              "takeaway": "Replace every x in the outer function with the whole inner function, in parentheses.",
+              "words": 156,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-7-p03",
+                "precalculus-2-7-p07",
+                "precalculus-2-7-p08"
+              ]
+            },
+            {
+              "id": "decompose",
+              "title": "2.7.C · Decompose a function into simpler functions.",
+              "takeaway": "Find the inner expression, name it, and see what is done to it.",
+              "words": 147,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-2-7-p04",
+                "precalculus-2-7-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-8",
+          "code": "2.8",
+          "title": "Inverse Functions",
+          "sections": [
+            {
+              "id": "invertible",
+              "title": "2.8.A · A function is invertible if each output comes from a unique input.",
+              "takeaway": "Invertible means no output is shared; the inverse swaps every (a, b) to (b, a).",
+              "words": 158,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-8-p01",
+                "precalculus-2-8-p02",
+                "precalculus-2-8-p05"
+              ]
+            },
+            {
+              "id": "inverse-by-composition",
+              "title": "2.8.B · A function composed with its inverse is the identity function.",
+              "takeaway": "f(f⁻¹(x)) = f⁻¹(f(x)) = x, and the domain and range trade places.",
+              "words": 127,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-8-p04",
+                "precalculus-2-8-p08",
+                "precalculus-2-8-p10"
+              ]
+            },
+            {
+              "id": "finding-inverses",
+              "title": "2.8.B · Find an inverse by reflecting the graph or reversing the operations.",
+              "takeaway": "Swap x and y, then solve for y. The graph reflects over y = x.",
+              "words": 183,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-8-p03",
+                "precalculus-2-8-p06",
+                "precalculus-2-8-p07",
+                "precalculus-2-8-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-9",
+          "code": "2.9",
+          "title": "Logarithmic Expressions",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "2.9.A · log_b c is the exponent that b must be raised to in order to obtain c.",
+              "takeaway": "log_b c = a means bᵃ = c. No base written means base 10.",
+              "words": 186,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-9-p01",
+                "precalculus-2-9-p02",
+                "precalculus-2-9-p05",
+                "precalculus-2-9-p08"
+              ]
+            },
+            {
+              "id": "evaluating",
+              "title": "2.9.A · Some logarithms are exact; others are estimated with technology.",
+              "takeaway": "Rewrite as powers of a common base for exact values; estimate the rest with technology.",
+              "words": 151,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-9-p03",
+                "precalculus-2-9-p04",
+                "precalculus-2-9-p06",
+                "precalculus-2-9-p07"
+              ]
+            },
+            {
+              "id": "log-scale",
+              "title": "2.9.A · On a logarithmic scale, each unit is a multiplicative change.",
+              "takeaway": "Equal steps on a log scale mean equal factors, not equal differences.",
+              "words": 117,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-9-p09",
+                "precalculus-2-9-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-10",
+          "code": "2.10",
+          "title": "Inverses of Exponential Functions",
+          "sections": [
+            {
+              "id": "log-general-form",
+              "title": "2.10.A · The general form of a logarithmic function is f(x) = a log_b x.",
+              "takeaway": "f(x) = a log_b x with b > 0, b ≠ 1, and a ≠ 0.",
+              "words": 65,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-2-10-p01",
+                "precalculus-2-10-p07"
+              ]
+            },
+            {
+              "id": "inverse-relationship",
+              "title": "2.10.A · Exponential growth and logarithmic growth trade the roles of addition and multiplication.",
+              "takeaway": "Exponential: add to inputs, multiply outputs. Logarithmic: multiply inputs, add to outputs.",
+              "words": 164,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-10-p04",
+                "precalculus-2-10-p08"
+              ]
+            },
+            {
+              "id": "inverse-pairs",
+              "title": "2.10.A · log_b x and bˣ are inverse functions.",
+              "takeaway": "Switch every ordered pair of bˣ to get log_b x; the graphs reflect over y = x.",
+              "words": 182,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-2-10-p02",
+                "precalculus-2-10-p03",
+                "precalculus-2-10-p05",
+                "precalculus-2-10-p06",
+                "precalculus-2-10-p09",
+                "precalculus-2-10-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-11",
+          "code": "2.11",
+          "title": "Logarithmic Functions",
+          "sections": [
+            {
+              "id": "domain-range",
+              "title": "2.11.A · Domain x > 0, range all real numbers, and a vertical asymptote at x = 0.",
+              "takeaway": "Domain x > 0, range all reals, vertical asymptote x = 0, unbounded at both ends.",
+              "words": 140,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-2-11-p01",
+                "precalculus-2-11-p02",
+                "precalculus-2-11-p05"
+              ]
+            },
+            {
+              "id": "monotonic",
+              "title": "2.11.A · Logarithmic functions are always increasing or always decreasing.",
+              "takeaway": "One direction and one concavity everywhere: no extrema, no inflection points.",
+              "words": 128,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-11-p03",
+                "precalculus-2-11-p06",
+                "precalculus-2-11-p08",
+                "precalculus-2-11-p09"
+              ]
+            },
+            {
+              "id": "additive-transformation",
+              "title": "2.11.A · Recognizing a logarithmic pattern after an additive transformation.",
+              "takeaway": "If shifting the inputs makes them proportional over equal output steps, the function is logarithmic.",
+              "words": 140,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-11-p04",
+                "precalculus-2-11-p07",
+                "precalculus-2-11-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-12",
+          "code": "2.12",
+          "title": "Logarithmic Function Manipulation",
+          "sections": [
+            {
+              "id": "product-property",
+              "title": "2.12.A · The product property: a horizontal dilation is a vertical translation.",
+              "takeaway": "log_b (xy) = log_b x + log_b y, so log_b (kx) is log_b x shifted by log_b k.",
+              "words": 144,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-2-12-p01",
+                "precalculus-2-12-p02",
+                "precalculus-2-12-p06",
+                "precalculus-2-12-p07"
+              ]
+            },
+            {
+              "id": "power-property",
+              "title": "2.12.A · The power property: raising the input to a power is a vertical dilation.",
+              "takeaway": "log_b xⁿ = n log_b x: a power of the input becomes a coefficient.",
+              "words": 147,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-2-12-p03",
+                "precalculus-2-12-p05",
+                "precalculus-2-12-p08"
+              ]
+            },
+            {
+              "id": "change-of-base",
+              "title": "2.12.A · Change of base: all logarithmic functions are vertical dilations of each other.",
+              "takeaway": "log_b x = (log_a x)/(log_a b), and ln x = logₑ x.",
+              "words": 113,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-12-p04",
+                "precalculus-2-12-p09",
+                "precalculus-2-12-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-13",
+          "code": "2.13",
+          "title": "Exponential and Logarithmic Equations and Inequalities",
+          "sections": [
+            {
+              "id": "solving",
+              "title": "2.13.A · Use properties and the inverse relationship to solve equations and inequalities.",
+              "takeaway": "Exponent unknown: take a log. Log unknown: exponentiate. Decreasing functions reverse inequalities.",
+              "words": 173,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-13-p01",
+                "precalculus-2-13-p02",
+                "precalculus-2-13-p03",
+                "precalculus-2-13-p06",
+                "precalculus-2-13-p07"
+              ]
+            },
+            {
+              "id": "extraneous",
+              "title": "2.13.A · Check solutions for extraneous solutions.",
+              "takeaway": "Every argument of every logarithm must be positive at the solution.",
+              "words": 114,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-13-p05",
+                "precalculus-2-13-p08"
+              ]
+            },
+            {
+              "id": "rewriting",
+              "title": "2.13.A · Logarithms can rewrite exponential expressions.",
+              "takeaway": "Any exponential can be rewritten with any other base: bˣ = c^((log_c b)x).",
+              "words": 58,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-2-13-p10"
+              ]
+            },
+            {
+              "id": "inverses",
+              "title": "2.13.B · Find inverses of transformed exponential and logarithmic functions.",
+              "takeaway": "Undo k, then a, then the exponential or logarithm, then h.",
+              "words": 142,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-13-p04",
+                "precalculus-2-13-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-14",
+          "code": "2.14",
+          "title": "Logarithmic Function Context and Data Modeling",
+          "sections": [
+            {
+              "id": "log-models",
+              "title": "2.14.A · Logarithmic functions model proportional change in the inputs.",
+              "takeaway": "Inputs multiply by a constant while outputs add a constant: logarithmic.",
+              "words": 143,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-2-14-p01",
+                "precalculus-2-14-p04",
+                "precalculus-2-14-p08"
+              ]
+            },
+            {
+              "id": "building",
+              "title": "2.14.A · Build a model from a proportion and a zero, two points, transformations, or regression.",
+              "takeaway": "Two points give two linear equations in a and b once the logarithms are evaluated.",
+              "words": 187,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-2-14-p02",
+                "precalculus-2-14-p05",
+                "precalculus-2-14-p06",
+                "precalculus-2-14-p07"
+              ]
+            },
+            {
+              "id": "using",
+              "title": "2.14.A · Use the model to predict outputs and to find inputs.",
+              "takeaway": "Predict by evaluating; find an input by exponentiating.",
+              "words": 101,
+              "foldedWords": 8,
+              "questionIds": [
+                "precalculus-2-14-p03",
+                "precalculus-2-14-p09",
+                "precalculus-2-14-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-2-15",
+          "code": "2.15",
+          "title": "Semi-log Plots",
+          "sections": [
+            {
+              "id": "semi-log",
+              "title": "2.15.A · On a semi-log plot, exponential data appear linear.",
+              "takeaway": "Linear on a semi-log plot (log of y against x) means exponential.",
+              "words": 192,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-2-15-p01",
+                "precalculus-2-15-p04",
+                "precalculus-2-15-p08",
+                "precalculus-2-15-p10"
+              ]
+            },
+            {
+              "id": "linearization",
+              "title": "2.15.B · y = abˣ becomes the line log_n y = (log_n b)x + log_n a.",
+              "takeaway": "Slope = log_n b, intercept = log_n a. Undo with n^(slope) and n^(intercept).",
+              "words": 200,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-2-15-p02",
+                "precalculus-2-15-p03",
+                "precalculus-2-15-p05",
+                "precalculus-2-15-p06",
+                "precalculus-2-15-p07",
+                "precalculus-2-15-p09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precalculus-3",
+      "number": 3,
+      "title": "Trigonometric and Polar Functions",
+      "topics": [
+        {
+          "id": "precalculus-3-1",
+          "code": "3.1",
+          "title": "Periodic Phenomena",
+          "sections": [
+            {
+              "id": "periodic-relationships",
+              "title": "3.1.A · A periodic relationship repeats over successive equal-length intervals.",
+              "takeaway": "Periodic means the output pattern repeats over equal-length input intervals; one cycle builds the whole graph.",
+              "words": 224,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-3-1-p02",
+                "precalculus-3-1-p05",
+                "precalculus-3-1-p09"
+              ]
+            },
+            {
+              "id": "period",
+              "title": "3.1.B · The period is the length of the shortest interval that repeats.",
+              "takeaway": "Smallest k with f(x + k) = f(x); whatever happens in one period happens in every period.",
+              "words": 300,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-3-1-p01",
+                "precalculus-3-1-p03",
+                "precalculus-3-1-p04",
+                "precalculus-3-1-p06",
+                "precalculus-3-1-p07",
+                "precalculus-3-1-p08",
+                "precalculus-3-1-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-2",
+          "code": "3.2",
+          "title": "Sine, Cosine, and Tangent",
+          "sections": [
+            {
+              "id": "standard-position-and-radians",
+              "title": "3.2.A · Angles in standard position are measured in radians.",
+              "takeaway": "Radian measure is arc length over radius; angles that differ by whole revolutions share a terminal ray.",
+              "words": 255,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-3-2-p01",
+                "precalculus-3-2-p02",
+                "precalculus-3-2-p06",
+                "precalculus-3-2-p08"
+              ]
+            },
+            {
+              "id": "sine-cosine-tangent",
+              "title": "3.2.A · Sine, cosine, and tangent come from the point where the terminal ray meets the circle.",
+              "takeaway": "sin θ = y/r, cos θ = x/r, tan θ = y/x; on the unit circle, P = (cos θ, sin θ).",
+              "words": 374,
+              "foldedWords": 22,
+              "questionIds": [
+                "precalculus-3-2-p03",
+                "precalculus-3-2-p04",
+                "precalculus-3-2-p05",
+                "precalculus-3-2-p07",
+                "precalculus-3-2-p09",
+                "precalculus-3-2-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-3",
+          "code": "3.3",
+          "title": "Sine and Cosine Function Values",
+          "sections": [
+            {
+              "id": "points-on-a-circle",
+              "title": "3.3.A · A point on a circle of radius r has coordinates (r cos θ, r sin θ).",
+              "takeaway": "x = r cos θ and y = r sin θ.",
+              "words": 183,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-3-3-p01",
+                "precalculus-3-3-p03",
+                "precalculus-3-3-p05",
+                "precalculus-3-3-p07",
+                "precalculus-3-3-p10"
+              ]
+            },
+            {
+              "id": "special-angles",
+              "title": "3.3.A · Special triangles give exact values for multiples of π/4 and π/6.",
+              "takeaway": "Use the triangle for the size of the value and the quadrant for its sign.",
+              "words": 216,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-3-3-p02",
+                "precalculus-3-3-p04",
+                "precalculus-3-3-p06",
+                "precalculus-3-3-p08",
+                "precalculus-3-3-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-4",
+          "code": "3.4",
+          "title": "Sine and Cosine Function Graphs",
+          "sections": [
+            {
+              "id": "sine-function",
+              "title": "3.4.A · The sine function gives the vertical displacement of P from the x-axis.",
+              "takeaway": "sin θ is P's height above or below the x-axis; it never leaves −1 ≤ y ≤ 1.",
+              "words": 169,
+              "foldedWords": 18,
+              "questionIds": [
+                "precalculus-3-4-p01",
+                "precalculus-3-4-p03",
+                "precalculus-3-4-p05",
+                "precalculus-3-4-p07",
+                "precalculus-3-4-p10"
+              ]
+            },
+            {
+              "id": "cosine-function",
+              "title": "3.4.A · The cosine function gives the horizontal displacement of P from the y-axis.",
+              "takeaway": "cos θ is P's horizontal position; sine and cosine have the same shape, a quarter turn apart.",
+              "words": 195,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-3-4-p02",
+                "precalculus-3-4-p04",
+                "precalculus-3-4-p06",
+                "precalculus-3-4-p08",
+                "precalculus-3-4-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-5",
+          "code": "3.5",
+          "title": "Sinusoidal Functions",
+          "sections": [
+            {
+              "id": "sinusoidal-functions",
+              "title": "3.5.A · Sine and cosine are both sinusoidal functions.",
+              "takeaway": "Frequency = 1/period; for sin θ and cos θ the period is 2π.",
+              "words": 156,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-5-p01",
+                "precalculus-3-5-p07"
+              ]
+            },
+            {
+              "id": "amplitude-and-midline",
+              "title": "3.5.A · Amplitude and midline come from the maximum and minimum.",
+              "takeaway": "Amplitude = (max − min)/2; midline y = (max + min)/2.",
+              "words": 139,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-3-5-p02",
+                "precalculus-3-5-p05",
+                "precalculus-3-5-p06",
+                "precalculus-3-5-p09"
+              ]
+            },
+            {
+              "id": "symmetry-and-concavity",
+              "title": "3.5.A · Concavity alternates, sine is odd, and cosine is even.",
+              "takeaway": "Above the midline: concave down. Below: concave up. Sine is odd; cosine is even.",
+              "words": 194,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-3-5-p03",
+                "precalculus-3-5-p04",
+                "precalculus-3-5-p08",
+                "precalculus-3-5-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-6",
+          "code": "3.6",
+          "title": "Sinusoidal Function Transformations",
+          "sections": [
+            {
+              "id": "additive-transformations",
+              "title": "3.6.A · Adding d moves the midline; adding c inside shifts the phase.",
+              "takeaway": "+d moves the graph up d; +c inside moves it −c units horizontally.",
+              "words": 228,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-6-p01",
+                "precalculus-3-6-p06"
+              ]
+            },
+            {
+              "id": "multiplicative-transformations",
+              "title": "3.6.A · Multiplying by a changes the amplitude; multiplying θ by b changes the period.",
+              "takeaway": "Amplitude |a|; period 2π/|b|.",
+              "words": 170,
+              "foldedWords": 4,
+              "questionIds": [
+                "precalculus-3-6-p02",
+                "precalculus-3-6-p05",
+                "precalculus-3-6-p08"
+              ]
+            },
+            {
+              "id": "general-form",
+              "title": "3.6.A · Reading all four features from a sin(b(θ + c)) + d.",
+              "takeaway": "Write the function as a sin(b(θ + c)) + d before reading c.",
+              "words": 167,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-6-p03",
+                "precalculus-3-6-p04",
+                "precalculus-3-6-p07",
+                "precalculus-3-6-p09",
+                "precalculus-3-6-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-7",
+          "code": "3.7",
+          "title": "Sinusoidal Function Context and Data Modeling",
+          "sections": [
+            {
+              "id": "period-and-amplitude-from-data",
+              "title": "3.7.A · Period from consecutive extremes; amplitude and midline from the extreme values.",
+              "takeaway": "Peak to peak is a period; peak to trough is half a period.",
+              "words": 204,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-7-p01",
+                "precalculus-3-7-p05",
+                "precalculus-3-7-p08"
+              ]
+            },
+            {
+              "id": "phase-shift-and-regression",
+              "title": "3.7.A · One data point fixes the phase shift; technology can do the fitting.",
+              "takeaway": "Match one real point to fix c; trust the model mainly inside the data's domain.",
+              "words": 278,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-3-7-p02",
+                "precalculus-3-7-p03",
+                "precalculus-3-7-p04",
+                "precalculus-3-7-p06",
+                "precalculus-3-7-p07",
+                "precalculus-3-7-p09",
+                "precalculus-3-7-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-8",
+          "code": "3.8",
+          "title": "The Tangent Function",
+          "sections": [
+            {
+              "id": "tangent-function",
+              "title": "3.8.A · The tangent function gives the slope of the terminal ray.",
+              "takeaway": "tan θ = slope of the terminal ray = sin θ/cos θ.",
+              "words": 143,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-3-8-p01",
+                "precalculus-3-8-p02",
+                "precalculus-3-8-p05",
+                "precalculus-3-8-p10"
+              ]
+            },
+            {
+              "id": "tangent-characteristics",
+              "title": "3.8.B · Period π, asymptotes where cos θ = 0, always increasing between them.",
+              "takeaway": "Period π; asymptotes at π/2 + kπ; zeros and inflection points at kπ.",
+              "words": 140,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-8-p03",
+                "precalculus-3-8-p06",
+                "precalculus-3-8-p08"
+              ]
+            },
+            {
+              "id": "tangent-transformations",
+              "title": "3.8.C · Transformations of tangent work like those of sine and cosine.",
+              "takeaway": "Period π/|b|; no amplitude, because tangent is unbounded.",
+              "words": 302,
+              "foldedWords": 8,
+              "questionIds": [
+                "precalculus-3-8-p04",
+                "precalculus-3-8-p07",
+                "precalculus-3-8-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-9",
+          "code": "3.9",
+          "title": "Inverse Trigonometric Functions",
+          "sections": [
+            {
+              "id": "inverse-trig-functions",
+              "title": "3.9.A · Inverse trigonometric functions switch inputs and outputs.",
+              "takeaway": "arcsin, arccos, and arctan take a ratio and return an angle.",
+              "words": 158,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-3-9-p01",
+                "precalculus-3-9-p02",
+                "precalculus-3-9-p06",
+                "precalculus-3-9-p08",
+                "precalculus-3-9-p09"
+              ]
+            },
+            {
+              "id": "restricted-domains",
+              "title": "3.9.A · Each inverse uses a restricted domain of the original function.",
+              "takeaway": "arcsin and arctan return angles near 0 on either side; arccos returns angles from 0 to π.",
+              "words": 198,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-3-9-p03",
+                "precalculus-3-9-p04",
+                "precalculus-3-9-p05",
+                "precalculus-3-9-p07",
+                "precalculus-3-9-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-10",
+          "code": "3.10",
+          "title": "Trigonometric Equations and Inequalities",
+          "sections": [
+            {
+              "id": "solving-equations",
+              "title": "3.10.A · Inverses give one solution; periodicity gives infinitely many.",
+              "takeaway": "One solution from the inverse, a second from symmetry, the rest by adding periods.",
+              "words": 209,
+              "foldedWords": 14,
+              "questionIds": [
+                "precalculus-3-10-p01",
+                "precalculus-3-10-p02",
+                "precalculus-3-10-p03",
+                "precalculus-3-10-p05",
+                "precalculus-3-10-p06"
+              ]
+            },
+            {
+              "id": "inequalities-and-context",
+              "title": "3.10.A · Inequalities and contexts limit which solutions count.",
+              "takeaway": "Solve the equation, read the inequality from the graph, and keep only solutions in the context's domain.",
+              "words": 224,
+              "foldedWords": 17,
+              "questionIds": [
+                "precalculus-3-10-p04",
+                "precalculus-3-10-p07",
+                "precalculus-3-10-p08",
+                "precalculus-3-10-p09",
+                "precalculus-3-10-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-11",
+          "code": "3.11",
+          "title": "The Secant, Cosecant, and Cotangent Functions",
+          "sections": [
+            {
+              "id": "secant-and-cosecant",
+              "title": "3.11.A · Secant and cosecant are reciprocals of cosine and sine.",
+              "takeaway": "sec θ = 1/cos θ and csc θ = 1/sin θ; their outputs are never between −1 and 1.",
+              "words": 130,
+              "foldedWords": 19,
+              "questionIds": [
+                "precalculus-3-11-p01",
+                "precalculus-3-11-p02",
+                "precalculus-3-11-p03",
+                "precalculus-3-11-p05",
+                "precalculus-3-11-p07",
+                "precalculus-3-11-p10"
+              ]
+            },
+            {
+              "id": "cotangent",
+              "title": "3.11.A · Cotangent is the reciprocal of tangent.",
+              "takeaway": "cot θ = cos θ/sin θ: zeros where cos θ = 0, asymptotes where sin θ = 0, decreasing in between.",
+              "words": 161,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-3-11-p04",
+                "precalculus-3-11-p06",
+                "precalculus-3-11-p08",
+                "precalculus-3-11-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-12",
+          "code": "3.12",
+          "title": "Equivalent Representations of Trigonometric Functions",
+          "sections": [
+            {
+              "id": "pythagorean-identity",
+              "title": "3.12.A · The Pythagorean identity: sin²θ + cos²θ = 1.",
+              "takeaway": "sin²θ + cos²θ = 1 and tan²θ = sec²θ − 1; the quadrant picks the sign.",
+              "words": 205,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-3-12-p01",
+                "precalculus-3-12-p02",
+                "precalculus-3-12-p03",
+                "precalculus-3-12-p08"
+              ]
+            },
+            {
+              "id": "sum-identities",
+              "title": "3.12.B · Sum identities for sine and cosine.",
+              "takeaway": "Learn the two sum identities; differences and doubles follow from them.",
+              "words": 182,
+              "foldedWords": 11,
+              "questionIds": [
+                "precalculus-3-12-p04",
+                "precalculus-3-12-p05",
+                "precalculus-3-12-p06",
+                "precalculus-3-12-p07"
+              ]
+            },
+            {
+              "id": "solving-with-identities",
+              "title": "3.12.C · Rewrite to solve.",
+              "takeaway": "Use an identity to get a single trigonometric function, then solve as in Topic 3.10.",
+              "words": 137,
+              "foldedWords": 15,
+              "questionIds": [
+                "precalculus-3-12-p09",
+                "precalculus-3-12-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-13",
+          "code": "3.13",
+          "title": "Trigonometry and Polar Coordinates",
+          "sections": [
+            {
+              "id": "polar-coordinates",
+              "title": "3.13.A · Polar coordinates give a direction and a signed distance.",
+              "takeaway": "θ picks the line; the sign of r picks the direction along it.",
+              "words": 216,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-13-p01",
+                "precalculus-3-13-p05"
+              ]
+            },
+            {
+              "id": "converting-coordinates",
+              "title": "3.13.A · Converting between polar and rectangular coordinates.",
+              "takeaway": "x = r cos θ, y = r sin θ; r = √(x² + y²), θ = arctan(y/x), plus π when x < 0.",
+              "words": 191,
+              "foldedWords": 24,
+              "questionIds": [
+                "precalculus-3-13-p02",
+                "precalculus-3-13-p03",
+                "precalculus-3-13-p06",
+                "precalculus-3-13-p07",
+                "precalculus-3-13-p08",
+                "precalculus-3-13-p10"
+              ]
+            },
+            {
+              "id": "complex-numbers",
+              "title": "3.13.A · Complex numbers are points in the complex plane.",
+              "takeaway": "a + bi ↔ (a, b); (r, θ) ↔ (r cos θ) + i(r sin θ).",
+              "words": 123,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-3-13-p04",
+                "precalculus-3-13-p09"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-14",
+          "code": "3.14",
+          "title": "Polar Function Graphs",
+          "sections": [
+            {
+              "id": "polar-graphs",
+              "title": "3.14.A · Input is an angle; output is a signed radius.",
+              "takeaway": "Sweep the angle, set the signed distance, and use the r–θ graph to predict the shape.",
+              "words": 201,
+              "foldedWords": 16,
+              "questionIds": [
+                "precalculus-3-14-p01",
+                "precalculus-3-14-p02",
+                "precalculus-3-14-p03",
+                "precalculus-3-14-p05",
+                "precalculus-3-14-p06",
+                "precalculus-3-14-p08",
+                "precalculus-3-14-p09"
+              ]
+            },
+            {
+              "id": "restricting-the-domain",
+              "title": "3.14.A · Restrict the domain to draw part of a polar graph.",
+              "takeaway": "Pick θ-endpoints where r = 0 (or at the desired radius) to isolate a piece; negative r reflects through the origin.",
+              "words": 158,
+              "foldedWords": 21,
+              "questionIds": [
+                "precalculus-3-14-p04",
+                "precalculus-3-14-p07",
+                "precalculus-3-14-p10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precalculus-3-15",
+          "code": "3.15",
+          "title": "Rates of Change in Polar Functions",
+          "sections": [
+            {
+              "id": "increasing-and-decreasing-distance",
+              "title": "3.15.A · The sign of r and its direction of change decide the distance.",
+              "takeaway": "Same sign of r and its change: moving away. Opposite: moving closer.",
+              "words": 248,
+              "foldedWords": 12,
+              "questionIds": [
+                "precalculus-3-15-p01",
+                "precalculus-3-15-p02",
+                "precalculus-3-15-p05",
+                "precalculus-3-15-p08",
+                "precalculus-3-15-p09",
+                "precalculus-3-15-p10"
+              ]
+            },
+            {
+              "id": "polar-rates-of-change",
+              "title": "3.15.A · Average rate of change of r with respect to θ.",
+              "takeaway": "Δr/Δθ: change in signed radius per radian, useful for estimates inside the interval.",
+              "words": 222,
+              "foldedWords": 13,
+              "questionIds": [
+                "precalculus-3-15-p03",
+                "precalculus-3-15-p04",
+                "precalculus-3-15-p06",
+                "precalculus-3-15-p07"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

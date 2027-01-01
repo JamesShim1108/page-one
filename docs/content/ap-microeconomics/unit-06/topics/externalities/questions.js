@@ -177,4 +177,30 @@ export const bank = build("6.2", [
     "MSB is 50 − Q. Setting it equal to 10 + Q gives Q = 20.",
     "Add $10 to demand to find MSB.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "positive",
+    3,
+    "medium",
+    "Which policy would move a market with a positive externality toward the efficient output?",
+    [
+      ["A subsidy equal to the external benefit of each unit", null],
+      [
+        "A price floor above the market price",
+        "A higher price lowers the quantity that buyers want.",
+      ],
+      [
+        "A tax equal to the external benefit of each unit",
+        "A tax lowers output, which is already too low.",
+      ],
+      [
+        "A limit on how many units may be sold",
+        "A limit cannot raise output that is too low.",
+      ],
+    ],
+    "C",
+    "Output is too low because buyers ignore the benefit to others. A subsidy gives them a reason to buy more.",
+    "First decide whether the market makes too much or too little.",
+    { bookOnly: true },
+  ),
 ]);

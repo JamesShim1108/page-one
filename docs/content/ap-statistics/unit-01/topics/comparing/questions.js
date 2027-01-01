@@ -180,4 +180,33 @@ export const bank = build("1.9", [
     "1.5 standard deviations is 12 cm, so one is 8 cm. Then 40 − 2(8) = 24.",
     "Find the standard deviation first.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "same-statistic",
+    4,
+    "medium",
+    "Two bus companies recorded their trip times. Which sentence compares them properly?",
+    [
+      [
+        "The median time for Company A, 24 minutes, is greater than the median for Company B, 18 minutes.",
+        null,
+      ],
+      [
+        "Company A has a median of 24 minutes, and Company B has an IQR of 6 minutes, which is much smaller.",
+        "A center cannot be compared with a spread.",
+      ],
+      [
+        "Company A has a median of 24 minutes. Company B has a median of 18 minutes.",
+        "This lists two values but does not use a comparing word.",
+      ],
+      [
+        "The median time for Company A is greater than the mean time for Company B.",
+        "This compares two different statistics.",
+      ],
+    ],
+    "C",
+    "A comparison uses the same statistic for both groups and says which one is greater.",
+    "Look for the same statistic twice and a word such as “greater.”",
+    { bookOnly: true },
+  ),
 ]);

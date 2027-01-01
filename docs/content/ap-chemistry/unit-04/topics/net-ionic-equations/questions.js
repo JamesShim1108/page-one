@@ -154,4 +154,27 @@ export const bank = build("4.2", [
     "A weak acid ionizes only slightly, so it is written as a whole molecule. Na⁺ is the only spectator.",
     "Write each substance in the form that most of its particles have.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "charge",
+    5,
+    "medium",
+    "A student writes Zn(s) + Ag⁺(aq) → Zn²⁺(aq) + Ag(s). What is wrong with this equation?",
+    [
+      [
+        "Silver should form Ag²⁺.",
+        "Silver ions gain electrons here and become silver metal.",
+      ],
+      ["The atoms are not balanced.", "There is one zinc and one silver on each side."],
+      ["The total charge is 1+ on the left and 2+ on the right.", null],
+      [
+        "The total charge is not 0.",
+        "The charge does not have to be 0. It has to be the same on both sides.",
+      ],
+    ],
+    "B",
+    "The balanced equation is Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), with a charge of 2+ on both sides.",
+    "After the atoms, add up the charge on each side.",
+    { bookOnly: true },
+  ),
 ]);

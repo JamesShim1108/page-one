@@ -514,6 +514,36 @@
       ],
       "skillLabel": "Questions and methods",
       "skillCode": "3"
+    },
+    {
+      "id": "bio-1-4-b1",
+      "topicId": "bio-1-4",
+      "concept": "sugars",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A starch molecule is broken down completely by adding water. What is left?",
+      "choices": [
+        "Many molecules of cellulose",
+        "Many amino acids",
+        "Many molecules of glucose",
+        "One long strand of fructose"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Starch is a polymer of glucose. Hydrolysis breaks the covalent bonds between the monomers.",
+      "choiceExplanations": [
+        "Cellulose is another polysaccharide, not a monomer.",
+        "These come from proteins.",
+        "Starch is a polymer of glucose. Hydrolysis breaks the covalent bonds between the monomers.",
+        "Breaking a polymer down separates its monomers."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which monomer builds the polymer.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

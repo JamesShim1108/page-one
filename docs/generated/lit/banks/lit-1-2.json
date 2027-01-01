@@ -576,6 +576,36 @@
       ],
       "skillLabel": "Literary argument",
       "skillCode": "7"
+    },
+    {
+      "id": "lit-1-2-b1",
+      "topicId": "lit-1-2",
+      "concept": "time-and-place",
+      "difficulty": "medium",
+      "skill": "setting",
+      "prompt": "A story says, “In that town, a widow did not speak first at dinner.” Which part of the setting does this sentence reveal?",
+      "choices": [
+        "The time: when the dinner takes place",
+        "The place: what the dining room looks like",
+        "The society: what people there expect of a widow",
+        "The plot: what the widow does next"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Setting includes customs, such as who may speak and when.",
+      "choiceExplanations": [
+        "The sentence gives no date, season, or hour.",
+        "The sentence describes no room or object.",
+        "Setting includes customs, such as who may speak and when.",
+        "The sentence states a custom. It does not tell an event."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the sentence describes a place, a time, or a rule that people live by.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Setting",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

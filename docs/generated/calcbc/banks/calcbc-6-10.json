@@ -533,6 +533,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-6-10-b1",
+      "topicId": "calcbc-6-10",
+      "concept": "which",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "In which integral is the numerator the derivative of the denominator, so that no long division is needed?",
+      "choices": [
+        "∫ (x² + 3)/(x² + 1) dx",
+        "∫ (x³ + 1)/(x + 3) dx",
+        "∫ (2x + 1)/(x² + x + 3) dx",
+        "∫ (x² + x + 3)/(2x + 1) dx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The derivative of x² + x + 3 is 2x + 1, so the integral is ln|x² + x + 3| + C.",
+      "choiceExplanations": [
+        "The degrees are equal, so division comes first.",
+        "The numerator has the higher degree, so division comes first.",
+        "The derivative of x² + x + 3 is 2x + 1, so the integral is ln|x² + x + 3| + C.",
+        "This is reversed: the denominator is the derivative of the numerator."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Differentiate the bottom, and compare it with the top.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

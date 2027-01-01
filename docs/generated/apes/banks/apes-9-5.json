@@ -560,6 +560,36 @@
       ],
       "skillLabel": "Scientific experiments",
       "skillCode": "4"
+    },
+    {
+      "id": "apes-9-5-b1",
+      "topicId": "apes-9-5",
+      "concept": "effects",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How does the loss of sea ice harm polar bears most directly?",
+      "choices": [
+        "The water becomes too salty for them to drink safely.",
+        "The sea becomes too deep for light to reach them.",
+        "They lose the platform from which they hunt seals.",
+        "The soil becomes too dry for their food to grow."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Polar bears hunt and rest on sea ice, so less ice means less food.",
+      "choiceExplanations": [
+        "Melting ice makes seawater less salty, and bears get most of their water from food.",
+        "Light matters to producers such as seagrass.",
+        "Polar bears hunt and rest on sea ice, so less ice means less food.",
+        "Polar bears eat seals, not plants."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Name the habitat that is lost, and then the species that uses it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

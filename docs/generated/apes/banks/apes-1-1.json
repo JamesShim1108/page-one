@@ -512,6 +512,36 @@
       ],
       "skillLabel": "Text analysis",
       "skillCode": "3"
+    },
+    {
+      "id": "apes-1-1-b1",
+      "topicId": "apes-1-1",
+      "concept": "ecosystems",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "A scientist counts every plant, animal, fungus, and bacterium in a pond, but not its water or sunlight. What is the scientist studying?",
+      "choices": [
+        "An ecosystem",
+        "A population",
+        "A community",
+        "A biome"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A community is all the populations of different species in an area, without the nonliving parts.",
+      "choiceExplanations": [
+        "An ecosystem also includes the nonliving parts, such as water and sunlight.",
+        "A population is only one species.",
+        "A community is all the populations of different species in an area, without the nonliving parts.",
+        "A biome is a large region with a typical climate and typical organisms."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the nonliving parts are included.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

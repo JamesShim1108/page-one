@@ -464,6 +464,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-1-b1",
+      "topicId": "phys1-1-1",
+      "concept": "arrows",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "In a diagram, 1 cm stands for 5 m/s. Which velocity does an arrow 3 cm long that points up show?",
+      "choices": [
+        "15 m/s down",
+        "3 m/s up",
+        "15 m/s up",
+        "1.7 m/s up"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The length gives 3 × 5 = 15 m/s, and the tip gives the direction.",
+      "choiceExplanations": [
+        "The tip of the arrow shows the direction, and it points up.",
+        "This reads the length of the arrow without using the scale.",
+        "The length gives 3 × 5 = 15 m/s, and the tip gives the direction.",
+        "This divides 5 by 3. Each centimeter adds 5 m/s."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Use the scale for the size and the tip for the direction.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -203,4 +203,52 @@ export const bank = build("1.3", [
     "For a straight line, the average velocity is (12 + (−8))/2 = 2 m/s, and 2 × 4 = 8 m.",
     "Area below the axis counts as negative.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "dots",
+    1,
+    "easy",
+    "A motion diagram marks the position of a cart once every second, and the dots are evenly spaced. What can be concluded?",
+    [
+      ["The cart is at rest.", "All the dots would be in one place."],
+      ["The cart moves at a constant speed.", null],
+      [
+        "The cart slows down, because the gaps do not grow.",
+        "Gaps that shrink show slowing. Equal gaps show a steady speed.",
+      ],
+      [
+        "The cart has a constant acceleration that is not zero.",
+        "The gaps would grow or shrink steadily.",
+      ],
+    ],
+    "D",
+    "The cart covers equal distances in equal times.",
+    "Look at how the gaps change, not at the dots.",
+    { bookOnly: true },
+  ),
+  question(
+    "fall",
+    3,
+    "medium",
+    "A 2 kg stone and a 6 kg stone are dropped from the same height at the same time. Air resistance is negligible. Which one lands first?",
+    [
+      ["They land together, because their accelerations are equal.", null],
+      [
+        "The 6 kg stone, because its acceleration is 3 times as large",
+        "Every object in free fall has the same acceleration, about 10 m/s².",
+      ],
+      [
+        "The 6 kg stone, because gravity pulls it harder",
+        "The force is 3 times as large, but so is the mass that it has to accelerate.",
+      ],
+      [
+        "The 2 kg stone, because it has less inertia",
+        "It has less inertia, but the force on it is smaller in the same proportion.",
+      ],
+    ],
+    "C",
+    "In free fall, the acceleration does not depend on the mass.",
+    "Use a = F/m, and compare both the force and the mass.",
+    { bookOnly: true },
+  ),
 ]);

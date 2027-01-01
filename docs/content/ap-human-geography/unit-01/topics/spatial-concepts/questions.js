@@ -162,4 +162,30 @@ export const bank = build("1.4", [
     "Ideas can now move almost instantly, so distance matters less to them than to people or goods.",
     "One example can weaken a tendency without ending it.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "space-and-place",
+    1,
+    "medium",
+    "The same restaurants, chain stores, and parking lots stand at highway exits across a country. Which concept does this show?",
+    [
+      [
+        "Sense of place",
+        "This is the attachment that people feel to a place that is different from others.",
+      ],
+      [
+        "A dispersed pattern",
+        "This describes how far apart things are, not how much they look alike.",
+      ],
+      ["Placelessness", null],
+      [
+        "Distance decay",
+        "This is a weaker connection between places that are far apart.",
+      ],
+    ],
+    "A",
+    "When locations look the same everywhere, they lose what made them different.",
+    "Ask whether a traveler could tell one exit from another.",
+    { bookOnly: true },
+  ),
 ]);

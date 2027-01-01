@@ -564,6 +564,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "psych-2-5-b1",
+      "topicId": "psych-2-5",
+      "concept": "duration-and-capacity",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A student hears a 12-digit number once, cannot rehearse it, and remembers only the first few digits a moment later. Which limit does this show?",
+      "choices": [
+        "The short life of long-term memory",
+        "The small capacity of sensory memory",
+        "The limit of 12 items in working memory",
+        "The small capacity of short-term memory"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Short-term memory holds about 7 items, and fewer without chunking or rehearsal.",
+      "choiceExplanations": [
+        "Long-term memory can last a lifetime.",
+        "Sensory memory holds a great deal, but only for a moment.",
+        "Working memory holds only a few chunks.",
+        "Short-term memory holds about 7 items, and fewer without chunking or rehearsal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which store holds items for seconds and has room for only a few.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

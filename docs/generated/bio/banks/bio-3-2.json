@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Questions and methods",
       "skillCode": "3"
+    },
+    {
+      "id": "bio-3-2-b1",
+      "topicId": "bio-3-2",
+      "concept": "concentration",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "An enzyme works at its highest rate, and all its active sites are full. What happens to the rate if more substrate is added?",
+      "choices": [
+        "It falls to zero, because the enzyme is used up.",
+        "It doubles, because there is more to react.",
+        "It stays about the same.",
+        "It falls, because the substrate blocks the enzyme."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The enzyme is saturated, so only more enzyme could raise the rate.",
+      "choiceExplanations": [
+        "Enzymes are not used up by the reaction.",
+        "No active site is free to use the extra substrate.",
+        "The enzyme is saturated, so only more enzyme could raise the rate.",
+        "Extra substrate waits for a free site. It is not an inhibitor."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Count the free active sites.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

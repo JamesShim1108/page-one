@@ -660,6 +660,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "micro-6-4-b1",
+      "topicId": "micro-6-4",
+      "concept": "antitrust",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "The two largest grocery chains in a region want to merge. Why might the government block the merger?",
+      "choices": [
+        "Antitrust laws forbid all mergers.",
+        "The new firm would have less market power than each chain has now.",
+        "A merger always raises average total cost.",
+        "The new firm could have enough market power to raise prices."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Antitrust laws protect competition. Fewer large rivals make higher prices easier.",
+      "choiceExplanations": [
+        "Most mergers are allowed. The concern is a loss of competition.",
+        "Joining two rivals increases market power.",
+        "A merger can lower costs. The concern is higher prices for buyers.",
+        "Antitrust laws protect competition. Fewer large rivals make higher prices easier."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what happens to competition after the merger.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

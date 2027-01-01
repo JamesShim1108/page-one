@@ -538,6 +538,36 @@
       ],
       "skillLabel": "Spatial relationships",
       "skillCode": "2"
+    },
+    {
+      "id": "hug-2-2-b1",
+      "topicId": "hug-2-2",
+      "concept": "both-ways",
+      "difficulty": "medium",
+      "skill": "data-analysis",
+      "prompt": "Country A has 90 million people and uses 900 units of energy. Country B has 10 million people and uses 300 units. Which statement is true?",
+      "choices": [
+        "Country A uses more in total, and Country B uses more per person.",
+        "Country A uses more in total and more per person.",
+        "Country B uses more in total and more per person.",
+        "Both countries use the same amount per person."
+      ],
+      "correctAnswer": 0,
+      "explanation": "900 ÷ 90 = 10, and 300 ÷ 10 = 30 units per million people.",
+      "choiceExplanations": [
+        "900 ÷ 90 = 10, and 300 ÷ 10 = 30 units per million people.",
+        "Country A uses 10 units per million people, and Country B uses 30.",
+        "300 is less than 900, so Country A has the greater total.",
+        "Divide each total by the population: the results are 10 and 30."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Separate the total from the amount for each person.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Data analysis",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

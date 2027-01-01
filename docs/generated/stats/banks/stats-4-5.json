@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-4-5-b1",
+      "topicId": "stats-4-5",
+      "concept": "decision",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A test gives a p-value of 0.08, and α = 0.05. Which conclusion is correct?",
+      "choices": [
+        "Reject H₀, because 0.08 is greater than 0.05 and so significant.",
+        "Reject Hₐ. The test shows that it is false.",
+        "Accept H₀. The test shows that it is true.",
+        "Fail to reject H₀. There is not convincing evidence for Hₐ."
+      ],
+      "correctAnswer": 3,
+      "explanation": "0.08 is greater than 0.05, so the evidence is not strong enough to reject H₀.",
+      "choiceExplanations": [
+        "H₀ is rejected when the p-value is at most α.",
+        "The decision is always about H₀.",
+        "A large p-value does not prove H₀.",
+        "0.08 is greater than 0.05, so the evidence is not strong enough to reject H₀."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Compare the p-value with α, and never accept H₀.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

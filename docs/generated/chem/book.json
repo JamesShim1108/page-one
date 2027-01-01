@@ -1,0 +1,3562 @@
+{
+  "schemaVersion": 1,
+  "courseId": "chem",
+  "words": 20129,
+  "sections": 234,
+  "units": [
+    {
+      "id": "chem-1",
+      "number": 1,
+      "title": "Atomic Structure and Properties",
+      "topics": [
+        {
+          "id": "chem-1-1",
+          "code": "1.1",
+          "title": "Moles and Molar Mass",
+          "sections": [
+            {
+              "id": "counting-by-weighing",
+              "title": "Count by weighing.",
+              "takeaway": "Average atomic mass in amu and molar mass in grams per mole are the same number.",
+              "words": 141,
+              "foldedWords": 16,
+              "questionIds": [
+                "chem-1-1-q02",
+                "chem-1-1-q06"
+              ]
+            },
+            {
+              "id": "road-map",
+              "title": "Moles are the bridge.",
+              "takeaway": "Grams ↔ moles uses molar mass. Moles ↔ particles uses Avogadro’s number.",
+              "words": 104,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-1-1-q01",
+                "chem-1-1-q03",
+                "chem-1-1-q04",
+                "chem-1-1-q08"
+              ]
+            },
+            {
+              "id": "check-the-size",
+              "title": "Check whether the answer makes sense.",
+              "takeaway": "At equal mass, lighter particles means more particles.",
+              "words": 82,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-1-1-q05",
+                "chem-1-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-2",
+          "code": "1.2",
+          "title": "Mass Spectra of Elements",
+          "sections": [
+            {
+              "id": "reading-a-spectrum",
+              "title": "Each peak is one isotope.",
+              "takeaway": "Position tells you the isotope’s mass. Height tells you its share of the sample.",
+              "words": 122,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-1-2-q01",
+                "chem-1-2-q04",
+                "chem-1-2-q08"
+              ]
+            },
+            {
+              "id": "weighted-average",
+              "title": "The average is weighted.",
+              "takeaway": "Average atomic mass = the sum of (mass × fractional abundance).",
+              "words": 101,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-1-2-q02",
+                "chem-1-2-q03",
+                "chem-1-2-q06",
+                "chem-1-2-q07"
+              ]
+            },
+            {
+              "id": "identify-the-element",
+              "title": "Use the average to identify an element.",
+              "takeaway": "Average the peaks, and then look for that mass on the periodic table.",
+              "words": 74,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-1-2-q05",
+                "chem-1-2-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-3",
+          "code": "1.3",
+          "title": "Elemental Composition of Pure Substances",
+          "sections": [
+            {
+              "id": "definite-proportions",
+              "title": "Pure means a fixed ratio.",
+              "takeaway": "A compound’s percent composition is the same in every pure sample of any size.",
+              "words": 95,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-1-3-q01",
+                "chem-1-3-q05",
+                "chem-1-3-q06"
+              ]
+            },
+            {
+              "id": "empirical-formula",
+              "title": "From masses to a formula.",
+              "takeaway": "Grams to moles, divide by the smallest, and multiply if a ratio is not whole.",
+              "words": 109,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-1-3-q03",
+                "chem-1-3-q04",
+                "chem-1-3-q08"
+              ]
+            },
+            {
+              "id": "molecular-formula",
+              "title": "Empirical and molecular formulas can differ.",
+              "takeaway": "Molar mass divided by empirical formula mass tells you how many times to repeat the empirical formula.",
+              "words": 89,
+              "foldedWords": 17,
+              "questionIds": [
+                "chem-1-3-q02",
+                "chem-1-3-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-4",
+          "code": "1.4",
+          "title": "Composition of Mixtures",
+          "sections": [
+            {
+              "id": "mixtures-vary",
+              "title": "Mixtures can have any proportions.",
+              "takeaway": "Ask how many kinds of particles there are, not how many elements.",
+              "words": 77,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-1-4-q01",
+                "chem-1-4-q02"
+              ]
+            },
+            {
+              "id": "purity",
+              "title": "Elemental analysis reveals purity.",
+              "takeaway": "Mass of the compound = mass of the element ÷ its fraction in the pure compound.",
+              "words": 79,
+              "foldedWords": 16,
+              "questionIds": [
+                "chem-1-4-q03",
+                "chem-1-4-q06",
+                "chem-1-4-q08"
+              ]
+            },
+            {
+              "id": "between-two-values",
+              "title": "A mixture of two compounds falls between them.",
+              "takeaway": "The percentage in a mixture lies between those of its parts, and closer to the larger part.",
+              "words": 100,
+              "foldedWords": 17,
+              "questionIds": [
+                "chem-1-4-q04",
+                "chem-1-4-q05",
+                "chem-1-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-5",
+          "code": "1.5",
+          "title": "Atomic Structure and Electron Configuration",
+          "sections": [
+            {
+              "id": "coulombs-law",
+              "title": "Coulomb’s law runs the atom.",
+              "takeaway": "More protons pull harder. Distance and shielding weaken the pull.",
+              "words": 130,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-1-5-q03",
+                "chem-1-5-q06",
+                "chem-1-5-q08"
+              ]
+            },
+            {
+              "id": "shells-and-subshells",
+              "title": "Electrons fill shells and subshells.",
+              "takeaway": "Fill from the lowest energy up, and check that the superscripts add to the number of electrons.",
+              "words": 116,
+              "foldedWords": 17,
+              "questionIds": [
+                "chem-1-5-q01",
+                "chem-1-5-q07"
+              ]
+            },
+            {
+              "id": "ions",
+              "title": "Ions gain or lose outer electrons.",
+              "takeaway": "Remove electrons from the highest shell first, so 4s goes before 3d.",
+              "words": 106,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-1-5-q02",
+                "chem-1-5-q04",
+                "chem-1-5-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-6",
+          "code": "1.6",
+          "title": "Photoelectron Spectroscopy",
+          "sections": [
+            {
+              "id": "how-it-works",
+              "title": "Energy in, electron out.",
+              "takeaway": "Binding energy is the energy needed to remove an electron. Tighter hold, higher binding energy.",
+              "words": 85,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-1-6-q02",
+                "chem-1-6-q08"
+              ]
+            },
+            {
+              "id": "reading-pes",
+              "title": "Position is energy, and height is number.",
+              "takeaway": "Read the heights from left to right to get the electron configuration.",
+              "words": 116,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-1-6-q01",
+                "chem-1-6-q03",
+                "chem-1-6-q04"
+              ]
+            },
+            {
+              "id": "comparing-elements",
+              "title": "More protons shift every peak.",
+              "takeaway": "Same subshell, more protons: the peak moves to higher binding energy.",
+              "words": 82,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-1-6-q05",
+                "chem-1-6-q06",
+                "chem-1-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-7",
+          "code": "1.7",
+          "title": "Periodic Trends",
+          "sections": [
+            {
+              "id": "two-questions",
+              "title": "Two questions explain every trend.",
+              "takeaway": "Across: more protons, same shell, stronger pull. Down: more shells, weaker pull.",
+              "words": 99,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-1-7-q02",
+                "chem-1-7-b1"
+              ]
+            },
+            {
+              "id": "atomic-size",
+              "title": "Atoms and ions change size.",
+              "takeaway": "Stronger attraction means smaller. Cations shrink, and anions grow.",
+              "words": 103,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-1-7-q01",
+                "chem-1-7-q04",
+                "chem-1-7-q06"
+              ]
+            },
+            {
+              "id": "ionization-energy",
+              "title": "Ionization energy shows how tightly electrons are held.",
+              "takeaway": "A big jump between ionization energies marks the step from valence electrons to core electrons.",
+              "words": 133,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-1-7-q03",
+                "chem-1-7-q05",
+                "chem-1-7-q07"
+              ]
+            },
+            {
+              "id": "electronegativity",
+              "title": "Electronegativity and electron affinity follow the same logic.",
+              "takeaway": "Name the charge, the distance or shielding, and the result for the attraction.",
+              "words": 102,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-1-7-b2",
+                "chem-1-7-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1-8",
+          "code": "1.8",
+          "title": "Valence Electrons and Ionic Compounds",
+          "sections": [
+            {
+              "id": "predicting-ions",
+              "title": "Position predicts charge.",
+              "takeaway": "Metals lose all their valence electrons, and nonmetals gain enough to fill the shell.",
+              "words": 93,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-1-8-q02",
+                "chem-1-8-q06",
+                "chem-1-8-q07"
+              ]
+            },
+            {
+              "id": "ionic-formulas",
+              "title": "Charges must balance.",
+              "takeaway": "Choose the smallest whole numbers of ions that make the total charge zero.",
+              "words": 66,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-1-8-q01",
+                "chem-1-8-q03",
+                "chem-1-8-q08"
+              ]
+            },
+            {
+              "id": "reactivity",
+              "title": "Attraction explains reactivity.",
+              "takeaway": "Down a group, metals become more reactive and halogens less, for the same reason: weaker attraction.",
+              "words": 104,
+              "foldedWords": 16,
+              "questionIds": [
+                "chem-1-8-q04",
+                "chem-1-8-q05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-2",
+      "number": 2,
+      "title": "Compound Structure and Properties",
+      "topics": [
+        {
+          "id": "chem-2-1",
+          "code": "2.1",
+          "title": "Types of Chemical Bonds",
+          "sections": [
+            {
+              "id": "electronegativity",
+              "title": "Electronegativity is the pull on shared electrons.",
+              "takeaway": "Up and to the right means more electronegative.",
+              "words": 121,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-2-1-q02",
+                "chem-2-1-q03"
+              ]
+            },
+            {
+              "id": "sharing",
+              "title": "From equal sharing to transfer.",
+              "takeaway": "Compare the pull of the two atoms. Equal is nonpolar, unequal is polar, and a transfer is ionic.",
+              "words": 147,
+              "foldedWords": 18,
+              "questionIds": [
+                "chem-2-1-q01",
+                "chem-2-1-q04",
+                "chem-2-1-q06",
+                "chem-2-1-q07"
+              ]
+            },
+            {
+              "id": "metallic",
+              "title": "Metals share with everyone.",
+              "takeaway": "In a metal, the valence electrons are delocalized.",
+              "words": 65,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-2-1-q05",
+                "chem-2-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-2",
+          "code": "2.2",
+          "title": "Intramolecular Force and Potential Energy",
+          "sections": [
+            {
+              "id": "the-curve",
+              "title": "Read the curve from right to left.",
+              "takeaway": "The lowest point gives the bond length across and the bond energy down.",
+              "words": 134,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-2-2-q01",
+                "chem-2-2-q02",
+                "chem-2-2-q05",
+                "chem-2-2-q08"
+              ]
+            },
+            {
+              "id": "covalent-bonds",
+              "title": "Atomic size and bond order set the length.",
+              "takeaway": "Higher bond order: shorter and stronger. Larger atoms: longer, and usually weaker.",
+              "words": 105,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-2-2-q03",
+                "chem-2-2-q04",
+                "chem-2-2-q07"
+              ]
+            },
+            {
+              "id": "ionic-attraction",
+              "title": "For ions, use Coulomb’s law.",
+              "takeaway": "Greater charge or smaller ions: stronger attraction. Check charge first.",
+              "words": 53,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-2-2-q06",
+                "chem-2-2-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-3",
+          "code": "2.3",
+          "title": "Structure of Ionic Solids",
+          "sections": [
+            {
+              "id": "the-lattice",
+              "title": "Opposites next to each other, in all directions.",
+              "takeaway": "Alternate the charges, match the ratio, and draw the sizes correctly.",
+              "words": 113,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-2-3-q01",
+                "chem-2-3-q05",
+                "chem-2-3-q07"
+              ]
+            },
+            {
+              "id": "properties",
+              "title": "Structure explains properties.",
+              "takeaway": "Hard, brittle, high melting, and conducting only when the ions can move.",
+              "words": 129,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-2-3-q02",
+                "chem-2-3-q03",
+                "chem-2-3-q04",
+                "chem-2-3-q06",
+                "chem-2-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-4",
+          "code": "2.4",
+          "title": "Structure of Metals and Alloys",
+          "sections": [
+            {
+              "id": "electron-sea",
+              "title": "Positive ions in a sea of electrons.",
+              "takeaway": "Mobile electrons explain why metals conduct and bend.",
+              "words": 103,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-2-4-q01",
+                "chem-2-4-q02",
+                "chem-2-4-q06",
+                "chem-2-4-q07"
+              ]
+            },
+            {
+              "id": "alloys",
+              "title": "Alloys: in the gaps, or in place.",
+              "takeaway": "Much smaller atoms fill gaps. Atoms of similar size take the place of others.",
+              "words": 113,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-2-4-q03",
+                "chem-2-4-q04",
+                "chem-2-4-q05",
+                "chem-2-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-5",
+          "code": "2.5",
+          "title": "Lewis Diagrams",
+          "sections": [
+            {
+              "id": "the-method",
+              "title": "Count, connect, complete, check.",
+              "takeaway": "Bonds and lone pairs must add up to the valence electrons that you counted.",
+              "words": 87,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-2-5-q01",
+                "chem-2-5-q02",
+                "chem-2-5-q03",
+                "chem-2-5-q04",
+                "chem-2-5-q07"
+              ]
+            },
+            {
+              "id": "exceptions",
+              "title": "Some atoms do not follow the octet rule.",
+              "takeaway": "Boron can have six, period 3 can go past eight, and period 2 never does.",
+              "words": 81,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-2-5-q05",
+                "chem-2-5-q06",
+                "chem-2-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-6",
+          "code": "2.6",
+          "title": "Resonance and Formal Charge",
+          "sections": [
+            {
+              "id": "resonance",
+              "title": "Equivalent diagrams: resonance.",
+              "takeaway": "Bonds in a resonance hybrid are identical, with a fractional bond order.",
+              "words": 116,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-2-6-q01",
+                "chem-2-6-q03",
+                "chem-2-6-q07"
+              ]
+            },
+            {
+              "id": "formal-charge",
+              "title": "Different diagrams: formal charge.",
+              "takeaway": "Valence − dots − lines. Choose the diagram whose values are closest to 0.",
+              "words": 140,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-2-6-q02",
+                "chem-2-6-q04",
+                "chem-2-6-q05",
+                "chem-2-6-q06"
+              ]
+            },
+            {
+              "id": "limits",
+              "title": "The model has limits.",
+              "takeaway": "An odd number of electrons is a sign that the Lewis model is only approximate.",
+              "words": 38,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-2-6-b1",
+                "chem-2-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-2-7",
+          "code": "2.7",
+          "title": "VSEPR and Hybridization",
+          "sections": [
+            {
+              "id": "shapes",
+              "title": "Count the regions around the center.",
+              "takeaway": "Domains set the arrangement. Lone pairs are counted but not named in the shape.",
+              "words": 172,
+              "foldedWords": 14,
+              "questionIds": [
+                "chem-2-7-q01",
+                "chem-2-7-q02",
+                "chem-2-7-q04",
+                "chem-2-7-q07"
+              ]
+            },
+            {
+              "id": "polarity",
+              "title": "Do the bond dipoles cancel?",
+              "takeaway": "Polar bonds in an uneven arrangement make a polar molecule.",
+              "words": 48,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-2-7-q03",
+                "chem-2-7-q08"
+              ]
+            },
+            {
+              "id": "hybridization",
+              "title": "Hybridization, sigma, and pi.",
+              "takeaway": "Every bond has one sigma. Double and triple bonds add pi bonds.",
+              "words": 144,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-2-7-q05",
+                "chem-2-7-q06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-3",
+      "number": 3,
+      "title": "Properties of Substances and Mixtures",
+      "topics": [
+        {
+          "id": "chem-3-1",
+          "code": "3.1",
+          "title": "Intermolecular and Interparticle Forces",
+          "sections": [
+            {
+              "id": "dispersion",
+              "title": "Every molecule has London dispersion forces.",
+              "takeaway": "More electrons and more contact mean stronger dispersion forces.",
+              "words": 148,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-1-q01",
+                "chem-3-1-q03",
+                "chem-3-1-q05"
+              ]
+            },
+            {
+              "id": "dipoles",
+              "title": "Polar molecules and ions add more.",
+              "takeaway": "Hydrogen bonding needs H on N, O, or F.",
+              "words": 202,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-1-q02",
+                "chem-3-1-q04",
+                "chem-3-1-q08"
+              ]
+            },
+            {
+              "id": "comparing",
+              "title": "Compare two substances.",
+              "takeaway": "Same size: compare types of force. Different sizes: dispersion may decide.",
+              "words": 78,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-3-1-q06",
+                "chem-3-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-2",
+          "code": "3.2",
+          "title": "Properties of Solids",
+          "sections": [
+            {
+              "id": "forces-and-properties",
+              "title": "Strong attractions, high boiling point.",
+              "takeaway": "Stronger forces: higher boiling point, lower vapor pressure.",
+              "words": 115,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-3-2-q01",
+                "chem-3-2-q06"
+              ]
+            },
+            {
+              "id": "four-kinds",
+              "title": "Four kinds of solids.",
+              "takeaway": "Check two things: the melting point, and when it conducts.",
+              "words": 162,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-3-2-q02",
+                "chem-3-2-q03",
+                "chem-3-2-q04",
+                "chem-3-2-q05",
+                "chem-3-2-q07",
+                "chem-3-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-3",
+          "code": "3.3",
+          "title": "Solids, Liquids, and Gases",
+          "sections": [
+            {
+              "id": "three-phases",
+              "title": "Spacing, order, and motion.",
+              "takeaway": "Solids and liquids: touching. Gases: far apart.",
+              "words": 92,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-3-3-q01",
+                "chem-3-3-q02",
+                "chem-3-3-q03",
+                "chem-3-3-q06"
+              ]
+            },
+            {
+              "id": "molar-volume",
+              "title": "Melting changes volume very little.",
+              "takeaway": "The big jump in volume comes with boiling and not with melting.",
+              "words": 135,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-3-3-q04",
+                "chem-3-3-q05",
+                "chem-3-3-q07",
+                "chem-3-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-4",
+          "code": "3.4",
+          "title": "Ideal Gas Law",
+          "sections": [
+            {
+              "id": "the-law",
+              "title": "PV = nRT, in kelvins.",
+              "takeaway": "Always change to kelvins first.",
+              "words": 78,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-3-4-q03",
+                "chem-3-4-q04"
+              ]
+            },
+            {
+              "id": "relationships",
+              "title": "See what happens when one thing changes.",
+              "takeaway": "P and V are inverse. P and T, V and T, and P and n go together.",
+              "words": 58,
+              "foldedWords": 17,
+              "questionIds": [
+                "chem-3-4-q01",
+                "chem-3-4-q06",
+                "chem-3-4-q07"
+              ]
+            },
+            {
+              "id": "mixtures",
+              "title": "Each gas in a mixture acts alone.",
+              "takeaway": "Share of the moles = share of the pressure.",
+              "words": 135,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-4-q02",
+                "chem-3-4-q05",
+                "chem-3-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-5",
+          "code": "3.5",
+          "title": "Kinetic Molecular Theory",
+          "sections": [
+            {
+              "id": "the-theory",
+              "title": "Four ideas about an ideal gas.",
+              "takeaway": "Pressure depends on how often and how hard particles hit the walls.",
+              "words": 84,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-3-5-q02",
+                "chem-3-5-q05"
+              ]
+            },
+            {
+              "id": "energy-and-speed",
+              "title": "Same temperature, same energy, different speeds.",
+              "takeaway": "Temperature sets the average energy. Mass then sets the speed.",
+              "words": 89,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-3-5-q01",
+                "chem-3-5-q03",
+                "chem-3-5-q06",
+                "chem-3-5-q07"
+              ]
+            },
+            {
+              "id": "the-distribution",
+              "title": "The Maxwell-Boltzmann distribution.",
+              "takeaway": "Hotter or lighter: lower, wider, and farther right. The area stays the same.",
+              "words": 93,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-3-5-q04",
+                "chem-3-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-6",
+          "code": "3.6",
+          "title": "Deviation from Ideal Gas Law",
+          "sections": [
+            {
+              "id": "two-reasons",
+              "title": "Two things that the ideal model leaves out.",
+              "takeaway": "Cold: attractions, pressure too low. Very high pressure: particle volume, pressure too high.",
+              "words": 175,
+              "foldedWords": 13,
+              "questionIds": [
+                "chem-3-6-q02",
+                "chem-3-6-q04",
+                "chem-3-6-q05",
+                "chem-3-6-q06",
+                "chem-3-6-q08"
+              ]
+            },
+            {
+              "id": "most-ideal",
+              "title": "Which gas is closest to ideal?",
+              "takeaway": "Most ideal: hot, low pressure, and weak forces.",
+              "words": 82,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-3-6-q01",
+                "chem-3-6-q03",
+                "chem-3-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-7",
+          "code": "3.7",
+          "title": "Solutions and Mixtures",
+          "sections": [
+            {
+              "id": "what-is-a-solution",
+              "title": "The same all the way through.",
+              "takeaway": "M = moles of solute ÷ liters of solution.",
+              "words": 120,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-7-q01",
+                "chem-3-7-q03"
+              ]
+            },
+            {
+              "id": "making-one",
+              "title": "Make a solution from a solid.",
+              "takeaway": "Dissolve first, and then fill to the mark.",
+              "words": 53,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-3-7-q05",
+                "chem-3-7-q06"
+              ]
+            },
+            {
+              "id": "ions-and-dilution",
+              "title": "Count ions, and dilute.",
+              "takeaway": "Dilution changes the volume and not the moles.",
+              "words": 136,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-3-7-q02",
+                "chem-3-7-q04",
+                "chem-3-7-q07",
+                "chem-3-7-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-8",
+          "code": "3.8",
+          "title": "Representations of Solutions",
+          "sections": [
+            {
+              "id": "show-the-ions",
+              "title": "Ions, whole molecules, and counting.",
+              "takeaway": "Ionic: separate, charged, and in the right ratio. Molecular: whole.",
+              "words": 105,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-3-8-q01",
+                "chem-3-8-q03",
+                "chem-3-8-q04",
+                "chem-3-8-q05",
+                "chem-3-8-q08"
+              ]
+            },
+            {
+              "id": "face-the-right-way",
+              "title": "Water turns to face an ion.",
+              "takeaway": "Oxygen faces cations. Hydrogen faces anions.",
+              "words": 68,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-3-8-q02",
+                "chem-3-8-q06",
+                "chem-3-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-9",
+          "code": "3.9",
+          "title": "Separation of Solutions and Mixtures",
+          "sections": [
+            {
+              "id": "chromatography",
+              "title": "Chromatography: a race between two attractions.",
+              "takeaway": "Like attracts like. Prefers the mobile phase: travels far, high Rf.",
+              "words": 160,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-3-9-q01",
+                "chem-3-9-q04",
+                "chem-3-9-q05",
+                "chem-3-9-q07",
+                "chem-3-9-q08"
+              ]
+            },
+            {
+              "id": "distillation",
+              "title": "Distillation: boil the weaker one off first.",
+              "takeaway": "Weaker forces, higher vapor pressure, boils off first.",
+              "words": 114,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-3-9-q02",
+                "chem-3-9-q03",
+                "chem-3-9-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-10",
+          "code": "3.10",
+          "title": "Solubility",
+          "sections": [
+            {
+              "id": "like-dissolves-like",
+              "title": "Like dissolves like, and why.",
+              "takeaway": "Compare the forces that are broken with the forces that form.",
+              "words": 148,
+              "foldedWords": 11,
+              "questionIds": [
+                "chem-3-10-q01",
+                "chem-3-10-q02",
+                "chem-3-10-q03",
+                "chem-3-10-q04",
+                "chem-3-10-q08"
+              ]
+            },
+            {
+              "id": "two-ended",
+              "title": "Molecules with two kinds of parts.",
+              "takeaway": "More O–H groups: more soluble in water. Longer carbon chain: less soluble.",
+              "words": 131,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-3-10-q05",
+                "chem-3-10-q06",
+                "chem-3-10-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-11",
+          "code": "3.11",
+          "title": "Spectroscopy and the Electromagnetic Spectrum",
+          "sections": [
+            {
+              "id": "three-regions",
+              "title": "Turn, vibrate, or move an electron.",
+              "takeaway": "Microwave: rotation. Infrared: vibration. UV-visible: electrons.",
+              "words": 93,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-3-11-q01",
+                "chem-3-11-q02",
+                "chem-3-11-q03",
+                "chem-3-11-q04",
+                "chem-3-11-q07"
+              ]
+            },
+            {
+              "id": "using-spectra",
+              "title": "Choose the right tool.",
+              "takeaway": "IR: which bonds are there. UV-visible: how much is there.",
+              "words": 91,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-3-11-q05",
+                "chem-3-11-q06",
+                "chem-3-11-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-12",
+          "code": "3.12",
+          "title": "Properties of Photons",
+          "sections": [
+            {
+              "id": "two-equations",
+              "title": "Two equations connect three quantities.",
+              "takeaway": "Short wavelength, high frequency, high energy.",
+              "words": 152,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-3-12-q01",
+                "chem-3-12-q02",
+                "chem-3-12-q04",
+                "chem-3-12-q05",
+                "chem-3-12-q07"
+              ]
+            },
+            {
+              "id": "transitions",
+              "title": "A photon matches a gap.",
+              "takeaway": "Energy of the photon = size of the gap.",
+              "words": 98,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-12-q03",
+                "chem-3-12-q06",
+                "chem-3-12-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-3-13",
+          "code": "3.13",
+          "title": "Beer-Lambert Law",
+          "sections": [
+            {
+              "id": "the-law",
+              "title": "A = εbc.",
+              "takeaway": "A is proportional to ε, to b, and to c.",
+              "words": 101,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-3-13-q01",
+                "chem-3-13-q03",
+                "chem-3-13-q05",
+                "chem-3-13-q08"
+              ]
+            },
+            {
+              "id": "calibration",
+              "title": "Use a calibration curve.",
+              "takeaway": "Same wavelength, same container: absorbance depends only on concentration.",
+              "words": 96,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-3-13-q02",
+                "chem-3-13-q04",
+                "chem-3-13-q06",
+                "chem-3-13-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-4",
+      "number": 4,
+      "title": "Chemical Reactions",
+      "topics": [
+        {
+          "id": "chem-4-1",
+          "code": "4.1",
+          "title": "Introduction for Reactions",
+          "sections": [
+            {
+              "id": "two-changes",
+              "title": "Same substance, or a new one?",
+              "takeaway": "Physical: same substances. Chemical: new substances.",
+              "words": 80,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-1-q01",
+                "chem-4-1-q05",
+                "chem-4-1-q07"
+              ]
+            },
+            {
+              "id": "the-clues",
+              "title": "Four clues, and how each one can fool you.",
+              "takeaway": "A clue suggests a reaction. A new substance proves it.",
+              "words": 147,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-4-1-q02",
+                "chem-4-1-q03",
+                "chem-4-1-q04",
+                "chem-4-1-q06",
+                "chem-4-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-2",
+          "code": "4.2",
+          "title": "Net Ionic Equations",
+          "sections": [
+            {
+              "id": "balancing",
+              "title": "Count atoms on both sides.",
+              "takeaway": "Change coefficients and not subscripts.",
+              "words": 92,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-4-2-q01",
+                "chem-4-2-q07"
+              ]
+            },
+            {
+              "id": "three-equations",
+              "title": "One reaction, three equations.",
+              "takeaway": "Split dissolved salts, strong acids, and strong bases. Keep solids, liquids, gases, and weak acids whole.",
+              "words": 109,
+              "foldedWords": 16,
+              "questionIds": [
+                "chem-4-2-q02",
+                "chem-4-2-q03",
+                "chem-4-2-q04",
+                "chem-4-2-q05",
+                "chem-4-2-q08"
+              ]
+            },
+            {
+              "id": "charge",
+              "title": "Check the charge, too.",
+              "takeaway": "Atoms balance, and charge balances. Check both.",
+              "words": 89,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-4-2-q06",
+                "chem-4-2-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-3",
+          "code": "4.3",
+          "title": "Representations of Reactions",
+          "sections": [
+            {
+              "id": "reading-a-diagram",
+              "title": "Count molecules, and then count atoms.",
+              "takeaway": "Atoms are conserved. Molecules are not.",
+              "words": 84,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-3-q01",
+                "chem-4-3-q04",
+                "chem-4-3-q06",
+                "chem-4-3-q08"
+              ]
+            },
+            {
+              "id": "drawing-one",
+              "title": "Draw the “after” box.",
+              "takeaway": "Product, leftovers, and an atom count. A complete drawing has all three.",
+              "words": 70,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-4-3-q02",
+                "chem-4-3-q03",
+                "chem-4-3-q05",
+                "chem-4-3-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-4",
+          "code": "4.4",
+          "title": "Physical and Chemical Changes",
+          "sections": [
+            {
+              "id": "bonds-or-forces",
+              "title": "Inside the molecule, or between molecules?",
+              "takeaway": "Bonds broken or formed: chemical. Only forces between particles: physical.",
+              "words": 134,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-4-4-q01",
+                "chem-4-4-q02",
+                "chem-4-4-q04",
+                "chem-4-4-q05",
+                "chem-4-4-q06"
+              ]
+            },
+            {
+              "id": "dissolving",
+              "title": "Dissolving a salt: a case for both sides.",
+              "takeaway": "For a dissolving salt, choose a side and support it with bonds or with substances.",
+              "words": 130,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-4-4-q03",
+                "chem-4-4-q07",
+                "chem-4-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-5",
+          "code": "4.5",
+          "title": "Stoichiometry",
+          "sections": [
+            {
+              "id": "through-moles",
+              "title": "All roads go through moles.",
+              "takeaway": "Given → moles → ratio → moles → answer.",
+              "words": 122,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-4-5-q01",
+                "chem-4-5-q04",
+                "chem-4-5-q06",
+                "chem-4-5-q07"
+              ]
+            },
+            {
+              "id": "limiting",
+              "title": "Which one runs out?",
+              "takeaway": "Find the product from each reactant. The smaller amount wins.",
+              "words": 139,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-4-5-q02",
+                "chem-4-5-q05"
+              ]
+            },
+            {
+              "id": "yield",
+              "title": "What you expected, and what you got.",
+              "takeaway": "Percent yield = actual ÷ theoretical × 100%.",
+              "words": 99,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-4-5-q03",
+                "chem-4-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-6",
+          "code": "4.6",
+          "title": "Introduction to Titration",
+          "sections": [
+            {
+              "id": "the-idea",
+              "title": "Known meets unknown.",
+              "takeaway": "Equivalence point: the moles match. Endpoint: the color changes.",
+              "words": 142,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-4-6-q01",
+                "chem-4-6-q02",
+                "chem-4-6-q07"
+              ]
+            },
+            {
+              "id": "the-calculation",
+              "title": "From volume to concentration.",
+              "takeaway": "M × L of the titrant → mole ratio → divide by liters of the analyte.",
+              "words": 79,
+              "foldedWords": 16,
+              "questionIds": [
+                "chem-4-6-q03",
+                "chem-4-6-q04",
+                "chem-4-6-q05",
+                "chem-4-6-q06",
+                "chem-4-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-7",
+          "code": "4.7",
+          "title": "Types of Chemical Reactions",
+          "sections": [
+            {
+              "id": "three-kinds",
+              "title": "What is transferred?",
+              "takeaway": "Protons, electrons, or a solid.",
+              "words": 108,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-4-7-q01",
+                "chem-4-7-q04",
+                "chem-4-7-q08"
+              ]
+            },
+            {
+              "id": "oxidation-numbers",
+              "title": "Track electrons with oxidation numbers.",
+              "takeaway": "Number goes up: oxidized. Number goes down: reduced.",
+              "words": 191,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-4-7-q02",
+                "chem-4-7-q03",
+                "chem-4-7-q05",
+                "chem-4-7-q07"
+              ]
+            },
+            {
+              "id": "solubility",
+              "title": "Which salts to know.",
+              "takeaway": "Na⁺, K⁺, NH₄⁺, and NO₃⁻ salts always dissolve. They are spectators in a precipitation reaction.",
+              "words": 62,
+              "foldedWords": 15,
+              "questionIds": [
+                "chem-4-7-b1",
+                "chem-4-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-8",
+          "code": "4.8",
+          "title": "Introduction to Acid-Base Reactions",
+          "sections": [
+            {
+              "id": "proton-transfer",
+              "title": "Who gives, and who takes?",
+              "takeaway": "Acid: loses H⁺. Base: gains H⁺.",
+              "words": 100,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-8-q01",
+                "chem-4-8-q03",
+                "chem-4-8-q08"
+              ]
+            },
+            {
+              "id": "conjugates",
+              "title": "Partners that differ by one H⁺.",
+              "takeaway": "One H⁺ apart: a conjugate pair.",
+              "words": 105,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-8-q02",
+                "chem-4-8-q04",
+                "chem-4-8-q05"
+              ]
+            },
+            {
+              "id": "strong-and-weak",
+              "title": "How completely does it ionize?",
+              "takeaway": "Strong: all ions. Weak: mostly molecules.",
+              "words": 102,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-8-q06",
+                "chem-4-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-4-9",
+          "code": "4.9",
+          "title": "Oxidation-Reduction (Redox) Reactions",
+          "sections": [
+            {
+              "id": "half-reactions",
+              "title": "Split it in two.",
+              "takeaway": "Electrons lost must equal electrons gained.",
+              "words": 98,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-4-9-q01",
+                "chem-4-9-q02",
+                "chem-4-9-q04",
+                "chem-4-9-q07"
+              ]
+            },
+            {
+              "id": "acid-method",
+              "title": "When there is oxygen: use H₂O and H⁺.",
+              "takeaway": "Atoms, O with H₂O, H with H⁺, charge with e⁻.",
+              "words": 146,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-4-9-q03",
+                "chem-4-9-q05",
+                "chem-4-9-q06",
+                "chem-4-9-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-5",
+      "number": 5,
+      "title": "Kinetics",
+      "topics": [
+        {
+          "id": "chem-5-1",
+          "code": "5.1",
+          "title": "Reaction Rates",
+          "sections": [
+            {
+              "id": "measure",
+              "title": "Change over time",
+              "takeaway": "Steep curve, fast reaction.",
+              "words": 71,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-1-q01",
+                "chem-5-1-q04",
+                "chem-5-1-q05",
+                "chem-5-1-q07"
+              ]
+            },
+            {
+              "id": "coefficients",
+              "title": "Not everything changes at the same rate",
+              "takeaway": "Use the mole ratio.",
+              "words": 85,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-1-q02",
+                "chem-5-1-q06",
+                "chem-5-1-q08"
+              ]
+            },
+            {
+              "id": "factors",
+              "title": "What makes a reaction faster?",
+              "takeaway": "More collisions, or better ones.",
+              "words": 34,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-1-q03",
+                "chem-5-1-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-2",
+          "code": "5.2",
+          "title": "Introduction to Rate Law",
+          "sections": [
+            {
+              "id": "orders",
+              "title": "What the exponents say",
+              "takeaway": "The exponent tells you how the rate responds.",
+              "words": 80,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-5-2-q01",
+                "chem-5-2-q06"
+              ]
+            },
+            {
+              "id": "data",
+              "title": "Compare two trials",
+              "takeaway": "Change one, and watch the rate.",
+              "words": 97,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-2-q02",
+                "chem-5-2-q03",
+                "chem-5-2-q07",
+                "chem-5-2-q08"
+              ]
+            },
+            {
+              "id": "constant",
+              "title": "Find k, with its units",
+              "takeaway": "The units of k reveal the overall order.",
+              "words": 55,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-5-2-q04",
+                "chem-5-2-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-3",
+          "code": "5.3",
+          "title": "Concentration Changes Over Time",
+          "sections": [
+            {
+              "id": "plots",
+              "title": "Look for the straight line",
+              "takeaway": "The straight graph names the order.",
+              "words": 61,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-3-q01",
+                "chem-5-3-q04"
+              ]
+            },
+            {
+              "id": "equations",
+              "title": "How much is left?",
+              "takeaway": "Pick the equation that fits the order.",
+              "words": 57,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-5-3-q05",
+                "chem-5-3-q07"
+              ]
+            },
+            {
+              "id": "half-life",
+              "title": "Half, and half again",
+              "takeaway": "First order: the half-life never changes.",
+              "words": 117,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-3-q02",
+                "chem-5-3-q03",
+                "chem-5-3-q06",
+                "chem-5-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-4",
+          "code": "5.4",
+          "title": "Elementary Reactions",
+          "sections": [
+            {
+              "id": "one-step",
+              "title": "What you see is what happens",
+              "takeaway": "One step: count the particles.",
+              "words": 100,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-4-q01",
+                "chem-5-4-q03",
+                "chem-5-4-q05",
+                "chem-5-4-q06",
+                "chem-5-4-q08"
+              ]
+            },
+            {
+              "id": "molecularity",
+              "title": "One, two, or hardly ever three",
+              "takeaway": "Look for the word “elementary.”",
+              "words": 91,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-4-q02",
+                "chem-5-4-q04",
+                "chem-5-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-5",
+          "code": "5.5",
+          "title": "Collision Model",
+          "sections": [
+            {
+              "id": "three",
+              "title": "Three conditions",
+              "takeaway": "Often enough, hard enough, right way around.",
+              "words": 65,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-5-5-q01",
+                "chem-5-5-q02",
+                "chem-5-5-q05",
+                "chem-5-5-q08"
+              ]
+            },
+            {
+              "id": "distribution",
+              "title": "How many are fast enough?",
+              "takeaway": "Heat makes the tail thicker.",
+              "words": 100,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-5-q03",
+                "chem-5-5-q04",
+                "chem-5-5-q06",
+                "chem-5-5-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-6",
+          "code": "5.6",
+          "title": "Reaction Energy Profile",
+          "sections": [
+            {
+              "id": "parts",
+              "title": "Read the hill",
+              "takeaway": "Top minus start.",
+              "words": 82,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-5-6-q01",
+                "chem-5-6-q02",
+                "chem-5-6-q03",
+                "chem-5-6-q07"
+              ]
+            },
+            {
+              "id": "transition",
+              "title": "At the top of the hill",
+              "takeaway": "Half broken, half formed.",
+              "words": 49,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-6-q04",
+                "chem-5-6-b1"
+              ]
+            },
+            {
+              "id": "speed",
+              "title": "Height sets the speed",
+              "takeaway": "Eₐ for speed, ΔE for energy.",
+              "words": 84,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-6-q05",
+                "chem-5-6-q06",
+                "chem-5-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-7",
+          "code": "5.7",
+          "title": "Introduction to Reaction Mechanisms",
+          "sections": [
+            {
+              "id": "add",
+              "title": "Add up the steps",
+              "takeaway": "Add, cancel, and compare.",
+              "words": 46,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-7-q01",
+                "chem-5-7-q06"
+              ]
+            },
+            {
+              "id": "cast",
+              "title": "Intermediate or catalyst?",
+              "takeaway": "Made, then used: intermediate. Used, then made: catalyst.",
+              "words": 101,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-5-7-q02",
+                "chem-5-7-q03",
+                "chem-5-7-q04",
+                "chem-5-7-q08"
+              ]
+            },
+            {
+              "id": "evidence",
+              "title": "You can never prove one",
+              "takeaway": "Finding the intermediate supports the story.",
+              "words": 39,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-7-q05",
+                "chem-5-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-8",
+          "code": "5.8",
+          "title": "Reaction Mechanism and Rate Law",
+          "sections": [
+            {
+              "id": "bottleneck",
+              "title": "The bottleneck",
+              "takeaway": "The slow step sets the pace.",
+              "words": 62,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-8-q01",
+                "chem-5-8-q06"
+              ]
+            },
+            {
+              "id": "predict",
+              "title": "Write the rate law of the slow step",
+              "takeaway": "Reactants of the slow step go into the rate law.",
+              "words": 80,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-5-8-q02",
+                "chem-5-8-q04",
+                "chem-5-8-q08"
+              ]
+            },
+            {
+              "id": "meaning",
+              "title": "Read a rate law backward",
+              "takeaway": "The rate law shows who is in the slow step.",
+              "words": 51,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-5-8-q03",
+                "chem-5-8-q05",
+                "chem-5-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-9",
+          "code": "5.9",
+          "title": "Pre-Equilibrium Approximation",
+          "sections": [
+            {
+              "id": "problem",
+              "title": "An intermediate in the way",
+              "takeaway": "No intermediates in the final answer.",
+              "words": 69,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-9-q01",
+                "chem-5-9-q07"
+              ]
+            },
+            {
+              "id": "replace",
+              "title": "Let the fast step help",
+              "takeaway": "Forward rate equals reverse rate.",
+              "words": 44,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-9-q03",
+                "chem-5-9-q02",
+                "chem-5-9-q04",
+                "chem-5-9-q08"
+              ]
+            },
+            {
+              "id": "shortcut",
+              "title": "What the result means",
+              "takeaway": "Count what goes in up to the slow step.",
+              "words": 101,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-5-9-q05",
+                "chem-5-9-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-10",
+          "code": "5.10",
+          "title": "Multistep Reaction Energy Profile",
+          "sections": [
+            {
+              "id": "read",
+              "title": "Peaks and valleys",
+              "takeaway": "Count the peaks.",
+              "words": 84,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-5-10-q01",
+                "chem-5-10-q02",
+                "chem-5-10-q05"
+              ]
+            },
+            {
+              "id": "compare",
+              "title": "Measure each climb from its own start",
+              "takeaway": "Valley to peak, each time.",
+              "words": 27,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-5-10-q03",
+                "chem-5-10-q04",
+                "chem-5-10-q08"
+              ]
+            },
+            {
+              "id": "match",
+              "title": "Match a mechanism with a picture",
+              "takeaway": "Slow step, big climb.",
+              "words": 76,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-10-q06",
+                "chem-5-10-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-5-11",
+          "code": "5.11",
+          "title": "Catalysis",
+          "sections": [
+            {
+              "id": "path",
+              "title": "A lower pass",
+              "takeaway": "New path, same ends.",
+              "words": 77,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-11-q01",
+                "chem-5-11-q02",
+                "chem-5-11-q05",
+                "chem-5-11-q08"
+              ]
+            },
+            {
+              "id": "cycle",
+              "title": "Used, and then returned",
+              "takeaway": "It comes back at the end.",
+              "words": 59,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-5-11-q03",
+                "chem-5-11-q06"
+              ]
+            },
+            {
+              "id": "kinds",
+              "title": "Three ways to help",
+              "takeaway": "Pocket, surface, or proton.",
+              "words": 108,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-5-11-q04",
+                "chem-5-11-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-6",
+      "number": 6,
+      "title": "Thermochemistry",
+      "topics": [
+        {
+          "id": "chem-6-1",
+          "code": "6.1",
+          "title": "Endothermic and Exothermic Processes",
+          "sections": [
+            {
+              "id": "system",
+              "title": "Draw a line around the system",
+              "takeaway": "Surroundings warm up: exothermic.",
+              "words": 101,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-1-q01",
+                "chem-6-1-q02",
+                "chem-6-1-q03",
+                "chem-6-1-q06"
+              ]
+            },
+            {
+              "id": "where",
+              "title": "Where does the energy come from?",
+              "takeaway": "Breaking costs. Forming pays.",
+              "words": 61,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-1-q04",
+                "chem-6-1-q07"
+              ]
+            },
+            {
+              "id": "dissolving",
+              "title": "Dissolving can go either way",
+              "takeaway": "Compare the cost with the payment.",
+              "words": 47,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-1-q05",
+                "chem-6-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-2",
+          "code": "6.2",
+          "title": "Energy Diagrams",
+          "sections": [
+            {
+              "id": "levels",
+              "title": "Up or down?",
+              "takeaway": "Down is minus. Up is plus.",
+              "words": 60,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-2-q01",
+                "chem-6-2-q02",
+                "chem-6-2-q04",
+                "chem-6-2-q07"
+              ]
+            },
+            {
+              "id": "signs",
+              "title": "What the sign means",
+              "takeaway": "The sign is about the system.",
+              "words": 65,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-2-q03",
+                "chem-6-2-q05",
+                "chem-6-2-q06",
+                "chem-6-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-3",
+          "code": "6.3",
+          "title": "Heat Transfer and Thermal Equilibrium",
+          "sections": [
+            {
+              "id": "collisions",
+              "title": "Energy passed along by collisions",
+              "takeaway": "Heat is energy on the move.",
+              "words": 74,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-3-q01",
+                "chem-6-3-q03",
+                "chem-6-3-q06"
+              ]
+            },
+            {
+              "id": "equal",
+              "title": "When does it stop?",
+              "takeaway": "Same temperature, not same energy.",
+              "words": 114,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-6-3-q02",
+                "chem-6-3-q04",
+                "chem-6-3-q05",
+                "chem-6-3-q07",
+                "chem-6-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-4",
+          "code": "6.4",
+          "title": "Heat Capacity and Calorimetry",
+          "sections": [
+            {
+              "id": "equation",
+              "title": "Mass, specific heat, change in temperature",
+              "takeaway": "q = mcΔT.",
+              "words": 103,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-6-4-q01",
+                "chem-6-4-q02",
+                "chem-6-4-q07"
+              ]
+            },
+            {
+              "id": "mixing",
+              "title": "What one loses, the other gains",
+              "takeaway": "Two objects, one amount of heat.",
+              "words": 43,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-4-q03",
+                "chem-6-4-q04",
+                "chem-6-4-q08"
+              ]
+            },
+            {
+              "id": "reaction",
+              "title": "Measure a reaction in a cup",
+              "takeaway": "The solution’s heat, with the sign changed.",
+              "words": 93,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-6-4-q05",
+                "chem-6-4-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-5",
+          "code": "6.5",
+          "title": "Energy of Phase Changes",
+          "sections": [
+            {
+              "id": "curve",
+              "title": "The heating curve",
+              "takeaway": "Slope: faster. Flat: farther apart.",
+              "words": 75,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-6-5-q01",
+                "chem-6-5-q02",
+                "chem-6-5-q06"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "Moles times enthalpy",
+              "takeaway": "Flat part: q = nΔH.",
+              "words": 59,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-6-5-q03",
+                "chem-6-5-q05",
+                "chem-6-5-q07"
+              ]
+            },
+            {
+              "id": "reverse",
+              "title": "The same amount, the other way",
+              "takeaway": "Reverse the change, reverse the sign.",
+              "words": 53,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-5-q04",
+                "chem-6-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-6",
+          "code": "6.6",
+          "title": "Introduction to Enthalpy of Reaction",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "What ΔH says",
+              "takeaway": "ΔH goes with the whole equation.",
+              "words": 78,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-6-q02",
+                "chem-6-6-q03",
+                "chem-6-6-q05"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "From grams to kilojoules",
+              "takeaway": "Moles first, then kilojoules.",
+              "words": 40,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-6-q01",
+                "chem-6-6-q04",
+                "chem-6-6-q07",
+                "chem-6-6-q08"
+              ]
+            },
+            {
+              "id": "source",
+              "title": "Where the heat comes from",
+              "takeaway": "Lost potential energy becomes heat.",
+              "words": 72,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-6-6-q06",
+                "chem-6-6-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-7",
+          "code": "6.7",
+          "title": "Bond Enthalpies",
+          "sections": [
+            {
+              "id": "idea",
+              "title": "Break first, then build",
+              "takeaway": "Break: +. Form: −.",
+              "words": 83,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-7-q01",
+                "chem-6-7-q05",
+                "chem-6-7-q07"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "Count every bond",
+              "takeaway": "Broken minus formed.",
+              "words": 81,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-6-7-q02",
+                "chem-6-7-q03",
+                "chem-6-7-q04",
+                "chem-6-7-q08"
+              ]
+            },
+            {
+              "id": "limits",
+              "title": "Why it is only an estimate",
+              "takeaway": "Averages give an estimate.",
+              "words": 46,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-7-b1",
+                "chem-6-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-8",
+          "code": "6.8",
+          "title": "Enthalpy of Formation",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "Made from its elements",
+              "takeaway": "Elements in standard states count as 0.",
+              "words": 90,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-6-8-q01",
+                "chem-6-8-q02",
+                "chem-6-8-q07"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "Products minus reactants",
+              "takeaway": "Products minus reactants.",
+              "words": 58,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-6-8-q03",
+                "chem-6-8-q04",
+                "chem-6-8-q06",
+                "chem-6-8-q08"
+              ]
+            },
+            {
+              "id": "backward",
+              "title": "Find a missing value",
+              "takeaway": "One unknown, one equation.",
+              "words": 40,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-6-8-q05",
+                "chem-6-8-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-6-9",
+          "code": "6.9",
+          "title": "Hess’s Law",
+          "sections": [
+            {
+              "id": "path",
+              "title": "Any path gives the same total",
+              "takeaway": "Same start, same end, same ΔH.",
+              "words": 69,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-9-q03",
+                "chem-6-9-b1"
+              ]
+            },
+            {
+              "id": "rules",
+              "title": "Three rules",
+              "takeaway": "Flip, multiply, add.",
+              "words": 54,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-6-9-q01",
+                "chem-6-9-q02"
+              ]
+            },
+            {
+              "id": "solve",
+              "title": "Build the target",
+              "takeaway": "Make the pieces fit the target.",
+              "words": 63,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-6-9-q04",
+                "chem-6-9-q05",
+                "chem-6-9-q06",
+                "chem-6-9-q07",
+                "chem-6-9-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-7",
+      "number": 7,
+      "title": "Equilibrium",
+      "topics": [
+        {
+          "id": "chem-7-1",
+          "code": "7.1",
+          "title": "Introduction to Equilibrium",
+          "sections": [
+            {
+              "id": "reversible",
+              "title": "Two-way streets",
+              "takeaway": "Forward and reverse, at the same time.",
+              "words": 53,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-1-q05",
+                "chem-7-1-b1"
+              ]
+            },
+            {
+              "id": "graph",
+              "title": "How equilibrium is reached",
+              "takeaway": "The rates meet.",
+              "words": 21,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-7-1-q03",
+                "chem-7-1-q04",
+                "chem-7-1-q08"
+              ]
+            },
+            {
+              "id": "dynamic",
+              "title": "Constant, but not equal",
+              "takeaway": "Equal rates. Constant amounts.",
+              "words": 83,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-1-q01",
+                "chem-7-1-q02",
+                "chem-7-1-q06",
+                "chem-7-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-2",
+          "code": "7.2",
+          "title": "Direction of Reversible Reactions",
+          "sections": [
+            {
+              "id": "net",
+              "title": "The faster one wins",
+              "takeaway": "Compare the two rates.",
+              "words": 44,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-2-q01",
+                "chem-7-2-q02",
+                "chem-7-2-q05",
+                "chem-7-2-q07"
+              ]
+            },
+            {
+              "id": "why",
+              "title": "Why the gap always closes",
+              "takeaway": "The gap between the rates shrinks to zero.",
+              "words": 42,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-7-2-q03",
+                "chem-7-2-q04",
+                "chem-7-2-q06",
+                "chem-7-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-3",
+          "code": "7.3",
+          "title": "Reaction Quotient and Equilibrium Constant",
+          "sections": [
+            {
+              "id": "write",
+              "title": "Write the expression",
+              "takeaway": "Products on top, coefficients as powers.",
+              "words": 77,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-7-3-q01",
+                "chem-7-3-q06"
+              ]
+            },
+            {
+              "id": "leave-out",
+              "title": "What to leave out",
+              "takeaway": "Gases and dissolved substances only.",
+              "words": 52,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-7-3-q02",
+                "chem-7-3-q05",
+                "chem-7-3-q07"
+              ]
+            },
+            {
+              "id": "compare",
+              "title": "Q now, K at the end",
+              "takeaway": "Same formula, different moment.",
+              "words": 62,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-3-q03",
+                "chem-7-3-q04",
+                "chem-7-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-4",
+          "code": "7.4",
+          "title": "Calculating the Equilibrium Constant",
+          "sections": [
+            {
+              "id": "direct",
+              "title": "When you know everything",
+              "takeaway": "Put in the equilibrium values.",
+              "words": 58,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-7-4-q01",
+                "chem-7-4-q02",
+                "chem-7-4-q06"
+              ]
+            },
+            {
+              "id": "table",
+              "title": "When you know only some of it",
+              "takeaway": "Initial, change, equilibrium.",
+              "words": 94,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-7-4-q03",
+                "chem-7-4-q04",
+                "chem-7-4-q05",
+                "chem-7-4-q07",
+                "chem-7-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-5",
+          "code": "7.5",
+          "title": "Magnitude of the Equilibrium Constant",
+          "sections": [
+            {
+              "id": "read",
+              "title": "Read the size",
+              "takeaway": "Products are on top.",
+              "words": 46,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-5-q01",
+                "chem-7-5-q02",
+                "chem-7-5-q04",
+                "chem-7-5-q05",
+                "chem-7-5-q07",
+                "chem-7-5-q08"
+              ]
+            },
+            {
+              "id": "not-speed",
+              "title": "What K does not tell you",
+              "takeaway": "How far, not how fast.",
+              "words": 79,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-7-5-q03",
+                "chem-7-5-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-6",
+          "code": "7.6",
+          "title": "Properties of the Equilibrium Constant",
+          "sections": [
+            {
+              "id": "rules",
+              "title": "Three rules",
+              "takeaway": "Invert, raise, multiply.",
+              "words": 81,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-7-6-q01",
+                "chem-7-6-q02",
+                "chem-7-6-q05",
+                "chem-7-6-q06"
+              ]
+            },
+            {
+              "id": "combine",
+              "title": "Build a new equation",
+              "takeaway": "Add equations, multiply constants.",
+              "words": 67,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-6-q03",
+                "chem-7-6-q04",
+                "chem-7-6-q07",
+                "chem-7-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-7",
+          "code": "7.7",
+          "title": "Calculating Equilibrium Concentrations",
+          "sections": [
+            {
+              "id": "direction",
+              "title": "First, which way?",
+              "takeaway": "Q moves toward K.",
+              "words": 44,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-7-q01",
+                "chem-7-7-q02",
+                "chem-7-7-q08"
+              ]
+            },
+            {
+              "id": "solve",
+              "title": "Call the change x",
+              "takeaway": "Table, expression, solve.",
+              "words": 30,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-7-7-q03",
+                "chem-7-7-q06",
+                "chem-7-7-q07"
+              ]
+            },
+            {
+              "id": "small",
+              "title": "When K is tiny",
+              "takeaway": "Tiny K: ignore the small x.",
+              "words": 112,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-7-7-q04",
+                "chem-7-7-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-8",
+          "code": "7.8",
+          "title": "Representations of Equilibrium",
+          "sections": [
+            {
+              "id": "count",
+              "title": "Count, and then divide",
+              "takeaway": "Same counts, twice in a row: equilibrium.",
+              "words": 78,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-8-q01",
+                "chem-7-8-q02",
+                "chem-7-8-q05",
+                "chem-7-8-q07"
+              ]
+            },
+            {
+              "id": "draw",
+              "title": "Draw it yourself",
+              "takeaway": "Atoms in = atoms out.",
+              "words": 82,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-7-8-q03",
+                "chem-7-8-q04",
+                "chem-7-8-q06",
+                "chem-7-8-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-9",
+          "code": "7.9",
+          "title": "Introduction to Le Châtelier’s Principle",
+          "sections": [
+            {
+              "id": "stress",
+              "title": "Four kinds of change",
+              "takeaway": "It shifts to undo part of the change.",
+              "words": 111,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-7-9-q01",
+                "chem-7-9-q02",
+                "chem-7-9-q04",
+                "chem-7-9-q07",
+                "chem-7-9-q08"
+              ]
+            },
+            {
+              "id": "nothing",
+              "title": "Changes that do nothing",
+              "takeaway": "Catalysts and solids do not shift anything.",
+              "words": 64,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-9-q03",
+                "chem-7-9-q06"
+              ]
+            },
+            {
+              "id": "see",
+              "title": "What you can see",
+              "takeaway": "Color, pH, and temperature show the shift.",
+              "words": 64,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-9-q05",
+                "chem-7-9-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-10",
+          "code": "7.10",
+          "title": "Reaction Quotient and Le Châtelier’s Principle",
+          "sections": [
+            {
+              "id": "q-changes",
+              "title": "When Q moves",
+              "takeaway": "Concentration changes Q and not K.",
+              "words": 91,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-7-10-q01",
+                "chem-7-10-q04",
+                "chem-7-10-q06"
+              ]
+            },
+            {
+              "id": "k-changes",
+              "title": "When K moves",
+              "takeaway": "Only temperature changes K.",
+              "words": 38,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-7-10-q02",
+                "chem-7-10-q03",
+                "chem-7-10-q07"
+              ]
+            },
+            {
+              "id": "explain",
+              "title": "Write the full explanation",
+              "takeaway": "Q, compare, direction.",
+              "words": 24,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-7-10-q05",
+                "chem-7-10-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-11",
+          "code": "7.11",
+          "title": "Introduction to Solubility Equilibria",
+          "sections": [
+            {
+              "id": "expression",
+              "title": "Only the ions count",
+              "takeaway": "Ions multiplied, with their powers.",
+              "words": 61,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-7-11-q01",
+                "chem-7-11-q06"
+              ]
+            },
+            {
+              "id": "solve",
+              "title": "From Ksp to solubility",
+              "takeaway": "s for the salt, then the ions.",
+              "words": 63,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-11-q02",
+                "chem-7-11-q03",
+                "chem-7-11-q07"
+              ]
+            },
+            {
+              "id": "compare",
+              "title": "Which one is more soluble?",
+              "takeaway": "Compare Ksp only for the same type.",
+              "words": 100,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-7-11-q04",
+                "chem-7-11-q05",
+                "chem-7-11-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-7-12",
+          "code": "7.12",
+          "title": "Common-Ion Effect",
+          "sections": [
+            {
+              "id": "idea",
+              "title": "One of the ions is already there",
+              "takeaway": "A shared ion means less dissolves.",
+              "words": 73,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-7-12-q01",
+                "chem-7-12-q02",
+                "chem-7-12-q05",
+                "chem-7-12-q07"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "How much less?",
+              "takeaway": "The common ion sets one concentration.",
+              "words": 40,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-7-12-q03",
+                "chem-7-12-q04",
+                "chem-7-12-q06",
+                "chem-7-12-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-8",
+      "number": 8,
+      "title": "Acids and Bases",
+      "topics": [
+        {
+          "id": "chem-8-1",
+          "code": "8.1",
+          "title": "Introduction to Acids and Bases",
+          "sections": [
+            {
+              "id": "scale",
+              "title": "One step is a factor of ten",
+              "takeaway": "Down 1 in pH, 10 times the acid.",
+              "words": 107,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-1-q01",
+                "chem-8-1-q02",
+                "chem-8-1-q05"
+              ]
+            },
+            {
+              "id": "water",
+              "title": "Water reacts with itself",
+              "takeaway": "[H₃O⁺] times [OH⁻] is always Kw.",
+              "words": 77,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-1-q03",
+                "chem-8-1-q04",
+                "chem-8-1-q08"
+              ]
+            },
+            {
+              "id": "temperature",
+              "title": "Neutral is not always 7",
+              "takeaway": "Neutral means equal, not 7.",
+              "words": 78,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-8-1-q06",
+                "chem-8-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-2",
+          "code": "8.2",
+          "title": "pH and pOH of Strong Acids and Bases",
+          "sections": [
+            {
+              "id": "acids",
+              "title": "Strong acids",
+              "takeaway": "All of it ionizes.",
+              "words": 44,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-8-2-q01",
+                "chem-8-2-q03",
+                "chem-8-2-q07"
+              ]
+            },
+            {
+              "id": "bases",
+              "title": "Strong bases",
+              "takeaway": "OH⁻ first, then pOH, then pH.",
+              "words": 53,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-2-q02",
+                "chem-8-2-q04",
+                "chem-8-2-q06"
+              ]
+            },
+            {
+              "id": "dilute",
+              "title": "Add water",
+              "takeaway": "Ten times more water, one pH unit.",
+              "words": 58,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-8-2-q05",
+                "chem-8-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-3",
+          "code": "8.3",
+          "title": "Weak Acid and Base Equilibria",
+          "sections": [
+            {
+              "id": "ka",
+              "title": "Most of it stays whole",
+              "takeaway": "x² over C equals Ka.",
+              "words": 66,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-8-3-q01",
+                "chem-8-3-q02",
+                "chem-8-3-q03",
+                "chem-8-3-q08"
+              ]
+            },
+            {
+              "id": "kb",
+              "title": "Weak bases take a proton from water",
+              "takeaway": "Acid: Ka and H₃O⁺. Base: Kb and OH⁻.",
+              "words": 88,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-3-q04",
+                "chem-8-3-q07"
+              ]
+            },
+            {
+              "id": "percent",
+              "title": "What percent has ionized?",
+              "takeaway": "More dilute, larger percent.",
+              "words": 75,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-8-3-q05",
+                "chem-8-3-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-4",
+          "code": "8.4",
+          "title": "Acid-Base Reactions and Buffers",
+          "sections": [
+            {
+              "id": "strong-strong",
+              "title": "Strong with strong",
+              "takeaway": "Subtract moles, divide by total volume.",
+              "words": 40,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-4-q01",
+                "chem-8-4-q03",
+                "chem-8-4-q08"
+              ]
+            },
+            {
+              "id": "weak-strong",
+              "title": "Weak with strong",
+              "takeaway": "Who is left over?",
+              "words": 128,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-8-4-q02",
+                "chem-8-4-q04",
+                "chem-8-4-q05",
+                "chem-8-4-q06"
+              ]
+            },
+            {
+              "id": "weak-weak",
+              "title": "Weak with weak",
+              "takeaway": "Weak with weak: use ⇌.",
+              "words": 54,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-8-4-q07",
+                "chem-8-4-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-5",
+          "code": "8.5",
+          "title": "Acid-Base Titrations",
+          "sections": [
+            {
+              "id": "curve",
+              "title": "Four scenes on one curve",
+              "takeaway": "Acid, buffer, conjugate base, extra base.",
+              "words": 57,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-5-q04",
+                "chem-8-5-b1"
+              ]
+            },
+            {
+              "id": "points",
+              "title": "Two points to find",
+              "takeaway": "Equal moles, and half of that.",
+              "words": 85,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-5-q01",
+                "chem-8-5-q02",
+                "chem-8-5-q06",
+                "chem-8-5-q08"
+              ]
+            },
+            {
+              "id": "shapes",
+              "title": "Compare the shapes",
+              "takeaway": "One steep part for each proton.",
+              "words": 114,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-5-q03",
+                "chem-8-5-q05",
+                "chem-8-5-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-6",
+          "code": "8.6",
+          "title": "Molecular Structure of Acids and Bases",
+          "sections": [
+            {
+              "id": "stable",
+              "title": "Look at the conjugate base",
+              "takeaway": "A calm anion makes a strong acid.",
+              "words": 60,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-8-6-q01",
+                "chem-8-6-q03",
+                "chem-8-6-q04",
+                "chem-8-6-q08"
+              ]
+            },
+            {
+              "id": "families",
+              "title": "Families to recognize",
+              "takeaway": "–COOH is a weak acid. –NH₂ is a weak base.",
+              "words": 72,
+              "foldedWords": 10,
+              "questionIds": [
+                "chem-8-6-q02",
+                "chem-8-6-q06"
+              ]
+            },
+            {
+              "id": "opposites",
+              "title": "Strong acid, weak partner",
+              "takeaway": "The stronger the acid, the weaker its conjugate base.",
+              "words": 55,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-8-6-q05",
+                "chem-8-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-7",
+          "code": "8.7",
+          "title": "pH and pKa",
+          "sections": [
+            {
+              "id": "compare",
+              "title": "Which form wins?",
+              "takeaway": "Low pH: proton on. High pH: proton off.",
+              "words": 95,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-7-q01",
+                "chem-8-7-q02",
+                "chem-8-7-q04",
+                "chem-8-7-q05",
+                "chem-8-7-q08"
+              ]
+            },
+            {
+              "id": "indicators",
+              "title": "Indicators are weak acids, too",
+              "takeaway": "Match pKa with the pH at the equivalence point.",
+              "words": 79,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-8-7-q03",
+                "chem-8-7-q06",
+                "chem-8-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-8",
+          "code": "8.8",
+          "title": "Properties of Buffers",
+          "sections": [
+            {
+              "id": "parts",
+              "title": "Two partners in one beaker",
+              "takeaway": "A weak pair, and plenty of both.",
+              "words": 58,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-8-8-q01",
+                "chem-8-8-q04",
+                "chem-8-8-q07"
+              ]
+            },
+            {
+              "id": "work",
+              "title": "What each partner does",
+              "takeaway": "A⁻ takes acid. HA takes base.",
+              "words": 93,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-8-q02",
+                "chem-8-8-q03",
+                "chem-8-8-q05",
+                "chem-8-8-q06",
+                "chem-8-8-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-9",
+          "code": "8.9",
+          "title": "Henderson-Hasselbalch Equation",
+          "sections": [
+            {
+              "id": "use",
+              "title": "pKa, plus a small correction",
+              "takeaway": "More base: above pKa. More acid: below pKa.",
+              "words": 65,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-9-q01",
+                "chem-8-9-q02",
+                "chem-8-9-q03",
+                "chem-8-9-q04",
+                "chem-8-9-q07"
+              ]
+            },
+            {
+              "id": "choose",
+              "title": "Design a buffer",
+              "takeaway": "pKa near the target pH.",
+              "words": 73,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-8-9-q05",
+                "chem-8-9-q06",
+                "chem-8-9-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-10",
+          "code": "8.10",
+          "title": "Buffer Capacity",
+          "sections": [
+            {
+              "id": "amount",
+              "title": "Same pH, different capacity",
+              "takeaway": "Ratio for pH, amount for capacity.",
+              "words": 83,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-8-10-q01",
+                "chem-8-10-q04",
+                "chem-8-10-q05",
+                "chem-8-10-q06"
+              ]
+            },
+            {
+              "id": "lopsided",
+              "title": "Ready for one side",
+              "takeaway": "HA stands against base, and A⁻ against acid.",
+              "words": 63,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-10-q02",
+                "chem-8-10-q03",
+                "chem-8-10-q07",
+                "chem-8-10-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-8-11",
+          "code": "8.11",
+          "title": "pH and Solubility",
+          "sections": [
+            {
+              "id": "why",
+              "title": "Take an ion away, and more dissolves",
+              "takeaway": "Acid removes the basic ion.",
+              "words": 70,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-8-11-q01",
+                "chem-8-11-q03",
+                "chem-8-11-q05",
+                "chem-8-11-q07"
+              ]
+            },
+            {
+              "id": "which",
+              "title": "Which salts care about pH?",
+              "takeaway": "Weak acid’s ion: yes. Strong acid’s ion: no.",
+              "words": 77,
+              "foldedWords": 8,
+              "questionIds": [
+                "chem-8-11-q02",
+                "chem-8-11-q04",
+                "chem-8-11-q06",
+                "chem-8-11-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-9",
+      "number": 9,
+      "title": "Thermodynamics and Electrochemistry",
+      "topics": [
+        {
+          "id": "chem-9-1",
+          "code": "9.1",
+          "title": "Introduction to Entropy",
+          "sections": [
+            {
+              "id": "matter",
+              "title": "When matter spreads out",
+              "takeaway": "Count the moles of gas.",
+              "words": 84,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-1-q01",
+                "chem-9-1-q02",
+                "chem-9-1-q03",
+                "chem-9-1-q05",
+                "chem-9-1-q06",
+                "chem-9-1-q07",
+                "chem-9-1-q08"
+              ]
+            },
+            {
+              "id": "energy",
+              "title": "When energy spreads out",
+              "takeaway": "Hotter means more spread out.",
+              "words": 56,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-1-b1",
+                "chem-9-1-q04"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-2",
+          "code": "9.2",
+          "title": "Absolute Entropy and Entropy Change",
+          "sections": [
+            {
+              "id": "absolute",
+              "title": "Every substance has some",
+              "takeaway": "S° of an element is not 0.",
+              "words": 82,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-9-2-q02",
+                "chem-9-2-q06"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "Products minus reactants",
+              "takeaway": "Joules, not kilojoules.",
+              "words": 52,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-9-2-q01",
+                "chem-9-2-q03",
+                "chem-9-2-q04",
+                "chem-9-2-q05",
+                "chem-9-2-q07",
+                "chem-9-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-3",
+          "code": "9.3",
+          "title": "Gibbs Free Energy and Thermodynamic Favorability",
+          "sections": [
+            {
+              "id": "equation",
+              "title": "One number to decide",
+              "takeaway": "Negative ΔG°: favored.",
+              "words": 105,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-9-3-q01",
+                "chem-9-3-q05"
+              ]
+            },
+            {
+              "id": "signs",
+              "title": "Four combinations",
+              "takeaway": "Same signs: temperature decides.",
+              "words": 40,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-9-3-q02",
+                "chem-9-3-q03",
+                "chem-9-3-q06"
+              ]
+            },
+            {
+              "id": "cross",
+              "title": "The temperature where it turns",
+              "takeaway": "T = ΔH°/ΔS°.",
+              "words": 80,
+              "foldedWords": 3,
+              "questionIds": [
+                "chem-9-3-q04",
+                "chem-9-3-q07",
+                "chem-9-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-4",
+          "code": "9.4",
+          "title": "Thermodynamic and Kinetic Control",
+          "sections": [
+            {
+              "id": "two",
+              "title": "Two different questions",
+              "takeaway": "Thermodynamics: whether. Kinetics: when.",
+              "words": 66,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-9-4-q01",
+                "chem-9-4-q02",
+                "chem-9-4-q03",
+                "chem-9-4-q05",
+                "chem-9-4-q07",
+                "chem-9-4-q08"
+              ]
+            },
+            {
+              "id": "still",
+              "title": "Nothing happens. Is it at equilibrium?",
+              "takeaway": "No change does not prove equilibrium.",
+              "words": 52,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-9-4-q04",
+                "chem-9-4-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-5",
+          "code": "9.5",
+          "title": "Free Energy and Equilibrium",
+          "sections": [
+            {
+              "id": "link",
+              "title": "Sign and size",
+              "takeaway": "Minus sign: K above 1.",
+              "words": 59,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-5-q01",
+                "chem-9-5-q02",
+                "chem-9-5-q05",
+                "chem-9-5-q07"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "Put in the numbers",
+              "takeaway": "Joules, kelvins, and the minus sign.",
+              "words": 70,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-9-5-q03",
+                "chem-9-5-q04",
+                "chem-9-5-q06",
+                "chem-9-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-6",
+          "code": "9.6",
+          "title": "Free Energy of Dissolution",
+          "sections": [
+            {
+              "id": "steps",
+              "title": "Three things happen",
+              "takeaway": "Apart, make room, surround.",
+              "words": 95,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-9-6-q01",
+                "chem-9-6-q02",
+                "chem-9-6-q05",
+                "chem-9-6-q07"
+              ]
+            },
+            {
+              "id": "result",
+              "title": "Putting it together",
+              "takeaway": "ΔG° decides, not ΔH° alone.",
+              "words": 50,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-6-q03",
+                "chem-9-6-q04",
+                "chem-9-6-q06",
+                "chem-9-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-7",
+          "code": "9.7",
+          "title": "Coupled Reactions",
+          "sections": [
+            {
+              "id": "outside",
+              "title": "Push from outside",
+              "takeaway": "Current, light, or a partner.",
+              "words": 35,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-7-q01",
+                "chem-9-7-q07"
+              ]
+            },
+            {
+              "id": "couple",
+              "title": "Join it with a partner",
+              "takeaway": "Share a substance, and add ΔG°.",
+              "words": 102,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-9-7-q02",
+                "chem-9-7-q03",
+                "chem-9-7-q04",
+                "chem-9-7-q05",
+                "chem-9-7-q06",
+                "chem-9-7-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-8",
+          "code": "9.8",
+          "title": "Galvanic (Voltaic) and Electrolytic Cells",
+          "sections": [
+            {
+              "id": "parts",
+              "title": "The parts of a galvanic cell",
+              "takeaway": "An ox, a red cat.",
+              "words": 129,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-8-q01",
+                "chem-9-8-q02",
+                "chem-9-8-q03",
+                "chem-9-8-q06",
+                "chem-9-8-q08"
+              ]
+            },
+            {
+              "id": "kinds",
+              "title": "Galvanic or electrolytic?",
+              "takeaway": "Makes current, or needs current.",
+              "words": 57,
+              "foldedWords": 5,
+              "questionIds": [
+                "chem-9-8-q05",
+                "chem-9-8-b1"
+              ]
+            },
+            {
+              "id": "particles",
+              "title": "What you would see",
+              "takeaway": "The anode shrinks, and the cathode grows.",
+              "words": 52,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-9-8-q04",
+                "chem-9-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-9",
+          "code": "9.9",
+          "title": "Cell Potential and Free Energy",
+          "sections": [
+            {
+              "id": "table",
+              "title": "Read the table",
+              "takeaway": "Larger E° is reduced.",
+              "words": 138,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-9-9-q01",
+                "chem-9-9-q02",
+                "chem-9-9-q03",
+                "chem-9-9-q07",
+                "chem-9-9-q08"
+              ]
+            },
+            {
+              "id": "favored",
+              "title": "Volts and favorability",
+              "takeaway": "E° positive, ΔG° negative, K above 1.",
+              "words": 95,
+              "foldedWords": 7,
+              "questionIds": [
+                "chem-9-9-q04",
+                "chem-9-9-q05",
+                "chem-9-9-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-10",
+          "code": "9.10",
+          "title": "Cell Potential Under Nonstandard Conditions",
+          "sections": [
+            {
+              "id": "q",
+              "title": "Compare Q with 1",
+              "takeaway": "Q below 1: more voltage. Q above 1: less.",
+              "words": 99,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-9-10-q01",
+                "chem-9-10-q03",
+                "chem-9-10-q04"
+              ]
+            },
+            {
+              "id": "nernst",
+              "title": "The Nernst equation",
+              "takeaway": "At equilibrium, no volts.",
+              "words": 84,
+              "foldedWords": 4,
+              "questionIds": [
+                "chem-9-10-q02",
+                "chem-9-10-q05",
+                "chem-9-10-q07",
+                "chem-9-10-q08"
+              ]
+            },
+            {
+              "id": "concentration",
+              "title": "Two sides of the same metal",
+              "takeaway": "The current evens out the concentrations.",
+              "words": 69,
+              "foldedWords": 6,
+              "questionIds": [
+                "chem-9-10-q06",
+                "chem-9-10-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-9-11",
+          "code": "9.11",
+          "title": "Electrolysis and Faraday’s Law",
+          "sections": [
+            {
+              "id": "chain",
+              "title": "From amperes to grams",
+              "takeaway": "A × s = C, and C ÷ F = mol e⁻.",
+              "words": 62,
+              "foldedWords": 12,
+              "questionIds": [
+                "chem-9-11-q01",
+                "chem-9-11-q02",
+                "chem-9-11-q03",
+                "chem-9-11-q06"
+              ]
+            },
+            {
+              "id": "backward",
+              "title": "Or the other way around",
+              "takeaway": "Start from the grams, and go back to seconds.",
+              "words": 104,
+              "foldedWords": 9,
+              "questionIds": [
+                "chem-9-11-q04",
+                "chem-9-11-q05",
+                "chem-9-11-q07",
+                "chem-9-11-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

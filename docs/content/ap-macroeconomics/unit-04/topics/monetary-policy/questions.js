@@ -145,4 +145,30 @@ export const bank = build("4.6", [
     "Banks earn less at the central bank, so other rates fall too, and borrowing grows.",
     "Which tool belongs to ample reserves, and which way should it move?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "lags",
+    1,
+    "medium",
+    "A central bank cuts interest rates in the middle of a short recession. Why might the cut come too late to help?",
+    [
+      ["Firms need time to plan new projects, so spending rises slowly.", null],
+      [
+        "Monetary policy cannot change output in the short run.",
+        "It can change output in the short run, but with a delay.",
+      ],
+      [
+        "Congress must approve the cut before it takes effect.",
+        "A central bank can act without a vote in Congress.",
+      ],
+      [
+        "A lower interest rate reduces investment at first.",
+        "A lower rate makes borrowing cheaper and raises investment.",
+      ],
+    ],
+    "C",
+    "The decision is quick, but the full effect on output can take a year or longer.",
+    "Separate the time to decide from the time to work.",
+    { bookOnly: true },
+  ),
 ]);

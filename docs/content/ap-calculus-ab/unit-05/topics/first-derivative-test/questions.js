@@ -164,4 +164,30 @@ export const bank = build("5.4", [
     "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. Therefore, f has a relative maximum at 0, where the graph has a cusp.",
     "Critical points include places where f′ does not exist.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "no-derivative",
+    3,
+    "medium",
+    "A function g is continuous for all real numbers. g′(4) does not exist, g′(x) > 0 for x < 4, and g′(x) < 0 for x > 4. Which statement is true?",
+    [
+      ["g has a relative maximum at x = 4.", null],
+      [
+        "g has a point of inflection at x = 4, and no extremum.",
+        "The signs of g′ show rising and then falling. They say nothing about concavity.",
+      ],
+      [
+        "g has no extremum at x = 4, because g′(4) does not exist.",
+        "The test compares the signs on the two sides, so g′(4) itself is not needed.",
+      ],
+      [
+        "g has a relative minimum at x = 4.",
+        "g rises before 4 and falls after it, which makes a high point.",
+      ],
+    ],
+    "C",
+    "g is continuous at 4, it increases before 4, and it decreases after 4. So g(4) is a relative maximum.",
+    "Check that the function is continuous, and then compare the two sides.",
+    { bookOnly: true },
+  ),
 ]);

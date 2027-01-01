@@ -568,6 +568,36 @@
       ],
       "skillLabel": "Analyze data",
       "skillCode": "3"
+    },
+    {
+      "id": "stats-2-7-b1",
+      "topicId": "stats-2-7",
+      "concept": "not-the-same",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Events A and B are mutually exclusive, with P(A) = 0.3 and P(B) = 0.6. Are A and B independent?",
+      "choices": [
+        "Yes, because P(A) + P(B) is less than 1",
+        "No, because P(A) is not equal to P(B)",
+        "No, because P(A ∩ B) = 0 and P(A) × P(B) = 0.18",
+        "Yes, because the two events have nothing in common"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Independent events need P(A ∩ B) = P(A) × P(B). Here 0 is not equal to 0.18.",
+      "choiceExplanations": [
+        "The sum does not test independence.",
+        "Independent events can have different probabilities.",
+        "Independent events need P(A ∩ B) = P(A) × P(B). Here 0 is not equal to 0.18.",
+        "If one happens, the other cannot. So each one changes the chance of the other."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "If A happens, what does that do to the chance of B?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

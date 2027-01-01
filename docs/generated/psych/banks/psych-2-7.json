@@ -564,6 +564,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "psych-2-7-b1",
+      "topicId": "psych-2-7",
+      "concept": "forgetting-curve",
+      "difficulty": "medium",
+      "skill": "research-methods",
+      "prompt": "Two students learn the same list on Monday. One recalls it from memory on Tuesday and again on Friday. The other does not look at it again. What should happen by the next week?",
+      "choices": [
+        "The first student forgets more, because recall wears out the memory.",
+        "The second student forgets nothing until the week is over.",
+        "The first student forgets more slowly, because each review flattens the curve.",
+        "Both forget the same amount, because time alone decides forgetting."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Each review, especially one that makes you retrieve, slows the forgetting that follows.",
+      "choiceExplanations": [
+        "Recalling the list strengthens the memory.",
+        "Most forgetting happens soon after learning.",
+        "Each review, especially one that makes you retrieve, slows the forgetting that follows.",
+        "Reviews slow the forgetting that follows them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Think about what a review does to the shape of the curve.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Research methods and design",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

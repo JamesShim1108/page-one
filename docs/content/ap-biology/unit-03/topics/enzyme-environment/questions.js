@@ -182,4 +182,30 @@ export const bank = build("3.2", [
     "Denaturation can sometimes be reversed if the chain is whole and the conditions return to normal.",
     "Which bonds can form again by themselves?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "concentration",
+    6,
+    "medium",
+    "An enzyme works at its highest rate, and all its active sites are full. What happens to the rate if more substrate is added?",
+    [
+      [
+        "It falls to zero, because the enzyme is used up.",
+        "Enzymes are not used up by the reaction.",
+      ],
+      [
+        "It doubles, because there is more to react.",
+        "No active site is free to use the extra substrate.",
+      ],
+      ["It stays about the same.", null],
+      [
+        "It falls, because the substrate blocks the enzyme.",
+        "Extra substrate waits for a free site. It is not an inhibitor.",
+      ],
+    ],
+    "B",
+    "The enzyme is saturated, so only more enzyme could raise the rate.",
+    "Count the free active sites.",
+    { bookOnly: true },
+  ),
 ]);

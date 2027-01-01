@@ -464,6 +464,66 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-2-b1",
+      "topicId": "phys1-1-2",
+      "concept": "displacement",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A student walks 30 m east and then 50 m west. What are the distance and the displacement?",
+      "choices": [
+        "A distance of 80 m and a displacement of 20 m west",
+        "A distance of 20 m and a displacement of 80 m west",
+        "A distance of 80 m and a displacement of 80 m west",
+        "A distance of 80 m and a displacement of 20 m east"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The path is 30 + 50 = 80 m long. The end is 50 − 30 = 20 m west of the start.",
+      "choiceExplanations": [
+        "The path is 30 + 50 = 80 m long. The end is 50 − 30 = 20 m west of the start.",
+        "These are switched. The distance is the whole path.",
+        "The two parts of the walk point in opposite directions.",
+        "The longer part was to the west, so the student ends west of the start."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Distance adds every part. Displacement compares the end with the start.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-2-b2",
+      "topicId": "phys1-1-2",
+      "concept": "zero",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A ball is thrown straight up. Which argument shows that its acceleration is not zero at the highest point?",
+      "choices": [
+        "Gravity becomes stronger as the ball rises.",
+        "The acceleration is zero only while an object moves down.",
+        "The ball is still moving up at the highest point.",
+        "If it were zero, the velocity would stay zero, and the ball would not fall."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Acceleration is the change in velocity. The ball begins to fall, so its velocity is changing at the top.",
+      "choiceExplanations": [
+        "Near Earth’s surface, the pull of gravity is almost the same at every height.",
+        "In free fall, the acceleration is 10 m/s² down the entire time.",
+        "At the highest point, the velocity is zero for an instant.",
+        "Acceleration is the change in velocity. The ball begins to fall, so its velocity is changing at the top."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what would happen next if the velocity did not change.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

@@ -496,6 +496,36 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-1-1-b1",
+      "topicId": "stats-1-1",
+      "concept": "context",
+      "difficulty": "easy",
+      "skill": "interpret-results",
+      "prompt": "A sample of 45 pine trees in a park has a mean height of 14.2 meters. Which statement gives this result in context?",
+      "choices": [
+        "The mean height of all the pine trees in the park is 14.2 meters.",
+        "The mean is 14.2, and the number of values is 45.",
+        "The mean height of the 45 pine trees in the sample is 14.2 meters.",
+        "The sample averaged 14.2 meters."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A statement in context names the group, the variable, and the units.",
+      "choiceExplanations": [
+        "The result describes the 45 trees in the sample, not every tree in the park.",
+        "This leaves out the trees, the variable, and the units.",
+        "A statement in context names the group, the variable, and the units.",
+        "This does not say what was measured or what was sampled."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check for three things: who or what, which variable, and which units.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

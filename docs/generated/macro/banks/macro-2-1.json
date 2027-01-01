@@ -566,6 +566,66 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-2-1-b1",
+      "topicId": "macro-2-1",
+      "concept": "flow",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "In the circular flow model, where do firms pay wages, rent, interest, and profit, and to whom?",
+      "choices": [
+        "In the factor market, to households",
+        "In the product market, to households",
+        "In the factor market, to the government",
+        "In the product market, to other firms"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Households own the resources and sell them to firms in the factor market.",
+      "choiceExplanations": [
+        "Households own the resources and sell them to firms in the factor market.",
+        "In the product market, households pay firms for goods and services.",
+        "These payments go to the owners of the resources, which are households.",
+        "These are payments for resources, not for finished goods."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask who owns labor, land, and capital.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "macro-2-1-b2",
+      "topicId": "macro-2-1",
+      "concept": "value",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "A farmer sells milk to a dairy for $2. The dairy sells cheese to a store for $5. The store sells the cheese for $9. What is the value added by the store?",
+      "choices": [
+        "$7",
+        "$16",
+        "$9",
+        "$4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Value added is the price received minus the cost of the materials: 9 − 5 = $4.",
+      "choiceExplanations": [
+        "This subtracts the price of the milk. The store paid $5 for the cheese.",
+        "This adds all three sales and counts the milk three times.",
+        "This is the final price, which is the total value added by all three.",
+        "Value added is the price received minus the cost of the materials: 9 − 5 = $4."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Subtract what this seller paid for its materials.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

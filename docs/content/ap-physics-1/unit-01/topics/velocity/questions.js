@@ -145,4 +145,58 @@ export const bank = build("1.2", [
     "Δv = −4 − (+6) = −10 m/s. Then a = −10 ÷ 0.05 = −200 m/s².",
     "Write both velocities with signs before you subtract.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "displacement",
+    2,
+    "easy",
+    "A student walks 30 m east and then 50 m west. What are the distance and the displacement?",
+    [
+      ["A distance of 80 m and a displacement of 20 m west", null],
+      [
+        "A distance of 20 m and a displacement of 80 m west",
+        "These are switched. The distance is the whole path.",
+      ],
+      [
+        "A distance of 80 m and a displacement of 80 m west",
+        "The two parts of the walk point in opposite directions.",
+      ],
+      [
+        "A distance of 80 m and a displacement of 20 m east",
+        "The longer part was to the west, so the student ends west of the start.",
+      ],
+    ],
+    "B",
+    "The path is 30 + 50 = 80 m long. The end is 50 − 30 = 20 m west of the start.",
+    "Distance adds every part. Displacement compares the end with the start.",
+    { bookOnly: true },
+  ),
+  question(
+    "zero",
+    3,
+    "medium",
+    "A ball is thrown straight up. Which argument shows that its acceleration is not zero at the highest point?",
+    [
+      [
+        "Gravity becomes stronger as the ball rises.",
+        "Near Earth’s surface, the pull of gravity is almost the same at every height.",
+      ],
+      [
+        "The acceleration is zero only while an object moves down.",
+        "In free fall, the acceleration is 10 m/s² down the entire time.",
+      ],
+      [
+        "The ball is still moving up at the highest point.",
+        "At the highest point, the velocity is zero for an instant.",
+      ],
+      [
+        "If it were zero, the velocity would stay zero, and the ball would not fall.",
+        null,
+      ],
+    ],
+    "C",
+    "Acceleration is the change in velocity. The ball begins to fall, so its velocity is changing at the top.",
+    "Ask what would happen next if the velocity did not change.",
+    { bookOnly: true },
+  ),
 ]);

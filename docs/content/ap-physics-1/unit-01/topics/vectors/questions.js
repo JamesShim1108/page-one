@@ -166,4 +166,21 @@ export const bank = build("1.1", [
     "If they point the same way, the sum is 8 + 5 = 13. If they point in opposite ways, it is 8 − 5 = 3.",
     "Along one line they can point the same way or in opposite ways.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "arrows",
+    1,
+    "easy",
+    "In a diagram, 1 cm stands for 5 m/s. Which velocity does an arrow 3 cm long that points up show?",
+    [
+      ["15 m/s down", "The tip of the arrow shows the direction, and it points up."],
+      ["3 m/s up", "This reads the length of the arrow without using the scale."],
+      ["15 m/s up", null],
+      ["1.7 m/s up", "This divides 5 by 3. Each centimeter adds 5 m/s."],
+    ],
+    "A",
+    "The length gives 3 × 5 = 15 m/s, and the tip gives the direction.",
+    "Use the scale for the size and the tip for the direction.",
+    { bookOnly: true },
+  ),
 ]);

@@ -219,4 +219,33 @@ export const bank = build("2.7", [
     "Imagining an event makes it feel more familiar, and people can take that feeling as a sign that it is a memory.",
     "The confidence came from picturing the event rather than from confusing two sources.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "forgetting-curve",
+    2,
+    "medium",
+    "Two students learn the same list on Monday. One recalls it from memory on Tuesday and again on Friday. The other does not look at it again. What should happen by the next week?",
+    [
+      [
+        "The first student forgets more, because recall wears out the memory.",
+        "Recalling the list strengthens the memory.",
+      ],
+      [
+        "The second student forgets nothing until the week is over.",
+        "Most forgetting happens soon after learning.",
+      ],
+      [
+        "The first student forgets more slowly, because each review flattens the curve.",
+        null,
+      ],
+      [
+        "Both forget the same amount, because time alone decides forgetting.",
+        "Reviews slow the forgetting that follows them.",
+      ],
+    ],
+    "D",
+    "Each review, especially one that makes you retrieve, slows the forgetting that follows.",
+    "Think about what a review does to the shape of the curve.",
+    { bookOnly: true },
+  ),
 ]);

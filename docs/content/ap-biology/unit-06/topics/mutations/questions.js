@@ -206,4 +206,30 @@ export const bank = build("6.7", [
     "Related viruses can recombine in one host cell. A new combination may have surface proteins that people’s immune systems have not met before.",
     "What would be new about it, from the point of view of the immune system?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "number",
+    6,
+    "hard",
+    "Why do plants with three sets of chromosomes usually produce no seeds?",
+    [
+      [
+        "The third set removes the genes for flowers.",
+        "An extra set adds copies of genes. It does not remove any.",
+      ],
+      [
+        "Three sets double the number of gametes, which compete.",
+        "Most of the gametes are not viable. Their number is not the cause.",
+      ],
+      ["Three sets cannot be divided evenly in meiosis.", null],
+      [
+        "Three sets prevent mitosis, so the plant cannot grow.",
+        "The plant grows normally by mitosis. The problem is in making gametes.",
+      ],
+    ],
+    "D",
+    "Homologous chromosomes pair in meiosis. With three of each, the gametes get uneven numbers and usually fail.",
+    "Ask how chromosomes pair before they separate.",
+    { bookOnly: true },
+  ),
 ]);

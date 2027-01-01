@@ -148,4 +148,24 @@ export const bank = build("3.9", [
     "The variance is p(1 − p)(1/n₁ + 1/n₂), and 1/200 + 1/200 is smaller than 1/300 + 1/100.",
     "Test 1/n₁ + 1/n₂ for each plan.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "probability",
+    3,
+    "hard",
+    "The sampling distribution of p̂₁ − p̂₂ is approximately normal, with a mean of 0.06 and a standard deviation of 0.04. About how often is p̂₁ − p̂₂ less than 0?",
+    [
+      ["About 50% of the time", "This would be true if the mean difference were 0."],
+      ["About 93% of the time", "This is how often the difference is greater than 0."],
+      [
+        "Never, because p₁ is greater than p₂",
+        "The parameters have that order, but samples vary and can reverse it.",
+      ],
+      ["About 7% of the time", null],
+    ],
+    "B",
+    "z = (0 − 0.06)/0.04 = −1.5, and about 0.067 of a normal distribution is below −1.5.",
+    "Find the z-score of 0, and then decide which side you need.",
+    { bookOnly: true },
+  ),
 ]);

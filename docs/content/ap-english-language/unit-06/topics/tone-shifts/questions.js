@@ -243,4 +243,33 @@ export const bank = build("6.3", [
     "A shift works when the reader has been led to it. This one comes from nowhere, and it costs the writer trust.",
     "What would a reader need to know before this sentence seemed fair?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "use",
+    4,
+    "medium",
+    "A student writes an essay against a curfew for teenagers. Which sentence has the tone of a fair person who has thought about the issue?",
+    [
+      [
+        "Parents have good reason to worry, but a curfew punishes teenagers who work late.",
+        null,
+      ],
+      [
+        "Only a fool would support a curfew for teenagers.",
+        "This insults the readers whom the essay has to persuade.",
+      ],
+      [
+        "A curfew would be the worst injustice in the history of our town, and everyone knows it.",
+        "This claims more than any evidence could support.",
+      ],
+      [
+        "The curfew is kind of a bad idea, if you think about it.",
+        "This sounds uncertain and careless, so it does not help the argument.",
+      ],
+    ],
+    "B",
+    "The sentence is just to the other side and still makes a clear claim.",
+    "Look for respect for the other side and a claim that evidence can support.",
+    { bookOnly: true },
+  ),
 ]);

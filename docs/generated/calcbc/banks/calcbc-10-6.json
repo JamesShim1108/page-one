@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-6-b1",
+      "topicId": "calcbc-10-6",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which series is the best partner for a limit comparison test on Σ (3n² + 1)/(n⁴ + 5n)?",
+      "choices": [
+        "Σ 1/n²",
+        "Σ n²",
+        "Σ 1/n³",
+        "Σ 1/n⁴"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For large n, the terms behave like 3n²/n⁴ = 3/n². Σ 1/n² converges, so this series converges too.",
+      "choiceExplanations": [
+        "For large n, the terms behave like 3n²/n⁴ = 3/n². Σ 1/n² converges, so this series converges too.",
+        "This uses the top but ignores the bottom.",
+        "The largest powers are 2 and 4, which differ by 2 and not by 3.",
+        "This uses the bottom but ignores the n² on top."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Keep only the largest power on top and on the bottom.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

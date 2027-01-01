@@ -153,4 +153,40 @@ export const bank = build("4.4", [
     "The sale of a bond adds no deposits, so no new reserves are required: 1 × 10 = $10 million. The cash deposit gives 0.9 × 10 = $9 million.",
     "In which case must the bank keep part of the money?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "rounds",
+    2,
+    "easy",
+    "The reserve requirement is 10%. A person deposits $500 in cash. What is the most that this bank can lend from the deposit?",
+    [
+      ["$50", "This is the amount that the bank must keep."],
+      ["$450", null],
+      [
+        "$4,500",
+        "This is the most that all banks together can lend, not the first bank alone.",
+      ],
+      ["$500", "The bank must keep 10% as reserves."],
+    ],
+    "D",
+    "The bank keeps 0.10 × 500 = $50 and can lend the other $450.",
+    "One bank lends only its excess reserves.",
+    { bookOnly: true },
+  ),
+  question(
+    "less",
+    2,
+    "medium",
+    "The monetary base is $400 billion, and the money supply is $1,200 billion. What is the money multiplier?",
+    [
+      ["800", "This subtracts. The multiplier is a ratio."],
+      ["1,600", "This adds the two amounts."],
+      ["0.33", "This divides the monetary base by the money supply."],
+      ["3", null],
+    ],
+    "C",
+    "The money multiplier is the money supply divided by the monetary base: 1,200 ÷ 400 = 3.",
+    "Ask how many dollars of money there are for each dollar of the base.",
+    { bookOnly: true },
+  ),
 ]);

@@ -299,4 +299,32 @@ export const bank = topicBank("3.7", [
     d: "The “Convention” choice is plausible because it also concerned the division of power, but the Articles preceded the Convention.",
     stim: excerpts.originalArticlesTable,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "northwest-ordinance",
+    sub: "1.B",
+    lo: "H",
+    kc: ["KC-3.3.I.C"],
+    q: "Which of the following was a limitation of the land laws that the Confederation Congress passed in the 1780s?",
+    right: "They opened land that Native peoples still claimed.",
+    at: 0,
+    wrong: [
+      [
+        "They made no provision for public education.",
+        "The Land Ordinance of 1785 set aside land for public schools.",
+      ],
+      [
+        "They kept new states from joining on equal terms with the original ones.",
+        "The ordinance promised equal terms once a territory had enough people.",
+      ],
+      [
+        "They allowed slavery throughout the Northwest Territory.",
+        "The Northwest Ordinance banned slavery there.",
+      ],
+    ],
+    why: "The laws opened land on which Native peoples lived, and conflict followed.",
+    d: "The choice about equal terms describes the opposite of the ordinance, which let new states join as equals.",
+    near: 2,
+  },
 ]);

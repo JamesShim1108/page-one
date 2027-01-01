@@ -598,6 +598,36 @@
       ],
       "skillLabel": "Scale analysis",
       "skillCode": "5"
+    },
+    {
+      "id": "hug-6-8-b1",
+      "topicId": "hug-6-8",
+      "concept": "zoning",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "Which change would do most to undo the effects of older single-use zoning in a suburb?",
+      "choices": [
+        "Moving all the offices to one large park outside town",
+        "Widening the roads between the homes and the shops",
+        "Raising the minimum lot size for houses",
+        "Allowing shops and apartments on the same block"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mixed land use puts homes near shops, so that people can walk.",
+      "choiceExplanations": [
+        "This separates the uses further.",
+        "This makes driving easier, but the uses stay apart.",
+        "Larger lots spread homes out even more.",
+        "Mixed land use puts homes near shops, so that people can walk."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "The old rules kept uses apart. Look for the change that joins them.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

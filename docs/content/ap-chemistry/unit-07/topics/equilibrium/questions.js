@@ -136,4 +136,30 @@ export const bank = build("7.1", [
     "0.30 M of A is used up, so 0.60 M of B forms.",
     "How much A has reacted?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "reversible",
+    1,
+    "easy",
+    "Water and its vapor are at equilibrium in a closed bottle. What is happening?",
+    [
+      [
+        "Evaporation and condensation have both stopped completely.",
+        "Both processes continue. Their effects cancel.",
+      ],
+      [
+        "Water evaporates, and no vapor condenses.",
+        "The amount of water would fall, and this would not be equilibrium.",
+      ],
+      ["Water evaporates and vapor condenses at the same rate.", null],
+      [
+        "The bottle holds equal masses of water and vapor.",
+        "The rates are equal. The amounts do not have to be.",
+      ],
+    ],
+    "A",
+    "Equilibrium is dynamic: the forward and reverse processes go on at equal rates.",
+    "Equal rates do not mean that nothing happens.",
+    { bookOnly: true },
+  ),
 ]);

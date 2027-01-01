@@ -809,6 +809,66 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-2-8-b1",
+      "topicId": "micro-2-8",
+      "concept": "burden",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "A $4 tax is collected from sellers. A new law collects the same tax from buyers. What happens to the burden of the tax?",
+      "choices": [
+        "It disappears, because the price falls by $4.",
+        "It moves entirely to buyers.",
+        "It is divided between buyers and sellers as before.",
+        "It moves entirely to sellers."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The split depends on how elastic demand and supply are, not on who sends the payment.",
+      "choiceExplanations": [
+        "The price that sellers receive may fall, but the tax is still paid.",
+        "The law says who sends the money. Elasticity decides who carries the burden.",
+        "The split depends on how elastic demand and supply are, not on who sends the payment.",
+        "Sellers still pay a part, and buyers still pay a part."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the law changed the elasticities.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-2-8-b2",
+      "topicId": "micro-2-8",
+      "concept": "subsidy",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Why does a subsidy cause a deadweight loss in a market that was already efficient?",
+      "choices": [
+        "Buyers pay a higher price than before.",
+        "Some of the added units cost more to make than they are worth to buyers.",
+        "Fewer units are sold than before.",
+        "The government collects too much revenue."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The subsidy pushes output past the point where the marginal benefit equals the marginal cost.",
+      "choiceExplanations": [
+        "A subsidy lowers the price that buyers pay.",
+        "The subsidy pushes output past the point where the marginal benefit equals the marginal cost.",
+        "More units are sold, and that is where the loss comes from.",
+        "The government pays out money. It does not collect any."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Too much output can be as wasteful as too little.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

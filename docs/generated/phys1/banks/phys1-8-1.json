@@ -486,6 +486,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-1-b1",
+      "topicId": "phys1-8-1",
+      "concept": "ideal",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "Why does honey not fit the model of an ideal fluid?",
+      "choices": [
+        "It is denser than water.",
+        "It takes the shape of its container.",
+        "It can be compressed easily.",
+        "It has a high viscosity, so friction acts within it as it flows."
+      ],
+      "correctAnswer": 3,
+      "explanation": "An ideal fluid has no viscosity and cannot be compressed. Honey fails the first condition.",
+      "choiceExplanations": [
+        "An ideal fluid can have any density, as long as the density stays the same.",
+        "All fluids do this, including an ideal one.",
+        "Honey, like other liquids, is very hard to compress.",
+        "An ideal fluid has no viscosity and cannot be compressed. Honey fails the first condition."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check both conditions: compression and internal friction.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

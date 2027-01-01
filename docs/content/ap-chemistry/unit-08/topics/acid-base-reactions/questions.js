@@ -127,4 +127,30 @@ export const bank = build("8.4", [
     "[OH⁻] = 0.010 M: (0.10V − 4.0)/(40.0 + V) = 0.010, so 0.090V = 4.4, and V = 48.9 mL.",
     "Write the extra OH⁻ over the total volume.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "weak-weak",
+    6,
+    "medium",
+    "HF (pKa = 3.2) is mixed with NH₃ (NH₄⁺ has pKa = 9.3). Which statement about HF + NH₃ ⇌ F⁻ + NH₄⁺ is correct?",
+    [
+      [
+        "The reaction goes to completion, because all acids react completely with bases.",
+        "Two weak partners reach an equilibrium.",
+      ],
+      [
+        "Neither side is favored, because both acids are weak.",
+        "The pKa values differ by about 6, so one side is strongly favored.",
+      ],
+      [
+        "The reactants are favored, because HF is a weak acid.",
+        "HF is weak, but it is stronger than NH₄⁺. The weaker acid is on the right.",
+      ],
+      ["The products are favored, because NH₄⁺ is a weaker acid than HF.", null],
+    ],
+    "C",
+    "The equilibrium favors the side with the weaker acid. The higher pKa belongs to NH₄⁺, on the right.",
+    "Find the acid on each side, and compare the pKa values.",
+    { bookOnly: true },
+  ),
 ]);

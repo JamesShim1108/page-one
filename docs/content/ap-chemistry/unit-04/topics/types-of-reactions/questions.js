@@ -142,4 +142,21 @@ export const bank = build("4.7", [
     "Mg goes from 0 to +2, and H goes from +1 to 0. Electrons move, and no proton is accepted by a base.",
     "Classify by what is transferred rather than by which substances are present.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "solubility",
+    1,
+    "easy",
+    "Which list contains only ions whose salts always dissolve in water?",
+    [
+      ["Na⁺, K⁺, Ag⁺, and Cl⁻", "AgCl is a solid that does not dissolve."],
+      ["Na⁺, K⁺, NH₄⁺, and NO₃⁻", null],
+      ["Ca²⁺, Na⁺, CO₃²⁻, and NO₃⁻", "CaCO₃ does not dissolve."],
+      ["Pb²⁺, NH₄⁺, CrO₄²⁻, and NO₃⁻", "PbCrO₄ does not dissolve."],
+    ],
+    "A",
+    "All sodium, potassium, ammonium, and nitrate salts are soluble. You need to remember this rule for the exam.",
+    "Look for a pair in the list that would form a solid.",
+    { bookOnly: true },
+  ),
 ]);

@@ -217,4 +217,30 @@ export const bank = build("6.8", [
     "The introns have already been cut out of the mature mRNA. A DNA copy of it can be read by a bacterium from start to stop.",
     "What would a eukaryotic cell do to the transcript that a bacterium cannot?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "read",
+    4,
+    "medium",
+    "The same gene is sequenced in four species. Compared with species W, species X has 3 different bases, species Y has 11, and species Z has 27. Which conclusion is best supported?",
+    [
+      ["W is most closely related to X.", null],
+      [
+        "X and Z are the same species.",
+        "X differs from W at 3 bases and Z at 27, so X and Z cannot have the same sequence.",
+      ],
+      [
+        "Y is the ancestor of W.",
+        "Counting differences shows how close species are. It does not show which one is an ancestor.",
+      ],
+      [
+        "W is most closely related to Z.",
+        "Z has the most differences, so it is the most distant of the three.",
+      ],
+    ],
+    "D",
+    "Fewer differences in a shared gene mean a more recent common ancestor.",
+    "Look for the smallest number of differences.",
+    { bookOnly: true },
+  ),
 ]);

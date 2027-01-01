@@ -167,4 +167,43 @@ export const bank = build("3.2", [
     "F_f d = ½mv². Twice the speed gives 4 times the kinetic energy, so the distance is 4 × 20 = 80 m.",
     "Compare the kinetic energies that friction must remove.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "area",
+    2,
+    "medium",
+    "A force on a cart points along its motion and falls steadily from 20 N to 0 over a distance of 6 m. How much work does the force do?",
+    [
+      ["10 J", "This is the average force in newtons. Multiply it by the distance."],
+      ["3.3 J", "This divides 20 N by 6 m. Work multiplies force by distance."],
+      ["60 J", null],
+      ["120 J", "This uses 20 N for the whole distance, but the force becomes smaller."],
+    ],
+    "D",
+    "The work is the area of a triangle: ½(6)(20) = 60 J.",
+    "Sketch the force against the displacement, and find the area.",
+    { bookOnly: true },
+  ),
+  question(
+    "paths",
+    3,
+    "medium",
+    "A box is pushed around a closed loop on a rough floor and returns to its starting point. What is the total work done by friction on the box?",
+    [
+      ["Negative, because friction opposes the motion along the whole path", null],
+      ["Zero, because friction is conservative", "Friction is nonconservative."],
+      [
+        "Positive, because friction adds thermal energy",
+        "Friction takes mechanical energy away from the box, so its work is negative.",
+      ],
+      [
+        "Zero, because the displacement is zero",
+        "This is true for a conservative force. The work by friction depends on the path.",
+      ],
+    ],
+    "D",
+    "Friction does negative work on every meter of the path, and a round trip does not undo it.",
+    "Ask whether the force depends on the path or only on the two ends.",
+    { bookOnly: true },
+  ),
 ]);

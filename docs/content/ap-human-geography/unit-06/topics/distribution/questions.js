@@ -152,4 +152,30 @@ export const bank = build("6.4", [
     "People who want a career move to the primate city, and this widens the gap.",
     "Where would you build your office in such a country?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "gravity",
+    2,
+    "medium",
+    "Which pattern is hardest to explain with the gravity model?",
+    [
+      [
+        "Two small towns that are far apart have little contact.",
+        "The model predicts this, because both are small and far apart.",
+      ],
+      [
+        "A large city draws more visitors than a small town at the same distance.",
+        "The model predicts this, because size increases contact.",
+      ],
+      ["Migrants choose a distant city because their relatives live there.", null],
+      [
+        "Two large cities near each other exchange many trucks.",
+        "The model predicts this, because both are large and near.",
+      ],
+    ],
+    "D",
+    "The model uses only size and distance. It does not include family ties, borders, or languages.",
+    "Ask which pattern depends on something other than size and distance.",
+    { bookOnly: true },
+  ),
 ]);

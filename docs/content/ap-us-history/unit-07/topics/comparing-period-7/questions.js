@@ -187,4 +187,34 @@ export const bank = topicBank("7.15", [
     "The “back to farms” choice is plausible because it sets up a contrast, but the farm population kept falling.",
     { r: "comparison", kc: ["KC-7.2.II"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "two-debates",
+    sub: "5.B",
+    r: "comparison",
+    lo: "O",
+    kc: ["KC-7.3.I", "KC-7.3.II"],
+    q: "Which of the following was a difference between the debate over the Philippines in 1899 and the debate over the League of Nations in 1919?",
+    right:
+      "In 1899, those who wanted to stay out of foreign affairs lost, and in 1919, they won.",
+    at: 1,
+    wrong: [
+      [
+        "Only in 1899 did one side quote George Washington’s advice.",
+        "Washington’s advice was quoted in both debates.",
+      ],
+      [
+        "In 1899, those who wanted to stay out of foreign affairs won, and in 1919, they lost.",
+        "The Senate approved the treaty that annexed the Philippines and rejected the one that included the League.",
+      ],
+      [
+        "In 1899, the question was about trade, and in 1919, it was about immigration.",
+        "The questions were about ruling others and about making promises to others.",
+      ],
+    ],
+    why: "The United States annexed the Philippines in 1899, and it never joined the League of Nations.",
+    d: "The choice that reverses the results has the correct groups but the wrong outcomes.",
+    near: 2,
+  },
 ]);

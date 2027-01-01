@@ -153,4 +153,27 @@ export const bank = build("2.7", [
     "P(never late) = 0.8⁵, or about 0.33, and 1 − 0.33 = 0.67.",
     "“At least once” is 1 minus “never.”",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "not-the-same",
+    3,
+    "medium",
+    "Events A and B are mutually exclusive, with P(A) = 0.3 and P(B) = 0.6. Are A and B independent?",
+    [
+      ["Yes, because P(A) + P(B) is less than 1", "The sum does not test independence."],
+      [
+        "No, because P(A) is not equal to P(B)",
+        "Independent events can have different probabilities.",
+      ],
+      ["No, because P(A ∩ B) = 0 and P(A) × P(B) = 0.18", null],
+      [
+        "Yes, because the two events have nothing in common",
+        "If one happens, the other cannot. So each one changes the chance of the other.",
+      ],
+    ],
+    "D",
+    "Independent events need P(A ∩ B) = P(A) × P(B). Here 0 is not equal to 0.18.",
+    "If A happens, what does that do to the chance of B?",
+    { bookOnly: true },
+  ),
 ]);

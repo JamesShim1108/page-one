@@ -162,4 +162,30 @@ export const bank = build("4.5", [
     "How much does each shop lose by closing early, in each case?",
     shops,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "change",
+    2,
+    "hard",
+    "Two firms agree to limit output. If its rival keeps the agreement, a firm earns 50 by keeping it and 70 by breaking it. If its rival breaks it, the firm earns 30 by keeping it and 40 by breaking it. Which fine for breaking it makes keeping it a dominant strategy?",
+    [
+      [
+        "Only a fine greater than 70",
+        "The fine has to beat the gain from breaking the agreement, not the whole payoff.",
+      ],
+      [
+        "Any fine greater than 10",
+        "This is enough only when the rival breaks the agreement.",
+      ],
+      ["Any fine greater than 20", null],
+      [
+        "A fine of 15, the average of the two gains",
+        "With a rival that keeps the agreement, breaking it would still pay 70 − 15 = 55.",
+      ],
+    ],
+    "B",
+    "Breaking the agreement gains 20 in one case and 10 in the other. The fine must beat the larger gain.",
+    "Find the gain from breaking the agreement in each case.",
+    { bookOnly: true },
+  ),
 ]);

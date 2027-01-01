@@ -178,4 +178,27 @@ export const bank = build("5.8", [
     "Holding the office brings attention, and it also brings responsibility for what has happened.",
     "Consider one advantage and one cost of holding the office.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "incumbent",
+    1,
+    "easy",
+    "Which of these is an advantage that a president has when running for a second term?",
+    [
+      ["Constant news coverage and a known name", null],
+      [
+        "A larger share of the electoral votes at the start",
+        "Electoral votes are won state by state for each candidate.",
+      ],
+      ["A rule that protects the president from debates", "No such rule exists."],
+      [
+        "Freedom from blame when the economy is weak",
+        "Voters often blame the president for a weak economy.",
+      ],
+    ],
+    "B",
+    "An incumbent is known, covered, and experienced, and usually has no serious rival in the party.",
+    "Think about what the office itself gives a candidate.",
+    { bookOnly: true },
+  ),
 ]);

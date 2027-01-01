@@ -94,6 +94,6 @@ export function learnPage({ test, testPrep, lessons, progress }) {
     </section>
     ${units}
     ${strategySection(test, testPrep?.strategy || [], lessons)}
-    <p class="tp-learn-foot">${link(`/test-prep/${test.id}`, `Practice sets and full tests ${arrow}`, "text-link")}</p>
+    <p class="tp-learn-foot">${test.book ? `${link(`/book/${test.id}`, `All the lessons as a book that gets shorter ${arrow}`, "text-link")}<br>` : ""}${link(`/test-prep/${test.id}`, `Practice sets and full tests ${arrow}`, "text-link")}</p>
   </div>`;
 }

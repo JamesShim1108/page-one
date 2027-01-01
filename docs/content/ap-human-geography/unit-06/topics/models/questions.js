@@ -153,4 +153,30 @@ export const bank = build("6.5", [
     "Highways, suburbs, and shopping malls have changed cities since the 1920s.",
     "When and where was the model made?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "bidrent",
+    2,
+    "medium",
+    "According to bid-rent theory, why are houses with large yards usually far from the center of a city?",
+    [
+      ["Land costs less there, so households can buy more of it.", null],
+      [
+        "The edge is the easiest place for everyone to reach.",
+        "The center is the easiest place to reach.",
+      ],
+      [
+        "Land costs more there, so only large houses pay.",
+        "Land costs less as the distance from the center grows.",
+      ],
+      [
+        "Shops and offices bid the most for land at the edge.",
+        "They bid the most for land at the center.",
+      ],
+    ],
+    "D",
+    "As access falls, the price of land falls, so people can afford space.",
+    "Follow the price of land as you move away from the center.",
+    { bookOnly: true },
+  ),
 ]);

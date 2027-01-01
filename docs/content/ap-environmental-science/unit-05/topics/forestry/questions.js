@@ -172,4 +172,27 @@ export const bank = build("5.17", [
     "The trees that remain go on protecting soil, water, and habitat. The method costs more.",
     "What do the trees that are left still do?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "pests",
+    7,
+    "medium",
+    "Bark beetles appear in a large forest. Why do foresters usually not spray the whole forest with insecticide?",
+    [
+      ["Beetles improve the health of most trees.", "Bark beetles kill trees."],
+      [
+        "Removing infected trees spreads the beetles faster.",
+        "Removing infected trees helps to stop the spread.",
+      ],
+      ["It is not practical, and it would kill many other species.", null],
+      [
+        "Insecticides have no effect on beetles.",
+        "They can kill beetles. The problem is the size of the area and the harm to other species.",
+      ],
+    ],
+    "D",
+    "Foresters remove infected trees and use IPM, which limits the harm to the rest of the forest.",
+    "Think about everything else that lives in the forest.",
+    { bookOnly: true },
+  ),
 ]);

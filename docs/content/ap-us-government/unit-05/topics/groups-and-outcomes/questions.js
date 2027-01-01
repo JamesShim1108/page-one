@@ -188,4 +188,30 @@ export const bank = build("5.7", [
     "It links an event, a shift in opinion, and an action by Congress in the correct order.",
     "You need the event, the opinion, and the policy.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "elections",
+    1,
+    "medium",
+    "An interest group wants a new law. Which condition would help it most?",
+    [
+      [
+        "The public is opposed to its position.",
+        "Officials take a risk when they go against public opinion.",
+      ],
+      ["Its allies hold a majority and control the agenda.", null],
+      [
+        "Its issue has not been in the news.",
+        "Officials can easily ignore an issue that no one talks about.",
+      ],
+      [
+        "A strong group with more money is organized against it.",
+        "A strong opponent can block the law.",
+      ],
+    ],
+    "C",
+    "Officials who agree with the group can choose which bills come up for a vote.",
+    "Ask who decides what gets a vote.",
+    { bookOnly: true },
+  ),
 ]);

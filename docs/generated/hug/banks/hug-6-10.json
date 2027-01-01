@@ -566,6 +566,66 @@
       ],
       "skillLabel": "Spatial relationships",
       "skillCode": "2"
+    },
+    {
+      "id": "hug-6-10-b1",
+      "topicId": "hug-6-10",
+      "concept": "informal",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "A city gives the residents of a squatter settlement legal title to their land. What is the most likely effect?",
+      "choices": [
+        "More homes are built without permission on the same plots.",
+        "Residents spend more on improving their homes.",
+        "Residents leave, because the land is now worth less.",
+        "The settlement is no longer at risk of landslides."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A family that is sure that it can stay is more likely to invest in its house.",
+      "choiceExplanations": [
+        "Residents with a title now have permission and a reason to protect their plot.",
+        "A family that is sure that it can stay is more likely to invest in its house.",
+        "A legal title usually makes land worth more.",
+        "A title changes the law, not the slope of the hill."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what changes when a family no longer fears removal.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
+    },
+    {
+      "id": "hug-6-10-b2",
+      "topicId": "hug-6-10",
+      "concept": "government",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "A bus line stops at each town’s border, because every town runs its own transit. Which step would deal with the cause of the problem?",
+      "choices": [
+        "Create one regional transit agency for all the towns",
+        "Give each town more money for its own buses",
+        "Divide the largest city into several towns",
+        "Ask riders to pay a separate fare in each town"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The problem is fragmentation. A regional body can plan across borders.",
+      "choiceExplanations": [
+        "The problem is fragmentation. A regional body can plan across borders.",
+        "The lines would still stop at each border.",
+        "This would add more borders and more agencies.",
+        "This accepts the divided system and does not change it."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which step reduces the number of separate decisions.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

@@ -121,4 +121,24 @@ export const bank = build("10.11", [
     "f′(1) = 0, because there is no (x − 1) term, and f″(1) = −4 · 2! = −8 < 0.",
     "Read f′(1) and f″(1) from the polynomial.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "match",
+    2,
+    "medium",
+    "P₂ is the second-degree Taylor polynomial for f about x = 0. Which two values must be equal?",
+    [
+      ["P₂(1) and f(1)", "The polynomial is built to match f at the center, x = 0."],
+      [
+        "P₂‴(0) and f‴(0)",
+        "The third derivative of a second-degree polynomial is always 0.",
+      ],
+      ["P₂″(0) and f″(0)", null],
+      ["P₂′(1) and f′(1)", "The slopes are made to match only at the center."],
+    ],
+    "A",
+    "P₂ matches the value, the slope, and the second derivative of f at x = 0.",
+    "Check two things: the point, and how many derivatives the degree allows.",
+    { bookOnly: true },
+  ),
 ]);

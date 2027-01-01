@@ -130,4 +130,30 @@ export const bank = build("9.6", [
     "dy/dt = (dy/dx)(dx/dt) = 6, so the speed is √(9 + 36) = √45 = 3√5.",
     "Find dy/dt first.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "speeding",
+    3,
+    "medium",
+    "At t = 2, a particle has velocity ⟨−3, 2⟩ and acceleration ⟨1, 4⟩. Is its speed increasing or decreasing?",
+    [
+      ["Increasing, because (−3)(1) + (2)(4) is positive", null],
+      [
+        "Increasing, because both parts of the acceleration are positive",
+        "The signs of the acceleration alone do not decide this. Compare them with the velocity.",
+      ],
+      [
+        "Decreasing, because the first part of the velocity is negative",
+        "A negative component shows direction, not a loss of speed.",
+      ],
+      [
+        "Neither, because the velocity and the acceleration point in different directions",
+        "The speed stays the same only when x′x″ + y′y″ is 0, and here it is 5.",
+      ],
+    ],
+    "B",
+    "The derivative of the speed has the same sign as x′x″ + y′y″, which is −3 + 8 = 5.",
+    "Multiply matching parts of v and a, and add.",
+    { bookOnly: true },
+  ),
 ]);

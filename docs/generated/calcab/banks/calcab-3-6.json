@@ -436,6 +436,36 @@
       ],
       "skillLabel": "Communication and notation",
       "skillCode": "4"
+    },
+    {
+      "id": "calcab-3-6-b1",
+      "topicId": "calcab-3-6",
+      "concept": "implicit-second-derivative",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "For y² = 4x, dy/dx = 2/y. What is d²y/dx² in terms of y?",
+      "choices": [
+        "4/y³",
+        "−4/y³",
+        "−2/y³",
+        "−2/y²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The derivative of 2y⁻¹ is −2y⁻² · dy/dx. Replacing dy/dx with 2/y gives −4/y³.",
+      "choiceExplanations": [
+        "The derivative of 2y⁻¹ has a negative sign.",
+        "The derivative of 2y⁻¹ is −2y⁻² · dy/dx. Replacing dy/dx with 2/y gives −4/y³.",
+        "This replaces dy/dx with 1/y, but dy/dx = 2/y.",
+        "This leaves out dy/dx, which the chain rule requires."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "After you differentiate y, multiply by dy/dx, and then replace it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

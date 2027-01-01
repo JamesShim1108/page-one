@@ -552,6 +552,36 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-1-4-b1",
+      "topicId": "stats-1-4",
+      "concept": "no-shape",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A bar chart shows which bus route each student takes. Which statement is a proper description of the chart?",
+      "choices": [
+        "The median route is Route 5.",
+        "The distribution is skewed toward the higher route numbers.",
+        "The distribution is roughly symmetric around Route 5.",
+        "Route 5 is the most common, with 12 more students than Route 2."
+      ],
+      "correctAnswer": 3,
+      "explanation": "For a categorical variable, describe which category is most or least common, and by how much.",
+      "choiceExplanations": [
+        "The routes are categories, so they have no middle value.",
+        "The route numbers are only labels. Skewness does not apply.",
+        "The routes could be put in any order, so the chart has no shape.",
+        "For a categorical variable, describe which category is most or least common, and by how much."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the order of the bars has a meaning.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

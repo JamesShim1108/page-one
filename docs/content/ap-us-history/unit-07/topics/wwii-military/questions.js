@@ -171,4 +171,26 @@ export const bank = topicBank("7.13", [
     "The “end of segregation” choice is plausible because veterans did help to win it, but it took many more years.",
     { kc: ["KC-7.3.III.C.ii"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "why-they-fought",
+    sub: "1.A",
+    lo: "M",
+    kc: ["KC-7.3.III.A"],
+    q: "Which of the following was one of the four freedoms that Roosevelt named in January 1941?",
+    right: "Freedom from want",
+    at: 2,
+    wrong: [
+      ["Freedom from taxation", "Taxes rose sharply during the war."],
+      [
+        "Freedom to bear arms",
+        "This is a right in the Second Amendment, not one of the four.",
+      ],
+      ["Freedom of the seas", "This was one of Woodrow Wilson’s Fourteen Points."],
+    ],
+    why: "The four were freedom of speech, freedom of worship, freedom from want, and freedom from fear.",
+    d: "The choice about the seas is also a president’s goal for the world, but it comes from Wilson in 1918.",
+    near: 3,
+  },
 ]);

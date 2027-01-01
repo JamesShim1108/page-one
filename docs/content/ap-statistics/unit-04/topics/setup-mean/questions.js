@@ -127,4 +127,27 @@ export const bank = build("4.4", [
     "Under a null for a proportion, p₀ also gives the standard deviation. For a mean, μ₀ does not address σ.",
     "What extra unknown is there with a mean?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "conditions",
+    3,
+    "easy",
+    "A random sample of 40 adults is taken from a town with 6,000 adults. Which sentence properly checks the 10% condition?",
+    [
+      [
+        "40 is greater than 30.",
+        "This is part of the check on the shape of the distribution.",
+      ],
+      ["40 is less than 10% of 6,000, which is 600.", null],
+      ["The 40 adults were chosen at random.", "This is the randomization condition."],
+      [
+        "The 10% condition is met.",
+        "This names the condition but does not show the check.",
+      ],
+    ],
+    "D",
+    "A proper check shows the numbers and the comparison.",
+    "Naming a condition is not the same as checking it.",
+    { bookOnly: true },
+  ),
 ]);

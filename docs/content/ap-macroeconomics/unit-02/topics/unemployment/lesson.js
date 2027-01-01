@@ -147,7 +147,7 @@ export const lesson = build("2.3", {
             interactive: false,
           },
         ),
-        "The first hill is the recession that began at the end of 2007. The rate needed about seven years to come back down. The spike in 2020 is the pandemic. Both are cyclical unemployment, on top of a natural rate that changes slowly.",
+        "The first hill is the recession that began at the end of 2007. The rate peaked in 2010 and needed about seven more years to return to its 2007 level. The spike in 2020 is the pandemic. Both are cyclical unemployment, on top of a natural rate that changes slowly.",
       ],
       "Up fast, down slowly.",
     ),

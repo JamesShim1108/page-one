@@ -184,4 +184,46 @@ export const bank = build("1.6", [
     "Which side of the rule changes when a price falls?",
     snacks,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "sunk",
+    1,
+    "medium",
+    "You paid $60 for a yearly pool pass. On a cold day, should the $60 affect your decision to go?",
+    [
+      [
+        "Yes, because staying at home wastes the $60",
+        "The $60 cannot be recovered by going.",
+      ],
+      [
+        "Yes, because each visit lowers the cost per visit",
+        "The cost per visit falls, but the total that you paid stays the same.",
+      ],
+      ["No, because it is gone whether you go or not", null],
+      [
+        "No, because $60 is too small to matter",
+        "The size is not the reason. A sunk cost of any size should be ignored.",
+      ],
+    ],
+    "A",
+    "The $60 is a sunk cost. Compare only the benefits and costs of going today.",
+    "Ask whether the cost changes with the choice.",
+    { bookOnly: true },
+  ),
+  question(
+    "total",
+    2,
+    "medium",
+    "A person’s total utility from the first five tacos is 12, 21, 27, 30, and 30. What is the marginal utility of the third taco?",
+    [
+      ["6", null],
+      ["27", "This is the total utility of three tacos."],
+      ["9", "This is the marginal utility of the second taco."],
+      ["3", "This is the marginal utility of the fourth taco."],
+    ],
+    "B",
+    "Marginal utility is the change in total utility: 27 − 21 = 6.",
+    "Subtract the total before the unit from the total after it.",
+    { bookOnly: true },
+  ),
 ]);

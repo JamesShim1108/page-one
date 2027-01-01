@@ -127,6 +127,12 @@ function validateLesson(lesson, at) {
       "a part needs an example, activity, table, or drawing, and not only paragraphs",
     );
     validateCheck(part.check, `${place} check`);
+    requireValue(
+      !part.check.needsReading ||
+        lesson.parts.some(({ blocks }) => blocks.some(({ type }) => type === "reading")),
+      place,
+      "a check about the reading needs a reading block in its lesson",
+    );
     positions.push(part.check.options.findIndex((option) => option.why === null));
   });
   const [short, long] = LESSON_LIMITS.words;
@@ -197,15 +203,16 @@ const ship = (lesson) => ({
       prompt: part.check.prompt,
       options: part.check.options,
       explanation: part.check.explanation,
+      ...(part.check.needsReading ? { needsReading: true } : {}),
     },
   })),
 });
 
 // Reads every file in the folder except kit.js, and writes one file for each section.
-// Returns { [skillId]: { minutes, checks } } for the index.
+// Returns the lessons, and { [skillId]: { minutes, checks } } for the index.
 export async function compileLessons({ root, skills, emit, readModule, exists }) {
   const folder = join(root, "lessons");
-  if (!(await exists(folder))) return {};
+  if (!(await exists(folder))) return { lessons: [], summaries: {} };
   const lessons = [];
   for (const name of (await readdir(folder)).sort())
     if (name.endsWith(".js") && name !== "kit.js")
@@ -220,18 +227,21 @@ export async function compileLessons({ root, skills, emit, readModule, exists })
       sectionId,
       lessons: ids.map((id) => ship(lessons.find((lesson) => lesson.skillId === id))),
     });
-  return Object.fromEntries(
-    lessons.map(({ skillId, minutes, parts }) => [
-      skillId,
-      { minutes, checks: parts.length },
-    ]),
-  );
+  return {
+    lessons,
+    summaries: Object.fromEntries(
+      lessons.map(({ skillId, minutes, parts }) => [
+        skillId,
+        { minutes, checks: parts.length },
+      ]),
+    ),
+  };
 }
 
-// Returns [{ id, title, minutes, checks }] for the index.
+// Returns the lessons, and [{ id, title, minutes, checks }] for the index.
 export async function compileStrategy({ root, emit, readModule, exists }) {
   const file = join(root, "strategy.js");
-  if (!(await exists(file))) return [];
+  if (!(await exists(file))) return { lessons: [], summaries: [] };
   const lessons = validateStrategy(
     await readModule(file, "lessons"),
     "test-prep/strategy.js",
@@ -240,10 +250,13 @@ export async function compileStrategy({ root, emit, readModule, exists }) {
     schemaVersion: 1,
     lessons: lessons.map(ship),
   });
-  return lessons.map(({ id, title, minutes, parts }) => ({
-    id,
-    title,
-    minutes,
-    checks: parts.length,
-  }));
+  return {
+    lessons,
+    summaries: lessons.map(({ id, title, minutes, parts }) => ({
+      id,
+      title,
+      minutes,
+      checks: parts.length,
+    })),
+  };
 }

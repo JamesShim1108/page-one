@@ -196,4 +196,27 @@ export const bank = build("8.2", [
     "Producers have 20,000, primary consumers receive 2,000, and secondary consumers receive 200.",
     "Count the steps from producers to secondary consumers. There are two.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "makers",
+    1,
+    "medium",
+    "Which organism brings energy into an ecosystem without using light?",
+    [
+      ["A crab that eats tube worms", "A crab is a consumer."],
+      [
+        "A mushroom that grows on a dead tree",
+        "A mushroom gets its energy from organic matter that already exists.",
+      ],
+      [
+        "A cyanobacterium at the surface of a lake",
+        "This is a producer, but it uses light.",
+      ],
+      ["A bacterium that gets energy from hydrogen sulfide", null],
+    ],
+    "B",
+    "This is chemosynthesis. The bacterium is an autotroph that uses chemicals as its source of energy.",
+    "First find the producers, and then ask what each one uses.",
+    { bookOnly: true },
+  ),
 ]);

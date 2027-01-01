@@ -121,4 +121,21 @@ export const bank = build("9.5", [
     "The new position is the old position plus the integral of the rate from t = 2 to t = 5.",
     "Start at the time when you know x.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "twice",
+    1,
+    "medium",
+    "A particle has acceleration a(t) = ⟨2, 6t⟩, v(0) = ⟨1, 0⟩, and r(0) = ⟨0, 4⟩. What is r(1)?",
+    [
+      ["⟨2, 1⟩", "This leaves out the starting height of 4."],
+      ["⟨1, 5⟩", "This leaves out the starting velocity of 1 in the x-direction."],
+      ["⟨2, 5⟩", null],
+      ["⟨3, 3⟩", "This is the velocity v(1)."],
+    ],
+    "A",
+    "v(t) = ⟨1 + 2t, 3t²⟩ and r(t) = ⟨t + t², 4 + t³⟩, so r(1) = ⟨2, 5⟩.",
+    "Integrate twice, and use one starting value each time.",
+    { bookOnly: true },
+  ),
 ]);

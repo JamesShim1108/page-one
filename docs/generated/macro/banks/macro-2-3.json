@@ -237,7 +237,7 @@
     "summary": "How to define and calculate unemployment and labor force participation, and how the types of unemployment differ."
   },
   "framework": null,
-  "contentRevision": "a9678c5fdb65f1b5",
+  "contentRevision": "93f6f7be394744d6",
   "questions": [
     {
       "id": "macro-2-3-q01",
@@ -550,6 +550,66 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-2-3-b1",
+      "topicId": "macro-2-3",
+      "concept": "data",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "How does the U.S. unemployment rate usually move during and after a recession?",
+      "choices": [
+        "It falls during the recession and rises during the recovery.",
+        "It rises quickly and then falls slowly over several years.",
+        "It stays at the natural rate the entire time.",
+        "It rises slowly and then falls back in a few months."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Layoffs happen quickly, but firms hire again slowly.",
+      "choiceExplanations": [
+        "Firms lay off workers when output falls, so unemployment rises in a recession.",
+        "Layoffs happen quickly, but firms hire again slowly.",
+        "In a recession, cyclical unemployment is added to the natural rate.",
+        "After its peak in 2010, the rate needed about seven years to return to its 2007 level."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Remember the phrase “up fast, down slowly.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "macro-2-3-b2",
+      "topicId": "macro-2-3",
+      "concept": "data",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Unemployment jumped in 2020, when a pandemic closed many businesses, and fell as they opened again. Which type of unemployment explains most of the jump?",
+      "choices": [
+        "Cyclical",
+        "Natural",
+        "Frictional",
+        "Structural"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The jump came from a sudden fall in output, which is a downturn in the business cycle.",
+      "choiceExplanations": [
+        "The jump came from a sudden fall in output, which is a downturn in the business cycle.",
+        "The natural rate is frictional plus structural unemployment, and it changes slowly.",
+        "This comes from the normal search for a better job and changes slowly.",
+        "This comes from a lasting mismatch between workers and jobs."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the cause was the economy as a whole or the worker’s own search or skills.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

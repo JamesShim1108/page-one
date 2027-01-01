@@ -523,6 +523,66 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-9-9-b1",
+      "topicId": "calcbc-9-9",
+      "concept": "both",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "You want the area inside both of two polar curves. At each angle θ, which radius belongs in the integral?",
+      "choices": [
+        "The smaller of the two radii",
+        "The average of the two radii",
+        "The larger of the two radii",
+        "The difference between the two radii"
+      ],
+      "correctAnswer": 0,
+      "explanation": "As you move out from the pole, the region ends at the first curve that you reach.",
+      "choiceExplanations": [
+        "As you move out from the pole, the region ends at the first curve that you reach.",
+        "The region ends at one of the curves, not halfway between them.",
+        "This gives the area inside at least one of the curves.",
+        "Subtracting is for a region inside one curve and outside the other."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A point inside both curves cannot be past the nearer one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-9-b2",
+      "topicId": "calcbc-9-9",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "For which region do you subtract one polar area from another over the same angles?",
+      "choices": [
+        "Inside r = 1 + sin θ, with no other curve",
+        "Inside both r = 3sin θ and r = 1 + sin θ",
+        "Inside r = 3sin θ and outside r = 1 + sin θ",
+        "Inside one petal of r = cos 3θ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "“Inside one and outside the other” means the outer area minus the inner area, between the angles where the curves meet.",
+      "choiceExplanations": [
+        "One integral over a full turn gives this area.",
+        "Here you add pieces, using the nearer curve in each.",
+        "“Inside one and outside the other” means the outer area minus the inner area, between the angles where the curves meet.",
+        "This region has only one curve, so there is nothing to subtract."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Listen for “and outside.” It tells you to subtract.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

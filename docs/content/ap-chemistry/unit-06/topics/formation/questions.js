@@ -138,4 +138,21 @@ export const bank = build("6.8", [
     "First find ΔH° for CO + ½ O₂ → CO₂.",
     forms,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "backward",
+    5,
+    "hard",
+    "2 CO + O₂ → 2 CO₂ has ΔH° = −566 kJ/mol. The ΔH°f of CO₂ is −393.5 kJ/mol. What is ΔH°f of CO?",
+    [
+      ["−172.5 kJ/mol", "This adds 393.5 and −566, which leaves out the coefficients."],
+      ["−110.5 kJ/mol", null],
+      ["−221 kJ/mol", "This is for 2 moles of CO. Divide by 2."],
+      ["+110.5 kJ/mol", "The size is correct, but the sign is reversed."],
+    ],
+    "C",
+    "−566 = 2(−393.5) − 2x, so 2x = −787 + 566 = −221, and x = −110.5 kJ/mol.",
+    "Write products minus reactants, and include each coefficient.",
+    { bookOnly: true },
+  ),
 ]);

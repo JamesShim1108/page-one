@@ -121,4 +121,21 @@ export const bank = build("6.6", [
     "Split at the jump. ∫[0, 2] 3 dx = 6, and ∫[2, 4] x dx is a trapezoid with area (1/2)(2)(2 + 4) = 6.",
     "Split the interval where the rule changes, and use each rule on its own piece.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "symmetry",
+    1,
+    "easy",
+    "Let f be a continuous odd function with ∫[0, 4] f(x) dx = 9. What is ∫[−4, 4] f(x) dx?",
+    [
+      ["18", "This doubles the integral, which is correct only for an even function."],
+      ["0", null],
+      ["9", "This leaves out the interval from −4 to 0."],
+      ["−9", "This is the integral from −4 to 0 alone."],
+    ],
+    "A",
+    "An odd function has opposite signed areas on the two sides of 0, so −9 and 9 cancel.",
+    "Even functions double. Odd functions cancel.",
+    { bookOnly: true },
+  ),
 ]);

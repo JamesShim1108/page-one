@@ -192,4 +192,30 @@ export const bank = build("4.2", [
     "These students did not learn to vote at home, so the course is a likely cause.",
     "Find the choice that holds family steady and changes only the schooling.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "globalization",
+    1,
+    "medium",
+    "Which example shows American political culture influencing another country?",
+    [
+      [
+        "American voters learn about a climate policy from Denmark.",
+        "Here the influence runs from another country to the United States.",
+      ],
+      [
+        "An American city opens a market for food from many countries.",
+        "This also brings ideas and goods into the United States.",
+      ],
+      [
+        "A state changes its own voting hours.",
+        "This happens inside the United States and involves no other country.",
+      ],
+      ["Protesters abroad quote the Declaration of Independence.", null],
+    ],
+    "A",
+    "The language of rights in American documents has spread abroad. Globalization carries ideas in both directions.",
+    "Ask in which direction the idea travels.",
+    { bookOnly: true },
+  ),
 ]);

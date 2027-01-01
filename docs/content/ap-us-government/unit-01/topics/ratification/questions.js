@@ -193,4 +193,27 @@ export const bank = build("1.5", [
     "A high bar protects against a sudden majority, which was one of Madison’s worries.",
     "“Hard” is not the same as “impossible.”",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "unfinished",
+    1,
+    "medium",
+    "Congress passes a law that sets testing standards for public schools in every state. Some governors object. Which two things are being weighed?",
+    [
+      ["National standards and state control", null],
+      [
+        "National security and individual liberty",
+        "These are weighed in the debate over surveillance.",
+      ],
+      [
+        "Majority rule and minority rights in Congress",
+        "The dispute is between levels of government.",
+      ],
+      ["Large states and small states", "This was a dispute about seats in Congress."],
+    ],
+    "B",
+    "The Constitution did not settle how far the national government may go in matters that states have long controlled, such as schools.",
+    "Name the two levels of government in the story.",
+    { bookOnly: true },
+  ),
 ]);

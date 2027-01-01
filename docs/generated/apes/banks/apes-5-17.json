@@ -600,6 +600,36 @@
       ],
       "skillLabel": "Concept explanation",
       "skillCode": "1"
+    },
+    {
+      "id": "apes-5-17-b1",
+      "topicId": "apes-5-17",
+      "concept": "pests",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "Bark beetles appear in a large forest. Why do foresters usually not spray the whole forest with insecticide?",
+      "choices": [
+        "Beetles improve the health of most trees.",
+        "Removing infected trees spreads the beetles faster.",
+        "It is not practical, and it would kill many other species.",
+        "Insecticides have no effect on beetles."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Foresters remove infected trees and use IPM, which limits the harm to the rest of the forest.",
+      "choiceExplanations": [
+        "Bark beetles kill trees.",
+        "Removing infected trees helps to stop the spread.",
+        "Foresters remove infected trees and use IPM, which limits the harm to the rest of the forest.",
+        "They can kill beetles. The problem is the size of the area and the harm to other species."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Think about everything else that lives in the forest.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

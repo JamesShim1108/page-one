@@ -139,4 +139,30 @@ export const bank = build("5.8", [
     "When a real place differs from the model, you know to look for another cause, such as climate, policy, or technology.",
     "What can you learn by leaving everything out except for one factor?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "scales",
+    2,
+    "medium",
+    "Why do vineyards often not fit the rings of the von Thünen model?",
+    [
+      [
+        "Wine has to be sold on the day that it is made.",
+        "Wine keeps for years, so it does not have to be made near the market.",
+      ],
+      [
+        "Vineyards need more land for each dollar earned than ranches do.",
+        "Ranching uses the most land for each dollar. Vineyards use little.",
+      ],
+      [
+        "Grapes cost nothing to transport.",
+        "They do cost something to transport, but other factors matter more.",
+      ],
+      ["They depend on climate and soil more than on distance to market.", null],
+    ],
+    "A",
+    "The model assumes that the land is the same everywhere. Specialty crops grow where conditions suit them.",
+    "Ask which assumption of the model fails.",
+    { bookOnly: true },
+  ),
 ]);

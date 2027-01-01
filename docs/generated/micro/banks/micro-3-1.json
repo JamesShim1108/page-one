@@ -598,6 +598,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-3-1-b1",
+      "topicId": "micro-3-1",
+      "concept": "run",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "A bakery can hire more workers this week, but it needs a year to build a second kitchen. Which statement is true?",
+      "choices": [
+        "The long run begins after one year for every firm.",
+        "This week is the long run, because labor can change.",
+        "This week is the short run, and labor is a fixed input.",
+        "This week is the short run, and labor is a variable input."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The kitchen is fixed, so the bakery is in the short run. Labor can change, so it is a variable input.",
+      "choiceExplanations": [
+        "The length of the long run depends on the firm.",
+        "In the long run, every input can change. The kitchen cannot change yet.",
+        "Labor can change this week, so it is variable.",
+        "The kitchen is fixed, so the bakery is in the short run. Labor can change, so it is a variable input."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Look for at least one input that cannot change.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

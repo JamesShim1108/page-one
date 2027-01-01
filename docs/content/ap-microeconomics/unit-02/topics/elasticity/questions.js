@@ -166,4 +166,21 @@ export const bank = build("2.3", [
     "0.2 × 30% = 6%, and the price gain of 30% is much larger.",
     "Elasticity × percentage change in price = percentage change in quantity.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "line",
+    2,
+    "hard",
+    "Demand is Q = 24 − 2P. At which price is the price elasticity of demand equal to 1 in size?",
+    [
+      ["$3", "At $3, Q = 18, and the elasticity is 2 × 3/18 = 1/3."],
+      ["$12", "At $12, nobody buys. Demand is most elastic near this price."],
+      ["$9", "At $9, Q = 6, and the elasticity is 2 × 9/6 = 3."],
+      ["$6", null],
+    ],
+    "C",
+    "At $6, Q = 12, and the elasticity is 2 × 6/12 = 1. This is the middle of the line, where revenue is largest.",
+    "On a straight demand curve, the elasticity is 1 at the midpoint.",
+    { bookOnly: true },
+  ),
 ]);

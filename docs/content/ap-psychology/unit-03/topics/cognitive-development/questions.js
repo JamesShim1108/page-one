@@ -196,4 +196,30 @@ export const bank = build("3.4", [
     "If babies are surprised by a vanished object, they may understand object permanence earlier than he thought.",
     "Match the size of the claim to the evidence. The ages may be wrong even if the order is correct.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "adulthood",
+    1,
+    "medium",
+    "A healthy 70-year-old does a new type of logic puzzle more slowly than she did at 30. What best explains the change?",
+    [
+      [
+        "Older adults can no longer learn.",
+        "Learning continues. Quick reasoning about new problems slows.",
+      ],
+      [
+        "Crystallized intelligence tends to decline with age.",
+        "Crystallized intelligence is stored knowledge, which stays fairly stable.",
+      ],
+      [
+        "Dementia is a normal part of aging.",
+        "Dementia is a group of disorders, and it is not a normal part of aging.",
+      ],
+      ["Fluid intelligence tends to decline with age.", null],
+    ],
+    "B",
+    "Quick reasoning about new problems is fluid intelligence, which tends to fall through adulthood.",
+    "Ask whether the task needs stored knowledge or quick reasoning.",
+    { bookOnly: true },
+  ),
 ]);

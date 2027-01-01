@@ -155,4 +155,30 @@ export const bank = build("2.9", [
     "300 − 20,000(0.008) = 300 − 160 = 140.",
     "How much does the company pay out on average?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "interpret",
+    4,
+    "medium",
+    "X is the number of goals that a team scores in a game, and the mean of X is 1.4. Which interpretation is best?",
+    [
+      ["Over many games, the team averages about 1.4 goals per game.", null],
+      [
+        "The team will score 1.4 goals in its next game.",
+        "No single game can have 1.4 goals. The mean describes the long run.",
+      ],
+      [
+        "In its next 10 games, the team will score exactly 14 goals.",
+        "The total for 10 games varies from one set of games to another.",
+      ],
+      [
+        "In most games, the team scores 1 or 2 goals.",
+        "The mean does not say which values are most common.",
+      ],
+    ],
+    "D",
+    "The mean of a random variable is its average over many repetitions.",
+    "Look for the long run, the average, and the context.",
+    { bookOnly: true },
+  ),
 ]);

@@ -512,6 +512,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-5-6-b1",
+      "topicId": "gov-5-6",
+      "concept": "good-or-bad",
+      "difficulty": "medium",
+      "skill": "source-analysis",
+      "prompt": "In Federalist No. 10, why does Madison not want to ban factions?",
+      "choices": [
+        "Factions are too small to cause any harm.",
+        "Factions always work for the common good.",
+        "The Constitution gives factions seats in Congress.",
+        "A ban would destroy liberty."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Madison says that the cure would be worse than the disease, so he would let many factions compete.",
+      "choiceExplanations": [
+        "Madison fears that a large faction could control the government.",
+        "Madison warns that factions can act against the rights of others.",
+        "It does not. Seats belong to representatives of the people and the states.",
+        "Madison says that the cure would be worse than the disease, so he would let many factions compete."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Madison wants to control the effects, not the causes.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Source analysis",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

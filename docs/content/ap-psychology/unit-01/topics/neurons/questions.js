@@ -230,4 +230,30 @@ export const bank = build("1.3", [
     "The finding is a correlation. Either variable could influence the other, or a third variable could affect both.",
     "Nothing was manipulated or randomly assigned, so the direction of cause is unknown.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "neurons-and-glia",
+    1,
+    "medium",
+    "A disease destroys glial cells in the brain and spares the neurons at first. Which problem is most likely to appear first?",
+    [
+      [
+        "Neurons no longer release neurotransmitters.",
+        "Neurons make and release these themselves, and the neurons were spared.",
+      ],
+      [
+        "Reflexes stop, because glia carry commands to the muscles.",
+        "Motor neurons carry commands to the muscles.",
+      ],
+      ["The neurons lose support and insulation, so they work poorly.", null],
+      [
+        "Nothing changes, because glia have no function.",
+        "Glia provide structure, insulation, and waste transport.",
+      ],
+    ],
+    "A",
+    "Glia do not carry messages, but they keep the neurons that do so working.",
+    "Neurons carry messages. Ask what the other cells do for them.",
+    { bookOnly: true },
+  ),
 ]);

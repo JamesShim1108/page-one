@@ -145,4 +145,21 @@ export const bank = build("10.6", [
     "Let u = 1/n. Then sin(1/n)/(1/n) = (sin u)/u, whose limit is 1, and Σ 1/n diverges.",
     "For a small angle, what is sin x close to?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "choose",
+    1,
+    "medium",
+    "Which series is the best partner for a limit comparison test on Σ (3n² + 1)/(n⁴ + 5n)?",
+    [
+      ["Σ 1/n²", null],
+      ["Σ n²", "This uses the top but ignores the bottom."],
+      ["Σ 1/n³", "The largest powers are 2 and 4, which differ by 2 and not by 3."],
+      ["Σ 1/n⁴", "This uses the bottom but ignores the n² on top."],
+    ],
+    "D",
+    "For large n, the terms behave like 3n²/n⁴ = 3/n². Σ 1/n² converges, so this series converges too.",
+    "Keep only the largest power on top and on the bottom.",
+    { bookOnly: true },
+  ),
 ]);

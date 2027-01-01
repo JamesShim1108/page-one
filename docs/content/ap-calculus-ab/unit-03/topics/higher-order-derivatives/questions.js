@@ -121,4 +121,21 @@ export const bank = build("3.6", [
     "W″ is the rate of change of W′, so its units are (liters per minute) per minute.",
     "Each derivative divides by the unit of t once more.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "implicit-second-derivative",
+    1,
+    "hard",
+    "For y² = 4x, dy/dx = 2/y. What is d²y/dx² in terms of y?",
+    [
+      ["4/y³", "The derivative of 2y⁻¹ has a negative sign."],
+      ["−4/y³", null],
+      ["−2/y³", "This replaces dy/dx with 1/y, but dy/dx = 2/y."],
+      ["−2/y²", "This leaves out dy/dx, which the chain rule requires."],
+    ],
+    "D",
+    "The derivative of 2y⁻¹ is −2y⁻² · dy/dx. Replacing dy/dx with 2/y gives −4/y³.",
+    "After you differentiate y, multiply by dy/dx, and then replace it.",
+    { bookOnly: true },
+  ),
 ]);

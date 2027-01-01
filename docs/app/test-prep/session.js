@@ -255,7 +255,11 @@ export function createTestPrepSession({
     if (mode === "module" && phase !== "results")
       for (const id of ids) {
         const result = checkResponse(byId.get(id), responses[id]);
-        if (result.answered) progress.record(byId.get(id), { correct: result.correct });
+        if (result.answered)
+          progress.record(byId.get(id), {
+            correct: result.correct,
+            response: responses[id],
+          });
       }
     phase = "results";
     focusAfter("#tp-results-title");
@@ -643,6 +647,7 @@ export function createTestPrepSession({
       const { skillId } = byId.get(id);
       progress.record(byId.get(id), {
         correct: next.result.correct,
+        response: next.response,
         guessed: guesses.has(id),
         seconds: time,
         sectionId: skillsById.get(skillId)?.sectionId,

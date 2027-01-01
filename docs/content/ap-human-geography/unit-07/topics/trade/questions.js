@@ -140,4 +140,24 @@ export const bank = build("7.6", [
     "Read the last two rows. Which number rises?",
     steel,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "groups",
+    1,
+    "easy",
+    "Two countries disagree about a tariff. Which organization sets rules for world trade and settles such disputes?",
+    [
+      [
+        "The Organization of the Petroleum Exporting Countries (OPEC)",
+        "Its members export oil and agree on how much to produce.",
+      ],
+      ["Mercosur", "This group promotes trade among countries in South America."],
+      ["The World Trade Organization", null],
+      ["The European Union", "This union covers only its own members."],
+    ],
+    "A",
+    "The WTO sets trade rules for its members around the world and hears their disputes.",
+    "Look for the group that covers the whole world and all goods.",
+    { bookOnly: true },
+  ),
 ]);

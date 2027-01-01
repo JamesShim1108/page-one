@@ -166,4 +166,33 @@ export const bank = topicBank("8.11", [
     "The “Nineteenth Amendment” choice is plausible because it is part of the same long history, but these activists were young in the 1960s.",
     { r: "causation", kc: ["KC-8.3.II.B.i"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "lgbtq",
+    sub: "1.B",
+    lo: "L",
+    kc: ["KC-8.2.II.A"],
+    q: "Which of the following was a later result of the movement that grew after the events at the Stonewall Inn in 1969?",
+    right:
+      "The American Psychiatric Association stopped listing homosexuality as a mental illness.",
+    at: 3,
+    wrong: [
+      [
+        "Police in New York stopped all raids on the day after the events.",
+        "The movement took years to change laws and police practice.",
+      ],
+      [
+        "Small groups began to meet quietly for the first time.",
+        "Such groups had existed since the 1950s, before Stonewall.",
+      ],
+      [
+        "Congress added gay rights to the Civil Rights Act of 1964.",
+        "The act was not changed in this way after Stonewall.",
+      ],
+    ],
+    why: "The change came in 1973, after years of public protest and pressure.",
+    d: "The choice about small groups describes the 1950s, before the movement became large and public.",
+    near: 1,
+  },
 ]);

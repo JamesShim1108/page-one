@@ -144,4 +144,52 @@ export const bank = build("5.5", [
     "Compare the water that is pumped with the water that arrives.",
     farm,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "aquifer",
+    1,
+    "easy",
+    "Farms pump water from an aquifer faster than rain replaces it. What happens to the water table?",
+    [
+      [
+        "It stays the same, because an aquifer refills each year.",
+        "Some aquifers took thousands of years to fill.",
+      ],
+      ["It falls, so wells must go deeper.", null],
+      [
+        "It falls at first and then refills when the crops are harvested.",
+        "Pumping each season removes more than rain returns.",
+      ],
+      [
+        "It rises, because irrigation water soaks back in.",
+        "Only a part returns. Much of the water evaporates or is used by the crops.",
+      ],
+    ],
+    "D",
+    "When more water leaves than enters, the level of the groundwater drops.",
+    "Compare the water going out with the water coming in.",
+    { bookOnly: true },
+  ),
+  question(
+    "aquifer",
+    7,
+    "medium",
+    "Farmers above the Ogallala Aquifer want its water to last longer. Which change would help most?",
+    [
+      ["Replacing spray irrigation with drip irrigation", null],
+      ["Planting crops that need more water", "This would empty the aquifer faster."],
+      [
+        "Drilling deeper wells in the same fields",
+        "This reaches more water, but it does not reduce the amount that is taken.",
+      ],
+      [
+        "Changing from drip irrigation to flooding the fields",
+        "Flooding loses more water to evaporation and runoff.",
+      ],
+    ],
+    "C",
+    "Drip irrigation puts water at the roots and loses little to evaporation, so less has to be pumped.",
+    "A solution has to reduce the water that is taken out.",
+    { bookOnly: true },
+  ),
 ]);

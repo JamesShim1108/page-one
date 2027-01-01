@@ -163,4 +163,33 @@ export const bank = build("1.10", [
     "It names the variables (music and height), the comparison (greater or not), and the population (bean plants of this type).",
     "Check for three parts: what, compared how, and for whom.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "confounding",
+    2,
+    "medium",
+    "On days when more ice cream is sold, more people drown. Which choice explains a confounding variable?",
+    [
+      [
+        "Ice cream itself, which makes swimmers tired",
+        "This claims that ice cream is the cause. It is not a third variable.",
+      ],
+      [
+        "The number of lifeguards, which changes how many people drown",
+        "This is linked to drowning, but no link to ice cream sales is given.",
+      ],
+      [
+        "Hot weather, which raises ice cream sales and brings more people to the water",
+        null,
+      ],
+      [
+        "The price of ice cream, which changes how much is sold",
+        "This is linked to sales, but no link to drowning is given.",
+      ],
+    ],
+    "B",
+    "A confounding variable is related to both the explanatory variable and the response.",
+    "Check for two links, not one.",
+    { bookOnly: true },
+  ),
 ]);

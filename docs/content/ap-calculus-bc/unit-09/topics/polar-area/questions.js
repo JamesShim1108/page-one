@@ -121,4 +121,21 @@ export const bank = build("9.8", [
     "r = 0 when cos θ = −1/2, at 2π/3 and 4π/3. Between them r is negative, and the small loop is drawn.",
     "Find where r = 0. Where is r negative?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "compute",
+    1,
+    "hard",
+    "What is the area inside the curve r = 2 + cos θ?",
+    [
+      ["4π", "This leaves out the cos² θ term when the radius is squared."],
+      ["9π/2", null],
+      ["7π/2", "This subtracts the cos² θ term. Squaring the radius adds it."],
+      ["9π", "This leaves out the 1/2 in the area formula."],
+    ],
+    "D",
+    "(1/2) ∫[0, 2π] (4 + 4cos θ + cos² θ) dθ = (1/2)(8π + 0 + π) = 9π/2.",
+    "Expand the square first, and then rewrite cos² θ.",
+    { bookOnly: true },
+  ),
 ]);

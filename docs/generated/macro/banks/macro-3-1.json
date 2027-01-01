@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-3-1-b1",
+      "topicId": "macro-3-1",
+      "concept": "curve",
+      "difficulty": "easy",
+      "skill": "principles-and-models",
+      "prompt": "What does the aggregate demand curve add up at each price level?",
+      "choices": [
+        "Wages + rent + interest + profit",
+        "The quantity demanded of one good",
+        "C + I + G + Xn",
+        "C + I + G"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Aggregate demand is the spending of households, firms, the government, and foreigners on a country’s output.",
+      "choiceExplanations": [
+        "This is the income approach to GDP, not aggregate demand.",
+        "This is the demand curve of a single market.",
+        "Aggregate demand is the spending of households, firms, the government, and foreigners on a country’s output.",
+        "This leaves out net exports, the spending of foreigners minus imports."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Count the four groups that buy a country’s output.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

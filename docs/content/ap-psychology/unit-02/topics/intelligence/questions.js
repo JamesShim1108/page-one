@@ -232,4 +232,30 @@ export const bank = build("2.8", [
     "A growth mindset treats ability as something that can develop. A fixed mindset treats it as set.",
     "Listen for “yet.” It leaves room for change.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "theories",
+    1,
+    "medium",
+    "A teacher says that a student has strong musical intelligence and weaker spatial intelligence. Whose theory does the teacher use?",
+    [
+      ["Howard Gardner’s multiple intelligences", null],
+      [
+        "Robert Sternberg’s three intelligences",
+        "Sternberg’s three are analytical, creative, and practical.",
+      ],
+      [
+        "Hermann Ebbinghaus’s forgetting curve",
+        "This describes memory, not intelligence.",
+      ],
+      [
+        "Charles Spearman’s general intelligence",
+        "Spearman proposed one ability behind all tasks.",
+      ],
+    ],
+    "D",
+    "Gardner proposed several separate intelligences, including musical, spatial, and interpersonal.",
+    "Match the names of the abilities to the theorist.",
+    { bookOnly: true },
+  ),
 ]);

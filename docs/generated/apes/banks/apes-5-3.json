@@ -624,6 +624,36 @@
       ],
       "skillLabel": "Text analysis",
       "skillCode": "3"
+    },
+    {
+      "id": "apes-5-3-b1",
+      "topicId": "apes-5-3",
+      "concept": "both",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "Which statement gives both a benefit and a cost of the Green Revolution?",
+      "choices": [
+        "Farms used more pesticides, and runoff increased.",
+        "Farms returned to hand tools, and the soil recovered.",
+        "Harvests rose, and fewer people went hungry.",
+        "Harvests rose, but farms needed more fertilizer, water, and fuel."
+      ],
+      "correctAnswer": 3,
+      "explanation": "High-yield crops produced more food, but they depend on continued inputs.",
+      "choiceExplanations": [
+        "Both parts of this statement are costs.",
+        "The Green Revolution brought more machines, not fewer.",
+        "Both parts of this statement are benefits.",
+        "High-yield crops produced more food, but they depend on continued inputs."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check that one part is good and the other part is not.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

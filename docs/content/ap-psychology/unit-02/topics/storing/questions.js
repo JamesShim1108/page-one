@@ -240,4 +240,27 @@ export const bank = build("2.5", [
     "Leo used elaborative rehearsal, which leads to better long-term storage than maintenance rehearsal does.",
     "Equal time does not mean equal processing.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "duration-and-capacity",
+    1,
+    "medium",
+    "A student hears a 12-digit number once, cannot rehearse it, and remembers only the first few digits a moment later. Which limit does this show?",
+    [
+      ["The short life of long-term memory", "Long-term memory can last a lifetime."],
+      [
+        "The small capacity of sensory memory",
+        "Sensory memory holds a great deal, but only for a moment.",
+      ],
+      [
+        "The limit of 12 items in working memory",
+        "Working memory holds only a few chunks.",
+      ],
+      ["The small capacity of short-term memory", null],
+    ],
+    "A",
+    "Short-term memory holds about 7 items, and fewer without chunking or rehearsal.",
+    "Ask which store holds items for seconds and has room for only a few.",
+    { bookOnly: true },
+  ),
 ]);

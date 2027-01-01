@@ -148,4 +148,30 @@ export const bank = build("5.6", [
     "The larger the activation energy, the more a rise in temperature helps.",
     "The Arrhenius equation links k, Eₐ, and temperature.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "transition",
+    1,
+    "medium",
+    "Two particles collide and reach the transition state. What can happen next?",
+    [
+      [
+        "They stay there as a stable substance that can be collected.",
+        "The transition state lasts for only an instant.",
+      ],
+      [
+        "They need more energy from a catalyst before anything happens.",
+        "From the top of the hill, both directions lead down in energy.",
+      ],
+      ["They can form products or go back to the reactants.", null],
+      [
+        "They must form products, because they have passed the activation energy.",
+        "Reaching the top does not guarantee products.",
+      ],
+    ],
+    "D",
+    "At the top of the energy profile, bonds are partly broken and partly formed, and the particles can go either way.",
+    "Picture a ball at the top of a hill.",
+    { bookOnly: true },
+  ),
 ]);

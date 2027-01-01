@@ -588,6 +588,36 @@
       ],
       "skillLabel": "Analyze data",
       "skillCode": "3"
+    },
+    {
+      "id": "stats-2-9-b1",
+      "topicId": "stats-2-9",
+      "concept": "interpret",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "X is the number of goals that a team scores in a game, and the mean of X is 1.4. Which interpretation is best?",
+      "choices": [
+        "Over many games, the team averages about 1.4 goals per game.",
+        "The team will score 1.4 goals in its next game.",
+        "In its next 10 games, the team will score exactly 14 goals.",
+        "In most games, the team scores 1 or 2 goals."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The mean of a random variable is its average over many repetitions.",
+      "choiceExplanations": [
+        "The mean of a random variable is its average over many repetitions.",
+        "No single game can have 1.4 goals. The mean describes the long run.",
+        "The total for 10 games varies from one set of games to another.",
+        "The mean does not say which values are most common."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the long run, the average, and the context.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

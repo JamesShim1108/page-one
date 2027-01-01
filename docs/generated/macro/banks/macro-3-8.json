@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-3-8-b1",
+      "topicId": "macro-3-8",
+      "concept": "graph",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "An economy has an inflationary gap. Which fiscal policy and shift would close it?",
+      "choices": [
+        "Lower taxes shift AD to the left.",
+        "Higher taxes shift AD to the left.",
+        "Higher taxes shift SRAS to the right.",
+        "Higher government purchases shift AD to the right."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Contractionary policy lowers spending, so AD shifts left, back toward full-employment output.",
+      "choiceExplanations": [
+        "Lower taxes raise consumption and shift AD to the right.",
+        "Contractionary policy lowers spending, so AD shifts left, back toward full-employment output.",
+        "In this model, fiscal policy moves AD and not SRAS.",
+        "This would make the inflationary gap larger."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "First decide whether spending should rise or fall.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

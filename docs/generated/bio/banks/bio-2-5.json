@@ -530,6 +530,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-2-5-b1",
+      "topicId": "bio-2-5",
+      "concept": "balance",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "A poison stops the membrane of a cell from controlling what passes through it. What happens to the concentration gradients of the cell?",
+      "choices": [
+        "They stay the same, because gradients do not need a membrane.",
+        "They reverse, so that the cell stores more energy.",
+        "They grow larger, because nothing blocks the solutes.",
+        "They disappear, and the cell dies."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Without a selective membrane, the inside and the outside become the same, and the stored energy is lost.",
+      "choiceExplanations": [
+        "A selective membrane is what keeps the two sides different.",
+        "Free diffusion removes a gradient. It does not reverse it.",
+        "Solutes spread until the concentrations are equal.",
+        "Without a selective membrane, the inside and the outside become the same, and the stored energy is lost."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask what keeps the inside different from the outside.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

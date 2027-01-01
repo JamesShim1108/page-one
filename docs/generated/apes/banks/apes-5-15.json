@@ -604,6 +604,36 @@
       ],
       "skillLabel": "Concept explanation",
       "skillCode": "1"
+    },
+    {
+      "id": "apes-5-15-b1",
+      "topicId": "apes-5-15",
+      "concept": "graze",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "What is a drawback of no-till farming?",
+      "choices": [
+        "Soil erosion increases, because the ground is left bare.",
+        "The soil loses its organic matter, because plowing removes it.",
+        "Livestock eat the crop, because the fields are not fenced.",
+        "Weeds can spread, so some farmers use more herbicide."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Plowing kills weeds. Without it, farmers often need another way to control them.",
+      "choiceExplanations": [
+        "No-till leaves plant remains that cover the soil, so erosion falls.",
+        "No-till avoids plowing, which helps the soil keep organic matter.",
+        "This is a matter of fencing and not of tillage.",
+        "Plowing kills weeds. Without it, farmers often need another way to control them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what job the plow used to do.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -313,4 +313,32 @@ export const bank = topicBank("4.12", [
     d: "The “give-up” choice is plausible because the words were a warning, but Douglass drew the opposite lesson.",
     stim: excerpts.douglassPathway,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "enslaved-families-and-communities",
+    sub: "1.B",
+    lo: "L",
+    kc: ["KC-4.1.II.D"],
+    q: "Why did Southern states pass laws against teaching enslaved people to read?",
+    right: "Slaveholders feared that literacy would help enslaved people resist.",
+    at: 2,
+    wrong: [
+      [
+        "Enslaved people had asked for teaching only in African languages.",
+        "Many enslaved people tried to learn to read English, often in secret.",
+      ],
+      [
+        "Federal law required the states to ban such teaching.",
+        "These were state laws. No federal law required them.",
+      ],
+      [
+        "Slaveholders wanted to save the cost of building schools.",
+        "The laws also banned private and secret teaching, which cost slaveholders nothing.",
+      ],
+    ],
+    why: "Reading gave access to ideas about freedom, and writing made it possible to forge passes and to communicate.",
+    d: "The choice about cost does not fit, because the laws punished teaching that cost slaveholders nothing.",
+    near: 3,
+  },
 ]);

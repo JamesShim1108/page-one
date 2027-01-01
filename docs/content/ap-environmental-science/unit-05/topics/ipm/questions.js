@@ -157,4 +157,27 @@ export const bank = build("5.14", [
     "Each spray favors the pests that can survive it. With fewer sprays, resistant pests have less of an advantage.",
     "What does each spray select for?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "steps",
+    1,
+    "medium",
+    "How does integrated pest management (IPM) treat synthetic pesticides?",
+    [
+      ["It never uses them.", "This describes organic farming more closely than IPM."],
+      ["It uses them in small amounts when other methods are not enough.", null],
+      [
+        "It uses them first and other methods later.",
+        "IPM begins with counting pests and with biological and physical methods.",
+      ],
+      [
+        "It uses them on a fixed schedule each week.",
+        "IPM sprays only when the pest count calls for it.",
+      ],
+    ],
+    "A",
+    "IPM combines several methods and keeps chemicals for cases in which the others fail.",
+    "Do not confuse IPM with organic farming.",
+    { bookOnly: true },
+  ),
 ]);

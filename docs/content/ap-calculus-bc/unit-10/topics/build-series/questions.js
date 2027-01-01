@@ -124,4 +124,21 @@ export const bank = build("10.15", [
     "x²sin x = x³ − x⁵/6 + ⋯. f⁽⁵⁾(0) = 5! · (−1/6) = −20.",
     "Find the coefficient of x⁵ in the series.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "read",
+    1,
+    "medium",
+    "The Maclaurin series for f begins 1 − x²/2 + x⁴/12 − ⋯. What is f⁽⁴⁾(0)?",
+    [
+      ["−1", "This is f″(0), from the x² term."],
+      ["2", null],
+      ["1/3", "This multiplies the coefficient by 4 and not by 4!."],
+      ["1/12", "This is the coefficient. Multiply it by 4! to get the derivative."],
+    ],
+    "D",
+    "The coefficient of x⁴ equals f⁽⁴⁾(0)/4!, so f⁽⁴⁾(0) = 24 · (1/12) = 2.",
+    "The derivative is the coefficient times n!.",
+    { bookOnly: true },
+  ),
 ]);

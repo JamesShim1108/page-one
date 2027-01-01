@@ -176,4 +176,30 @@ export const bank = build("8.1", [
     "The masses are 0.8 kg and 3.0 kg. The total is 3.8 kg in 0.004 m³, or 950 kg/m³.",
     "Find the total mass and the total volume.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "ideal",
+    1,
+    "easy",
+    "Why does honey not fit the model of an ideal fluid?",
+    [
+      [
+        "It is denser than water.",
+        "An ideal fluid can have any density, as long as the density stays the same.",
+      ],
+      [
+        "It takes the shape of its container.",
+        "All fluids do this, including an ideal one.",
+      ],
+      [
+        "It can be compressed easily.",
+        "Honey, like other liquids, is very hard to compress.",
+      ],
+      ["It has a high viscosity, so friction acts within it as it flows.", null],
+    ],
+    "C",
+    "An ideal fluid has no viscosity and cannot be compressed. Honey fails the first condition.",
+    "Check both conditions: compression and internal friction.",
+    { bookOnly: true },
+  ),
 ]);

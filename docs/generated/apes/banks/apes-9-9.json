@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-9-9-b1",
+      "topicId": "apes-9-9",
+      "concept": "pressure",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Heavy fishing removes the largest fish of a species each year. After many generations, adults are smaller. What best explains this?",
+      "choices": [
+        "Fishing caused mutations that make fish small.",
+        "Large fish moved to another ocean.",
+        "Each fish chose to grow less to avoid the nets.",
+        "Smaller fish survived and bred more often."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Fishing is a selective pressure: it changes which individuals live long enough to breed.",
+      "choiceExplanations": [
+        "Nets do not cause mutations. They affect which fish survive.",
+        "The fish were caught. The question describes survival, not migration.",
+        "An individual does not choose its traits. The mix of traits in the population changes.",
+        "Fishing is a selective pressure: it changes which individuals live long enough to breed."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask who was left to breed.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

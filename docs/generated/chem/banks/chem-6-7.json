@@ -618,6 +618,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-6-7-b1",
+      "topicId": "chem-6-7",
+      "concept": "limits",
+      "difficulty": "easy",
+      "skill": "argumentation",
+      "prompt": "Bond energies are used to estimate ΔH for a reaction that has a liquid product. Why might the estimate be off?",
+      "choices": [
+        "Liquids contain no covalent bonds.",
+        "Bond energies can be used only for reactions that absorb heat.",
+        "Breaking bonds releases different amounts of energy each time.",
+        "Bond energies are average values for gases."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The tables give averages for molecules in the gas state, so a liquid product adds to the error.",
+      "choiceExplanations": [
+        "The molecules in a liquid keep their covalent bonds.",
+        "They can be used for both kinds of reactions.",
+        "Breaking a bond always takes in energy.",
+        "The tables give averages for molecules in the gas state, so a liquid product adds to the error."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which state the tabulated values describe.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

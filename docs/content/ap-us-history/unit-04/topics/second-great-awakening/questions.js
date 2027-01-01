@@ -234,4 +234,32 @@ export const bank = topicBank("4.10", [
     why: "Black churches gave free African Americans leadership, community, and independence from white-led congregations.",
     d: "The “state laws” choice is plausible because segregation was widespread, but founders acted by their own choice.",
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "effects-of-the-awakening",
+    sub: "1.B",
+    lo: "J",
+    kc: ["KC-4.1.II.A.i"],
+    q: "How did the Second Great Awakening affect churches in the South?",
+    right: "Many white and Black Southerners joined Methodist and Baptist congregations.",
+    at: 3,
+    wrong: [
+      [
+        "Many white and Black Southerners left Christianity for utopian communities.",
+        "Some utopian groups formed, mostly in the North, but revivals drew people into churches.",
+      ],
+      [
+        "Southern states closed churches that held revivals.",
+        "Revivals spread widely in the South.",
+      ],
+      [
+        "It had no effect, because the revivals reached only Northern cities.",
+        "The revivals reached the frontier and the South as well as the settled East.",
+      ],
+    ],
+    why: "Revivals drew large numbers of people, both free and enslaved, to these churches.",
+    d: "The choice about utopian communities names a real effect of the age, but it involved far fewer people and mostly Northerners.",
+    near: 0,
+  },
 ]);

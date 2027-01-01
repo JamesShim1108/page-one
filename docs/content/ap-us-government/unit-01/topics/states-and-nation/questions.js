@@ -174,4 +174,30 @@ export const bank = build("1.7", [
     "The money helps, but the state must use it in one narrow way.",
     "The complaint has two parts: it is aid, and it has strings.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "federalist-39",
+    4,
+    "hard",
+    "In Federalist No. 39, which part of the new government does Madison treat as national?",
+    [
+      [
+        "The ratification of the Constitution, because each state votes by itself",
+        "Madison calls this federal, because the states act separately.",
+      ],
+      [
+        "The state governments, because they act on the people directly",
+        "These are not part of the national government.",
+      ],
+      [
+        "The Senate, because each state has equal votes",
+        "Madison calls this part federal, because it represents the states as equals.",
+      ],
+      ["The House, because the people elect it by population", null],
+    ],
+    "C",
+    "For Madison, “national” means that the government rests on the people directly. The House does.",
+    "National: the people. Federal: the states as members.",
+    { bookOnly: true },
+  ),
 ]);

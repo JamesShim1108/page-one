@@ -127,4 +127,24 @@ export const bank = build("6.9", [
     "−394 + 2(−286) + 890 = −76 kJ/mol.",
     "CH₄ must be on the right, so which reaction is reversed?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "path",
+    5,
+    "medium",
+    "A → B has ΔH = +40 kJ/mol, and B → C has ΔH = −100 kJ/mol. What is ΔH for A → C in one step?",
+    [
+      ["−60 kJ/mol", null],
+      ["−140 kJ/mol", "This treats the first step as if it released heat."],
+      ["+140 kJ/mol", "This adds the sizes and ignores the signs."],
+      [
+        "It cannot be found, because the one-step path is different.",
+        "ΔH depends only on the start and the end.",
+      ],
+    ],
+    "B",
+    "The sum of the steps is +40 + (−100) = −60 kJ/mol, and any path from A to C gives the same total.",
+    "Keep each sign when you add the steps.",
+    { bookOnly: true },
+  ),
 ]);

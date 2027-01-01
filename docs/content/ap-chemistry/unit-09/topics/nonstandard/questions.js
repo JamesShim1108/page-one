@@ -144,4 +144,30 @@ export const bank = build("9.10", [
     "E = 0.80 − (0.0257/2) ln(10⁴) = 0.80 − 0.01285 × 9.21 = 0.68 V.",
     "First decide whether E is above or below E°.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "concentration",
+    6,
+    "medium",
+    "A concentration cell has zinc electrodes in 0.050 M and 1.0 M Zn²⁺. At which electrode does zinc metal dissolve?",
+    [
+      [
+        "The one in 1.0 M Zn²⁺, which is the anode",
+        "On this side, Zn²⁺ ions turn into metal, so it is the cathode.",
+      ],
+      ["The one in 0.050 M Zn²⁺, which is the anode", null],
+      [
+        "The one in 0.050 M Zn²⁺, which is the cathode",
+        "The side is correct, but metal that dissolves is oxidized, and oxidation is at the anode.",
+      ],
+      [
+        "Neither, because both electrodes are zinc",
+        "E° is 0, but the different concentrations still give a small current.",
+      ],
+    ],
+    "A",
+    "The cell makes the concentrations more equal. Zinc dissolves on the dilute side, which raises its Zn²⁺ concentration.",
+    "Ask which side has to gain ions.",
+    { bookOnly: true },
+  ),
 ]);

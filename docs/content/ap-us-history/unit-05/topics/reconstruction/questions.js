@@ -315,4 +315,32 @@ export const bank = topicBank("5.10", [
     d: "The “Civil Rights Act” choice is plausible because it responded to the Black Codes, but it was a reaction to them rather than an effect of the exception.",
     stim: excerpts.originalAmendmentsTable,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "reconstruction-in-the-south",
+    sub: "1.B",
+    lo: "K",
+    kc: ["KC-5.3.II.C"],
+    q: "Which of the following best explains why Reconstruction failed to secure lasting rights for African Americans?",
+    right: "Violent resistance in the South and weaker support in the North",
+    at: 2,
+    wrong: [
+      [
+        "Violent resistance in the South and the failure to ratify the Fifteenth Amendment",
+        "The Fifteenth Amendment was ratified in 1870. It was not enforced.",
+      ],
+      [
+        "The refusal of freed people to take part in politics",
+        "Black men voted in large numbers and held office.",
+      ],
+      [
+        "A ruling that Southern states could not set up public schools",
+        "The new state governments did set up public schools.",
+      ],
+    ],
+    why: "Groups such as the Ku Klux Klan attacked voters and officials, and many Northerners stopped supporting the effort.",
+    d: "The choice about the Fifteenth Amendment is half correct. The amendment was ratified, but later governments did not enforce it.",
+    near: 0,
+  },
 ]);

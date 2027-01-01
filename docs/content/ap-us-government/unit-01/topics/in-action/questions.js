@@ -189,4 +189,33 @@ export const bank = build("1.9", [
     "It gives a reason that many access points could make influence less equal.",
     "A counterargument must push against the claim and give a reason.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "explain-it",
+    1,
+    "medium",
+    "A question asks a student to explain how federalism affected a state’s response to a wildfire. Which sentence does the most to earn the point?",
+    [
+      [
+        "The wildfire burned for two weeks, and many people lost their homes.",
+        "This gives details but names no principle.",
+      ],
+      [
+        "Because power is divided, the state led the response and had to ask for national help.",
+        null,
+      ],
+      [
+        "Federalism was important in the wildfire, as the scenario shows.",
+        "This says that there is a link but does not explain it.",
+      ],
+      [
+        "Federalism is a system that divides power between levels of government.",
+        "This names the principle but does not link it to the wildfire.",
+      ],
+    ],
+    "D",
+    "The sentence names the principle, points to the detail, and says how one led to the other.",
+    "Look for the word “because” and a detail from the story.",
+    { bookOnly: true },
+  ),
 ]);

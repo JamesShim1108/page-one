@@ -523,6 +523,66 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-10-5-b1",
+      "topicId": "calcbc-10-5",
+      "concept": "harmonic",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "How does grouping the terms of the harmonic series show that it diverges?",
+      "choices": [
+        "The first 13,000 terms pass 10, which is too large for a series that converges.",
+        "The groups show that the terms do not go to 0.",
+        "Each group is twice as large as the one before it.",
+        "Each group adds more than 1/2, and the groups never end."
+      ],
+      "correctAnswer": 3,
+      "explanation": "1/3 + 1/4 is more than 1/2, the next four terms add more than 1/2, and so on. The sum passes every number.",
+      "choiceExplanations": [
+        "A large partial sum proves nothing, because a convergent series can have any sum.",
+        "The terms 1/n do go to 0. The series diverges anyway.",
+        "Each group has twice as many terms, but its sum stays near the same size.",
+        "1/3 + 1/4 is more than 1/2, the next four terms add more than 1/2, and so on. The sum passes every number."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what each group adds, and how many groups there are.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-5-b2",
+      "topicId": "calcbc-10-5",
+      "concept": "alternating",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "What is the sum of the series 1 − 1/2 + 1/3 − 1/4 + ⋯?",
+      "choices": [
+        "0, because the positive and negative terms cancel",
+        "1/2, because the second term takes away half of the first",
+        "ln 2",
+        "It has no sum, because 1 + 1/2 + 1/3 + ⋯ diverges."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The alternating harmonic series converges to ln 2, about 0.693.",
+      "choiceExplanations": [
+        "The terms have different sizes, so they do not cancel exactly.",
+        "This is only the sum of the first two terms.",
+        "The alternating harmonic series converges to ln 2, about 0.693.",
+        "The alternating signs make this series converge, although the harmonic series does not."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Do not decide from the harmonic series alone. Look at the signs.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

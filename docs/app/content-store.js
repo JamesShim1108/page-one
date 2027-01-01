@@ -67,7 +67,8 @@ export function createContentStore({ fetchJson = readJson } = {}) {
 
   async function page(type, id) {
     const courses = await catalog();
-    if (type === "home" || type === "courses") return { courses };
+    if (type === "home") return { courses, tests: (await load("catalog.json")).tests };
+    if (type === "courses") return { courses };
     if (
       [
         "settings",
@@ -87,6 +88,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     if (type === "test-words") return testWordsPage(id);
     if (type === "test-kinds") return testKindsPage(id);
     if (type === "test-practice") return testPracticePage(id);
+    if (type === "book" && !courses.some((item) => item.id === id)) return testBook(id);
     // Course IDs have no hyphens; content IDs begin with the owning course ID.
     const courseId = ["course", "book"].includes(type) ? id : id?.split("-")[0];
     const course = courses.find((item) => item.id === courseId);
@@ -167,20 +169,30 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     return { ...page, guides };
   }
 
+  // The lessons of one test, as a book that gets shorter.
+  async function testBook(testId) {
+    const page = await testPrepPage(testId);
+    return page?.test?.book ? { ...page, book: await load(page.test.book.path) } : null;
+  }
+
+  // The lessons and the questions of one section, or the lessons on strategy.
+  async function testLessons(test, sectionId) {
+    const { bankPath } = test.sections.find((entry) => entry.id === sectionId) || {};
+    const [{ lessons }, { items }] = await Promise.all([
+      load(`test-prep/lessons/${sectionId}.json`),
+      bankPath ? load(bankPath) : { items: [] },
+    ]);
+    return { lessons, items };
+  }
+
   // One skill's lesson and the questions for its quiz.
   async function testLesson(test, skillId) {
     const section = test.sections.find((entry) =>
       entry.domains.some((domain) => domain.skills.some((skill) => skill.id === skillId)),
     );
     if (!section) return { lesson: null, items: [] };
-    const [{ lessons }, bank] = await Promise.all([
-      load(`test-prep/lessons/${section.id}.json`),
-      section.bankPath ? load(section.bankPath) : { items: [] },
-    ]);
-    return {
-      lesson: lessons.find((entry) => entry.skillId === skillId) || null,
-      items: bank.items,
-    };
+    const { lessons, items } = await testLessons(test, section.id);
+    return { lesson: lessons.find((entry) => entry.skillId === skillId) || null, items };
   }
 
   // One lesson on taking the test, such as how to use the calculator.
@@ -286,6 +298,7 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     page,
     testPrepBank,
     testLesson,
+    testLessons,
     testStrategy,
     sessionData,
     sessionContent,

@@ -656,6 +656,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "micro-6-2-b1",
+      "topicId": "micro-6-2",
+      "concept": "positive",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "Which policy would move a market with a positive externality toward the efficient output?",
+      "choices": [
+        "A subsidy equal to the external benefit of each unit",
+        "A price floor above the market price",
+        "A tax equal to the external benefit of each unit",
+        "A limit on how many units may be sold"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Output is too low because buyers ignore the benefit to others. A subsidy gives them a reason to buy more.",
+      "choiceExplanations": [
+        "Output is too low because buyers ignore the benefit to others. A subsidy gives them a reason to buy more.",
+        "A higher price lowers the quantity that buyers want.",
+        "A tax lowers output, which is already too low.",
+        "A limit cannot raise output that is too low."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "First decide whether the market makes too much or too little.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

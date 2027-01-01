@@ -176,4 +176,55 @@ export const bank = build("2.8", [
     "How many pots are there for the buyers?",
     pots,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "burden",
+    1,
+    "medium",
+    "A $4 tax is collected from sellers. A new law collects the same tax from buyers. What happens to the burden of the tax?",
+    [
+      [
+        "It disappears, because the price falls by $4.",
+        "The price that sellers receive may fall, but the tax is still paid.",
+      ],
+      [
+        "It moves entirely to buyers.",
+        "The law says who sends the money. Elasticity decides who carries the burden.",
+      ],
+      ["It is divided between buyers and sellers as before.", null],
+      [
+        "It moves entirely to sellers.",
+        "Sellers still pay a part, and buyers still pay a part.",
+      ],
+    ],
+    "B",
+    "The split depends on how elastic demand and supply are, not on who sends the payment.",
+    "Ask whether the law changed the elasticities.",
+    { bookOnly: true },
+  ),
+  question(
+    "subsidy",
+    1,
+    "medium",
+    "Why does a subsidy cause a deadweight loss in a market that was already efficient?",
+    [
+      [
+        "Buyers pay a higher price than before.",
+        "A subsidy lowers the price that buyers pay.",
+      ],
+      ["Some of the added units cost more to make than they are worth to buyers.", null],
+      [
+        "Fewer units are sold than before.",
+        "More units are sold, and that is where the loss comes from.",
+      ],
+      [
+        "The government collects too much revenue.",
+        "The government pays out money. It does not collect any.",
+      ],
+    ],
+    "A",
+    "The subsidy pushes output past the point where the marginal benefit equals the marginal cost.",
+    "Too much output can be as wasteful as too little.",
+    { bookOnly: true },
+  ),
 ]);

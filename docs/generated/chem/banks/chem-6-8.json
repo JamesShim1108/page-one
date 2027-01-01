@@ -618,6 +618,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-6-8-b1",
+      "topicId": "chem-6-8",
+      "concept": "backward",
+      "difficulty": "hard",
+      "skill": "mathematical-routines",
+      "prompt": "2 CO + O₂ → 2 CO₂ has ΔH° = −566 kJ/mol. The ΔH°f of CO₂ is −393.5 kJ/mol. What is ΔH°f of CO?",
+      "choices": [
+        "−172.5 kJ/mol",
+        "−110.5 kJ/mol",
+        "−221 kJ/mol",
+        "+110.5 kJ/mol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "−566 = 2(−393.5) − 2x, so 2x = −787 + 566 = −221, and x = −110.5 kJ/mol.",
+      "choiceExplanations": [
+        "This adds 393.5 and −566, which leaves out the coefficients.",
+        "−566 = 2(−393.5) − 2x, so 2x = −787 + 566 = −221, and x = −110.5 kJ/mol.",
+        "This is for 2 moles of CO. Divide by 2.",
+        "The size is correct, but the sign is reversed."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Write products minus reactants, and include each coefficient.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
     }
   ],
   "quizzes": [

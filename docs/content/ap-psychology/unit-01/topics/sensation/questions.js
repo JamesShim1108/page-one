@@ -210,4 +210,30 @@ export const bank = build("1.6", [
     "If a single neuron cannot keep up, pitch must be coded in another way: by location in the cochlea, or by groups taking turns.",
     "Frequency theory works for low pitches. The limit on firing is what makes other theories necessary.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "chemical-senses",
+    1,
+    "medium",
+    "Food seems to have little flavor when a person has a blocked nose. What best explains this?",
+    [
+      [
+        "The person has synesthesia.",
+        "In synesthesia, one sense sets off another, such as sounds that bring colors to mind.",
+      ],
+      ["Flavor depends on smell as well as taste.", null],
+      [
+        "The person is a supertaster.",
+        "Supertasters find flavors stronger than most people do.",
+      ],
+      [
+        "A cold destroys the taste receptors on the tongue.",
+        "The tongue still detects the basic tastes.",
+      ],
+    ],
+    "D",
+    "Smell and taste work together, which is an example of sensory interaction.",
+    "Ask which sense a blocked nose affects.",
+    { bookOnly: true },
+  ),
 ]);

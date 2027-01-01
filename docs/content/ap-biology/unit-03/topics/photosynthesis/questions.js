@@ -171,4 +171,43 @@ export const bank = build("3.4", [
     "Without carbon dioxide, the Calvin cycle stops using ATP and NADPH. Then there is little ADP and NADP⁺ to go back to the light reactions, and they slow down.",
     "What does the Calvin cycle send back?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "history",
+    1,
+    "easy",
+    "Which organisms first released large amounts of oxygen into the atmosphere of Earth?",
+    [
+      ["Land plants", "Plants appeared much later."],
+      ["Cyanobacteria", null],
+      ["Animals", "Animals use oxygen and do not release it."],
+      ["Fungi", "Fungi do not carry out photosynthesis."],
+    ],
+    "A",
+    "Photosynthesis first arose in prokaryotes, and the kind that cyanobacteria carry out releases oxygen.",
+    "Photosynthesis is far older than plants.",
+    { bookOnly: true },
+  ),
+  question(
+    "history",
+    6,
+    "medium",
+    "Rocks show that oxygen in the atmosphere rose sharply long before the first plants. Which claim does this evidence support?",
+    [
+      [
+        "Plants must have lived earlier than any fossil shows.",
+        "Prokaryotes can release oxygen, so early plants are not needed to explain the rise.",
+      ],
+      ["The first animals released the oxygen.", "Animals take in oxygen."],
+      [
+        "Oxygen in the air does not come from living things.",
+        "Photosynthesis is the main source of the oxygen in the air.",
+      ],
+      ["Photosynthesis that releases oxygen began in prokaryotes.", null],
+    ],
+    "A",
+    "Something released oxygen before there were plants. Cyanobacteria carry out this kind of photosynthesis.",
+    "Ask what was alive at the time and could make oxygen.",
+    { bookOnly: true },
+  ),
 ]);

@@ -180,4 +180,27 @@ export const bank = build("2.6", [
     "NO₂ has 5 + 2(6) = 17 valence electrons. One must be unpaired.",
     "Octets are made of pairs. With an odd total, at least one electron is left without a partner.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "limits",
+    1,
+    "easy",
+    "Which molecule cannot have a Lewis diagram in which every atom has an octet?",
+    [
+      ["NO, with 11 valence electrons", null],
+      [
+        "N₂, with 10 valence electrons",
+        "A triple bond and one lone pair on each atom give both atoms an octet.",
+      ],
+      [
+        "CO, with 10 valence electrons",
+        "A triple bond and one lone pair on each atom give both atoms an octet.",
+      ],
+      ["CO₂, with 16 valence electrons", "Two double bonds give every atom an octet."],
+    ],
+    "C",
+    "11 is odd, so one electron must stay unpaired.",
+    "Count the valence electrons, and look for an odd number.",
+    { bookOnly: true },
+  ),
 ]);

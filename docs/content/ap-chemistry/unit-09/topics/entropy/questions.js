@@ -127,4 +127,30 @@ export const bank = build("9.1", [
     "The water loses freedom, and this can outweigh what the ions gain.",
     "What do water molecules do near an ion with a high charge?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "energy",
+    6,
+    "easy",
+    "A sealed, rigid tank of helium is heated from 300 K to 500 K. What happens to the entropy of the gas, and why?",
+    [
+      ["It increases, because the kinetic energies are spread over a wider range.", null],
+      [
+        "It decreases, because faster particles are more ordered.",
+        "Faster particles have a wider range of energies, not more order.",
+      ],
+      [
+        "It increases, because the gas takes up a larger volume.",
+        "The tank is rigid, so the volume stays the same.",
+      ],
+      [
+        "It stays the same, because the number of particles does not change.",
+        "Entropy also depends on how the energy is spread.",
+      ],
+    ],
+    "C",
+    "At a higher temperature, there are more ways to share the energy among the particles.",
+    "The volume cannot change, so think about the energy.",
+    { bookOnly: true },
+  ),
 ]);

@@ -237,4 +237,30 @@ export const bank = build("2.3", [
     "Two tasks that need the same part interfere with each other. Tasks that use different parts can be done together more easily.",
     "Identify the shared part. The model predicts trouble when two tasks need the same one.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "biology",
+    1,
+    "medium",
+    "A student practices a piano passage every day. According to research on long-term potentiation, what changes in the brain?",
+    [
+      [
+        "New lobes form in the cortex to hold the memory.",
+        "The lobes do not change. The connections between neurons do.",
+      ],
+      ["Synapses used in the practice respond more strongly to the same signal.", null],
+      [
+        "Neurons in the passage’s pathway fire only once and then rest for the remainder of the day.",
+        "Repeated firing, not rest, strengthens the synapse.",
+      ],
+      [
+        "The hippocampus stores the skill as an explicit memory.",
+        "A practiced skill is procedural, and the cerebellum helps with it.",
+      ],
+    ],
+    "A",
+    "Long-term potentiation is the strengthening of a synapse through repeated use.",
+    "Look at the connection between neurons, not at a whole structure.",
+    { bookOnly: true },
+  ),
 ]);

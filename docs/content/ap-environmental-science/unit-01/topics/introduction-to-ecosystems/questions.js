@@ -198,4 +198,27 @@ export const bank = build("1.1", [
     "If remoras remove parasites, the shark benefits too, and the relationship is mutualism.",
     "Commensalism requires no effect on one partner, so evidence of an effect weakens the claim.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "ecosystems",
+    1,
+    "easy",
+    "A scientist counts every plant, animal, fungus, and bacterium in a pond, but not its water or sunlight. What is the scientist studying?",
+    [
+      [
+        "An ecosystem",
+        "An ecosystem also includes the nonliving parts, such as water and sunlight.",
+      ],
+      ["A population", "A population is only one species."],
+      ["A community", null],
+      [
+        "A biome",
+        "A biome is a large region with a typical climate and typical organisms.",
+      ],
+    ],
+    "A",
+    "A community is all the populations of different species in an area, without the nonliving parts.",
+    "Ask whether the nonliving parts are included.",
+    { bookOnly: true },
+  ),
 ]);

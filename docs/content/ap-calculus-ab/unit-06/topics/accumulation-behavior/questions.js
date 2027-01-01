@@ -180,4 +180,30 @@ export const bank = build("6.5", [
     "Peaks and valleys of f give inflection points of g. Zeros of f give extrema of g.",
     wave,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "reasons",
+    3,
+    "medium",
+    "Let g(x) = ∫[0, x] f(t) dt. A student writes, “g is increasing on (1, 4) because the graph is above the axis.” Which reason is complete?",
+    [
+      [
+        "The area under the graph of g is positive on (1, 4).",
+        "The graph shows f, and the area under f gives g.",
+      ],
+      [
+        "g′ = f, and f is increasing on (1, 4).",
+        "An increasing f shows that g is concave up. It does not show that g is increasing.",
+      ],
+      ["g′ = f, and f is positive on (1, 4).", null],
+      [
+        "g is positive on (1, 4), so g is increasing there.",
+        "A function can be positive while it decreases.",
+      ],
+    ],
+    "B",
+    "g increases where its derivative is positive, and the derivative of g is f. A reason must name both functions.",
+    "Write “g′ = f” first. Then say what f does.",
+    { bookOnly: true },
+  ),
 ]);

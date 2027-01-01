@@ -621,6 +621,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-2-5-b1",
+      "topicId": "micro-2-5",
+      "concept": "use",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "The cross-price elasticity between A and B is −2.4. Between A and C, it is +0.3. What do these numbers show?",
+      "choices": [
+        "A and B are inferior goods, and A and C are normal goods.",
+        "A and B are strong complements, and A and C are weak substitutes.",
+        "A and B are unrelated, and A and C are strong substitutes.",
+        "A and B are strong substitutes, and A and C are weak complements."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sign shows the kind of link, and the size shows its strength.",
+      "choiceExplanations": [
+        "Those terms come from the income elasticity.",
+        "The sign shows the kind of link, and the size shows its strength.",
+        "A number near 0 means a weak link. −2.4 is far from 0.",
+        "A negative number means complements, and a positive one means substitutes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Read the sign first, and then the size.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

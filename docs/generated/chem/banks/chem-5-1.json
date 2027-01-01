@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-5-1-b1",
+      "topicId": "chem-5-1",
+      "concept": "factors",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Hydrochloric acid reacts with zinc faster when its concentration is 2.0 M than when it is 0.5 M. What is the best explanation?",
+      "choices": [
+        "The activation energy is lower in the 2.0 M acid.",
+        "Each acid particle moves faster in the 2.0 M acid.",
+        "The 2.0 M acid gives the zinc a larger surface.",
+        "More acid particles hit the zinc each second."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A higher concentration means more collisions per second, so the rate is higher.",
+      "choiceExplanations": [
+        "Concentration does not change the activation energy. A catalyst does.",
+        "Speed depends on temperature, which is the same.",
+        "The surface of the zinc is the same in both cases.",
+        "A higher concentration means more collisions per second, so the rate is higher."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether a change affects the number of collisions or their energy.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

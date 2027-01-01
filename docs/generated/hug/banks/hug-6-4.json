@@ -602,6 +602,36 @@
       ],
       "skillLabel": "Scale analysis",
       "skillCode": "5"
+    },
+    {
+      "id": "hug-6-4-b1",
+      "topicId": "hug-6-4",
+      "concept": "gravity",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "Which pattern is hardest to explain with the gravity model?",
+      "choices": [
+        "Two small towns that are far apart have little contact.",
+        "A large city draws more visitors than a small town at the same distance.",
+        "Migrants choose a distant city because their relatives live there.",
+        "Two large cities near each other exchange many trucks."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The model uses only size and distance. It does not include family ties, borders, or languages.",
+      "choiceExplanations": [
+        "The model predicts this, because both are small and far apart.",
+        "The model predicts this, because size increases contact.",
+        "The model uses only size and distance. It does not include family ties, borders, or languages.",
+        "The model predicts this, because both are large and near."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask which pattern depends on something other than size and distance.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

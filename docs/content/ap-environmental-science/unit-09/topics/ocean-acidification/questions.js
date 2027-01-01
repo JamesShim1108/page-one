@@ -145,4 +145,30 @@ export const bank = build("9.7", [
     "Carbon dioxide traps heat and forms carbonic acid. Releasing less of it helps with both.",
     "Which gas is behind both problems?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "human",
+    7,
+    "medium",
+    "A country adds crushed limestone to one bay to raise its pH. Why is this not a lasting cure for ocean acidification?",
+    [
+      [
+        "Acidification is caused by plastic and not by CO₂.",
+        "The cause is CO₂ that dissolves in seawater.",
+      ],
+      ["The ocean keeps taking up CO₂ as long as emissions continue.", null],
+      [
+        "Seawater cannot dissolve CO₂ once its pH is raised.",
+        "It still takes up CO₂ from the air.",
+      ],
+      [
+        "Limestone lowers the pH of seawater.",
+        "Limestone raises the pH, but only for a time and in one place.",
+      ],
+    ],
+    "D",
+    "Only lower emissions deal with the cause. Adding limestone treats one place for a short time.",
+    "Ask whether the step removes the cause or only the effect.",
+    { bookOnly: true },
+  ),
 ]);

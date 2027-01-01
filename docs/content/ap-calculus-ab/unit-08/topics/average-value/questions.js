@@ -133,4 +133,30 @@ export const bank = build("8.1", [
     "The integral of v from 0 to 4 is 64 − 96 + 36 = 4. Divided by 4, it is 1.",
     "Average velocity is displacement divided by time.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "theorem",
+    3,
+    "medium",
+    "A function f is continuous on [0, 6], and its average value on that interval is 4. Which statement must be true?",
+    [
+      [
+        "The mean of f(0) and f(6) is 4.",
+        "The average value depends on the whole interval, not only on the endpoints.",
+      ],
+      ["f(c) = 4 for some c in [0, 6].", null],
+      [
+        "f(3) = 4, because 3 is the midpoint.",
+        "The average value is reached somewhere, but not necessarily in the middle.",
+      ],
+      [
+        "∫[0, 6] f(x) dx = 4",
+        "The integral is the average times the length of the interval, 4 · 6 = 24.",
+      ],
+    ],
+    "C",
+    "A continuous function takes on its average value at least once. The theorem does not say where.",
+    "The theorem promises that a point exists. It does not name the point.",
+    { bookOnly: true },
+  ),
 ]);

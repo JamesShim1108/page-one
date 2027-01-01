@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "gov-4-5-b1",
+      "topicId": "gov-4-5",
+      "concept": "wording",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A poll asks five questions about rising crime and then asks people to rate the mayor. What is the main problem?",
+      "choices": [
+        "The mayor’s name should not appear in a poll.",
+        "Questions about crime always have loaded words.",
+        "The order of the questions may lower the mayor’s rating.",
+        "The sample is too small to give a result."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Earlier questions put crime in people’s minds, which can change how they answer the next one.",
+      "choiceExplanations": [
+        "Polls often ask about officials by name.",
+        "A question about crime can be neutral. The order is the problem here.",
+        "Earlier questions put crime in people’s minds, which can change how they answer the next one.",
+        "Nothing is said about the size of the sample."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at what people were thinking about just before the question.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

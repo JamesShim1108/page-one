@@ -474,6 +474,66 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-1-7-b1",
+      "topicId": "chem-1-7",
+      "concept": "two-questions",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Why does potassium have a larger atomic radius than sodium, although it has more protons?",
+      "choices": [
+        "Its valence electron is in a higher shell and is more shielded.",
+        "Its extra protons push the electrons farther out.",
+        "Its effective nuclear charge is much lower because it has fewer protons.",
+        "Its electrons repel one another only in the fourth shell."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Potassium has one more shell. The greater distance and shielding outweigh the larger nuclear charge.",
+      "choiceExplanations": [
+        "Potassium has one more shell. The greater distance and shielding outweigh the larger nuclear charge.",
+        "Protons attract electrons. They do not push them away.",
+        "Potassium has more protons than sodium.",
+        "Electrons repel one another in every shell."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Going down a group, count the shells.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
+    },
+    {
+      "id": "chem-1-7-b2",
+      "topicId": "chem-1-7",
+      "concept": "electronegativity",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which explanation of why oxygen is more electronegative than sulfur would earn credit on the exam?",
+      "choices": [
+        "Oxygen has more protons, so its nucleus attracts shared electrons more strongly.",
+        "Oxygen has more valence electrons, so it needs fewer electrons.",
+        "Oxygen is above sulfur, and electronegativity increases up a group.",
+        "Oxygen has fewer shells, so its nucleus attracts shared electrons more strongly."
+      ],
+      "correctAnswer": 3,
+      "explanation": "With fewer shells, the shared electrons are closer to the nucleus and less shielded.",
+      "choiceExplanations": [
+        "Sulfur has more protons: 16, compared with 8.",
+        "Both elements have 6 valence electrons.",
+        "This states the trend and does not give a reason for it.",
+        "With fewer shells, the shared electrons are closer to the nucleus and less shielded."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A trend is not a reason. Name the distance or the charge.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

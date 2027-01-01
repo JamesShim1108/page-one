@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-9-10-b1",
+      "topicId": "chem-9-10",
+      "concept": "concentration",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A concentration cell has zinc electrodes in 0.050 M and 1.0 M Zn²⁺. At which electrode does zinc metal dissolve?",
+      "choices": [
+        "The one in 1.0 M Zn²⁺, which is the anode",
+        "The one in 0.050 M Zn²⁺, which is the anode",
+        "The one in 0.050 M Zn²⁺, which is the cathode",
+        "Neither, because both electrodes are zinc"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cell makes the concentrations more equal. Zinc dissolves on the dilute side, which raises its Zn²⁺ concentration.",
+      "choiceExplanations": [
+        "On this side, Zn²⁺ ions turn into metal, so it is the cathode.",
+        "The cell makes the concentrations more equal. Zinc dissolves on the dilute side, which raises its Zn²⁺ concentration.",
+        "The side is correct, but metal that dissolves is oxidized, and oxidation is at the anode.",
+        "E° is 0, but the different concentrations still give a small current."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which side has to gain ions.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

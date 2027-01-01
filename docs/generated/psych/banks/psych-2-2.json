@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "psych-2-2-b1",
+      "topicId": "psych-2-2",
+      "concept": "concepts-and-schemas",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Most people agree faster that an apple is a fruit than that an olive is a fruit. What best explains the difference?",
+      "choices": [
+        "An apple is a schema, and an olive is a concept.",
+        "An olive requires assimilation, and an apple requires accommodation.",
+        "An apple is closer to the prototype of a fruit.",
+        "An olive does not belong to the concept of fruit."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A prototype is the best example of a concept. Items that are like it are recognized faster.",
+      "choiceExplanations": [
+        "Both are members of one concept.",
+        "Those terms describe how new information changes a schema, not how typical an example is.",
+        "A prototype is the best example of a concept. Items that are like it are recognized faster.",
+        "It does belong. It is only a less typical example."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think of the first example that comes to mind.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

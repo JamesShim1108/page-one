@@ -162,4 +162,30 @@ export const bank = build("2.14", [
     "One fact shows control by the president, and the other shows control by Congress.",
     "“Both elected branches” means one fact for each.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "compliance",
+    1,
+    "medium",
+    "Which statement gives both a benefit and a cost of close monitoring of federal agencies?",
+    [
+      [
+        "It prevents waste, and it increases public trust.",
+        "Both parts of this statement are benefits.",
+      ],
+      ["It keeps spending within the law, but it can slow the work.", null],
+      [
+        "It removes the need for courts, but it lets agencies write laws.",
+        "Monitoring does neither of these.",
+      ],
+      [
+        "It slows the work, and it uses up staff time.",
+        "Both parts of this statement are costs.",
+      ],
+    ],
+    "A",
+    "Agencies must document what they do. This limits abuse, and it takes time.",
+    "Check that one half is good and the other half is not.",
+    { bookOnly: true },
+  ),
 ]);

@@ -148,4 +148,46 @@ export const bank = build("4.3", [
     "When the grain lands: 2,000(6) = 3,000v, so v = 4 m/s. The grain that leaves keeps moving at 4 m/s, so the car’s velocity does not change.",
     "What horizontal velocity does the grain have as it leaves?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "center",
+    2,
+    "medium",
+    "A 2 kg cart moving at 6 m/s hits a 4 kg cart at rest on a smooth track. What is the velocity of the center of mass after the collision?",
+    [
+      ["2 m/s", null],
+      ["3 m/s", "This is the average of the two speeds. The masses are not equal."],
+      ["6 m/s", "This is the velocity of the first cart before the collision."],
+      ["0 m/s", "The total momentum is not zero, so the center of mass moves."],
+    ],
+    "B",
+    "v_cm = (2 · 6 + 4 · 0)/(2 + 4) = 2 m/s, and the collision does not change it.",
+    "Divide the total momentum by the total mass.",
+    { bookOnly: true },
+  ),
+  question(
+    "two",
+    2,
+    "medium",
+    "Two pucks have a total momentum of 10 kg·m/s east. After they collide, puck 1 has momentum components of 6 kg·m/s east and 3 kg·m/s north. What is the momentum of puck 2?",
+    [
+      [
+        "4 kg·m/s east and 3 kg·m/s north",
+        "The total would then have 6 kg·m/s north, but it started with none.",
+      ],
+      [
+        "4 kg·m/s east, with no other part",
+        "Something has to cancel the 3 kg·m/s north of puck 1.",
+      ],
+      ["4 kg·m/s east and 3 kg·m/s south", null],
+      [
+        "10 kg·m/s east and 3 kg·m/s south",
+        "The two eastward parts together have to be 10, and puck 1 already has 6.",
+      ],
+    ],
+    "A",
+    "Eastward: 10 − 6 = 4. Northward: 0 − 3 = −3, which is 3 south.",
+    "Conserve each direction by itself.",
+    { bookOnly: true },
+  ),
 ]);

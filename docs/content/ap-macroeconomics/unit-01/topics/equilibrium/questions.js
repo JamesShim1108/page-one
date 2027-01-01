@@ -169,4 +169,30 @@ export const bank = build("1.6", [
     "Both of these push the price up. One raises the quantity, and the other lowers it, so the two can cancel.",
     "Which two shifts both raise the price?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "balance",
+    2,
+    "easy",
+    "At a price of $7, buyers want 90 tickets, and sellers offer 50. Which statement is true?",
+    [
+      [
+        "The price is above equilibrium, and there is a surplus of 40 tickets.",
+        "Buyers want more than sellers offer, which is a shortage.",
+      ],
+      [
+        "The price is below equilibrium, and there is a shortage of 90 tickets.",
+        "The shortage is the difference between 90 and 50.",
+      ],
+      ["The price is below equilibrium, and there is a shortage of 40 tickets.", null],
+      [
+        "The market is in equilibrium, because 50 tickets are sold.",
+        "At equilibrium, the two quantities are equal.",
+      ],
+    ],
+    "A",
+    "The shortage is 90 − 50 = 40 tickets, and it pushes the price up.",
+    "Compare the quantity demanded with the quantity supplied.",
+    { bookOnly: true },
+  ),
 ]);

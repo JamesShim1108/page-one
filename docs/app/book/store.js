@@ -2,30 +2,29 @@
 // list that only grows. Folding is worked out from the list (see engine.js), so two copies
 // of the list can always be joined without losing work.
 import { courseNamespace } from "../storage/adapter.js";
+import { isFree } from "../quiz/free.js";
 import { gradedAnswers } from "../weak-spots/records.js";
 import { BOOK_RECORD_KIND, joinAnswers, sectionKey } from "./engine.js";
+import { grade, missOf } from "./grading.js";
 
 const list = (payload) => (Array.isArray(payload?.answers) ? payload.answers : []);
 
-// One line of the list. A miss keeps the student's choice and the reason that it is wrong,
-// which become a margin note.
+// One line of the list. `given` is a choice, or the text in each box of a typed question. A
+// miss keeps it, with the reason that it is wrong, and the two become a margin note.
 export function bookAnswer(
   question,
-  choice,
+  given,
   at,
-  correct = choice === question.correctAnswer,
+  correct = grade(question, given).correct,
 ) {
   return {
     questionId: question.id,
     section: sectionKey(question.topicId, question.concept),
     correct,
     at,
-    ...(correct
-      ? {}
-      : {
-          picked: String(question.choices?.[choice] ?? ""),
-          note: question.choiceExplanations?.[choice] || question.explanation || "",
-        }),
+    // Which numbers a typed question had.
+    ...(Number.isInteger(question.variant) ? { variant: question.variant } : {}),
+    ...(correct ? {} : missOf(question, given)),
   };
 }
 
@@ -33,8 +32,8 @@ export function bookAnswer(
 export function quizAnswers(attempts) {
   return gradedAnswers(attempts)
     .filter(({ question }) => question.topicId && question.concept)
-    .map(({ question, choice, at, correct }) =>
-      bookAnswer(question, choice, at, correct),
+    .map(({ question, choice, values, at, correct }) =>
+      bookAnswer(question, isFree(question) ? values : choice, at, correct),
     );
 }
 

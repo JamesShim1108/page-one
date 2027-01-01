@@ -496,6 +496,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-1-9-b1",
+      "topicId": "gov-1-9",
+      "concept": "explain-it",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A question asks a student to explain how federalism affected a state’s response to a wildfire. Which sentence does the most to earn the point?",
+      "choices": [
+        "The wildfire burned for two weeks, and many people lost their homes.",
+        "Because power is divided, the state led the response and had to ask for national help.",
+        "Federalism was important in the wildfire, as the scenario shows.",
+        "Federalism is a system that divides power between levels of government."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sentence names the principle, points to the detail, and says how one led to the other.",
+      "choiceExplanations": [
+        "This gives details but names no principle.",
+        "The sentence names the principle, points to the detail, and says how one led to the other.",
+        "This says that there is a link but does not explain it.",
+        "This names the principle but does not link it to the wildfire."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the word “because” and a detail from the story.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

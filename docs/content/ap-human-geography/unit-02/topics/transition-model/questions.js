@@ -171,4 +171,49 @@ export const bank = build("2.5", [
     "Children were helpers on a farm. In a city they need schooling and earn little, and women often have jobs of their own.",
     "Connect the birth rate to how people live and work.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "epidemiological",
+    1,
+    "easy",
+    "In the epidemiological transition model, in which stage are infectious disease and famine the main causes of death?",
+    [
+      ["Stage 3", "In this stage, heart disease and cancer become the main causes."],
+      ["Stage 1", null],
+      ["Stage 4", "In this stage, heart disease and cancer come later in life."],
+      [
+        "Stage 2",
+        "In this stage, epidemics become less common because of clean water and better food.",
+      ],
+    ],
+    "D",
+    "In Stage 1, disease and famine strike people of all ages, and many children die.",
+    "The model begins with infections and ends with the diseases of old age.",
+    { bookOnly: true },
+  ),
+  question(
+    "limits",
+    2,
+    "medium",
+    "In one country, the birth rate equals the death rate, but the population grows quickly. Why can the demographic transition model not explain this?",
+    [
+      ["The model leaves out migration.", null],
+      [
+        "The model assumes that every population grows at the same rate.",
+        "Growth changes from stage to stage in the model.",
+      ],
+      [
+        "The model leaves out the death rate.",
+        "The death rate is one of its two main lines.",
+      ],
+      [
+        "The model applies only to countries in Stage 1.",
+        "The model covers every stage.",
+      ],
+    ],
+    "C",
+    "If births and deaths are equal, the growth must come from people who move in. The model does not include them.",
+    "Besides births, what else can add people?",
+    { bookOnly: true },
+  ),
 ]);

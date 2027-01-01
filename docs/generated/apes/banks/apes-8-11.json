@@ -622,6 +622,36 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-8-11-b1",
+      "topicId": "apes-8-11",
+      "concept": "sludge",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How can a sewage treatment plant get energy from its sludge?",
+      "choices": [
+        "Bacteria digest it without oxygen, and the plant collects methane.",
+        "Sunlight breaks it down, and the plant collects oxygen.",
+        "Chlorine is added to it, and the reaction makes electricity.",
+        "Heavy metals in it are burned as fuel."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Digestion without oxygen produces methane, which can be burned for power.",
+      "choiceExplanations": [
+        "Digestion without oxygen produces methane, which can be burned for power.",
+        "Oxygen is not a fuel, and digestion happens in closed tanks.",
+        "Chlorine kills germs in the water. It does not make power.",
+        "Heavy metals do not burn for energy, and they make sludge unsafe for fields."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask which gas bacteria make without oxygen.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

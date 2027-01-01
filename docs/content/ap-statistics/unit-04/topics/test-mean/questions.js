@@ -142,4 +142,27 @@ export const bank = build("4.5", [
     "With a very large sample, even a very small difference can be statistically significant.",
     "Ask two questions. Is there an effect? Is it large?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "decision",
+    4,
+    "medium",
+    "A test gives a p-value of 0.08, and α = 0.05. Which conclusion is correct?",
+    [
+      [
+        "Reject H₀, because 0.08 is greater than 0.05 and so significant.",
+        "H₀ is rejected when the p-value is at most α.",
+      ],
+      ["Reject Hₐ. The test shows that it is false.", "The decision is always about H₀."],
+      [
+        "Accept H₀. The test shows that it is true.",
+        "A large p-value does not prove H₀.",
+      ],
+      ["Fail to reject H₀. There is not convincing evidence for Hₐ.", null],
+    ],
+    "C",
+    "0.08 is greater than 0.05, so the evidence is not strong enough to reject H₀.",
+    "Compare the p-value with α, and never accept H₀.",
+    { bookOnly: true },
+  ),
 ]);

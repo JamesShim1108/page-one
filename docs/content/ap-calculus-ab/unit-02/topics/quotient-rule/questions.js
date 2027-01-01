@@ -131,4 +131,30 @@ export const bank = build("2.9", [
     "f(x) = 5x⁻⁴, so f′(x) = −20x⁻⁵ = −20/x⁵.",
     "Lowering −4 by 1 gives −5.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "rewrite-or-not",
+    1,
+    "easy",
+    "For which function is the quotient rule not needed, because the function can be rewritten as a polynomial?",
+    [
+      [
+        "f(x) = (x³ + 4)/(x − 7)",
+        "The bottom is not a constant, and x − 7 does not divide x³ + 4 evenly.",
+      ],
+      [
+        "f(x) = x³/(x + 4)",
+        "The bottom has two terms, so this does not simplify to a polynomial.",
+      ],
+      [
+        "f(x) = 7/(x³ + 4)",
+        "The constant is on top here. The bottom has two terms and cannot be divided out.",
+      ],
+      ["f(x) = (x³ + 4)/7", null],
+    ],
+    "C",
+    "Dividing by 7 is the same as multiplying by 1/7, so f′(x) = 3x²/7.",
+    "Look at the bottom: a constant can be factored out.",
+    { bookOnly: true },
+  ),
 ]);

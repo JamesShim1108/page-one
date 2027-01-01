@@ -127,4 +127,55 @@ export const bank = build("10.5", [
     "p > 1, and 3 − p > 1 gives p < 2.",
     "Write a condition for each series.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "harmonic",
+    3,
+    "medium",
+    "How does grouping the terms of the harmonic series show that it diverges?",
+    [
+      [
+        "The first 13,000 terms pass 10, which is too large for a series that converges.",
+        "A large partial sum proves nothing, because a convergent series can have any sum.",
+      ],
+      [
+        "The groups show that the terms do not go to 0.",
+        "The terms 1/n do go to 0. The series diverges anyway.",
+      ],
+      [
+        "Each group is twice as large as the one before it.",
+        "Each group has twice as many terms, but its sum stays near the same size.",
+      ],
+      ["Each group adds more than 1/2, and the groups never end.", null],
+    ],
+    "A",
+    "1/3 + 1/4 is more than 1/2, the next four terms add more than 1/2, and so on. The sum passes every number.",
+    "Ask what each group adds, and how many groups there are.",
+    { bookOnly: true },
+  ),
+  question(
+    "alternating",
+    1,
+    "easy",
+    "What is the sum of the series 1 − 1/2 + 1/3 − 1/4 + ⋯?",
+    [
+      [
+        "0, because the positive and negative terms cancel",
+        "The terms have different sizes, so they do not cancel exactly.",
+      ],
+      [
+        "1/2, because the second term takes away half of the first",
+        "This is only the sum of the first two terms.",
+      ],
+      ["ln 2", null],
+      [
+        "It has no sum, because 1 + 1/2 + 1/3 + ⋯ diverges.",
+        "The alternating signs make this series converge, although the harmonic series does not.",
+      ],
+    ],
+    "D",
+    "The alternating harmonic series converges to ln 2, about 0.693.",
+    "Do not decide from the harmonic series alone. Look at the signs.",
+    { bookOnly: true },
+  ),
 ]);

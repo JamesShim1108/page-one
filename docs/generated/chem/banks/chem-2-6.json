@@ -490,6 +490,36 @@
       ],
       "skillLabel": "Model analysis",
       "skillCode": "4"
+    },
+    {
+      "id": "chem-2-6-b1",
+      "topicId": "chem-2-6",
+      "concept": "limits",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which molecule cannot have a Lewis diagram in which every atom has an octet?",
+      "choices": [
+        "NO, with 11 valence electrons",
+        "N₂, with 10 valence electrons",
+        "CO, with 10 valence electrons",
+        "CO₂, with 16 valence electrons"
+      ],
+      "correctAnswer": 0,
+      "explanation": "11 is odd, so one electron must stay unpaired.",
+      "choiceExplanations": [
+        "11 is odd, so one electron must stay unpaired.",
+        "A triple bond and one lone pair on each atom give both atoms an octet.",
+        "A triple bond and one lone pair on each atom give both atoms an octet.",
+        "Two double bonds give every atom an octet."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Count the valence electrons, and look for an odd number.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

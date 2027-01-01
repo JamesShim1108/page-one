@@ -145,4 +145,21 @@ export const bank = build("7.5", [
     "Those who spend the most time beside the fire breathe the most smoke. A chimney or a cleaner stove would help.",
     "Who spends the most time near the fire?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "three",
+    1,
+    "medium",
+    "Which indoor air pollutant seeps into homes from the rock and soil under them?",
+    [
+      ["Formaldehyde", "This comes from furniture and carpet."],
+      ["Asbestos", "This comes from old insulation and tiles inside the building."],
+      ["Carbon monoxide", "This comes from burning fuel."],
+      ["Radon", null],
+    ],
+    "B",
+    "Radon is a radioactive gas that forms in rock and soil and enters through basements.",
+    "Sort each pollutant: nature, materials, or burning.",
+    { bookOnly: true },
+  ),
 ]);

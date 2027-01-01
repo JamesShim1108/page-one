@@ -604,6 +604,36 @@
       ],
       "skillLabel": "Statistical tests and data analysis",
       "skillCode": "5"
+    },
+    {
+      "id": "bio-8-2-b1",
+      "topicId": "bio-8-2",
+      "concept": "makers",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Which organism brings energy into an ecosystem without using light?",
+      "choices": [
+        "A crab that eats tube worms",
+        "A mushroom that grows on a dead tree",
+        "A cyanobacterium at the surface of a lake",
+        "A bacterium that gets energy from hydrogen sulfide"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is chemosynthesis. The bacterium is an autotroph that uses chemicals as its source of energy.",
+      "choiceExplanations": [
+        "A crab is a consumer.",
+        "A mushroom gets its energy from organic matter that already exists.",
+        "This is a producer, but it uses light.",
+        "This is chemosynthesis. The bacterium is an autotroph that uses chemicals as its source of energy."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "First find the producers, and then ask what each one uses.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -166,4 +166,30 @@ export const bank = build("2.4", [
     "Along the ramp: F_T = 50(0.60) = 30 N. At a right angle to it: F_N = 50(0.80) = 40 N.",
     "Write one balance along the ramp and one across it.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "one",
+    3,
+    "medium",
+    "A car brakes hard, and a loose ball on the seat rolls forward. What is the best explanation?",
+    [
+      [
+        "A forward force acts on the ball when the car brakes.",
+        "No object pushes the ball forward.",
+      ],
+      ["The ball keeps its velocity while the car slows down.", null],
+      [
+        "The ball has no inertia, so it cannot stay in place.",
+        "Inertia is the reason that the ball keeps moving.",
+      ],
+      [
+        "The brakes act on the ball and the car in the same way.",
+        "The brakes slow the car. Almost nothing slows the ball.",
+      ],
+    ],
+    "A",
+    "Almost no net force acts on the ball, so it continues at the speed that the car had.",
+    "Describe the motion as a person on the sidewalk would see it.",
+    { bookOnly: true },
+  ),
 ]);

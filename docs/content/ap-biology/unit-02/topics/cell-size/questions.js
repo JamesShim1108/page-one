@@ -159,4 +159,30 @@ export const bank = build("2.2", [
     "Surface depends on the side squared (2² = 4), and volume depends on the side cubed (2³ = 8).",
     "Test this with sides of 1 and 2.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "whole-body",
+    6,
+    "medium",
+    "Which statement correctly compares a mouse and an elephant?",
+    [
+      ["The elephant uses more energy in total, but each gram of mouse uses more.", null],
+      [
+        "The mouse uses more energy in total, and each gram of mouse uses more.",
+        "The elephant is far larger, so its total is greater.",
+      ],
+      [
+        "The elephant uses more energy in total, and each gram of elephant uses more.",
+        "Each gram of a small animal uses more, because the animal loses heat faster.",
+      ],
+      [
+        "Both use the same energy for each gram of body mass.",
+        "The metabolic rate for each gram is higher in smaller animals.",
+      ],
+    ],
+    "B",
+    "A mouse has a high ratio of surface area to volume, so it loses heat quickly and must burn more food for each gram.",
+    "Separate the total from the amount for each gram.",
+    { bookOnly: true },
+  ),
 ]);

@@ -574,6 +574,36 @@
       ],
       "skillLabel": "Question and method",
       "skillCode": "2"
+    },
+    {
+      "id": "chem-1-2-b1",
+      "topicId": "chem-1-2",
+      "concept": "identify-the-element",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A pure element’s mass spectrum has peaks at 79 amu (51%) and 81 amu (49%). Which element is it?",
+      "choices": [
+        "Selenium (78.97)",
+        "Krypton (83.80)",
+        "Bromine (79.90)",
+        "Gold (196.97)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The average is 79(0.51) + 81(0.49) = 79.98 amu, which is closest to bromine.",
+      "choiceExplanations": [
+        "This is close to the lighter peak alone, not to the average.",
+        "The average has to lie between 79 and 81.",
+        "The average is 79(0.51) + 81(0.49) = 79.98 amu, which is closest to bromine.",
+        "79 is the atomic number of gold. The peaks show masses."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The average always lies between the lightest and the heaviest peak.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
     }
   ],
   "quizzes": [

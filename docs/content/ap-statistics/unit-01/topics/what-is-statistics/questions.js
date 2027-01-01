@@ -178,4 +178,30 @@ export const bank = build("1.1", [
     "Students in honors classes may have more homework than other students, so the sample does not stand for the entire school.",
     "Compare the group that was asked with the group in the claim.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "context",
+    4,
+    "easy",
+    "A sample of 45 pine trees in a park has a mean height of 14.2 meters. Which statement gives this result in context?",
+    [
+      [
+        "The mean height of all the pine trees in the park is 14.2 meters.",
+        "The result describes the 45 trees in the sample, not every tree in the park.",
+      ],
+      [
+        "The mean is 14.2, and the number of values is 45.",
+        "This leaves out the trees, the variable, and the units.",
+      ],
+      ["The mean height of the 45 pine trees in the sample is 14.2 meters.", null],
+      [
+        "The sample averaged 14.2 meters.",
+        "This does not say what was measured or what was sampled.",
+      ],
+    ],
+    "A",
+    "A statement in context names the group, the variable, and the units.",
+    "Check for three things: who or what, which variable, and which units.",
+    { bookOnly: true },
+  ),
 ]);

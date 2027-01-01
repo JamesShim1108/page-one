@@ -179,8 +179,8 @@ async function markAvailability(records) {
   });
 }
 
-// A course that has a book shows how much of it is left. If this fails, the page appears
-// without it.
+// A course or a test that has a book shows how much of it is left. If this fails, the page
+// appears without it.
 async function bookProgress(courses) {
   const found = new Map();
   try {
@@ -199,12 +199,57 @@ async function bookProgress(courses) {
   return found;
 }
 
+// The same for the tests, which share their answers. A page about one test passes that test.
+// The home page follows the test whose book the student opened last, because a check that is
+// due in one book is due in all four.
+async function testBookProgress(tests, { home = false } = {}) {
+  const found = new Map();
+  try {
+    const [{ testBookStatus }, { lastBook }, { browserStorage, createProgressStore }] =
+      await Promise.all([
+        import("./book/status.js"),
+        import("./test-prep/answer-list.js"),
+        import("./test-prep/progress.js"),
+      ]);
+    const last = home ? lastBook(browserStorage()) : "";
+    const progress = home && !last ? { answers: [] } : createProgressStore();
+    const details = last ? (await content.page("test-prep")).testPrep.tests : tests;
+    for (const test of details.filter(({ book }) => book)) {
+      const status = await testBookStatus({ content, test, progress });
+      found.set(test.id, home && test.id !== last ? { ...status, due: 0 } : status);
+    }
+  } catch {
+    return new Map();
+  }
+  return found;
+}
+
 function repaint() {
   currentWriting?.flush();
   stopPageEnhancements();
   main.innerHTML = currentPage();
   stopPageEnhancements = enhancePage();
   refreshMathKeys();
+}
+
+async function courseBookMaterial(course) {
+  const [{ courseMaterial }, { createBookStore }] = await Promise.all([
+    import("./book/course-material.js"),
+    import("./book/store.js"),
+  ]);
+  bookStore = createBookStore({ adapter: persistence, courseId: course.id });
+  return courseMaterial({ content, course, store: bookStore, attemptStore });
+}
+
+async function testBookMaterial(test) {
+  const [{ testMaterial }, { keepLastBook }, { browserStorage, createProgressStore }] =
+    await Promise.all([
+      import("./book/test-material.js"),
+      import("./test-prep/answer-list.js"),
+      import("./test-prep/progress.js"),
+    ]);
+  keepLastBook(browserStorage(), test.id);
+  return testMaterial({ content, test, progress: createProgressStore() });
 }
 
 async function selectPage(route, data, generation) {
@@ -310,7 +355,10 @@ async function selectPage(route, data, generation) {
       return () => cleanups.forEach((cleanup) => cleanup());
     };
   if (route.type === "home") {
-    const books = await bookProgress(data.courses);
+    const books = new Map([
+      ...(await bookProgress(data.courses)),
+      ...(await testBookProgress(data.tests || [], { home: true })),
+    ]);
     if (generation !== routeGeneration) return null;
     selected.html = () =>
       homePage(data, { resume: recentWork.resume(), items: recentWork.list() }, books);
@@ -323,17 +371,16 @@ async function selectPage(route, data, generation) {
     if (generation !== routeGeneration) return null;
     selected.html = () => coursePage({ ...data, book: books.get(data.course.id) });
   } else if (route.type === "book") {
-    const { createBookStore } = await import("./book/store.js");
     const { createBookController } = await import("./book/controller.js");
     // Each visit reads the saved answers again, after the last one has been written.
     await bookStore?.flush();
     if (generation !== routeGeneration) return null;
-    bookStore = createBookStore({ adapter: persistence, courseId: data.course.id });
+    const material = data.test
+      ? await testBookMaterial(data.test)
+      : await courseBookMaterial(data.course);
     const book = await createBookController({
-      content,
-      data,
-      store: bookStore,
-      attemptStore,
+      material,
+      book: data.book,
       route,
       repaint,
     });
@@ -341,7 +388,7 @@ async function selectPage(route, data, generation) {
     selected.session = book;
     selected.title = book.title;
     selected.description =
-      "The reading in this course, as a book that gets shorter as you show that you know it.";
+      "All the reading, as a book that gets shorter as you show that you know it.";
     selected.html = book.page;
     selected.enhance = book.enhance;
   } else if (route.type === "mcq") {
@@ -507,6 +554,8 @@ async function selectPage(route, data, generation) {
     if (generation !== routeGeneration) return null;
     const store = createProgressStore();
     let transfer = {};
+    const books = await testBookProgress(data.test ? [data.test] : data.testPrep.tests);
+    if (generation !== routeGeneration) return null;
     if (data.test) {
       selected.title = `${data.test.title} prep`;
       selected.description = `Sections, skill domains, and timing for ${data.test.title} practice.`;
@@ -517,13 +566,14 @@ async function selectPage(route, data, generation) {
           lessons: createLessonStore().value,
           now: store.now(),
           transfer,
+          book: books.get(data.test.id),
         });
       selected.enhance = () =>
         enhanceTestPage(main, store, repaint, (state) => (transfer = state));
     } else {
       selected.title = "PSAT / SAT prep";
       selected.description = "Choose PSAT 8/9, PSAT 10, PSAT/NMSQT, or SAT practice.";
-      selected.html = () => testPrepIndexPage(data);
+      selected.html = () => testPrepIndexPage({ ...data, books });
     }
   } else if (route.type === "test-skill") {
     const [{ createSkillPage }, extra] = await Promise.all([
@@ -740,8 +790,10 @@ async function selectPage(route, data, generation) {
       };
 }
 
-// Math course pages, SAT practice, and SAT math guides get the calculator button.
-function mathRoute(route) {
+// Math course pages, SAT practice, SAT math guides, and the PSAT and SAT books get the
+// calculator button.
+function mathRoute(route, data) {
+  if (route.type === "book" && data.test) return true;
   if (route.type === "test-skill")
     return String(route.params.get("skill")).startsWith("math-");
   if (["test-practice", "calculator"].includes(route.type)) return true;
@@ -774,6 +826,7 @@ async function render(focus = false) {
   currentExam = null;
   main.setAttribute("aria-busy", "true");
   main.innerHTML = '<div class="page-loading" role="status">Loading...</div>';
+  let testBook = false;
   const loadingTimer = setTimeout(() => {
     if (generation === routeGeneration)
       main.innerHTML =
@@ -788,6 +841,7 @@ async function render(focus = false) {
         ? { data: await content.readingPage(route.type, route.id), stale: false }
         : await loadRoute(route);
     if (loaded.stale) return;
+    testBook = route.type === "book" && Boolean(loaded.data?.test);
     const page = await selectPage(route, loaded.data, generation);
     if (generation !== routeGeneration || !page) return;
     currentQuiz = page.quiz || null;
@@ -805,7 +859,7 @@ async function render(focus = false) {
     pageTitle(page.title, page.description);
     // Before painting: leaving the floating calculator saves it for the full page.
     setCalculatorContext({
-      math: mathRoute(route),
+      math: mathRoute(route, loaded.data),
       calculatorPage: route.type === "calculator",
     });
     repaint();
@@ -873,7 +927,7 @@ async function render(focus = false) {
         "guide",
         "writing",
         "print",
-        "book",
+        ...(testBook ? [] : ["book"]),
       ].includes(route.type);
       for (const [id, active] of [
         ["nav-courses", courseRoute],
@@ -886,6 +940,7 @@ async function render(focus = false) {
             "test-learn",
             "test-words",
             "test-kinds",
+            ...(testBook ? ["book"] : []),
           ].includes(route.type),
         ],
         ["nav-history", route.type === "history"],
@@ -917,7 +972,7 @@ function focusDestination(route, data, focus) {
   const block = route.params.get("block");
   const allowed =
     route.type === "home"
-      ? ["courses"]
+      ? ["courses", "books"]
       : route.type === "topic"
         ? [
             "learn",

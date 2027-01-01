@@ -182,4 +182,30 @@ export const bank = build("5.13", [
     "If the change is largest where the supposed cause is weakest, something else is probably at work.",
     "Identify a group that has the effect without the cause.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "check",
+    1,
+    "medium",
+    "A website with a clear point of view reports an unemployment rate. What is the best way to treat the number?",
+    [
+      [
+        "Accept it if many people have shared the page.",
+        "Shares show that a claim is popular, not that it is true.",
+      ],
+      [
+        "Reject it, because a biased source cannot give accurate facts.",
+        "A source with a point of view may still be accurate.",
+      ],
+      ["Compare it with the original data and with another source.", null],
+      [
+        "Accept it, because numbers cannot be biased.",
+        "Numbers can be chosen or shown in a misleading way.",
+      ],
+    ],
+    "B",
+    "Bias is not the same as falsehood. Checking the evidence shows whether the number is correct.",
+    "Ask what the evidence is, and who else reports it.",
+    { bookOnly: true },
+  ),
 ]);

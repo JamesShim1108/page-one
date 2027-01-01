@@ -212,4 +212,33 @@ export const bank = topicBank("3.1", [
     why: "Britain kept forts in the Northwest, Spain controlled New Orleans and the lower Mississippi, and the wars of the French Revolution threatened neutral trade.",
     d: "The “France” choice is plausible because France was involved in the 1790s, but its involvement was at sea, not in the Ohio country.",
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "control-and-self-government",
+    sub: "1.B",
+    lo: "A",
+    kc: ["KC-3.1", "KC-3.1.II"],
+    q: "Which of the following shows the order in which colonial resistance developed between 1763 and 1776?",
+    right:
+      "Petitions and boycotts, then armed conflict, then a declaration of independence",
+    at: 1,
+    wrong: [
+      [
+        "Armed conflict, then petitions and boycotts, then a declaration of independence",
+        "Colonists protested for years before the fighting began.",
+      ],
+      [
+        "A declaration of independence, then petitions and boycotts, then armed conflict",
+        "Independence was the last step, not the first.",
+      ],
+      [
+        "Petitions and boycotts, then a declaration of independence, then armed conflict",
+        "Fighting began in 1775, and independence was declared in 1776.",
+      ],
+    ],
+    why: "Protest began peacefully, turned to fighting in 1775, and led to independence in 1776.",
+    d: "The choice that puts independence before the fighting reverses 1775 and 1776.",
+    near: 3,
+  },
 ]);

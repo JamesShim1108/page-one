@@ -570,6 +570,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcab-8-2-b1",
+      "topicId": "calcab-8-2",
+      "concept": "speed",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "At t = 5, a particle on the x-axis has v(5) = 6 and a(5) = −2. What is the particle doing at t = 5?",
+      "choices": [
+        "Moving to the right and slowing down",
+        "Moving to the left and slowing down",
+        "Moving to the right and speeding up",
+        "Moving to the left and speeding up"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A positive velocity means motion to the right. The signs of v and a are opposite, so the speed is decreasing.",
+      "choiceExplanations": [
+        "A positive velocity means motion to the right. The signs of v and a are opposite, so the speed is decreasing.",
+        "The velocity gives the direction, and it is positive.",
+        "The velocity and the acceleration have opposite signs.",
+        "A negative acceleration does not mean that the particle moves to the left."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Velocity gives the direction. Compare the two signs to find the change in speed.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

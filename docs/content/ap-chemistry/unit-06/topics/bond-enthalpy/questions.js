@@ -144,4 +144,30 @@ export const bank = build("6.7", [
     "150 + 240 − 2E = −90, so 2E = 480, and E = 240 kJ/mol.",
     "Broken − formed = ΔH. Solve for E.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "limits",
+    6,
+    "easy",
+    "Bond energies are used to estimate ΔH for a reaction that has a liquid product. Why might the estimate be off?",
+    [
+      [
+        "Liquids contain no covalent bonds.",
+        "The molecules in a liquid keep their covalent bonds.",
+      ],
+      [
+        "Bond energies can be used only for reactions that absorb heat.",
+        "They can be used for both kinds of reactions.",
+      ],
+      [
+        "Breaking bonds releases different amounts of energy each time.",
+        "Breaking a bond always takes in energy.",
+      ],
+      ["Bond energies are average values for gases.", null],
+    ],
+    "B",
+    "The tables give averages for molecules in the gas state, so a liquid product adds to the error.",
+    "Ask which state the tabulated values describe.",
+    { bookOnly: true },
+  ),
 ]);

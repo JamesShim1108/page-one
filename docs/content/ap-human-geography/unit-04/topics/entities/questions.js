@@ -174,4 +174,30 @@ export const bank = build("4.1", [
     "Migration, trade, and borders drawn by outsiders have mixed people together. Even Japan and Iceland have minorities.",
     "What would have to be true of everyone inside the borders?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "in-between",
+    1,
+    "medium",
+    "Which place is the best example of a semiautonomous region?",
+    [
+      [
+        "Japan, which makes its own laws and has its own army",
+        "Japan is a sovereign state.",
+      ],
+      ["The Navajo Nation, which has its own government inside the United States", null],
+      [
+        "The European Union, a group that many states have joined to set shared rules",
+        "This is an organization of states, not a region inside one state.",
+      ],
+      [
+        "Antarctica, which has no permanent population",
+        "No single state governs Antarctica, and it has no government of its own.",
+      ],
+    ],
+    "A",
+    "A semiautonomous region governs some of its own affairs, but a larger state limits its powers.",
+    "Look for some self-government inside a larger state.",
+    { bookOnly: true },
+  ),
 ]);

@@ -155,4 +155,77 @@ export const bank = build("2.9", [
     "How far is the world price from the price without trade?",
     toys,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "export",
+    1,
+    "medium",
+    "The world price of wheat is higher than a country’s price without trade. Who gains and who loses in that country when trade opens?",
+    [
+      [
+        "Buyers gain, and producers lose.",
+        "This happens when the world price is lower and the country imports.",
+      ],
+      [
+        "Buyers and producers both gain.",
+        "Total surplus rises, but buyers pay a higher price.",
+      ],
+      [
+        "Buyers and producers both lose.",
+        "Producers sell more at a higher price, and total surplus rises.",
+      ],
+      ["Producers gain, and buyers lose.", null],
+    ],
+    "A",
+    "The home price rises to the world price, so sellers receive more and buyers pay more.",
+    "Ask in which direction the home price moves.",
+    { bookOnly: true },
+  ),
+  question(
+    "export",
+    2,
+    "easy",
+    "Without trade, coffee costs $5 in a country. The world price is $8. What happens when trade opens?",
+    [
+      [
+        "The home price rises to $8, and the country imports coffee.",
+        "At $8, home sellers offer more than home buyers want, so the extra is exported.",
+      ],
+      [
+        "The home price falls below $5, and the country imports coffee.",
+        "This would need a world price below $5.",
+      ],
+      ["The home price rises to $8, and the country exports its extra coffee.", null],
+      [
+        "The home price stays at $5, and the country exports coffee.",
+        "No seller would accept $5 at home while the world pays $8.",
+      ],
+    ],
+    "D",
+    "Sellers can get $8 abroad, so the home price rises to $8, and the surplus is sold to other countries.",
+    "Compare the world price with the home price.",
+    { bookOnly: true },
+  ),
+  question(
+    "quota",
+    1,
+    "medium",
+    "A country limits imports with a quota and gives the import licenses away. Who receives the difference between the home price and the world price?",
+    [
+      ["The firms that hold the import licenses", null],
+      ["The home buyers", "Buyers pay the higher home price, so they lose."],
+      [
+        "No one, because the two prices are equal",
+        "The quota raises the home price above the world price.",
+      ],
+      [
+        "The home government",
+        "The government would receive it with a tariff, or if it sold the licenses.",
+      ],
+    ],
+    "D",
+    "License holders buy at the world price and sell at the higher home price.",
+    "Follow the gap between the two prices.",
+    { bookOnly: true },
+  ),
 ]);

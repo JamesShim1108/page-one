@@ -133,4 +133,24 @@ export const bank = build("7.2", [
     "m/k = Δx/g = 0.010 s², so T = 2π√0.010 = 0.63 s.",
     "Use the balance at rest to find m/k.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "definitions",
+    2,
+    "easy",
+    "A block on a spring oscillates with a frequency of 4.0 Hz. What is its period?",
+    [
+      ["0.50 s", "This is the time for 2 cycles."],
+      ["0.25 s", null],
+      [
+        "15 s",
+        "This divides 60 by 4. A frequency in hertz counts cycles in one second, not in one minute.",
+      ],
+      ["4.0 s", "This is the number for the frequency. The period is its inverse."],
+    ],
+    "D",
+    "T = 1/f = 1/4.0 = 0.25 s.",
+    "If 4 cycles fit into one second, how long is each one?",
+    { bookOnly: true },
+  ),
 ]);

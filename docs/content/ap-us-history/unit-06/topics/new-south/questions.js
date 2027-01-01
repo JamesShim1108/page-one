@@ -270,4 +270,32 @@ export const bank = topicBank("6.4", [
     "The “federal efforts” choice is plausible because it is about the same issue, but the government had stopped protecting Black voters.",
     T,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "responses",
+    sub: "1.B",
+    lo: "C",
+    kc: ["KC-6.3.II.C"],
+    q: "In his speech in Atlanta in 1895, Booker T. Washington advised African Americans to",
+    right: "gain skills and property first and not demand political rights at once",
+    at: 2,
+    wrong: [
+      [
+        "accept the theory that some races are superior to others",
+        "He did not accept this theory. He argued that economic progress would lead to respect.",
+      ],
+      [
+        "demand the vote at once through lawsuits and public protest",
+        "This is closer to the position that W. E. B. Du Bois took later. Washington paid for lawsuits only in private.",
+      ],
+      [
+        "leave the South and settle in the cities of the North",
+        "He urged African Americans to stay and build their lives in the South.",
+      ],
+    ],
+    why: "White leaders praised the speech because it did not call for the vote or an end to segregation.",
+    d: "The choice about demanding the vote reverses his public advice, although he supported some lawsuits in secret.",
+    near: 1,
+  },
 ]);

@@ -28,6 +28,8 @@ export const stimulus = (...blocks) => ({ stimulusBlocks: blocks });
 //   options: [[choice, why it misses, or null for the answer], ...] in display order
 //   nearMiss: letter of the most tempting wrong choice
 //   distinguisher: what separates that choice from the answer
+//   extra: fields to add, such as a stimulus. { bookOnly: true } keeps the question out of
+//          every quiz. Only the shrinking book asks it.
 export const question = (
   section,
   practice,
@@ -110,14 +112,20 @@ export function courseKit({ courseId, topics, skills, learn, frqStyle }) {
   }
 
   // The first three questions make the quick check, and the rest make the topic quiz.
+  // Questions marked bookOnly belong to neither: the book asks them, and they are numbered
+  // b1, b2, ... so that the quiz questions keep their own numbers.
   function bank(code, questions) {
+    let forQuizzes = 0;
+    let forBook = 0;
     const base = {
       courseId,
       unitId: `${courseId}-${unitOf(code)}`,
       topicId: topicId(code),
     };
-    const records = questions.map((entry, index) => ({
-      id: `${topicId(code)}-q${String(index + 1).padStart(2, "0")}`,
+    const nextId = (bookOnly) =>
+      bookOnly ? `b${(forBook += 1)}` : `q${String((forQuizzes += 1)).padStart(2, "0")}`;
+    const records = questions.map(({ extra: { bookOnly, ...extra }, ...entry }) => ({
+      id: `${topicId(code)}-${nextId(bookOnly)}`,
       topicId: topicId(code),
       concept: entry.section,
       difficulty: entry.difficulty,
@@ -132,9 +140,9 @@ export function courseKit({ courseId, topics, skills, learn, frqStyle }) {
       // In these courses the note is a hint for the next try, so any miss shows it.
       distinguisherIsHint: true,
       sourceIds: ["ced"],
-      ...entry.extra,
+      ...extra,
     }));
-    const ids = records.map((record) => record.id);
+    const ids = records.map((record) => record.id).filter((id) => /-q\d+$/.test(id));
     return {
       questions: records,
       quizzes: [

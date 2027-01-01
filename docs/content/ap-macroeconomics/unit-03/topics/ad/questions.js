@@ -169,4 +169,30 @@ export const bank = build("3.1", [
     "If a lower price level brings rates down, this is the interest rate effect, which is built into the slope. If the central bank lowers them, AD shifts.",
     "What was the first cause?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "curve",
+    1,
+    "easy",
+    "What does the aggregate demand curve add up at each price level?",
+    [
+      [
+        "Wages + rent + interest + profit",
+        "This is the income approach to GDP, not aggregate demand.",
+      ],
+      [
+        "The quantity demanded of one good",
+        "This is the demand curve of a single market.",
+      ],
+      ["C + I + G + Xn", null],
+      [
+        "C + I + G",
+        "This leaves out net exports, the spending of foreigners minus imports.",
+      ],
+    ],
+    "D",
+    "Aggregate demand is the spending of households, firms, the government, and foreigners on a country’s output.",
+    "Count the four groups that buy a country’s output.",
+    { bookOnly: true },
+  ),
 ]);

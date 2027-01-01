@@ -145,4 +145,30 @@ export const bank = build("5.6", [
     "Pluralists see competition among groups as a type of check.",
     "Consider Federalist No. 10.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "good-or-bad",
+    4,
+    "medium",
+    "In Federalist No. 10, why does Madison not want to ban factions?",
+    [
+      [
+        "Factions are too small to cause any harm.",
+        "Madison fears that a large faction could control the government.",
+      ],
+      [
+        "Factions always work for the common good.",
+        "Madison warns that factions can act against the rights of others.",
+      ],
+      [
+        "The Constitution gives factions seats in Congress.",
+        "It does not. Seats belong to representatives of the people and the states.",
+      ],
+      ["A ban would destroy liberty.", null],
+    ],
+    "B",
+    "Madison says that the cure would be worse than the disease, so he would let many factions compete.",
+    "Madison wants to control the effects, not the causes.",
+    { bookOnly: true },
+  ),
 ]);

@@ -150,4 +150,30 @@ export const bank = build("2.4", [
     "Real growth is about 4% minus inflation: 4 − (−1) = 5%.",
     "Subtract the inflation rate, and watch the sign.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "bias",
+    1,
+    "medium",
+    "This year’s model of a phone costs 10% more than last year’s and is twice as fast. Why might the CPI overstate inflation in this case?",
+    [
+      [
+        "It counts the phone once for each year that it is used.",
+        "The CPI compares prices. It does not count years of use.",
+      ],
+      [
+        "It changes the basket at once when people buy the new phone.",
+        "The basket is fixed for a time. It does not follow each purchase.",
+      ],
+      ["It may not fully count the better quality.", null],
+      [
+        "It leaves out goods whose prices rise.",
+        "It includes them, and that is how it measures inflation.",
+      ],
+    ],
+    "B",
+    "Part of the higher price pays for a better phone, so it is not all inflation.",
+    "Ask whether the buyer gets the same product for the higher price.",
+    { bookOnly: true },
+  ),
 ]);

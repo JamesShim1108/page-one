@@ -166,6 +166,7 @@ Every skill has one lesson, in `docs/content/test-prep/lessons/`, with builders 
 - Blocks: a string is a paragraph (60 words at most), `[title, text]` is a callout, and `example`, `pair`, `reading`, `table`, `sort`, `order`, `plot`, and `shapes` do the rest. Every part needs at least one block that is not a paragraph.
 - When the answer to a math check is a number, pass a last argument to `check()`: a function that works the answer out a second way. The build compares it with every choice.
 - Short readings in lessons are written by Page One. Bank questions still use public-domain passages.
+- The [book](shrinking-book.md) for each test uses the lesson parts as its reading and the `recap` as the main point. In `strategy.js` it also asks the checks by themselves, so wrap a check in `aboutReading()` if a student needs the short text to answer it.
 - `scripts/lib/test-prep-lessons.mjs` has the limits. The page is `docs/app/test-prep/skill.js` with `lesson.js`, the list is `learn.js`, and finished parts are saved by `lesson-progress.js`.
 
 ## Random problems
@@ -185,5 +186,7 @@ A word answered correctly returns after 1, 3, 7, 16, and then 35 days, or sooner
 `#/test-kinds/<test>` shows ten math questions, and the student names the kind of each one without solving it. It is built from the math bank and the skill guides, so it needs no content of its own (`docs/app/test-prep/methods.js`). Questions with a table or a figure are left out. `OVERLAPS` lists kinds that could both describe one question, such as linear functions and linear equations in two variables. They are never offered against each other. If a round offers two answers that are both fair, add the pair there.
 
 ## Saved progress
+
+Two records hold the answers. `page-one:test-prep:progress` has the last result for each question and a summary of each skill. `page-one:test-prep:book` is a list of every checked answer, which the [books](shrinking-book.md) are worked out from (`docs/app/test-prep/answer-list.js`). Practice from before the list existed is read from the progress record.
 
 Progress is in `localStorage` under keys that start with `page-one:test-prep:`. `docs/app/test-prep/transfer.js` saves it to a file, loads a file, and clears it. A loaded file is treated as untrusted: only known fields are kept, and newer work on the device wins. "Clear all" in Settings also clears these keys. If you add a key, keep the prefix so that it is cleared too.

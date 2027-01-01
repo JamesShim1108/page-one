@@ -436,6 +436,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-7-2-b1",
+      "topicId": "phys1-7-2",
+      "concept": "definitions",
+      "difficulty": "easy",
+      "skill": "mathematical-routines",
+      "prompt": "A block on a spring oscillates with a frequency of 4.0 Hz. What is its period?",
+      "choices": [
+        "0.50 s",
+        "0.25 s",
+        "15 s",
+        "4.0 s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "T = 1/f = 1/4.0 = 0.25 s.",
+      "choiceExplanations": [
+        "This is the time for 2 cycles.",
+        "T = 1/f = 1/4.0 = 0.25 s.",
+        "This divides 60 by 4. A frequency in hertz counts cycles in one second, not in one minute.",
+        "This is the number for the frequency. The period is its inverse."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "If 4 cycles fit into one second, how long is each one?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

@@ -209,4 +209,30 @@ export const bank = build("2.4", [
     "f′(5) exists, so f is continuous at 5. That is exactly what lim x→5 f(x) = f(5) says.",
     "The number 2 belongs to the difference quotient rather than to f(x).",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "smooth-pieces",
+    1,
+    "medium",
+    "Let f(x) = x² for x ≤ 1 and f(x) = ax + b for x > 1. For which a and b is f differentiable at x = 1?",
+    [
+      ["a = 2 and b = −1", null],
+      [
+        "a = 1 and b = 0",
+        "The heights match at 1, but the slopes are 2 and 1, so there is a corner.",
+      ],
+      [
+        "a = 2 and b = 1",
+        "The slopes match, but the heights are 1 and 3, so the graph jumps.",
+      ],
+      [
+        "a = 2 and b = 0",
+        "The slopes match, but the line has a height of 2 at x = 1, and the parabola has a height of 1.",
+      ],
+    ],
+    "B",
+    "The slope of x² at 1 is 2, so a = 2. The heights match when 2(1) + b = 1, so b = −1.",
+    "Use the slopes to find a, and then use the heights to find b.",
+    { bookOnly: true },
+  ),
 ]);

@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-9-b1",
+      "topicId": "calcbc-10-9",
+      "concept": "rearrange",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "For which convergent series can adding the terms in a different order change the sum?",
+      "choices": [
+        "Σ (−1)ⁿ/n",
+        "Σ (−1)ⁿ/n²",
+        "Σ 1/2ⁿ",
+        "Σ (−1)ⁿ/n!"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Σ (−1)ⁿ/n converges, but Σ 1/n does not. The convergence is conditional, so the sum depends on the order.",
+      "choiceExplanations": [
+        "Σ (−1)ⁿ/n converges, but Σ 1/n does not. The convergence is conditional, so the sum depends on the order.",
+        "Σ 1/n² converges, so this series converges absolutely, and its order does not matter.",
+        "All the terms are positive, so the convergence is absolute.",
+        "Σ 1/n! converges, so the signs are not needed for convergence."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Take away the signs, and ask whether the series still converges.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

@@ -516,6 +516,36 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-3-11-b1",
+      "topicId": "stats-3-11",
+      "concept": "not-proof",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% confidence interval for p₁ − p₂ is (−0.03, 0.11). Which conclusion is justified?",
+      "choices": [
+        "The interval is wrong, because a difference cannot be negative.",
+        "There is not convincing evidence of a difference.",
+        "There is convincing evidence that the proportions are equal.",
+        "There is convincing evidence that p₁ is greater, because most of the interval is above 0."
+      ],
+      "correctAnswer": 1,
+      "explanation": "0 is a plausible value, so a difference has not been shown. Other values are also plausible, so equality has not been shown.",
+      "choiceExplanations": [
+        "A negative value means that p₂ is greater than p₁.",
+        "0 is a plausible value, so a difference has not been shown. Other values are also plausible, so equality has not been shown.",
+        "The interval includes 0, but it also includes 0.11. It cannot prove equality.",
+        "The whole interval has to be above 0 for this conclusion."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate “no evidence of a difference” from “evidence of no difference.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [
