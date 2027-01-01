@@ -655,7 +655,7 @@ export const bank = {
       skill: "connections",
       reasoning: "causation",
       prompt:
-        "Which condition most helped Francisco Pizarro capture the Inca ruler Atahualpa in 1532?",
+        "Which condition most helped Francisco Pizarro's forces conquer the Inca Empire in the 1530s?",
       choices: [
         "A civil war had divided the Inca Empire",
         "The Mexica had sent armies south to fight beside the Spanish",
@@ -664,10 +664,10 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "Pizarro arrived during a civil war within the empire, which weakened its ability to resist him.",
+        "Two brothers had just fought a civil war over the throne, which left the empire divided and less able to resist the Spanish.",
       sourceIds: ["ced-topic-4-4"],
       choiceExplanations: [
-        "Pizarro arrived during a civil war within the empire, which weakened its ability to resist him.",
+        "Two brothers had just fought a civil war over the throne, which left the empire divided and less able to resist the Spanish.",
         "The Mexica had been defeated by 1521; the Spanish found other Indigenous allies in the Andes.",
         "The Inca had a large road system and strong armies.",
         "No such agreement existed; Spanish rule followed conquest.",

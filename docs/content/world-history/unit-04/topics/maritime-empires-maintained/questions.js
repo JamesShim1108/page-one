@@ -618,7 +618,8 @@ export const bank = {
       difficulty: "Core",
       skill: "developments",
 
-      prompt: "Which policy toward European merchants had the Qing adopted by the 1750s?",
+      prompt:
+        "Which policy toward European merchants had the Qing adopted by the late 1750s?",
       choices: [
         "They let only the Dutch trade, and only at Nagasaki",
         "They limited European merchants to the port of Canton",
@@ -627,11 +628,11 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "The Qing allowed European trade at one port, where the state could control it.",
+        "From 1757, the Qing limited European sea trade to one port, where the state could control it.",
       sourceIds: ["ced-topic-4-5"],
       choiceExplanations: [
         "This was the policy of Tokugawa Japan.",
-        "The Qing allowed European trade at one port, where the state could control it.",
+        "From 1757, the Qing limited European sea trade to one port, where the state could control it.",
         "Qing policy narrowed European access; it did not widen it.",
         "Trade continued, but under state control.",
       ],
