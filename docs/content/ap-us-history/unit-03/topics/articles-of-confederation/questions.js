@@ -307,7 +307,7 @@ export const bank = topicBank("3.7", [
     lo: "H",
     kc: ["KC-3.3.I.C"],
     q: "Which of the following was a limitation of the land laws that the Confederation Congress passed in the 1780s?",
-    right: "They ignored the land claims of Native peoples in the region.",
+    right: "They opened land that Native peoples still claimed.",
     at: 0,
     wrong: [
       [

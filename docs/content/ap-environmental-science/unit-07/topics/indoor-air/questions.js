@@ -150,10 +150,10 @@ export const bank = build("7.5", [
     "three",
     1,
     "medium",
-    "Which indoor air pollutant comes from a natural source in the ground?",
+    "Which indoor air pollutant seeps into homes from the rock and soil under them?",
     [
       ["Formaldehyde", "This comes from furniture and carpet."],
-      ["Asbestos", "This was put into old insulation by people."],
+      ["Asbestos", "This comes from old insulation and tiles inside the building."],
       ["Carbon monoxide", "This comes from burning fuel."],
       ["Radon", null],
     ],

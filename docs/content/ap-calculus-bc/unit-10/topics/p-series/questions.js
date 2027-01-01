@@ -135,7 +135,7 @@ export const bank = build("10.5", [
     "How does grouping the terms of the harmonic series show that it diverges?",
     [
       [
-        "The first 12,000 terms pass 10, which is too large for a series that converges.",
+        "The first 13,000 terms pass 10, which is too large for a series that converges.",
         "A large partial sum proves nothing, because a convergent series can have any sum.",
       ],
       [

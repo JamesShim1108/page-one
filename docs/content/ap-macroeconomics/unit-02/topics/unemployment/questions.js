@@ -187,7 +187,7 @@ export const bank = build("2.3", [
       ],
       [
         "It rises slowly and then falls back in a few months.",
-        "After the recession that began at the end of 2007, the rate needed about seven years to come back down.",
+        "After its peak in 2010, the rate needed about seven years to return to its 2007 level.",
       ],
     ],
     "D",
