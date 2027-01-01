@@ -64,14 +64,14 @@ const DIRECTIONS = {
   rw: (section) => [
     `This section has ${section.modules} modules of ${section.moduleSize} questions. You have ${section.moduleMinutes} minutes for each module.`,
     "Each question comes with its own short text, or a pair of texts. Read the text and the question, then choose the best of the four answers.",
-    "Every question is multiple choice. You can cross out choices, mark questions for review, and move freely among the questions in a module until it ends.",
-    "When a module ends, you cannot go back to it. How you do on the first module decides whether the second is harder or easier.",
+    "Every question is multiple choice. You may eliminate choices, mark questions for review, and move freely among the questions in a module until it ends.",
+    "When a module ends, you cannot go back to it. Your performance on the first module determines the difficulty of the second.",
   ],
   math: (section) => [
     `This section has ${section.modules} modules of ${section.moduleSize} questions. You have ${section.moduleMinutes} minutes for each module.`,
-    "Most questions are multiple choice. For the rest, type your own answer: up to 5 characters, or 6 for a negative answer. Enter a fraction such as 7/2 or a decimal such as 3.5, not a mixed number, and leave out units, percent signs, and commas. If more than one answer is correct, enter just one.",
+    "Most questions are multiple choice. For the rest, enter your own answer: up to 5 characters, or 6 for a negative answer. Enter a fraction such as 7/2 or a decimal such as 3.5, not a mixed number, and leave out units, percent signs, and commas. If more than one answer is correct, enter only one.",
     "You may use a calculator and the reference sheet. Unless a question says otherwise, figures are drawn to scale, lie in a plane, and all numbers are real numbers.",
-    "When a module ends, you cannot go back to it. How you do on the first module decides whether the second is harder or easier.",
+    "When a module ends, you cannot go back to it. Your performance on the first module determines the difficulty of the second.",
   ],
 };
 
@@ -277,7 +277,7 @@ export function createFullTest({
         <div><dt>Result</dt><dd>A practice estimate on the ${esc(test.title)} scale (${esc(scale.total)}), section by section, with every question explained</dd></div>
       </dl>
       <p>Like the real test, each section is adaptive: a strong first module (at least ${Math.round(ROUTE_THRESHOLD * 100)}% correct here) leads to a harder second module, and the harder module can earn a higher score.</p>
-      <p class="muted">All questions are original Page One practice. Unlike the real test, there are no unscored pretest questions, and the estimate is rough: it is not an official score. Your progress is saved in this browser, and the timer pauses if you leave.</p>
+      <p class="muted">All questions are original Page One practice. Unlike the real test, there are no unscored pretest questions, and the estimate is approximate and is not an official score. Your progress is saved in this browser, and the timer pauses if you leave.</p>
       <div class="actions">${button("begin", `Start the practice test ${arrow}`)}${link(`/test-prep/${test.id}`, "Back to skills", "btn secondary")}</div>
     </section>`;
   }
@@ -322,7 +322,7 @@ export function createFullTest({
     return `<section class="tp-reference" id="tp-reference" aria-labelledby="tp-reference-title">
       <h2 id="tp-reference-title">Reference</h2>
       <dl>${REFERENCE.map(([term, formula]) => `<div><dt>${esc(term)}</dt><dd>${esc(formula)}</dd></div>`).join("")}</dl>
-      <p class="muted">Formulas collected by Page One. The real test supplies its own reference sheet and a built-in graphing calculator. Here, use the Calculator button above (it graphs, too) or your own approved calculator.</p>
+      <p class="muted">Formulas collected by Page One. The real test supplies its own reference sheet and a built-in graphing calculator. On this site, use the Calculator button above, which includes graphing, or your own approved calculator.</p>
     </section>`;
   }
 
@@ -418,7 +418,7 @@ export function createFullTest({
     return `${barView()}
       <section class="question-card tp-module-review" aria-labelledby="tp-review-title">
         <h2 id="tp-review-title" tabindex="-1">Check your work</h2>
-        <p>${unanswered ? `${unanswered} ${unanswered === 1 ? "question is" : "questions are"} unanswered.` : "Every question has an answer."} ${record.flags.length ? `${record.flags.length} marked for review.` : ""} Choose a number to go back to it. When you submit, this module ends.</p>
+        <p>${unanswered ? `${unanswered} ${unanswered === 1 ? "question is" : "questions are"} unanswered.` : "Every question has an answer."} ${record.flags.length ? `${record.flags.length} marked for review.` : ""} Select a number to return to that question. When you submit, this module ends.</p>
         ${navigatorView()}
         <div class="actions">${button("back", "Back to questions", { secondary: true })}${button("submit", `Submit module ${arrow}`)}</div>
       </section>`;
@@ -428,7 +428,7 @@ export function createFullTest({
     return `<section class="question-card tp-break" aria-labelledby="tp-break-title">
       <h2 id="tp-break-title" tabindex="-1">Break</h2>
       <p class="tp-break-clock" role="timer"><span data-tp-clock>${formatClock(remaining())}</span></p>
-      <p>${esc(sections[0].title)} is done. Stand up, stretch, and look away from the screen. Math begins when the break ends or when you choose to resume.</p>
+      <p>${esc(sections[0].title)} is complete. Take this time to stand, stretch, and rest your eyes. Math begins when the break ends or when you choose to resume.</p>
       <div class="actions">${button("end-break", `Resume testing ${arrow}`)}</div>
     </section>`;
   }
@@ -488,12 +488,12 @@ export function createFullTest({
           misses.set(skillId, entry);
         }
     if (!missed)
-      return `<section class="tp-section-result"><h3>What to do next</h3><p>You missed nothing. Take another test in a week or two, and keep a mixed set going in between.</p></section>`;
+      return `<section class="tp-section-result"><h3>Recommended next steps</h3><p>You answered every question correctly. Take another test in one to two weeks, and complete mixed sets in the interim.</p></section>`;
     const top = [...misses.values()].sort((a, b) => b.count - a.count).slice(0, 3);
-    return `<section class="tp-section-result tp-next-step"><h3>What to do next</h3>
-      <p>${top.length === 1 ? "This skill" : "These skills"} cost you the most questions. Read a guide first, then practice.</p>
+    return `<section class="tp-section-result tp-next-step"><h3>Recommended next steps</h3>
+      <p>${top.length === 1 ? "This skill" : "These skills"} accounted for the most missed questions. Read a guide first, and then practice.</p>
       <ul>${top.map((entry) => `<li>${link(`/test-skill/${test.id}?skill=${entry.skillId}`, esc(entry.skillTitle), "text-link")} · ${entry.count} missed</li>`).join("")}</ul>
-      <div class="actions">${link(`/test-practice/${test.id}?mode=missed`, `Retry what you missed ${arrow}`, "btn")}</div></section>`;
+      <div class="actions">${link(`/test-practice/${test.id}?mode=missed`, `Retry missed questions ${arrow}`, "btn")}</div></section>`;
   }
 
   function resultsView() {

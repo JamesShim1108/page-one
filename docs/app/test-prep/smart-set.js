@@ -159,5 +159,5 @@ export const REASON_LABELS = Object.freeze({
   review: "Due for review",
   weak: "Building this skill",
   new: "New skill",
-  stretch: "Keeping it strong",
+  stretch: "Maintaining this skill",
 });

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -173,7 +173,7 @@
       "title": "Structure of Water and Hydrogen Bonding",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Why one small, lopsided molecule lets life work."
+      "summary": "How the polarity of water and hydrogen bonding give water the properties that support life."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -297,32 +297,32 @@
         "field": "b",
         "label": "(b) Lost interaction",
         "points": 1,
-        "guidance": "Earn the point for saying that the ionic bond between the two charged R groups can no longer form, so the chain folds differently."
+        "guidance": "Earn the point for stating that the ionic bond between the two charged R groups can no longer form, so the chain folds differently."
       },
       {
         "id": "c-p1",
         "field": "c",
         "label": "(c) Prediction",
         "points": 1,
-        "guidance": "Earn the point for saying that the enzyme would likely keep most of its activity."
+        "guidance": "Earn the point for stating that the enzyme would likely keep most of its activity."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that the new R group could still form the ionic bond, so the shape would stay nearly the same."
+        "guidance": "Earn the point for stating that the new R group could still form the ionic bond, so the shape would stay nearly the same."
       }
     ],
     "modelResponse": "(a) Peptide bonds, which are covalent, join the amino acids. A chain of 210 amino acids has 209 of them.\n\n(b) In the normal enzyme, the two opposite charges attract and form an ionic bond that helps to hold the fold. The nonpolar R group has no charge, so that bond is lost and the shape changes.\n\n(c) The enzyme would probably keep most of its activity.\n\n(d) The new R group is also negative, so it can still attract the positive R group. The ionic bond that holds the fold would still form, and the shape would stay nearly the same.",
     "alternateModel": "In (b), you can also earn the point by explaining that the nonpolar R group would move away from water, toward the inside of the protein, and pull the chain into a new shape.",
     "commonErrors": [
       "Writing 210 bonds. There is one fewer bond than there are amino acids.",
-      "Saying that the mutation breaks peptide bonds. The chain is whole, but it folds differently.",
+      "Stating that the mutation breaks peptide bonds. The chain is whole, but it folds differently.",
       "Stopping at “the shape changes” without naming the interaction that was lost."
     ],
     "title": "One change in a long chain",
-    "headline": "Follow a changed amino acid from sequence to function.",
+    "headline": "Trace the effect of a changed amino acid from sequence to function.",
     "prompt": "Enzyme E is a single polypeptide of 210 amino acids that works in the watery fluid of a cell. In a mutant form, one amino acid with a negatively charged R group is replaced by one with a nonpolar R group. The mutant enzyme has almost no activity. In the normal enzyme, the negatively charged R group sits next to a positively charged R group in the folded chain."
   }
 }

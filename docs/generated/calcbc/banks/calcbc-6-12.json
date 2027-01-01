@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "Using Linear Partial Fractions",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "How to split a fraction into simpler ones. This topic is on the BC Exam only."
+    "summary": "How to integrate with linear partial fractions. This topic is on the BC Exam only."
   },
   "framework": null,
-  "contentRevision": "1a2e6769236065f7",
+  "contentRevision": "ace7d4597445639d",
   "questions": [
     {
       "id": "calcbc-6-12-q01",
@@ -300,7 +300,7 @@
       "concept": "split",
       "difficulty": "easy",
       "skill": "procedures",
-      "prompt": "Which form should you use to split (3x + 1)/((x − 2)(x + 5))?",
+      "prompt": "Which form is appropriate for the partial fraction decomposition of (3x + 1)/((x − 2)(x + 5))?",
       "choices": [
         "A/(x − 2) + B/(x + 5)",
         "A/(x − 2) · B/(x + 5)",
@@ -308,9 +308,9 @@
         "(3x)/(x − 2) + 1/(x + 5)"
       ],
       "correctAnswer": 0,
-      "explanation": "Each linear factor gets its own fraction with a constant on top.",
+      "explanation": "Each linear factor has its own fraction with a constant on top.",
       "choiceExplanations": [
-        "Each linear factor gets its own fraction with a constant on top.",
+        "Each linear factor has its own fraction with a constant on top.",
         "The pieces are added. Multiplying them gives AB on top.",
         "Over a linear factor, the top is a constant.",
         "The top cannot be handed out term by term."
@@ -402,7 +402,7 @@
       "choiceExplanations": [
         "The top would have to be 2x.",
         "This is the integral of 6/(x² + 9).",
-        "A goes with x − 3, and it is +1.",
+        "A corresponds to x − 3, and it is +1.",
         "6/((x − 3)(x + 3)) = 1/(x − 3) − 1/(x + 3)."
       ],
       "nearMissIndex": 2,
@@ -496,7 +496,7 @@
         "2/(x² − 1) has two factors on the bottom, so it gives two logarithms."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Factor x² − 1 before you integrate. Each factor gets its own logarithm.",
+      "distinguisher": "Factor x² − 1 before you integrate. Each factor yields its own logarithm.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

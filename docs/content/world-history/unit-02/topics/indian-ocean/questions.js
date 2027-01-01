@@ -139,7 +139,8 @@ export const bank = {
       concept: "ports-products",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "The passage best supports which claim about trade in the late 1200s?",
+      prompt:
+        "The passage best supports which of the following claims about trade in the late 1200s?",
       choices: [
         "Chinese merchants refused to buy goods brought by foreign ships",
         "Chinese ports received far more Asian spice imports than Europe did",
@@ -239,13 +240,13 @@ export const bank = {
       ],
       choiceExplanations: [
         "Alexandria was a major port for Europeans buying spices, so the comparison made China's trade vivid to his audience.",
-        "The audience point is right, but Polo uses Alexandria to show Zayton was much larger.",
+        "The audience point is accurate, but Polo uses Alexandria to show Zayton was much larger.",
         "Polo gives a striking estimate, not figures from records.",
         "Polo was a Venetian merchant, not a Chinese official.",
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Audience shapes comparisons: Polo picks a reference his readers understood.",
+        "Audience shapes comparisons: Polo chooses a reference his readers understood.",
       stimulusId: "polo-zayton",
       stimulusBlocks: [excerpts.poloZayton],
     },
@@ -288,7 +289,7 @@ export const bank = {
       concept: "zheng-he",
       difficulty: "Apply",
       skill: "developments",
-      prompt: "What was the main purpose of Zheng He's voyages from 1405 to 1433?",
+      prompt: "What was the primary purpose of Zheng He's voyages from 1405 to 1433?",
       choices: [
         "To spread Buddhism by sending monks to every port they visited",
         "To display Ming power and found Chinese colonies in East Africa",
@@ -307,7 +308,7 @@ export const bank = {
       ],
       choiceExplanations: [
         "Zheng He was Muslim, and the voyages were diplomatic and commercial, not missionary.",
-        "Displaying power is right, but the voyages did not establish colonies.",
+        "The reference to displaying power is accurate, but the voyages did not establish colonies.",
         "The fleets sailed the Indian Ocean as far as East Africa; reaching Europe was not their goal.",
         "The fleets carried gifts, sought recognition of the Ming emperor, and expanded knowledge of distant regions.",
       ],
@@ -364,7 +365,7 @@ export const bank = {
         "Malabar's rulers taxed foreign trade more heavily than Kublai Khan did",
         "China was also the largest destination for exports from western India",
         "both ports traded only with ships from their own regions",
-        "China was the main source of the pepper that India sold to Europe",
+        "China was the primary source of the pepper that India sold to Europe",
       ],
       correctAnswer: 1,
       explanation:
@@ -387,7 +388,7 @@ export const bank = {
         "Pepper grew in Malabar itself. Ships from China brought silk, gold, and other goods to exchange for it.",
       ],
       nearMissIndex: 3,
-      distinguisher: "Look for the pattern the two sources share.",
+      distinguisher: "Identify the pattern the two sources share.",
       stimulusId: "polo-melibar",
       stimulusBlocks: [excerpts.poloMelibar],
     },
@@ -505,7 +506,7 @@ export const bank = {
       skill: "connections",
       reasoning: "causation",
       prompt:
-        "Which statement best describes the effect of ending Zheng He's voyages after 1433?",
+        "Which of the following statements best describes the effect of ending Zheng He's voyages after 1433?",
       choices: [
         "Malacca collapsed because it depended entirely on the Ming fleet",
         "State-sponsored voyages stopped, and all Chinese trade with the ocean ended",
@@ -571,7 +572,8 @@ export const bank = {
       concept: "ports-products",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "The passage best supports which conclusion about the Swahili coast?",
+      prompt:
+        "The passage best supports which of the following conclusions about the Swahili coast?",
       choices: [
         "Coastal towns grew all the grain they needed on their own islands",
         "Coastal towns had few ties to Islam or to the wider Muslim world",
@@ -736,7 +738,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Ports did tax cargoes, but the reason for the long stay in the passage is the wind cycle.",
+        "Ports did tax cargoes, but the reason for the long remain in the passage is the wind cycle.",
       stimulusId: "mock1-indian-ocean-ports",
       stimulusBlocks: [excerpts.m1Monsoon],
     },
@@ -778,7 +780,7 @@ export const bank = {
       skill: "connections",
       reasoning: "continuity",
       prompt:
-        "Which conclusion about the voyages of Zheng He is best supported by the passage?",
+        "Which of the following conclusions about the voyages of Zheng He is best supported by the passage?",
       choices: [
         "They created a Chinese territorial empire around the ocean",
         "They replaced sea trade with overland caravans",

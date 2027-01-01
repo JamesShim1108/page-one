@@ -5,7 +5,7 @@ export const bank = build("4.3", [
     "jobs",
     1,
     "easy",
-    "A store puts a price of $25 on a shirt. Which function of money does the price tag show?",
+    "A store prices a shirt at $25. Which function of money does the price tag show?",
     [
       ["Medium of exchange", "No one has bought the shirt yet."],
       ["Unit of account", null],
@@ -20,7 +20,7 @@ export const bank = build("4.3", [
     "measures",
     1,
     "easy",
-    "Which of these is not money?",
+    "Which of the following is not money?",
     [
       ["Coins in your pocket", "Currency is money."],
       ["A balance in a checking account", "It can be spent at any time."],
@@ -28,22 +28,25 @@ export const bank = build("4.3", [
       ["A credit card", null],
     ],
     "B",
-    "A credit card lets you borrow. You still have to pay with money later.",
+    "A credit card allows you to borrow. You still have to pay with money later.",
     "Which one creates a debt?",
   ),
   question(
     "jobs",
     1,
     "easy",
-    "What makes something money?",
+    "What characteristic makes an item money?",
     [
       ["People accept it as a means of payment.", null],
       ["It is printed by a government.", "Other things have been used as money."],
       ["It can be exchanged for gold.", "Today’s dollar cannot."],
-      ["It is made of a precious metal.", "Paper and numbers on a screen are money too."],
+      [
+        "It is made of a precious metal.",
+        "Paper and numbers on a screen are money as well.",
+      ],
     ],
     "C",
-    "Acceptance is what lets it do its jobs.",
+    "Acceptance is what allows it to do its jobs.",
     "Why will a shop take your $10 bill?",
   ),
   question(
@@ -53,13 +56,13 @@ export const bank = build("4.3", [
     "Currency in circulation is $400 billion, checkable deposits are $900 billion, savings deposits are $1,700 billion, and small time deposits are $200 billion. What is M1?",
     [
       ["$1,300 billion", "Savings deposits are now part of M1."],
-      ["$3,200 billion", "Small time deposits are in M2 and not in M1."],
+      ["$3,200 billion", "Small time deposits are in M2 rather than in M1."],
       ["$3,000 billion", null],
-      ["$400 billion", "Deposits are money too."],
+      ["$400 billion", "Deposits are money as well."],
     ],
     "A",
     "400 + 900 + 1,700 = $3,000 billion.",
-    "Which item is too hard to spend quickly?",
+    "Which item is too difficult to spend quickly?",
   ),
   question(
     "change",
@@ -77,7 +80,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "Checkable deposits fall by $300, and currency in circulation rises by $300. Both are in M1.",
-    "Look at both parts of M1.",
+    "Consider both parts of M1.",
   ),
   question(
     "measures",

@@ -67,7 +67,7 @@ export const bank = build("9.3", [
     "medium",
     "A student calculates ΔG° = −92 − 298(−199) = +59,210 kJ/mol. What is the mistake?",
     [
-      ["The temperature should be 25.", "Kelvins are right."],
+      ["The temperature should be 25.", "Kelvins are correct."],
       ["ΔS° should be positive.", "It can be negative."],
       ["ΔH° should be multiplied by T.", "Only ΔS° is."],
       ["ΔS° is in joules, and ΔH° is in kilojoules.", null],

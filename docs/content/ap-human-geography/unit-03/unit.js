@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "How language, religion, food, and custom begin, spread, blend, and leave their marks on the land.",
+    "Examine how languages, religions, and cultural practices originate, diffuse, combine, and shape the landscape.",
   quizzes: [
     {
       id: "hug-3-practice",

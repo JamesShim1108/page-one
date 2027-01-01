@@ -60,7 +60,7 @@ export const bank = build("7.2", [
     ],
     "C",
     "A town, a family, or a crowd may have an attitude of its own, and it can push against the main character as hard as any person.",
-    "Think of a school, or a neighborhood. Can it have an opinion?",
+    "Consider a school, or a neighborhood. Can it have an opinion?",
   ),
   question(
     "attitude",
@@ -84,7 +84,7 @@ export const bank = build("7.2", [
     ],
     "A",
     "A little cloth has upset a whole village. If the cloth is not the reason, the reason must be in the village.",
-    "Which is bigger, the veil or the fuss?",
+    "Which is larger, the veil or the fuss?",
     v,
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("7.2", [
     "attitude",
     1,
     "medium",
-    "Mr. Hooper nods “kindly” to the people on the steps, but “his greeting hardly met with a return.” What does this show?",
+    "Mr. Hooper nods “kindly” to the people on the steps, but “his greeting hardly met with a return.” What does this demonstrate?",
     [
       [
         "that Mr. Hooper has been unkind to his people in the past",
@@ -221,7 +221,7 @@ export const bank = build("7.2", [
     "reveal",
     7,
     "hard",
-    "Which claim about the villagers is the strongest?",
+    "Which of the following claims about the villagers is the strongest?",
     [
       [
         "The villagers are important characters, because they appear at the beginning of the story.",

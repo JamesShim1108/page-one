@@ -293,7 +293,7 @@ export const problems = [
         solution: [
           `On ${lines[0]}, ${fn1} θ is ${spans[0].down ? "positive" : "negative"}, so the graph is ${spans[0].down ? "above" : "below"} its midline and is concave ${spans[0].down ? "down" : "up"}.`,
           `On ${lines[1]}, ${fn2} θ is ${spans[1].down ? "positive" : "negative"}, so the graph is ${spans[1].down ? "above" : "below"} its midline and is concave ${spans[1].down ? "down" : "up"}.`,
-          `The concavity changes where the graph crosses its midline, that is, where ${fn3} θ = 0. In this interval that happens at ${inflections.map(piText).join(", ")}.`,
+          `The concavity changes where the graph crosses its midline, that is, where ${fn3} θ = 0. In this interval that occurs at ${inflections.map(piText).join(", ")}.`,
         ],
         data: { fn1, fn2, fn3, spans, win, inflections },
       });
@@ -350,7 +350,7 @@ export const problems = [
         solution: [
           `The table shows a maximum of ${k + A} and a minimum of ${k - A}. The amplitude is (${k + A} − ${k - A})/2 = ${A}.`,
           `The midline value is the average of the maximum and minimum: (${k + A} + ${k - A})/2 = ${k}.`,
-          `The values repeat every ${P} units: ${c.fn}(0) = ${c.fn}(${P}) = ${c.fn}(${2 * P}). So the period is ${P} and the frequency is 1/${P}.`,
+          `The values repeat every ${P} units: ${c.fn}(0) = ${c.fn}(${P}) = ${c.fn}(${2 * P}). Therefore, the period is ${P} and the frequency is 1/${P}.`,
         ],
         data: { shape, A, k, P, values },
       });
@@ -611,7 +611,7 @@ export const problems = [
             ([fn, dir], i) =>
               `The graph of y = ${fn} θ is concave ${dir} where ${fn} θ is ${dir === "down" ? "positive" : "negative"}, because it is ${dir === "down" ? "above" : "below"} its midline. That happens for θ in ${answers[i]}.`,
           ),
-          `Points of inflection are where the graph crosses its midline, so ${fn3} θ = 0. In ${open(windows[2])} that happens at ${inflections.map(piText).join(", ")}, which is ${inflections.length} ${inflections.length === 1 ? "point" : "points"}.`,
+          `Points of inflection are where the graph crosses its midline, so ${fn3} θ = 0. In ${open(windows[2])} that occurs at ${inflections.map(piText).join(", ")}, which is ${inflections.length} ${inflections.length === 1 ? "point" : "points"}.`,
         ],
         data: { specs, windows, answers, fn3, inflections },
       });

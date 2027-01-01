@@ -13,10 +13,10 @@ export const bank = build("2.12", [
       ],
       [
         "The distribution of the values in the population",
-        "This has individuals and not means.",
+        "This has individuals rather than means.",
       ],
       ["The distribution of the means of all samples of one size", null],
-      ["The distribution of the sizes of many samples", "The size stays the same."],
+      ["The distribution of the sizes of many samples", "The size remains the same."],
     ],
     "A",
     "It shows how the sample mean varies from sample to sample.",
@@ -26,13 +26,13 @@ export const bank = build("2.12", [
     "clt",
     4,
     "easy",
-    "What does the central limit theorem say about the means of large random samples?",
+    "What does the central limit theorem state about the means of large random samples?",
     [
       ["They are always equal to the population mean.", "They vary around it."],
       ["Their distribution is approximately normal.", null],
       [
         "Their distribution has the same shape as the population.",
-        "This is true of the data in a large sample and not of the means.",
+        "This is true of the data in a large sample rather than of the means.",
       ],
       [
         "They make the population normal.",
@@ -41,7 +41,7 @@ export const bank = build("2.12", [
     ],
     "C",
     "This holds whatever the shape of the population.",
-    "The theorem is about means and not about individuals.",
+    "The theorem is about means rather than about individuals.",
   ),
   question(
     "build-one",
@@ -66,7 +66,7 @@ export const bank = build("2.12", [
     [
       [
         "Approximately normal, by the central limit theorem",
-        "The theorem is about sample means and not about the prices in one sample.",
+        "The theorem concerns sample means rather than the prices in one sample.",
       ],
       ["Uniform, because the sample is random", "Random does not mean flat."],
       [
@@ -105,7 +105,7 @@ export const bank = build("2.12", [
         "18 ÷ 50 meters",
         "The center does not shrink with the sample size. The spread does.",
       ],
-      ["18 × 50 meters", "This is about the total height of a sample."],
+      ["18 × 50 meters", "This concerns the total height of a sample."],
       [
         "It cannot be known, because the samples are random.",
         "The center of the means is known, although each mean varies.",
@@ -119,7 +119,7 @@ export const bank = build("2.12", [
     "clt",
     4,
     "hard",
-    "The weights of a kind of bird are normal. A biologist takes random samples of 4 birds. Which statement about the sampling distribution of the mean weight is correct?",
+    "The weights of a type of bird are normal. A biologist takes random samples of 4 birds. Which of the following statements about the sampling distribution of the mean weight is correct?",
     [
       [
         "It is not normal, because 4 is too small a sample.",

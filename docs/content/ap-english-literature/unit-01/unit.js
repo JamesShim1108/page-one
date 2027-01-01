@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 42–49% with Units 4 and 7",
   status: "ready",
   description:
-    "Read three short stories closely. Learn how character, setting, plot, and the narrator work, and how to write about them.",
+    "Read three short stories closely. Examine the functions of character, setting, plot, and narration, and learn to write about them.",
   quizzes: [
     {
       id: "lit-1-practice",

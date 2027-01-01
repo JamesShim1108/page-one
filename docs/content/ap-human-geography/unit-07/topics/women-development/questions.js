@@ -26,7 +26,7 @@ export const bank = build("7.4", [
       ],
       [
         "Women are no longer needed for any work on farms or at home",
-        "Much of this work goes on.",
+        "Much of this work continues.",
       ],
     ],
     "A",
@@ -40,7 +40,7 @@ export const bank = build("7.4", [
     "What is a wage gap?",
     [
       ["The time between two paydays", "This is a pay period."],
-      ["The difference in price between two shops", "This is about goods."],
+      ["The difference in price between two shops", "This concerns goods."],
       ["The money that a worker is able to save each month", "This is savings."],
       ["The difference between what men and women earn", null],
     ],
@@ -56,12 +56,12 @@ export const bank = build("7.4", [
     [
       ["A very small loan to someone who is poor", null],
       ["A gift from one government to another", "This is foreign aid."],
-      ["A loan that never has to be paid back", "It has to be repaid."],
+      ["A loan that never has to be paid back", "It must be repaid."],
       ["A loan that is made only to very large banks", "“Micro” means very small."],
     ],
     "B",
     "It may pay for a sewing machine, a cow, or goods to sell.",
-    "Look at the first part of the word.",
+    "Consider the first part of the word.",
   ),
   question(
     "gaps",
@@ -79,14 +79,14 @@ export const bank = build("7.4", [
     ],
     "A",
     "71 percent of the women in Country H work for pay, but they earn only 84 percent of what men do.",
-    "Look at both columns before you decide.",
+    "Consider both columns before you decide.",
     work,
   ),
   question(
     "change",
     2,
     "medium",
-    "Which change usually comes with more education for girls?",
+    "Which change is usually associated with increased education for girls?",
     [
       ["Women marry at a younger age", "They usually marry later."],
       ["More babies die in their first year", "Infant mortality usually falls."],
@@ -94,7 +94,7 @@ export const bank = build("7.4", [
       ["Women have fewer children", null],
     ],
     "C",
-    "Women who stay in school often marry later, earn more, and choose smaller families.",
+    "Women who remain in school often marry later, earn more, and choose smaller families.",
     "Recall what you learned about birth rates in Unit 2.",
   ),
   question(
@@ -119,11 +119,11 @@ export const bank = build("7.4", [
     "gaps",
     5,
     "hard",
-    "A country has the same share of women and men in paid work. What else would you need to know before you said that it has gender parity?",
+    "A country has the same share of women and men in paid work. What additional information is needed to determine whether it has gender parity?",
     [
       ["The number of people who live in its capital", "This is not related to parity."],
       ["The average age of its men", "This would not show parity."],
-      ["Whether women have the same pay and kinds of jobs", null],
+      ["Whether women have the same pay and types of jobs", null],
       [
         "Whether its economy is larger than those of its neighbors",
         "Size does not show parity.",
@@ -137,7 +137,7 @@ export const bank = build("7.4", [
     "change",
     2,
     "hard",
-    "A new factory hires 3,000 young women from villages. Which statement describes the most likely results?",
+    "A new factory hires 3,000 young women from villages. Which of the following statements describes the most likely results?",
     [
       ["They gain income, but may face low pay and poor conditions", null],
       ["They gain full equality within a year", "Change is much slower than this."],
@@ -149,6 +149,6 @@ export const bank = build("7.4", [
     ],
     "C",
     "Many geographers see such jobs as a step forward with serious problems.",
-    "Look for the answer that has both a gain and a problem.",
+    "Identify the answer that has both a gain and a problem.",
   ),
 ]);

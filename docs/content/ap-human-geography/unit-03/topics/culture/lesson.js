@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
   summary:
-    "Culture is what people learn from one another. You can see some of it, and you can only infer the rest.",
+    "The characteristics of culture, and the attitudes that influence how people view cultural differences.",
   minutes: 6,
   learningGoals: [
     "PSO-3.A Define the characteristics, attitudes, and traits that influence geographers when they study culture.",

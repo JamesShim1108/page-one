@@ -29,7 +29,7 @@ export const bank = build("6.2", [
     ],
     "A",
     "Each width is 2. The heights are f(0) = 1, f(2) = 5, and f(4) = 17, so the sum is 2(1 + 5 + 17) = 46.",
-    "Every height has to be multiplied by the width.",
+    "Every height must be multiplied by the width.",
   ),
   question(
     "too-big-or-small",
@@ -68,7 +68,7 @@ export const bank = build("6.2", [
     "medium",
     "Use the table. What is the trapezoidal sum for f on [0, 9] with the three subintervals shown?",
     [
-      ["114", "This leaves out the factor of 1/2."],
+      ["114", "This omits the factor of 1/2."],
       ["57", null],
       ["54", "This uses a width of 3 for every subinterval."],
       ["68", "This is the right Riemann sum."],
@@ -98,15 +98,15 @@ export const bank = build("6.2", [
     "too-big-or-small",
     3,
     "medium",
-    "The graph of f is concave down on [1, 7]. Which statement about a trapezoidal sum for f on [1, 7] is true?",
+    "The graph of f is concave down on [1, 7]. Which of the following statements about a trapezoidal sum for f on [1, 7] is true?",
     [
       [
-        "It is too big, because f is increasing.",
+        "It is too large, because f is increasing.",
         "Concave down does not mean increasing, and trapezoids depend on the bend.",
       ],
       [
-        "It is too big, because the tops of the trapezoids lie above the graph.",
-        "That happens when the graph is concave up.",
+        "It is too large, because the trapezoids lie above the graph.",
+        "That occurs when the graph is concave up.",
       ],
       ["It is too small, because the tops of the trapezoids lie below the graph.", null],
       [
@@ -115,7 +115,7 @@ export const bank = build("6.2", [
       ],
     ],
     "B",
-    "A segment that joins two points on a concave down graph stays under the graph, so each trapezoid misses some area.",
+    "A segment that joins two points on a concave down graph remains under the graph, so each trapezoid misses some area.",
     "Sketch an arch and join two of its points. The line is under the arch.",
   ),
   question(

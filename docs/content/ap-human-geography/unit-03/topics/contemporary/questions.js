@@ -25,7 +25,7 @@ export const bank = build("3.6", [
         "This is sprawl.",
       ],
       ["The way that faster messages make places seem closer together", null],
-      ["The practice of drawing a large area on a small map", "This is about map scale."],
+      ["The practice of drawing a large area on a small map", "This concerns map scale."],
       ["The loss of farmland to deserts", "This is desertification."],
     ],
     "C",
@@ -51,7 +51,7 @@ export const bank = build("3.6", [
     "languages",
     1,
     "easy",
-    "What is a main cause of the loss of small languages today?",
+    "What is a primary cause of the loss of small languages today?",
     [
       ["Schools and jobs use larger languages.", null],
       ["Small languages have no grammar.", "Every language has grammar."],
@@ -69,7 +69,7 @@ export const bank = build("3.6", [
     "languages",
     3,
     "medium",
-    "Which statement do the data best support?",
+    "Which of the following statements do the data best support?",
     [
       ["Television arrived after online lessons.", "The table shows the reverse."],
       ["The language has now died out.", "In 2025, 27 percent of children speak it."],
@@ -92,7 +92,7 @@ export const bank = build("3.6", [
     [
       ["Protect its culture from convergence", null],
       ["Speed up time-space compression", "This would let more foreign films in."],
-      ["Spread its culture by relocation", "Nobody is moving."],
+      ["Spread its culture by relocation", "No one is moving."],
       ["Make its cities placeless", "It wants to keep what is different."],
     ],
     "D",
@@ -108,7 +108,7 @@ export const bank = build("3.6", [
       ["The distance between the two places", "It is the same."],
       ["The number of people in Kansas", "This does not explain the speed."],
       ["The friction of distance for ideas", null],
-      ["The type of dance that people enjoy", "The question is about speed."],
+      ["The type of dance that people enjoy", "The question concerns speed."],
     ],
     "B",
     "Distance once slowed ideas down. The internet has nearly removed that effect.",
@@ -118,7 +118,7 @@ export const bank = build("3.6", [
     "two-results",
     1,
     "hard",
-    "Which statement best explains how globalization can cause cultural divergence?",
+    "Which of the following statements best explains how globalization can cause cultural divergence?",
     [
       [
         "Global shops sell the same goods, and so people everywhere want the same things.",
@@ -130,7 +130,7 @@ export const bank = build("3.6", [
       ],
       [
         "Large companies are run from only a few of the world’s cities.",
-        "This is about control and not about identity.",
+        "This concerns control rather than identity.",
       ],
       [
         "People who feel that their way of life is in danger work harder to keep it.",

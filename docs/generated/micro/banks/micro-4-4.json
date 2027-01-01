@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Imperfect Competition",
     "period": "AP Exam weighting 15–22%",
     "status": "ready",
-    "description": "Meet firms that choose their own prices, and the rivals who make it hard.",
+    "description": "Analyze firms with market power, including monopoly, monopolistic competition, and oligopoly.",
     "quizzes": [
       {
         "id": "micro-4-practice",
@@ -189,7 +189,7 @@
       "title": "Introduction to Imperfectly Competitive Markets",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Raise your price by a dollar. If anyone still buys from you, you have market power."
+      "summary": "The characteristics of imperfectly competitive markets, and the sources of market power."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Monopolistic Competition",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Your favorite taco place has a monopoly on its own salsa and forty rivals."
+    "summary": "How monopolistically competitive firms behave in the short run and the long run."
   },
   "framework": null,
-  "contentRevision": "4da7528d9c04ce05",
+  "contentRevision": "12c638195f759fed",
   "questions": [
     {
       "id": "micro-4-4-q01",
@@ -265,7 +265,7 @@
       "choices": [
         "A café cuts the price of a latte by 50 cents.",
         "A café offers two muffins for the price of one.",
-        "A café raises its prices after its rent goes up.",
+        "A café raises its prices after its rent increases.",
         "A café adds live music on Fridays."
       ],
       "correctAnswer": 3,
@@ -273,7 +273,7 @@
       "choiceExplanations": [
         "This is a change in price.",
         "This is a price cut in another form.",
-        "This is about price and cost.",
+        "This concerns price and cost.",
         "It tries to attract customers without changing the price."
       ],
       "nearMissIndex": 0,
@@ -291,7 +291,7 @@
       "concept": "long",
       "difficulty": "medium",
       "skill": "graphing-and-visuals",
-      "prompt": "How can you tell from the graph that this firm is in long-run equilibrium?",
+      "prompt": "Which feature of the graph shows that this firm is in long-run equilibrium?",
       "choices": [
         "Demand only touches ATC at Q₁.",
         "MC crosses ATC at its lowest point.",
@@ -299,12 +299,12 @@
         "MR is below demand."
       ],
       "correctAnswer": 0,
-      "explanation": "Price equals ATC, so economic profit is zero, and nobody wants to enter or leave.",
+      "explanation": "Price equals ATC, so economic profit is zero, and no one wants to enter or leave.",
       "choiceExplanations": [
-        "Price equals ATC, so economic profit is zero, and nobody wants to enter or leave.",
+        "Price equals ATC, so economic profit is zero, and no one wants to enter or leave.",
         "This is true on every correct graph.",
         "This is true at any time.",
-        "This is true in the short run too."
+        "This is true in the short run as well."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What is the distance between P₁ and ATC?",
@@ -659,7 +659,7 @@
       "concept": "short",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "A bakery’s advertising succeeds. People now believe that no other bread is like it. What happens to its demand curve?",
+      "prompt": "A bakery’s advertising is successful, and consumers now believe that no other bread is comparable. What happens to its demand curve?",
       "choices": [
         "It becomes flat, because all buyers now agree.",
         "It shifts left and becomes more elastic.",
@@ -692,7 +692,7 @@
       "prompt": "The government orders the firm to produce the quantity with the lowest ATC and to sell all of it. What happens to its economic profit?",
       "choices": [
         "It becomes negative, because demand lies below ATC there.",
-        "It stays at zero, because it is in long-run equilibrium.",
+        "It remains at zero, because it is in long-run equilibrium.",
         "It rises, because it sells more.",
         "It rises, because the average cost is lower."
       ],
@@ -701,8 +701,8 @@
       "choiceExplanations": [
         "Demand touches ATC only at Q₁. At every other quantity, the price is below the average cost.",
         "It leaves this equilibrium when its output changes.",
-        "Look at demand and ATC to the right of Q₁.",
-        "The price has to fall as well."
+        "Consider demand and ATC to the right of Q₁.",
+        "The price must fall as well."
       ],
       "nearMissIndex": 2,
       "distinguisher": "How high is demand at the bottom of the bowl?",

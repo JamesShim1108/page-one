@@ -16,7 +16,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "See how genes, neurons, the brain, sleep, and the senses shape what people do, think, and feel.",
+    "Examine how heredity, neurons, the brain, sleep, and sensation influence behavior and mental processes.",
   quizzes: [
     {
       id: "psych-1-practice",

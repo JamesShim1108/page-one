@@ -154,7 +154,8 @@ export const bank = {
       difficulty: "Challenge",
       skill: "connections",
       reasoning: "continuity",
-      prompt: "Smith's passage best supports which claim about the period 1450 to 1750?",
+      prompt:
+        "Smith's passage best supports which of the following claims about the period 1450 to 1750?",
       choices: [
         "Ocean voyages connected distant regions, and colonized peoples benefited the most from them",
         "Ocean voyages connected distant regions but brought great harm to colonized peoples",

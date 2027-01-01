@@ -31,7 +31,7 @@ export const bank = build("8.6", [
     "crossings",
     1,
     "easy",
-    "Two curves cross at x = 1, x = 3, and x = 6. At least how many integrals of the form ∫ (top − bottom) dx do you need for the whole area between them from 1 to 6?",
+    "Two curves cross at x = 1, x = 3, and x = 6. What is the minimum number of integrals of the form ∫ (top − bottom) dx needed to calculate the total area between them from 1 to 6?",
     [
       ["1", "The curve on top may change at x = 3."],
       ["2", null],
@@ -55,7 +55,7 @@ export const bank = build("8.6", [
       ["∫[a, b] (f(x) − g(x)) dx", "The parts would cancel where g is on top."],
       [
         "∫[a, b] (|f(x)| − |g(x)|) dx",
-        "The absolute value has to be taken of the difference.",
+        "The absolute value must be taken of the difference.",
       ],
       ["∫[a, b] |f(x) − g(x)| dx", null],
     ],
@@ -100,7 +100,7 @@ export const bank = build("8.6", [
     "The two shaded regions have areas of 5 and 2. What is ∫[0, 6] (f(x) − g(x)) dx?",
     [
       ["7", "This is the total area."],
-      ["5", "The second region counts too."],
+      ["5", "The second region counts as well."],
       ["−3", "f is on top in the larger region, so the result is positive."],
       ["3", null],
     ],
@@ -158,6 +158,6 @@ export const bank = build("8.6", [
     ],
     "C",
     "For the integral to be 0, f − g must be positive in some places and negative in others. Since it is continuous, it is 0 somewhere in between.",
-    "How can something that is not zero add up to zero?",
+    "How can something that is not zero sum to zero?",
   ),
 ]);

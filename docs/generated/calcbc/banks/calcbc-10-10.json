@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Alternating Series Error Bound",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "Stop adding early, and you will be off by a little. For an alternating series, you know how little."
+    "summary": "How to bound the error of a partial sum of an alternating series."
   },
   "framework": null,
-  "contentRevision": "062d21e681286f62",
+  "contentRevision": "aa44968ecd7fc79d",
   "questions": [
     {
       "id": "calcbc-10-10-q01",
@@ -290,7 +290,7 @@
       "concept": "bound",
       "difficulty": "easy",
       "skill": "procedures",
-      "prompt": "You estimate Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² with its first three terms. What is the alternating series error bound?",
+      "prompt": "The sum Σ[n = 1, ∞] (−1)ⁿ⁺¹/n² is approximated by its first three terms. What is the alternating series error bound?",
       "choices": [
         "1/9",
         "1/16",
@@ -298,11 +298,11 @@
         "1/4"
       ],
       "correctAnswer": 1,
-      "explanation": "The first term left out has n = 4, and its size is 1/4².",
+      "explanation": "The first term omitted has n = 4, and its size is 1/4².",
       "choiceExplanations": [
         "This is the last term that you used.",
-        "The first term left out has n = 4, and its size is 1/4².",
-        "This is the fifth term. The first one left out is the fourth.",
+        "The first term omitted has n = 4, and its size is 1/4².",
+        "This is the fifth term. The first one omitted is the fourth.",
         "This is the second term."
       ],
       "nearMissIndex": 3,
@@ -320,7 +320,7 @@
       "concept": "bound",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "When can you use the alternating series error bound?",
+      "prompt": "Under what conditions does the alternating series error bound apply?",
       "choices": [
         "Whenever a series converges",
         "Whenever the terms go to 0",
@@ -330,7 +330,7 @@
       "correctAnswer": 3,
       "explanation": "The signs alternate, and the sizes decrease to 0.",
       "choiceExplanations": [
-        "The signs have to alternate.",
+        "The signs must alternate.",
         "They also have to alternate and decrease in size.",
         "Then you would not need a bound.",
         "The signs alternate, and the sizes decrease to 0."
@@ -350,7 +350,7 @@
       "concept": "bound",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "You estimate Σ[n = 0, ∞] (−1)ⁿ/n! with the terms for n = 0, 1, 2, and 3. What is the error bound?",
+      "prompt": "The sum Σ[n = 0, ∞] (−1)ⁿ/n! is approximated by the terms for n = 0, 1, 2, and 3. What is the error bound?",
       "choices": [
         "1/24",
         "1/120",
@@ -358,11 +358,11 @@
         "1/6"
       ],
       "correctAnswer": 0,
-      "explanation": "The first term left out is 1/4! = 1/24.",
+      "explanation": "The first term omitted is 1/4! = 1/24.",
       "choiceExplanations": [
-        "The first term left out is 1/4! = 1/24.",
+        "The first term omitted is 1/4! = 1/24.",
         "This is the term for n = 5.",
-        "Take 4! and not 4.",
+        "Take 4! rather than 4.",
         "This is the term for n = 3, which you used."
       ],
       "nearMissIndex": 3,
@@ -382,7 +382,7 @@
       "skill": "justification",
       "prompt": "The sum of 1 − 1/4 + 1/9 − 1/16 + ⋯ is estimated by S₃ = 31/36. Is the estimate too high or too low?",
       "choices": [
-        "Too low, because the terms are getting smaller",
+        "Too low, because the terms are becoming smaller",
         "Too low, because the last term was added",
         "Too high, because the next term is negative",
         "Neither, because the series converges"
@@ -420,7 +420,7 @@
       "correctAnswer": 3,
       "explanation": "S is between S₄ = 0.70 and S₅ = 0.75.",
       "choiceExplanations": [
-        "The next term is positive, so the total goes up.",
+        "The next term is positive, so the total increases.",
         "This is S₅.",
         "The sum lies between two totals in a row.",
         "S is between S₄ = 0.70 and S₅ = 0.75."
@@ -453,10 +453,10 @@
         "Then the bound is 1/101. One fewer is enough.",
         "After n terms, the bound is 1/(n + 1). This is 1/100 when n = 99.",
         "Then the bound is 1/11.",
-        "The first term left out would be 1/102."
+        "The first term omitted would be 1/102."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Which term should be the first one left out?",
+      "distinguisher": "Which term should be the first one omitted?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

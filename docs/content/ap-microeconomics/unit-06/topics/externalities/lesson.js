@@ -2,7 +2,7 @@ import { lesson as build, market, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.2", {
   summary:
-    "Your neighbor’s bees pollinate your apples. Your neighbor’s rooster wakes you at five. Neither one shows up in a price.",
+    "How positive and negative externalities affect efficiency, and how policy can correct them.",
   minutes: 13,
   learningGoals: [
     "POL-3.A Define externalities, and explain why private markets ignore them.",

@@ -75,7 +75,7 @@ export const bank = {
         "The conjugate keeps the real part 3 and changes the sign of the imaginary part.",
         "This changes the real part. The conjugate keeps the real part the same.",
         "This negates the whole number. The conjugate changes only the imaginary part.",
-        "This swaps the real and imaginary parts, which is not the conjugate.",
+        "This interchanges the real and imaginary parts, which is not the conjugate.",
       ],
       nearMissIndex: 1,
       distinguisher: "A conjugate changes only the sign of the imaginary part.",
@@ -106,7 +106,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Even: reflect over x = 0, which keeps highs high and lows low. Odd: reflect through the origin, which swaps them.",
+        "Even: reflect over x = 0, which keeps highs high and lows low. Odd: reflect through the origin, which interchanges them.",
     },
     {
       id: "precalculus-1-5-q05",

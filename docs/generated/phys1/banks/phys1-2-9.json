@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Circular Motion",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "To go in a circle at a steady speed, you have to accelerate the whole time, toward the center."
+    "summary": "How a net force toward the center produces circular motion."
   },
   "framework": null,
-  "contentRevision": "aab18d324023d01e",
+  "contentRevision": "70dd2752023180f5",
   "questions": [
     {
       "id": "phys1-2-9-q01",
@@ -289,7 +289,7 @@
       "concept": "center",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "A child rides on a carousel at 3 m/s, 4.5 m from the center. What is the size of the child’s acceleration?",
+      "prompt": "A child rides on a carousel at 3 m/s, 4.5 m from the center. What is the magnitude of the child’s acceleration?",
       "choices": [
         "0 m/s²",
         "2.0 m/s²",
@@ -302,7 +302,7 @@
         "The speed is steady, but the direction changes all the time.",
         "a_c = v²/r = 9/4.5 = 2.0 m/s², toward the center.",
         "This multiplies the speed by the radius.",
-        "This leaves out the square on the speed."
+        "This omits the square on the speed."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Square the speed before you divide.",
@@ -379,7 +379,7 @@
       "concept": "loop",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "What is the least speed at which a car can go through the top of a circular loop with a radius of 10 m and stay on the track?",
+      "prompt": "What is the minimum speed at which a car can pass through the top of a circular loop with a radius of 10 m and remain on the track?",
       "choices": [
         "100 m/s",
         "14 m/s",
@@ -387,11 +387,11 @@
         "1.0 m/s"
       ],
       "correctAnswer": 2,
-      "explanation": "At the least speed, gravity alone turns the car: mg = mv²/r. So v = √(10 × 10) = 10 m/s.",
+      "explanation": "At the least speed, gravity alone turns the car: mg = mv²/r. Therefore, v = √(10 × 10) = 10 m/s.",
       "choiceExplanations": [
         "This is v². Take the square root.",
         "This is √(2gr), the speed after a fall of 10 m.",
-        "At the least speed, gravity alone turns the car: mg = mv²/r. So v = √(10 × 10) = 10 m/s.",
+        "At the least speed, gravity alone turns the car: mg = mv²/r. Therefore, v = √(10 × 10) = 10 m/s.",
         "This divides g by r before the root."
       ],
       "nearMissIndex": 3,
@@ -417,12 +417,12 @@
         "750 N"
       ],
       "correctAnswer": 3,
-      "explanation": "F_N − mg = mv²/r. So F_N = 500 + 50(100)/20 = 750 N.",
+      "explanation": "F_N − mg = mv²/r. Therefore, F_N = 500 + 50(100)/20 = 750 N.",
       "choiceExplanations": [
         "This is mv²/r, the net force. The seat also has to balance the weight.",
         "This is the weight. The person accelerates upward, so the seat pushes harder.",
         "Check the size of mv²/r: 50 × 100 ÷ 20.",
-        "F_N − mg = mv²/r. So F_N = 500 + 50(100)/20 = 750 N."
+        "F_N − mg = mv²/r. Therefore, F_N = 500 + 50(100)/20 = 750 N."
       ],
       "nearMissIndex": 1,
       "distinguisher": "At the bottom, the center is above the person.",
@@ -479,7 +479,7 @@
       "correctAnswer": 2,
       "explanation": "GMm/r² = mv²/r gives v = √(GM/r). The mass of the satellite is not in it.",
       "choiceExplanations": [
-        "The pull is twice as large, but so is the mass that it has to turn.",
+        "The pull is twice as large, but so is the mass that it must turn.",
         "The pull on it is also twice as large.",
         "GMm/r² = mv²/r gives v = √(GM/r). The mass of the satellite is not in it.",
         "The satellite’s mass cancels, so no factor is left."
@@ -499,7 +499,7 @@
       "concept": "center",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "A car on a circular track is speeding up. Which statement describes its acceleration?",
+      "prompt": "A car on a circular track is speeding up. Which of the following statements describes its acceleration?",
       "choices": [
         "It points partly toward the center and partly forward.",
         "It points exactly forward, along the track.",

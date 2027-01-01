@@ -43,7 +43,7 @@ export const bank = build("1.6", [
       ],
       [
         "The distance of the electron from the nucleus",
-        "Distance affects the position of a peak and not its height.",
+        "Distance affects the position of a peak rather than its height.",
       ],
     ],
     "A",
@@ -81,7 +81,7 @@ export const bank = build("1.6", [
     ],
     "C",
     "The heights 2, 2, 6, 2, 4 give 1s² 2s² 2p⁶ 3s² 3p⁴, for a total of 16 electrons.",
-    "Add the heights to get the number of electrons in a neutral atom.",
+    "Add the heights to obtain the number of electrons in a neutral atom.",
     elementQ,
   ),
   question(
@@ -180,13 +180,13 @@ export const bank = build("1.6", [
     "hard",
     "Light with an energy of 120 MJ/mol knocks an electron out of an atom. The electron leaves with a kinetic energy of 36 MJ/mol. What is the electron’s binding energy?",
     [
-      ["36 MJ/mol", "This is the energy left over as motion."],
+      ["36 MJ/mol", "This is the energy remaining as motion."],
       ["84 MJ/mol", null],
       ["120 MJ/mol", "This is the energy of the light."],
       ["156 MJ/mol", "This adds the energies instead of subtracting."],
     ],
     "D",
     "Binding energy = energy of the light − kinetic energy = 120 − 36 = 84 MJ/mol.",
-    "The light’s energy is split into two parts, so subtract one part to get the other.",
+    "The light’s energy is split into two parts, so subtract one part to obtain the other.",
   ),
 ]);

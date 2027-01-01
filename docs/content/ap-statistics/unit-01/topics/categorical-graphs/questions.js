@@ -26,7 +26,7 @@ export const bank = build("1.4", [
     ],
     "A",
     "Eye color is categorical, so use a bar chart or a pie chart.",
-    "Name the kind of variable before you choose the graph.",
+    "Name the type of variable before you choose the graph.",
   ),
   question(
     "honest-graphs",
@@ -40,14 +40,14 @@ export const bank = build("1.4", [
         "Bars differ when their values differ.",
       ],
       [
-        "So that the categories are in the right order",
+        "So that the categories are in the correct order",
         "The axis does not affect the order of the categories.",
       ],
       ["So that the bars can touch one another", "Bars for categories have gaps."],
     ],
     "C",
     "If part of the bar is cut off, small differences look large.",
-    "Think about what the length of a bar is supposed to mean.",
+    "Consider what the length of a bar is supposed to mean.",
   ),
   question(
     "bars-and-pies",
@@ -55,8 +55,8 @@ export const bank = build("1.4", [
     "easy",
     "In a pie chart of 500 voters, one slice is 90° of the circle. How many voters does it stand for?",
     [
-      ["90", "This is the angle and not the count."],
-      ["450", "Divide 90 by 360, and not by 100."],
+      ["90", "This is the angle rather than the count."],
+      ["450", "Divide 90 by 360, not by 100."],
       ["250", "This would be half of the circle."],
       ["125", null],
     ],
@@ -79,8 +79,8 @@ export const bank = build("1.4", [
       ["A pie chart cannot show percents.", "It can, when the parts make one whole."],
     ],
     "D",
-    "The percents would add up to more than 100, so they are not parts of one whole.",
-    "Look at “Choose all that apply.”",
+    "The percents would total more than 100, so they are not parts of one whole.",
+    "Consider “Choose all that apply.”",
   ),
   question(
     "no-shape",
@@ -93,7 +93,7 @@ export const bank = build("1.4", [
         "Skew does not apply here at all.",
       ],
       [
-        "The distribution is symmetric, because the bars get shorter evenly.",
+        "The distribution is symmetric, because the bars become shorter evenly.",
         "Symmetry does not apply either.",
       ],
       ["Shape does not apply, because the categories could be put in any order.", null],
@@ -103,7 +103,7 @@ export const bank = build("1.4", [
       ],
     ],
     "A",
-    "Color is categorical, so the order of the bars is a choice and not a feature of the data.",
+    "Color is categorical, so the order of the bars is a choice rather than a feature of the data.",
     "Imagine the bars in a different order. The “skew” disappears.",
   ),
   question(
@@ -148,19 +148,19 @@ export const bank = build("1.4", [
       ["The two grades have different numbers of students.", null],
       [
         "The students chose more than one pet.",
-        "Each column adds up to 1, so each student chose one.",
+        "Each column totals 1, so each student chose one.",
       ],
     ],
     "D",
     "With 200 students against 120, ninth grade would have a taller bar for counts in every category.",
-    "Think about what would happen to the bars if both grades liked the same pets equally.",
+    "Consider what would happen to the bars if both grades liked the same pets equally.",
     pets,
   ),
   question(
     "honest-graphs",
     4,
     "hard",
-    "An ad uses two pictures of coffee cups to show sales of 100 and 200. The second cup is twice as tall and twice as wide as the first. What is wrong?",
+    "An ad uses two pictures of coffee cups to show sales of 100 and 200. The second cup is twice as tall and twice as wide as the first. What is the error?",
     [
       [
         "The second cup covers four times the area, so sales look four times as large.",
@@ -174,7 +174,7 @@ export const bank = build("1.4", [
         "The cups should be the same size, because both show coffee.",
         "Then the picture would not show any difference.",
       ],
-      ["The pictures should show the price of the coffee.", "The ad is about sales."],
+      ["The pictures should show the price of the coffee.", "The ad concerns sales."],
     ],
     "B",
     "Doubling the height and the width multiplies the area by 4, and the eye compares areas.",

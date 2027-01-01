@@ -44,8 +44,11 @@ export const bank = build("2.6", [
     [
       ["Context-dependent memory", null],
       ["Mood-congruent memory", "Her mood is not mentioned."],
-      ["State-dependent memory", "This is about her physical state and not the place."],
-      ["The testing effect", "This is about the benefit of practicing retrieval."],
+      [
+        "State-dependent memory",
+        "This concerns her physical state rather than the place.",
+      ],
+      ["The testing effect", "This concerns the benefit of practicing retrieval."],
     ],
     "C",
     "The place where she learned the speech serves as a retrieval cue.",
@@ -73,7 +76,7 @@ export const bank = build("2.6", [
     ],
     "A",
     "Closed-book recall makes you retrieve the information, which strengthens memory for it.",
-    "Ask whether the information is in front of you. If it is, you are not retrieving.",
+    "Determine whether the information is in front of you. If it is, you are not retrieving.",
   ),
   question(
     "matching-conditions",
@@ -97,7 +100,7 @@ export const bank = build("2.6", [
     "matching-conditions",
     3,
     "medium",
-    "Which statement is best supported by the table?",
+    "Which of the following statements is best supported by the table?",
     [
       [
         "Divers always recalled more words on land than underwater.",
@@ -125,7 +128,7 @@ export const bank = build("2.6", [
     "Researchers want to repeat the diving study but worry that switching places is tiring and could itself lower recall. Which change would best address this?",
     [
       [
-        "Have divers who stay in one place briefly leave it and return before the test",
+        "Have divers who remain in one place briefly leave it and return before the test",
         null,
       ],
       [
@@ -155,7 +158,7 @@ export const bank = build("2.6", [
       ["Mood-congruent memory", "Her mood is not involved."],
       ["Metacognition", null],
       ["Recognition", "She is not identifying an item that is in front of her."],
-      ["The recency effect", "This is about the last items in a list."],
+      ["The recency effect", "This concerns the last items in a list."],
     ],
     "C",
     "Metacognition is awareness of your own thinking, including what you know and do not know.",
@@ -186,7 +189,7 @@ export const bank = build("2.6", [
     ],
     "A",
     "Caffeine changes the body’s physical state, and the state matches at learning and at retrieval.",
-    "Look for something that changes the body itself.",
+    "Identify something that changes the body itself.",
   ),
   question(
     "retrieval-practice",
@@ -219,7 +222,7 @@ export const bank = build("2.6", [
     "recall-and-recognition",
     1,
     "hard",
-    "Owen rereads his notes, finds that everything looks familiar, and feels ready. On a free-response test he can write very little. Which explanation is best?",
+    "Owen rereads his notes, finds that everything looks familiar, and feels ready. On a free-response test he can write very little. Which explanation is most accurate?",
     [
       ["He relied on recognition while studying, but the test required recall.", null],
       [
@@ -232,7 +235,7 @@ export const bank = build("2.6", [
       ],
       [
         "He had state-dependent memory for the room where he studied.",
-        "A room is a context, and the bigger problem is how he studied.",
+        "A room is a context, and the larger problem is how he studied.",
       ],
     ],
     "D",

@@ -6,7 +6,7 @@ export const course = {
   title: "AP World History: Modern",
   shortTitle: "AP World",
   description:
-    "Understand the people, ideas, and connections that shaped the world from c. 1200 to the present.",
+    "Examine the people, ideas, and connections that shaped the world from c. 1200 to the present.",
   status: "ready",
   period: "c. 1200–present",
   subject: "History",

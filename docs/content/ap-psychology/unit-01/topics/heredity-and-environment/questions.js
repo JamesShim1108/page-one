@@ -55,13 +55,13 @@ export const bank = build("1.1", [
       ],
       [
         "The two sets of parents resemble each other",
-        "That compares the adults and says nothing about what shaped the children.",
+        "That compares the adults and does not address what shaped the children.",
       ],
       ["The children resemble their adoptive parents", null],
     ],
     "A",
     "Adoptive parents and adopted children share a home but not genes, so similarity between them points to environment.",
-    "Ask what each pair shares: genes with biological parents, surroundings with adoptive parents.",
+    "Determine what each pair shares: genes with biological parents, surroundings with adoptive parents.",
   ),
   question(
     "evolutionary-perspective",
@@ -94,7 +94,7 @@ export const bank = build("1.1", [
     "twin-family-adoption",
     3,
     "medium",
-    "Which conclusion do the data in the table best support?",
+    "Which of the following conclusions do the data in the table best support?",
     [
       [
         "Trait B is caused entirely by the environment",
@@ -102,7 +102,7 @@ export const bank = build("1.1", [
       ],
       [
         "Both traits are equally influenced by heredity",
-        "The gap between twin types is large for Trait A and tiny for Trait B.",
+        "The gap between twin types is large for Trait A and very small for Trait B.",
       ],
       ["Heredity seems to influence Trait A more than Trait B", null],
       [
@@ -112,7 +112,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "For Trait A, identical twins match far more often than fraternal twins. For Trait B, the two rates are almost the same.",
-    "Look at the gap between twin types, and avoid absolute words such as “entirely.”",
+    "Consider the gap between twin types, and avoid absolute words such as “entirely.”",
     twinTable,
   ),
   question(
@@ -167,7 +167,7 @@ export const bank = build("1.1", [
     "evolutionary-perspective",
     4,
     "medium",
-    "Which statement is the strongest criticism of the eugenics movement?",
+    "Which of the following statements is the strongest criticism of the eugenics movement?",
     [
       [
         "It studied too many families to reach clear conclusions",
@@ -235,14 +235,14 @@ export const bank = build("1.1", [
       ],
     ],
     "A",
-    "Raising both kinds of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike.",
-    "Strong evidence for heredity has to hold the shared home out of the comparison.",
+    "Raising both types of twins apart reduces the effect of a shared home, and the pairs that share more genes are still more alike.",
+    "Strong evidence for heredity must hold the shared home out of the comparison.",
   ),
   question(
     "nature-and-nurture",
     4,
     "hard",
-    "Identical twins match on a certain disorder about half the time. Which claim about the disorder is best supported?",
+    "Identical twins match on a certain disorder about half the time. Which of the following claims about the disorder is best supported?",
     [
       [
         "Genes play no part in it, because the match is not perfect",

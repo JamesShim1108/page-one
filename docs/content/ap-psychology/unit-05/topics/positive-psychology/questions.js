@@ -32,7 +32,7 @@ export const bank = build("5.2", [
     ],
     "A",
     "The field studies what helps people live well.",
-    "It asks what goes right and not what goes wrong.",
+    "It asks what goes right rather than what goes wrong.",
   ),
   question(
     "what-helps",
@@ -47,7 +47,7 @@ export const bank = build("5.2", [
       ],
       [
         "Subjective well-being",
-        "This is a judgment of one’s life in general and not a change after trauma.",
+        "This is a judgment of one’s life in general rather than a change after trauma.",
       ],
       ["Problem-focused coping", "He is not describing steps to solve a problem."],
     ],
@@ -71,7 +71,7 @@ export const bank = build("5.2", [
       ],
       [
         "Thinking about past mistakes each night",
-        "Going over mistakes again and again is linked with lower mood.",
+        "Going over mistakes repeatedly is linked with lower mood.",
       ],
       ["Expressing gratitude", null],
     ],
@@ -83,14 +83,17 @@ export const bank = build("5.2", [
     "what-helps",
     1,
     "medium",
-    "Sofia is proud of her love of learning, and she feels most like herself when she reads about new subjects. What is love of learning for her?",
+    "Sofia is proud of her love of learning, and she feels most like herself when she reads about new subjects. In positive psychology, what does love of learning represent for her?",
     [
       ["A defense mechanism", "It does not protect her from anxiety."],
       ["A signature strength", null],
-      ["An extrinsic motivation", "She reads for her own pleasure and not for a reward."],
+      [
+        "An extrinsic motivation",
+        "She reads for her own pleasure rather than for a reward.",
+      ],
       [
         "A stage of the general adaptation syndrome",
-        "This is about the body’s response to stress.",
+        "This concerns the body’s response to stress.",
       ],
     ],
     "A",
@@ -101,7 +104,7 @@ export const bank = build("5.2", [
     "what-helps",
     3,
     "medium",
-    "Which statement about the results is best supported?",
+    "Which of the following statements about the results is best supported?",
     [
       [
         "The letter had a large effect that lasted for six months.",
@@ -148,7 +151,7 @@ export const bank = build("5.2", [
     "the-field",
     1,
     "medium",
-    "Two people have the same income, health, and family situation. One rates her life 9 out of 10, and the other rates his 5. What does this show about well-being?",
+    "Two people have the same income, health, and family situation. One rates her life 9 out of 10, and the other rates his 5. What does this demonstrate about well-being?",
     [
       [
         "One of them must be giving a false answer to the researchers’ question.",
@@ -180,7 +183,7 @@ export const bank = build("5.2", [
       ],
       ["A student forgives a friend who broke a promise.", null],
       [
-        "A scientist spends years studying one kind of bird.",
+        "A scientist spends years studying one type of bird.",
         "Curiosity and love of learning belong to wisdom.",
       ],
       [
@@ -209,7 +212,7 @@ export const bank = build("5.2", [
       ],
       [
         "The researchers did not include any people with psychological disorders.",
-        "This limits who the result applies to and not the claim about cause.",
+        "This limits who the result applies to rather than the claim about cause.",
       ],
     ],
     "D",
@@ -240,7 +243,7 @@ export const bank = build("5.2", [
       ],
     ],
     "A",
-    "The comparison group also did something new, and the gain lasted for a year. So novelty is not a good explanation.",
+    "The comparison group also did something new, and the gain lasted for a year. Therefore, novelty is not a good explanation.",
     "The critic makes two points: short-term, and new. The evidence must answer both.",
   ),
 ]);

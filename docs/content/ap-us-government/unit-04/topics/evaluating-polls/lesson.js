@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary:
-    "Some polls have been famously wrong. Learn to judge a poll, and to explain why polls matter even so.",
+  summary: "How to evaluate the quality and reliability of public opinion data.",
   minutes: 8,
   learningGoals: [
     "4.6.A Explain the quality and credibility of claims based on public opinion data.",

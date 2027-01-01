@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 5–8%",
   status: "ready",
   description:
-    "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
   quizzes: [
     {
       id: "phys1-7-practice",

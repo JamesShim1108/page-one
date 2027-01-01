@@ -55,6 +55,6 @@ test("neighboring questions are of different kinds", () => {
 test("the page does not show the clue or first move before a choice", () => {
   const drill = createMethodDrill({ test: tests.at(-1), items, guides, seed: "y" });
   const html = drill.page();
-  assert.match(html, /Do not solve it/);
+  assert.match(html, /Identify it without solving/);
   assert.doesNotMatch(html, /First move/);
 });

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
   summary:
-    "How to look at a function, decide which rule comes first, and avoid extra work.",
+    "How to select a differentiation procedure, and how to simplify before differentiating.",
   minutes: 8,
   learningGoals: [
     "Practice 1.C Identify an appropriate mathematical rule or procedure based on the classification of a given expression.",

@@ -20,7 +20,7 @@ export const bank = build("3.5", [
     "rate",
     3,
     "easy",
-    "Two students with the same mass climb the same stairs. Ana takes 10 s, and Ben takes 20 s. Which statement is correct?",
+    "Two students with the same mass climb the same stairs. Ana takes 10 s, and Ben takes 20 s. Which of the following statements is correct?",
     [
       [
         "Ana does more work, and her power is the same.",
@@ -44,7 +44,7 @@ export const bank = build("3.5", [
     "velocity",
     2,
     "medium",
-    "A cyclist pushes against a total resistance of 25 N at a steady 8 m/s. What power does she need?",
+    "A cyclist pushes against a total resistance of 25 N at a constant 8 m/s. What power must the cyclist supply?",
     [
       ["200 W", null],
       ["33 W", "This adds the force and the speed."],
@@ -59,9 +59,9 @@ export const bank = build("3.5", [
     "rate",
     2,
     "medium",
-    "An elevator with a mass of 800 kg rises 15 m in 10 s at a constant speed. What is the average power of the motor? Ignore friction.",
+    "An elevator with a mass of 800 kg rises 15 m in 10 s at a constant speed. What is the average power of the motor? Friction is negligible.",
     [
-      ["1,200 W", "This leaves out g."],
+      ["1,200 W", "This omits g."],
       ["120,000 W", "This is the work in joules. Divide it by the time."],
       ["12,000 W", null],
       ["8,000 W", "This is the weight in newtons."],
@@ -78,17 +78,17 @@ export const bank = build("3.5", [
     [
       [
         "It grows, because the car moves faster.",
-        "With the same power, a larger speed goes with a smaller force.",
+        "With the same power, a larger speed corresponds to a smaller force.",
       ],
       [
-        "It stays the same, because the power is constant.",
+        "It remains the same, because the power is constant.",
         "The power is force times speed, and the speed changes.",
       ],
       [
         "It falls to zero as soon as the car moves.",
         "The force is P/v, which is not zero at any real speed.",
       ],
-      ["It gets smaller, because P = Fv is constant.", null],
+      ["It becomes smaller, because P = Fv is constant.", null],
     ],
     "B",
     "F = P/v. As v grows, F falls.",
@@ -98,7 +98,7 @@ export const bank = build("3.5", [
     "rate",
     3,
     "medium",
-    "Which of these is a unit of energy, not of power?",
+    "Which of the following is a unit of energy, not of power?",
     [
       ["Watt", "One watt is one joule per second, a rate."],
       ["Kilowatt-hour (kWh), as on an electric bill", null],
@@ -147,14 +147,14 @@ export const bank = build("3.5", [
     "velocity",
     2,
     "hard",
-    "A 1,000 kg car drives up a hill at a steady 20 m/s. The road climbs 1 m for every 10 m of road. Ignore air resistance and friction. What power does the car need?",
+    "A 1,000 kg car drives up a hill at a constant 20 m/s. The road climbs 1 m for every 10 m of road. Air resistance and friction are negligible. What power does the car need?",
     [
       ["20,000 W", null],
       [
         "2,000 W",
         "This multiplies the mass by 2, the climb each second. Multiply by g as well.",
       ],
-      ["10,000 W", "This leaves out the speed or part of it."],
+      ["10,000 W", "This omits the speed or part of it."],
       ["200,000 W", "This uses the full weight. Only the part along the road counts."],
     ],
     "C",

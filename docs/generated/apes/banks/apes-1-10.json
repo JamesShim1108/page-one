@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -265,7 +265,7 @@
       "choiceExplanations": [
         "Energy cannot be destroyed.",
         "Nothing returns energy to the sun.",
-        "Nutrients are matter and not energy.",
+        "Nutrients are matter rather than energy.",
         "Organisms use most of their food energy to live, and it leaves their bodies as heat."
       ],
       "nearMissIndex": 0,
@@ -379,11 +379,11 @@
       "choiceExplanations": [
         "Herbivores eat plants.",
         "With about 90% lost at each step, only a small population of top predators can be supported.",
-        "Length of life is not the main reason, and it is not always true.",
+        "Length of life is not the primary reason, and it is not always true.",
         "Active predators need a great deal of energy."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The limit is the supply of energy and not the need for it.",
+      "distinguisher": "The limit is the supply of energy rather than the need for it.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -407,13 +407,13 @@
       "correctAnswer": 3,
       "explanation": "By the second law, each time energy changes form, some becomes heat that cannot do useful work.",
       "choiceExplanations": [
-        "This is about atoms and not about the efficiency of energy transfers.",
+        "This concerns atoms rather than the efficiency of energy transfers.",
         "This says that energy is conserved, but not that some becomes unusable.",
         "This is a rule about chemical compounds.",
         "By the second law, each time energy changes form, some becomes heat that cannot do useful work."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "First law: the total stays the same. Second law: less of it is useful.",
+      "distinguisher": "First law: the total remains the same. Second law: less of it is useful.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -457,7 +457,7 @@
       "concept": "the-rule",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "Based on the table, which statement about the lake is best supported?",
+      "prompt": "Based on the table, which of the following statements about the lake is best supported?",
       "choices": [
         "The 10% rule is wrong and should not be used.",
         "Energy increases from primary to secondary consumers.",

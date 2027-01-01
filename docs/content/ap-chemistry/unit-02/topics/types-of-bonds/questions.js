@@ -26,7 +26,7 @@ export const bank = build("2.1", [
     ],
     "D",
     "Oxygen (3.4) attracts the shared electrons more strongly than hydrogen (2.2) does.",
-    "Any two different atoms differ a little. For C–H, the difference is too small to count.",
+    "Any two different atoms differ slightly. For C–H, the difference is too small to count.",
   ),
   question(
     "electronegativity",
@@ -83,7 +83,7 @@ export const bank = build("2.1", [
     "metallic",
     3,
     "medium",
-    "Based on the table, which kind of bonding does each solid most likely have?",
+    "Based on the table, which type of bonding does each solid most likely have?",
     [
       [
         "X is metallic, Y is covalent, and Z is ionic",
@@ -108,7 +108,7 @@ export const bank = build("2.1", [
     "sharing",
     1,
     "medium",
-    "In the molecule BrCl, which statement about the partial charges is correct?",
+    "In the molecule BrCl, which of the following statements about the partial charges is correct?",
     [
       ["Chlorine is δ−, because it attracts the shared electrons more strongly.", null],
       [
@@ -132,7 +132,7 @@ export const bank = build("2.1", [
     "sharing",
     6,
     "hard",
-    "AlF₃ melts at about 1,290°C, and AlCl₃ melts at about 190°C. Which claim do these data support best?",
+    "AlF₃ melts at about 1,290°C, and AlCl₃ melts at about 190°C. Which of the following claims do these data support best?",
     [
       [
         "The bonds in AlCl₃ are entirely ionic, and those in AlF₃ are covalent.",
@@ -156,7 +156,7 @@ export const bank = build("2.1", [
     "metallic",
     1,
     "hard",
-    "Which statement correctly describes where the valence electrons are?",
+    "Which of the following statements correctly describes where the valence electrons are?",
     [
       [
         "In solid NaCl, they move freely among all of the ions.",
@@ -173,7 +173,7 @@ export const bank = build("2.1", [
       ],
     ],
     "D",
-    "Metallic bonding is the attraction between positive ions and delocalized electrons that belong to the whole solid.",
-    "Potassium and copper are both metals, so the same description has to fit both.",
+    "Metallic bonding is the attraction between positive ions and delocalized electrons that belong to the entire solid.",
+    "Potassium and copper are both metals, so the same description must fit both.",
   ),
 ]);

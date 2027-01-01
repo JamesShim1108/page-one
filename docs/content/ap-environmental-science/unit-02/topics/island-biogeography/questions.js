@@ -18,7 +18,7 @@ export const bank = build("2.3", [
     "size-and-distance",
     1,
     "easy",
-    "Which island would you expect to have the most species?",
+    "Which island is expected to have the most species?",
     [
       [
         "Small and far from the mainland",
@@ -43,8 +43,8 @@ export const bank = build("2.3", [
     [
       ["With few resources, using one of them well helps", null],
       [
-        "Islands have more kinds of food than continents do",
-        "Islands usually have fewer kinds of food.",
+        "Islands have more types of food than continents do",
+        "Islands usually have fewer types of food.",
       ],
       [
         "Generalists cannot survive in warm climates",
@@ -82,7 +82,7 @@ export const bank = build("2.3", [
     "size-and-distance",
     5,
     "medium",
-    "Which conclusion is supported by the table?",
+    "Which of the following conclusions is supported by the table?",
     [
       [
         "Distance has no effect on the number of species.",
@@ -120,7 +120,7 @@ export const bank = build("2.3", [
       ["The birds have few defenses against predators.", null],
       [
         "The rats will bring new species of birds with them.",
-        "The problem is what the rats eat and not what they bring.",
+        "The problem is what the rats eat rather than what they bring.",
       ],
     ],
     "A",
@@ -136,7 +136,7 @@ export const bank = build("2.3", [
       ["Inspect ships and planes for rats, snakes, and seeds before they land", null],
       [
         "Introduce a predator to control the island’s insects",
-        "A new predator could attack the endemic species too.",
+        "A new predator could attack the endemic species as well.",
       ],
       [
         "Move the endemic species to a zoo and open the island to farming",
@@ -159,7 +159,7 @@ export const bank = build("2.3", [
     [
       [
         "Farmland increases the area of the reserve.",
-        "The farms are a barrier and not extra habitat.",
+        "The farms are a barrier rather than extra habitat.",
       ],
       [
         "The reserve is an island where volcanic soil limits growth.",
@@ -176,7 +176,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "Farmland works like water around an island. Few new species reach the reserve, and small populations die out.",
-    "The theory applies to any patch of habitat that is cut off from others.",
+    "The theory applies to any patch of habitat that is isolated from others.",
   ),
   question(
     "size-and-distance",
@@ -186,11 +186,8 @@ export const bank = build("2.3", [
     [
       ["45 species, a decrease of 3%", "The number fell by 3 species, which is not 3%."],
       ["45 species, a decrease of 6.25%", null],
-      ["39 species, a decrease of 18.75%", "This leaves out the 6 species that arrived."],
-      [
-        "54 species, an increase of 12.5%",
-        "This leaves out the 9 species that died out.",
-      ],
+      ["39 species, a decrease of 18.75%", "This omits the 6 species that arrived."],
+      ["54 species, an increase of 12.5%", "This omits the 9 species that died out."],
     ],
     "A",
     "48 − 9 + 6 = 45. The change is −3/48 = −0.0625, or −6.25%.",

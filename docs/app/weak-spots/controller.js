@@ -1,4 +1,4 @@
-// The Weak spots page: one tab for each topic of a course or test, the sections that
+// The Areas to improve page: one tab for each topic of a course or test, the sections that
 // need the most work, and a practice test made only of questions the student has missed.
 import { createQuizController } from "../quiz/controller.js";
 import { createProgressStore } from "../test-prep/progress.js";
@@ -172,11 +172,11 @@ function quizData(state, course, quizId, questionIds, questions, assets, revisio
   const publicPath = topicId ? `/topic/${topicId}` : `/course/${scope.id}`;
   return {
     course,
-    unit: { id: "weakspots", number: "", title: "Weak spots", writingQuizzes: [] },
+    unit: { id: "weakspots", number: "", title: "Areas to improve", writingQuizzes: [] },
     topic: null,
     quiz,
     // Made from one student's misses, so there is nothing to share or print.
-    personal: { label: "Weak spots", back: "Back to weak spots" },
+    personal: { label: "Areas to improve", back: "Back to areas to improve" },
     bank: {
       questions,
       assets,
@@ -186,7 +186,7 @@ function quizData(state, course, quizId, questionIds, questions, assets, revisio
       revision,
     },
     breadcrumbs: [
-      ["Weak spots", weakSpotsPath(scope.id)],
+      ["Areas to improve", weakSpotsPath(scope.id)],
       ...(topic ? [[topic.code || topic.title, weakSpotsPath(scope.id, topicId)]] : []),
     ],
     routes: {
@@ -298,7 +298,7 @@ export async function createWeakSpotsController({
 
   return {
     quiz,
-    title: state.topic ? `Weak spots · ${state.topic.title}` : "Weak spots",
+    title: state.topic ? `Areas to improve · ${state.topic.title}` : "Areas to improve",
     page() {
       if (quiz) {
         quiz.expose();

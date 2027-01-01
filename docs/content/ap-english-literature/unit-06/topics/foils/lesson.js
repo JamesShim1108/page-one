@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("6.1", {
-  summary:
-    "Two soldiers hear the same prophecy. One of them asks what it is for. The other one’s hair stands up.",
+  summary: "How foil characters reveal traits through contrast, examined in Macbeth.",
   minutes: 11,
   learningGoals: [
     "1.A (CHR-1) Identify and describe what specific textual details reveal about a character’s perspective and motives.",

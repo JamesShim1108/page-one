@@ -21,7 +21,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "Colonial leaders believed that enslaved Africans were needed to defend the frontier settlements from attack",
-        "Enslaved Africans were brought to the colonies to work, and defense was not the main reason.",
+        "Enslaved Africans were brought to the colonies to work, and defense was not the primary reason.",
       ],
       [
         "Enslaved Africans could be hired for lower wages than the wages that English servants demanded",
@@ -108,7 +108,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Chattel slavery meant lifelong, hereditary bondage in which people were legal property, unlike a contract for a limited term.",
-    d: "The contract choice describes indentured servitude, so it is the near miss that confuses the two systems.",
+    d: "The contract choice describes indentured servitude, so it is the closest incorrect choice that confuses the two systems.",
   },
   {
     id: "q05",
@@ -135,7 +135,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Under the law, slavery passed from mother to child, so descendants of enslaved women were enslaved in perpetuity.",
-    d: "The law concerned mothers, so the near miss that mentions white fathers uses the wrong parent to describe the rule.",
+    d: "The law concerned mothers, so the closest incorrect choice that mentions white fathers uses the wrong parent to describe the rule.",
   },
   {
     id: "q06",
@@ -237,7 +237,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "Planters who were deciding how many enslaved workers to buy for their plantations",
-        "The author describes the cruelty of the trade and not the needs of planters.",
+        "The author describes the cruelty of the trade rather than the needs of planters.",
       ],
     ],
     why: "Equiano published his narrative in London during the campaign to end the slave trade, and he describes the trade's cruelty to move his readers.",
@@ -291,7 +291,7 @@ export const bank = topicBank("2.6", [
       ],
       [
         "The encomienda system, which gave Spanish colonists the labor of Native villages",
-        "The excerpt describes Africans on a ship and not Native villages under the Spanish.",
+        "The excerpt describes Africans on a ship rather than Native villages under the Spanish.",
       ],
     ],
     why: "The excerpt describes a captive's voyage on a slave ship, which was a part of the Atlantic slave trade.",
@@ -323,7 +323,7 @@ export const bank = topicBank("2.6", [
       ],
     ],
     why: "Interpretation A emphasizes planters' economic need for a permanent workforce, and Interpretation B emphasizes English attitudes toward Africans.",
-    d: "The laws choice is tempting because both passages mention laws, but they agree about the laws and differ about their causes.",
+    d: "The “laws” choice is plausible because both passages mention laws, but they agree about the laws and differ about their causes.",
     stim: [excerpts.originalSlaveryEconomic, excerpts.originalSlaveryPrejudice],
   },
   {

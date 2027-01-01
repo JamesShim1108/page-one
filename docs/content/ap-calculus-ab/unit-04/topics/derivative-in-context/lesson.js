@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "How to say what a derivative means in a real situation, with units.",
+  summary: "How to interpret the meaning of a derivative in context, with units.",
   minutes: 8,
   learningGoals: ["CHA-3.A Interpret the meaning of a derivative in context."],
   bigIdea:

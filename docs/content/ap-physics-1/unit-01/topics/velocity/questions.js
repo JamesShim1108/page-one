@@ -5,11 +5,11 @@ export const bank = build("1.2", [
     "average",
     2,
     "easy",
-    "A runner goes 300 m east in 50 s and then 100 m west in 30 s. What is her average velocity for the whole run?",
+    "A runner travels 300 m east in 50 s and then 100 m west in 30 s. What is the runner’s average velocity for the entire run?",
     [
       ["5.0 m/s", "This is the average speed, 400 m ÷ 80 s."],
       ["2.5 m/s east", null],
-      ["2.5 m/s west", "She ends up to the east of her starting point."],
+      ["2.5 m/s west", "She finishes to the east of her starting point."],
       [
         "4.7 m/s east",
         "This averages 6.0 and 3.3. The two parts did not take the same time.",
@@ -27,7 +27,7 @@ export const bank = build("1.2", [
     [
       ["2.2 m/s²", "This divides the final velocity by the time."],
       ["18 m/s²", "This is the change in velocity. Divide it by the time."],
-      ["0.67 m/s²", "This is the time divided by the change in velocity, upside down."],
+      ["0.67 m/s²", "This is the time divided by the change in velocity, inverted."],
       ["1.5 m/s²", null],
     ],
     "C",
@@ -38,12 +38,12 @@ export const bank = build("1.2", [
     "zero",
     3,
     "medium",
-    "A ball is thrown straight up. Ignore air resistance. What are its velocity and acceleration at the highest point?",
+    "A ball is thrown straight up. Air resistance is negligible. What are its velocity and acceleration at the highest point?",
     [
       ["The velocity is zero, and the acceleration is 10 m/s² down.", null],
       [
         "The velocity is 10 m/s down, and the acceleration is zero.",
-        "These are mixed up. At the top the ball stops for an instant.",
+        "These are reversed. At the top the ball stops for an instant.",
       ],
       [
         "The velocity is zero, and the acceleration is 10 m/s² up.",
@@ -80,15 +80,15 @@ export const bank = build("1.2", [
     "In which case is the object not accelerating?",
     [
       [
-        "A car that rounds a curve at a steady 20 m/s",
+        "A car that rounds a curve at a constant 20 m/s",
         "Its direction changes, so its velocity changes.",
       ],
       ["A stone that is falling", "Its speed grows by 10 m/s every second."],
       [
         "A bus that slows down for a stop",
-        "Its velocity gets smaller, so it has an acceleration.",
+        "Its velocity becomes smaller, so it has an acceleration.",
       ],
-      ["A skydiver who falls straight down at a steady 55 m/s", null],
+      ["A skydiver who falls straight down at a constant 55 m/s", null],
     ],
     "C",
     "A steady speed in a straight line means that the velocity does not change, so the acceleration is zero.",
@@ -98,14 +98,14 @@ export const bank = build("1.2", [
     "average",
     2,
     "medium",
-    "You drive 60 km at 30 km/h and then 60 km at 60 km/h. What is your average speed for the trip?",
+    "A car travels 60 km at 30 km/h and then 60 km at 60 km/h. What is its average speed for the trip?",
     [
       [
         "45 km/h",
-        "This is the average of the two speeds, but you spent twice as long at the slower one.",
+        "This is the average of the two speeds, but the car spent twice as long at the slower one.",
       ],
       ["40 km/h", null],
-      ["90 km/h", "This adds the speeds. The average has to lie between them."],
+      ["90 km/h", "This adds the speeds. The average must lie between them."],
       ["50 km/h", "Find the two times: 2 h and 1 h."],
     ],
     "A",
@@ -116,7 +116,7 @@ export const bank = build("1.2", [
     "displacement",
     2,
     "easy",
-    "An elevator starts at floor 3, goes up to floor 11, and then comes down to floor 6. Each floor is 4 m high. What is its displacement?",
+    "An elevator starts at floor 3, rises to floor 11, and then descends to floor 6. Each floor is 4 m high. What is its displacement?",
     [
       ["52 m up", "This is the distance: 32 m up and 20 m down."],
       ["32 m up", "This is the first part of the trip only."],
@@ -134,8 +134,8 @@ export const bank = build("1.2", [
     "Take right as positive. A ball rolls to the right into a wall at 6 m/s and bounces back at 4 m/s. The bounce takes 0.05 s. What is the ball’s average acceleration during the bounce?",
     [
       ["−200 m/s²", null],
-      ["+200 m/s²", "The size is right, but the wall pushes the ball to the left."],
-      ["−80 m/s²", "This leaves out the 6 m/s that the ball had to lose first."],
+      ["+200 m/s²", "The size is correct, but the wall pushes the ball to the left."],
+      ["−80 m/s²", "This omits the 6 m/s that the ball had to lose first."],
       [
         "−40 m/s²",
         "This uses a change of 2 m/s. The ball turned around, so the change is larger.",

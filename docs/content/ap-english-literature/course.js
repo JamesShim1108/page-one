@@ -6,12 +6,13 @@ export const course = {
   id: "lit",
   title: "AP English Literature and Composition",
   shortTitle: "AP English Literature",
-  description: "Read stories, poems, and plays closely, and say what their details do.",
+  description:
+    "Read fiction, poetry, and drama closely, and explain how literary details create meaning.",
   status: "ready",
   period: "Fiction, poetry, and drama",
   subject: "English",
   sourceReview: "ced_review",
   order: 15,
   previewDescription:
-    "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works.",
+    "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and analyze how each work creates meaning.",
 };

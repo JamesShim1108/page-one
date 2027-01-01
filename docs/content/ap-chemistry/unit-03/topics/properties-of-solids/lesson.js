@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "How to tell four kinds of solids apart, and how forces set boiling points.",
+  summary:
+    "How to distinguish the four types of solids, and how interparticle forces determine boiling points.",
   minutes: 10,
   learningGoals: [
     "3.2.A Explain the relationship among the macroscopic properties of a substance, the particulate-level structure of the substance, and the interactions between these particles.",

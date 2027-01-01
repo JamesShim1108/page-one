@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.13", {
   summary:
-    "Sixteen million Americans served in a war on two sides of the world. How was it won, and why do people still argue about how it ended?",
+    "How the Allies won World War II, and why the decision to use atomic bombs remains a subject of debate.",
   minutes: 9,
   goals: [
     "Explain what Americans thought they were fighting for.",

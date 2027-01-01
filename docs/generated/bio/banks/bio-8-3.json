@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Ecology",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+    "description": "Trace energy and matter through ecosystems, model population growth, and evaluate the effects of adding or losing a species.",
     "quizzes": [
       {
         "id": "bio-8-practice",
@@ -203,7 +203,7 @@
       "title": "Responses to the Environment",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Bees dance, squirrels scream, and acacia trees call for help. Ask of each one: who gains, and how?"
+      "summary": "How organisms respond to their environment and communicate, and how these behaviors affect fitness."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Population Ecology",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Births minus deaths. The rest is what happens when you let the numbers run."
+    "summary": "How birth rates, death rates, and resources determine population growth, and how to use the exponential model."
   },
   "framework": null,
-  "contentRevision": "3b11fd3707051ef7",
+  "contentRevision": "297026b97d2060ca",
   "questions": [
     {
       "id": "bio-8-3-q01",
@@ -245,7 +245,7 @@
       "concept": "count",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which of these makes a population grow?",
+      "prompt": "Which of the following makes a population grow?",
       "choices": [
         "More deaths than births",
         "More births than deaths",
@@ -257,11 +257,11 @@
       "choiceExplanations": [
         "The population would shrink.",
         "dN/dt = B − D. When B is larger, the change is positive.",
-        "The population would stay the same.",
+        "The population would remain the same.",
         "The number would not change."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the equation B − D.",
+      "distinguisher": "Consider the equation B − D.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -313,9 +313,9 @@
         "When it has reached its carrying capacity"
       ],
       "correctAnswer": 0,
-      "explanation": "With plenty of food and space and few enemies, a population can grow at its maximum rate. This does not last.",
+      "explanation": "With ample food and space and few enemies, a population can grow at its maximum rate. This does not last.",
       "choiceExplanations": [
-        "With plenty of food and space and few enemies, a population can grow at its maximum rate. This does not last.",
+        "With ample food and space and few enemies, a population can grow at its maximum rate. This does not last.",
         "Growth slows down.",
         "They raise the death rate.",
         "Growth is near zero by then."
@@ -395,9 +395,9 @@
       "concept": "exponential",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "In exponential growth, rmax stays the same. Why does the population grow faster and faster?",
+      "prompt": "In exponential growth, rmax remains the same. Why does the population grow faster and faster?",
       "choices": [
-        "The carrying capacity goes down.",
+        "The carrying capacity decreases.",
         "There are more individuals to reproduce.",
         "The death rate rises.",
         "Each individual has more young each year."
@@ -427,18 +427,18 @@
       "skill": "representing-data",
       "prompt": "Which graph would best show these data?",
       "choices": [
-        "A bar graph of the kinds of yeast",
+        "A bar graph of the types of yeast",
         "A pie chart of the hours",
         "A line graph with time on the x-axis",
         "A line graph with time on the y-axis"
       ],
       "correctAnswer": 2,
-      "explanation": "Time is the independent variable and goes on the x-axis. The number of cells goes on the y-axis.",
+      "explanation": "Time is the independent variable and belongs on the x-axis. The number of cells belongs on the y-axis.",
       "choiceExplanations": [
         "There is only one kind.",
         "Hours are not parts of a whole.",
-        "Time is the independent variable and goes on the x-axis. The number of cells goes on the y-axis.",
-        "The independent variable goes on the x-axis."
+        "Time is the independent variable and belongs on the x-axis. The number of cells belongs on the y-axis.",
+        "The independent variable belongs on the x-axis."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What did the researchers set, and what did they measure?",
@@ -498,8 +498,8 @@
       "explanation": "(340 − 100) ÷ (8 − 4) = 240 ÷ 4 = 60.",
       "choiceExplanations": [
         "(340 − 100) ÷ (8 − 4) = 240 ÷ 4 = 60.",
-        "Use the change and not the total at hour 8.",
-        "The change took place over 4 hours.",
+        "Use the change rather than the total at hour 8.",
+        "The change occurred over 4 hours.",
         "Divide by the number of hours."
       ],
       "nearMissIndex": 2,
@@ -549,7 +549,7 @@
       "concept": "graph",
       "difficulty": "hard",
       "skill": "representing-data",
-      "prompt": "A scientist plots a population of bacteria that goes from 100 to 100,000,000. Why might she use a log scale on the y-axis?",
+      "prompt": "A scientist plots a population of bacteria that increases from 100 to 100,000,000. Why might she use a log scale on the y-axis?",
       "choices": [
         "It makes the population look smaller than it is.",
         "It lets small and large numbers be seen on one graph.",

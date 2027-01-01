@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("10.6", {
   summary:
-    "This series looks a lot like one that I know. Two tests turn that feeling into a proof.",
+    "How to determine convergence with the comparison test and the limit comparison test.",
   minutes: 8,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea:

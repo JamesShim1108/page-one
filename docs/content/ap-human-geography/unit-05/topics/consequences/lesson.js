@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.10", {
-  summary:
-    "Terraces last for a thousand years. An inland sea can vanish in forty. Both are results of farming.",
+  summary: "How agricultural practices affect the environment and society.",
   minutes: 8,
   learningGoals: [
     "IMP-5.A Explain how agricultural practices have environmental and societal consequences.",

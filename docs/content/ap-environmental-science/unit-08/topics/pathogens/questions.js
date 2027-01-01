@@ -101,7 +101,7 @@ export const bank = build("8.15", [
       ["Cases fell as the temperature rose.", "They rose from 4 to 160."],
       ["Cases rose as the temperature rose.", null],
       ["The temperature fell in each period.", "It rose from 16.8 to 18.7°C."],
-      ["Cases stayed the same.", "They rose in each period."],
+      ["Cases remained the same.", "They rose in each period."],
     ],
     "C",
     "The mean temperature rose by 1.9°C, and cases rose from 4 to 160 a year.",

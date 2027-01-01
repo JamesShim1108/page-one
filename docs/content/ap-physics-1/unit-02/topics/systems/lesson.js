@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary:
-    "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line.",
+  summary: "How to define a system, and how to locate its center of mass.",
   minutes: 7,
   learningGoals: [
     "2.1.A Describe the properties and interactions of a system.",

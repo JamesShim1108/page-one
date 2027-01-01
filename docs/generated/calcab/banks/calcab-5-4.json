@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -236,10 +236,10 @@
     "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How a sign change in f′ tells a peak from a valley."
+    "summary": "How the first derivative test identifies relative maximums and minimums."
   },
   "framework": null,
-  "contentRevision": "4ac23d31f35adfd1",
+  "contentRevision": "d84ecd21220b5c05",
   "questions": [
     {
       "id": "calcab-5-4-q01",
@@ -258,7 +258,7 @@
       "explanation": "f rises before x = 3 and falls after it, so f(3) is greater than nearby values.",
       "choiceExplanations": [
         "That needs a change from negative to positive.",
-        "The sign of f′ says nothing about where f is 0.",
+        "The sign of f′ does not address where f is 0.",
         "f rises before x = 3 and falls after it, so f(3) is greater than nearby values.",
         "That needs a change in the sign of f″."
       ],
@@ -371,7 +371,7 @@
       "choiceExplanations": [
         "f′ changes from negative to positive at 2.",
         "f′(0) = −12, so 0 is not a critical point.",
-        "This is the maximum value, f(−2), and not where it occurs.",
+        "This is the maximum value, f(−2), not where it occurs.",
         "f′(x) = 3(x − 2)(x + 2). It is positive for x < −2 and negative between −2 and 2, so f has a relative maximum at −2."
       ],
       "nearMissIndex": 0,
@@ -430,12 +430,12 @@
       "explanation": "f has a relative maximum where f′ crosses the x-axis from above to below, which is at x = 1.",
       "choiceExplanations": [
         "f′ changes from negative to positive here, so f has a relative minimum.",
-        "This is a relative maximum of f′ and not of f.",
+        "This is a relative maximum of f′ rather than of f.",
         "f has a relative maximum where f′ crosses the x-axis from above to below, which is at x = 1.",
         "f′ changes from negative to positive here."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The graph is of f′. Look for crossings and not for peaks.",
+      "distinguisher": "The graph is of f′. Look for crossings rather than for peaks.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -520,11 +520,11 @@
         "f has no relative maximum."
       ],
       "correctAnswer": 2,
-      "explanation": "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. So f has a relative maximum at 0, where the graph has a cusp.",
+      "explanation": "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. Therefore, f has a relative maximum at 0, where the graph has a cusp.",
       "choiceExplanations": [
         "f′ changes from negative to positive at 2.",
         "This is a zero of f. f′(5) is positive.",
-        "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. So f has a relative maximum at 0, where the graph has a cusp.",
+        "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. Therefore, f has a relative maximum at 0, where the graph has a cusp.",
         "f′(0) does not exist, but f is continuous at 0 and f′ changes sign there."
       ],
       "nearMissIndex": 3,

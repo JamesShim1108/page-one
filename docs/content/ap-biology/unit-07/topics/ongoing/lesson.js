@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.8", {
   summary:
-    "You do not need a fossil to see evolution. You need a hospital, a field, or a week with some bacteria.",
+    "Evidence of ongoing evolution, including resistance to antibiotics and pesticides.",
   minutes: 7,
   learningGoals: [
     "7.8.A Explain how evolution is an ongoing process in all living organisms.",
@@ -75,7 +75,7 @@ export const lesson = build("7.8", {
       [
         "If you know how selection works, you can slow it down. Use antibiotics only when they are needed. Use two drugs at once, since few bacteria resist both. Leave part of a field unsprayed, so that insects without resistance go on breeding.",
         table(
-          "A question for an investigation (made up for practice)",
+          "A question for an investigation (hypothetical data)",
           ["Year", "Prescriptions per 100 patients", "Resistant infections"],
           [
             ["2000", "10", "2%"],

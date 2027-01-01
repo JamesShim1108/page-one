@@ -2,7 +2,7 @@ import { excerpts, lesson as build, section, sort, table } from "../../../kit.js
 
 export const lesson = build("4.1", {
   summary:
-    "How to open so that a reader goes on, and how to close so that the reader remembers.",
+    "How to write introductions and conclusions suited to an argument’s purpose and audience.",
   minutes: 11,
   learningGoals: [
     "1.A (RHS-1) Identify and describe components of the rhetorical situation: the exigence, audience, writer, purpose, context, and message.",

@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -300,10 +300,10 @@
     "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "An interval is a list of values that could reasonably be true. A claim is either on the list or off it."
+    "summary": "How to use a confidence interval to evaluate a claim about a population mean."
   },
   "framework": null,
-  "contentRevision": "1b216749fd3a5a40",
+  "contentRevision": "2e04b323e9fa053f",
   "questions": [
     {
       "id": "stats-4-3-q01",
@@ -319,10 +319,10 @@
         "The mean of the sample has a 95% chance of being in it"
       ],
       "correctAnswer": 1,
-      "explanation": "Name the parameter, which is the mean for the whole population.",
+      "explanation": "Name the parameter, which is the mean for the entire population.",
       "choiceExplanations": [
-        "The interval is about the mean and not about single students.",
-        "Name the parameter, which is the mean for the whole population.",
+        "The interval concerns the mean rather than single students.",
+        "Name the parameter, which is the mean for the entire population.",
         "It does not predict a single student.",
         "The mean of the sample is always in the middle of it."
       ],
@@ -374,7 +374,7 @@
       "prompt": "A researcher uses the same data but changes from 95% to 99% confidence. What happens to the interval?",
       "choices": [
         "It becomes wider",
-        "It stays the same width",
+        "It remains the same width",
         "It moves to a new center",
         "It becomes narrower"
       ],
@@ -403,7 +403,7 @@
       "skill": "interpret-results",
       "prompt": "For each of 35 students, a teacher finds the score after minus the score before. A 95% interval for the mean difference is (−1.2, 4.6). What can she conclude?",
       "choices": [
-        "The scores went up by 4.6 points",
+        "The scores increased by 4.6 points",
         "The scores did not change at all",
         "There is not convincing evidence of a change",
         "The scores went down, since −1.2 is negative"
@@ -447,7 +447,7 @@
         "The confidence level describes the method in repeated sampling."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think of making hundreds of intervals from hundreds of samples.",
+      "distinguisher": "Consider making hundreds of intervals from hundreds of samples.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -473,7 +473,7 @@
       "choiceExplanations": [
         "This divides by 4 and forgets the square root.",
         "The width is roughly proportional to 1/√n. Four times the sample cuts the width in half.",
-        "This goes the wrong way.",
+        "This is in the opposite direction.",
         "A larger sample makes it narrower."
       ],
       "nearMissIndex": 3,
@@ -502,7 +502,7 @@
       "explanation": "All of the plausible values are below 1,000.",
       "choiceExplanations": [
         "1,000 is outside of the interval.",
-        "The interval is about the mean.",
+        "The interval concerns the mean.",
         "All of the plausible values are below 1,000.",
         "If the conditions are met, the interval can be used."
       ],

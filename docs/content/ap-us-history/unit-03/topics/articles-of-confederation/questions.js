@@ -28,7 +28,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Americans feared executive power, so most states made the legislature the strongest branch, and many continued to limit voting to property owners.",
-    d: "The universal-suffrage choice is close because the state constitutions spoke of rights, but they kept property qualifications.",
+    d: "The “universal-suffrage” choice is plausible because the state constitutions spoke of rights, but they kept property qualifications.",
     near: 1,
   },
   {
@@ -56,7 +56,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The colonists' experience with the Crown and royal governors made them wary of a strong executive.",
-    d: "The treaty choice is close because the treaty ended the war, but Americans chose their own state governments.",
+    d: "The “treaty” choice is plausible because the treaty ended the war, but Americans chose their own state governments.",
   },
   {
     id: "q03",
@@ -82,7 +82,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The Articles created a central government with limited power, in which Congress was the only branch and the states kept most authority.",
-    d: "The two-house choice is close because it describes the later Congress, but the Articles created a single house.",
+    d: "The “two-house” choice is plausible because it describes the later Congress, but the Articles created a single house.",
   },
   {
     id: "q04",
@@ -108,7 +108,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Without the power to tax or regulate commerce, Congress depended on the states and could not solve the nation's financial and trade problems.",
-    d: "The amendment choice is close because it concerns a weakness in the Articles, but the requirement was unanimity and not a majority.",
+    d: "The “amendment” choice is plausible because it concerns a weakness in the Articles, but the requirement was unanimity rather than a majority.",
     near: 2,
   },
   {
@@ -123,7 +123,7 @@ export const bank = topicBank("3.7", [
     wrong: [
       [
         "a revolt of Loyalists in New York who tried to return the state to British rule after the war",
-        "Shays' Rebellion was a protest of indebted farmers and not a Loyalist revolt.",
+        "Shays' Rebellion was a protest of indebted farmers rather than a Loyalist revolt.",
       ],
       [
         "a protest by western Pennsylvania farmers against the federal excise tax on whiskey in 1794",
@@ -135,7 +135,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The rebellion frightened many leaders because the national government could not help the state put it down, and it persuaded many that a stronger government was needed.",
-    d: "The Whiskey Rebellion choice is close because both involved farmers, but it took place in the 1790s under the Constitution.",
+    d: "The “Whiskey Rebellion” choice is plausible because both involved farmers, but it occurred in the 1790s under the Constitution.",
   },
   {
     id: "q06",
@@ -162,7 +162,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The Confederation government struggled with debt, trade, foreign relations, and disorder, and many leaders concluded that it needed more power.",
-    d: "The Northwest Ordinance choice is close because the ordinance was a Confederation action, but it was a success and not a reason for change.",
+    d: "The “Northwest Ordinance” choice is plausible because the ordinance was a Confederation action, but it was a success rather than a reason for change.",
   },
   {
     id: "q07",
@@ -187,8 +187,8 @@ export const bank = topicBank("3.7", [
         "The ordinance provided for admission of new states on equal terms.",
       ],
     ],
-    why: "The ordinance set up a process for governing the territory north of the Ohio River and admitting new states, and it set principles for education, property, and slavery.",
-    d: "The slavery choice is close because slavery was debated, but the ordinance banned it in the Northwest Territory.",
+    why: "The ordinance established a process for governing the territory north of the Ohio River and admitting new states, and it set principles for education, property, and slavery.",
+    d: "The “slavery” choice is plausible because slavery was debated, but the ordinance banned it in the Northwest Territory.",
   },
   {
     id: "q08",
@@ -215,7 +215,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Americans were afraid of strong executives, so both the state constitutions and the Articles placed authority in legislatures.",
-    d: "The taxation choice is close because both governments needed money, but under the Articles Congress had to ask the states for it.",
+    d: "The “taxation” choice is plausible because both governments needed money, but under the Articles Congress had to ask the states for it.",
     near: 2,
   },
   {
@@ -241,7 +241,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "The table shows that Congress could only ask the states for money and that important laws needed nine states, while changes needed all thirteen.",
-    d: "The taxation choice is close because it names a power in question, but the table says Congress could not tax citizens.",
+    d: "The “taxation” choice is plausible because it names a power in question, but the table says Congress could not tax citizens.",
     stim: excerpts.originalArticlesTable,
   },
   {
@@ -261,7 +261,7 @@ export const bank = topicBank("3.7", [
       ],
       [
         "Britain kept its troops in the forts in the Northwest because the states refused to hold elections",
-        "British forts remained for other reasons and not because of state elections.",
+        "British forts remained for other reasons rather than because of state elections.",
       ],
       [
         "The state governments lost their authority over local matters, including schools and courts",
@@ -269,7 +269,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Because Congress could only ask the states for money, it was often short of funds to pay debts and run the government.",
-    d: "The forts choice is close because it was also a problem under the Articles, but it was not caused by the taxing power.",
+    d: "The “forts” choice is plausible because it was also a problem under the Articles, but it was not caused by the taxing power.",
     stim: excerpts.originalArticlesTable,
   },
   {
@@ -296,7 +296,7 @@ export const bank = topicBank("3.7", [
       ],
     ],
     why: "Having fought against a powerful central authority, many Americans designed a government that would have little power over the states.",
-    d: "The Convention choice is close because it also concerned the division of power, but the Articles preceded the Convention.",
+    d: "The “Convention” choice is plausible because it also concerned the division of power, but the Articles preceded the Convention.",
     stim: excerpts.originalArticlesTable,
   },
 ]);

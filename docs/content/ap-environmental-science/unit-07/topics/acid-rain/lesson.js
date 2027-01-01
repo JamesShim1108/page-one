@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.7", {
-  summary: "The smoke leaves one state. The dead lake is in another.",
+  summary:
+    "The causes and effects of acid deposition, including its effects across regional boundaries.",
   minutes: 7,
   learningGoals: [
     "STB-2.H Describe acid deposition.",

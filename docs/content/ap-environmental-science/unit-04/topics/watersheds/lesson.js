@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary: "Where water goes after it falls, and what it carries along.",
+  summary:
+    "How a watershed directs runoff, and which characteristics affect the movement of water within it.",
   minutes: 7,
   learningGoals: ["ERT-4.F Describe the characteristics of a watershed."],
   bigIdea:

@@ -76,7 +76,7 @@ export function searchPage({
     ? '<p class="search-return-notice" role="status">The lessons have been updated since your last search.</p>'
     : "";
   return `<div class="container search-page">${breadcrumbs([["Home", "/"], ["Search"]])}
-    <header class="page-intro"><h1>Search</h1><p>Find a lesson, a term, or a passage. Quiz questions are left out, so that they stay a surprise.</p>
+    <header class="page-intro"><h1>Search</h1><p>Find a lesson, a term, or a passage. Quiz questions are excluded so that they are not revealed before practice.</p>
       <form class="search-form" data-search-form><label class="visually-hidden" for="search-query">Search lessons and reading</label><div class="search-form-row"><input id="search-query" name="q" type="search" value="${esc(query)}" autocomplete="off" enterkeyhint="search" placeholder="Topic, term, or phrase" /><button type="submit" class="btn">Search</button></div><label class="search-course-filter" for="search-course"><span>In</span><select id="search-course" name="course" data-search-course><option value="">all courses</option>${readyCourses.map((course) => `<option value="${esc(course.id)}"${course.id === courseId ? " selected" : ""}>${esc(course.title)}</option>`).join("")}${courses
         // A course with no lessons is listed only if a link asked for it.
         .filter(
@@ -91,7 +91,7 @@ export function searchPage({
         .join("")}</select></label></form>
     </header>
     ${failureText}${returnNotice}
-    ${query ? `<div class="search-results-heading"><h2 id="search-results-title">${results.total} result${results.total === 1 ? "" : "s"}</h2>${results.total > shown ? `<p class="muted" aria-live="polite">The best ${shown} are shown.</p>` : ""}</div>${results.items.length ? `<div class="search-results" aria-labelledby="search-results-title">${results.items.map((record) => resultCard(record, query, courses)).join("")}</div>${results.hasMore ? '<button type="button" class="btn secondary search-more" data-search-more>Show more results</button>' : ""}` : `<section class="empty-state search-empty"><h2>Nothing found</h2><p>Try a topic code, a shorter phrase, or clear the course filter. Search looks for your exact words.</p>${nearby ? `<p class="muted">Available topic codes include ${esc(nearby)}.</p>` : ""}<button type="button" class="text-button" data-search-clear>Clear search</button></section>`}` : `<p class="search-help">Try ${EXAMPLES.map((example) => link(searchPath(example), esc(example))).join(", ")}.</p>`}
+    ${query ? `<div class="search-results-heading"><h2 id="search-results-title">${results.total} result${results.total === 1 ? "" : "s"}</h2>${results.total > shown ? `<p class="muted" aria-live="polite">The top ${shown} are shown.</p>` : ""}</div>${results.items.length ? `<div class="search-results" aria-labelledby="search-results-title">${results.items.map((record) => resultCard(record, query, courses)).join("")}</div>${results.hasMore ? '<button type="button" class="btn secondary search-more" data-search-more>Show more results</button>' : ""}` : `<section class="empty-state search-empty"><h2>Nothing found</h2><p>Try a topic code or a shorter phrase, or clear the course filter. Search matches your exact words.</p>${nearby ? `<p class="muted">Available topic codes include ${esc(nearby)}.</p>` : ""}<button type="button" class="text-button" data-search-clear>Clear search</button></section>`}` : `<p class="search-help">Try ${EXAMPLES.map((example) => link(searchPath(example), esc(example))).join(", ")}.</p>`}
   </div>`;
 }
 

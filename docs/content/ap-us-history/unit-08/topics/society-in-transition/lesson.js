@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.14", {
   summary:
-    "A president resigned, prices doubled, and helicopters lifted people off a roof in Saigon. By 1980, many Americans were ready for something else.",
+    "How economic problems, political scandal, and social change reduced public confidence in government in the 1970s.",
   minutes: 9,
   goals: [
     "Explain why trust in government fell in the 1970s.",

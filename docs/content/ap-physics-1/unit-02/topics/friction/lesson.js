@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary:
-    "Static friction gives as much as it needs to, up to a limit. After that, kinetic friction takes over and pushes with one steady value.",
+  summary: "How to calculate static and kinetic friction, and how they differ.",
   minutes: 9,
   learningGoals: [
     "2.7.A Describe kinetic friction between two surfaces.",

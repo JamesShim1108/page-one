@@ -4,7 +4,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "One country, two stories",
-    headline: "Read data at three scales, and explain what each one hides.",
+    headline: "Interpret data at three scales, and explain what each one conceals.",
     kind: "One stimulus",
     prompt:
       "The table shows the share of adults who can read in one country. The government uses these data to decide where to build schools. (The country and the data are made up for practice.)",
@@ -117,7 +117,7 @@ export const writingQuizzes = [
       "In (g), an answer in the other direction also earns the point. Young people with more schooling might leave the villages for better jobs in the port city, so the villages could lose people.",
     errors: [
       "Defining map scale in part (b). Scale of analysis is about the level of the data.",
-      "Repeating numbers in part (c) without saying what the average hides.",
+      "Repeating numbers in part (c) without stating what the average hides.",
       "Writing “the data could be wrong” in part (f). Name a specific limit.",
       "Stopping at “more people will read” in part (g). A geographic effect says what changes about the place.",
     ],
@@ -152,7 +152,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The desert offers little water and extreme heat. People bring water through canals and cool their buildings with air conditioning. So the environment limits them but does not decide if a large city can exist.",
+          "The desert offers little water and extreme heat. People bring water through canals and cool their buildings with air conditioning. Therefore, the environment limits them but does not decide if a large city can exist.",
         review: ["1.5", "two-theories", "Two theories"],
       },
       {
@@ -174,7 +174,7 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that site is the physical character of the place itself and that situation is its location compared with other places.",
+            "Earn the point for stating that site is the physical character of the place itself and that situation is its location compared with other places.",
           ],
         ],
         answer:
@@ -224,10 +224,10 @@ export const writingQuizzes = [
     alternate:
       "In (g), energy is also a good answer. Cooling a large city takes a great deal of electricity, and if it comes from oil or gas, the city depends on a resource that will not be replaced.",
     errors: [
-      "Mixing up the two theories. Determinism says that nature controls. Possibilism says that nature limits.",
-      "Giving only the name of a technology in part (b). Say how it gets around the limit.",
+      "Confusing the two theories. Determinism says that nature controls. Possibilism says that nature limits.",
+      "Giving only the name of a technology in part (b). Explain how it gets around the limit.",
       "Reversing site and situation in part (d).",
-      "Saying in part (f) that places have moved closer. The miles are the same, and the time is shorter.",
+      "Stating in part (f) that places have moved closer. The miles are the same, and the time is shorter.",
     ],
   }),
 ];

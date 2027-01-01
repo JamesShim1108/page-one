@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.7", {
-  summary:
-    "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y.",
+  summary: "How to differentiate functions given in polar coordinates.",
   minutes: 8,
   learningGoals: [
     "FUN-3.G Calculate derivatives of functions written in polar coordinates.",

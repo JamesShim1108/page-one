@@ -35,9 +35,9 @@ export const bank = build("7.2", [
     "pendulum",
     3,
     "easy",
-    "A pendulum’s bob is replaced with one that has 3 times the mass. The length stays the same. What happens to the period?",
+    "A pendulum’s bob is replaced with one that has 3 times the mass. The length remains the same. What happens to the period?",
     [
-      ["It stays the same.", null],
+      ["It remains the same.", null],
       ["It becomes √3 times as long.", "That would fit a mass on a spring."],
       [
         "It becomes shorter, because gravity pulls harder.",
@@ -55,8 +55,8 @@ export const bank = build("7.2", [
     "medium",
     "A 2.0 kg block on a spring has a period of 0.50 s. What is the spring constant? (π² ≈ 10)",
     [
-      ["80 N/m", "This leaves out the square on the period."],
-      ["25 N/m", "This leaves out the 4 and more. Solve T² = 4π²m/k for k."],
+      ["80 N/m", "This omits the square on the period."],
+      ["25 N/m", "This omits the 4 and more. Solve T² = 4π²m/k for k."],
       ["320 N/m", null],
       ["160 N/m", "This divides by T once and by ½ once."],
     ],
@@ -83,13 +83,13 @@ export const bank = build("7.2", [
     "pendulum",
     3,
     "medium",
-    "You take a pendulum clock and a clock that uses a mass on a spring to the Moon, where g is smaller. What happens?",
+    "A pendulum clock and a clock that uses a mass on a spring are taken to the Moon, where g is smaller. How is each clock affected?",
     [
       ["Both run slow.", "The period of the spring does not contain g."],
       ["Only the pendulum clock runs slow, because its period depends on g.", null],
       [
         "Only the clock with the spring runs slow, because springs weaken.",
-        "It is the other way around.",
+        "It is the reverse.",
       ],
       ["Both keep correct time.", "The period of the pendulum contains g."],
     ],
@@ -109,7 +109,7 @@ export const bank = build("7.2", [
       ],
       [
         "T against L², with the slope 4π²/g",
-        "The length has to stay as it is. Square the period.",
+        "The length must remain as it is. Square the period.",
       ],
       ["T² against L, with the slope 4π²/g", null],
       ["1/T against L, with the slope g", "This graph is a curve."],

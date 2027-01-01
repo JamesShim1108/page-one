@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("5.8", {
   summary:
-    "From a primary in winter to 270 electoral votes in November, and the argument over whether it should work this way.",
+    "How presidential elections operate, from the primaries to the Electoral College.",
   minutes: 9,
   learningGoals: [
     "5.8.A Explain how the different processes work in a United States presidential election.",

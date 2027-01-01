@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–20%",
   status: "ready",
   description:
-    "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
   quizzes: [
     {
       id: "stats-5-practice",

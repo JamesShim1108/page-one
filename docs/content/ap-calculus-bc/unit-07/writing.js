@@ -7,7 +7,8 @@ export const writingQuizzes = [
   ...fromAB(shared),
   frq(7, 3, {
     title: "Two models for one rumor",
-    headline: "Use Euler’s method, read a logistic equation, and solve a second model.",
+    headline:
+      "Use Euler’s method, interpret a logistic equation, and solve a second model.",
     kind: "Euler’s method and logistic growth, BC only",
     prompt:
       "The number of students, in hundreds, who have heard a rumor after t days is modeled by the function P, where dP/dt = P(10 − P)/20 and P(0) = 2. (The situation is made up for practice.)",
@@ -44,7 +45,7 @@ export const writingQuizzes = [
           ],
           [
             "Meaning",
-            "Earn the point for saying that the graph is concave up while P < 5, so the approximation is an underestimate.",
+            "Earn the point for stating that the graph is concave up while P < 5, so the approximation is an underestimate.",
           ],
         ],
         answer:
@@ -63,8 +64,8 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for Q = 2e^(t/4 − t²/48)."],
         ],
         answer:
-          "(1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. So Q = 2e^(t/4 − t²/48).",
-        review: ["7.7", "solve", "The whole routine"],
+          "(1/Q) dQ = (1/4 − t/24) dt, so ln|Q| = t/4 − t²/48 + C. At t = 0, ln 2 = C. Therefore, Q = 2e^(t/4 − t²/48).",
+        review: ["7.7", "solve", "The entire routine"],
       },
     ],
     alternate:

@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary: "The big questions about how people change, and two ways to study them.",
+  summary:
+    "The major themes of developmental psychology, and the use of cross-sectional and longitudinal research.",
   minutes: 8,
   learningGoals: [
     "3.1.A Explain how enduring themes inform developmental psychology.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
-  summary:
-    "Setting is more than a backdrop. It tells people what they may do, and it often shows how they feel.",
+  summary: "How setting conveys information about characters, values, and mood.",
   minutes: 7,
   learningGoals: [
     "2.A (SET-1) Identify and describe specific textual details that convey or reveal a setting.",

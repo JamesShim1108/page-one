@@ -28,7 +28,7 @@ export const bank = build("5.4", [
       ["One that is built on the candidate’s own image and message", null],
       [
         "One in which only the candidate is allowed to spend money",
-        "Parties and outside groups spend too.",
+        "Parties and outside groups spend as well.",
       ],
       ["One that is paid for by the national government", "This is public funding."],
     ],
@@ -55,7 +55,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "The lasting shift is called a realignment.",
-    "The change has to last.",
+    "The change must last.",
   ),
   question(
     "candidate-centered",
@@ -91,7 +91,7 @@ export const bank = build("5.4", [
     ],
     "D",
     "Workers fell from 60% to 44%, graduates rose from 43% to 55%, and neither went back.",
-    "Look for a large jump that lasts.",
+    "Identify a large jump that lasts.",
     groups,
   ),
   question(
@@ -117,7 +117,7 @@ export const bank = build("5.4", [
     "coalitions",
     1,
     "medium",
-    "A party uses data on what people buy and read to decide which voters to call. What does this show?",
+    "A party uses data on what people buy and read to decide which voters to call. What does this demonstrate?",
     [
       [
         "Parties no longer need volunteers or candidates.",
@@ -147,7 +147,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "The Depression moved workers, immigrants, and others to the Democrats, and they stayed.",
-    "Look for a lasting change in who supports whom.",
+    "Identify a lasting change in who supports whom.",
   ),
   question(
     "candidate-centered",

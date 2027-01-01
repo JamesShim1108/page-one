@@ -7,7 +7,7 @@ export const bank = topicBank("4.1", [
     s: "democracy-and-national-culture",
     sub: "1.A",
     kc: ["KC-4.1.I"],
-    q: "Which of the following developments in voting took place in the United States between 1800 and 1848?",
+    q: "Which of the following developments in voting occurred in the United States between 1800 and 1848?",
     right:
       "Most states dropped property requirements, so nearly all adult white men could vote",
     at: 1,
@@ -26,7 +26,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "As new western states entered the Union and older states revised their constitutions, property requirements for white men ended in most places.",
-    d: "The women and Black men choice is close because suffrage was a major reform topic, but the expansion in this period applied to white men.",
+    d: "The “women and Black men” choice is plausible because suffrage was a major reform topic, but the expansion in this period applied to white men.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "The market revolution replaced much household production with production for sale, and new transportation helped to link producers and consumers.",
-    d: "The foreign trade choice is close because trade disruptions affected merchants, but the long-term trend was toward more commercial production.",
+    d: "The “foreign trade” choice is plausible because trade disruptions affected merchants, but the long-term trend was toward more commercial production.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Each new addition of land raised the question of whether slavery would spread, and Congress and the sections struggled over the answer.",
-    d: "The closed-to-slavery choice is close because the Missouri Compromise banned slavery in part of the Louisiana Purchase, but it did not settle the issue.",
+    d: "The “closed-to-slavery” choice is plausible because the Missouri Compromise banned slavery in part of the Louisiana Purchase, but it did not settle the issue.",
   },
   {
     id: "q04",
@@ -92,7 +92,7 @@ export const bank = topicBank("4.1", [
     wrong: [
       [
         "They relied mainly on federal agencies that Congress created to carry out reform programs",
-        "Reformers worked mainly through private organizations and not federal agencies.",
+        "Reformers worked mainly through private organizations rather than federal agencies.",
       ],
       [
         "They withdrew from public life and avoided joining groups that tried to influence others",
@@ -104,7 +104,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Inspired by new religious and intellectual movements, many Americans joined voluntary associations for temperance, abolition, and women's rights.",
-    d: "The federal agencies choice is close because reformers sometimes asked for new laws, but their main work was done by voluntary groups.",
+    d: "The “federal agencies” choice is plausible because reformers sometimes asked for new laws, but their main work was done by voluntary groups.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Canals, steamboats, and later railroads lowered the cost of moving goods and extended the reach of producers.",
-    d: "The import ban choice is close because the Embargo Act briefly encouraged domestic manufacturing, but it did not give farmers control of world markets.",
+    d: "The “import ban” choice is plausible because the Embargo Act briefly encouraged domestic manufacturing, but it did not give farmers control of world markets.",
   },
   {
     id: "q06",
@@ -156,7 +156,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "The United States tried to claim territory throughout North America and to promote foreign trade while avoiding European conflicts.",
-    d: "The permanent alliance choice is close because the United States had been allied with France in the 1770s, but later policy avoided alliances.",
+    d: "The “permanent alliance” choice is plausible because the United States had been allied with France in the 1770s, but later policy avoided alliances.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Americans wanted a culture of their own, but they drew on European Romanticism, liberal ideas, and regional traditions.",
-    d: "The European refusal choice is close because the war strained relations, but cultural and commercial ties continued.",
+    d: "The “European refusal” choice is plausible because the war strained relations, but cultural and commercial ties continued.",
   },
   {
     id: "q08",
@@ -209,7 +209,7 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Economic development encouraged the growth of different regions, with Northern industry and commerce and a Southern economy based on staple crops.",
-    d: "The canals and railroads choice is close because both regions used transportation, but the North built much more of it.",
+    d: "The “canals and railroads” choice is plausible because both regions used transportation, but the North built much more of it.",
   },
   {
     id: "q09",
@@ -236,6 +236,6 @@ export const bank = topicBank("4.1", [
       ],
     ],
     why: "Admitting new states and organizing territories could shift the balance of free and slave states, so every addition of land raised the stakes for both sections.",
-    d: "The tax choice is close because westerners cared about federal spending, but the main sectional conflict concerned slavery.",
+    d: "The “tax” choice is plausible because westerners cared about federal spending, but the main sectional conflict concerned slavery.",
   },
 ]);

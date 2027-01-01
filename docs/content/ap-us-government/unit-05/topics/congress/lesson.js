@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.9", {
-  summary:
-    "Many Americans say that Congress does a bad job. Then they send the same people back.",
+  summary: "How congressional elections operate, and why incumbents have an advantage.",
   minutes: 6,
   learningGoals: [
     "5.9.A Explain how the different processes work in United States congressional elections.",

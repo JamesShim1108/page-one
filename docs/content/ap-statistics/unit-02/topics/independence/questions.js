@@ -58,7 +58,7 @@ export const bank = build("2.7", [
       ["A coin lands on heads, and a die shows a 6.", null],
     ],
     "C",
-    "The coin tells you nothing about the die.",
+    "The coin indicates nothing about the die.",
     "In which pair does one event give no news about the other?",
   ),
   question(
@@ -76,7 +76,7 @@ export const bank = build("2.7", [
         "No, because 42 students are in both groups.",
         "This shows that they are not mutually exclusive.",
       ],
-      ["Yes, because no student is in two grades.", "This is about grades only."],
+      ["Yes, because no student is in two grades.", "This concerns grades only."],
     ],
     "A",
     "42/140 = 0.30, and 90/300 = 0.30. Knowing the grade does not change the probability.",
@@ -118,11 +118,11 @@ export const bank = build("2.7", [
     "not-the-same",
     4,
     "hard",
-    "P(A) = 0.4, P(B) = 0.5, and P(A ∪ B) = 0.7. Which statement is true?",
+    "P(A) = 0.4, P(B) = 0.5, and P(A ∪ B) = 0.7. Which of the following statements is true?",
     [
       [
         "A and B are mutually exclusive but not independent.",
-        "The overlap is 0.2 and not 0.",
+        "The overlap is 0.2 rather than 0.",
       ],
       [
         "A and B are neither independent nor mutually exclusive.",

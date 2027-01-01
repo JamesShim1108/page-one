@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("4.2", {
   summary:
-    "No one is born with an opinion on taxes. Here is where political views come from.",
+    "How family, school, peers, media, and other factors shape political attitudes.",
   minutes: 7,
   learningGoals: [
     "4.2.A Explain how cultural factors influence political attitudes and socialization.",

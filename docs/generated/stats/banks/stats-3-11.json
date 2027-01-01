@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -241,7 +241,7 @@
       "title": "Estimators",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      "summary": "How to use an estimator, and how to evaluate its bias and variability."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -272,10 +272,10 @@
     "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Is zero in the interval? Start there."
+    "summary": "How to use a confidence interval to evaluate a claim about a difference in proportions."
   },
   "framework": null,
-  "contentRevision": "db473348b696ea2b",
+  "contentRevision": "55bba5bbc9d54d2d",
   "questions": [
     {
       "id": "stats-3-11-q01",
@@ -383,13 +383,13 @@
       "correctAnswer": 1,
       "explanation": "It names the parameter, both populations, and the variable.",
       "choiceExplanations": [
-        "The interval is about proportions and not about numbers of boats.",
+        "The interval concerns proportions rather than numbers of boats.",
         "It names the parameter, both populations, and the variable.",
-        "This is one proportion and not a difference.",
+        "This is one proportion rather than a difference.",
         "The difference in the samples is known."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for “difference,” “all adults,” and both states.",
+      "distinguisher": "Identify “difference,” “all adults,” and both states.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -414,7 +414,7 @@
       "explanation": "The data show an increase, but one of 1 or 2 points is plausible.",
       "choiceExplanations": [
         "This supports some increase, but not one of 5 points or more.",
-        "Smaller values, such as 0.02, are plausible too.",
+        "Smaller values, such as 0.02, are plausible as well.",
         "The data show an increase, but one of 1 or 2 points is plausible.",
         "All of the values are positive, so the new design is better."
       ],
@@ -441,12 +441,12 @@
         "Change the confidence level until 0 is left out."
       ],
       "correctAnswer": 0,
-      "explanation": "A larger sample gives a narrower interval, which may leave out zero or show that any effect is small.",
+      "explanation": "A larger sample gives a narrower interval, which may omit zero or show that any effect is small.",
       "choiceExplanations": [
-        "A larger sample gives a narrower interval, which may leave out zero or show that any effect is small.",
+        "A larger sample gives a narrower interval, which may omit zero or show that any effect is small.",
         "A large effect is still plausible.",
         "Zero is still plausible.",
-        "Choosing the level to get an answer is not honest."
+        "Choosing the level to obtain an answer is not honest."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What makes an interval narrower?",
@@ -463,9 +463,9 @@
       "concept": "zero",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "A 90% interval for p₁ − p₂ is (0.01, 0.13). What can you say about the 99% interval from the same data?",
+      "prompt": "A 90% interval for p₁ − p₂ is (0.01, 0.13). What can be concluded about the 99% interval from the same data?",
       "choices": [
-        "It must also leave out 0.",
+        "It must also omit 0.",
         "It must contain 0.13 but not 0.01.",
         "It must have a larger center.",
         "It is wider, and it contains 0."
@@ -475,7 +475,7 @@
       "choiceExplanations": [
         "It is wider, so it may reach 0.",
         "It contains the whole 90% interval.",
-        "The center stays at 0.07.",
+        "The center remains at 0.07.",
         "The 90% margin is 0.06, so the standard error is 0.06/1.645 = 0.036. The 99% margin is 2.576 × 0.036 = 0.094, and 0.07 − 0.094 is less than 0."
       ],
       "nearMissIndex": 0,
@@ -493,7 +493,7 @@
       "concept": "say-it",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "Patients who volunteered were assigned at random to two groups. The interval for the difference leaves out 0. Which conclusion is justified?",
+      "prompt": "Patients who volunteered were assigned at random to two groups. The interval for the difference omits 0. Which of the following conclusions is justified?",
       "choices": [
         "The treatment caused a difference for all patients in the country.",
         "The treatment caused a difference for patients like those in the study.",

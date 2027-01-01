@@ -25,7 +25,7 @@ export const bank = build("8.1", [
       ],
     ],
     "A",
-    "A comparison carries the reader from something known to something new. If the first thing is not known, nobody can get on board.",
+    "A comparison carries the reader from something known to something new. If the first thing is not known, no reader can follow it.",
     "What would happen if you compared the moon with a fruit that your reader had never seen?",
   ),
   question(
@@ -47,7 +47,7 @@ export const bank = build("8.1", [
     ],
     "A",
     "He “desired to have the whole of its surface as bright as the edge.” Then he finds out how much work this is.",
-    "Look at the first sentence of the story.",
+    "Consider the first sentence of the story.",
     ax,
   ),
   question(
@@ -79,11 +79,11 @@ export const bank = build("8.1", [
     "sideways",
     1,
     "medium",
-    "What does the ax stand for in Franklin’s comparison?",
+    "What does the ax represent in Franklin’s comparison?",
     [
       [
         "the tools that a young printer needs in order to run his shop",
-        "The subject is habits and not tools.",
+        "The subject is habits rather than tools.",
       ],
       [
         "the wealth that Franklin hoped to earn by working harder",
@@ -147,7 +147,7 @@ export const bank = build("8.1", [
     ],
     "C",
     "A listener who does not know what soil needs is not likely to know what a mollisol is. The comparison has no familiar end to hold on to.",
-    "Which words in C would you have to look up?",
+    "Which words in C might require a dictionary?",
     s,
   ),
   question(
@@ -162,7 +162,7 @@ export const bank = build("8.1", [
       ],
       [
         "C, because it will show the bakers that she is an expert",
-        "They need to understand her, and not to admire her.",
+        "They need to understand her, not to admire her.",
       ],
       ["B, because bakers feed a starter and know what happens if they forget", null],
       [
@@ -239,7 +239,7 @@ export const bank = build("8.1", [
       ],
       [
         "It gives away the ending of the speech too early, before the audience is ready for it.",
-        "It says nothing about the ending.",
+        "It does not address the ending.",
       ],
       [
         "It may persuade the veterans that they should all open small shops of their own.",

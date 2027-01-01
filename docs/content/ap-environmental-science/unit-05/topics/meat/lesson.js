@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.7", {
   summary:
-    "A burger can come from a crowded feedlot or from open grass. Each choice moves the damage to a different place.",
+    "How feedlots and free-range grazing compare in cost, land use, and environmental effects.",
   minutes: 8,
   learningGoals: [
     "EIN-2.H Identify different methods of meat production.",

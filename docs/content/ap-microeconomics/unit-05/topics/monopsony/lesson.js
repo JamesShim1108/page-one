@@ -1,8 +1,7 @@
 import { lesson as build, market, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary:
-    "One mine, one town, and one payday. What happens to the wage when there is only one employer?",
+  summary: "How a monopsony determines wages and employment.",
   minutes: 12,
   learningGoals: [
     "PRD-4.D Define a monopsonistic market, and explain and calculate how many workers a monopsony hires and what it pays them.",

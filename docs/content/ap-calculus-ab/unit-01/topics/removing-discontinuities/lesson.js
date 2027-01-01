@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("1.13", {
   summary:
-    "How to fill a hole with the right value, and how to choose a constant so that two pieces meet.",
+    "How to remove a discontinuity, and how to choose a constant that makes a piecewise function continuous.",
   minutes: 9,
   learningGoals: [
     "LIM-2.C Determine values of x or solve for parameters that make discontinuous functions continuous, if possible.",

@@ -5,14 +5,14 @@ export const bank = build("4.8", [
     "interpret",
     4,
     "easy",
-    "A 95% interval for the difference in mean commute, city − suburb, is (−14, −6) minutes. What does it say?",
+    "A 95% interval for the difference in mean commute, city − suburb, is (−14, −6) minutes. What does the interval indicate?",
     [
       ["City commutes are 6 to 14 minutes longer on average", "The sign is negative."],
       ["City commutes are 6 to 14 minutes shorter on average", null],
       ["The two commutes take the same time", "0 is not in the interval."],
       [
         "Every single city commute is at least 6 to 14 minutes long",
-        "It is about a difference in means.",
+        "It concerns a difference in means.",
       ],
     ],
     "A",
@@ -32,7 +32,7 @@ export const bank = build("4.8", [
     ],
     "C",
     "0 is not in the interval, so “no difference” is not plausible.",
-    "Look for the one that leaves out 0.",
+    "Identify the one that omits 0.",
   ),
   question(
     "interpret",
@@ -58,10 +58,13 @@ export const bank = build("4.8", [
     "medium",
     "A 95% interval for the difference in mean test score, new method − old method, is (−1.5, 8.2). A salesperson says, “The interval is mostly positive, so the new method is better.” What is the best reply?",
     [
-      ["He is right, since 8.2 is much greater than 1.5 is", "Size does not decide it."],
-      ["He is right, since the middle is positive", "The middle is only the estimate."],
-      ["He is wrong, since 0 is a plausible difference", null],
-      ["He is wrong, since the interval is too narrow", "It is wide."],
+      [
+        "He is correct, since 8.2 is much greater than 1.5 is",
+        "Size does not decide it.",
+      ],
+      ["He is correct, since the middle is positive", "The middle is only the estimate."],
+      ["He is incorrect, since 0 is a plausible difference", null],
+      ["He is incorrect, since the interval is too narrow", "It is wide."],
     ],
     "A",
     "The interval contains 0, so there is not convincing evidence of a difference.",
@@ -74,12 +77,12 @@ export const bank = build("4.8", [
     "A 95% interval for the difference in mean weight loss, plan A − plan B, is (0.4, 1.1) pounds. A magazine writes, “Plan A is FAR better.” What is the best comment?",
     [
       [
-        "The headline is right, since 0 is not in the interval",
-        "This shows a difference and not a large one.",
+        "The headline is correct, since 0 is not in the interval",
+        "This shows a difference rather than a large one.",
       ],
-      ["The headline is wrong, since the plans are equal", "0 is not plausible."],
+      ["The headline is incorrect, since the plans are equal", "0 is not plausible."],
       [
-        "The headline is right, since 1.1 is more than twice 0.4",
+        "The headline is correct, since 1.1 is more than twice 0.4",
         "These are the ends of the interval.",
       ],
       ["Plan A does better on average, but by about a pound at most", null],
@@ -92,16 +95,16 @@ export const bank = build("4.8", [
     "cause",
     4,
     "medium",
-    "A random sample of coffee drinkers and one of tea drinkers give an interval for the difference in mean stress that is entirely above 0. May we say that coffee causes stress?",
+    "A random sample of coffee drinkers and one of tea drinkers give an interval for the difference in mean stress that is entirely above 0. Does this justify the claim that coffee causes stress?",
     [
       [
         "Yes, because 0 is not in the interval",
-        "This shows a difference and not its cause.",
+        "This shows a difference rather than its cause.",
       ],
       ["No, because no one assigned people to coffee or tea", null],
       [
         "No, because the interval might be wrong",
-        "This is always true and is not the main reason.",
+        "This is always true and is not the primary reason.",
       ],
       [
         "Yes, because the samples were random",
@@ -110,7 +113,7 @@ export const bank = build("4.8", [
     ],
     "D",
     "People who choose coffee may differ in other ways, such as working longer hours.",
-    "What kind of study allows a claim about cause?",
+    "What type of study allows a claim about cause?",
   ),
   question(
     "interpret",

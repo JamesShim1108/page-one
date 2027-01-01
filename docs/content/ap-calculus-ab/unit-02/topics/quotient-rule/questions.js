@@ -54,7 +54,7 @@ export const bank = build("2.9", [
     ],
     "B",
     "(cos x · x − sin x · 1)/x² = (x cos x − sin x)/x².",
-    "Swapping the two products changes the sign of the whole answer.",
+    "Swapping the two products changes the sign of the entire answer.",
   ),
   question(
     "the-rule",
@@ -77,7 +77,7 @@ export const bank = build("2.9", [
     "medium",
     "If f(x) = (x² + 3)/x, what is the slope of the tangent line at x = 3?",
     [
-      ["18/9", "This leaves out the second product, f(3) · 1 = 12."],
+      ["18/9", "This omits the second product, f(3) · 1 = 12."],
       ["2/3", null],
       ["4", "This is f(3)."],
       ["−2/3", "The numerator is 18 − 12. Reversing it changes the sign."],
@@ -93,7 +93,7 @@ export const bank = build("2.9", [
     "Let h(x) = f(x)/g(x). If f(1) = 4, g(1) = 2, g′(1) = 3, and h′(1) = 1, what is f′(1)?",
     [
       ["3", "This solves f′(1)/g′(1) = 1, which divides the derivatives."],
-      ["7", "This leaves out the square in the denominator: 1 = (2f′(1) − 12)/2."],
+      ["7", "This omits the square in the denominator: 1 = (2f′(1) − 12)/2."],
       ["8", null],
       ["−4", "This adds the second product: 1 = (2f′(1) + 12)/4."],
     ],

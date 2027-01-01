@@ -25,7 +25,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Famine and economic hardship in Ireland and political and economic upheaval in Germany sent millions across the Atlantic.",
-    d: "The Britain and France choice is close because those countries sent migrants for many years, but Ireland and Germany sent the largest numbers in these years.",
+    d: "The “Britain and France” choice is plausible because those countries sent migrants for many years, but Ireland and Germany sent the largest numbers in these years.",
   },
   {
     id: "q02",
@@ -33,7 +33,7 @@ export const bank = topicBank("5.5", [
     sub: "5.B",
     r: "causation",
     kc: ["KC-5.1.II.A"],
-    q: "Which of the following was a main cause of Irish migration to the United States in the late 1840s?",
+    q: "Which of the following was a primary cause of Irish migration to the United States in the late 1840s?",
     right: "A famine that followed the failure of the potato crop",
     at: 0,
     wrong: [
@@ -51,7 +51,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "The potato blight that began in 1845 caused famine and death in Ireland, and many survivors left for the United States.",
-    d: "The revolutions of 1848 choice is close because those events also drove migration, but they sent Germans to the United States, and the Irish left because of famine.",
+    d: "The “revolutions of 1848” choice is plausible because those events also drove migration, but they sent Germans to the United States, and the Irish left because of famine.",
   },
   {
     id: "q03",
@@ -77,7 +77,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Ethnic neighborhoods gave newcomers churches, newspapers, schools, and neighbors who shared their language.",
-    d: "The tax choice is close because immigrants did face high costs of living, but they were not exempt from taxes.",
+    d: "The “tax” choice is plausible because immigrants did face high costs of living, but they were not exempt from taxes.",
   },
   {
     id: "q04",
@@ -102,7 +102,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Nativists feared that Catholic newcomers would be loyal to the pope and would change American politics and culture.",
-    d: "The spread of slavery choice is close because both movements shaped party politics in the 1850s, but nativists were concerned with immigrants.",
+    d: "The “spread of slavery” choice is plausible because both movements shaped party politics in the 1850s, but nativists were concerned with immigrants.",
   },
   {
     id: "q05",
@@ -116,7 +116,7 @@ export const bank = topicBank("5.5", [
     wrong: [
       [
         "Anger among Northern workers at the Fugitive Slave Act of 1850",
-        "That anger helped the antislavery cause and not nativism.",
+        "That anger helped the antislavery cause rather than nativism.",
       ],
       [
         "A law that gave immigrants the right to vote after one year in the country",
@@ -128,7 +128,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Many native-born Protestants feared the political and economic weight of the new Irish and German Catholic voters.",
-    d: "The Fugitive Slave Act choice is close because the Act did upset Northerners in the same years, but it did not cause the nativist movement.",
+    d: "The “Fugitive Slave Act” choice is plausible because the Act did upset Northerners in the same years, but it did not cause the nativist movement.",
     lo: "E",
   },
   {
@@ -151,11 +151,11 @@ export const bank = topicBank("5.5", [
       ],
       [
         "violated the Fugitive Slave Act and the rights of the Northern states",
-        "The Act helped slaveholders and not free-soilers.",
+        "The Act helped slaveholders rather than free-soilers.",
       ],
     ],
     why: "Free-soilers feared that slave labor would crowd free workers out of the West.",
-    d: "The sin choice is close because many free-soilers did think that slavery was wrong, but their main argument concerned free labor and the territories.",
+    d: "The “sin” choice is plausible because many free-soilers did think that slavery was wrong, but their main argument concerned free labor and the territories.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Free-soilers wanted slavery kept out of the territories, and abolitionists demanded that it end throughout the nation.",
-    d: "The reversed choice is close because it names the same two groups, but it gives each one the wrong goal.",
+    d: "The “reversed” choice is plausible because it names the same two groups, but it gives each one the wrong goal.",
   },
   {
     id: "q08",
@@ -209,7 +209,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Black and white abolitionists wrote, spoke, petitioned, and helped people escape, and some were willing to use violence.",
-    d: "The legislatures choice is close because abolitionists did try to change laws, but they could not persuade Southern legislatures to end slavery.",
+    d: "The “legislatures” choice is plausible because abolitionists did try to change laws, but they could not persuade Southern legislatures to end slavery.",
   },
   {
     id: "q09",
@@ -236,7 +236,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "As abolitionists attacked slavery, Southern leaders moved from calling it a necessary evil to defending it as beneficial.",
-    d: "The cotton prices choice is close because the economy shaped Southern arguments, but cotton was profitable, which gave slaveholders reason to defend slavery.",
+    d: "The “cotton prices” choice is plausible because the economy shaped Southern arguments, but cotton was profitable, which gave slaveholders reason to defend slavery.",
   },
   {
     id: "t01",
@@ -263,7 +263,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Speaking in New York in 1860, Lincoln separated the Republican goal of stopping slavery's spread from any attack on slavery in the states.",
-    d: "The plan to end slavery choice is close because Lincoln thought slavery was wrong, but the passage says that Republicans would leave it alone where it exists.",
+    d: "The “plan to end slavery” choice is plausible because Lincoln thought slavery was wrong, but the passage says that Republicans would leave it alone where it exists.",
     stim: excerpts.lincolnCooper,
   },
   {
@@ -290,7 +290,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Lincoln describes defenders as “holding . . . that slavery is morally right and socially elevating,” and demanding “full national recognition” of it.",
-    d: "The necessary evil choice is close because earlier Southern leaders held that view, but Lincoln says that defenders in 1860 called slavery right.",
+    d: "The “necessary evil” choice is plausible because earlier Southern leaders held that view, but Lincoln says that defenders in 1860 called slavery right.",
     stim: excerpts.lincolnCooper,
   },
   {
@@ -318,7 +318,7 @@ export const bank = topicBank("5.5", [
       ],
     ],
     why: "Lincoln says that “their thinking it right and our thinking it wrong is the precise fact upon which depends the whole controversy.”",
-    d: "The tariff choice is close because economic issues divided the sections, but the paragraph names slavery as the whole controversy.",
+    d: "The “tariff” choice is plausible because economic issues divided the sections, but the paragraph names slavery as the entire controversy.",
     stim: excerpts.lincolnCooper,
   },
 ]);

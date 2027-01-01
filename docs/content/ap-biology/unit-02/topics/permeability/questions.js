@@ -27,13 +27,13 @@ export const bank = build("2.4", [
     ],
     "B",
     "It is small and nonpolar, so it can pass between the tails.",
-    "Look for small and nonpolar.",
+    "Identify small and nonpolar.",
   ),
   question(
     "walls",
     1,
     "easy",
-    "Which is a job of the cell wall in plants?",
+    "Which is a function of the cell wall in plants?",
     [
       ["Making ATP for the cell", "Mitochondria do this."],
       ["Keeping the cell from bursting", null],
@@ -48,7 +48,7 @@ export const bank = build("2.4", [
     "why",
     1,
     "easy",
-    "Why is it hard for ions to cross a membrane without help?",
+    "Why is it difficult for ions to cross a membrane without help?",
     [
       ["They are attracted to water and not to the hydrophobic tails.", null],
       [
@@ -63,7 +63,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "The middle of the membrane is oily, and a charge has nothing to interact with there.",
-    "Think about charge first, and size second.",
+    "Consider charge first, and size second.",
   ),
   question(
     "who-crosses",
@@ -85,7 +85,7 @@ export const bank = build("2.4", [
     "who-crosses",
     5,
     "medium",
-    "Which claim do the data best support?",
+    "Which of the following claims do the data best support?",
     [
       [
         "Size is the only thing that affects how fast a substance crosses.",
@@ -104,7 +104,7 @@ export const bank = build("2.4", [
     "why",
     6,
     "medium",
-    "A drug must enter cells without using any transport protein. Which kind of molecule should its designers aim for?",
+    "A drug must enter cells without using any transport protein. Which type of molecule should its designers aim for?",
     [
       ["Small and nonpolar", null],
       ["Large and polar", "These hardly cross."],
@@ -119,7 +119,7 @@ export const bank = build("2.4", [
     "walls",
     6,
     "hard",
-    "Plant cells and animal cells are placed in pure water. The animal cells burst, and the plant cells do not. Which explanation is best?",
+    "Plant cells and animal cells are placed in pure water. The animal cells burst, and the plant cells do not. Which explanation is most accurate?",
     [
       [
         "Water cannot pass through the wall of a plant cell.",
@@ -137,7 +137,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "Pressure builds inside the wall until water stops entering.",
-    "Water enters both kinds of cells. What happens next?",
+    "Water enters both types of cells. What happens next?",
   ),
   question(
     "why",

@@ -53,11 +53,11 @@ export const bank = build("9.10", [
       ["100", null],
       ["1.0", "The two concentrations are not equal."],
       ["1.10", "This is the voltage."],
-      ["0.010", "Zn²⁺ is the product, so it goes on top."],
+      ["0.010", "Zn²⁺ is the product, so it belongs in the numerator."],
     ],
     "D",
     "[Zn²⁺]/[Cu²⁺] = 1.0/0.010 = 100.",
-    "Leave out the solids.",
+    "Omit the solids.",
     cell,
   ),
   question(
@@ -68,7 +68,7 @@ export const bank = build("9.10", [
     [
       [
         "It rises, because there is more solution.",
-        "The concentration matters and not the volume.",
+        "The concentration matters rather than the volume.",
       ],
       ["It does not change, because water does not react.", "[Cu²⁺] changes."],
       ["It falls, because [Cu²⁺] falls and Q rises.", null],
@@ -90,8 +90,8 @@ export const bank = build("9.10", [
       ["Q gets closer to K.", null],
     ],
     "B",
-    "Reactants are used up and products build up.",
-    "Which quantity changes as the reaction goes on?",
+    "Reactants are used up and products accumulate.",
+    "Which quantity changes as the reaction continues?",
   ),
   question(
     "concentration",
@@ -103,7 +103,7 @@ export const bank = build("9.10", [
       ["The two concentrations become more equal.", null],
       [
         "Electrons flow to the 0.010 M side.",
-        "Reduction happens on the concentrated side.",
+        "Reduction occurs on the concentrated side.",
       ],
       [
         "The 1.0 M side becomes more concentrated.",
@@ -118,10 +118,10 @@ export const bank = build("9.10", [
     "nernst",
     4,
     "medium",
-    "Why should you not use Le Châtelier’s principle to explain a change in the voltage of a working cell?",
+    "Why is Le Châtelier’s principle not appropriate for explaining a change in the voltage of a working cell?",
     [
-      ["It is only for gases.", "It works for solutions too."],
-      ["It is only for heating and cooling.", "It covers several kinds of stress."],
+      ["It is only for gases.", "It works for solutions as well."],
+      ["It is only for heating and cooling.", "It covers several types of stress."],
       ["A working cell is not at equilibrium.", null],
       ["A cell contains solids.", "This does not matter."],
     ],
@@ -137,7 +137,7 @@ export const bank = build("9.10", [
     [
       ["0.68 V", null],
       ["0.56 V", "Divide by n = 2."],
-      ["0.75 V", "Use ln and not log."],
+      ["0.75 V", "Use ln rather than log."],
       ["0.92 V", "Q > 1, so the voltage is lower than E°."],
     ],
     "C",

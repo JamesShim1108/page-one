@@ -10,7 +10,7 @@ export const bank = build("3.10", [
       ["A one-sample z-interval", "This is for a single proportion."],
       ["A one-sample z-test", "This tests a claim about a single proportion."],
       ["A two-sample z-interval", null],
-      ["A chi-square test", "This gives a test and not an estimate."],
+      ["A chi-square test", "This gives a test rather than an estimate."],
     ],
     "A",
     "Its estimate is p̂₁ − p̂₂.",
@@ -29,7 +29,7 @@ export const bank = build("3.10", [
     ],
     "C",
     "The point estimate is 0.55 − 0.40 = 0.15.",
-    "What is the best single guess for the difference?",
+    "What is the best single estimate for the difference?",
   ),
   question(
     "watch-out",
@@ -52,7 +52,7 @@ export const bank = build("3.10", [
     "medium",
     "p̂₁ = 0.20 with n₁ = 100, and p̂₂ = 0.10 with n₂ = 100. What is a 95% confidence interval for p₁ − p₂?",
     [
-      ["(0.05, 0.15)", "This uses one standard error and leaves out 1.96."],
+      ["(0.05, 0.15)", "This uses one standard error and omits 1.96."],
       ["(0.002, 0.198)", null],
       ["(−0.037, 0.237)", "This adds the two standard errors instead of the variances."],
       ["(0.122, 0.278)", "This is an interval for p₁ alone."],
@@ -67,7 +67,7 @@ export const bank = build("3.10", [
     "medium",
     "Random samples of 50 cats and 50 dogs are taken at a large shelter. In all, 8 cats and 22 dogs have a chip. Why is a two-sample z-interval not appropriate?",
     [
-      ["The sample sizes are equal.", "Equal sizes are fine."],
+      ["The sample sizes are equal.", "Equal sizes are acceptable."],
       ["The two proportions are different.", "This is what the interval measures."],
       ["There are fewer than 10 cats with a chip.", null],
       [
@@ -103,7 +103,10 @@ export const bank = build("3.10", [
     "hard",
     "For the same data, how does the margin of error for p₁ − p₂ compare with the margins for p₁ and for p₂ at the same confidence level?",
     [
-      ["It is smaller than both.", "The difference has more variability and not less."],
+      [
+        "It is smaller than both.",
+        "The difference has more variability rather than less.",
+      ],
       [
         "It is equal to the sum of the two.",
         "The variances add, but the margins do not.",
@@ -113,7 +116,7 @@ export const bank = build("3.10", [
     ],
     "B",
     "If the margins are a and b, the margin for the difference is √(a² + b²), like the long side of a right triangle.",
-    "Think of the sides of a right triangle.",
+    "Consider the sides of a right triangle.",
   ),
   question(
     "work-one",
@@ -123,7 +126,7 @@ export const bank = build("3.10", [
     [
       ["0.12 and 0.10", "These are the width and the center, in the wrong places."],
       ["0.10 and 0.06", null],
-      ["0.10 and 0.12", "0.12 is the whole width."],
+      ["0.10 and 0.12", "0.12 is the entire width."],
       ["0.04 and 0.16", "These are the ends."],
     ],
     "C",

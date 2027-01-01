@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -189,7 +189,7 @@
       "title": "Perception",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -212,10 +212,10 @@
     "title": "Forgetting and Other Memory Challenges",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Why we forget, why old and new memories get in each other’s way, and how a confident memory can be false."
+    "summary": "Why forgetting occurs, how interference affects memory, and how false memories form."
   },
   "framework": null,
-  "contentRevision": "e5ea2d2b9ce7a7fe",
+  "contentRevision": "cef61fad46304e35",
   "questions": [
     {
       "id": "psych-2-7-q01",
@@ -223,7 +223,7 @@
       "concept": "why-retrieval-fails",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Tara moved in June. In August she still gives people her old address by mistake. Which concept explains this?",
+      "prompt": "Tara moved in June. In August, she still mistakenly gives people her old address. Which concept explains this?",
       "choices": [
         "Retroactive interference",
         "Encoding failure",
@@ -234,7 +234,7 @@
       "explanation": "Old information, her former address, blocks the recall of new information.",
       "choiceExplanations": [
         "New information would have to block the old. Here the old address blocks the new one.",
-        "She has learned the new address, but the old one gets in the way.",
+        "She has learned the new address, but the old one interferes.",
         "She is not confused about where she learned something.",
         "Old information, her former address, blocks the recall of new information."
       ],
@@ -283,7 +283,7 @@
       "concept": "why-retrieval-fails",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is best?",
+      "prompt": "Hana has looked at her watch thousands of times, but she cannot say whether its numbers are Roman numerals. Which explanation is most accurate?",
       "choices": [
         "Repression",
         "Retroactive interference",
@@ -313,7 +313,7 @@
       "concept": "false-memories",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Joel tells a story about his cousin’s fishing trip. He is certain that his cousin told it to him, but he actually saw it in a movie. Which concept does this show?",
+      "prompt": "Joel tells a story about his cousin’s fishing trip. He is certain that his cousin told it to him, but he actually saw it in a movie. Which concept does this illustrate?",
       "choices": [
         "Imagination inflation",
         "Source amnesia",
@@ -321,10 +321,10 @@
         "Proactive interference"
       ],
       "correctAnswer": 1,
-      "explanation": "He remembers the information but is wrong about where it came from.",
+      "explanation": "He remembers the information but is incorrect about where it came from.",
       "choiceExplanations": [
         "He did not become confident by imagining the event.",
-        "He remembers the information but is wrong about where it came from.",
+        "He remembers the information but is incorrect about where it came from.",
         "This is the inability to form new memories after an injury.",
         "Old learning is not blocking something new."
       ],
@@ -354,9 +354,9 @@
       "explanation": "New learning, the manual car, interferes with old learning, the automatic one.",
       "choiceExplanations": [
         "New learning, the manual car, interferes with old learning, the automatic one.",
-        "The old skill would have to get in the way of the new one.",
+        "The old skill would have to interfere with the new one.",
         "She learned the old steps well.",
-        "Nobody gave her misleading information after an event."
+        "No one gave her misleading information after an event."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The old skill is what suffers, so the interference reaches back.",
@@ -373,7 +373,7 @@
       "concept": "false-memories",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Which conclusion do the results in the table support?",
+      "prompt": "Which of the following conclusions do the results in the table support?",
       "choices": [
         "The cars in the three films were traveling at different speeds.",
         "People who heard “smashed” had better memories than the others did.",
@@ -443,7 +443,7 @@
         "This is the size of the sample."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what differed between the groups before anything was measured.",
+      "distinguisher": "Determine what differed between the groups before anything was measured.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -483,7 +483,7 @@
       "skill": "concept-application",
       "prompt": "According to psychodynamic theorists, why might a person have no memory of a distressing event?",
       "choices": [
-        "The event took place too recently to be stored",
+        "The event occurred too recently to be stored",
         "The memory was pushed out of awareness to protect the ego",
         "The person was given false information about the event",
         "The person learned something similar soon afterward"
@@ -497,7 +497,7 @@
         "This describes retroactive interference."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The key words are “distressing” and “protect.” Interference has nothing to do with emotion.",
+      "distinguisher": "The key words are “distressing” and “protect.” Interference is unrelated to emotion.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -511,7 +511,7 @@
       "concept": "false-memories",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A lawyer argues that a witness must be right because she is completely certain. Which evidence best challenges this argument?",
+      "prompt": "A lawyer argues that a witness must be correct because she is completely certain. Which evidence best challenges this argument?",
       "choices": [
         "Studies in which people were confident about details that had been suggested to them after the event",
         "Studies in which people forgot lists of nonsense syllables within a few days",
@@ -523,8 +523,8 @@
       "choiceExplanations": [
         "The misinformation effect shows that people can be sure of details that never happened, so confidence does not prove accuracy.",
         "This shows that people forget and does not concern confidence.",
-        "This is about chunking or organization.",
-        "This is about procedural memory."
+        "This concerns chunking or organization.",
+        "This concerns procedural memory."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The lawyer’s claim links confidence with accuracy. The best evidence separates the two.",
@@ -541,7 +541,7 @@
       "concept": "false-memories",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "Participants who spent a minute picturing themselves getting lost in a store as children later became more confident that it had really happened. Which concept does this show?",
+      "prompt": "Participants who spent a minute picturing themselves getting lost in a store as children later became more confident that it had really happened. Which concept does this illustrate?",
       "choices": [
         "Repression",
         "The forgetting curve",
@@ -557,7 +557,7 @@
         "Imagining an event makes it feel more familiar, and people can take that feeling as a sign that it is a memory."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The confidence came from picturing the event and not from confusing two sources.",
+      "distinguisher": "The confidence came from picturing the event rather than from confusing two sources.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

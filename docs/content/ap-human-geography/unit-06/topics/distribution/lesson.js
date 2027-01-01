@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
   summary:
-    "Why is there a gas station in every small town, and an opera house in almost none?",
+    "How the rank-size rule, primate cities, gravity, and central place theory explain the distribution of cities.",
   minutes: 10,
   learningGoals: [
     "PSO-6.C Identify the different urban concepts that are useful for explaining the distribution, size, and interaction of cities.",

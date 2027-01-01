@@ -5,16 +5,16 @@ export const bank = build("10.7", [
     "test",
     3,
     "easy",
-    "What do you have to show before you say that Σ (−1)ⁿbₙ, with bₙ > 0, converges by the alternating series test?",
+    "What must be shown to conclude that Σ (−1)ⁿbₙ, with bₙ > 0, converges by the alternating series test?",
     [
       ["bₙ increases, and its limit is 1", "Then the terms would not go to 0."],
       ["bₙ decreases, and its limit is 0", null],
-      ["bₙ decreases, and its limit is 1", "The limit has to be 0."],
+      ["bₙ decreases, and its limit is 1", "The limit must be 0."],
       ["Σ bₙ converges", "This is a stronger statement, and the test does not need it."],
     ],
     "A",
     "Each step must be shorter than the last, and the steps must shrink to nothing.",
-    "Think of two steps forward and one step back.",
+    "Consider two steps forward and one step back.",
   ),
   question(
     "fail",
@@ -35,18 +35,18 @@ export const bank = build("10.7", [
     "fail",
     3,
     "medium",
-    "Which statement about Σ (−1)ⁿ · n/(2n + 1) is true?",
+    "Which of the following statements about Σ (−1)ⁿ · n/(2n + 1) is true?",
     [
       ["It diverges, because its terms do not go to 0.", null],
       ["It converges to 1/2.", "This is the limit of the sizes."],
       ["It diverges, because every alternating series does.", "Many of them converge."],
       [
         "It converges by the alternating series test.",
-        "The sizes go to 1/2 and not to 0.",
+        "The sizes go to 1/2 rather than to 0.",
       ],
     ],
     "B",
-    "The terms get close to 1/2 and −1/2, so the nth term test applies.",
+    "The terms approach 1/2 and −1/2, so the nth term test applies.",
     "Find the limit of n/(2n + 1).",
   ),
   question(
@@ -68,7 +68,7 @@ export const bank = build("10.7", [
     "test",
     1,
     "medium",
-    "Which statement about Σ[n = 1, ∞] cos(nπ)/n is true?",
+    "Which of the following statements about Σ[n = 1, ∞] cos(nπ)/n is true?",
     [
       ["It diverges, because cosine never settles.", "The terms are divided by n."],
       ["It diverges, because it equals Σ 1/n.", "The signs change."],
@@ -100,7 +100,7 @@ export const bank = build("10.7", [
     "medium",
     "Let bₙ = (ln n)/n. From which value of n on is bₙ decreasing?",
     [
-      ["n = 1", "ln 1 = 0 and (ln 2)/2 ≈ 0.35, so it goes up first."],
+      ["n = 1", "ln 1 = 0 and (ln 2)/2 ≈ 0.35, so it increases first."],
       ["It never decreases.", "ln x grows much more slowly than x."],
       ["n = 3", null],
       ["n = 10", "It decreases earlier than this."],
@@ -116,7 +116,7 @@ export const bank = build("10.7", [
     "For which values of p does Σ (−1)ⁿ/nᵖ converge?",
     [
       ["p > 0 only", null],
-      ["p ≥ 1 only", "Try p = 1/2."],
+      ["p ≥ 1 only", "Test p = 1/2."],
       ["All values of p", "At p = 0, the terms are 1 and −1."],
       ["p > 1 only", "This is the rule without the alternating signs."],
     ],

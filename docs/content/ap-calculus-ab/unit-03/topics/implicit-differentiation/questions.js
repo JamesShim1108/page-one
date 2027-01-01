@@ -71,7 +71,7 @@ export const bank = build("3.2", [
     "Which equation describes the line tangent to y² = x³ + 1 at the point (2, 3)?",
     [
       ["y − 3 = 2(x − 2)", null],
-      ["y − 3 = 12(x − 2)", "This leaves out the factor 2y = 6 from the left side."],
+      ["y − 3 = 12(x − 2)", "This omits the factor 2y = 6 from the left side."],
       ["y − 2 = 2(x − 3)", "The coordinates are switched."],
       ["y − 3 = (1/2)(x − 2)", "2y · dy/dx = 3x² gives 6 · dy/dx = 12."],
     ],

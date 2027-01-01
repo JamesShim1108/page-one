@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.2", {
   summary:
-    "A phone passes through five kinds of work before it reaches your hand. Where each kind takes place is not an accident.",
+    "How economic sectors and the location of industry relate to patterns of development.",
   minutes: 10,
   learningGoals: [
     "SPS-7.B Explain the spatial patterns of industrial production and development.",

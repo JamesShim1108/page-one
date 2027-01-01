@@ -17,7 +17,7 @@ export const bank = build("4.5", [
     "four-polls",
     1,
     "easy",
-    "A candidate is about to enter a race. Which poll would she take first to learn where she stands?",
+    "A candidate is about to enter a race. Which type of poll would she conduct first to determine her initial level of support?",
     [
       ["An exit poll", "This is taken after people vote."],
       ["A tracking poll", "This follows change once a campaign is under way."],
@@ -42,7 +42,7 @@ export const bank = build("4.5", [
       ["The people in it choose to take part.", "This makes a sample of volunteers."],
       [
         "It includes at least 10% of the population.",
-        "National polls work with a tiny share.",
+        "National polls work with a very small share.",
       ],
     ],
     "C",
@@ -115,7 +115,7 @@ export const bank = build("4.5", [
     ],
     "B",
     "A large sample cannot fix a biased way of choosing people.",
-    "Ask how each person came to be in the sample.",
+    "Determine how each person came to be in the sample.",
   ),
   question(
     "wording",
@@ -176,11 +176,11 @@ export const bank = build("4.5", [
       ["Weight the answers of people under 35 so that they count more", null],
       [
         "Ask the older people how the young people would have answered the question",
-        "This would only collect guesses.",
+        "This would only collect speculation.",
       ],
     ],
     "A",
     "Weighting makes the sample match the population. Here each young person’s answer would count about twice.",
-    "Compare 15% with 30%, and ask how to make up the difference.",
+    "Compare 15% with 30%, and ask how to offset the difference.",
   ),
 ]);

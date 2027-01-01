@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary: "How to write the third essay, with no passage in front of you.",
+  summary: "How to plan and write the literary argument essay.",
   minutes: 12,
   learningGoals: [
     "7.B (LAN-1) Develop a thesis statement that conveys a defensible claim about an interpretation of literature and that may establish a line of reasoning.",

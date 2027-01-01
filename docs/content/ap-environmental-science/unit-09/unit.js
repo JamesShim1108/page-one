@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–20%",
   status: "ready",
   description:
-    "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
   quizzes: [
     {
       id: "apes-9-practice",

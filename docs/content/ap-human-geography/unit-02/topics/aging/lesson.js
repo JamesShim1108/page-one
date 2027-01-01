@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.9", {
-  summary: "More birthdays, fewer babies. What happens when a country grows old?",
+  summary: "The causes and consequences of an aging population.",
   minutes: 6,
   learningGoals: [
     "2.9 (SPS-2.C) Explain the causes and consequences of an aging population.",

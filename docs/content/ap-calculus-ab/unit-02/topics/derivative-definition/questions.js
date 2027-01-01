@@ -8,10 +8,13 @@ export const bank = build("2.2", [
     "Which expression is the definition of f′(x)?",
     [
       ["lim h→0 (f(x + h) − f(x))/h", null],
-      ["lim x→0 (f(x + h) − f(x))/h", "The width h must shrink to 0. Here x goes to 0."],
+      [
+        "lim x→0 (f(x + h) − f(x))/h",
+        "The width h must shrink to 0. Here x approaches 0.",
+      ],
       [
         "lim h→0 (f(x + h) + f(x))/h",
-        "A change in output is a difference and not a sum.",
+        "A change in output is a difference rather than a sum.",
       ],
       ["(f(x + h) − f(x))/h", "Without the limit, this is an average rate of change."],
     ],
@@ -55,7 +58,7 @@ export const bank = build("2.2", [
     "medium",
     "lim h→0 ((3 + h)⁴ − 81)/h is the derivative of which function, at which input?",
     [
-      ["f(x) = x⁴ at x = 81", "81 is the output f(3), and not the input."],
+      ["f(x) = x⁴ at x = 81", "81 is the output f(3), not the input."],
       [
         "f(x) = 4x³ at x = 3",
         "4x³ is the derivative itself. The limit starts from the original function.",
@@ -64,7 +67,7 @@ export const bank = build("2.2", [
       ["f(x) = x⁴ at x = 3", null],
     ],
     "B",
-    "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. So f(x) = x⁴ and a = 3.",
+    "Match f(3 + h) = (3 + h)⁴ and f(3) = 81. Therefore, f(x) = x⁴ and a = 3.",
     "The definition is built from f. The formula for f′ is what comes out of it.",
   ),
   question(
@@ -113,7 +116,7 @@ export const bank = build("2.2", [
     ],
     "A",
     "The tangent line passes through (0, 0) and (2, 4), so its slope is 4/2 = 2.",
-    "Read the slope of the dashed line and not the height of the point.",
+    "Read the slope of the dashed line rather than the height of the point.",
     stimulus(
       graph(
         "Graph of f and its tangent line at x = 2",

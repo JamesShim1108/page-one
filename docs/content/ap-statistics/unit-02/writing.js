@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Use a two-way table to find probabilities and to test for independence.",
     kind: "Practices 3 and 4",
     prompt:
-      "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are made up for practice.)",
+      "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are hypothetical.)",
     blocks: [
       table(
         "Streaming and rest",
@@ -26,7 +26,7 @@ export const writingQuizzes = [
         ask: "One of the students in the sample is chosen at random. Find the probability that the student streams after midnight and is not rested.",
         points: [["Joint probability", "Earn the point for 112/400 = 0.28."]],
         answer: "P(streams and not rested) = 112/400 = 0.28.",
-        review: ["2.2", "three-kinds", "Three kinds of relative frequency"],
+        review: ["2.2", "three-kinds", "Three types of relative frequency"],
       },
       {
         id: "a2",
@@ -62,7 +62,7 @@ export const writingQuizzes = [
           ],
           [
             "Conclusion",
-            "Earn the point for saying that the events are not independent, because the values differ.",
+            "Earn the point for stating that the events are not independent, because the values differ.",
           ],
         ],
         answer:
@@ -96,7 +96,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "No. This was an observational study, and nobody was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
+          "No. This was an observational study, and no one was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
         review: ["2.1", "association", "Is there an association?"],
       },
     ],
@@ -106,7 +106,7 @@ export const writingQuizzes = [
       "Adding 160 and 184 in part (a) without subtracting the 112 students who are in both groups.",
       "Dividing by 400 in part (b). “Given” means that the group is the 160 who stream.",
       "Writing “not independent” in part (c) with no numbers to compare.",
-      "Mixing up independent and mutually exclusive.",
+      "Confusing independent and mutually exclusive.",
     ],
   }),
   frq(2, 2, {
@@ -164,7 +164,7 @@ export const writingQuizzes = [
           ["Mean", "Earn the point for 10(0.16) = 1.6."],
           [
             "Interpretation",
-            "Earn the point for saying that over many random samples of 10 bags, the average number of light bags would be about 1.6.",
+            "Earn the point for stating that over many random samples of 10 bags, the average number of light bags would be about 1.6.",
           ],
         ],
         answer:
@@ -173,11 +173,11 @@ export const writingQuizzes = [
       },
       {
         id: "d",
-        ask: "The company wants only 2.5% of bags to be light. The standard deviation will stay at 2 grams. What should the mean weight be? Show your work.",
+        ask: "The company wants only 2.5% of bags to be light. The standard deviation will remain at 2 grams. What should the mean weight be? Show your work.",
         points: [
           [
             "Boundary",
-            "Earn the point for saying that 150 grams must be about 2 standard deviations below the mean (z = −1.96 is more exact).",
+            "Earn the point for stating that 150 grams must be about 2 standard deviations below the mean (z = −1.96 is more exact).",
           ],
           [
             "New mean",
@@ -185,7 +185,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "In a normal distribution, about 2.5% of values are more than 2 standard deviations below the mean. So 150 = μ − 2(2), and μ = 154 grams.",
+          "In a normal distribution, about 2.5% of values are more than 2 standard deviations below the mean. Therefore, 150 = μ − 2(2), and μ = 154 grams.",
         review: ["2.11", "rule", "68, 95, 99.7"],
       },
     ],
@@ -194,7 +194,7 @@ export const writingQuizzes = [
     errors: [
       "Giving only a calculator command. Name the distribution, its mean, and its standard deviation.",
       "Listing the binomial conditions in part (b) without the chips.",
-      "Saying in part (c) that a sample will have 1.6 light bags. A mean describes many samples.",
+      "Stating in part (c) that a sample will have 1.6 light bags. A mean describes many samples.",
       "Lowering the mean in part (d). To have fewer light bags, the machine must put in more.",
     ],
   }),

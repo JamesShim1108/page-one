@@ -58,7 +58,7 @@ export const bank = build("3.4", [
     ],
     "A",
     "More food can support more rabbits over time.",
-    "Look for a change in resources and not in the number of rabbits.",
+    "Identify a change in resources rather than in the number of rabbits.",
   ),
   question(
     "overshoot",
@@ -88,7 +88,7 @@ export const bank = build("3.4", [
       ["43%", "This is the percent that was left. The question asks for the decrease."],
       ["57%", null],
       ["132%", "This divides by the new value. Divide by the original, 720."],
-      ["410%", "This is the number of deer that were lost and not a percent."],
+      ["410%", "This is the number of deer that were lost rather than a percent."],
     ],
     "A",
     "(720 − 310)/720 × 100% = 410/720 × 100% = 57%.",
@@ -101,7 +101,7 @@ export const bank = build("3.4", [
     "medium",
     "Based on the table, which is the best estimate of the carrying capacity of the island after 2018?",
     [
-      ["About 720 deer", "The herd could not stay at this size."],
+      ["About 720 deer", "The herd could not remain at this size."],
       [
         "About 40 deer",
         "This is the size of the herd at the start, when resources were plentiful.",
@@ -111,7 +111,7 @@ export const bank = build("3.4", [
     ],
     "A",
     "The herd is steady at 310 to 330, which suggests that the island can support about that many.",
-    "Carrying capacity is where a population levels off, and not where it peaks.",
+    "Carrying capacity is where a population levels off, not where it peaks.",
     herd,
   ),
   question(
@@ -123,7 +123,7 @@ export const bank = build("3.4", [
       ["The animals damaged the resources that they depend on.", null],
       [
         "Fewer animals are left, so K must be smaller.",
-        "K depends on resources and not on the number of animals.",
+        "K depends on resources rather than on the number of animals.",
       ],
       [
         "The surviving animals eat more than before.",

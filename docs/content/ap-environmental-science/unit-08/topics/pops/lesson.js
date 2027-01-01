@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.7", {
   summary:
-    "DDT was sprayed on fields in the 1950s. Traces of it are found in polar bears.",
+    "How persistent organic pollutants travel long distances and accumulate in fatty tissue.",
   minutes: 5,
   learningGoals: [
     "STB-3.H Describe the effect of persistent organic pollutants (POPs) on ecosystems.",

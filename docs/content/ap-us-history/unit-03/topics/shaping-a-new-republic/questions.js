@@ -29,7 +29,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The first president and Congress created departments, courts, and customs that turned the Constitution's text into a working government.",
-    d: "The Congress-appoints choice is close because Congress approves nominations, but the president makes them.",
+    d: "The “Congress-appoints” choice is plausible because Congress approves nominations, but the president makes them.",
   },
   {
     id: "q02",
@@ -48,7 +48,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "abolishing the national debt by printing paper money that states were required to accept at its face value",
-        "Hamilton proposed paying the debt and not printing money to cancel it.",
+        "Hamilton proposed paying the debt rather than printing money to cancel it.",
       ],
       [
         "dividing the war debt among the states and eliminating all national control of trade and taxation",
@@ -56,7 +56,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "Hamilton believed a strong financial system would strengthen the national government and its credit.",
-    d: "The dividing-the-debt choice is close because it concerns state debts, but Hamilton proposed national assumption of them.",
+    d: "The “dividing-the-debt” choice is plausible because it concerns state debts, but Hamilton proposed national assumption of them.",
   },
   {
     id: "q03",
@@ -83,7 +83,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The rebellion tested the new government's power, and the federal response contrasted with the failure to deal with Shays' Rebellion under the Articles.",
-    d: "The state-settles choice is close because the Articles relied on the states, but the Constitution gave the nation its own authority.",
+    d: "The “state-settles” choice is plausible because the Articles relied on the states, but the Constitution gave the nation its own authority.",
   },
   {
     id: "q04",
@@ -111,7 +111,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The parties formed around disagreements over the power of the national government, the economy, and foreign policy.",
-    d: "The reversed choice is close because it uses the same issues, but it swaps the positions of the two parties.",
+    d: "The “reversed” choice is plausible because it uses the same issues, but it interchanges the positions of the two parties.",
   },
   {
     id: "q05",
@@ -139,7 +139,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The conflict endangered American neutral trade and deepened the split between those who favored Britain and those who favored France.",
-    d: "The armies choice is close because the war was a threat, but the main challenge came at sea and in politics.",
+    d: "The “armies” choice is plausible because the war was a threat, but the main challenge came at sea and in politics.",
   },
   {
     id: "q06",
@@ -158,7 +158,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "gave Florida and Louisiana to the United States in return for American neutrality in the war with Britain",
-        "Spain did not give up these lands in 1795.",
+        "Spain did not relinquish these lands in 1795.",
       ],
       [
         "closed the Mississippi River to American shipping in order to pressure the United States to ally with Spain",
@@ -166,7 +166,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The treaty gave western settlers the access to markets that they wanted.",
-    d: "The Northwest-forts choice is close because it was also a border issue in 1794–1795, but it was settled with Britain through Jay's Treaty.",
+    d: "The “Northwest-forts” choice is plausible because it was also a border issue in 1794–1795, but it was settled with Britain through Jay's Treaty.",
   },
   {
     id: "q07",
@@ -193,7 +193,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "Washington feared that factions and foreign entanglements would divide and endanger the nation.",
-    d: "The French alliance choice is close because France had aided the Revolution, but Washington warned against permanent alliances.",
+    d: "The “French alliance” choice is plausible because France had aided the Revolution, but Washington warned against permanent alliances.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("3.10", [
       ],
       [
         "the expulsion of British troops from Canada by a joint American and Native army in the war",
-        "The battle was fought in the Ohio country, and Britain stayed in Canada.",
+        "The battle was fought in the Ohio country, and Britain remained in Canada.",
       ],
       [
         "the creation of a Native reservation in the Ohio country that settlers were forbidden to enter",
@@ -220,7 +220,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The defeat of the Native confederacy at Fallen Timbers led to a treaty in which the tribes gave up land, which opened Ohio to settlement.",
-    d: "The independent-nation choice is close because the treaty did recognize tribes, but they gave up much of their land.",
+    d: "The “independent-nation” choice is plausible because the treaty did recognize tribes, but they gave up much of their land.",
   },
   {
     id: "q09",
@@ -247,7 +247,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The missions expanded Spanish power in California, and they blended Spanish and Native cultures even as Native people suffered from forced labor and disease.",
-    d: "The equal-rights choice is close because cultural blending occurred, but Native people worked under compulsion.",
+    d: "The “equal-rights” choice is plausible because cultural blending occurred, but Native people worked under compulsion.",
   },
   {
     id: "t01",
@@ -274,7 +274,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The table lists contrasting positions on federal power, the economy, foreign policy, and the Constitution.",
-    d: "The strict-reading choice is close because it uses the same issue, but it swaps the two positions.",
+    d: "The “strict-reading” choice is plausible because it uses the same issue, but it interchanges the two positions.",
     stim: excerpts.originalPartiesTable,
   },
   {
@@ -303,7 +303,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "Federalists, led by Hamilton, favored policies that helped commerce, and Democratic-Republicans, led by Jefferson, favored an economy of small farmers.",
-    d: "The reversed choice is close because it uses the same topics, but it swaps the two positions.",
+    d: "The “reversed” choice is plausible because it uses the same topics, but it interchanges the two positions.",
     stim: excerpts.originalPartiesTable,
   },
   {
@@ -331,7 +331,7 @@ export const bank = topicBank("3.10", [
       ],
     ],
     why: "The conflict between Britain and France forced Americans to decide whom to favor, and the parties divided over the answer.",
-    d: "The Treaty of Paris choice is close because it involved Britain, but it came a decade before the divisions over France.",
+    d: "The “Treaty of Paris” choice is plausible because it involved Britain, but it came a decade before the divisions over France.",
     stim: excerpts.originalPartiesTable,
   },
 ]);

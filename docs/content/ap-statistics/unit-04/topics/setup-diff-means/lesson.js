@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.9", {
-  summary: "Two groups, two means, one question: could they be the same?",
+  summary: "How to set up a test for a difference in means.",
   minutes: 5,
   learningGoals: [
     "4.9.A Identify an appropriate testing method and the parameters.",

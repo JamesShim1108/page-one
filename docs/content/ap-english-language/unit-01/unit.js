@@ -12,7 +12,7 @@ export const unit = {
   period: "Who is speaking, to whom, and why",
   status: "ready",
   description:
-    "Read a text through its moment, its audience, and its purpose. Then find its claims, and write a paragraph of your own.",
+    "Analyze a text through its context, audience, and purpose. Then identify its claims, and write an argumentative paragraph.",
   quizzes: [
     {
       id: "lang-1-practice",

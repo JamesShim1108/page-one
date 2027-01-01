@@ -20,11 +20,11 @@ export const bank = topicBank("7.1", [
       ],
       [
         "It was taken over by the federal government",
-        "Regulation grew, but most businesses stayed private.",
+        "Regulation grew, but most businesses remained private.",
       ],
     ],
     "By 1920, more Americans lived in towns and cities than in the countryside.",
-    "The taken over choice is close because the government did more than before, but it regulated companies and did not own them.",
+    "The “taken over” choice is plausible because the government did more than before, but it regulated companies and did not own them.",
     { kc: ["KC-7.1.I"] },
   ),
   mc(
@@ -46,7 +46,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "They wanted laws, commissions, and constitutional amendments.",
-    "The regulate themselves choice is close because it also aims at better business, but Progressives did not trust companies to do it alone.",
+    "The “regulate themselves” choice is plausible because it also aims at better business, but Progressives did not trust companies to do it alone.",
     { kc: ["KC-7.1.II"] },
   ),
   mc(
@@ -65,7 +65,7 @@ export const bank = topicBank("7.1", [
       ["a military dictatorship", "Elections went on as before."],
     ],
     "Programs such as Social Security gave some Americans a basic protection against poverty.",
-    "The no private banks choice is close because banks were newly regulated, but they stayed in private hands.",
+    "The “no private banks” choice is plausible because banks were newly regulated, but they remained in private hands.",
     { kc: ["KC-7.1.III"] },
   ),
   mc(
@@ -82,7 +82,7 @@ export const bank = topicBank("7.1", [
       ],
       [
         "Congress had ended all tariffs on goods from other countries",
-        "Tariffs stayed high.",
+        "Tariffs remained high.",
       ],
       [
         "Immigration from Europe had come to a complete stop",
@@ -90,7 +90,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "Many leaders thought that new markets would prevent another depression like that of 1893.",
-    "The tariffs choice is close because trade did matter, but the country kept its tariffs and wanted buyers abroad.",
+    "The “tariffs” choice is plausible because trade did matter, but the country kept its tariffs and wanted buyers abroad.",
     { kc: ["KC-7.3.I"] },
   ),
   mc(
@@ -102,7 +102,7 @@ export const bank = topicBank("7.1", [
     "Its economy had grown during a war that had ruined its rivals",
     [
       [
-        "It had stayed out of the war and had saved its strength",
+        "It had remained out of the war and had saved its strength",
         "It fought from December 1941.",
       ],
       [
@@ -115,14 +115,14 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "Most of its factories had never been bombed, and they had made arms for all of the Allies.",
-    "The League choice is close because Wilson had wanted such a role, but the Senate refused it.",
+    "The “League” choice is plausible because Wilson had wanted such a role, but the Senate refused it.",
     { kc: ["KC-7.3.III"] },
   ),
   mc(
     "q06",
     "using-context",
     "4.B",
-    "A student is writing about Progressive reform. Which statement would be the best context for the essay?",
+    "A student is writing about Progressive reform. Which of the following statements would be the best context for the essay?",
     3,
     "Fast growth of cities and corporations after 1865 had left problems that no local government could solve",
     [
@@ -140,7 +140,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "It describes a wider development that came first, and it leads into the reasons for reform.",
-    "The Pure Food choice is close because it is a true and specific fact, but it belongs inside the argument and not before it.",
+    "The “Pure Food” choice is plausible because it is a true and specific fact, but it belongs inside the argument rather than before it.",
     { kc: ["KC-7.1.II"] },
   ),
   mc(
@@ -165,7 +165,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "For the first time, people in every region could hear the same program on the same night.",
-    "The immigrants choice is close because limits became much stricter in the 1920s, but the debate itself was old.",
+    "The “immigrants” choice is plausible because limits became much stricter in the 1920s, but the debate itself was old.",
     { r: "continuity", kc: ["KC-7.2.I"] },
   ),
   mc(
@@ -190,7 +190,7 @@ export const bank = topicBank("7.1", [
       ],
     ],
     "Senators argued over whether the League of Nations would pull the country into other nations’ wars.",
-    "The Social Security choice is close because it also raised a debate over the government’s role, but that role was at home.",
+    "The “Social Security” choice is plausible because it also raised a debate over the government’s role, but that role was at home.",
     { kc: ["KC-7.3"] },
   ),
 ]);

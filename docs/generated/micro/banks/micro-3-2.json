@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Production, Cost, and the Perfect Competition Model",
     "period": "AP Exam weighting 22–25%",
     "status": "ready",
-    "description": "Follow one firm from its first worker to its last cent of profit.",
+    "description": "Analyze a firm’s production, costs, and profit-maximizing decisions in a perfectly competitive market.",
     "quizzes": [
       {
         "id": "micro-3-practice",
@@ -203,7 +203,7 @@
       "title": "The Production Function",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Two cooks in a tiny kitchen are a team. Six cooks are a traffic jam."
+      "summary": "How inputs relate to output, and how diminishing marginal returns occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Short-Run Production Costs",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Seven kinds of cost sound like a lot. They all come from two columns."
+    "summary": "How to define and calculate short-run costs, and how the cost curves are related."
   },
   "framework": null,
-  "contentRevision": "9c3b7b35de411621",
+  "contentRevision": "daffc05e7082f90a",
   "questions": [
     {
       "id": "micro-3-2-q01",
@@ -245,7 +245,7 @@
       "concept": "kinds",
       "difficulty": "easy",
       "skill": "principles-and-models",
-      "prompt": "Which of these is a fixed cost for a bakery in the short run?",
+      "prompt": "Which of the following is a fixed cost for a bakery in the short run?",
       "choices": [
         "The flour in each loaf",
         "The monthly rent for the shop",
@@ -291,7 +291,7 @@
         "At zero output, the only cost is the fixed cost."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the row with no candles.",
+      "distinguisher": "Consider the row with no candles.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -630,10 +630,10 @@
       "correctAnswer": 2,
       "explanation": "If each worker adds less output for the same wage, one more unit costs more.",
       "choiceExplanations": [
-        "Input prices can stay the same.",
+        "Input prices can remain the same.",
         "Fixed costs do not change.",
         "If each worker adds less output for the same wage, one more unit costs more.",
-        "This is about demand."
+        "This concerns demand."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Remember the crowded kitchen.",

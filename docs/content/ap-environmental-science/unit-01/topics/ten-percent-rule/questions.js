@@ -38,7 +38,7 @@ export const bank = build("1.10", [
       ["It returns to the sun.", "Nothing returns energy to the sun."],
       [
         "It is stored in the soil as nutrients for plants.",
-        "Nutrients are matter and not energy.",
+        "Nutrients are matter rather than energy.",
       ],
       ["It is released as heat through respiration.", null],
     ],
@@ -87,7 +87,7 @@ export const bank = build("1.10", [
       ["Little energy is left after several transfers.", null],
       [
         "Herbivores live much longer than predators do.",
-        "Length of life is not the main reason, and it is not always true.",
+        "Length of life is not the primary reason, and it is not always true.",
       ],
       [
         "Predators do not need as much energy as herbivores.",
@@ -96,7 +96,7 @@ export const bank = build("1.10", [
     ],
     "D",
     "With about 90% lost at each step, only a small population of top predators can be supported.",
-    "The limit is the supply of energy and not the need for it.",
+    "The limit is the supply of energy rather than the need for it.",
   ),
   question(
     "where-it-goes",
@@ -106,7 +106,7 @@ export const bank = build("1.10", [
     [
       [
         "The law of conservation of matter",
-        "This is about atoms and not about the efficiency of energy transfers.",
+        "This concerns atoms rather than the efficiency of energy transfers.",
       ],
       [
         "The first law of thermodynamics",
@@ -117,7 +117,7 @@ export const bank = build("1.10", [
     ],
     "B",
     "By the second law, each time energy changes form, some becomes heat that cannot do useful work.",
-    "First law: the total stays the same. Second law: less of it is useful.",
+    "First law: the total remains the same. Second law: less of it is useful.",
   ),
   question(
     "consequences",
@@ -147,7 +147,7 @@ export const bank = build("1.10", [
     "the-rule",
     5,
     "hard",
-    "Based on the table, which statement about the lake is best supported?",
+    "Based on the table, which of the following statements about the lake is best supported?",
     [
       [
         "The 10% rule is wrong and should not be used.",

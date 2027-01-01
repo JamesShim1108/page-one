@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary:
-    "Governments try to raise births, lower births, or choose who moves in. The results often surprise them.",
+  summary: "The aims and effects of pronatalist, antinatalist, and immigration policies.",
   minutes: 6,
   learningGoals: [
     "2.7 (SPS-2.A) Explain the intent and effects of population and immigration policies on population size and composition.",

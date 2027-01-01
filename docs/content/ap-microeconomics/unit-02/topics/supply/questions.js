@@ -32,7 +32,7 @@ export const bank = build("2.2", [
     ],
     "D",
     "A higher price covers the marginal cost of units that did not pay before.",
-    "Think of the firewood on the hill.",
+    "Consider the firewood on the hill.",
   ),
   question(
     "shift",
@@ -93,7 +93,7 @@ export const bank = build("2.2", [
     "shift",
     3,
     "medium",
-    "The price of cotton shirts rises after a famous singer wears one. A student says that supply has increased. What is right?",
+    "The price of cotton shirts rises after a famous singer wears one. A student says that supply has increased. What is correct?",
     [
       [
         "Supply has increased, because more shirts are made.",
@@ -122,7 +122,7 @@ export const bank = build("2.2", [
       ],
       ["It shifts right, because each loaf now costs bakers $1 less in effect.", null],
       [
-        "It stays the same, and demand shifts right.",
+        "It remains the same, and demand shifts right.",
         "Bakers receive the money, so begin with supply.",
       ],
       [
@@ -153,7 +153,7 @@ export const bank = build("2.2", [
     "market",
     3,
     "hard",
-    "Farm Y leaves the market. The price stays at $10. What happens?",
+    "Farm Y leaves the market. The price remains at $10. What happens?",
     [
       ["The market supply curve shifts left, and 30 jars are offered at $10.", null],
       [

@@ -50,7 +50,7 @@ export const bank = build("5.3", [
     ],
     "D",
     "Transitions do not only join ideas. They can also bring in evidence and tell the reader how to take it.",
-    "Ask what the reader knows after the phrase that was not known before it.",
+    "Determine what the reader knows after the phrase that was not known before it.",
   ),
   question(
     "relations",
@@ -90,7 +90,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "“If so” takes the finding in sentence 4 and turns it toward a plan of action.",
-    "Look at the first two words of sentence 5.",
+    "Consider the first two words of sentence 5.",
     d,
   ),
   question(
@@ -127,11 +127,11 @@ export const bank = build("5.3", [
         "The companies that make these machines have a serious answer to this, and it deserves a hearing.",
         null,
       ],
-      ["Companies are bad.", "This is a judgment and not a link."],
+      ["Companies are bad.", "This is a judgment rather than a link."],
     ],
     "A",
     "“This” points back to the paragraph before, and “answer” tells the reader that the other side comes next.",
-    "A whole sentence can be a transition. Look for one that faces both ways.",
+    "A whole sentence can be a transition. Identify one that faces both ways.",
     r,
   ),
   question(
@@ -163,7 +163,7 @@ export const bank = build("5.3", [
     "relations",
     5,
     "hard",
-    "A student says, “This writer uses transitions well because there are so many of them.” What is wrong with this comment?",
+    "A student says, “This writer uses transitions well because there are so many of them.” What is the flaw in this comment?",
     [
       ["There are no transitions in the draft.", "There are several."],
       [
@@ -181,7 +181,7 @@ export const bank = build("5.3", [
     ],
     "C",
     "A paragraph can be full of “however” and “moreover” and still make no sense. What matters is whether each one is true.",
-    "Ask what an exam reader would learn about the argument from the student’s sentence.",
+    "Determine what an exam reader would learn about the argument from the student’s sentence.",
     d,
   ),
   question(
@@ -196,7 +196,7 @@ export const bank = build("5.3", [
       ],
       [
         "The reader will stop trusting the evidence and go to look for its source.",
-        "The problem is the link and not the evidence.",
+        "The problem is the link rather than the evidence.",
       ],
       [
         "The reader will be more persuaded, since the word sounds formal.",
@@ -209,7 +209,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "A transition is a promise about what comes next. A false one costs the reader time and costs the writer trust.",
-    "Think of a road sign that points the wrong way.",
+    "Consider a road sign that points the wrong way.",
     r,
   ),
 ]);

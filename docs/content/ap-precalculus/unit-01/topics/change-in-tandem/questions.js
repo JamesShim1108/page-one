@@ -204,7 +204,7 @@ export const bank = {
         "The domain is the set of input values, {−2, 0, 1, 4}. The range is the set of output values, {−1, 3, 7}.",
       sourceIds: ["ced", "ced-topic-1-1"],
       choiceExplanations: [
-        "This swaps the sets. The input values form the domain and the output values form the range.",
+        "This interchanges the sets. The input values form the domain and the output values form the range.",
         "The input values are −2, 0, 1, 4 and the distinct output values are −1, 3, 7.",
         "f is defined only at the four listed input values, so its domain is not all real numbers.",
         "The range contains every output value, including 7 and −1, not only the repeated value.",
@@ -253,7 +253,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Look at how the changes change, not only at whether the output values increase.",
+        "Consider how the changes change, not only at whether the output values increase.",
     },
     {
       id: "precalculus-1-1-q08",
@@ -262,7 +262,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "construct-representations",
       prompt:
-        "Water is poured at a constant rate into a vase that gets narrower toward the top. The function H gives the height of the water, in centimeters, t seconds after pouring begins, until the vase is full. Which of the following describes the graph of y = H(t)?",
+        "Water is poured at a constant rate into a vase that becomes narrower toward the top. The function H gives the height of the water, in centimeters, t seconds after pouring begins, until the vase is full. Which of the following describes the graph of y = H(t)?",
       choices: [
         "H is increasing, and the graph of H is concave down.",
         "H is decreasing, and the graph of H is concave up.",
@@ -271,10 +271,10 @@ export const bank = {
       ],
       correctAnswer: 3,
       explanation:
-        "The height rises the whole time, so H is increasing. Each second adds the same volume to a narrower part of the vase, so the height rises by more each second. The rate of change of H is increasing, and the graph is concave up.",
+        "The height rises the entire time, so H is increasing. Each second adds the same volume to a narrower part of the vase, so the height rises by more each second. The rate of change of H is increasing, and the graph is concave up.",
       sourceIds: ["ced", "ced-topic-1-1"],
       choiceExplanations: [
-        "Concave down would mean the height rises by less each second, which happens in a vase that gets wider.",
+        "Concave down would mean the height rises by less each second, which occurs in a vase that becomes wider.",
         "Water is being added, so the height is increasing, not decreasing.",
         "A line would need the height to rise by the same amount each second, which needs a vase of constant width.",
         "The height increases, and it increases at an increasing rate as the vase narrows.",
@@ -328,7 +328,7 @@ export const bank = {
       choiceExplanations: [
         "On (0, 3) the graph is concave up, so W is increasing at an increasing rate.",
         "On (3, 6), W is increasing and the graph is concave down, so the rate of change is decreasing.",
-        "On (0, 3) the rate of change is increasing, so the whole interval (0, 6) does not work.",
+        "On (0, 3) the rate of change is increasing, so the entire interval (0, 6) does not work.",
         "On (6, 9), W is decreasing.",
       ],
       nearMissIndex: 0,

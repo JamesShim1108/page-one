@@ -5,7 +5,7 @@ export const bank = build("6.12", [
     "split",
     1,
     "easy",
-    "Which form should you use to split (3x + 1)/((x − 2)(x + 5))?",
+    "Which form is appropriate for the partial fraction decomposition of (3x + 1)/((x − 2)(x + 5))?",
     [
       ["A/(x − 2) + B/(x + 5)", null],
       [
@@ -16,7 +16,7 @@ export const bank = build("6.12", [
       ["(3x)/(x − 2) + 1/(x + 5)", "The top cannot be handed out term by term."],
     ],
     "C",
-    "Each linear factor gets its own fraction with a constant on top.",
+    "Each linear factor has its own fraction with a constant on top.",
     "The degree on top is always one less than the degree of the factor below it.",
   ),
   question(
@@ -57,7 +57,7 @@ export const bank = build("6.12", [
     [
       ["ln|x² − 9| + C", "The top would have to be 2x."],
       ["2 arctan(x/3) + C", "This is the integral of 6/(x² + 9)."],
-      ["ln|x + 3| − ln|x − 3| + C", "A goes with x − 3, and it is +1."],
+      ["ln|x + 3| − ln|x − 3| + C", "A corresponds to x − 3, and it is +1."],
       ["ln|x − 3| − ln|x + 3| + C", null],
     ],
     "C",
@@ -116,7 +116,7 @@ export const bank = build("6.12", [
     ],
     "D",
     "Divide first: 1 + 2/(x² − 1). Then 2/(x² − 1) = 1/(x − 1) − 1/(x + 1).",
-    "Factor x² − 1 before you integrate. Each factor gets its own logarithm.",
+    "Factor x² − 1 before you integrate. Each factor yields its own logarithm.",
   ),
   question(
     "integrate",

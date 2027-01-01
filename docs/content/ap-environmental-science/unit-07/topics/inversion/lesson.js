@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary:
-    "Warm air rises and carries smoke away. Put a lid of warm air on top, and the smoke stays with you.",
+  summary: "How a thermal inversion traps pollutants near the ground.",
   minutes: 5,
   learningGoals: [
     "STB-2.C Describe thermal inversion and its relationship with pollution.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
   quizzes: [
     {
       id: "phys1-4-practice",

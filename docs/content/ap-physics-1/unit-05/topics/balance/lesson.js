@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary:
-    "For a ladder, a bridge, or a mobile to stay still, the torques have to cancel, not only the forces.",
+  summary: "How to analyze systems in rotational equilibrium.",
   minutes: 8,
   learningGoals: [
     "5.5.A Describe the conditions under which a system’s angular velocity stays constant.",

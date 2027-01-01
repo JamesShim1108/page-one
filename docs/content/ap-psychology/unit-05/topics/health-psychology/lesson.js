@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary: "What stress does to the body, and what people do about it.",
+  summary: "How stress affects physical and mental health, and how people cope with it.",
   minutes: 11,
   learningGoals: [
     "5.1.A Explain how health psychology addresses issues of physical health and wellness.",

@@ -17,7 +17,7 @@ export const unit = {
   period: "1491–1607",
   status: "ready",
   description:
-    "Follow Native American societies, European exploration, the Columbian Exchange, and the Spanish empire from 1491 to 1607.",
+    "Examine Native American societies, European exploration, the Columbian Exchange, and the Spanish empire from 1491 to 1607.",
   quizzes: [
     {
       id: "apush-1-practice",

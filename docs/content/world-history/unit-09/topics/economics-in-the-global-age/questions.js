@@ -399,7 +399,7 @@ export const bank = {
         "Reagan's argument is most closely connected to which approach of the 1980s?",
       choices: [
         "Keynesian public spending to end a depression",
-        "Soviet-style central planning of the whole economy",
+        "Soviet-style central planning of the entire economy",
         "Import substitution industrialization behind high tariffs",
         "Free-market policies such as tax cuts and deregulation",
       ],

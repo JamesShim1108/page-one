@@ -112,7 +112,7 @@ export const writingQuizzes = [
             "At the height of the Cold War, communism was the enemy. By joining the two words, the protesters claim that integration is un-American, and the flags that they carry make the same point.",
         },
         alternatives:
-          "A response can also say that the rally takes place at the state capitol, which shows that the protesters wanted the state to resist federal orders.",
+          "A response can also say that the rally occurs at the state capitol, which shows that the protesters wanted the state to resist federal orders.",
         review: review("8.6", "resistance", "The South says no"),
       },
       {
@@ -161,7 +161,7 @@ export const writingQuizzes = [
   leq({
     id: "apush-8-leq-civil-rights",
     unitNumber: 8,
-    headline: "How far did it go?",
+    headline: "The extent of change",
     context:
       "Between 1945 and 1980, activists and political leaders worked to end racial discrimination in the United States.",
     task: "Evaluate the extent to which the civil rights movement changed the lives of African Americans in the period 1945 to 1980.",

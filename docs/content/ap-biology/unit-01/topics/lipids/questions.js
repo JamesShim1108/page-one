@@ -51,7 +51,7 @@ export const bank = build("1.5", [
       ["A double bond between two carbons", null],
       [
         "An extra hydrogen atom at that point",
-        "A double bond means fewer hydrogens and not more.",
+        "A double bond means fewer hydrogens rather than more.",
       ],
     ],
     "D",
@@ -72,7 +72,7 @@ export const bank = build("1.5", [
       ],
       [
         "Attached to proteins on each side",
-        "The tails point toward each other and not at proteins on the surface.",
+        "The tails point toward each other rather than at proteins on the surface.",
       ],
     ],
     "A",
@@ -83,7 +83,7 @@ export const bank = build("1.5", [
     "saturation",
     4,
     "medium",
-    "Which statement best describes the pattern in the table?",
+    "Which of the following statements best describes the pattern in the table?",
     [
       [
         "As the number of carbons increases, the melting point decreases.",
@@ -148,13 +148,13 @@ export const bank = build("1.5", [
     ],
     "D",
     "Steroid hormones help to control growth, metabolism, and homeostasis.",
-    "Phospholipids are building material for membranes and not a fuel.",
+    "Phospholipids are building material for membranes rather than a fuel.",
   ),
   question(
     "phospholipids",
     6,
     "hard",
-    "A student changes the phospholipids in an artificial membrane so that more of the tails are saturated. The temperature stays the same. What is the most likely effect?",
+    "A student changes the phospholipids in an artificial membrane so that more of the tails are saturated. The temperature remains the same. What is the most likely effect?",
     [
       [
         "The membrane becomes more fluid, because the tails have more kinks.",

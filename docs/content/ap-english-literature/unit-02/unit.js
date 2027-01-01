@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 36–45% with Units 5 and 8",
   status: "ready",
   description:
-    "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Learn who is speaking, where a poem turns, and what its comparisons carry.",
+    "Read poems by Shakespeare, Dickinson, Dunbar, Housman, Frost, and Millay. Identify the speaker, locate shifts within a poem, and interpret figurative comparisons.",
   quizzes: [
     {
       id: "lit-2-practice",

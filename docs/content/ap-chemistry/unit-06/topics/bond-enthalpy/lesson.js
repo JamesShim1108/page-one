@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
-  summary:
-    "Breaking bonds costs energy, and forming them pays it back. Add up both sides of the bill.",
+  summary: "How to estimate the enthalpy change of a reaction from bond enthalpies.",
   minutes: 7,
   learningGoals: [
     "6.7.A Calculate the enthalpy change of a reaction based on the average bond energies of bonds broken and formed in the reaction.",

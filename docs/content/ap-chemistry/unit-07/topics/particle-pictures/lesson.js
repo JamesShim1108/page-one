@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.8", {
-  summary: "Count the dots in a box, and you can estimate K.",
+  summary: "How to represent equilibrium systems with particulate diagrams.",
   minutes: 5,
   learningGoals: [
     "7.8.A Represent a system undergoing a reversible reaction with a particulate model.",

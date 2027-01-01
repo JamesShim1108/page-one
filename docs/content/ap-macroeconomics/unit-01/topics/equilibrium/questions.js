@@ -34,14 +34,14 @@ export const bank = build("1.6", [
     "gaps",
     2,
     "easy",
-    "There is a surplus in a market. What will happen to the price if nothing holds it in place?",
+    "There is a surplus in a market. What will happen to the price if it is free to adjust?",
     [
       [
         "It will rise until the surplus is gone.",
         "A higher price would make the surplus larger.",
       ],
       [
-        "It will stay the same, because demand has not changed.",
+        "It will remain the same, because demand has not changed.",
         "Unsold goods give sellers a reason to act.",
       ],
       ["It will fall to zero.", "It stops falling at equilibrium."],
@@ -116,7 +116,7 @@ export const bank = build("1.6", [
     "one",
     2,
     "medium",
-    "The price of coffee rises because of a frost in Brazil. A student writes, “The higher price then reduces demand, so the demand curve shifts left.” What is wrong with this?",
+    "The price of coffee rises because of a frost in Brazil. A student writes, “The higher price then reduces demand, so the demand curve shifts left.” What is the error in this reasoning?",
     [
       [
         "The frost shifts demand and not supply.",
@@ -137,7 +137,7 @@ export const bank = build("1.6", [
     "two",
     3,
     "medium",
-    "In the market for electric cars, demand increases and supply increases at the same time. What can you say for certain?",
+    "In the market for electric cars, demand increases and supply increases at the same time. What can be determined with certainty?",
     [
       ["Both the price and the quantity rise.", "The price could go either way."],
       [
@@ -158,7 +158,7 @@ export const bank = build("1.6", [
     "two",
     3,
     "hard",
-    "The equilibrium price of beef rises, and the equilibrium quantity stays about the same. Which pair of changes could explain this?",
+    "The equilibrium price of beef rises, and the equilibrium quantity remains about the same. Which pair of changes could explain this?",
     [
       ["Demand increased, and supply decreased.", null],
       ["Demand and supply both decreased.", "The quantity would have fallen."],

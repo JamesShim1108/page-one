@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -489,18 +489,18 @@
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that they share the most recent common ancestor, so there has been the least time for differences to build up."
+        "guidance": "Earn the point for stating that they share the most recent common ancestor, so there has been the least time for differences to accumulate."
       }
     ],
-    "modelResponse": "(a) A node represents the most recent common ancestor of the lineages that split there.\n\n(b) Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. So Y and Z had a common ancestor that lizard X did not share.\n\n(c) Lizards Y and Z.\n\n(d) Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to build up.",
+    "modelResponse": "(a) A node represents the most recent common ancestor of the lineages that split there.\n\n(b) Lizard X. All three lizards have a throat fan, but only Y and Z have toe pads. Therefore, Y and Z had a common ancestor that lizard X did not share.\n\n(c) Lizards Y and Z.\n\n(d) Y and Z share the most recent common ancestor. Their lineages have been separate for the shortest time, so fewer mutations have had time to accumulate.",
     "alternateModel": "In (b), you may draw the cladogram, but the explanation still has to name a shared trait.",
     "commonErrors": [
-      "Saying that X branched off first because it is listed first.",
+      "Stating that X branched off first because it is listed first.",
       "Explaining (d) by looks. The question is about time since a common ancestor.",
       "Calling the blue tail a shared derived trait. Only one species has it, so it does not help to group them."
     ],
     "title": "Three lizards and a gecko",
-    "headline": "Build a cladogram from a table, and use it to make a prediction.",
+    "headline": "Construct a cladogram from a table, and use it to make a prediction.",
     "prompt": "A biologist compares three species of lizard with a gecko, which is the outgroup. A plus sign means that the species has a derived trait. (The species and the traits are made up for practice.)"
   }
 }

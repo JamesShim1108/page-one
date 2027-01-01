@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.8", {
-  summary: "How to find the acid, the base, and their partners in a proton transfer.",
+  summary:
+    "How to identify acids, bases, and conjugate pairs in a proton-transfer reaction.",
   minutes: 9,
   learningGoals: [
     "4.8.A Identify species as Brønsted-Lowry acids, bases, and/or conjugate acid-base pairs, based on proton transfer.",

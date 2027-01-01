@@ -1,7 +1,8 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
-  summary: "Split one atom, and it sets free the particles that split the next.",
+  summary:
+    "How nuclear fission generates electricity, and the risks of accidents and radioactive waste.",
   minutes: 8,
   learningGoals: [
     "ENG-3.G Describe the use of nuclear energy in power generation.",

@@ -20,13 +20,13 @@ export const bank = build("4.1", [
     "the-sentence",
     4,
     "easy",
-    "The temperature of a cup of coffee is C(t) degrees Celsius, t minutes after it is poured. If C′(5) = −3, which statement is the best interpretation?",
+    "The temperature of a cup of coffee is C(t) degrees Celsius, t minutes after it is poured. If C′(5) = −3, which of the following statements is the best interpretation?",
     [
       ["At t = 5, the coffee’s temperature is −3°C.", "This would be C(5) = −3."],
       ["At t = 5, the temperature is falling at 3°C per minute.", null],
       [
         "From t = 0 to t = 5, the temperature fell by 3°C.",
-        "This describes a change over an interval and not a rate at an instant.",
+        "This describes a change over an interval rather than a rate at an instant.",
       ],
       [
         "At t = 5, the temperature is falling at −3°C per minute.",
@@ -84,7 +84,7 @@ export const bank = build("4.1", [
     [
       [
         "Miles per gallon, per hour",
-        "The input is a speed, in miles per hour, and not a time.",
+        "The input is a speed, in miles per hour, not a time.",
       ],
       ["Miles per gallon, per mile per hour", null],
       [
@@ -119,7 +119,7 @@ export const bank = build("4.1", [
     "the-sentence",
     3,
     "hard",
-    "The cost of making x meters of cable is C(x) dollars, and C′(100) = 4.2. Which conclusion does this support?",
+    "The cost of making x meters of cable is C(x) dollars, and C′(100) = 4.2. Which of the following conclusions does this support?",
     [
       ["It costs $4.20 to make 100 meters of cable.", "This would be C(100) = 4.2."],
       [

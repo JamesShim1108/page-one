@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
-  summary:
-    "Before the state can take away your freedom, it has to play fair at every step.",
+  summary: "How due process protects the rights of the accused.",
   minutes: 7,
   learningGoals: [
     "3.8.A Explain the extent to which the government is limited by procedural due process from infringing upon individual rights.",

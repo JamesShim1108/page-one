@@ -34,7 +34,7 @@ export const bank = build("2.6", [
     ],
     "A",
     "It measures the gain of buyers in dollars.",
-    "Think of a buyer who smiles at a price tag.",
+    "Consider a buyer who smiles at a price tag.",
   ),
   question(
     "find",
@@ -80,7 +80,7 @@ export const bank = build("2.6", [
       ["$108", "Take half of the rectangle."],
     ],
     "D",
-    "The whole triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
+    "The entire triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
     "Add the two triangles, or find one large one.",
     mugs,
   ),
@@ -111,10 +111,10 @@ export const bank = build("2.6", [
     "medium",
     "Only 4 mugs are made. What is true of the fifth mug?",
     [
-      ["It would cost more than it is worth.", "Look at both curves at 5."],
+      ["It would cost more than it is worth.", "Consider both curves at 5."],
       ["It would be worth $10 to a buyer and cost $7.", null],
       ["It would lower total surplus.", "It would add to it."],
-      ["It would be worth exactly what it costs.", "This happens at the sixth mug."],
+      ["It would be worth exactly what it costs.", "This occurs at the sixth mug."],
     ],
     "A",
     "At 5, demand is 20 − 10 = $10, and supply is 2 + 5 = $7, so making it would add $3 of surplus.",
@@ -127,7 +127,7 @@ export const bank = build("2.6", [
     "medium",
     "The price is $30. What is the producer surplus?",
     [
-      ["$20", "This leaves out the second seller."],
+      ["$20", "This omits the second seller."],
       ["$60", "This is what three sellers would accept in total."],
       ["$30", null],
       ["$90", "This is what three sellers receive."],
@@ -145,7 +145,7 @@ export const bank = build("2.6", [
     [
       ["It falls by $20, because the good is worth less than it costs.", null],
       [
-        "It stays the same, because one side’s gain is the other’s loss.",
+        "It remains the same, because one side’s gain is the other’s loss.",
         "The gain and the loss are not equal here.",
       ],
       [

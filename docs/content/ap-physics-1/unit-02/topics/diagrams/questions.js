@@ -5,7 +5,7 @@ export const bank = build("2.2", [
     "forces",
     3,
     "easy",
-    "A ball is moving up through the air after it has left your hand. Ignore air resistance. Which forces act on the ball?",
+    "A ball is moving up through the air after it has left a student’s hand. Air resistance is negligible. Which forces act on the ball?",
     [
       [
         "Gravity and the force of the throw",
@@ -110,7 +110,7 @@ export const bank = build("2.2", [
       ],
       [
         "Magnetic forces that act only between metals",
-        "Wood and rubber exert contact forces too.",
+        "Wood and rubber exert contact forces as well.",
       ],
       ["Electric forces between the atoms of the two surfaces", null],
     ],
@@ -166,11 +166,11 @@ export const bank = build("2.2", [
       ["17 N, and it makes the normal force smaller", null],
       [
         "17 N, and it makes the normal force larger",
-        "The size is right. An upward pull takes over some of the floor’s job.",
+        "The size is correct. An upward pull takes over some of the floor’s job.",
       ],
       [
         "10 N, and it makes the normal force smaller",
-        "The effect is right, but 20 cos 60° = 10 N is the horizontal part.",
+        "The effect is correct, but 20 cos 60° = 10 N is the horizontal part.",
       ],
       [
         "10 N, and it makes the normal force larger",

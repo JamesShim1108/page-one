@@ -323,7 +323,7 @@ export const bank = {
       choiceExplanations: [
         "The Qing government did not ask for exclusion.",
         "Exclusion came after the Central Pacific Railroad was finished.",
-        "The law was passed by Congress and not tied to a treaty with Britain.",
+        "The law was passed by Congress rather than tied to a treaty with Britain.",
         "The passage links the law to the economic depression of the 1870s and anti-Chinese violence.",
       ],
       nearMissIndex: 0,

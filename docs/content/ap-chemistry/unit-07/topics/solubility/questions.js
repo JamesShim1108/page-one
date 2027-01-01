@@ -10,7 +10,7 @@ export const bank = build("7.11", [
       ["[Pb²⁺][Cl⁻]", "Two Cl⁻ form, so the exponent is 2."],
       ["[Pb²⁺][Cl⁻]²", null],
       ["[Pb²⁺]²[Cl⁻]", "The exponent belongs to Cl⁻."],
-      ["[Pb²⁺][Cl⁻]²/[PbCl₂]", "The solid is left out."],
+      ["[Pb²⁺][Cl⁻]²/[PbCl₂]", "The solid is excluded."],
     ],
     "A",
     "PbCl₂(s) ⇌ Pb²⁺ + 2 Cl⁻.",
@@ -97,7 +97,7 @@ export const bank = build("7.11", [
     "medium",
     "The Ksp of Mg(OH)₂ is 4.0 × 10⁻¹². What is its molar solubility?",
     [
-      ["2.0 × 10⁻⁶ M", "Use 4s³ and not s²."],
+      ["2.0 × 10⁻⁶ M", "Use 4s³ rather than s²."],
       ["1.6 × 10⁻⁴ M", "Divide Ksp by 4 before you take the cube root."],
       ["1.0 × 10⁻⁴ M", null],
       ["2.0 × 10⁻⁴ M", "This is [OH⁻], which is 2s."],
@@ -113,8 +113,8 @@ export const bank = build("7.11", [
     "50. mL of 0.0020 M Pb(NO₃)₂ is mixed with 50. mL of 0.0020 M KI. Ksp of PbI₂ is 1 × 10⁻⁸. Does a precipitate form?",
     [
       ["No, because Q = 1 × 10⁻⁹ is smaller than Ksp", null],
-      ["Yes, because PbI₂ is insoluble", "A small amount can stay dissolved."],
-      ["No, because K⁺ and NO₃⁻ are spectators", "Look at Pb²⁺ and I⁻."],
+      ["Yes, because PbI₂ is insoluble", "A small amount can remain dissolved."],
+      ["No, because K⁺ and NO₃⁻ are spectators", "Consider Pb²⁺ and I⁻."],
       [
         "Yes, because Q = 8 × 10⁻⁹ is larger than Ksp",
         "The volume doubles, so each concentration is halved.",

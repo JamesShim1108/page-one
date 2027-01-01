@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -221,7 +221,7 @@
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "What a statistical study is, and what makes a question worth asking of data."
+      "summary": "How statistical questions guide the collection and analysis of data."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Graphical Representations for One Categorical Variable",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Bar charts and pie charts, and the small choices that make one honest or misleading."
+    "summary": "How to represent categorical data with graphs, and how to recognize misleading displays."
   },
   "framework": null,
-  "contentRevision": "cf7894a361250b9e",
+  "contentRevision": "696dc253961c0ef9",
   "questions": [
     {
       "id": "stats-1-4-q01",
@@ -279,7 +279,7 @@
         "Eye colors have no median or quartiles."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Name the kind of variable before you choose the graph.",
+      "distinguisher": "Name the type of variable before you choose the graph.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -297,7 +297,7 @@
       "choices": [
         "So that the height of each bar matches its value",
         "So that all of the bars end up with the same height",
-        "So that the categories are in the right order",
+        "So that the categories are in the correct order",
         "So that the bars can touch one another"
       ],
       "correctAnswer": 0,
@@ -309,7 +309,7 @@
         "Bars for categories have gaps."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think about what the length of a bar is supposed to mean.",
+      "distinguisher": "Consider what the length of a bar is supposed to mean.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -333,8 +333,8 @@
       "correctAnswer": 3,
       "explanation": "90 ÷ 360 is one-fourth, and one-fourth of 500 is 125.",
       "choiceExplanations": [
-        "This is the angle and not the count.",
-        "Divide 90 by 360, and not by 100.",
+        "This is the angle rather than the count.",
+        "Divide 90 by 360, not by 100.",
         "This would be half of the circle.",
         "90 ÷ 360 is one-fourth, and one-fourth of 500 is 125."
       ],
@@ -361,15 +361,15 @@
         "A pie chart cannot show percents."
       ],
       "correctAnswer": 1,
-      "explanation": "The percents would add up to more than 100, so they are not parts of one whole.",
+      "explanation": "The percents would total more than 100, so they are not parts of one whole.",
       "choiceExplanations": [
         "The apps are categories.",
-        "The percents would add up to more than 100, so they are not parts of one whole.",
+        "The percents would total more than 100, so they are not parts of one whole.",
         "The number of people is not given, and it is not the problem.",
         "It can, when the parts make one whole."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look at “Choose all that apply.”",
+      "distinguisher": "Consider “Choose all that apply.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -386,16 +386,16 @@
       "prompt": "A bar chart shows favorite colors, with the bars from tallest on the left to shortest on the right. A student writes, “The distribution is skewed right.” What is the best correction?",
       "choices": [
         "The distribution is skewed left, because the tall bars are on the left.",
-        "The distribution is symmetric, because the bars get shorter evenly.",
+        "The distribution is symmetric, because the bars become shorter evenly.",
         "Shape does not apply, because the categories could be put in any order.",
         "Shape does not apply until the bars are drawn so that they touch."
       ],
       "correctAnswer": 2,
-      "explanation": "Color is categorical, so the order of the bars is a choice and not a feature of the data.",
+      "explanation": "Color is categorical, so the order of the bars is a choice rather than a feature of the data.",
       "choiceExplanations": [
         "Skew does not apply here at all.",
         "Symmetry does not apply either.",
-        "Color is categorical, so the order of the bars is a choice and not a feature of the data.",
+        "Color is categorical, so the order of the bars is a choice rather than a feature of the data.",
         "Touching bars would not make color a number."
       ],
       "nearMissIndex": 0,
@@ -484,10 +484,10 @@
         "They can.",
         "This is not a reason to choose them.",
         "With 200 students against 120, ninth grade would have a taller bar for counts in every category.",
-        "Each column adds up to 1, so each student chose one."
+        "Each column totals 1, so each student chose one."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think about what would happen to the bars if both grades liked the same pets equally.",
+      "distinguisher": "Consider what would happen to the bars if both grades liked the same pets equally.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -529,7 +529,7 @@
       "concept": "honest-graphs",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "An ad uses two pictures of coffee cups to show sales of 100 and 200. The second cup is twice as tall and twice as wide as the first. What is wrong?",
+      "prompt": "An ad uses two pictures of coffee cups to show sales of 100 and 200. The second cup is twice as tall and twice as wide as the first. What is the error?",
       "choices": [
         "The second cup covers four times the area, so sales look four times as large.",
         "The second cup should be four times as tall, because sales doubled.",
@@ -542,7 +542,7 @@
         "Doubling the height and the width multiplies the area by 4, and the eye compares areas.",
         "This would exaggerate even more.",
         "Then the picture would not show any difference.",
-        "The ad is about sales."
+        "The ad concerns sales."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Work out the area and not only the height.",

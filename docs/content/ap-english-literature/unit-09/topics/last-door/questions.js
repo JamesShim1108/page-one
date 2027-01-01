@@ -22,7 +22,7 @@ export const bank = build("9.3", [
     ],
     "A",
     "Most plots end by settling the question that they began with. Some of them refuse to.",
-    "Think of the verb “resolve.” What happens to a problem when it is resolved?",
+    "Consider the verb “resolve.” What happens to a problem when it is resolved?",
   ),
   question(
     "resolve",
@@ -197,7 +197,7 @@ export const bank = build("9.3", [
       ],
     ],
     "B",
-    "An ending tells us what the conflict was about. If you change the last minute, you change the question that the play has been asking.",
+    "An ending indicates what the conflict was about. If you change the last minute, you change the question that the play has been asking.",
     "What would the audience go home thinking about?",
   ),
   question(
@@ -244,7 +244,7 @@ export const bank = build("9.3", [
       ],
       [
         "The ending of the play was very shocking to people who lived in the nineteenth century.",
-        "This is about history and leads away from the text.",
+        "This concerns history and leads away from the text.",
       ],
       [
         "The door is the only thing in the last scene that says exactly what it means.",

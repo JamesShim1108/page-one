@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("6.2", {
   summary:
-    "How to make sources serve your argument, and what to do when one of them proves you wrong.",
+    "How to synthesize sources, and how to revise a thesis in response to new evidence.",
   minutes: 10,
   learningGoals: [
     "4.A (CLE-1) Select and combine relevant material from several sources as part of your own argument.",

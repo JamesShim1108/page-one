@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary: "One country can be better at making everything and still gain from trade.",
+  summary: "How to determine comparative advantage and calculate the gains from trade.",
   minutes: 11,
   learningGoals: [
     "MKT-1.A Define absolute and comparative advantage, and find each one from a table or a graph.",

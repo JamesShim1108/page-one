@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
-  summary: "Pipes and wires are dull until you ask which neighborhoods have them.",
+  summary:
+    "How the location and quality of infrastructure affect the development of cities.",
   minutes: 5,
   learningGoals: [
     "IMP-6.B Explain how a city’s infrastructure relates to local politics, society, and the environment.",
@@ -25,7 +26,7 @@ export const lesson = build("6.7", {
       [
         "Land near a new station or highway exit becomes more valuable. Shops, offices, and apartments follow. In 1950, few people had a reason to go to the farmland west of Washington. Then came an interstate highway and an airport, and an edge city grew there.",
         table(
-          "Three areas of one city (made up for practice)",
+          "Three areas of one city (hypothetical data)",
           ["Area", "Buses per hour", "Adults with a job", "Typical income"],
           [
             ["North", "12", "78%", "$61,000"],

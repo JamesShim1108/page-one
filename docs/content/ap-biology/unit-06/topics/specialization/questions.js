@@ -17,7 +17,7 @@ export const bank = build("6.6", [
     "same",
     1,
     "easy",
-    "Why do a nerve cell and a skin cell from one person look so different?",
+    "Why do a nerve cell and a skin cell from the same person differ so greatly in structure?",
     [
       [
         "They have different genes.",
@@ -28,7 +28,7 @@ export const bank = build("6.6", [
       ["They have different numbers of chromosomes.", "Both have 46."],
     ],
     "D",
-    "Each kind of cell turns on its own set of genes, and so makes its own set of proteins.",
+    "Each type of cell turns on its own set of genes, and so makes its own set of proteins.",
     "The DNA is the same. What is done with it is not.",
   ),
   question(
@@ -54,7 +54,7 @@ export const bank = build("6.6", [
     [
       ["Before or after the gene, and even far away", null],
       [
-        "Only right next to the start codon of a gene",
+        "Only directly adjacent to the start codon of a gene",
         "It can be a long way from the gene.",
       ],
       ["On the tRNA", "It is not RNA."],
@@ -70,7 +70,7 @@ export const bank = build("6.6", [
     "medium",
     "A small RNA pairs with an mRNA in the cytoplasm. What is the most likely effect?",
     [
-      ["More of the protein is made.", "The mRNA is blocked and not helped."],
+      ["More of the protein is made.", "The mRNA is blocked rather than helped."],
       ["The gene is copied.", "The DNA is not involved."],
       ["The mRNA is not translated.", null],
       ["The mRNA becomes DNA.", "This would take reverse transcriptase."],
@@ -85,8 +85,8 @@ export const bank = build("6.6", [
     "medium",
     "Which gene in the table is most likely to code for an enzyme of glycolysis?",
     [
-      ["Gene 1", "This is on only in one kind of cell."],
-      ["Gene 2", "This is on only in one kind of cell."],
+      ["Gene 1", "This is on only in one type of cell."],
+      ["Gene 2", "This is on only in one type of cell."],
       ["None of them", "One gene is expressed in all three."],
       ["Gene 3", null],
     ],
@@ -126,17 +126,20 @@ export const bank = build("6.6", [
       ],
       ["All genes are turned on at the same time.", "The chain sets up a sequence."],
       ["Genes are turned on one after another, in order.", null],
-      ["The cells stop dividing at once.", "Nothing here says so."],
+      [
+        "The cells stop dividing at once.",
+        "The cascade described turns genes on; nothing indicates that division stops.",
+      ],
     ],
     "A",
     "A chain of transcription factors lets development go step by step.",
-    "Think of falling dominoes.",
+    "Consider falling dominoes.",
   ),
   question(
     "factors",
     6,
     "hard",
-    "A gene is normally expressed in the limbs and in the jaw of a fish. A mutation removes one enhancer, and the gene is no longer expressed in the limbs, though it is still expressed in the jaw. What does this show?",
+    "A gene is normally expressed in the limbs and in the jaw of a fish. A mutation removes one enhancer, and the gene is no longer expressed in the limbs, though it is still expressed in the jaw. What does this demonstrate?",
     [
       ["Different enhancers control the gene in different places.", null],
       [
@@ -175,7 +178,7 @@ export const bank = build("6.6", [
     "same",
     6,
     "hard",
-    "The nucleus of a frog’s intestinal cell is put into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this show?",
+    "The nucleus of a frog’s intestinal cell is transferred into an egg whose own nucleus has been removed. The egg grows into a tadpole. What does this demonstrate?",
     [
       ["The intestinal cell had lost most of its genes.", "A tadpole needs all of them."],
       [
@@ -189,7 +192,7 @@ export const bank = build("6.6", [
       ["A specialized cell still has a full set of genes.", null],
     ],
     "A",
-    "The nucleus had everything needed for a whole animal. Genes had been switched off and not thrown away.",
+    "The nucleus had everything needed for a whole animal. Genes had been switched off rather than discarded.",
     "What would a tadpole need that an intestinal cell does not use?",
   ),
 ]);

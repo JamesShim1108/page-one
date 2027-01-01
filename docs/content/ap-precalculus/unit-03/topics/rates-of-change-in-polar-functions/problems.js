@@ -205,7 +205,7 @@ export const problems = [
           ),
         ],
         solution: [
-          `r = 0 when ${fn} θ = ${s > 0 ? "−1/2" : "1/2"}, which happens at θ = ${piText(zero)} in this interval.`,
+          `r = 0 when ${fn} θ = ${s > 0 ? "−1/2" : "1/2"}, which occurs at θ = ${piText(zero)} in this interval.`,
           `On ${piText(decreasing[0])} < θ < ${piText(decreasing[1])}, r is ${decreasing[0] === lo ? (firstPositive ? "positive" : "negative") : firstPositive ? "negative" : "positive"} and ${rTrend}, so the distance is decreasing.`,
           `On ${piText(increasing[0])} < θ < ${piText(increasing[1])}, r is ${increasing[0] === lo ? (firstPositive ? "positive" : "negative") : firstPositive ? "negative" : "positive"} and ${rTrend}, so the distance is increasing.`,
         ],
@@ -369,7 +369,7 @@ export const problems = [
         ),
         solution: runs.map(
           (run) =>
-            `On ${piText(run.from)} < θ < ${piText(run.to)}, the graph is ${run.positive ? "above" : "below"} the θ-axis, so r is ${run.positive ? "positive" : "negative"}, and it is ${run.rTrend}. So the distance is ${run.trend}.`,
+            `On ${piText(run.from)} < θ < ${piText(run.to)}, the graph is ${run.positive ? "above" : "below"} the θ-axis, so r is ${run.positive ? "positive" : "negative"}, and it is ${run.rTrend}. Therefore, the distance is ${run.trend}.`,
         ),
         data: { k, fn, runs },
       });

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 6–8%",
   status: "ready",
   description:
-    "See why variety helps living things recover, what ecosystems do for people, and how communities change and rebuild.",
+    "Examine how biodiversity supports resilience, what services ecosystems provide, and how communities change through succession.",
   quizzes: [
     {
       id: "apes-2-practice",

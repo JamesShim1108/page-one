@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.10", {
-  summary:
-    "A battery dies when its reaction reaches equilibrium. On the way there, its voltage tells you how far it still has to go.",
+  summary: "How concentration affects cell potential under nonstandard conditions.",
   minutes: 8,
   learningGoals: [
     "9.10.A Explain the relationship between deviations from standard cell conditions and changes in the cell potential.",

@@ -16,7 +16,7 @@ export const bank = build("2.6", [
     "two",
     1,
     "easy",
-    "Nominal GDP rises by 5%, and output does not change. What must have happened?",
+    "Nominal GDP rises by 5%, and output does not change. What must have occurred?",
     [
       ["The population grew by 5%.", "Population does not enter nominal GDP."],
       ["Prices rose by 5%.", null],
@@ -55,7 +55,10 @@ export const bank = build("2.6", [
     "Nominal GDP is $900 billion, and the GDP deflator is 150. What is real GDP?",
     [
       ["$600 billion", null],
-      ["$750 billion", "This subtracts 150. The deflator is an index and not an amount."],
+      [
+        "$750 billion",
+        "This subtracts 150. The deflator is an index rather than an amount.",
+      ],
       ["$450 billion", "This is half of nominal GDP."],
       ["$1,350 billion", "This multiplies by 1.5. Divide."],
     ],
@@ -117,7 +120,7 @@ export const bank = build("2.6", [
     "How is the GDP deflator different from the CPI?",
     [
       ["It covers only what consumers buy.", "This describes the CPI."],
-      ["It leaves out the prices of services.", "Services are a large part of GDP."],
+      ["It omits the prices of services.", "Services are a large part of GDP."],
       ["It covers all goods and services that the country makes.", null],
       ["It is not an index number.", "It is an index, with a base year of 100."],
     ],
@@ -129,10 +132,13 @@ export const bank = build("2.6", [
     "growth",
     2,
     "hard",
-    "In 1990, a country’s nominal GDP was smaller than its real GDP, measured in 2017 prices. What does this show?",
+    "In 1990, a country’s nominal GDP was smaller than its real GDP, measured in 2017 prices. What does this demonstrate?",
     [
       ["Prices were lower in 1990 than in 2017.", null],
-      ["There was a recession in 1990.", "Nothing here shows a change in output."],
+      [
+        "There was a recession in 1990.",
+        "The information provided does not show a change in output.",
+      ],
       [
         "Real GDP in 1990 was calculated wrongly.",
         "This is normal for a year before the base year.",

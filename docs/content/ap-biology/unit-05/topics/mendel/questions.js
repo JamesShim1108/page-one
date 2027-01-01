@@ -72,7 +72,7 @@ export const bank = build("5.3", [
     "pea",
     3,
     "medium",
-    "A gardener has a pea plant with purple flowers and wants to know whether it is PP or Pp. Which cross would tell her most clearly?",
+    "A gardener has a pea plant with purple flowers and wants to know whether it is PP or Pp. Which cross would provide the clearest answer?",
     [
       [
         "Cross it with a PP plant.",
@@ -102,7 +102,7 @@ export const bank = build("5.3", [
       ["Y-linked", "A daughter has the trait, and daughters have no Y chromosome."],
       [
         "X-linked recessive",
-        "The daughter who has it would need a father who has it too.",
+        "The daughter who has it would need a father who has it as well.",
       ],
       ["Autosomal recessive", null],
     ],
@@ -158,7 +158,7 @@ export const bank = build("5.3", [
       ["2.67", null],
       ["20", "Square each difference, and divide by the expected number."],
       ["0.67", "This is only the first term. Add the second."],
-      ["4.29", "Divide by the expected numbers and not the observed ones."],
+      ["4.29", "Divide by the expected numbers rather than the observed ones."],
     ],
     "B",
     "(140 − 150)² ÷ 150 = 0.67, and (60 − 50)² ÷ 50 = 2.00. Together, they make 2.67.",
@@ -169,7 +169,7 @@ export const bank = build("5.3", [
     "chi",
     5,
     "hard",
-    "Chi-square for these data is 2.67. With 1 degree of freedom, the critical value at p = 0.05 is 3.84. What should you conclude?",
+    "Chi-square for these data is 2.67. With 1 degree of freedom, the critical value at p = 0.05 is 3.84. What should be concluded?",
     [
       [
         "Reject the hypothesis, because 2.67 is not 0",
@@ -187,7 +187,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "2.67 is less than 3.84, so a difference of this size could easily happen by chance.",
-    "Is the number bigger or smaller than the critical value?",
+    "Is the number larger or smaller than the critical value?",
     peas,
   ),
   question(
@@ -209,6 +209,6 @@ export const bank = build("5.3", [
     ],
     "A",
     "The two traits always go together, in a ratio of 3 to 1, as one gene would. The alleles are passed on as a unit.",
-    "You expected four kinds of offspring. What would make two of them disappear?",
+    "You expected four types of offspring. What would make two of them disappear?",
   ),
 ]);

@@ -10,7 +10,7 @@ export const bank = build("8.1", [
       ["0.011 kg/m³", "This multiplies the mass by the volume."],
       ["2,700 kg/m³", null],
       ["270 kg/m³", "Check the decimal point: 5.4 ÷ 0.0020."],
-      ["370 kg/m³", "This divides the wrong way and misplaces the decimal point."],
+      ["370 kg/m³", "This inverts the division and misplaces the decimal point."],
     ],
     "A",
     "ρ = m/V = 5.4/0.0020 = 2,700 kg/m³, which fits aluminum.",
@@ -20,15 +20,15 @@ export const bank = build("8.1", [
     "density",
     3,
     "easy",
-    "You pour half of the water out of a bottle. What happens to the density of the water that is left?",
+    "Half of the water in a bottle is poured out. What happens to the density of the remaining water?",
     [
       ["It falls to half.", "The volume falls to half as well."],
-      ["It doubles.", "Both the mass and the volume get smaller by the same factor."],
+      ["It doubles.", "Both the mass and the volume become smaller by the same factor."],
       [
         "It depends on the shape of the bottle.",
         "Density is mass per volume, whatever the shape.",
       ],
-      ["It stays the same.", null],
+      ["It remains the same.", null],
     ],
     "B",
     "Half of the mass in half of the volume gives the same ratio.",
@@ -47,7 +47,7 @@ export const bank = build("8.1", [
       ],
       [
         "The particles of a liquid are softer than those of a solid.",
-        "The particles are the same kind of atoms and molecules.",
+        "The particles are the same type of atoms and molecules.",
       ],
       [
         "The particles of a liquid are much farther apart than those of a solid.",
@@ -62,11 +62,11 @@ export const bank = build("8.1", [
     "ideal",
     3,
     "medium",
-    "Which statement describes an ideal fluid?",
+    "Which of the following statements describes an ideal fluid?",
     [
       [
         "It can be compressed, and it flows without friction.",
-        "The second part is right. An ideal fluid cannot be compressed.",
+        "The second part is correct. An ideal fluid cannot be compressed.",
       ],
       [
         "It cannot be compressed, and it is very sticky.",
@@ -113,7 +113,7 @@ export const bank = build("8.1", [
     ],
     "A",
     "Liquids and gases are fluids.",
-    "Look for a solid in each list.",
+    "Identify a solid in each list.",
   ),
   question(
     "density",
@@ -165,7 +165,7 @@ export const bank = build("8.1", [
     "density",
     2,
     "hard",
-    "You mix 1 liter of a liquid with a density of 800 kg/m³ with 3 liters of a liquid with a density of 1,000 kg/m³. The volumes add. What is the density of the mixture?",
+    "One liter of a liquid with a density of 800 kg/m³ is mixed with 3 liters of a liquid with a density of 1,000 kg/m³. Assume that the volumes are additive. What is the density of the mixture?",
     [
       ["950 kg/m³", null],
       ["1,800 kg/m³", "This adds the densities."],

@@ -8,12 +8,12 @@ export const course = {
   title: "AP English Language and Composition",
   shortTitle: "AP English Language",
   description:
-    "Read real arguments, see how they work on an audience, and write your own.",
+    "Analyze published arguments, examine how they influence an audience, and compose arguments of your own.",
   status: "ready",
   period: "Reading and writing arguments",
   subject: "English",
   sourceReview: "ced_review",
   order: 14,
   previewDescription:
-    "Learn to read a speech, a letter, or an essay the way that a writer does.",
+    "Learn to analyze speeches, letters, and essays with attention to a writer’s rhetorical choices.",
 };

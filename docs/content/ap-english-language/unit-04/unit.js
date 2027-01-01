@@ -12,7 +12,7 @@ export const unit = {
   period: "Openings, endings, and comparisons",
   status: "ready",
   description:
-    "Read how Du Bois, Thoreau, Twain, and Chesterton open, close, compare, and define, and use the same methods in your own essays.",
+    "Read how Du Bois, Thoreau, Twain, and Chesterton introduce, conclude, compare, and define, and apply the same methods in your own essays.",
   quizzes: [
     {
       id: "lang-4-practice",

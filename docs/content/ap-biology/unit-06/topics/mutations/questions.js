@@ -28,7 +28,7 @@ export const bank = build("6.7", [
     "types",
     1,
     "easy",
-    "One base in a gene is replaced by another, but the amino acid stays the same. What kind of mutation is it?",
+    "One base in a gene is replaced by another, but the amino acid remains the same. What type of mutation is it?",
     [
       ["Frameshift", "This comes from adding or losing bases."],
       ["Silent", null],
@@ -80,13 +80,13 @@ export const bank = build("6.7", [
     [
       [
         "It makes the gene too short to be transcribed.",
-        "One base makes hardly any difference to the length.",
+        "One base makes almost no difference to the length.",
       ],
       ["It always creates a start codon.", "It might or might not."],
       ["Every codon after it is read differently.", null],
       [
         "It changes the genetic code of the cell.",
-        "The code stays the same. The message has changed.",
+        "The code remains the same. The message has changed.",
       ],
     ],
     "A",
@@ -97,7 +97,7 @@ export const bank = build("6.7", [
     "effects",
     1,
     "medium",
-    "Which statement about the dark allele do the data support?",
+    "Which of the following statements about the dark allele do the data support?",
     [
       [
         "It is harmful wherever the mice live.",
@@ -126,7 +126,10 @@ export const bank = build("6.7", [
         "This would not change the number of chromosomes.",
       ],
       ["A gamete that was made without halving the chromosomes", null],
-      ["Methyl groups added to its DNA", "This changes expression and not the number."],
+      [
+        "Methyl groups added to its DNA",
+        "This changes expression rather than the number.",
+      ],
       [
         "Crossing over in prophase I",
         "This trades pieces and keeps the number the same.",
@@ -140,7 +143,7 @@ export const bank = build("6.7", [
     "share",
     6,
     "medium",
-    "Bacteria that can be killed by an antibiotic are grown with dead bacteria that had been resistant to it. Some of the living ones become resistant. What probably happened?",
+    "Bacteria that can be killed by an antibiotic are grown with dead bacteria that had been resistant to it. Some of the living ones become resistant. What most likely happened?",
     [
       ["The dead bacteria came back to life.", "Dead cells do not recover."],
       [
@@ -177,7 +180,7 @@ export const bank = build("6.7", [
     "effects",
     6,
     "hard",
-    "A mutation takes place in a skin cell of an adult. Why is it not passed on to that person’s children?",
+    "A mutation occurs in a skin cell of an adult. Why is it not passed on to that person’s children?",
     [
       ["Skin cells repair all of their mutations.", "Some mutations are not repaired."],
       ["The children do not come from skin cells.", null],
@@ -196,10 +199,7 @@ export const bank = build("6.7", [
     [
       ["It has no genetic material of its own.", "It has genes from both strains."],
       ["Viruses do not change once they leave an animal.", "They go on changing."],
-      [
-        "It has to copy human DNA.",
-        "It uses the cell’s machinery to copy its own genes.",
-      ],
+      ["It must copy human DNA.", "It uses the cell’s machinery to copy its own genes."],
       ["Few people have immune cells that recognize it.", null],
     ],
     "A",

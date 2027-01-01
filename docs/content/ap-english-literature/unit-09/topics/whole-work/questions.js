@@ -8,19 +8,22 @@ export const bank = build("9.5", [
     "event",
     7,
     "easy",
-    "The third essay often asks you to connect one part of a work to “the work as a whole.” What does this mean?",
+    "The literary argument question often asks students to connect one part of a work to “the work as a whole.” What does this mean?",
     [
       [
-        "You should tell the whole of the story, so that nothing will be left out.",
+        "Students should tell the whole of the story, so that nothing will be left out.",
         "This would be a summary.",
       ],
-      ["You should say how the part helps the entire work to mean what it means.", null],
       [
-        "You should write about every one of the characters at least once.",
+        "Students should say how the part helps the entire work to mean what it means.",
+        null,
+      ],
+      [
+        "Students should write about every one of the characters at least once.",
         "This would leave no time for ideas.",
       ],
       [
-        "You should give the number of chapters or acts that the work contains.",
+        "Students should give the number of chapters or acts that the work contains.",
         "This is a fact with no use here.",
       ],
     ],
@@ -32,7 +35,7 @@ export const bank = build("9.5", [
     "event",
     7,
     "easy",
-    "Which kind of scene is usually the most useful in this essay?",
+    "Which type of scene is usually the most useful in this essay?",
     [
       [
         "a scene that you find easy, because nothing much happens in it",
@@ -50,28 +53,28 @@ export const bank = build("9.5", [
     ],
     "C",
     "At a turning point, values collide, and what the characters do shows what they care about most.",
-    "Think of a door that shuts.",
+    "Consider a door that shuts.",
   ),
   question(
     "timing",
     7,
     "easy",
-    "You have forty minutes for the third essay. What is the best use of the first five?",
+    "A student has forty minutes for the literary argument essay. What is the best use of the first five minutes?",
     [
       [
         "to choose the work, write a one-sentence claim, and list three or four scenes",
         null,
       ],
       [
-        "to write the introduction as quickly as you can, before you have time to worry",
+        "to write the introduction as quickly as possible, before there is time to worry",
         "You may find yourself with an introduction to another essay.",
       ],
       [
-        "to count the lines in the booklet and work out how many you will fill",
+        "to count the lines in the booklet and work out how many to fill",
         "The number of lines is not a goal.",
       ],
       [
-        "to copy out the whole question, so that you will not forget what it says",
+        "to copy out the whole question, so as not to forget what it says",
         "It is printed in front of you.",
       ],
     ],
@@ -91,7 +94,7 @@ export const bank = build("9.5", [
       ],
       [
         "Nora leaves home because her husband has been unkind to her about some money.",
-        "This is a cause and not a meaning.",
+        "This is a cause rather than a meaning.",
       ],
       [
         "Everyone in the play has treated the house as a gift to her; by leaving, she shows us that it was a condition.",
@@ -103,7 +106,7 @@ export const bank = build("9.5", [
       ],
     ],
     "A",
-    "It takes the event and uses it to see the whole play again.",
+    "It takes the event and uses it to see the entire play again.",
     "Which one makes you think differently about the first act?",
     d,
   ),
@@ -111,7 +114,7 @@ export const bank = build("9.5", [
     "compare",
     7,
     "medium",
-    "Your essay is about Elizabeth’s change of mind. Which scene from earlier in the novel would help the most?",
+    "A student is writing an essay about Elizabeth’s change of mind. Which scene from earlier in the novel would be most useful?",
     [
       [
         "the scene in which the weather keeps Jane at a neighbor’s house for several days",
@@ -139,10 +142,10 @@ export const bank = build("9.5", [
     "timing",
     7,
     "medium",
-    "You are halfway through the third essay and cannot remember the name of a minor character. What should you do?",
+    "Halfway through the literary argument essay, a student cannot recall the name of a minor character. What should the student do?",
     [
       [
-        "Leave the scene out, even if it is the best evidence that you have, and find another scene in which you can remember everyone’s name.",
+        "Leave the scene out, even if it is the best evidence available, and find another scene in which every name is remembered.",
         "The scene matters more than the name.",
       ],
       [
@@ -150,8 +153,8 @@ export const bank = build("9.5", [
         null,
       ],
       [
-        "Stop writing, and think about the name until it comes back to you.",
-        "You do not have the time.",
+        "Stop writing, and think about the name until it comes back.",
+        "There is not enough time.",
       ],
       [
         "Make up a name that sounds right, and hope that the reader will not know.",
@@ -241,17 +244,17 @@ export const bank = build("9.5", [
       ],
     ],
     "A",
-    "“The first time” sends us back to every earlier scene. The claim is now about the whole work.",
+    "“The first time” sends us back to every earlier scene. The claim is now about the entire work.",
     "Which one can you check?",
   ),
   question(
     "timing",
     7,
     "hard",
-    "You have three minutes left, and your essay has no conclusion. What is the best thing to do?",
+    "A student has three minutes remaining, and the essay has no conclusion. What is the best course of action?",
     [
       [
-        "Write “The End,” so that the reader will know that you have finished.",
+        "Write “The End,” so that the reader will know that the essay is finished.",
         "This adds nothing.",
       ],
       [
@@ -259,16 +262,16 @@ export const bank = build("9.5", [
         "The reader has already read it.",
       ],
       [
-        "Begin a new body paragraph on a scene that you have not mentioned yet.",
-        "You will not be able to finish it.",
+        "Begin a new body paragraph on a scene that has not been mentioned yet.",
+        "There is not enough time to finish it.",
       ],
       [
-        "Write one sentence that says what your last piece of evidence means for the whole work.",
+        "Write one sentence that says what the last piece of evidence means for the whole work.",
         null,
       ],
     ],
     "A",
-    "No point on the rubric is for a conclusion as such. One good sentence about the whole work can strengthen the line of reasoning.",
-    "What is the most useful sentence that you could add?",
+    "No point on the rubric is for a conclusion as such. One good sentence about the entire work can strengthen the line of reasoning.",
+    "What is the most useful sentence that could be added?",
   ),
 ]);

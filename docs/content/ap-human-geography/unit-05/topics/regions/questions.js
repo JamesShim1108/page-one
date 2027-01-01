@@ -35,7 +35,7 @@ export const bank = build("5.6", [
     "A farm grows only soybeans, on all of its land, year after year. What is this called?",
     [
       ["Crop rotation", "Here, the crop would change from year to year."],
-      ["Market gardening", "This grows many kinds of vegetables and fruit."],
+      ["Market gardening", "This grows many types of vegetables and fruit."],
       ["Mixed farming", "This combines crops with animals."],
       ["Monocropping", null],
     ],
@@ -47,11 +47,11 @@ export const bank = build("5.6", [
     "rent",
     1,
     "easy",
-    "According to bid-rent theory, what usually happens to the price of land as you move away from a city center?",
+    "According to bid-rent theory, what usually happens to the price of land as distance from the city center increases?",
     [
       ["It falls", null],
-      ["It stays the same", "Distance makes a large difference."],
-      ["It depends only on the soil", "The theory is about access to the center."],
+      ["It remains the same", "Distance makes a large difference."],
+      ["It depends only on the soil", "The theory concerns access to the center."],
       ["It rises steadily", "It usually does the reverse."],
     ],
     "B",
@@ -73,7 +73,7 @@ export const bank = build("5.6", [
       ["Farmers there have no access to machines", "They have easy access to them."],
     ],
     "A",
-    "If an acre costs a great deal, it has to earn a great deal. Vegetables, flowers, and greenhouses can do this.",
+    "If an acre costs a great deal, it must earn a great deal. Vegetables, flowers, and greenhouses can do this.",
     "What would you have to do if your land were very expensive?",
   ),
   question(
@@ -84,7 +84,7 @@ export const bank = build("5.6", [
     [
       ["2 miles", "The vegetable grower would pay the most there."],
       ["10 miles", "The grain farmer would pay the most there."],
-      ["At none of the distances", "Look at the last row."],
+      ["At none of the distances", "Consider the last row."],
       ["40 miles", null],
     ],
     "C",
@@ -113,7 +113,7 @@ export const bank = build("5.6", [
     "hard",
     "A dairy near a growing city is sold, and houses are built on the land. How does bid-rent theory explain this?",
     [
-      ["Cows cannot live within sight of houses", "The theory is about price."],
+      ["Cows cannot live within sight of houses", "The theory concerns price."],
       [
         "The city forced the farmer to sell at a low price",
         "The theory assumes that the highest bidder wins.",
@@ -129,7 +129,7 @@ export const bank = build("5.6", [
     "purpose",
     2,
     "hard",
-    "Why is it often wrong to sort all farms into either “subsistence” or “commercial”?",
+    "Why is it often inaccurate to classify all farms into either “subsistence” or “commercial”?",
     [
       ["Many families both eat and sell what they grow", null],
       ["No farms anywhere sell their crops", "Many do."],
@@ -138,6 +138,6 @@ export const bank = build("5.6", [
     ],
     "C",
     "A family in Ghana may eat its yams and sell its cacao. The two terms are the ends of a range.",
-    "Think of a family with a small farm and a stall at the market.",
+    "Consider a family with a small farm and a stall at the market.",
   ),
 ]);

@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.2", {
-  summary: "Which way is the reaction going right now? Compare two speeds.",
+  summary:
+    "How the relative rates of the forward and reverse reactions determine the direction of net change.",
   minutes: 4,
   learningGoals: [
     "7.2.A Explain the relationship between the direction in which a reversible reaction proceeds and the relative rates of the forward and reverse reactions.",

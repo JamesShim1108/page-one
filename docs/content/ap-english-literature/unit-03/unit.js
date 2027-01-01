@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 15–18% with Units 6 and 9",
   status: "ready",
   description:
-    "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Trace a character through a complete work, and learn to write the literary argument essay, which provides no passage.",
   quizzes: [
     {
       id: "lit-3-practice",

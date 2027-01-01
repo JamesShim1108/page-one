@@ -73,7 +73,7 @@ export const bank = build("4.1", [
     "medium",
     "A 0.050 kg arrow has the same momentum as a 5.0 kg bowling ball that rolls at 0.60 m/s. How fast is the arrow?",
     [
-      ["0.0060 m/s", "This divides the wrong way. The lighter object has to be faster."],
+      ["0.0060 m/s", "This inverts the division. The lighter object must be faster."],
       ["6.0 m/s", "The masses differ by a factor of 100, not 10."],
       ["30 m/s", "This divides 0.60 by 0.020 or so. Use p = 3.0 kg·m/s."],
       ["60 m/s", null],
@@ -110,7 +110,7 @@ export const bank = build("4.1", [
     "models",
     3,
     "medium",
-    "Why can you usually ignore friction during a collision between two cars?",
+    "Why can friction usually be neglected during a collision between two cars?",
     [
       [
         "Friction does not act on cars that are moving.",
@@ -128,7 +128,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "In a very short time, friction has almost no effect on the total momentum.",
-    "Compare the size of the forces, and think about how long the collision lasts.",
+    "Compare the magnitude of the forces, and think about how long the collision lasts.",
   ),
   question(
     "define",
@@ -142,7 +142,7 @@ export const bank = build("4.1", [
       ["4 times as large", "Then A would have to be as fast as B, but it is slower."],
     ],
     "D",
-    "The same K with 4 times the mass means half the speed. So p_A = (4m)(v/2) = 2mv.",
+    "The same K with 4 times the mass means half the speed. Therefore, p_A = (4m)(v/2) = 2mv.",
     "Find the ratio of the speeds first.",
   ),
 ]);

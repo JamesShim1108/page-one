@@ -26,7 +26,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "Many writers stop after the evidence and leave the reader to guess the point.",
-    "Ask what comes after the quotation.",
+    "Determine what comes after the quotation.",
   ),
   question(
     "weave",
@@ -65,7 +65,7 @@ export const bank = build("1.3", [
     ],
     "C",
     "A paraphrase keeps the idea and changes the words.",
-    "A summary makes a long text short. A paraphrase stays about the same length.",
+    "A summary makes a long text short. A paraphrase remains about the same length.",
   ),
   question(
     "revise",
@@ -98,7 +98,7 @@ export const bank = build("1.3", [
       ["Sentence 6", "This shows why the neighborhood needs fresh food."],
     ],
     "D",
-    "The history of gardens has nothing to do with the needs of Fifth Street.",
+    "The history of gardens is unrelated to the needs of Fifth Street.",
     "Ask of each sentence, “Would the council miss it?”",
     garden,
   ),
@@ -118,7 +118,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "It turns the 34 families into a reason to act on Fifth Street.",
-    "Look for reasoning, and not one more fact.",
+    "Identify reasoning, and not one more fact.",
     garden,
   ),
   question(
@@ -146,7 +146,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "It explains why the jobs matter to the question of when school should start.",
-    "Look for the word that shows a cause, such as “so” or “because.”",
+    "Identify the word that shows a cause, such as “so” or “because.”",
     sleep,
   ),
   question(
@@ -165,7 +165,7 @@ export const bank = build("1.3", [
     ],
     "C",
     "It tells the reader why her words are worth hearing.",
-    "Ask what the reader would wonder if the words were missing.",
+    "Determine what the reader would wonder if the words were missing.",
     sleep,
   ),
   question(
@@ -180,7 +180,7 @@ export const bank = build("1.3", [
       ],
       [
         "Ms. Ortiz has been a teacher for eleven years.",
-        "This is a new fact and not a conclusion.",
+        "This is a new fact rather than a conclusion.",
       ],
       ["A board that wants students to learn should let them wake up first.", null],
       [
@@ -213,7 +213,7 @@ export const bank = build("1.3", [
       ],
       [
         "I agree with Douglass, because everyone has a right to read.",
-        "This gives an opinion and not an explanation of how the speech works.",
+        "This gives an opinion rather than an explanation of how the speech works.",
       ],
     ],
     "A",

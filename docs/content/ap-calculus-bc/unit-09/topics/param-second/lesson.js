@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.2", {
-  summary: "The second derivative has one famous trap: you must divide by dx/dt again.",
+  summary: "How to find the second derivative of a function defined parametrically.",
   minutes: 6,
   learningGoals: ["CHA-3.G Calculate derivatives of parametric functions."],
   bigIdea: "d²y/dx² = (d/dt[dy/dx])/(dx/dt).",

@@ -38,7 +38,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "Once threshold is reached, a neuron fires at full strength no matter how strong the stimulus was.",
-    "Intensity is coded by how many neurons fire and how often, not by bigger signals.",
+    "Intensity is coded by how many neurons fire and how often, not by larger signals.",
   ),
   question(
     "neurons-and-glia",
@@ -80,7 +80,7 @@ export const bank = build("1.3", [
     "firing",
     1,
     "medium",
-    "Right after a neuron fires, a new stimulus arrives, but the neuron does not fire again for a brief moment. Which idea explains the delay?",
+    "Immediately after a neuron fires, a new stimulus arrives, but the neuron does not fire again for a brief moment. Which idea explains the delay?",
     [
       ["The resting potential", "This is the charge of a neuron that is ready to fire."],
       ["The refractory period", null],
@@ -116,7 +116,7 @@ export const bank = build("1.3", [
     "drugs",
     3,
     "medium",
-    "Which conclusion is best supported by the data in the table?",
+    "Which of the following conclusions is best supported by the data in the table?",
     [
       [
         "Caffeine raises reaction time because it is a depressant",
@@ -127,7 +127,7 @@ export const bank = build("1.3", [
         "Averages do not describe every person in each group.",
       ],
       [
-        "Drinking any kind of coffee speeds up reactions",
+        "Drinking any type of coffee speeds up reactions",
         "Both groups drank coffee, and only one was faster.",
       ],
       ["Caffeine led to faster reactions on average", null],
@@ -180,13 +180,13 @@ export const bank = build("1.3", [
     ],
     "A",
     "Myelin speeds messages along the axon. Damage to it, as in multiple sclerosis, slows or stops them.",
-    "Ask where the damage is: along the axon (multiple sclerosis) or at the muscle (myasthenia gravis).",
+    "Determine where the damage is: along the axon (multiple sclerosis) or at the muscle (myasthenia gravis).",
   ),
   question(
     "drugs",
     1,
     "hard",
-    "After months of daily use, Sam needs three cups of coffee to feel as alert as one cup used to make him. On a day without coffee, he gets a headache. Which two concepts are shown, in order?",
+    "After months of daily use, Sam needs three cups of coffee to feel as alert as one cup used to make him. On a day without coffee, he develops a headache. Which two concepts are shown, in order?",
     [
       [
         "Withdrawal, then tolerance",
@@ -199,7 +199,7 @@ export const bank = build("1.3", [
       ["Tolerance, then withdrawal", null],
       [
         "Tolerance, then reuptake",
-        "Reuptake happens in every synapse. A headache after stopping is a withdrawal symptom.",
+        "Reuptake occurs in every synapse. A headache after stopping is a withdrawal symptom.",
       ],
     ],
     "A",

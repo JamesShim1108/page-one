@@ -3,7 +3,7 @@ import { image, order, section, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.6", {
   summary:
-    "In 1954, nine justices agreed that separate schools could never be equal. Ten years later, almost every Black child in Mississippi still went to a segregated one.",
+    "How civil rights activists challenged segregation in the 1940s and 1950s, and how resistance slowed the effects of Brown v. Board of Education.",
   minutes: 9,
   goals: [
     "Explain what made change possible in the 1940s and 1950s.",

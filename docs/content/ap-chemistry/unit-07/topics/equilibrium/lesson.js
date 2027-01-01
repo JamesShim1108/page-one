@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.1", {
-  summary:
-    "Nothing seems to be happening in the flask. In fact, two reactions are running at full speed, in opposite directions.",
+  summary: "How reversible reactions reach a dynamic equilibrium.",
   minutes: 7,
   learningGoals: [
     "7.1.A Explain the relationship between the occurrence of a reversible chemical or physical process, and the establishment of equilibrium, to experimental observations.",

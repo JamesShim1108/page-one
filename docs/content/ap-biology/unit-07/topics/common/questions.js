@@ -32,7 +32,7 @@ export const bank = build("7.7", [
     "clues",
     1,
     "easy",
-    "What kind of chromosomes do eukaryotes have?",
+    "What type of chromosomes do eukaryotes have?",
     [
       [
         "Circular ones made of RNA",
@@ -111,8 +111,8 @@ export const bank = build("7.7", [
         "They have a code in common and not all of their genes.",
       ],
       [
-        "All three live in the same kind of place.",
-        "The code says nothing about where they live.",
+        "All three live in the same type of place.",
+        "The code does not address where they live.",
       ],
     ],
     "A",
@@ -142,7 +142,7 @@ export const bank = build("7.7", [
     "shared",
     6,
     "hard",
-    "Mitochondria have their own circular DNA and ribosomes like those of bacteria. How does this fit with the idea that eukaryotes share a common ancestor?",
+    "Mitochondria have their own circular DNA and ribosomes like those of bacteria. How does this evidence relate to the claim that eukaryotes share a common ancestor?",
     [
       ["The ancestor took in a bacterium, and its descendants kept it.", null],
       [
@@ -178,7 +178,7 @@ export const bank = build("7.7", [
     ],
     "C",
     "Genes had already moved from the mitochondria to the nucleus. When the organelle was lost, they stayed behind.",
-    "What do the leftover genes tell you about the past?",
+    "What do the leftover genes reveal about the past?",
   ),
   question(
     "shared",

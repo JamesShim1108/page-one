@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary:
-    "Molecules in a gas collide billions of times each second. Almost none of these collisions do anything.",
+  summary: "How the energy and orientation of collisions determine reaction rate.",
   minutes: 7,
   learningGoals: [
     "5.5.A Explain the relationship between the rate of an elementary reaction and the frequency, energy, and orientation of molecular collisions.",

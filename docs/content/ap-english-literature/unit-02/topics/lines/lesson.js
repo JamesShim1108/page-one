@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary:
-    "A poem has two rulers, the sentence and the line. The interesting things happen where they disagree.",
+  summary: "How line breaks, stanzas, and syntax shape the meaning of a poem.",
   minutes: 8,
   learningGoals: ["3.C (STR-1) Explain the function of structure in a text."],
   bigIdea:

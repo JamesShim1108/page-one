@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -248,7 +248,7 @@
       "title": "Defining and Differentiating Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+      "summary": "How to define a curve parametrically and find the slope of its tangent line."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -401,7 +401,7 @@
         "field": "b",
         "label": "(b) Answer",
         "points": 1,
-        "guidance": "Earn the point for dividing by x′(1) = −3 to get 20/27."
+        "guidance": "Earn the point for dividing by x′(1) = −3 to obtain 20/27."
       },
       {
         "id": "c-p1",
@@ -439,16 +439,16 @@
         "guidance": "Earn the point for 21."
       }
     ],
-    "modelResponse": "(a) dy/dx = y′(1)/x′(1) = 4/(−3) = −4/3. The particle is moving to the left, because x′(1) = −3 is negative.\n\n(b) dy/dx = 4t/(t² − 4). By the quotient rule, its derivative with respect to t is (4(t² − 4) − 4t(2t))/(t² − 4)² = (−4t² − 16)/(t² − 4)². At t = 1, this is −20/9. Divide by x′(1) = −3 to get 20/27.\n\n(c) t = 2. There x′(2) = 0, and y′(2) = 8 ≠ 0.\n\n(d) x(3) = 1 + ∫[0, 3] (t² − 4) dt = 1 + (9 − 12) = −2. y(3) = −2 + ∫[0, 3] 4t dt = −2 + 18 = 16. The particle is at (−2, 16).\n\n(e) Distance = ∫[0, 3] √((t² − 4)² + 16t²) dt. Under the root is t⁴ + 8t² + 16 = (t² + 4)², so this is ∫[0, 3] (t² + 4) dt = 9 + 12 = 21.",
+    "modelResponse": "(a) dy/dx = y′(1)/x′(1) = 4/(−3) = −4/3. The particle is moving to the left, because x′(1) = −3 is negative.\n\n(b) dy/dx = 4t/(t² − 4). By the quotient rule, its derivative with respect to t is (4(t² − 4) − 4t(2t))/(t² − 4)² = (−4t² − 16)/(t² − 4)². At t = 1, this is −20/9. Divide by x′(1) = −3 to obtain 20/27.\n\n(c) t = 2. There x′(2) = 0, and y′(2) = 8 ≠ 0.\n\n(d) x(3) = 1 + ∫[0, 3] (t² − 4) dt = 1 + (9 − 12) = −2. y(3) = −2 + ∫[0, 3] 4t dt = −2 + 18 = 16. The particle is at (−2, 16).\n\n(e) Distance = ∫[0, 3] √((t² − 4)² + 16t²) dt. Under the root is t⁴ + 8t² + 16 = (t² + 4)², so this is ∫[0, 3] (t² + 4) dt = 9 + 12 = 21.",
     "alternateModel": "In (d), you can first find x(t) = t³/3 − 4t + 1 and y(t) = 2t² − 2, and then put in t = 3.",
     "commonErrors": [
       "Stopping at −20/9 in part (b). You have to divide by dx/dt once more.",
-      "Saying only “x′ = 0” in part (c). Show that y′ is not 0.",
-      "Leaving out the starting point in part (d).",
+      "Stating only “x′ = 0” in part (c). Show that y′ is not 0.",
+      "Omitting the starting point in part (d).",
       "Finding the length of the displacement, √(9 + 324), in part (e)."
     ],
     "title": "A particle in the plane",
-    "headline": "Follow a particle through a slope, a bend, a turn, a position, and a distance.",
+    "headline": "Analyze a particle’s slope, concavity, direction, position, and distance traveled.",
     "prompt": "For 0 ≤ t ≤ 3, a particle moves in the xy-plane so that x′(t) = t² − 4 and y′(t) = 4t. At t = 0, the particle is at the point (1, −2)."
   }
 }

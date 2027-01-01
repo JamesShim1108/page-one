@@ -48,7 +48,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "Federal judges serve for life.",
-    "Ask who stays when the president leaves.",
+    "Determine who remains when the president leaves.",
   ),
   question(
     "other-checks",
@@ -75,7 +75,7 @@ export const bank = build("2.5", [
     "confirm",
     3,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "The president named fewer judges in years 3 and 4.",
@@ -93,7 +93,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "When a different party led the Senate, the share confirmed fell and the wait grew.",
-    "Look at what changed between the two rows.",
+    "Consider what changed between the two rows.",
     judges,
   ),
   question(
@@ -121,7 +121,7 @@ export const bank = build("2.5", [
     "around",
     1,
     "medium",
-    "Congress refuses to pass a president’s bill on work safety. The president then orders federal agencies to buy only from companies that meet a higher standard. What is this an example of?",
+    "Congress refuses to pass a president’s bill on work safety. The president then orders federal agencies to buy only from companies that meet a higher standard. Of which concept is this an example?",
     [
       ["Using an executive order to pursue an agenda", null],
       ["Using a pocket veto to stop a bill", "No bill reached the president."],
@@ -151,7 +151,7 @@ export const bank = build("2.5", [
         null,
       ],
       [
-        "The Senate can declare war without the House, so the president has to follow its foreign policy.",
+        "The Senate can declare war without the House, so the president must follow its foreign policy.",
         "Both chambers must vote to declare war.",
       ],
     ],
@@ -181,6 +181,6 @@ export const bank = build("2.5", [
     ],
     "A",
     "It answers the claim directly: other branches still have checks on them.",
-    "A rebuttal has to deal with the reason behind the claim.",
+    "A rebuttal must deal with the reason behind the claim.",
   ),
 ]);

@@ -9,7 +9,7 @@ export const bank = build("3.4", [
     [
       [
         "About 90% of the people in the population were in the sample.",
-        "The level says nothing about the share of people sampled.",
+        "The level does not address the share of people sampled.",
       ],
       ["About 90% of intervals made in this way would contain the parameter.", null],
       [
@@ -18,18 +18,18 @@ export const bank = build("3.4", [
       ],
       [
         "The estimate is 90% correct.",
-        "The level describes the method and not the quality of one estimate.",
+        "The level describes the method rather than the quality of one estimate.",
       ],
     ],
     "C",
     "It is the long-run success rate of the method.",
-    "Think of many samples and not of one.",
+    "Think of many samples rather than of one.",
   ),
   question(
     "use-it",
     4,
     "easy",
-    "A 95% confidence interval for p is (0.31, 0.39). Which claim do the data give convincing evidence against?",
+    "A 95% confidence interval for p is (0.31, 0.39). Which of the following claims do the data give convincing evidence against?",
     [
       ["p = 0.33", "This is inside the interval."],
       ["p = 0.35", "This is the center of the interval."],
@@ -52,7 +52,7 @@ export const bank = build("3.4", [
         "No probability applies once the interval has been made.",
       ],
       ["p is always in the interval.", "About 5% of intervals miss it."],
-      ["The interval is too narrow for probability.", "The width does not matter here."],
+      ["The interval is too narrow for probability.", "The width is not relevant here."],
     ],
     "C",
     "Before you sample, the method has a 95% chance of success. Afterward, p is in the interval or it is not.",
@@ -66,7 +66,7 @@ export const bank = build("3.4", [
     [
       [
         "95% of the city’s adults exercise between 24% and 32% of the time.",
-        "This is about time and not about a proportion of adults.",
+        "This concerns time rather than a proportion of adults.",
       ],
       [
         "We are 95% confident that between 24% and 32% of the adults in the sample exercise daily.",
@@ -93,7 +93,7 @@ export const bank = build("3.4", [
     [
       [
         "The claim is supported, because the center of the interval is 0.51.",
-        "The center alone is not enough. Look at the whole interval.",
+        "The center alone is not enough. Consider the entire interval.",
       ],
       [
         "The claim is false, because the interval includes 0.47.",
@@ -115,7 +115,7 @@ export const bank = build("3.4", [
     "medium",
     "Two hundred students each take a random sample from the same population and make a 95% confidence interval for p. About how many of the intervals will miss p?",
     [
-      ["5", "5 is a percent here and not a count."],
+      ["5", "5 is a percent here rather than a count."],
       ["10", null],
       ["95", "This is the percent that contain p."],
       ["190", "This is the number that contain p."],
@@ -136,16 +136,16 @@ export const bank = build("3.4", [
       ["It has a different center, so nothing can be said.", "Both are centered at p̂."],
     ],
     "C",
-    "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it too.",
+    "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it as well.",
     "Draw one interval inside the other.",
   ),
   question(
     "wrong-sentences",
     4,
     "hard",
-    "A student writes, “We are 95% confident that p̂ is between 0.40 and 0.48.” What is wrong?",
+    "A student writes, “We are 95% confident that p̂ is between 0.40 and 0.48.” What is the error?",
     [
-      ["The interval should be written with percents.", "Either form is fine."],
+      ["The interval should be written with percents.", "Either form is acceptable."],
       [
         "The student should have written “95% certain.”",
         "“Confident” is the usual word.",

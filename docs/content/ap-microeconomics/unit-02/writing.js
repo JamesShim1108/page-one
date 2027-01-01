@@ -5,11 +5,10 @@ import { frq, market } from "../kit.js";
 export const writingQuizzes = [
   frq(2, 1, {
     title: "A tax on phone cases",
-    headline:
-      "Find the surplus before and after a tax, and say where the difference went.",
+    headline: "Calculate surplus before and after a tax, and account for the difference.",
     kind: "Long question",
     prompt:
-      "The graph shows a competitive market for phone cases with no externalities. (The numbers are made up for practice.)",
+      "The graph shows a competitive market for phone cases with no externalities. (The numbers are hypothetical.)",
     blocks: [
       market(
         "The market for phone cases",
@@ -37,7 +36,7 @@ export const writingQuizzes = [
           ["Quantity", "Earn the point for 7 cases."],
           [
             "Both prices",
-            "Earn the point for saying that buyers pay $17 and that sellers keep $11.",
+            "Earn the point for stating that buyers pay $17 and that sellers keep $11.",
           ],
         ],
         answer:
@@ -69,12 +68,12 @@ export const writingQuizzes = [
         points: [
           [
             "Incidence",
-            "Earn the point for saying that each side carries $3 of the $6, because buyers pay $3 more and sellers keep $3 less.",
+            "Earn the point for stating that each side carries $3 of the $6, because buyers pay $3 more and sellers keep $3 less.",
           ],
         ],
         answer:
           "Buyers pay 17 − 14 = $3 more. Sellers keep 14 − 11 = $3 less. Each side carries half.",
-        review: ["2.8", "burden", "Who really pays"],
+        review: ["2.8", "burden", "Who actually pays"],
       },
       {
         id: "c2",
@@ -87,7 +86,7 @@ export const writingQuizzes = [
         ],
         answer:
           "More. They would not cut back much when the price rises, so sellers could pass on a larger part of the tax.",
-        review: ["2.8", "burden", "Who really pays"],
+        review: ["2.8", "burden", "Who actually pays"],
       },
       {
         id: "d1",
@@ -95,7 +94,7 @@ export const writingQuizzes = [
         points: [
           [
             "Demand",
-            "Earn the point for saying that demand for cases shifts right, because more phones are bought.",
+            "Earn the point for stating that demand for cases shifts right, because more phones are bought.",
           ],
           ["Price and quantity", "Earn the point for both rise."],
         ],
@@ -122,16 +121,16 @@ export const writingQuizzes = [
     errors: [
       "Using the old quantity, 10, for the tax revenue.",
       "Counting the $42 of revenue as a part of the deadweight loss.",
-      "Saying that sellers carry the whole tax because they send it to the government.",
+      "Stating that sellers carry the entire tax because they send it to the government.",
       "Finding a shortage in (e). A ceiling above equilibrium does nothing.",
     ],
   }),
   frq(2, 2, {
     title: "Cheaper boots from abroad",
-    headline: "Open a market, close it a little, and measure who wins.",
+    headline: "Open a market to trade, restrict it, and measure the gains and losses.",
     kind: "Short question",
     prompt:
-      "In a small country, the domestic demand for boots is P = 60 − Q, and the domestic supply is P = 20 + Q, where P is in dollars and Q is in thousands of pairs. The world price is $30. (The numbers are made up for practice.)",
+      "In a small country, the domestic demand for boots is P = 60 − Q, and the domestic supply is P = 20 + Q, where P is in dollars and Q is in thousands of pairs. The world price is $30. (The numbers are hypothetical.)",
     parts: [
       {
         id: "a1",
@@ -148,7 +147,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Does the producer surplus of home firms rise, fall, or stay the same when the country opens to trade? Explain.",
+        ask: "Does the producer surplus of home firms rise, fall, or remain the same when the country opens to trade? Explain.",
         points: [
           [
             "Producer surplus",
@@ -156,7 +155,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "It falls. Without trade, the price is $40. With trade, home firms get only $30 and sell 10 thousand pairs in place of 20 thousand.",
+          "It falls. Without trade, the price is $40. With trade, home firms receive only $30 and sell 10 thousand pairs in place of 20 thousand.",
         review: ["2.9", "open", "The world price"],
       },
       {
@@ -203,7 +202,7 @@ export const writingQuizzes = [
       "In (c) (ii), you can also subtract: consumer surplus falls by $137.5 thousand, producer surplus rises by $62.5 thousand, and revenue is $50 thousand, which leaves a loss of $25 thousand.",
     errors: [
       "Charging the tariff on all 25 thousand pairs.",
-      "Leaving out one of the two triangles.",
+      "Omitting one of the two triangles.",
       "Using the domestic equilibrium price, $40, as the price with free trade.",
       "Forgetting that Q is in thousands.",
     ],

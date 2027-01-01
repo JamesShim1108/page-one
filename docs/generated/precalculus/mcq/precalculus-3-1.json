@@ -4,7 +4,7 @@
     "id": "precalculus",
     "title": "AP Precalculus",
     "shortTitle": "AP Precalculus",
-    "description": "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
+    "description": "Develop the understanding of functions that calculus requires: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
     "status": "ready",
     "period": "Functions and modeling",
     "subject": "Math",
@@ -448,7 +448,7 @@
         "The distance increases at a constant rate, which is linear, not periodic."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Leveling off is not repeating; a periodic pattern starts over again and again.",
+      "distinguisher": "Leveling off is not repeating; a periodic pattern repeats indefinitely.",
       "skillLabel": "Describe function characteristics",
       "skillCode": "3.A"
     },
@@ -540,7 +540,7 @@
         "9 is the largest output value, not an input interval."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A repeated output is not a repeated pattern; the outputs that follow must match too.",
+      "distinguisher": "A repeated output is not a repeated pattern; the outputs that follow must match as well.",
       "skillLabel": "Identify information in a representation",
       "skillCode": "2.A"
     },
@@ -700,14 +700,14 @@
         "The student is incorrect, because three equal outputs do not show that every output repeats."
       ],
       "correctAnswer": 3,
-      "explanation": "A period requires p(x + 4) = p(x) for all x in the domain. Three matching outputs say nothing about the inputs between them; p could even be a constant function or not periodic at all.",
+      "explanation": "A period requires p(x + 4) = p(x) for all x in the domain. Three matching outputs do not address the inputs between them; p could even be a constant function or not periodic at all.",
       "sourceIds": [
         "ced",
         "ced-topic-3-1"
       ],
       "choiceExplanations": [
         "Only three outputs are known, not the outputs for every x.",
-        "A period can be estimated from data, but it takes the whole pattern of outputs, not three matching values.",
+        "A period can be estimated from data, but it takes the entire pattern of outputs, not three matching values.",
         "The definition needs f(x + k) = f(x) for all x, not for a few values.",
         "A period must work for every input in the domain."
       ],
@@ -798,7 +798,7 @@
         "ced-topic-3-1"
       ],
       "choiceExplanations": [
-        "7 < x < 10 is a shift of half a period, which tells you nothing about concavity.",
+        "7 < x < 10 is a shift of half a period, which indicates nothing about concavity.",
         "12 < x < 15 is one period later, so the graph is concave down there, not up.",
         "30 = 3(10), a whole number of periods.",
         "Concave down is known only on 22 < x < 25. Nothing is known about 25 ≤ x < 26."

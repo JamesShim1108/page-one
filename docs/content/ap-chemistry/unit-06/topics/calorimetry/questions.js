@@ -7,7 +7,7 @@ export const bank = build("6.4", [
     "easy",
     "How much energy warms 25.0 g of water by 12.0°C? (c = 4.18 J/(g·°C))",
     [
-      ["105 J", "Multiply by the change in temperature too."],
+      ["105 J", "Multiply by the change in temperature as well."],
       ["1,250 J", null],
       ["2,090 J", "This uses a change of 20.0°C."],
       ["71.8 J", "Multiply 25.0 by 12.0 and by 4.18."],
@@ -38,12 +38,12 @@ export const bank = build("6.4", [
     "mixing",
     5,
     "medium",
-    "A hot piece of metal is put into 80.0 g of water, and the water warms from 20.0 to 25.0°C. How much heat did the metal lose? (c of water = 4.18 J/(g·°C))",
+    "A hot piece of metal is placed in 80.0 g of water, and the water warms from 20.0 to 25.0°C. How much heat did the metal lose? (c of water = 4.18 J/(g·°C))",
     [
       ["1,670 J", null],
       ["335 J", "Multiply by the change in temperature."],
       ["400 J", "Include the specific heat of water."],
-      ["8,360 J", "Use the change, 5.0°C, and not the final temperature."],
+      ["8,360 J", "Use the change, 5.0°C, not the final temperature."],
     ],
     "B",
     "80.0 × 4.18 × 5.0 = 1,672 J. The metal lost what the water gained.",
@@ -56,7 +56,7 @@ export const bank = build("6.4", [
     "A 40.0 g metal sample cools from 95.0 to 25.0°C and gives 1,080 J to water. What is its specific heat?",
     [
       ["2.59 J/(g·°C)", "Divide the heat by mass and by ΔT."],
-      ["0.284 J/(g·°C)", "Use the change, 70.0°C, and not 95.0."],
+      ["0.284 J/(g·°C)", "Use the change, 70.0°C, not 95.0."],
       ["0.386 J/(g·°C)", null],
       ["1.08 J/(g·°C)", "Convert nothing here. Divide 1,080 by 40.0 × 70.0."],
     ],

@@ -20,7 +20,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "Each one raises spending, so AD shifts right.",
-    "Both have to shift AD the same way.",
+    "Both must shift AD the same way.",
   ),
   question(
     "rates",
@@ -87,7 +87,7 @@ export const bank = build("5.1", [
     [
       ["AD shifts right.", "The higher rates push AD to the left."],
       ["Unemployment falls.", "This depends on AD, which is unclear."],
-      ["The price level falls.", "This depends on AD too."],
+      ["The price level falls.", "This depends on AD as well."],
       ["Interest rates rise.", null],
     ],
     "B",
@@ -131,13 +131,13 @@ export const bank = build("5.1", [
     ],
     "D",
     "There is an inflationary gap, so both policies should shift AD to the left.",
-    "What kind of gap is this?",
+    "What type of gap is this?",
   ),
   question(
     "mix",
     3,
     "hard",
-    "The government cuts its spending and wants real GDP to stay the same. What should the central bank do, and what happens to investment?",
+    "The government cuts its spending and wants real GDP to remain the same. What should the central bank do, and what happens to investment?",
     [
       ["Lower rates, and investment rises", null],
       ["Raise rates, and investment rises", "Higher rates do not raise investment."],

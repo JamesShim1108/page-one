@@ -30,7 +30,10 @@ export const bank = build("3.1", [
     [
       ["The interest rate effect", "This works through the cost of borrowing."],
       ["The exchange rate effect", "This works through exports and imports."],
-      ["The substitution effect", "This explains the demand for one good and not AD."],
+      [
+        "The substitution effect",
+        "This explains the demand for one good rather than AD.",
+      ],
       ["The real wealth effect", null],
     ],
     "B",

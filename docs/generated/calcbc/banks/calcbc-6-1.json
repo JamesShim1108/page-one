@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "Exploring Accumulations of Change",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Why the area under a rate graph tells you how much something changed."
+    "summary": "How the area under a rate graph represents accumulated change."
   },
   "framework": null,
-  "contentRevision": "fcf6cf6d79e4d828",
+  "contentRevision": "aa03fd4555ad7ab7",
   "questions": [
     {
       "id": "calcbc-6-1-q01",
@@ -313,7 +313,7 @@
         "That is r(10), a height on the graph.",
         "Gallons per minute times minutes is gallons, so the area is the amount that entered during the interval.",
         "The tank may have held water at t = 0, and the area does not count it.",
-        "You would divide the area by 10 to get the average rate."
+        "You would divide the area by 10 to obtain the average rate."
       ],
       "nearMissIndex": 2,
       "distinguisher": "The area is a change. The final amount also includes what was there at the start.",
@@ -371,7 +371,7 @@
       "explanation": "The region under the rate graph is a triangle with base 3 and height 4, and its area is 6.",
       "choiceExplanations": [
         "The region under the rate graph is a triangle with base 3 and height 4, and its area is 6.",
-        "This is 4 × 3, as if the rate were 4 the whole time.",
+        "This is 4 × 3, as if the rate were 4 the entire time.",
         "This is the slope of the rate graph.",
         "This adds the rate and the time."
       ],
@@ -592,15 +592,15 @@
         "The amount is less at t = 6 than at t = 2."
       ],
       "correctAnswer": 3,
-      "explanation": "A negative rate means that the amount goes down for the whole interval.",
+      "explanation": "A negative rate means that the amount decreases for the entire interval.",
       "choiceExplanations": [
         "A graph can rise and still be below the axis.",
         "The amount could start at a large positive number and still be positive.",
         "Only a rate of 0 leaves the amount unchanged.",
-        "A negative rate means that the amount goes down for the whole interval."
+        "A negative rate means that the amount decreases for the entire interval."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A negative rate tells you the direction of change and nothing about the size of the amount.",
+      "distinguisher": "A negative rate indicates the direction of change and nothing about the size of the amount.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

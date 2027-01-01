@@ -1,7 +1,7 @@
 import { lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary: "GDP is good at counting what is sold. A lot of life is not for sale.",
+  summary: "The limitations of GDP as a measure of well-being.",
   minutes: 6,
   learningGoals: ["MEA-1.B Define the limitations of GDP."],
   bigIdea:

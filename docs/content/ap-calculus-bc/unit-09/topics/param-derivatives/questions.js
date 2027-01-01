@@ -22,7 +22,7 @@ export const bank = build("9.1", [
     "easy",
     "Which equation describes the curve x = 2t, y = t² + 1?",
     [
-      ["y = 4x² + 1", "t is x/2 and not 2x."],
+      ["y = 4x² + 1", "t is x/2 rather than 2x."],
       ["y = x² + 1", "This would need x = t."],
       ["y = x²/2 + 1", "Square all of x/2."],
       ["y = x²/4 + 1", null],
@@ -95,12 +95,12 @@ export const bank = build("9.1", [
     "slope",
     3,
     "medium",
-    "At t = 1, a curve has dx/dt = −2 and dy/dt = 5. Which statement is true at that moment?",
+    "At t = 1, a curve has dx/dt = −2 and dy/dt = 5. Which of the following statements is true at that moment?",
     [
       ["The point moves right and up, with a slope of 5/2.", "dx/dt is negative."],
       ["The point moves left and down, with a slope of 5/2.", "dy/dt is positive."],
       ["The point moves left and up, with a slope of −5/2.", null],
-      ["The point moves left and up, with a slope of −2/5.", "The slope is upside down."],
+      ["The point moves left and up, with a slope of −2/5.", "The slope is inverted."],
     ],
     "D",
     "A negative dx/dt means left, and a positive dy/dt means up. The slope is 5/(−2).",

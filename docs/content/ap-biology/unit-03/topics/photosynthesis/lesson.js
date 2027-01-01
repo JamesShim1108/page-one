@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("3.4", {
   summary:
-    "Light goes in one side, sugar comes out the other, and two small molecules carry the energy between.",
+    "How the light reactions and the Calvin cycle convert light energy into chemical energy.",
   minutes: 9,
   learningGoals: [
     "3.4.A Describe the photosynthetic processes and structural features of the chloroplast that allow organisms to capture and store energy.",

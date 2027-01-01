@@ -10,7 +10,7 @@ import {
 
 export const lesson = build("1.1", {
   summary:
-    "Every text is written by someone, to someone, for a reason, at a moment. Find those first.",
+    "How to identify the elements of a rhetorical situation: writer, audience, purpose, context, and exigence.",
   minutes: 9,
   learningGoals: [
     "1.A (RHS-1) Identify and describe components of the rhetorical situation: the exigence, audience, writer, purpose, context, and message.",

@@ -5,13 +5,14 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(2, 1, {
     title: "A forest cut into pieces",
-    headline: "Use island biogeography, do the math, and propose a solution.",
+    headline:
+      "Use island biogeography, perform the calculations, and propose a solution.",
     kind: "Analyze a problem, with calculations",
     prompt:
-      "A 1,200-hectare forest supplies timber and is home to many kinds of birds. Farms and roads are replacing the forest. Each year, 36 hectares are cleared. Ecologists compare the forest that remains with a group of islands that they have studied.",
+      "A 1,200-hectare forest supplies timber and is home to many types of birds. Farms and roads are replacing the forest. Each year, 36 hectares are cleared. Ecologists compare the forest that remains with a group of islands that they have studied.",
     blocks: [
       table(
-        "Bird species on three islands (data made up for practice)",
+        "Bird species on three islands (hypothetical data)",
         ["Island", "Area (km²)", "Distance from mainland (km)", "Bird species"],
         [
           ["A", "10", "5", "22"],
@@ -61,7 +62,7 @@ export const writingQuizzes = [
         points: [
           [
             "Effect of distance",
-            "Earn the point for saying that C is much farther from the mainland, so fewer species reach it.",
+            "Earn the point for stating that C is much farther from the mainland, so fewer species reach it.",
           ],
         ],
         answer:
@@ -107,7 +108,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Leave strips of forest that connect the remaining pieces. Birds could then move between the pieces to find food, nest sites, and mates, so small groups would not be cut off from each other.",
+          "Leave strips of forest that connect the remaining pieces. Birds could then move between the pieces to find food, nest sites, and mates, so small groups would not be isolated from each other.",
         review: ["2.1", "habitat-loss", "Habitat loss"],
       },
     ],
@@ -115,8 +116,8 @@ export const writingQuizzes = [
       "In (d), another good answer is to keep one large block of forest whole. A large block works like a large island: it supports more species than several small ones.",
     errors: [
       "Comparing islands A and C in part (b), which differ in both area and distance.",
-      "Leaving out the setup in part (c). An answer without work may not earn the point.",
-      "Proposing to “stop all clearing” or “pass a law” without saying what would be done.",
+      "Omitting the setup in part (c). An answer without work may not earn the point.",
+      "Proposing to “stop all clearing” or “pass a law” without stating what would be done.",
       "Describing a solution in part (d) without explaining how it helps the birds.",
     ],
   }),

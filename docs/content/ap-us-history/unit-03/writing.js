@@ -150,7 +150,7 @@ export const writingQuizzes = [
           answer:
             "Anti-Federalists argued that the Constitution lacked a bill of rights to protect individual liberties.",
           prove:
-            "Leaders such as Patrick Henry and George Mason pointed out that the Constitution set up a strong national government without listing the rights of individuals that it could not violate.",
+            "Leaders such as Patrick Henry and George Mason pointed out that the Constitution established a strong national government without listing the rights of individuals that it could not violate.",
           explain:
             "They believed that a powerful government without explicit limits could threaten liberty, just as the British government had, and so they urged the states to reject or amend the Constitution.",
         },

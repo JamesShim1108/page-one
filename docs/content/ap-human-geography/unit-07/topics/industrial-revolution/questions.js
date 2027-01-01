@@ -44,7 +44,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "This is called the cottage industry. Machines that were too large for a home moved the work to factories.",
-    "Think of the word “cottage.”",
+    "Consider the word “cottage.”",
   ),
   question(
     "society",
@@ -92,7 +92,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "A middle class of owners, managers, and clerks grew as well.",
-    "What new kind of worker filled the cities?",
+    "What new type of worker filled the cities?",
   ),
   question(
     "began",
@@ -114,11 +114,11 @@ export const bank = build("7.1", [
     "empire",
     5,
     "hard",
-    "In 1750, India was a leading maker of cotton cloth. By 1850, it mostly sold raw cotton and bought British cloth. What does this change show?",
+    "In 1750, India was a leading maker of cotton cloth. By 1850, it mostly sold raw cotton and bought British cloth. What does this change demonstrate?",
     [
       [
         "India had run out of people who could weave",
-        "Weavers lost their work and not their skill.",
+        "Weavers lost their work rather than their skill.",
       ],
       ["Cotton grows better in Britain than in India", "It does not grow there at all."],
       ["A colony could lose its industry to its ruler", null],
@@ -139,7 +139,7 @@ export const bank = build("7.1", [
         "It had almost no effect on countries outside Britain",
         "It had effects around the world.",
       ],
-      ["It raised wages only for farmers", "Industrial wages rose in time too."],
+      ["It raised wages only for farmers", "Industrial wages rose in time as well."],
       ["It made every region equally rich", "This would be even."],
     ],
     "C",

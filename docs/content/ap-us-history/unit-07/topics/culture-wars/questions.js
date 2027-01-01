@@ -15,7 +15,7 @@ export const bank = topicBank("7.8", [
       ["had been born in another country", "Most had been born in the United States."],
     ],
     "The count used a low bar: a town of 2,500 people was “urban.”",
-    "The car choice is close because cars were spreading fast, but the census did not show this.",
+    "The “car” choice is plausible because cars were spreading fast, but the census did not show this.",
     { kc: ["KC-7.1.I.B"] },
   ),
   mc(
@@ -34,7 +34,7 @@ export const bank = topicBank("7.8", [
       ],
     ],
     "The flapper was its best-known image, though most women did not live like one.",
-    "The Congress choice is close because women had just won the vote, but the term was about daily life.",
+    "The “Congress” choice is plausible because women had just won the vote, but the term was about daily life.",
     { kc: ["KC-7.1.I.B"] },
   ),
   mc(
@@ -53,7 +53,7 @@ export const bank = topicBank("7.8", [
       ["writing the speeches of President Coolidge", "They did not do this."],
     ],
     "Their work drew on jazz, blues, and folk speech.",
-    "The copying choice is close because the group did argue over style, but its best-known writers used Black voices and forms.",
+    "The “copying” choice is plausible because the group did argue over style, but its best-known writers used Black voices and forms.",
     { lo: "I", kc: ["KC-7.2.I.B"] },
   ),
   mc(
@@ -72,7 +72,7 @@ export const bank = topicBank("7.8", [
       ],
     ],
     "It brought Black Southerners and Caribbean immigrants to the same neighborhood in New York.",
-    "The Eighteenth Amendment choice is close because nightclubs in Harlem did sell alcohol during the ban, but it was migration that built the community.",
+    "The “Eighteenth Amendment” choice is plausible because nightclubs in Harlem did sell alcohol during the ban, but it was migration that built the community.",
     { r: "causation", lo: "I", kc: ["KC-7.2.I.B"] },
   ),
   mc(
@@ -88,7 +88,7 @@ export const bank = topicBank("7.8", [
       ["whether women should be allowed to teach", "This was not in doubt."],
     ],
     "John Scopes was charged with teaching evolution, which state law did not allow.",
-    "The segregation choice is close because a famous case on schools did deal with it, but that was in 1954.",
+    "The “segregation” choice is plausible because a famous case on schools did deal with it, but that was in 1954.",
     { lo: "I", kc: ["KC-7.2.I.D"] },
   ),
   mc(
@@ -104,7 +104,7 @@ export const bank = topicBank("7.8", [
       ["Germany and Scandinavia", "They were favored over newer groups."],
     ],
     "It based quotas on the census of 1890, before most people from Italy, Poland, and Russia had come.",
-    "The Mexico choice is close because Mexican immigration was debated, but growers wanted workers, and Congress left it out.",
+    "The “Mexico” choice is plausible because Mexican immigration was debated, but growers wanted workers, and Congress left it out.",
     { kc: ["KC-7.2.II.A.ii"] },
   ),
   mc(
@@ -115,7 +115,7 @@ export const bank = topicBank("7.8", [
     2,
     "The Ku Klux Klan had large numbers of members in Indiana and Oregon",
     [
-      ["Many Black families left Georgia and Alabama", "This is about migration."],
+      ["Many Black families left Georgia and Alabama", "This concerns migration."],
       [
         "The Klan of the 1860s had attacked freedpeople in the South",
         "This was an earlier group.",
@@ -126,7 +126,7 @@ export const bank = topicBank("7.8", [
       ],
     ],
     "The new Klan attacked Catholics, Jews, and immigrants as well as Black Americans.",
-    "The Klan of the 1860s choice is close because it has the same name, but the claim is about the 1920s and the whole nation.",
+    "The “Klan of the 1860s” choice is plausible because it has the same name, but the claim is about the 1920s and the entire nation.",
     { kc: ["KC-7.2.II.A.ii"] },
   ),
   mc(
@@ -145,7 +145,7 @@ export const bank = topicBank("7.8", [
       ],
     ],
     "Many native-born Protestants linked drinking with Catholic immigrants.",
-    "The federal choice is close because many of them distrusted Washington, but they turned to it to win these laws.",
+    "The “federal” choice is plausible because many of them distrusted Washington, but they turned to it to win these laws.",
     { r: "comparison", lo: "I", kc: ["KC-7.2.I.D"] },
   ),
 ]);

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -344,10 +344,10 @@
     "title": "Evidence of Evolution",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Rocks, bones, and proteins are studied by different people with different tools. They tell the same story."
+    "summary": "How fossils, anatomy, molecular data, and biogeography provide evidence for evolution."
   },
   "framework": null,
-  "contentRevision": "9d5def92a4e491bf",
+  "contentRevision": "127519ab52e83f06",
   "questions": [
     {
       "id": "bio-7-6-q01",
@@ -371,7 +371,7 @@
         "Each layer holds fossils of its own time."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of a pile of newspapers. Where is last month’s?",
+      "distinguisher": "Consider a pile of newspapers. Where is last month’s?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -420,12 +420,12 @@
         "To see how closely the species are related",
         "To see how fast the members of each species move",
         "To find the age of a rock",
-        "To find out which species is the best"
+        "To determine which species is the best"
       ],
       "correctAnswer": 0,
-      "explanation": "The more recently two species shared an ancestor, the less time there has been for differences to build up.",
+      "explanation": "The more recently two species shared an ancestor, the less time there has been for differences to accumulate.",
       "choiceExplanations": [
-        "The more recently two species shared an ancestor, the less time there has been for differences to build up.",
+        "The more recently two species shared an ancestor, the less time there has been for differences to accumulate.",
         "This would not show in a sequence.",
         "This is done with isotopes.",
         "Evolution has no best species."
@@ -455,7 +455,7 @@
       "correctAnswer": 2,
       "explanation": "A vestigial structure is left over from an ancestor that used it.",
       "choiceExplanations": [
-        "The bones are what is left of something and not the beginning of it.",
+        "The bones are what is left of something rather than the beginning of it.",
         "They have no legs.",
         "A vestigial structure is left over from an ancestor that used it.",
         "Fish have no hip bones of this kind."
@@ -487,7 +487,7 @@
       "choiceExplanations": [
         "After one half-life, 50% would be left.",
         "After three, 12.5% would be left.",
-        "Multiply by the number of half-lives, which is two, and not by four.",
+        "Multiply by the number of half-lives, which is two, not by four.",
         "100% to 50% to 25% is two half-lives. 2 × 5,700 = 11,400."
       ],
       "nearMissIndex": 0,
@@ -521,7 +521,7 @@
         "It has 21 differences."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for the smallest number.",
+      "distinguisher": "Identify the smallest number.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -574,7 +574,7 @@
       "explanation": "You can compare only what both species have. A protein that is needed for respiration is found almost everywhere.",
       "choiceExplanations": [
         "It is nearly the same within a species.",
-        "Plants and fungi have it too.",
+        "Plants and fungi have it as well.",
         "You can compare only what both species have. A protein that is needed for respiration is found almost everywhere.",
         "Its job is the same everywhere."
       ],
@@ -621,7 +621,7 @@
       "concept": "bodies",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Sharks and dolphins have similar shapes, but dolphins have the same bones in their flippers that land mammals have in their legs. What does this show?",
+      "prompt": "Sharks and dolphins have similar shapes, but dolphins have the same bones in their flippers that land mammals have in their legs. What does this demonstrate?",
       "choices": [
         "Similar shapes can evolve separately.",
         "The two have the same shape because they are the same species.",
@@ -661,13 +661,13 @@
       "correctAnswer": 1,
       "explanation": "It has features of both, and it comes from a time between them. This is what common descent predicts.",
       "choiceExplanations": [
-        "This is about a lineage over millions of years.",
+        "This concerns a lineage over millions of years.",
         "It has features of both, and it comes from a time between them. This is what common descent predicts.",
         "Most do not.",
         "The fish are in the older rock."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Put the three in order by age, and look at the limbs.",
+      "distinguisher": "Put the three in order by age, and examine the limbs.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -681,7 +681,7 @@
       "concept": "sequences",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Two species of mice look almost the same. Their DNA differs in many places. A third species looks different but has DNA very close to that of the first. Which two are more closely related, and why?",
+      "prompt": "Two species of mice are nearly identical in appearance, but their DNA differs at many positions. A third species differs in appearance but has DNA very similar to that of the first. Which two are more closely related, and why?",
       "choices": [
         "The two that look alike, because looks show ancestry best",
         "None, because the three have different DNA",
@@ -697,7 +697,7 @@
         "Similar looks can evolve separately. Matches at many places in the DNA are much harder to explain by chance."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which kind of evidence is harder to fool?",
+      "distinguisher": "Which type of evidence is harder to mislead?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -197,7 +197,7 @@
       "title": "Cell Structure and Function",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      "summary": "The structure and function of the organelles, traced through the synthesis and secretion of a protein."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Membrane Transport",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Downhill is free. Uphill costs energy. Very large cargo needs a bag."
+    "summary": "How passive transport, active transport, endocytosis, and exocytosis move materials across membranes."
   },
   "framework": null,
-  "contentRevision": "a7706ee7f16c3716",
+  "contentRevision": "e72984f9c4d95073",
   "questions": [
     {
       "id": "bio-2-5-q01",
@@ -244,7 +244,7 @@
         "Movement from low to high concentration, using ATP",
         "Movement from high to low concentration, with no energy from the cell",
         "Movement of large particles in vesicles",
-        "Movement that happens only in plant cells"
+        "Movement that occurs only in plant cells"
       ],
       "correctAnswer": 1,
       "explanation": "The gradient itself drives the movement.",
@@ -307,15 +307,15 @@
         "It has the same DNA as the cell that takes it in."
       ],
       "correctAnswer": 0,
-      "explanation": "The membrane has to wrap around it.",
+      "explanation": "The membrane must wrap around it.",
       "choiceExplanations": [
-        "The membrane has to wrap around it.",
+        "The membrane must wrap around it.",
         "A whole cell cannot dissolve in a membrane.",
         "Endocytosis uses energy.",
         "It does not."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think about the size of a channel.",
+      "distinguisher": "Consider the size of a channel.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -329,7 +329,7 @@
       "concept": "gradients",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "What do the data show about how substance K enters the cells?",
+      "prompt": "What do the data demonstrate about how substance K enters the cells?",
       "choices": [
         "It enters by passive transport, because it moves from high to low.",
         "It does not enter the cells at any time.",
@@ -404,7 +404,7 @@
         "The table shows uptake into the cell."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look at the two concentrations.",
+      "distinguisher": "Consider the two concentrations.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -477,7 +477,7 @@
       "concept": "gradients",
       "difficulty": "hard",
       "skill": "visual-representations",
-      "prompt": "A substance has the same concentration on both sides of a membrane that it can cross. Which statement is correct?",
+      "prompt": "A substance has the same concentration on both sides of a membrane that it can cross. Which of the following statements is correct?",
       "choices": [
         "Molecules cross in both directions at equal rates.",
         "Molecules have stopped crossing the membrane.",
@@ -490,7 +490,7 @@
         "There is movement but no net movement. This is equilibrium.",
         "They keep moving at random.",
         "Nothing favors one direction.",
-        "Passive movement goes on."
+        "Passive movement continues."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Net change and movement are two different things.",
@@ -507,7 +507,7 @@
       "concept": "bulk",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A nerve cell releases signals by exocytosis thousands of times an hour, but its membrane does not keep getting larger. Which is the best explanation?",
+      "prompt": "A nerve cell releases signals by exocytosis thousands of times per hour, but the surface area of its membrane does not increase over time. Which is the best explanation?",
       "choices": [
         "The vesicles have no membrane of their own.",
         "The signals dissolve the extra membrane.",

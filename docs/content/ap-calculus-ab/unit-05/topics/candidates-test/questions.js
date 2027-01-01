@@ -13,7 +13,7 @@ export const bank = build("5.5", [
     "the-method",
     3,
     "easy",
-    "The function f is continuous on [a, b]. Which points must you compare to find its absolute maximum?",
+    "The function f is continuous on [a, b]. Which points must be compared to determine its absolute maximum?",
     [
       ["Critical points in (a, b), together with a and b", null],
       ["Critical points in (a, b) only", "The maximum could be at an endpoint."],
@@ -67,11 +67,11 @@ export const bank = build("5.5", [
       ["16", "This is f(−2), but −2 is not in the interval."],
       ["0", null],
       ["−9", "This is f(3). f(0) is greater."],
-      ["3", "This is an endpoint and not a value of f."],
+      ["3", "This is an endpoint rather than a value of f."],
     ],
     "A",
     "f′(x) = 3x² − 12 is 0 at ±2, and only 2 is in [0, 3]. f(0) = 0, f(2) = −16, and f(3) = −9.",
-    "Leave out critical points that are not in the interval.",
+    "Omit critical points that are not in the interval.",
   ),
   question(
     "the-method",
@@ -96,7 +96,7 @@ export const bank = build("5.5", [
     [
       ["f′(2) = 0", "This shows only that 2 is a critical point."],
       ["f(2) < f(0) and f(2) < f(5)", null],
-      ["f′(2) < f′(0) and f′(2) < f′(5)", "Compare values of f and not of f′."],
+      ["f′(2) < f′(0) and f′(2) < f′(5)", "Compare values of f rather than of f′."],
       [
         "f(2) < f(1) and f(2) < f(3)",
         "These are not the candidates. The endpoints are 0 and 5.",

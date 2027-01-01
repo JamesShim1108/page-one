@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–10%",
   status: "ready",
   description:
-    "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+    "Trace pollutants through water, soil, food chains, and human populations, and interpret dose-response curves.",
   quizzes: [
     {
       id: "apes-8-practice",

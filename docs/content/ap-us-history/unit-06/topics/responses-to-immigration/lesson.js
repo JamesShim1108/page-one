@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.9", {
   summary:
-    "Some Americans opened settlement houses. Others closed the door. The debate over who could become an American, and on what terms.",
+    "How Americans debated immigration and assimilation, from settlement houses to restrictive laws.",
   minutes: 9,
   goals: [
     "Explain how nativists and lawmakers tried to limit immigration.",

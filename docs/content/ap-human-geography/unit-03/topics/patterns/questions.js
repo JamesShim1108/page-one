@@ -26,17 +26,17 @@ export const bank = build("3.3", [
     ],
     "A",
     "A shared language or holiday can do this.",
-    "Think of petals that meet at the center.",
+    "Consider petals that meet at the center.",
   ),
   question(
     "sense-of-place",
     1,
     "easy",
-    "Neighbors paint a mural about their history on a blank wall. What is this an example of?",
+    "Neighbors paint a mural about their history on a blank wall. Of which concept is this an example?",
     [
       ["Placemaking", null],
       ["Colonialism", "No outside power is taking control."],
-      ["Relocation diffusion", "Nobody has moved."],
+      ["Relocation diffusion", "No one has moved."],
       ["Ethnocentrism", "They are not judging another culture."],
     ],
     "B",
@@ -62,7 +62,7 @@ export const bank = build("3.3", [
     "together-apart",
     3,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "Religion has no link to politics in this country.",
@@ -87,9 +87,9 @@ export const bank = build("3.3", [
     "sense-of-place",
     5,
     "medium",
-    "At the scale of the world, a map shows a country as Buddhist. At a local scale, it shows many Muslim and Hindu villages. What does this show?",
+    "At the scale of the world, a map shows a country as Buddhist. At a local scale, it shows many Muslim and Hindu villages. What does this demonstrate?",
     [
-      ["One of the two maps must be wrong.", "Both can be right."],
+      ["One of the two maps must be incorrect.", "Both can be correct."],
       ["The pattern depends on the scale of the map.", null],
       [
         "The religion of the country changes from day to day.",
@@ -141,7 +141,7 @@ export const bank = build("3.3", [
     ],
     "A",
     "People who feel that the state is not theirs may want one of their own.",
-    "Look at it through the eyes of the third.",
+    "Consider it through the eyes of the third.",
   ),
   question(
     "ethnicity-gender",
@@ -151,11 +151,11 @@ export const bank = build("3.3", [
     [
       [
         "It has many restaurants that serve the group’s food.",
-        "This could be found in either kind of neighborhood.",
+        "This could be found in either type of neighborhood.",
       ],
       [
         "Its people hold a festival each summer.",
-        "This could be found in either kind of neighborhood.",
+        "This could be found in either type of neighborhood.",
       ],
       ["Its people say that they like to live near relatives.", "This points to choice."],
       [
@@ -165,6 +165,6 @@ export const bank = build("3.3", [
     ],
     "C",
     "A rule that kept people out of other areas shows that they did not freely choose this one.",
-    "Look for proof that people had no choice.",
+    "Identify proof that people had no choice.",
   ),
 ]);

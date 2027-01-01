@@ -17,7 +17,7 @@ export const bank = build("3.2", [
     "forces-and-properties",
     4,
     "easy",
-    "Two liquids are at the same temperature. Liquid A has stronger intermolecular forces than liquid B. Which statement is true?",
+    "Two liquids are at the same temperature. Liquid A has stronger intermolecular forces than liquid B. Which of the following statements is true?",
     [
       [
         "A has a higher vapor pressure.",
@@ -38,7 +38,7 @@ export const bank = build("3.2", [
     "four-kinds",
     4,
     "easy",
-    "A solid is very hard, melts above 1,700°C, and does not conduct electricity even when melted. Which kind of solid is it most likely to be?",
+    "A solid is very hard, melts above 1,700°C, and does not conduct electricity even when melted. Which type of solid is it most likely to be?",
     [
       ["Ionic", "An ionic solid conducts when it is melted."],
       ["Metallic", "A metal conducts as a solid."],
@@ -46,14 +46,14 @@ export const bank = build("3.2", [
       ["Covalent network", null],
     ],
     "A",
-    "Covalent bonds through the whole solid make it hard and difficult to melt, and there are no ions or free electrons.",
+    "Covalent bonds through the entire solid make it hard and difficult to melt, and there are no ions or free electrons.",
     "Ionic and network solids both melt at high temperatures. What happens when they melt tells them apart.",
   ),
   question(
     "four-kinds",
     3,
     "easy",
-    "Based on the table, which kind of solid is Y?",
+    "Based on the table, which type of solid is Y?",
     [
       ["Ionic", null],
       ["Metallic", "A metal would conduct as a solid."],
@@ -62,7 +62,7 @@ export const bank = build("3.2", [
     ],
     "B",
     "Y conducts only when its charged particles are free to move, which is the sign of an ionic solid.",
-    "Look at both columns about conducting. “No” and then “Yes” means ions.",
+    "Consider both columns about conducting. “No” and then “Yes” means ions.",
     solids,
   ),
   question(
@@ -86,7 +86,7 @@ export const bank = build("3.2", [
       ],
     ],
     "B",
-    "X is a molecular solid. Only intermolecular forces have to be overcome when it melts.",
+    "X is a molecular solid. Only intermolecular forces must be overcome when it melts.",
     "Decide what is separated. In a molecular solid it is whole molecules.",
     solids,
   ),
@@ -142,7 +142,7 @@ export const bank = build("3.2", [
     "four-kinds",
     6,
     "hard",
-    "CO₂ is a gas at room temperature, and SiO₂ melts at about 1,700°C. Which statement best explains the difference?",
+    "CO₂ is a gas at room temperature, and SiO₂ melts at about 1,700°C. Which of the following statements best explains the difference?",
     [
       [
         "The Si–O bond is much stronger than the C=O bond.",
@@ -160,7 +160,7 @@ export const bank = build("3.2", [
     ],
     "A",
     "Only weak dispersion forces hold CO₂ molecules near each other. To melt SiO₂, covalent bonds must break.",
-    "Ask what has to be overcome in each case, and not which bond is stronger.",
+    "Determine what has to be overcome in each case, not which bond is stronger.",
   ),
   question(
     "four-kinds",

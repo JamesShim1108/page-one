@@ -38,7 +38,7 @@ export const bank = build("6.2", [
         "The firm’s own costs are private, written down or not.",
       ],
       ["A cost or benefit for people outside a trade", null],
-      ["The profit that a firm makes abroad", "This has nothing to do with outsiders."],
+      ["The profit that a firm makes abroad", "This is unrelated to outsiders."],
       ["A tax that the government puts on trade", "This is a policy."],
     ],
     "D",
@@ -53,7 +53,7 @@ export const bank = build("6.2", [
     [
       [
         "She plants more than the socially optimal amount.",
-        "She ignores a benefit and not a cost.",
+        "She ignores a benefit rather than a cost.",
       ],
       ["She plants exactly the optimal amount.", "She does not count the joy of others."],
       [
@@ -118,7 +118,7 @@ export const bank = build("6.2", [
     "negative",
     4,
     "medium",
-    "A steel mill pollutes the air. How should you show this on a supply and demand graph?",
+    "A steel mill pollutes the air. How should this be shown on a supply and demand graph?",
     [
       [
         "Shift the supply curve left, because pollution is a cost.",

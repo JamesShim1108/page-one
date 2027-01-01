@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.1", {
   summary:
-    "Two world wars, a great depression, and the first national radio shows: fifty-five years in which Americans argued over what government was for, and what their country owed the world.",
+    "The context for Period 7: economic change, reform, global conflict, and debates over the role of government and the nation’s place in the world.",
   minutes: 9,
   goals: [
     "Name the three big stories of Period 7 and how they connect.",

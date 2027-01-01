@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.4", {
-  summary: "People once drained swamps to get rid of them. Then the floods came.",
+  summary:
+    "The ecological functions of wetlands and mangroves, and the threats they face.",
   minutes: 5,
   learningGoals: [
     "STB-3.E Describe the impacts of human activity on wetlands and mangroves.",

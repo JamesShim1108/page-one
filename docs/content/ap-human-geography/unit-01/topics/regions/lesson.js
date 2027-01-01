@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.7", {
-  summary:
-    "Three ways to draw a line around places, and why people argue about the lines.",
+  summary: "How geographers define formal, functional, and perceptual regions.",
   minutes: 7,
   learningGoals: [
     "1.7 (SPS-1.A) Describe different ways that geographers define regions.",

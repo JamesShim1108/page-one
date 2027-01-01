@@ -48,7 +48,7 @@ export const bank = build("6.5", [
       ["g is constant.", "That would need f to be 0."],
     ],
     "B",
-    "g′ = f, and a negative derivative means that g goes down.",
+    "g′ = f, and a negative derivative means that g decreases.",
     "The sign of f gives the direction of g. It does not give the sign of g.",
   ),
   question(
@@ -67,7 +67,7 @@ export const bank = build("6.5", [
     ],
     "B",
     "g′ = f changes from positive to negative at x = 7.",
-    "Look for the place where f crosses the axis going down. The top of the graph of f is something else.",
+    "Identify the place where f crosses the axis going down. The top of the graph of f is something else.",
     pieces,
   ),
   question(
@@ -78,12 +78,12 @@ export const bank = build("6.5", [
     [
       ["2", "This is f(6), the height of the graph."],
       ["4", null],
-      ["6", "This leaves out the area below the axis from x = 0 to x = 2."],
+      ["6", "This omits the area below the axis from x = 0 to x = 2."],
       ["8", "This adds the area below the axis when it should be subtracted."],
     ],
     "C",
     "From 0 to 2 the net area is −2. From 2 to 4 it is 2, and from 4 to 6 it is 4. The total is 4.",
-    "g starts collecting at x = 0, so the part below the axis counts too.",
+    "g starts collecting at x = 0, so the part below the axis counts as well.",
     pieces,
   ),
   question(
@@ -119,7 +119,7 @@ export const bank = build("6.5", [
       ],
       [
         "The graph of f has its lowest point before x = 2.",
-        "The lowest point of f is about how fast g falls.",
+        "The lowest point of f concerns how fast g falls.",
       ],
     ],
     "B",
@@ -131,7 +131,7 @@ export const bank = build("6.5", [
     "same-rules",
     2,
     "medium",
-    "Let g(x) = ∫[1, x] f(t) dt. On 1 < x < 5, f is positive and decreasing. Which statement describes the graph of g on this interval?",
+    "Let g(x) = ∫[1, x] f(t) dt. On 1 < x < 5, f is positive and decreasing. Which of the following statements describes the graph of g on this interval?",
     [
       ["It is falling and concave down.", "f is positive, so g is rising."],
       ["It is falling and concave up.", "Both parts are reversed."],
@@ -176,7 +176,7 @@ export const bank = build("6.5", [
       ],
     ],
     "B",
-    "g changes concavity where g′ = f changes between increasing and decreasing. That happens at the peak and at the low point of f.",
+    "g changes concavity where g′ = f changes between increasing and decreasing. That occurs at the peak and at the low point of f.",
     "Peaks and valleys of f give inflection points of g. Zeros of f give extrema of g.",
     wave,
   ),

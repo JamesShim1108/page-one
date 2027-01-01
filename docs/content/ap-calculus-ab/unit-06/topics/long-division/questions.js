@@ -16,8 +16,8 @@ export const bank = build("6.10", [
       ["Use long division", null],
     ],
     "B",
-    "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction.",
-    "Compare degrees. When the top is at least as big, division comes first.",
+    "The top has degree 3 and the bottom has degree 1, so divide to obtain a polynomial plus a simple fraction.",
+    "Compare degrees. When the top is at least as large, division comes first.",
   ),
   question(
     "divide",
@@ -97,7 +97,10 @@ export const bank = build("6.10", [
       ["arctan((x + 2)/3) + C", "Substitution also brings out a factor of 1/3."],
       ["(1/9) arctan((x + 2)/9) + C", "a² is 9, so a is 3."],
       ["(1/3) arctan((x + 2)/3) + C", null],
-      ["(1/3) arcsin((x + 2)/3) + C", "arcsin goes with a square root in the bottom."],
+      [
+        "(1/3) arcsin((x + 2)/3) + C",
+        "arcsin corresponds to a square root in the denominator.",
+      ],
     ],
     "A",
     "x² + 4x + 13 = (x + 2)² + 9, so u = x + 2 and a = 3 in (1/a) arctan(u/a).",

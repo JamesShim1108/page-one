@@ -17,7 +17,7 @@ export const bank = build("4.6", [
     "self-determination",
     1,
     "easy",
-    "Hana practices the violin every day because she loves how it feels to play. What kind of motivation is this?",
+    "Hana practices the violin every day because she loves how it feels to play. What type of motivation is this?",
     [
       ["Extrinsic motivation", "This comes from an outside reward or punishment."],
       ["A drive", "A drive comes from a need of the body, such as thirst."],
@@ -26,7 +26,7 @@ export const bank = build("4.6", [
     ],
     "A",
     "The activity itself is the reward.",
-    "Ask what would happen if no one paid or praised her. She would still play.",
+    "Determine what would happen if no one paid or praised her. She would still play.",
   ),
   question(
     "eating-and-belonging",
@@ -41,7 +41,7 @@ export const bank = build("4.6", [
     ],
     "B",
     "Ghrelin increases hunger, and the hypothalamus responds to it.",
-    "Ghrelin makes the stomach growl. Leptin lets you leave the table.",
+    "Ghrelin makes the stomach growl. Leptin allows you to leave the table.",
   ),
   question(
     "self-determination",
@@ -95,7 +95,7 @@ export const bank = build("4.6", [
         "Eating the cookie returned his body to balance.",
         "This is how drive-reduction theory would explain it.",
       ],
-      ["Ty has an instinct to eat sweet foods.", "Neither theory is about instincts."],
+      ["Ty has an instinct to eat sweet foods.", "Neither theory concerns instincts."],
       ["He had no need for food, so the cookie itself attracted him.", null],
       [
         "The cookie raised the level of ghrelin before his meal.",
@@ -127,7 +127,7 @@ export const bank = build("4.6", [
       ["A promised prize can weaken intrinsic motivation.", null],
     ],
     "C",
-    "Only the children who drew in order to get a prize drew less when there was no prize, 8 minutes compared with 15.",
+    "Only the children who drew in order to obtain a prize drew less when there was no prize, 8 minutes compared with 15.",
     "Compare the promised prize with the surprise. The prize is the same, but the reason for drawing is not.",
     drawing,
   ),
@@ -135,19 +135,19 @@ export const bank = build("4.6", [
     "arousal",
     1,
     "medium",
-    "Vic quits hobbies as soon as they feel familiar, and he says that quiet weekends drive him crazy. Which part of sensation seeking does this show best?",
+    "Vic quits hobbies as soon as they feel familiar, and he says that quiet weekends drive him crazy. Which part of sensation seeking does this illustrate best?",
     [
       ["Boredom susceptibility", null],
       ["Disinhibition", "This is acting without holding back, often in social settings."],
       ["Thrill or adventure seeking", "Nothing here involves physical risk."],
       [
         "Approach-avoidance",
-        "This is a kind of conflict and not a part of sensation seeking.",
+        "This is a type of conflict rather than a part of sensation seeking.",
       ],
     ],
     "C",
     "He cannot stand repetition and gets bored easily.",
-    "The clue is what he runs away from, which is routine, and not what he runs toward.",
+    "The clue is what he runs away from, which is routine, not what he runs toward.",
   ),
   question(
     "eating-and-belonging",
@@ -192,7 +192,7 @@ export const bank = build("4.6", [
     ],
     "C",
     "The ride increases tension. Drive-reduction theory says that we act to reduce it.",
-    "Look for behavior that raises arousal and does not bring the body back to balance.",
+    "Identify behavior that raises arousal and does not bring the body back to balance.",
   ),
   question(
     "self-determination",
@@ -210,7 +210,7 @@ export const bank = build("4.6", [
       ],
       [
         "The company already has more ideas than it can use this year.",
-        "This is about the number of ideas and not about the effect of a bonus.",
+        "This concerns the number of ideas rather than the effect of a bonus.",
       ],
       [
         "Workers who enjoy their jobs tend to stay longer at the company.",

@@ -53,7 +53,7 @@ export const items = [
         "This is the usual meaning, but “in my studies” is not about his body.",
       ],
       ["Put up with", "He says that his school days were pleasant."],
-      ["Stayed in one place", "The text is about how good a student he was."],
+      ["Stayed in one place", "The text concerns how good a student he was."],
       ["Ranked", null],
     ],
     "He compares his studies with his behavior, in which he did “not always so well.” To stand well in something is to have a high place in it.",
@@ -75,7 +75,7 @@ export const items = [
       ["It is glad that Eppie and her father have come home.", null],
       [
         "It is hungry and wants to be fed.",
-        "Nothing in the text is about food for the dog.",
+        "Nothing in the text concerns food for the dog.",
       ],
       [
         "It is afraid of the kitten under the loom.",
@@ -121,11 +121,11 @@ export const items = [
       ["It names a custom of the village and then gives reasons for it.", null],
       [
         "It describes a wedding and then tells what happened after it.",
-        "The text is about the best time for a wedding, and no wedding takes place in it.",
+        "The text concerns the best time for a wedding, and no wedding occurs in it.",
       ],
       [
         "It compares the weddings of rich people with those of poor people.",
-        "Nothing in the text is about money or rank.",
+        "Nothing in the text concerns money or rank.",
       ],
       [
         "It gives an opinion of the village and then shows that the opinion is wrong.",
@@ -152,7 +152,7 @@ export const items = [
       ],
       [
         "It describes a quiet room and then tells how an argument starts.",
-        "The room stays nearly silent to the end.",
+        "The room remains nearly silent to the end.",
       ],
       [
         "It moves from the man who has been speaking to the people who have been listening.",
@@ -231,7 +231,7 @@ export const items = [
       ],
       [
         "Text 1 is about a rare bird, and Text 2 is about a common one.",
-        "It is the other way around: hummingbirds were “plentiful,” and the macaw is among the “rarest.”",
+        "It is the reverse: hummingbirds were “plentiful,” and the macaw is among the “rarest.”",
       ],
       [
         "Text 1 describes a bird that he has read about, and Text 2 describes one that he has seen.",
@@ -282,7 +282,7 @@ export const items = [
         "he has written to me",
         "If he had written, the narrator would not fear that he must “wait a lifetime.”",
       ],
-      ["he has sold the machine", "Nothing in the text is about a sale."],
+      ["he has sold the machine", "Nothing in the text concerns a sale."],
       ["he has never returned", null],
       ["he has grown old at home", "The man “vanished,” so he is not at home."],
     ],
@@ -298,7 +298,7 @@ export const items = [
     [
       [
         "the great depth of the water",
-        "The next sentence speaks of “this uniformity of level,” which is about height and not depth.",
+        "The next sentence speaks of “this uniformity of level,” which concerns height rather than depth.",
       ],
       ["the extreme flatness of the land", null],
       [
@@ -358,7 +358,7 @@ export const items = [
     [
       [
         "In the wet year of 2021, the field with clover gave 2.9 tons and the bare field gave 3.0 tons.",
-        "This is a wet year, and the claim is about a dry one.",
+        "This is a wet year, and the claim concerns a dry one.",
       ],
       [
         "In the dry year of 2022, the field with clover gave 2.4 tons and the bare field gave 1.5 tons.",
@@ -366,7 +366,7 @@ export const items = [
       ],
       [
         "The bare field gave 3.0 tons in 2021 and only 1.5 tons in 2022.",
-        "This shows that a dry year hurts the bare field but says nothing about clover.",
+        "This shows that a dry year hurts the bare field but does not address clover.",
       ],
       [
         "The field with clover gave more beans in 2021 than it did in 2022.",
@@ -480,9 +480,9 @@ export const items = [
     [
       [
         "choices;",
-        "What follows is a list and not a complete sentence, so a semicolon does not fit.",
+        "What follows is a list rather than a complete sentence, so a semicolon does not fit.",
       ],
-      ["choices", "Something has to mark the start of the list."],
+      ["choices", "Something must mark the start of the list."],
       ["choices:", null],
       ["choices, such as:", "A colon should not come right after “such as.”"],
     ],
@@ -512,7 +512,7 @@ export const items = [
     "Each of the paintings in the hall [_] a small card that tells who painted it and when. Visitors often read the card first and then step back to look.",
     "D",
     [
-      ["have", "The subject is “each,” and not “paintings.”"],
+      ["have", "The subject is “each,” rather than “paintings.”"],
       ["has", null],
       ["are having", "This form is plural and does not fit a fact that is always true."],
       ["having", "“Having” alone cannot be the main verb of a sentence."],
@@ -528,7 +528,7 @@ export const items = [
       ["had built", null],
       [
         "have built",
-        "This form connects a past action with the present, but the whole story is in the past.",
+        "This form connects a past action with the present, but the entire story is in the past.",
       ],
       ["build", "The rest of the sentence is in the past."],
       ["will build", "The shelter was finished before the boat came."],
@@ -565,7 +565,7 @@ export const items = [
       ],
       [
         "it took the astronomer nine shelves to hold her notebooks.",
-        "The word right after the comma has to name the person who was known.",
+        "The word right after the comma must name the person who was known.",
       ],
     ],
     "The opening phrase describes a person. The astronomer has to come directly after the comma.",
@@ -656,11 +656,11 @@ export const items = [
     [
       [
         "Sundials are among the oldest tools for telling time, and some from Egypt are more than 3,000 years old.",
-        "This is about their age and not about how they work.",
+        "This concerns their age rather than how they work.",
       ],
       [
         "The upright part of a sundial, which is called a gnomon, points to the hour.",
-        "It is the shadow that points to the hour, and this leaves out the light.",
+        "It is the shadow that points to the hour, and this omits the light.",
       ],
       [
         "At night, people in Egypt had to find other ways to tell the time.",
@@ -692,7 +692,7 @@ export const items = [
       ],
       [
         "The Eads Bridge opened in 1874, nine years before the Brooklyn Bridge.",
-        "This contrasts their dates and not their designs.",
+        "This contrasts their dates rather than their designs.",
       ],
       [
         "Both the Eads Bridge and the Brooklyn Bridge are made of steel and are still in use.",
@@ -732,7 +732,7 @@ export const items = [
       ],
       [
         "Glass cylinders of gases were used in 1856 to learn how sunlight warms the air.",
-        "This leaves out Foote altogether.",
+        "This omits Foote altogether.",
       ],
     ],
     "An introduction says who the person was and why she matters. This choice gives her name, her work, its date, and its importance.",

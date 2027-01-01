@@ -4,12 +4,12 @@
     "id": "macro",
     "title": "AP Macroeconomics",
     "shortTitle": "AP Macroeconomics",
-    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "description": "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
     "status": "ready",
     "period": "Markets, money, and policy",
     "subject": "Social sciences",
     "order": 16,
-    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+    "previewDescription": "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Basic Economic Concepts",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "description": "Study scarcity, comparative advantage, and the supply and demand model that underlies every later unit.",
     "quizzes": [
       {
         "id": "macro-1-practice",
@@ -217,7 +217,7 @@
       "title": "Scarcity",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "You can have almost anything. You cannot have everything. Economics starts there."
+      "summary": "How scarcity requires individuals and societies to make choices."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -338,7 +338,7 @@
       {
         "id": "c1",
         "label": "Part (c) (i)",
-        "prompt": "(c) (i) Tamar is producing 10 tractors and 70 tons of rice. What does this say about its resources? Explain.",
+        "prompt": "(c) (i) Tamar is producing 10 tractors and 70 tons of rice. What does this indicate about its resources? Explain.",
         "required": true,
         "rows": 4,
         "placeholder": "Answer in a sentence or two. Show the numbers in any calculation.",
@@ -401,21 +401,21 @@
         "field": "c1",
         "label": "(c) (i) Idle resources",
         "points": 1,
-        "guidance": "Earn the point for saying that some resources are unused or used badly, because with 10 tractors it could make 90 tons of rice."
+        "guidance": "Earn the point for stating that some resources are unused or used badly, because with 10 tractors it could make 90 tons of rice."
       },
       {
         "id": "d1-p1",
         "field": "d1",
         "label": "(d) (i) Direction",
         "points": 1,
-        "guidance": "Earn the point for saying that the PPC shifts outward by more, or faster."
+        "guidance": "Earn the point for stating that the PPC shifts outward by more, or faster."
       },
       {
         "id": "d2-p1",
         "field": "d2",
         "label": "(d) (ii) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that tractors are capital, so Tamar will have more resources for later production."
+        "guidance": "Earn the point for stating that tractors are capital, so Tamar will have more resources for later production."
       }
     ],
     "modelResponse": "(a) (i) Rice falls by 90 − 70 = 20 tons, and tractors rise by 10. 20 ÷ 10 = 2 tons of rice for each tractor.\n\n(b) (i) It would bow outward. Each step of 10 tractors costs more rice than the one before: 10, 20, 30, and then 40 tons. The opportunity cost increases.\n\n(c) (i) Some of its resources are unemployed or used inefficiently. With 10 tractors, Tamar could make 90 tons of rice, so 70 tons puts it inside its PPC.\n\n(d) (i) Its PPC will shift outward by more.\n\n(d) (ii) Tractors are capital goods. They add to the resources that Tamar can use to produce in later years.",
@@ -423,10 +423,10 @@
     "commonErrors": [
       "Giving 20 tons as the cost of one tractor in (a). That is the cost of ten.",
       "Writing in (c) that the PPC has shifted inward. The curve has not moved.",
-      "Saying in (d) that tractors are “worth more.” The point is that they help to produce other goods."
+      "Stating in (d) that tractors are “worth more.” The point is that they help to produce other goods."
     ],
     "title": "An island with two goods",
-    "headline": "Read a PPC, calculate a cost, and explain a shift.",
+    "headline": "Interpret a PPC, calculate an opportunity cost, and explain a shift.",
     "prompt": "The country of Tamar uses all of its resources to make only tractors and rice. The table shows some of the combinations that it can produce. (The country and the numbers are made up for practice.)"
   }
 }

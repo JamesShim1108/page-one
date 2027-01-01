@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
-  summary: "From satellites to front-porch interviews: how geographers find things out.",
+  summary:
+    "How geographers collect data through geospatial technologies and field research.",
   minutes: 6,
   learningGoals: [
     "1.2 (IMP-1.B) Identify different methods of geographic data collection.",

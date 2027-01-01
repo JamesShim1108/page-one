@@ -2,7 +2,7 @@ import { excerpts, lesson as build, section, sort, table } from "../../../kit.js
 
 export const lesson = build("8.3", {
   summary:
-    "Put a phrase in the wrong place, and you have a rusty captain. Put an aside in the right place, and you have Mark Twain.",
+    "How the placement of modifiers and parenthetical elements affects meaning, with examples from Twain.",
   minutes: 8,
   learningGoals: [
     "7.B (STL-1) Explain how writers use modifiers and parenthetical elements to show relationships among ideas.",

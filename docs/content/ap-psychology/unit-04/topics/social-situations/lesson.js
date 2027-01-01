@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "How other people, even strangers, change what we say and do.",
+  summary: "How social situations influence individual and group behavior.",
   minutes: 15,
   learningGoals: [
     "4.3.A Explain how the social situation affects behavior and mental processes.",

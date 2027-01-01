@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("9.3", {
   summary:
-    "Enthalpy pulls one way, and entropy may pull the other. Temperature decides who wins.",
+    "How to use Gibbs free energy to determine whether a process is thermodynamically favored.",
   minutes: 10,
   learningGoals: [
     "9.3.A Explain whether a physical or chemical process is thermodynamically favored based on an evaluation of ΔG°.",

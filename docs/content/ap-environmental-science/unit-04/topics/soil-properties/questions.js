@@ -17,12 +17,12 @@ export const bank = build("4.3", [
     "particle-size",
     1,
     "easy",
-    "Which kind of soil particle is the largest?",
+    "Which type of soil particle is the largest?",
     [
       ["Clay", "Clay particles are the smallest."],
       ["Silt", "Silt is between clay and sand."],
       ["Sand", null],
-      ["Loam", "Loam is a mixture and not a size of particle."],
+      ["Loam", "Loam is a mixture rather than a size of particle."],
     ],
     "B",
     "Sand particles are the largest, and you can see and feel them.",
@@ -47,7 +47,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "Large particles leave large pores, so sandy soil has a high permeability.",
-    "Look at the size of each space and not at the number of spaces.",
+    "Consider the size of each space rather than the number of spaces.",
   ),
   question(
     "texture",
@@ -114,7 +114,7 @@ export const bank = build("4.3", [
     ],
     "D",
     "Lime is basic, so it makes acidic soil less acidic.",
-    "Compare 4.8 with 6.5. The pH must go up.",
+    "Compare 4.8 with 6.5. The pH must increase.",
   ),
   question(
     "texture",
@@ -139,7 +139,7 @@ export const bank = build("4.3", [
     [
       [
         "Clay has fewer spaces than sand, but each one is larger.",
-        "Clay has many tiny spaces.",
+        "Clay has many very small spaces.",
       ],
       [
         "Clay particles are heavier, so they push water down faster.",
@@ -176,7 +176,7 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "Dry soil soaks up some of the water. A difference in time could come from the moisture and not from the kind of soil.",
+    "Dry soil soaks up some of the water. A difference in time could come from the moisture rather than from the type of soil.",
     "List everything that differs between the two setups. Only the soil type should be on the list.",
   ),
 ]);

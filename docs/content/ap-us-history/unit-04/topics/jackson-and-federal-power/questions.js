@@ -27,7 +27,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "The Whigs favored the American System and a more active role for the federal government in the economy.",
-    d: "The limited government choice is close because it describes the opposing party, the Democrats.",
+    d: "The “limited government” choice is plausible because it describes the opposing party, the Democrats.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Jackson portrayed the Bank as an institution that served the rich and had too much power, and he won reelection after the veto.",
-    d: "The currency choice is close because the Bank had a role in the currency, but Jackson's argument was about privilege.",
+    d: "The “currency” choice is plausible because the Bank had a role in the currency, but Jackson's argument was about privilege.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Southerners thought the high tariffs raised prices and served Northern manufacturers, and South Carolina declared them null and void.",
-    d: "The Bank choice is close because the Bank War took place at the same time, but nullification was a protest against the tariffs.",
+    d: "The “Bank” choice is plausible because the Bank War occurred at the same time, but nullification was a protest against the tariffs.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "The compromise tariff lowered duties gradually, and the Force Act allowed the president to enforce the law, so South Carolina backed down.",
-    d: "The army choice is close because Jackson threatened force, but the crisis ended through a compromise.",
+    d: "The “army” choice is plausible because Jackson threatened force, but the crisis ended through a compromise.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "The law gave the president power to negotiate the exchange of land and became the basis for the removal of many nations.",
-    d: "The foreign nation choice is close because the Cherokee did seek that recognition, but the law supported removal.",
+    d: "The “foreign nation” choice is plausible because the Cherokee did seek that recognition, but the law supported removal.",
   },
   {
     id: "q06",
@@ -158,7 +158,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Frontier settlers wanted to expand, and cotton made Southeastern land very valuable.",
-    d: "The alliance choice is close because the fear of a British alliance was a cause of the War of 1812, but removal in the 1830s was driven by land.",
+    d: "The “alliance” choice is plausible because the fear of a British alliance was a cause of the War of 1812, but removal in the 1830s was driven by land.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Under the Indian Removal Act and the Treaty of New Echota, the army forced the Cherokee westward.",
-    d: "The voluntary migration choice is close because some Cherokee had moved earlier, but this removal was forced.",
+    d: "The “voluntary migration” choice is plausible because some Cherokee had moved earlier, but this removal was forced.",
   },
   {
     id: "q08",
@@ -210,7 +210,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Democrats under Jackson distrusted concentrated economic power, while Whigs followed Clay's American System.",
-    d: "The national bank choice is close because the bank divided the parties, but the Whigs were the party of the bank.",
+    d: "The “national bank” choice is plausible because the bank divided the parties, but the Whigs were the party of the bank.",
   },
   {
     id: "t01",
@@ -228,7 +228,7 @@ export const bank = topicBank("4.8", [
       ],
       [
         "announce that the army would force the remaining nations to leave if they refused",
-        "He says nothing about the use of the army.",
+        "He does not address the use of the army.",
       ],
       [
         "defend the Supreme Court's recent decisions on the rights of the Cherokee Nation",
@@ -236,7 +236,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Jackson reports that two nations have agreed to removal and expects that others will follow their example.",
-    d: "The repeal choice is close because the excerpt discusses the law, but Jackson is defending it.",
+    d: "The “repeal” choice is plausible because the excerpt discusses the law, but Jackson is defending it.",
     stim: excerpts.jacksonRemoval,
   },
   {
@@ -263,7 +263,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "Jackson says that removal would end all danger of collision between the General and State governments on account of the Indians.",
-    d: "The self-government choice is close because the nations had sought to keep their governments, but Jackson argues for moving them.",
+    d: "The “self-government” choice is plausible because the nations had sought to keep their governments, but Jackson argues for moving them.",
     stim: excerpts.jacksonRemoval,
   },
   {
@@ -289,7 +289,7 @@ export const bank = topicBank("4.8", [
       ],
     ],
     why: "The president's account shows federal policy and its justification, but not the experience of the nations that were removed.",
-    d: "The decades-later choice is close because many historical sources are late, but this message was delivered in 1830.",
+    d: "The “decades-later” choice is plausible because many historical sources are late, but this message was delivered in 1830.",
     stim: excerpts.jacksonRemoval,
   },
 ]);

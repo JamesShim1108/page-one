@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary: "Why do they vote that way? Look at the voters, the party, and the map.",
+  summary:
+    "How partisanship, constituents, and theories of representation influence congressional behavior.",
   minutes: 8,
   learningGoals: [
     "2.3.A Explain how congressional behavior is influenced by election processes, partisanship, and divided government.",

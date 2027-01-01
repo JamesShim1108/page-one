@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary: "Water goes where the solutes are. The rest is vocabulary and one equation.",
+  summary:
+    "How to predict the movement of water by osmosis, and how to calculate water potential.",
   minutes: 9,
   learningGoals: [
     "2.7.A Explain how concentration gradients affect the movement of molecules across membranes.",

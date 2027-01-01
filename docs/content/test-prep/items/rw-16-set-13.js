@@ -34,7 +34,7 @@ export const items = [
       ],
       [
         "They grow taller as they come near a coast.",
-        "This is true of the waves in Text 2 and not of the landslides.",
+        "This is true of the waves in Text 2 rather than of the landslides.",
       ],
       ["They are fast and can do great damage.", null],
     ],
@@ -132,7 +132,7 @@ export const items = [
       ],
       [
         "Ranchers there used wooden stakes to hold up fences in the 1880s.",
-        "These stakes came later and had nothing to do with finding the way.",
+        "These stakes came later and were unrelated to finding the way.",
       ],
       ["An early traveler’s diary tells of setting stakes to mark the way.", null],
     ],
@@ -148,16 +148,16 @@ export const items = [
     [
       [
         "Kansas receives less rain today than the states to its east.",
-        "This is about today and not about the time of the glacier.",
+        "This concerns today rather than the time of the glacier.",
       ],
       [
         "Spruce trees grow well in parts of Canada today.",
-        "This tells where spruce grows now and not where it once grew.",
+        "This tells where spruce grows now rather than where it once grew.",
       ],
       ["Spruce pollen was found in 13,000-year-old mud in Kansas.", null],
       [
         "Tools made by people 9,000 years ago were found under the grass in Kansas.",
-        "Tools do not show what kinds of trees grew there.",
+        "Tools do not show what types of trees grew there.",
       ],
     ],
     "The claim is that spruce forest reached Kansas 12,000 to 14,000 years ago. Spruce pollen of that age in Kansas is what the claim predicts.",
@@ -172,7 +172,7 @@ export const items = [
     [
       [
         "Traps set in deep water usually catch many more crabs in summer than in winter.",
-        "This shows a change with the season but says nothing about male and female crabs.",
+        "This shows a change with the season but does not address male and female crabs.",
       ],
       [
         "Female crabs of this species are usually smaller than male crabs.",
@@ -196,7 +196,7 @@ export const items = [
     [
       [
         "Untreated seafood spoils in a few days, even under refrigeration.",
-        "This would make the treatment more useful and not less.",
+        "This would make the treatment more useful rather than less.",
       ],
       ["Few shoppers will buy seafood treated with radiation.", null],
       [
@@ -226,15 +226,15 @@ export const items = [
       ],
       [
         "raise the price of the coins that were real.",
-        "The text is about telling coins apart and not about prices.",
+        "The text concerns telling coins apart rather than prices.",
       ],
       [
         "learn how forgers melted their gold.",
-        "The analysis shows which metals are present and not how they were melted.",
+        "The analysis shows which metals are present rather than how they were melted.",
       ],
       ["decide if the doubtful pieces were real or fake.", null],
     ],
-    "The forger’s mix of metals is not likely to match the real one. So finding out the mix would separate the real coins from the fakes.",
+    "The forger’s mix of metals is not likely to match the real one. Therefore, finding out the mix would separate the real coins from the fakes.",
   ),
   item(
     "010",
@@ -258,7 +258,7 @@ export const items = [
       ],
       [
         "covered by ice for most of every year.",
-        "The ice sheets are long gone, and the text says nothing about ice today.",
+        "The ice sheets are long gone, and the text does not address ice today.",
       ],
     ],
     "A young valley has had less time to change. This fits with walls that are still steep.",
@@ -282,7 +282,7 @@ export const items = [
       ],
       [
         "the speed with which it sinks to the bottom.",
-        "A tracer has to move with the water, and sinking would spoil it.",
+        "A tracer must move with the water, and sinking would spoil it.",
       ],
     ],
     "The text has just said that the dye can be found at “one-tenth part per billion.” Being easy to find is what makes a tracer good.",
@@ -369,7 +369,7 @@ export const items = [
       ["To explain how scientists can find the age of some rocks", null],
       [
         "To warn that some rocks are dangerous because they are radioactive",
-        "Radioactive elements are described as a tool and not as a danger.",
+        "Radioactive elements are described as a tool rather than as a danger.",
       ],
       [
         "To describe how melted rock becomes solid",
@@ -449,7 +449,7 @@ export const items = [
     [
       [
         "1773",
-        "The phrase that begins with “whose” opens with a comma, and it has to close with one.",
+        "The phrase that begins with “whose” opens with a comma, and it must close with one.",
       ],
       ["1773,", null],
       [
@@ -458,7 +458,7 @@ export const items = [
       ],
       [
         "1773 and",
-        "This would join two verbs, but “was printed” belongs to the book and not to the poet.",
+        "This would join two verbs, but “was printed” belongs to the book rather than to the poet.",
       ],
     ],
     "“Whose first book was printed in London in 1773” is extra information. It needs a comma on each side.",
@@ -472,7 +472,7 @@ export const items = [
       ["had wondered", null],
       [
         "have wondered",
-        "This tense reaches up to now, and the sentence is about a time before 1911.",
+        "This tense reaches up to now, and the sentence concerns a time before 1911.",
       ],
       ["wonder", "The present tense does not fit with 1911."],
       ["will wonder", "The wondering came before the explorers arrived."],
@@ -518,7 +518,7 @@ export const items = [
       ["As a result,", "The belief did not cause the fish to learn."],
       [
         "Afterward,",
-        "The two sentences are about a belief and a test of it and not about one event after another.",
+        "The two sentences are about a belief and a test of it rather than about one event after another.",
       ],
     ],
     "The first sentence gives a common belief. The second gives evidence that it is wrong.",
@@ -548,7 +548,7 @@ export const items = [
       ],
       [
         "A piano can play loudly or softly, depending on how hard its keys are pressed.",
-        "This is about only one of the two.",
+        "This concerns only one of the two.",
       ],
       [
         "Small hammers strike the strings of a piano, which is inside a wooden case.",
@@ -580,7 +580,7 @@ export const items = [
       ],
       [
         "In 1969, the physicist Denis Osborne published a paper with a student who had noticed something about ice cream.",
-        "The claim itself is left out.",
+        "The claim itself is excluded.",
       ],
       [
         "Some later experiments found, as Mpemba had, that hot water can freeze sooner than cold water.",

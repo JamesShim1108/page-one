@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.4", {
-  summary: "The sea rises for two reasons, and one of them has nothing to do with ice.",
+  summary:
+    "How rising greenhouse gas concentrations affect sea level, disease, and populations.",
   minutes: 5,
   learningGoals: [
     "STB-4.E Identify the threats to human health and the environment posed by an increase in greenhouse gases.",

@@ -4,12 +4,12 @@
     "id": "macro",
     "title": "AP Macroeconomics",
     "shortTitle": "AP Macroeconomics",
-    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "description": "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
     "status": "ready",
     "period": "Markets, money, and policy",
     "subject": "Social sciences",
     "order": 16,
-    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+    "previewDescription": "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "National Income and Price Determination",
     "period": "AP Exam weighting 17–27%",
     "status": "ready",
-    "description": "Build the AD–AS model curve by curve, and use it to explain recessions, inflation, and what governments do about them.",
+    "description": "Develop the AD–AS model, and use it to explain recessions, inflation, and fiscal policy responses.",
     "quizzes": [
       {
         "id": "macro-3-practice",
@@ -247,7 +247,7 @@
       "title": "Aggregate Demand (AD)",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "A curve for everything that a whole country buys. It looks like demand, but it bends for its own reasons."
+      "summary": "Why the aggregate demand curve slopes downward, and what shifts it."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Multipliers",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Spend a dollar, and the economy may grow by four. Follow the dollar to see how."
+    "summary": "How to calculate the spending and tax multipliers."
   },
   "framework": null,
-  "contentRevision": "1ba6caf297a8a02b",
+  "contentRevision": "de4a302f96a6156b",
   "questions": [
     {
       "id": "macro-3-2-q01",
@@ -330,7 +330,7 @@
       "explanation": "1 ÷ (1 − 0.9) = 1 ÷ 0.1 = 10.",
       "choiceExplanations": [
         "This is the size of the tax multiplier.",
-        "Divide 1 by the MPS and not by the MPC.",
+        "Divide 1 by the MPS rather than by the MPC.",
         "This is the MPS.",
         "1 ÷ (1 − 0.9) = 1 ÷ 0.1 = 10."
       ],
@@ -357,10 +357,10 @@
         "The government prints more money to match it."
       ],
       "correctAnswer": 0,
-      "explanation": "One person’s spending is another person’s income, and this goes on in smaller and smaller rounds.",
+      "explanation": "One person’s spending is another person’s income, and this continues in smaller and smaller rounds.",
       "choiceExplanations": [
-        "One person’s spending is another person’s income, and this goes on in smaller and smaller rounds.",
-        "The multiplier is about spending and not about prices.",
+        "One person’s spending is another person’s income, and this continues in smaller and smaller rounds.",
+        "The multiplier concerns spending rather than prices.",
         "This would make the effect smaller.",
         "No new money is needed for this."
       ],
@@ -392,7 +392,7 @@
         "This uses the spending multiplier, 5.",
         "This is only the first round of spending.",
         "The tax multiplier is −0.8 ÷ 0.2 = −4. −4 × (−50) = $200 billion.",
-        "This leaves out the multiplier."
+        "This omits the multiplier."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Taxes changed, so use −MPC ÷ MPS.",
@@ -444,14 +444,14 @@
         "Tax cuts take longer to pass.",
         "People save part of a tax cut before the first round.",
         "A tax cut lowers what the government buys.",
-        "Only rich people pay taxes."
+        "Only wealthy people pay taxes."
       ],
       "correctAnswer": 1,
-      "explanation": "With purchases, the whole amount is spent in round one. With a tax cut, only the MPC times the amount is.",
+      "explanation": "With purchases, the entire amount is spent in round one. With a tax cut, only the MPC times the amount is.",
       "choiceExplanations": [
         "This is a lag, and it does not change the multiplier.",
-        "With purchases, the whole amount is spent in round one. With a tax cut, only the MPC times the amount is.",
-        "Purchases stay the same here.",
+        "With purchases, the entire amount is spent in round one. With a tax cut, only the MPC times the amount is.",
+        "Purchases remain the same here.",
         "Most people pay some tax."
       ],
       "nearMissIndex": 3,
@@ -477,11 +477,11 @@
         "The government spent less than it said."
       ],
       "correctAnswer": 2,
-      "explanation": "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level and not output.",
+      "explanation": "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level rather than output.",
       "choiceExplanations": [
         "It works for every part of spending.",
         "People cannot spend more than all of an extra dollar for long, and this would make the effect larger.",
-        "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level and not output.",
+        "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level rather than output.",
         "Nothing in the question says so."
       ],
       "nearMissIndex": 3,
@@ -510,8 +510,8 @@
       "explanation": "Purchases: 5 × 60 = +300. Taxes: −4 × 60 = −240. Together: +$60 billion.",
       "choiceExplanations": [
         "Purchases: 5 × 60 = +300. Taxes: −4 × 60 = −240. Together: +$60 billion.",
-        "This leaves out the effect of the taxes.",
-        "This leaves out the effect of the purchases.",
+        "This omits the effect of the taxes.",
+        "This omits the effect of the purchases.",
         "The two multipliers are not equal."
       ],
       "nearMissIndex": 3,

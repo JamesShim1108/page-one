@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary:
-    "The government may not push religion on you, and it may not push you out of yours.",
+  summary: "How the establishment and free exercise clauses protect religious freedom.",
   minutes: 7,
   learningGoals: [
     "3.2.A Explain the extent to which the Supreme Court’s interpretation of the First Amendment reflects a commitment to religious liberty.",

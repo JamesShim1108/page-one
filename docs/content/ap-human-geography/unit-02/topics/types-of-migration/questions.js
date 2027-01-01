@@ -33,7 +33,7 @@ export const bank = build("2.11", [
     [
       ["Step migration", "She did not move in stages."],
       ["Forced migration", "She chose to move."],
-      ["Transhumance", "This is about herders."],
+      ["Transhumance", "This concerns herders."],
       ["Chain migration", null],
     ],
     "A",
@@ -56,7 +56,7 @@ export const bank = build("2.11", [
     ],
     "C",
     "They move with their animals as the seasons change.",
-    "Look for animals and seasons.",
+    "Identify animals and seasons.",
   ),
   question(
     "forced",
@@ -71,7 +71,7 @@ export const bank = build("2.11", [
     ],
     "A",
     "He has asked for protection and is waiting for an answer.",
-    "Look at where his case stands.",
+    "Consider where his case stands.",
   ),
   question(
     "voluntary",
@@ -86,7 +86,7 @@ export const bank = build("2.11", [
       ],
       [
         "Asylum seekers, and then internally displaced persons",
-        "They came to work and not to escape danger.",
+        "They came to work rather than to escape danger.",
       ],
       ["Guest workers, and then chain migration", null],
     ],
@@ -98,28 +98,28 @@ export const bank = build("2.11", [
     "forced",
     5,
     "medium",
-    "A war forces 5 million people from their homes. Of these, 3.5 million move to other parts of the same country. Which statement is correct?",
+    "A war forces 5 million people from their homes. Of these, 3.5 million move to other parts of the same country. Which of the following statements is correct?",
     [
       ["All 5 million are refugees.", "Only those who crossed a border could be."],
       ["Most of them are internally displaced persons.", null],
       ["Most of them are voluntary migrants.", "They were forced to leave."],
       [
         "None of them can be called migrants.",
-        "Forced migration is a kind of migration.",
+        "Forced migration is a type of migration.",
       ],
     ],
     "A",
     "3.5 million out of 5 million, or 70 percent, did not cross a border.",
-    "Ask how many left the country.",
+    "Determine how many left the country.",
   ),
   question(
     "gray-area",
     1,
     "hard",
-    "A drought destroys a region’s farms, and people move to another country. Why is it hard for them to be recognized as refugees?",
+    "A drought destroys a region’s farms, and people move to another country. Why is it difficult for them to be recognized as refugees?",
     [
       [
-        "The law protects only people who stay in their own country.",
+        "The law protects only people who remain in their own country.",
         "Refugees are people who have left it.",
       ],
       [
@@ -134,7 +134,7 @@ export const bank = build("2.11", [
     ],
     "D",
     "International law was written for people who are in danger because of things such as race, religion, or politics.",
-    "Ask what the law requires, and not how hard their situation is.",
+    "Determine what the law requires, not how hard their situation is.",
   ),
   question(
     "voluntary",
@@ -157,7 +157,7 @@ export const bank = build("2.11", [
       ],
     ],
     "B",
-    "He moved in stages, stayed in one country, and went from the countryside to cities.",
+    "He moved in stages, remained in one country, and went from the countryside to cities.",
     "Test each word in the choice against the facts.",
   ),
 ]);

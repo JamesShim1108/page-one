@@ -7,11 +7,11 @@ export const course = {
   title: "AP Macroeconomics",
   shortTitle: "AP Macroeconomics",
   description:
-    "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
   status: "ready",
   period: "Markets, money, and policy",
   subject: "Social sciences",
   order: 16,
   previewDescription:
-    "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act.",
+    "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks.",
 };

@@ -9,7 +9,7 @@ export const bank = build("7.4", [
     [
       ["40 J", "This is the greatest force, kA = 40 N."],
       ["2.0 J", null],
-      ["20 J", "The amplitude has to be squared."],
+      ["20 J", "The amplitude must be squared."],
       ["4.0 J", "Do not forget the ½."],
     ],
     "A",
@@ -45,7 +45,7 @@ export const bank = build("7.4", [
     [
       ["1.0 m/s", null],
       ["0.0025 m/s", "This turns the fraction k/m around."],
-      ["0.50 m/s", "This leaves out a factor of 2: √400 = 20."],
+      ["0.50 m/s", "This omits a factor of 2: √400 = 20."],
       ["20 m/s", "This is √(k/m). Multiply it by the amplitude."],
     ],
     "D",
@@ -74,7 +74,7 @@ export const bank = build("7.4", [
     "The amplitude of a mass on a spring is tripled. What happens to the total energy and to the period?",
     [
       [
-        "The energy becomes 3 times as large, and the period stays the same.",
+        "The energy becomes 3 times as large, and the period remains the same.",
         "The amplitude is squared in E = ½kA².",
       ],
       [
@@ -82,10 +82,10 @@ export const bank = build("7.4", [
         "The period does not depend on the amplitude.",
       ],
       [
-        "The energy stays the same, and the period becomes 3 times as long.",
+        "The energy remains the same, and the period becomes 3 times as long.",
         "You stretch the spring farther, so you put in more energy.",
       ],
-      ["The energy becomes 9 times as large, and the period stays the same.", null],
+      ["The energy becomes 9 times as large, and the period remains the same.", null],
     ],
     "A",
     "E = ½kA² grows by 3² = 9. T = 2π√(m/k) does not contain A.",
@@ -95,21 +95,21 @@ export const bank = build("7.4", [
     "speed",
     3,
     "medium",
-    "A pendulum swings back and forth. Ignore friction. What is true of its energy as the bob moves from its highest point to its lowest?",
+    "A pendulum swings back and forth. Friction is negligible. What is true of its energy as the bob moves from its highest point to its lowest?",
     [
       [
         "Its kinetic energy falls, and its potential energy grows.",
-        "This happens on the way up.",
+        "This occurs on the way up.",
       ],
       ["Its potential energy falls as its kinetic energy grows.", null],
       [
         "Its total energy grows, because the bob speeds up.",
         "The speed comes from the potential energy.",
       ],
-      ["Both energies fall.", "The total has to stay the same."],
+      ["Both energies fall.", "The total must remain the same."],
     ],
     "D",
-    "The bob loses height and gains speed. The sum of the two energies stays constant.",
+    "The bob loses height and gains speed. The sum of the two energies remains constant.",
     "What happens to the height and to the speed?",
   ),
   question(

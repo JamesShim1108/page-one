@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.4", {
   summary:
-    "How many individuals a place can support, and what happens when there are more.",
+    "How carrying capacity limits a population, and what occurs when the population exceeds it.",
   minutes: 8,
   learningGoals: [
     "ERT-3.D Describe carrying capacity.",

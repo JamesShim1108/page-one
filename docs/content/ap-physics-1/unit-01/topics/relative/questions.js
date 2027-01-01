@@ -25,7 +25,7 @@ export const bank = build("1.4", [
     "medium",
     "Two trains move toward each other on parallel tracks at 35 m/s and 25 m/s relative to the ground. What is the speed of one train as seen from the other?",
     [
-      ["10 m/s", "This would be right if they moved in the same direction."],
+      ["10 m/s", "This would be correct if they moved in the same direction."],
       ["30 m/s", "This is the average of the two speeds."],
       ["35 m/s", "This is relative to the ground."],
       ["60 m/s", null],
@@ -56,13 +56,13 @@ export const bank = build("1.4", [
     ],
     "D",
     "Both observers are in inertial frames, so both measure 10 m/s² downward.",
-    "What stays the same when you add a constant velocity?",
+    "What remains the same when you add a constant velocity?",
   ),
   question(
     "frames",
     3,
     "easy",
-    "Which of these is an inertial frame, or very nearly one?",
+    "Which of the following is an inertial frame, or very nearly one?",
     [
       ["A car that brakes for a red light", "It slows down, so it accelerates."],
       [
@@ -98,7 +98,7 @@ export const bank = build("1.4", [
     "frames",
     3,
     "medium",
-    "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is right?",
+    "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is correct?",
     [
       [
         "Dana, because the book does not slide on the seat",
@@ -122,7 +122,7 @@ export const bank = build("1.4", [
     "adding",
     2,
     "hard",
-    "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway goes from one end to the other in the direction of motion, turns, and walks back against it. How long does the whole trip take?",
+    "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway travels from one end to the other in the direction of motion, turns, and walks back against it. How long does the entire trip take?",
     [
       ["60 s", "This uses 2.0 m/s both ways, as if the walkway did not move."],
       [
@@ -140,7 +140,7 @@ export const bank = build("1.4", [
     "acceleration",
     3,
     "hard",
-    "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Ignore air resistance. What does a person beside the road see?",
+    "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Air resistance is negligible. What does a person beside the road see?",
     [
       ["The ball follows an arc and lands back in the car.", null],
       [
@@ -149,7 +149,7 @@ export const bank = build("1.4", [
       ],
       [
         "The ball follows an arc and lands behind the car.",
-        "The arc is right, but the ball and the car move forward at the same rate.",
+        "The arc is correct, but the ball and the car move forward at the same rate.",
       ],
       [
         "The ball rises straight up and lands behind the car.",

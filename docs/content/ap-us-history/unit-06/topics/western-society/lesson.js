@@ -3,7 +3,7 @@ import { image, order, section, sort, table, topicLesson } from "../../../kit.js
 
 export const lesson = topicLesson("6.3", {
   summary:
-    "For some, the West meant a new start. For the Lakota, the Nez Perce, and Mexican American landowners, the same years meant war, reservations, and loss, and also resistance.",
+    "How western settlement affected migrants, American Indian nations, and Mexican American landowners, and how those communities resisted.",
   minutes: 11,
   goals: [
     "Explain why different groups moved west and what they found there.",

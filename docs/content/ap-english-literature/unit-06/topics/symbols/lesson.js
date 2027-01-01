@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary:
-    "In Chapter 1, it is a green light. By the middle of the book, it is the whole world. Then it is a green light again.",
+  summary: "How the meaning of a symbol develops over the course of a novel.",
   minutes: 9,
   learningGoals: ["5.C (FIG-1) Identify and explain the function of a symbol."],
   bigIdea:

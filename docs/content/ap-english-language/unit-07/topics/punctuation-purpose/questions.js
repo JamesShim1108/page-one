@@ -59,7 +59,7 @@ export const bank = build("7.3", [
     ],
     "B",
     "Each clause is long, and some have commas inside them. Semicolons keep the large parts clearly apart.",
-    "Look at the mark just before each “who.”",
+    "Consider the mark just before each “who.”",
     r,
   ),
   question(
@@ -83,7 +83,7 @@ export const bank = build("7.3", [
       ],
     ],
     "A",
-    "The reader has to keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
+    "The reader must keep going, clause after clause, just as the man “comes short again and again.” The form copies the meaning.",
     "How do you feel by the time you reach the end of the sentence?",
     r,
   ),
@@ -166,7 +166,7 @@ export const bank = build("7.3", [
     "build",
     7,
     "medium",
-    "“It is not the critic who counts; not the man who points out how the strong man stumbles.” What does the semicolon do here?",
+    "“It is not the critic who counts; not the man who points out how the strong man stumbles.” What is the function of the semicolon here?",
     [
       ["It adds a second blow while the first is still in the air.", null],
       [
@@ -184,7 +184,7 @@ export const bank = build("7.3", [
     ],
     "C",
     "A period would let the critic rest. The semicolon keeps the sentence open, and the second “not” falls at once.",
-    "Try it with a period. Which is more forceful?",
+    "Test this with a period. Which is more forceful?",
     r,
   ),
   question(
@@ -206,7 +206,7 @@ export const bank = build("7.3", [
     ],
     "A",
     "Quotation marks around a single word can hold it at a distance, as if with tongs. Use this rarely, because it can sound like a sneer.",
-    "Where do you hear a raised eyebrow?",
+    "Which word expresses doubt?",
   ),
   question(
     "fix",

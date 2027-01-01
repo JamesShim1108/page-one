@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("8.2", {
   summary:
-    "Claude McKay loves a country that sinks its teeth into his throat. He means both halves of the sentence.",
+    "How juxtaposition, paradox, and irony express complex attitudes, examined in a sonnet by McKay.",
   minutes: 10,
   learningGoals: [
     "3.D (STR-1) Explain the function of contrasts within a text, including juxtaposition, irony, and paradox.",

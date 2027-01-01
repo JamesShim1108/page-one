@@ -22,7 +22,7 @@ export const bank = build("1.7", [
     ],
     "A",
     "In order: 3, 6, 9, 11, 14, 21. The average of 9 and 11 is 10.",
-    "Order first, and then look at the middle.",
+    "Order first, and then examine the middle.",
   ),
   question(
     "choosing",
@@ -36,7 +36,7 @@ export const bank = build("1.7", [
       ["Median and IQR", null],
     ],
     "C",
-    "They depend on positions near the middle and not on how large the extremes are.",
+    "They depend on positions near the middle rather than on how large the extremes are.",
     "Ask if making the largest value ten times larger would change it.",
   ),
   question(
@@ -52,7 +52,7 @@ export const bank = build("1.7", [
     ],
     "B",
     "IQR = Q3 − Q1 = 200 − 110 = 90.",
-    "It uses the quartiles and not the minimum and maximum.",
+    "It uses the quartiles rather than the minimum and maximum.",
     summary,
   ),
   question(
@@ -80,8 +80,8 @@ export const bank = build("1.7", [
     "medium",
     "A list of times in minutes has a mean of 8 and a standard deviation of 1.5. If each time is changed to seconds, what are the new mean and standard deviation?",
     [
-      ["480 and 1.5", "The spread is measured in the new units too."],
-      ["8 and 90", "The mean is measured in the new units too."],
+      ["480 and 1.5", "The spread is measured in the new units as well."],
+      ["8 and 90", "The mean is measured in the new units as well."],
       ["480 and 90", null],
       ["68 and 61.5", "Multiply by 60. Do not add it."],
     ],
@@ -133,13 +133,13 @@ export const bank = build("1.7", [
       ],
       [
         "Three classes have a number of students other than 24.",
-        "It is a distance and not a count of classes.",
+        "It is a distance rather than a count of classes.",
       ],
       ["Class sizes typically differ from the mean of 24 by about 3 students.", null],
     ],
     "A",
     "Standard deviation is a typical distance from the mean.",
-    "Look for three things: a typical distance, the mean, and the units.",
+    "Identify three things: a typical distance, the mean, and the units.",
   ),
   question(
     "center",
@@ -148,7 +148,7 @@ export const bank = build("1.7", [
     "Eight numbers have a mean of 15. A ninth number is added, and the mean becomes 17. What is the ninth number?",
     [
       ["33", null],
-      ["19", "The mean goes up by 2 for all nine numbers, and not for one."],
+      ["19", "The mean increases by 2 for all nine numbers, not for one."],
       ["17", "Adding 17 would not raise the mean all the way to 17."],
       ["32", "This is close, but use totals: 9 · 17 − 8 · 15."],
     ],

@@ -16,7 +16,7 @@ export const bank = {
       explanation: "P = (4 cos(2π/3), 4 sin(2π/3)) = (4(−1/2), 4(√3/2)) = (−2, 2√3).",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "This swaps the cosine and sine values; the x-coordinate is r cos θ.",
+        "This interchanges the cosine and sine values; the x-coordinate is r cos θ.",
         "The terminal ray of 2π/3 is in Quadrant II, so the x-coordinate is negative.",
         "This is the point on the unit circle; multiply by the radius 4.",
         "(r cos θ, r sin θ) = (−2, 2√3).",
@@ -37,10 +37,10 @@ export const bank = {
         "7π/6 is π/6 past π, so its terminal ray is in Quadrant III, where sine is negative. sin(7π/6) = −sin(π/6) = −1/2.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "The size is right, but sine is negative in Quadrant III.",
+        "The size is correct, but sine is negative in Quadrant III.",
         "Quadrant III, related to π/6: −1/2.",
         "−√3/2 is cos(7π/6), the x-coordinate.",
-        "√3/2 is cos(π/6), with neither the right function nor the right sign.",
+        "√3/2 is cos(π/6), with neither the right function nor the correct sign.",
       ],
       nearMissIndex: 2,
       distinguisher: "For angles related to π/6, sine is 1/2 in size and cosine is √3/2.",
@@ -55,13 +55,13 @@ export const bank = {
       choices: ["−√2/2", "√2/2", "−1/2", "−√3/2"],
       correctAnswer: 0,
       explanation:
-        "3π/4 is in Quadrant II, where cosine is negative, and it is related to π/4. So cos(3π/4) = −√2/2.",
+        "3π/4 is in Quadrant II, where cosine is negative, and it is related to π/4. Therefore, cos(3π/4) = −√2/2.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
         "Quadrant II gives a negative x-coordinate of size √2/2.",
-        "The size is right, but the x-coordinate is negative in Quadrant II.",
-        "1/2 goes with multiples of π/6 and π/3, not π/4.",
-        "√3/2 goes with multiples of π/6, not π/4.",
+        "The size is correct, but the x-coordinate is negative in Quadrant II.",
+        "1/2 corresponds to multiples of π/6 and π/3, not π/4.",
+        "√3/2 corresponds to multiples of π/6, not π/4.",
       ],
       nearMissIndex: 1,
       distinguisher: "Multiples of π/4 have sine and cosine of size √2/2.",
@@ -101,7 +101,7 @@ export const bank = {
         "Negative cosine and positive sine put the terminal ray in Quadrant II. The values √3/2 for the x-size and 1/2 for the y-size belong to angles related to π/6, so θ = π − π/6 = 5π/6.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
-        "cos(2π/3) = −1/2 and sin(2π/3) = √3/2, which swaps the two values.",
+        "cos(2π/3) = −1/2 and sin(2π/3) = √3/2, which interchanges the two values.",
         "sin(7π/6) = −1/2, a negative y-coordinate.",
         "Quadrant II, related to π/6.",
         "cos(11π/6) = √3/2, a positive x-coordinate.",
@@ -167,13 +167,13 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The size √3/2 is right, but 5π/3 is in Quadrant IV, where P is below the x-axis and the sine is negative.",
+        "The size √3/2 is correct, but 5π/3 is in Quadrant IV, where P is below the x-axis and the sine is negative.",
       sourceIds: ["ced", "ced-topic-3-3"],
       choiceExplanations: [
         "The same acute angle gives the same size, but the quadrant decides the sign.",
         "1/2 is the size of cos(5π/3), not sin(5π/3).",
         "Quadrant IV makes the y-coordinate negative.",
-        "−1/2 has the right sign but belongs to angles related to π/6.",
+        "−1/2 has the correct sign but belongs to angles related to π/6.",
       ],
       nearMissIndex: 0,
       distinguisher: "Reference values give the size; quadrants give the sign.",
@@ -224,7 +224,7 @@ export const bank = {
         "Both are −√2/2, equal in size and sign.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Equal sizes are not enough; the signs must match too.",
+      distinguisher: "Equal sizes are not enough; the signs must match as well.",
     },
   ],
   quizzes: [

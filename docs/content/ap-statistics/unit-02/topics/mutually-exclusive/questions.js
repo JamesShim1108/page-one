@@ -26,11 +26,11 @@ export const bank = build("2.5", [
         "One does not affect the chance of the other.",
         "This describes independent events.",
       ],
-      ["One of them must happen.", "It is possible that neither happens."],
+      ["One of them must happen.", "It is possible that neither occurs."],
     ],
     "C",
     "Their joint probability is 0.",
-    "Think of one card that is both a heart and a spade.",
+    "Consider one card that is both a heart and a spade.",
   ),
   question(
     "justify",
@@ -45,7 +45,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "No book is both, so P(cookbook ∩ audio) = 0/80 = 0.",
-    "Look for a 0 in the table.",
+    "Identify a 0 in the table.",
     books,
   ),
   question(
@@ -56,7 +56,7 @@ export const bank = build("2.5", [
     [
       ["0.07", "This multiplies the two."],
       ["0.15", "This subtracts one from the other."],
-      ["0.45", "This is the probability that neither happens."],
+      ["0.45", "This is the probability that neither occurs."],
       ["0.55", null],
     ],
     "A",
@@ -76,7 +76,7 @@ export const bank = build("2.5", [
     ],
     "B",
     "The number 5 is odd, so it is never even.",
-    "Look for one number that is in both events.",
+    "Identify one number that is in both events.",
   ),
   question(
     "add",
@@ -100,7 +100,7 @@ export const bank = build("2.5", [
     "medium",
     "P(A) = 0.6 and P(B) = 0.5. Can A and B be mutually exclusive?",
     [
-      ["Yes, because each probability is less than 1.", "Their sum matters too."],
+      ["Yes, because each probability is less than 1.", "Their sum matters as well."],
       ["Yes, because the two probabilities are different.", "This does not matter."],
       ["No, because P(A or B) would be greater than 1.", null],
       [
@@ -134,7 +134,7 @@ export const bank = build("2.5", [
     "no-overlap",
     4,
     "hard",
-    "A and B are mutually exclusive, and each has a probability greater than 0. If you learn that A happened, what is the probability of B?",
+    "A and B are mutually exclusive, and each has a probability greater than 0. If A is known to have occurred, what is the probability of B?",
     [
       ["0", null],
       ["P(B), as before", "This would be true if they were independent."],
@@ -142,7 +142,7 @@ export const bank = build("2.5", [
       ["P(A) × P(B)", "This is the joint probability for independent events."],
     ],
     "B",
-    "If A happened, B cannot have. So the events are not independent.",
+    "If A happened, B cannot have. Therefore, the events are not independent.",
     "Use what the words mean.",
   ),
 ]);

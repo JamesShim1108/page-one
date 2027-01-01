@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "Increases in the Greenhouse Gases",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "The sea rises for two reasons, and one of them has nothing to do with ice."
+    "summary": "How rising greenhouse gas concentrations affect sea level, disease, and populations."
   },
   "framework": null,
-  "contentRevision": "0ff408a151470250",
+  "contentRevision": "ccdc8e33001c33fc",
   "questions": [
     {
       "id": "apes-9-4-q01",
@@ -263,7 +263,7 @@
       "choiceExplanations": [
         "Neither one raises the sea in this way.",
         "One adds water, and the other makes the same water take up more space.",
-        "These change the level for hours and not for years.",
+        "These change the level for hours rather than for years.",
         "Sea ice already floats, and temperatures are rising."
       ],
       "nearMissIndex": 2,
@@ -383,7 +383,7 @@
       "choiceExplanations": [
         "This is the number of millimeters. Divide it by the total.",
         "This is the share of all the other causes.",
-        "This leaves out the melting of ice sheets and other causes from the total.",
+        "This omits the melting of ice sheets and other causes from the total.",
         "Total: 33 + 17 + 24 + 6 = 80 mm. 33 ÷ 80 ≈ 41%."
       ],
       "nearMissIndex": 0,
@@ -429,7 +429,7 @@
       "concept": "sea",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement do the data support?",
+      "prompt": "Which of the following statements do the data support?",
       "choices": [
         "Glaciers added more than ice sheets did.",
         "Melting ice added more than expansion did.",
@@ -517,7 +517,7 @@
       "concept": "people",
       "difficulty": "hard",
       "skill": "environmental-solutions",
-      "prompt": "A coastal city can spend money on a higher sea wall or on cutting its emissions. Which statement compares them fairly?",
+      "prompt": "A coastal city can spend money on a higher sea wall or on cutting its emissions. Which of the following statements compares them fairly?",
       "choices": [
         "The wall protects the city sooner, and the cuts deal with the cause.",
         "Both would stop the rise within a year.",

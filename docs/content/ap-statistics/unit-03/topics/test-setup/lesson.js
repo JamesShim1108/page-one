@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary: "Before you look for evidence, write down what you would believe without it.",
+  summary: "How to set up a test for a population proportion.",
   minutes: 7,
   learningGoals: [
     "3.5.A Identify an appropriate testing method for a population proportion.",

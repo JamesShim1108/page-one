@@ -14,12 +14,12 @@ export const bank = topicBank("6.8", [
     1,
     "southern and eastern Europe",
     [
-      ["Ireland and Germany", "They made up most of the earlier arrivals."],
+      ["Ireland and Germany", "They constituted most of the earlier arrivals."],
       ["West Africa and the Caribbean", "Few people came from there in this period."],
       ["England and Scotland", "People still came, but their share fell."],
     ],
     "Italians, Poles, Russian Jews, and others came in large numbers.",
-    "The Ireland and Germany choice is close because both still sent many people, but their share was falling.",
+    "The “Ireland and Germany” choice is plausible because both still sent many people, but their share was falling.",
   ),
   mc(
     "q02",
@@ -40,7 +40,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "Pogroms and harsh laws made life dangerous.",
-    "The jobs choice is close because it did draw people to New York, but it pulled them and did not push them.",
+    "The “jobs” choice is plausible because it did draw people to New York, but it pulled them and did not push them.",
     { r: "causation" },
   ),
   mc(
@@ -65,7 +65,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "Newspapers, shops, and mutual aid societies eased the move to a new country.",
-    "The protection choice is close because the neighborhoods did keep languages and customs alive, but they were not closed off.",
+    "The “protection” choice is plausible because the neighborhoods did keep languages and customs alive, but they were not closed off.",
     { kc: ["KC-6.2.I.B"] },
   ),
   mc(
@@ -87,7 +87,7 @@ export const bank = topicBank("6.8", [
       ["were barred by law from working in cities", "Both groups found work in cities."],
     ],
     "The CED names poverty, persecution, and a lack of opportunity as causes for both.",
-    "The return home choice is close because some migrants did plan to go back, but few of these did.",
+    "The “return home” choice is plausible because some migrants did plan to go back, but few of these did.",
     { r: "comparison" },
   ),
   mc(
@@ -98,7 +98,7 @@ export const bank = topicBank("6.8", [
     1,
     "The growth of industry and of its demand for labor",
     [
-      ["The end of the Homestead Act", "The law stayed in force."],
+      ["The end of the Homestead Act", "The law remained in force."],
       [
         "The passage of state laws that paid immigrants to come",
         "Immigrants paid their own way.",
@@ -106,14 +106,14 @@ export const bank = topicBank("6.8", [
       ["The decline of cities on the East Coast", "They grew quickly."],
     ],
     "Mills, mines, and railroads needed workers who would accept low pay.",
-    "The Homestead Act choice is close because land did attract some immigrants, but it did not end and most newcomers went to cities.",
+    "The “Homestead Act” choice is plausible because land did attract some immigrants, but it did not end and most newcomers went to cities.",
     { kc: ["KC-6.1.II.B.ii"] },
   ),
   mc(
     "q06",
     "old-and-new",
     "3.A",
-    "In 1882, 788,992 immigrants arrived. In 1892, 579,663 did. Which conclusion do these two figures support?",
+    "In 1882, 788,992 immigrants arrived. In 1892, 579,663 did. Which of the following conclusions do these two figures support?",
     2,
     "More immigrants arrived in 1882 than in 1892",
     [
@@ -122,7 +122,7 @@ export const bank = topicBank("6.8", [
         "Two years cannot show what happened in between.",
       ],
       [
-        "Fewer than a million immigrants arrived in the whole decade",
+        "Fewer than a million immigrants arrived in the entire decade",
         "The two years alone add up to more.",
       ],
       [
@@ -131,7 +131,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "Only the comparison between the two years is given.",
-    "The every year choice is close because the later number is lower, but immigration rose and fell in between.",
+    "The “every year” choice is plausible because the later number is lower, but immigration rose and fell in between.",
   ),
   mc(
     "q07",
@@ -149,7 +149,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "Cities could not build housing, water, and sewer lines as fast as people came.",
-    "The political machines choice is close because cities and machines are linked, but migration strengthened them.",
+    "The “political machines” choice is plausible because cities and machines are linked, but migration strengthened them.",
     { r: "causation" },
   ),
   mc(
@@ -164,11 +164,14 @@ export const bank = topicBank("6.8", [
         "moved from the city to a farm in the West",
         "The term was about a return to the home country.",
       ],
-      ["came with their whole family to stay for good", "This was the opposite pattern."],
+      [
+        "came with their whole family to stay permanently",
+        "This was the opposite pattern.",
+      ],
       ["were sent back at the port for illness", "They had not been allowed to enter."],
     ],
     "Many Italian men saved their wages and returned to buy land.",
-    "The farm choice is close because it describes a second move, but these workers went back across the ocean.",
+    "The “farm” choice is plausible because it describes a second move, but these workers went back across the ocean.",
   ),
   mc(
     "t01",
@@ -176,7 +179,7 @@ export const bank = topicBank("6.8", [
     "3.A",
     "Which of the following best states Riis’s argument in the excerpt?",
     2,
-    "Conditions in the tenements harm the whole city, and so the city must act",
+    "Conditions in the tenements harm the entire city, and so the city must act",
     [
       [
         "Conditions in the tenements are the fault of the poor alone",
@@ -192,7 +195,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "He says that disease reaches “rich and poor alike” and ends with a question to the reader.",
-    "The fault of the poor choice is close because he does write about crime and begging, but he blames the system.",
+    "The “fault of the poor” choice is plausible because he does write about crime and begging, but he blames the system.",
     T,
   ),
   mc(
@@ -217,7 +220,7 @@ export const bank = topicBank("6.8", [
       ],
     ],
     "A reader who did not care about the poor might still fear for his or her own family.",
-    "The same buildings choice is close because the phrase puts rich and poor together, but disease crossed the line between them.",
+    "The “same buildings” choice is plausible because the phrase puts rich and poor together, but disease crossed the line between them.",
     T,
   ),
   mc(
@@ -236,7 +239,7 @@ export const bank = topicBank("6.8", [
       ["The end of immigration from Italy", "Immigration from Italy grew after 1890."],
     ],
     "Reformers opened settlement houses, and New York passed new housing laws.",
-    "The Homestead Act choice is close because some hoped that the West would relieve the cities, but the date does not fit.",
+    "The “Homestead Act” choice is plausible because some hoped that the West would relieve the cities, but the date does not fit.",
     { ...T, r: "causation" },
   ),
 ]);

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -244,10 +244,10 @@
     "title": "Removing Discontinuities",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet."
+    "summary": "How to remove a discontinuity, and how to choose a constant that makes a piecewise function continuous."
   },
   "framework": null,
-  "contentRevision": "1e6d3c20f9cbb2cf",
+  "contentRevision": "1ba5ca7900ef90b5",
   "lesson": {
     "schemaVersion": 1,
     "id": "calcab-1-13",
@@ -454,7 +454,7 @@
       "fiveable",
       "albert"
     ],
-    "summary": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet.",
+    "summary": "How to remove a discontinuity, and how to choose a constant that makes a piecewise function continuous.",
     "minutes": 9,
     "learningGoals": [
       "LIM-2.C Determine values of x or solve for parameters that make discontinuous functions continuous, if possible."

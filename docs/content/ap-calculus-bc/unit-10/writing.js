@@ -38,7 +38,7 @@ export const writingQuizzes = [
           ["General term", "Earn the point for (x − 3)ⁿ⁻¹/2ⁿ, starting at n = 1."],
         ],
         answer:
-          "Differentiate term by term: n(x − 3)ⁿ⁻¹/(n · 2ⁿ) = (x − 3)ⁿ⁻¹/2ⁿ. So f′(x) = 1/2 + (x − 3)/4 + (x − 3)²/8 + ⋯ + (x − 3)ⁿ⁻¹/2ⁿ + ⋯.",
+          "Differentiate term by term: n(x − 3)ⁿ⁻¹/(n · 2ⁿ) = (x − 3)ⁿ⁻¹/2ⁿ. Therefore, f′(x) = 1/2 + (x − 3)/4 + (x − 3)²/8 + ⋯ + (x − 3)ⁿ⁻¹/2ⁿ + ⋯.",
         review: ["10.15", "calculus", "Term by term"],
       },
       {
@@ -56,7 +56,7 @@ export const writingQuizzes = [
     alternate:
       "In (a), you can test the endpoints in either order, and you may call Σ 1/n a p-series with p = 1.",
     errors: [
-      "Leaving out the absolute value signs in the ratio.",
+      "Omitting the absolute value signs in the ratio.",
       "Stopping at 1 < x < 5. The endpoints are worth two points.",
       "Writing “converges at x = 1” with no test and no reason.",
       "Using a = 1 in part (c). The first term is 1/2.",
@@ -65,7 +65,7 @@ export const writingQuizzes = [
   frq(10, 2, {
     title: "What four derivatives can tell you",
     headline:
-      "Build a Taylor polynomial, use it, promise how good it is, and make new series from it.",
+      "Construct and apply a Taylor polynomial, bound its error, and derive new series from it.",
     kind: "Taylor polynomials and error, no calculator",
     prompt:
       "A function f has derivatives of all orders. At x = 0, f(0) = 2, f′(0) = −1, f″(0) = 3, and f‴(0) = −6. For 0 ≤ x ≤ 1, |f⁽⁴⁾(x)| ≤ 12.",

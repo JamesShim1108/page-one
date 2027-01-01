@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "description": "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
     "quizzes": [
       {
         "id": "phys1-8-practice",
@@ -161,7 +161,7 @@
       "title": "Internal Structure and Density",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+      "summary": "How density describes a fluid, and how fluids differ from solids."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "Fluids and Conservation Laws",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Put your thumb over the end of a hose, and the water shoots out. Two conservation laws explain it."
+    "summary": "How the continuity equation and Bernoulli’s equation describe the flow of an ideal fluid."
   },
   "framework": null,
-  "contentRevision": "3c1f04a9f61ef55e",
+  "contentRevision": "c08f4cb3821aa977",
   "questions": [
     {
       "id": "phys1-8-4-q01",
@@ -219,7 +219,7 @@
         "The volume each second is the same, not the speed."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The product of area and speed stays the same.",
+      "distinguisher": "The product of area and speed remains the same.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -274,9 +274,9 @@
       "explanation": "Continuity gives the greater speed. Bernoulli’s equation then gives the lower pressure.",
       "choiceExplanations": [
         "Continuity gives the greater speed. Bernoulli’s equation then gives the lower pressure.",
-        "The water has to be faster in the narrow part.",
-        "Something has to speed the water up: a difference in pressure.",
-        "At the same height, a greater speed goes with a lower pressure."
+        "The water must be faster in the narrow part.",
+        "Something must speed the water up: a difference in pressure.",
+        "At the same height, a greater speed corresponds to a lower pressure."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Which way does the net force on the water point as it enters the narrow part?",
@@ -304,7 +304,7 @@
       "explanation": "v = √(2gh) = √(2 · 10 · 1.8) = 6.0 m/s.",
       "choiceExplanations": [
         "This is the square of the speed.",
-        "This leaves out the 2 in √(2gh).",
+        "This omits the 2 in √(2gh).",
         "v = √(2gh) = √(2 · 10 · 1.8) = 6.0 m/s.",
         "This is gh."
       ],
@@ -339,7 +339,7 @@
         "ρgy and ½ρv² are energies for each cubic meter, and the pressure stands for the work."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look at the terms ρgy and ½ρv². What do they remind you of?",
+      "distinguisher": "Consider the terms ρgy and ½ρv². What do they remind you of?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -365,7 +365,7 @@
       "choiceExplanations": [
         "The pressure is lower where the water is faster.",
         "P₂ = 50,000 + ½(1,000)(1² − 5²) = 50,000 − 12,000 = 38,000 Pa.",
-        "This leaves out the ½ in ½ρv².",
+        "This omits the ½ in ½ρv².",
         "This uses the difference of the speeds without squares. Compare v² for each part."
       ],
       "nearMissIndex": 0,
@@ -393,7 +393,7 @@
       "correctAnswer": 2,
       "explanation": "v = √(2gh), where h is the depth below the surface.",
       "choiceExplanations": [
-        "The question is about the speed at the hole.",
+        "The question concerns the speed at the hole.",
         "The pressure is different at the two depths.",
         "v = √(2gh), where h is the depth below the surface.",
         "Less water above means less pressure."

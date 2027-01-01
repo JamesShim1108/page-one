@@ -17,7 +17,7 @@ export const bank = build("6.6", [
     "types",
     1,
     "easy",
-    "Which kind of housing has the highest density?",
+    "Which type of housing has the highest density?",
     [
       ["Houses with large yards", "This is low density."],
       ["Apartment towers", null],
@@ -71,7 +71,7 @@ export const bank = build("6.6", [
     ],
     "A",
     "It has 4 homes per acre, and nearly every household has two cars.",
-    "Look for low density and many cars.",
+    "Identify low density and many cars.",
     zones,
   ),
   question(
@@ -99,7 +99,7 @@ export const bank = build("6.6", [
     "culture",
     2,
     "medium",
-    "What can the layout of homes in a city tell a geographer about its culture?",
+    "What can the residential layout of a city reveal to a geographer about its culture?",
     [
       ["The exact income of each person there", "A layout cannot show this."],
       ["What people value, such as privacy", null],
@@ -117,13 +117,16 @@ export const bank = build("6.6", [
     "change",
     2,
     "hard",
-    "An old warehouse district loses its factories, stands empty for years, and then fills with apartments. What does this show?",
+    "An old warehouse district loses its factories, stands empty for years, and then fills with apartments. What does this demonstrate?",
     [
       ["Land use in a city never changes", "It changed twice."],
-      ["Zoning laws have no effect on cities", "Nothing here shows this."],
+      [
+        "Zoning laws have no effect on cities",
+        "The information provided does not show this.",
+      ],
       ["Land use passes through cycles of development", null],
       [
-        "The population of the whole city must be falling quickly",
+        "The population of the entire city must be falling quickly",
         "New apartments suggest that it is not.",
       ],
     ],

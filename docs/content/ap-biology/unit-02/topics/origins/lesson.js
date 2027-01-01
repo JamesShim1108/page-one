@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.10", {
   summary:
-    "Your mitochondria have their own DNA. That is because they used to be somebody else.",
+    "The evidence that mitochondria and chloroplasts originated as free-living prokaryotes.",
   minutes: 6,
   learningGoals: [
     "2.10.A Describe similarities and/or differences in compartmentalization between prokaryotic and eukaryotic cells.",

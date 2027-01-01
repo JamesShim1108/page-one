@@ -22,7 +22,7 @@ export const bank = build("4.1", [
     "three-boundaries",
     1,
     "easy",
-    "At which kind of boundary do two plates slide past each other?",
+    "At which type of boundary do two plates slide past each other?",
     [
       ["Convergent", "Here the plates move toward each other."],
       ["Transform", null],
@@ -63,8 +63,8 @@ export const bank = build("4.1", [
       ["Volcanic ash that settles on the ground", "Ash is a result of an eruption."],
     ],
     "B",
-    "Plates keep moving while the fault is stuck. When it slips, the stored energy is released.",
-    "Think of energy stored in the rock and let go all at once.",
+    "Plates keep moving while the fault is locked. When it slips, the stored energy is released.",
+    "Consider energy stored in the rock and let go all at once.",
   ),
   question(
     "three-boundaries",
@@ -82,13 +82,13 @@ export const bank = build("4.1", [
     ],
     "A",
     "Oceanic rock has more mass in the same volume than continental rock does, so it goes down.",
-    "Sinking depends on density and not on size.",
+    "Sinking depends on density rather than on size.",
   ),
   question(
     "quakes-and-maps",
     2,
     "medium",
-    "A map shows many earthquakes along a line but no volcanoes. Which kind of boundary is most likely there?",
+    "A map shows many earthquakes along a line but no volcanoes. Which type of boundary is most likely there?",
     [
       [
         "Convergent, between an ocean plate and a continent",
@@ -128,7 +128,7 @@ export const bank = build("4.1", [
     "quakes-and-maps",
     5,
     "medium",
-    "Which conclusion about the island chain in the table is best supported?",
+    "Which of the following conclusions about the island chain in the table is best supported?",
     [
       [
         "Each island was formed by a different hot spot.",
@@ -146,7 +146,7 @@ export const bank = build("4.1", [
     ],
     "A",
     "The farther an island is from the active volcano, the older it is. This fits a plate that moves over a hot spot.",
-    "Look at how age changes with distance.",
+    "Consider how age changes with distance.",
     islands,
   ),
   question(
@@ -166,11 +166,11 @@ export const bank = build("4.1", [
       ["Require buildings that can bend and sway without falling.", null],
       [
         "Drill into the fault to let hot rock escape.",
-        "Earthquakes here are caused by stress and not by rising hot rock.",
+        "Earthquakes here are caused by stress rather than by rising hot rock.",
       ],
     ],
     "A",
     "The hazard is earthquakes. Most deaths come from falling buildings, so stronger building rules save lives.",
-    "First name the hazard at this kind of boundary. Then look for a plan that fits it.",
+    "First name the hazard at this type of boundary. Then look for a plan that fits it.",
   ),
 ]);

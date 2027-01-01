@@ -29,7 +29,7 @@ export const bank = build("2.10", [
     "A binomial random variable has n = 50 and p = 0.2. What is its mean?",
     [
       ["10", null],
-      ["8", "This is np(1 − p). Leave out the last factor for the mean."],
+      ["8", "This is np(1 − p). Omit the last factor for the mean."],
       ["2.83", "This is the standard deviation."],
       ["25", "This would be the mean if p were 0.5."],
     ],
@@ -75,7 +75,7 @@ export const bank = build("2.10", [
     [
       ["Mean 40, standard deviation 6", null],
       ["Mean 40, standard deviation 36", "This is the variance."],
-      ["Mean 40, standard deviation 6.3", "This leaves out the factor 1 − p."],
+      ["Mean 40, standard deviation 6.3", "This omits the factor 1 − p."],
       ["Mean 10, standard deviation 3", "The mean is np, which is 10% of 400."],
     ],
     "C",
@@ -99,12 +99,12 @@ export const bank = build("2.10", [
       ["Over many sets of 20 tries, she would make about 15 on average.", null],
       [
         "In 75% of sets of 20 tries, she will make at least 15.",
-        "The 75% is for each try and not for sets.",
+        "The 75% is for each try rather than for sets.",
       ],
     ],
     "A",
     "A mean describes the long run.",
-    "Look for an average over many sets.",
+    "Identify an average over many sets.",
   ),
   question(
     "check",
@@ -122,7 +122,7 @@ export const bank = build("2.10", [
       ],
       [
         "No, because more than half of the class are girls.",
-        "The value of p does not matter here.",
+        "The value of p is not relevant here.",
       ],
       ["No, because each choice changes who is left.", null],
     ],
@@ -134,7 +134,7 @@ export const bank = build("2.10", [
     "formula",
     3,
     "hard",
-    "A machine makes 5% of its parts badly, independently. What is the probability that a box of 20 has at least 2 bad parts?",
+    "Each part that a machine produces has a 5% chance of being defective, independently of the others. What is the probability that a box of 20 contains at least 2 defective parts?",
     [
       ["0.189", "This is the probability of exactly 2."],
       ["0.264", null],

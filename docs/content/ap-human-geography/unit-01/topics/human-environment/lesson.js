@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
-  summary: "Does the land decide how people live, or only what is possible?",
+  summary:
+    "How environmental determinism and possibilism explain the relationship between people and the environment.",
   minutes: 7,
   learningGoals: [
     "1.5 (PSO-1.B) Explain how major geographic concepts illustrate spatial relationships.",

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -274,7 +274,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     {
       "id": "calcbc-8-2",
@@ -285,7 +285,7 @@
       "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better."
+      "summary": "How to use integrals to find position, displacement, and total distance traveled."
     },
     {
       "id": "calcbc-8-3",
@@ -296,7 +296,7 @@
       "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "People come in, people go out, and you want to know how many are in the room."
+      "summary": "How to use definite integrals to find accumulated change in applied contexts."
     },
     {
       "id": "calcbc-8-4",
@@ -307,7 +307,7 @@
       "title": "Finding the Area Between Curves Expressed as Functions of x",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one."
+      "summary": "How to find the area between two curves by integrating with respect to x."
     },
     {
       "id": "calcbc-8-5",
@@ -318,7 +318,7 @@
       "title": "Finding the Area Between Curves Expressed as Functions of y",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Some regions are awkward from above and easy from the side. Turn your head."
+      "summary": "How to find the area between two curves by integrating with respect to y."
     },
     {
       "id": "calcbc-8-6",
@@ -329,7 +329,7 @@
       "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel."
+      "summary": "How to find the total area between curves that intersect at more than two points."
     },
     {
       "id": "calcbc-8-7",
@@ -340,7 +340,7 @@
       "title": "Volumes with Cross Sections: Squares and Rectangles",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "A loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf."
+      "summary": "How to find the volume of a solid with square or rectangular cross sections."
     },
     {
       "id": "calcbc-8-8",
@@ -351,7 +351,7 @@
       "title": "Volumes with Cross Sections: Triangles and Semicircles",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "The same loaf, cut into new shapes. You need three area formulas."
+      "summary": "How to find the volume of a solid with triangular or semicircular cross sections."
     },
     {
       "id": "calcbc-8-9",
@@ -362,7 +362,7 @@
       "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Spin a region around a line, and it sweeps out a solid. Every slice of the solid is a circle."
+      "summary": "How to find the volume of a solid of revolution with the disc method."
     },
     {
       "id": "calcbc-8-10",
@@ -373,7 +373,7 @@
       "title": "Volume with Disc Method: Revolving Around Other Axes",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Move the axis, and only one thing changes: how far away the curve is."
+      "summary": "How to apply the disc method to revolution about lines other than the axes."
     },
     {
       "id": "calcbc-8-11",
@@ -384,7 +384,7 @@
       "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "When there is a gap between the region and the axis, every slice has a hole in it."
+      "summary": "How to find the volume of a solid of revolution with the washer method."
     },
     {
       "id": "calcbc-8-12",
@@ -395,7 +395,7 @@
       "title": "Volume with Washer Method: Revolving Around Other Axes",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it."
+      "summary": "How to apply the washer method to revolution about lines other than the axes."
     },
     {
       "id": "calcbc-8-13",
@@ -406,7 +406,7 @@
       "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How long is a curve? Cut it into pieces so short that each one is nearly a line, and use the Pythagorean theorem."
+      "summary": "How to find the arc length of a planar curve with a definite integral."
     }
   ]
 }

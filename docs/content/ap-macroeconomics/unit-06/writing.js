@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(6, 1, {
     title: "The central bank of Astra",
-    headline: "Follow one decision through money, currency, trade, and output.",
+    headline: "Trace one decision through the money, currency, and goods markets.",
     kind: "Long question",
     prompt:
       "The country of Astra has ample reserves, a floating currency called the astral, and an inflationary gap. Its main trading partner is Borea, whose currency is the bor. The central bank of Astra acts to lower inflation, and the central bank of Borea does nothing. (The countries are made up for practice.)",
@@ -97,7 +97,7 @@ export const writingQuizzes = [
         ask: "At the start, Astra’s current account had a deficit of 30 billion astrals. What was the balance of its capital and financial account?",
         points: [["Balance", "Earn the point for a surplus of 30 billion astrals."]],
         answer:
-          "It had a surplus of 30 billion astrals, because the two accounts add up to zero.",
+          "It had a surplus of 30 billion astrals, because the two accounts total zero.",
         review: ["6.1", "zero", "Why the sum is zero"],
       },
       {
@@ -119,7 +119,8 @@ export const writingQuizzes = [
   }),
   frq(6, 2, {
     title: "A shipment of olives",
-    headline: "Work out exchange rates and the accounts of one small country.",
+    headline:
+      "Calculate exchange rates and the balance of payments for one small country.",
     kind: "Short question",
     prompt:
       "The currency of Hestia is the drake. Last year, $1 = 5 drakes. This year, $1 = 4 drakes. (The country and the numbers are made up for practice.)",

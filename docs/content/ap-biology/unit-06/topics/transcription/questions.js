@@ -50,7 +50,7 @@ export const bank = build("6.3", [
     [
       ["Introns", null],
       ["The start codon", "The ribosome will need this."],
-      ["The poly-A tail", "This is added and not removed."],
+      ["The poly-A tail", "This is added rather than removed."],
       ["Exons", "Exons are kept and expressed."],
     ],
     "C",
@@ -69,7 +69,7 @@ export const bank = build("6.3", [
       ],
       [
         "They mark where introns begin and end.",
-        "The introns are within the transcript and not at its ends.",
+        "The introns are within the transcript rather than at its ends.",
       ],
       ["They help the ribosome find the mRNA and help the mRNA last.", null],
       ["They change the mRNA back into DNA.", "This takes reverse transcriptase."],
@@ -82,7 +82,7 @@ export const bank = build("6.3", [
     "processing",
     6,
     "medium",
-    "Humans have about 20,000 genes for proteins but make many more kinds of proteins than that. What helps to explain this?",
+    "Humans have about 20,000 genes for proteins but make many more types of proteins than that. What helps to explain this?",
     [
       ["Each gene is copied several times in S phase.", "DNA is copied once."],
       ["Each codon stands for several amino acids.", "A codon stands for only one."],
@@ -97,7 +97,7 @@ export const bank = build("6.3", [
     "reading",
     1,
     "medium",
-    "Which statement about RNA polymerase is correct?",
+    "Which of the following statements about RNA polymerase is correct?",
     [
       [
         "It reads the template 5′ to 3′.",
@@ -136,7 +136,7 @@ export const bank = build("6.3", [
     "processing",
     5,
     "hard",
-    "Which conclusion is best supported by the table?",
+    "Which of the following conclusions is best supported by the table?",
     [
       ["The two cells keep different sets of exons.", null],
       [
@@ -163,11 +163,11 @@ export const bank = build("6.3", [
     "hard",
     "A mutation changes the shape of an rRNA, so that it no longer fits with ribosomal proteins. Which process fails first?",
     [
-      ["Transcription", "This uses RNA polymerase and not ribosomes."],
+      ["Transcription", "This uses RNA polymerase rather than ribosomes."],
       ["Translation", null],
       [
         "The splicing of introns",
-        "This happens in the nucleus, before any ribosome is needed.",
+        "This occurs in the nucleus, before any ribosome is needed.",
       ],
       ["DNA replication", "This does not use ribosomes directly."],
     ],
@@ -182,7 +182,7 @@ export const bank = build("6.3", [
     "A mutation makes a cell unable to recognize the end of one intron. What is the most likely result?",
     [
       ["The gene is no longer transcribed.", "Splicing comes after transcription."],
-      ["The mRNA is made of DNA.", "Splicing does not change the kind of nucleic acid."],
+      ["The mRNA is made of DNA.", "Splicing does not change the type of nucleic acid."],
       [
         "Nothing, because introns have no effect on proteins.",
         "Introns do not matter only when they are removed.",
@@ -190,7 +190,7 @@ export const bank = build("6.3", [
       ["The mRNA has extra bases, and the protein is changed.", null],
     ],
     "A",
-    "The intron may stay in the mRNA. The ribosome would read it as if it were part of the message.",
+    "The intron may remain in the mRNA. The ribosome would read it as if it were part of the message.",
     "What will the ribosome do with a piece that should not be there?",
   ),
 ]);

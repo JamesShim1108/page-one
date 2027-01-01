@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.10", {
   summary:
-    "Dig deep enough anywhere, and the rock is hot. In a few lucky places, you do not have to dig very far.",
+    "How geothermal energy generates electricity and heat, and what limits its use.",
   minutes: 4,
   learningGoals: [
     "ENG-3.N Describe the use of geothermal energy in power generation.",

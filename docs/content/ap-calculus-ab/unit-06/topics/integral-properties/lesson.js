@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
-  summary: "How to find integrals from shapes and from other integrals.",
+  summary:
+    "How to evaluate definite integrals with geometry and the properties of integrals.",
   minutes: 11,
   learningGoals: [
     "FUN-6.A Calculate a definite integral using areas and properties of definite integrals.",

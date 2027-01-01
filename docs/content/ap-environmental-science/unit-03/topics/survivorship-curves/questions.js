@@ -41,13 +41,13 @@ export const bank = build("3.3", [
     ],
     "C",
     "Elephants care for a few young, and most of them live to old age.",
-    "Look for a species with few young and a lot of care.",
+    "Identify a species with few young and a lot of care.",
   ),
   question(
     "three-types",
     2,
     "easy",
-    "A survivorship curve is a straight line that slopes down on a scale of 1, 10, 100, and 1,000. What does this show?",
+    "A survivorship curve is a straight line that slopes down on a scale of 1, 10, 100, and 1,000. What does this demonstrate?",
     [
       [
         "No members die until old age.",
@@ -59,13 +59,13 @@ export const bank = build("3.3", [
       ],
       [
         "The population is not changing in size.",
-        "The curve follows one cohort and not the whole population.",
+        "The curve follows one cohort rather than the entire population.",
       ],
       ["The chance of dying is about the same at every age.", null],
     ],
     "B",
     "This is a Type II curve. The same fraction of the survivors dies in each time period.",
-    "Straight means steady. Look for “the same at every age.”",
+    "Straight means steady. Identify “the same at every age.”",
   ),
   question(
     "three-types",
@@ -80,7 +80,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "Only 9 of 1,000 are alive after the first quarter of the life span, and few of those die later.",
-    "Look at the first drop. In a Type III species, it is by far the largest.",
+    "Consider the first drop. In a Type III species, it is by far the largest.",
     cohorts,
   ),
   question(
@@ -121,14 +121,14 @@ export const bank = build("3.3", [
     "three-types",
     1,
     "hard",
-    "A species has a Type III curve. Which statement about an individual that has survived its early life is most accurate?",
+    "A species has a Type III curve. Which of the following statements about an individual that has survived its early life is most accurate?",
     [
       [
         "It will probably die within days.",
         "The curve is almost flat after the early losses.",
       ],
       [
-        "It has the same chance of dying as a newborn.",
+        "It has the same probability of dying as a newborn.",
         "Newborns are much more likely to die.",
       ],
       ["It must belong to a different species.", "Every species has some survivors."],
@@ -144,7 +144,7 @@ export const bank = build("3.3", [
     "hard",
     "Sea turtles have a Type III curve. A group can protect nests on beaches or can reduce the number of adults caught in fishing nets. Which argument for protecting adults is the strongest?",
     [
-      ["Few turtles reach adulthood, so each adult lost is hard to replace.", null],
+      ["Few turtles reach adulthood, so each adult lost is difficult to replace.", null],
       [
         "Adults are more likely to die of natural causes than hatchlings are.",
         "On a Type III curve, the young are much more likely to die.",

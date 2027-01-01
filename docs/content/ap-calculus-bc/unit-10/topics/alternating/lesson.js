@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.7", {
-  summary:
-    "Two steps forward, one step back. If the steps shrink to nothing, you end up somewhere.",
+  summary: "How to apply the alternating series test.",
   minutes: 6,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea: "If the sizes of the terms decrease to 0, an alternating series converges.",

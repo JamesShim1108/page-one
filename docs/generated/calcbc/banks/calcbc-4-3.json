@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcbc-4-practice",
@@ -174,7 +174,7 @@
       "title": "Interpreting the Meaning of the Derivative in Context",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How to say what a derivative means in a real situation, with units."
+      "summary": "How to interpret the meaning of a derivative in context, with units."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -205,10 +205,10 @@
     "title": "Rates of Change in Applied Contexts Other Than Motion",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How to use derivatives for tanks, crowds, costs, and other changing amounts."
+    "summary": "How to use derivatives to interpret rates of change in applied contexts."
   },
   "framework": null,
-  "contentRevision": "03f88dedf43e4e9c",
+  "contentRevision": "e7aabaf541408197",
   "questions": [
     {
       "id": "calcbc-4-3-q01",
@@ -256,10 +256,10 @@
       "correctAnswer": 1,
       "explanation": "The net rate is 12 − 15 = −3 gallons per hour.",
       "choiceExplanations": [
-        "This leaves out the water that is leaving.",
+        "This omits the water that is leaving.",
         "The net rate is 12 − 15 = −3 gallons per hour.",
-        "The rate out is subtracted and not added.",
-        "This leaves out the water that is entering."
+        "The rate out is subtracted rather than added.",
+        "This omits the water that is entering."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Use both rates: rate in minus rate out.",
@@ -336,7 +336,7 @@
       "concept": "in-and-out",
       "difficulty": "medium",
       "skill": "notation",
-      "prompt": "The cost of making x lamps is C(x) = 500 + 8x + 0.01x² dollars. Which statement best interprets C′(100)?",
+      "prompt": "The cost of making x lamps is C(x) = 500 + 8x + 0.01x² dollars. Which of the following statements best interprets C′(100)?",
       "choices": [
         "Making 100 lamps costs $1,400.",
         "After 100 lamps, one more lamp costs about $10.",
@@ -378,7 +378,7 @@
       "choiceExplanations": [
         "R(2) = 300 means that 300 people per hour are entering. R′(2) = −40 means that this rate is going down.",
         "R is the rate of entry, and it is positive.",
-        "R(2) is a rate, in people per hour, and not a number of people.",
+        "R(2) is a rate, in people per hour, not a number of people.",
         "R(2) and R′(2) have different units, so they cannot be added."
       ],
       "nearMissIndex": 1,
@@ -406,7 +406,7 @@
       "correctAnswer": 2,
       "explanation": "T′ is measured in °C per kilometer. Since it is constant, each kilometer of altitude lowers the temperature by 6.5°C.",
       "choiceExplanations": [
-        "The input is altitude and not time.",
+        "The input is altitude rather than time.",
         "This describes a temperature. T′ is a rate.",
         "T′ is measured in °C per kilometer. Since it is constant, each kilometer of altitude lowers the temperature by 6.5°C.",
         "The rate is per kilometer, so over 10 kilometers the change is 65°C."
@@ -442,7 +442,7 @@
         "Solve 10 + 2t = t² + 2: t² − 2t − 8 = 0, so t = 4. Before then I > O, and after then I < O."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The amount stops increasing where the net rate is 0, and not where the net rate is greatest.",
+      "distinguisher": "The amount stops increasing where the net rate is 0, not where the net rate is greatest.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

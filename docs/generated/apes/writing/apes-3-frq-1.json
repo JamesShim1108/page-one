@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Populations",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "description": "Explain why some populations fluctuate while others remain stable, and use birth rates, death rates, and age structure to project human population change.",
     "quizzes": [
       {
         "id": "apes-3-practice",
@@ -193,7 +193,7 @@
       "title": "Generalist and Specialist Species",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Why raccoons are everywhere and giant pandas are not."
+      "summary": "How generalist and specialist species differ in their ability to survive change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -223,7 +223,7 @@
     "stimulusBlocks": [
       {
         "type": "table",
-        "caption": "Population data (made up for practice)",
+        "caption": "Population data (hypothetical data)",
         "columns": [
           "Measure",
           "Country F",
@@ -442,7 +442,7 @@
         "field": "c",
         "label": "(c) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that where many babies die, parents have more children so that some will survive."
+        "guidance": "Earn the point for stating that where many babies die, parents have more children so that some will survive."
       },
       {
         "id": "d-p1",
@@ -466,16 +466,16 @@
         "guidance": "Earn the point for a specific problem linked to growth, such as clearing forests for farms, using groundwater faster than it refills, or more untreated sewage in rivers."
       }
     ],
-    "modelResponse": "(a) (i) Country F is in stage 2, the transitional stage.\n\n(a) (ii) Its base would be narrower than its middle, because few children are being born compared with the number of adults.\n\n(b) (i) (36 − 8) ÷ 1,000 × 100% = 2.8% per year.\n\n(b) (ii) 70 ÷ 2.8 = 25 years.\n\n(b) (iii) 50 ÷ 25 = 2 doublings, and 12 million × 2 × 2 = 48 million.\n\n(c) Because many babies die in their first year, parents may choose to have more children so that some will live to adulthood. This raises the average number of children per woman.\n\n(d) The government could make secondary school free for girls and help families with the cost of books and travel. Women who stay in school longer usually start work and have their first child later. This leaves fewer years for having children, so the total fertility rate falls.\n\n(e) More people need more food, so forests may be cleared for farmland. This destroys habitat and causes soil to erode.",
+    "modelResponse": "(a) (i) Country F is in stage 2, the transitional stage.\n\n(a) (ii) Its base would be narrower than its middle, because few children are being born compared with the number of adults.\n\n(b) (i) (36 − 8) ÷ 1,000 × 100% = 2.8% per year.\n\n(b) (ii) 70 ÷ 2.8 = 25 years.\n\n(b) (iii) 50 ÷ 25 = 2 doublings, and 12 million × 2 × 2 = 48 million.\n\n(c) Because many babies die in their first year, parents may choose to have more children so that some will live to adulthood. This raises the average number of children per woman.\n\n(d) The government could make secondary school free for girls and help families with the cost of books and travel. Women who remain in school longer usually start work and have their first child later. This leaves fewer years for having children, so the total fertility rate falls.\n\n(e) More people need more food, so forests may be cleared for farmland. This destroys habitat and causes soil to erode.",
     "alternateModel": "In (b) (iii), you can also apply the growth rate each year: 12 million × (1.028)⁵⁰ ≈ 47.7 million. The rule of 70 is an estimate, so either answer is reasonable if the work is shown.",
     "commonErrors": [
-      "Dividing 70 by 0.028 to get 2,500 years.",
+      "Dividing 70 by 0.028 to obtain 2,500 years.",
       "Writing 28% as the growth rate. The rates are per 1,000 people and not per 100.",
       "Adding 100% for 50 years in part (b) (iii). Growth builds on itself, so there are two doublings.",
-      "Proposing to “educate people” in part (d) without saying who, how, or why it would lower fertility."
+      "Proposing to “educate people” in part (d) without stating who, how, or why it would lower fertility."
     ],
     "title": "Two countries, two futures",
-    "headline": "Read population data, do the math, and propose a solution.",
+    "headline": "Interpret population data, perform the calculations, and propose a solution.",
     "prompt": "The table compares two countries that have about the same area. Assume that no one moves into or out of either country."
   }
 }

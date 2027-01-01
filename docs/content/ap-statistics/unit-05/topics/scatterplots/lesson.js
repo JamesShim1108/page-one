@@ -2,7 +2,7 @@ import { image, lesson as build, scatter, section, sort, table } from "../../../
 
 export const lesson = build("5.1", {
   summary:
-    "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can.",
+    "How to represent and describe the relationship between two quantitative variables.",
   minutes: 7,
   learningGoals: [
     "5.1.A Construct scatterplots depicting the relationship between two quantitative variables.",
@@ -61,7 +61,7 @@ export const lesson = build("5.1", {
       "Read one",
       [
         scatter(
-          "Hours of study and test scores for 17 students (made up for practice)",
+          "Hours of study and test scores for 17 students (hypothetical data)",
           "A scatterplot with hours of study on the horizontal axis from 0 to 11 and score on the vertical axis from 40 to 100. Sixteen points rise from about 52 at 1 hour to 95 at 10 hours, close to a line. One point, at 8 hours and 61, is far below the others.",
           {
             points: [

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.7", {
   summary:
-    "About a quarter of the carbon dioxide that we release ends up in the sea. There, it becomes an acid.",
+    "How carbon dioxide causes ocean acidification, and how it affects marine organisms.",
   minutes: 6,
   learningGoals: ["STB-4.H Explain the causes and effects of ocean acidification."],
   bigIdea:

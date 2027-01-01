@@ -62,7 +62,7 @@ export const bank = build("1.5", [
     "why-sleep-and-dream",
     1,
     "medium",
-    "Which statement best describes the activation-synthesis theory of dreaming?",
+    "Which of the following statements best describes the activation-synthesis theory of dreaming?",
     [
       [
         "Dreams help the brain store what was learned that day",
@@ -75,7 +75,7 @@ export const bank = build("1.5", [
       ["Dreams are the cortex's attempt to make sense of random brain activity", null],
       [
         "Dreams prepare the body to respond to real threats",
-        "This is a different idea and not the activation-synthesis theory.",
+        "This is a different idea rather than the activation-synthesis theory.",
       ],
     ],
     "A",
@@ -104,11 +104,11 @@ export const bank = build("1.5", [
     "disorders",
     1,
     "medium",
-    "Coach Lee feels exhausted although he sleeps nine hours. His wife says that he stops breathing and gasps many times each night. Which disorder fits best?",
+    "Coach Lee feels exhausted although he sleeps nine hours. His wife says that he stops breathing and gasps many times each night. Which disorder is most consistent with this description?",
     [
       [
         "Insomnia",
-        "He falls asleep and stays in bed for nine hours; the problem is broken breathing.",
+        "He falls asleep and remains in bed for nine hours; the problem is broken breathing.",
       ],
       ["Narcolepsy", "There is no sign of sudden sleep attacks during the day."],
       ["Sleep apnea", null],
@@ -122,7 +122,7 @@ export const bank = build("1.5", [
     "why-sleep-and-dream",
     3,
     "medium",
-    "Which claim do the data in the table best support?",
+    "Which of the following claims do the data in the table best support?",
     [
       ["Sleep after learning improved recall in this study", null],
       [
@@ -130,7 +130,7 @@ export const bank = build("1.5", [
         "Group averages do not describe every student.",
       ],
       [
-        "Staying awake erases memories for good",
+        "Staying awake erases memories permanently",
         "The awake group still recalled 21 words on average.",
       ],
       [
@@ -147,13 +147,13 @@ export const bank = build("1.5", [
     "disorders",
     1,
     "hard",
-    "Nora sleepwalks, usually within the first two hours of falling asleep. Which explanation fits best?",
+    "Nora sleepwalks, usually within the first two hours of falling asleep. Which explanation is most appropriate?",
     [
       [
         "Her muscles are not paralyzed during REM sleep",
         "This describes REM sleep behavior disorder, and long REM periods come near morning.",
       ],
-      ["Sleepwalking happens in stage 3, which is most common early in the night", null],
+      ["Sleepwalking occurs in stage 3, which is most common early in the night", null],
       [
         "Her stage 1 sleep lasts much longer than it does for most other people",
         "Sleepwalking is not linked to light stage 1 sleep.",
@@ -203,7 +203,7 @@ export const bank = build("1.5", [
       ],
       [
         "Nurses on all schedules make some mistakes",
-        "Without a comparison, this says nothing about changing shifts.",
+        "Without a comparison, this does not address changing shifts.",
       ],
       [
         "Nurses randomly assigned to changing shifts score lower on attention tests than nurses on steady shifts",

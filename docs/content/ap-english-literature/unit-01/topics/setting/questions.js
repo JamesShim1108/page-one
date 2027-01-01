@@ -12,17 +12,14 @@ export const bank = build("1.2", [
     "easy",
     "Which detail reveals the most about the customs of a setting?",
     [
-      ["Rain had fallen since noon.", "This tells you about the weather."],
-      ["The road ran beside a river.", "This tells you about the place."],
+      ["Rain had fallen since noon.", "This describes the weather."],
+      ["The road ran beside a river.", "This describes the place."],
       ["No one sat until the grandfather had sat.", null],
-      [
-        "The clock in the hall was always ten minutes slow.",
-        "This tells you about an object.",
-      ],
+      ["The clock in the hall was always ten minutes slow.", "This describes an object."],
     ],
     "A",
     "It shows a rule about age and respect that everyone follows.",
-    "Look for something that people do because it is expected.",
+    "Identify something that people do because it is expected.",
   ),
   question(
     "read-details",
@@ -73,7 +70,7 @@ export const bank = build("1.2", [
     [
       [
         "It shows that the narrator is afraid of ghosts.",
-        "The tone is dull and not frightening.",
+        "The tone is dull rather than frightening.",
       ],
       ["It makes the street seem respectable, watchful, and dull.", null],
       [
@@ -87,7 +84,7 @@ export const bank = build("1.2", [
     ],
     "D",
     "The houses act like neighbors who watch and are never moved by anything.",
-    "Joyce gives the houses faces. Ask what expression is on them.",
+    "Joyce gives the houses faces. Determine what expression is on them.",
     street,
   ),
   question(
@@ -98,12 +95,12 @@ export const bank = build("1.2", [
     [
       ["He is shut in, with few ways out.", null],
       ["He is spoiled and has too many toys.", "No toys are mentioned."],
-      ["He is in danger from the neighbors.", "They are dull and not threatening."],
+      ["He is in danger from the neighbors.", "They are dull rather than threatening."],
       ["He is about to move to a better street.", "Nothing suggests a move."],
     ],
     "C",
     "The street is a dead end, one house is empty, and the air is “long enclosed.”",
-    "Look for what “blind,” “detached,” and “enclosed” have in common.",
+    "Identify what “blind,” “detached,” and “enclosed” have in common.",
     street,
   ),
   question(
@@ -137,7 +134,7 @@ export const bank = build("1.2", [
       ["The people build furniture for a living.", "This takes the image literally."],
       [
         "The people have a great deal to store.",
-        "The image is about them and not about their things.",
+        "The image concerns them rather than their things.",
       ],
       [
         "The people are visiting from another country.",
@@ -147,7 +144,7 @@ export const bank = build("1.2", [
     ],
     "A",
     "A cupboard is small, dark, and closed, and it is a place for things that are not in use.",
-    "Ask what is kept in a cupboard, and for how long.",
+    "Determine what is kept in a cupboard, and for how long.",
     benches,
   ),
   question(
@@ -197,7 +194,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "It names a pattern in the details and says what the pattern means for the character.",
-    "Look for a pattern and an effect in the same sentence.",
+    "Identify a pattern and an effect in the same sentence.",
     street,
   ),
 ]);

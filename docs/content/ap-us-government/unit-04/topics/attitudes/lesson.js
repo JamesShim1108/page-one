@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary:
-    "Most Americans say that they believe in the same few ideas. They disagree about what those ideas ask the government to do.",
+  summary: "How core American values shape attitudes toward the role of government.",
   minutes: 8,
   learningGoals: [
     "4.1.A Explain the relationship between core values of U.S. citizens and attitudes about the role of government.",

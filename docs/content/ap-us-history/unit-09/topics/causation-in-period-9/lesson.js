@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.7", {
   summary:
-    "“What caused this?” is the hardest easy question in history. Learn to sort causes, rank them, and say why.",
+    "A guide to explaining historical causation: how to identify, rank, and connect causes.",
   minutes: 7,
   goals: [
     "Build a causation chain.",

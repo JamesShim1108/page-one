@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "Ask one question about any border: which came first, the line or the people?",
+  summary: "How to classify political boundaries by their origin.",
   minutes: 7,
   learningGoals: ["IMP-4.A Define types of political boundaries used by geographers."],
   bigIdea:

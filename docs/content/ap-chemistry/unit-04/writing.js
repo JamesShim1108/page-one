@@ -5,7 +5,7 @@ import { frq } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "A blue solution and a gray metal",
-    headline: "Write equations, find a limiting reactant, and judge a percent yield.",
+    headline: "Write equations, find a limiting reactant, and evaluate a percent yield.",
     kind: "Long question",
     prompt:
       "A student places 0.654 g of zinc, Zn (65.4 g/mol), in 50.0 mL of 0.150 M CuSO₄(aq). Solid copper (63.55 g/mol) forms, and the blue color of the solution fades.",
@@ -20,17 +20,17 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ion is a spectator, so it is left out.",
+          "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ion is a spectator, so it is excluded.",
         review: ["4.2", "three-equations", "Net ionic equations"],
       },
       {
         id: "a2",
-        ask: "Identify the kind of reaction, and justify your answer with oxidation numbers.",
+        ask: "Identify the type of reaction, and justify your answer with oxidation numbers.",
         points: [
-          ["Kind of reaction", "Earn the point for oxidation-reduction (redox)."],
+          ["Type of reaction", "Earn the point for oxidation-reduction (redox)."],
           [
             "Justification",
-            "Earn the point for saying that Zn goes from 0 to +2 or that Cu goes from +2 to 0.",
+            "Earn the point for stating that Zn goes from 0 to +2 or that Cu goes from +2 to 0.",
           ],
         ],
         answer:
@@ -68,7 +68,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that zinc was in excess, so zinc that did not react was mixed with the copper.",
+            "Earn the point for stating that zinc was in excess, so zinc that did not react was mixed with the copper.",
           ],
         ],
         answer:
@@ -81,7 +81,7 @@ export const writingQuizzes = [
         points: [
           [
             "Particles",
-            "Earn the point for saying that Cu²⁺ ions cause the blue color and that they leave the solution as they become Cu(s).",
+            "Earn the point for stating that Cu²⁺ ions cause the blue color and that they leave the solution as they become Cu(s).",
           ],
         ],
         answer:
@@ -108,12 +108,13 @@ export const writingQuizzes = [
       "Including SO₄²⁻ in the net ionic equation.",
       "Using 50.0 in place of 0.0500 L in part (b).",
       "Choosing Zn as the limiting reactant because a small mass was used.",
-      "Saying in part (c) that the solid was wet. The question says that it was dry.",
+      "Stating in part (c) that the solid was wet. The question says that it was dry.",
     ],
   }),
   frq(4, 2, {
     title: "How much acid is in the vinegar?",
-    headline: "Use a titration to find a concentration, and follow an error.",
+    headline:
+      "Use a titration to find a concentration, and trace the effect of an error.",
     kind: "Short question",
     prompt:
       "A student titrates 10.0 mL of vinegar with 0.500 M NaOH. The acid in vinegar is acetic acid, HC₂H₃O₂, a weak acid. The endpoint is reached when 16.8 mL of NaOH has been added.",
@@ -161,7 +162,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "It is too high. The recorded volume includes NaOH that did not react with acid. The calculation gives more moles of NaOH, and so more moles of acid, than there really were.",
+          "It is too high. The recorded volume includes NaOH that did not react with acid. The calculation gives more moles of NaOH, and so more moles of acid, than there actually were.",
         review: ["4.6", "the-calculation", "Errors in a titration"],
       },
     ],

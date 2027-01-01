@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -419,10 +419,10 @@
         "guidance": "Earn the point for (e² + 1)/4."
       }
     ],
-    "modelResponse": "(a) x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. So ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.\n\n(b) ∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term goes to 0. The integral converges to −2 ln(1/2) = 2 ln 2.\n\n(c) With u = x and v = (1/2)e^(2x), an antiderivative is (1/2)x e^(2x) − (1/4)e^(2x). At 1 it is e²/2 − e²/4 = e²/4, and at 0 it is −1/4. The integral is e²/4 + 1/4 = (e² + 1)/4.",
+    "modelResponse": "(a) x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. Therefore, ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.\n\n(b) ∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term approaches 0. The integral converges to −2 ln(1/2) = 2 ln 2.\n\n(c) With u = x and v = (1/2)e^(2x), an antiderivative is (1/2)x e^(2x) − (1/4)e^(2x). At 1 it is e²/2 − e²/4 = e²/4, and at 0 it is −1/4. The integral is e²/4 + 1/4 = (e² + 1)/4.",
     "alternateModel": "In (a), you can combine the logarithms: 2 ln|(x + 1)/(x + 3)| + C. That form makes the limit in (b) easier to see.",
     "commonErrors": [
-      "Leaving out + C in part (a).",
+      "Omitting + C in part (a).",
       "Writing ln ∞ − ln ∞ = 0 in part (b). Combine the logarithms before you take the limit.",
       "Putting ∞ into the antiderivative instead of writing a limit.",
       "Losing the −(−1/4) at the lower limit in part (c)."

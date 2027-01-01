@@ -7,11 +7,11 @@ export const course = {
   title: "AP Psychology",
   shortTitle: "AP Psychology",
   description:
-    "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
   status: "ready",
   period: "Behavior and mental processes",
   subject: "Science",
   order: 7,
   previewDescription:
-    "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea.",
+    "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept.",
 };

@@ -4,7 +4,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(7, 1, {
     title: "Three countries, one table",
-    headline: "Read measures of development, and explain what lies behind them.",
+    headline: "Interpret measures of development, and explain the factors behind them.",
     kind: "One stimulus",
     prompt:
       "The table compares three countries. (The countries and the data are made up for practice.)",
@@ -35,7 +35,7 @@ export const writingQuizzes = [
         points: [
           [
             "GII",
-            "Earn the point for saying that inequality is much greater in Corvo, since a higher value means more inequality.",
+            "Earn the point for stating that inequality is much greater in Corvo, since a higher value means more inequality.",
           ],
         ],
         answer:
@@ -48,7 +48,7 @@ export const writingQuizzes = [
         points: [
           [
             "Relationship",
-            "Earn the point for saying that income is lower where more people work in the primary sector, with a reason such as low prices or low output for each worker.",
+            "Earn the point for stating that income is lower where more people work in the primary sector, with a reason such as low prices or low output for each worker.",
           ],
         ],
         answer:
@@ -91,7 +91,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The government could set up an area near a port with low taxes and few tariffs. Foreign companies could make goods there at a low cost for export, so they would build factories and hire local workers.",
+          "The government could establish an area near a port with low taxes and few tariffs. Foreign companies could make goods there at a low cost for export, so they would build factories and hire local workers.",
         review: ["7.7", "zones", "Where to"],
       },
       {
@@ -100,7 +100,7 @@ export const writingQuizzes = [
         points: [
           [
             "Degree",
-            "Earn the point for a judgment with a reason, such as that the three countries look like different stages, but that the model leaves out unequal trade or colonial history.",
+            "Earn the point for a judgment with a reason, such as that the three countries look like different stages, but that the model omits unequal trade or colonial history.",
           ],
         ],
         answer:
@@ -113,8 +113,8 @@ export const writingQuizzes = [
     errors: [
       "Reading a high Gender Inequality Index as good news in (b).",
       "Describing the pattern in (c) without a reason. The verb is “explain.”",
-      "Defining an export-processing zone in (f) without saying why companies would come.",
-      "Leaving out a judgment in (g). “The degree to which” asks how much.",
+      "Defining an export-processing zone in (f) without explaining why companies would come.",
+      "Omitting a judgment in (g). “The degree to which” asks how much.",
     ],
   }),
   frq(7, 2, {
@@ -217,10 +217,10 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b), you could say that the town collects less in taxes and has to cut its schools or services.",
+      "In (b), you could state that the town collects less in taxes and has to cut its schools or services.",
     errors: [
       "Calling every loss of jobs deindustrialization in (a). It is about manufacturing.",
-      "Naming Weber in (c) without saying which cost falls and which one rises.",
+      "Naming Weber in (c) without stating which cost falls and which one rises.",
       "Giving the same point for (e) and (f). One asks for a gain, and the other for a gap that remains.",
       "Writing “be more sustainable” in (g). Name a policy and what it would change.",
     ],

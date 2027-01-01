@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary: "The gene never leaves the nucleus. A copy does, after some careful cutting.",
+  summary:
+    "How transcription produces RNA from DNA, and how eukaryotic cells process mRNA.",
   minutes: 10,
   learningGoals: [
     "6.3.A Describe the mechanisms by which genetic information flows from DNA to RNA to protein.",

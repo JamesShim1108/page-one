@@ -19,12 +19,12 @@ function exampleView(block) {
   return `<section class="tp-example" data-tp-example><p class="activity-kind">Worked example</p><h4>${esc(block.title)}</h4>
     <p class="tp-example-prompt">${lines(block.prompt)}</p>
     <ol>${block.steps.map((step, index) => `<li ${index ? "hidden" : ""} tabindex="-1"><strong>${esc(step.move)}</strong><span>${lines(step.why)}</span></li>`).join("")}</ol>
-    ${block.steps.length > 1 ? '<button type="button" class="btn secondary" data-tp-next-line>What would you do next? Show it</button>' : ""}</section>`;
+    ${block.steps.length > 1 ? '<button type="button" class="btn secondary" data-tp-next-line>What is the next step? Show it</button>' : ""}</section>`;
 }
 
 const pairView = (
   block,
-) => `<div class="tp-pair"><div class="tp-pair-wrong"><p class="tp-pair-label">✗ Not this</p><p class="tp-pair-text">${lines(block.wrong.text)}</p><p>${esc(block.wrong.why)}</p></div>
+) => `<div class="tp-pair"><div class="tp-pair-wrong"><p class="tp-pair-label">✗ Incorrect</p><p class="tp-pair-text">${lines(block.wrong.text)}</p><p>${esc(block.wrong.why)}</p></div>
     <div class="tp-pair-right"><p class="tp-pair-label">✓ This</p><p class="tp-pair-text">${lines(block.right.text)}</p><p>${esc(block.right.why)}</p></div></div>`;
 
 const VIEWS = {
@@ -49,17 +49,17 @@ export function pickCheck(check, state, option) {
 function checkView(check, index, state) {
   const last = state.picked.at(-1);
   const note = state.solved
-    ? `<p class="activity-note is-right"><strong>${state.picked.length > 1 ? "That’s the one." : "Correct."}</strong> ${esc(check.explanation)}</p>`
+    ? `<p class="activity-note is-right"><strong>${state.picked.length > 1 ? "Correct." : "Correct."}</strong> ${esc(check.explanation)}</p>`
     : last === undefined
       ? ""
-      : `<p class="activity-note is-wrong"><strong>Not that one.</strong> ${esc(check.options[last].why)} Try again.</p>`;
+      : `<p class="activity-note is-wrong"><strong>Incorrect.</strong> ${esc(check.options[last].why)} Try again.</p>`;
   return `<section class="tp-check-card ${state.solved ? "is-solved" : ""}" data-tp-check="${index}" aria-labelledby="tp-check-${index}">
     <p class="activity-kind">Check yourself</p><p class="tp-check-prompt" id="tp-check-${index}">${lines(check.prompt)}</p>
     <div class="tp-step-options" role="group" aria-labelledby="tp-check-${index}">${check.options
       .map((option, at) => {
         const tried = state.picked.includes(at);
         const right = tried && option.why === null;
-        return `<button type="button" class="tp-step-option ${right ? "is-right" : tried ? "is-wrong" : ""}" data-tp-option="${at}" ${tried || state.solved ? "disabled" : ""}>${right ? "✓ " : ""}${esc(option.text)}${tried && !right ? '<span class="visually-hidden"> (not this one)</span>' : ""}</button>`;
+        return `<button type="button" class="tp-step-option ${right ? "is-right" : tried ? "is-wrong" : ""}" data-tp-option="${at}" ${tried || state.solved ? "disabled" : ""}>${right ? "✓ " : ""}${esc(option.text)}${tried && !right ? '<span class="visually-hidden"> (incorrect)</span>' : ""}</button>`;
       })
       .join("")}</div>
     <div aria-live="polite">${note}</div></section>`;
@@ -152,7 +152,7 @@ export function createLessonQuiz({ items, record, done, after }) {
             ? `<button type="button" class="btn" data-tp-quiz="next">${index === items.length - 1 ? "Finish the lesson" : "Next question"}</button>`
             : "",
         });
-    return `<section class="tp-lesson-quiz" id="quiz" aria-labelledby="quiz-title"><p class="eyebrow">Lesson quiz</p><h2 id="quiz-title" tabindex="-1">${items.length} practice questions</h2><p class="muted">Tap an answer to see right away if it is correct, and why.</p>${dots}${body}</section>`;
+    return `<section class="tp-lesson-quiz" id="quiz" aria-labelledby="quiz-title"><p class="eyebrow">Lesson quiz</p><h2 id="quiz-title" tabindex="-1">${items.length} practice questions</h2><p class="muted">Select an answer to see immediately whether it is correct and why.</p>${dots}${body}</section>`;
   }
 
   function enhance(root) {

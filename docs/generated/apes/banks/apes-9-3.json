@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "The Greenhouse Effect",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "Without greenhouse gases, the Earth would be frozen. The problem is not the effect. The problem is the extra."
+    "summary": "How increased concentrations of greenhouse gases intensify the greenhouse effect."
   },
   "framework": null,
-  "contentRevision": "14722768d33efbb2",
+  "contentRevision": "484645dd0cced9b2",
   "questions": [
     {
       "id": "apes-9-3-q01",
@@ -254,15 +254,15 @@
       "prompt": "What do greenhouse gases absorb?",
       "choices": [
         "Visible light on its way down from the sun",
-        "Heat that the Earth gives off",
+        "Heat that the Earth releases",
         "Ultraviolet light in the stratosphere",
         "Sound from cars and factories"
       ],
       "correctAnswer": 1,
-      "explanation": "The ground takes in sunlight and gives off infrared radiation, which the gases absorb.",
+      "explanation": "The ground absorbs sunlight and emits infrared radiation, which the gases absorb.",
       "choiceExplanations": [
         "Most of it passes through.",
-        "The ground takes in sunlight and gives off infrared radiation, which the gases absorb.",
+        "The ground absorbs sunlight and emits infrared radiation, which the gases absorb.",
         "Ozone does this.",
         "Gases do not absorb sound in this sense."
       ],
@@ -311,7 +311,7 @@
       "concept": "how",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "What would the Earth be like without any greenhouse effect?",
+      "prompt": "What would conditions on Earth be without a greenhouse effect?",
       "choices": [
         "Too cold for most life",
         "The same as now, because the effect is small",
@@ -319,9 +319,9 @@
         "Covered by forests, because of the extra carbon"
       ],
       "correctAnswer": 0,
-      "explanation": "The average temperature would be about −18°C and not 15°C.",
+      "explanation": "The average temperature would be about −18°C rather than 15°C.",
       "choiceExplanations": [
-        "The average temperature would be about −18°C and not 15°C.",
+        "The average temperature would be about −18°C rather than 15°C.",
         "It makes a difference of more than 30°C.",
         "The sunlight would be about the same.",
         "There would be less carbon dioxide."
@@ -345,15 +345,15 @@
       "choices": [
         "There is almost none of it in the air.",
         "It does not absorb any heat.",
-        "It stays in the air for only a short time.",
+        "It remains in the air for only a short time.",
         "It destroys other greenhouse gases."
       ],
       "correctAnswer": 2,
-      "explanation": "It falls as rain after about ten days, so extra vapor does not build up over the years.",
+      "explanation": "It falls as rain after about ten days, so extra vapor does not accumulate over the years.",
       "choiceExplanations": [
         "There is a great deal.",
         "It does.",
-        "It falls as rain after about ten days, so extra vapor does not build up over the years.",
+        "It falls as rain after about ten days, so extra vapor does not accumulate over the years.",
         "Water vapor adds to the effect."
       ],
       "nearMissIndex": 0,
@@ -373,7 +373,7 @@
       "skill": "concept-explanation",
       "prompt": "What does a global warming potential of 25 mean for methane?",
       "choices": [
-        "Methane stays in the air for 25 years.",
+        "Methane remains in the air for 25 years.",
         "Methane warms the air by 25°C for each ton that is released.",
         "Methane makes up 25% of the air.",
         "It traps 25 times as much heat as CO₂, ton for ton."
@@ -381,9 +381,9 @@
       "correctAnswer": 3,
       "explanation": "Carbon dioxide is the standard, with a value of 1.",
       "choiceExplanations": [
-        "The number compares heat and not time.",
-        "The number is a ratio and not a temperature.",
-        "It is a tiny share of the air.",
+        "The number compares heat rather than time.",
+        "The number is a ratio rather than a temperature.",
+        "It is a very small share of the air.",
         "Carbon dioxide is the standard, with a value of 1."
       ],
       "nearMissIndex": 0,

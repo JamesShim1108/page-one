@@ -74,7 +74,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "Using test values, r(0) = 0.5 > 0 and r(5) = 28 > 0, while r(−3) ≈ −0.571 < 0 and r(2) = −2 < 0. So r(x) > 0 for −2 < x < 1 and for x > 4.",
+        "Using test values, r(0) = 0.5 > 0 and r(5) = 28 > 0, while r(−3) ≈ −0.571 < 0 and r(2) = −2 < 0. Therefore, r(x) > 0 for −2 < x < 1 and for x > 4.",
       sourceIds: ["ced", "ced-topic-1-8"],
       choiceExplanations: [
         "These are the intervals where r(x) < 0.",
@@ -168,7 +168,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-8"],
       choiceExplanations: [
         "These are the intervals where r(x) > 0, as r(0) and r(5) show.",
-        "The intervals are right, but r(−2) = r(1) = 0 does not satisfy r(x) < 0.",
+        "The intervals are correct, but r(−2) = r(1) = 0 does not satisfy r(x) < 0.",
         "Test values are not endpoints. The endpoints are the real zeros and the asymptote.",
         "r(−3) and r(2) are negative, and the endpoints −2, 1, and 4 are excluded.",
       ],
@@ -197,7 +197,7 @@ export const bank = {
         "The signs are reversed: this has zeros at −2 and 4.",
         "(x − 2)(x + 4) gives the zeros 2 and −4, and (x − 1) makes r undefined at 1.",
         "This is undefined at x = −1, not at x = 1.",
-        "The numerator and denominator are swapped.",
+        "The numerator and denominator are interchanged.",
       ],
       nearMissIndex: 0,
       distinguisher:
@@ -247,7 +247,7 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "The real zeros of the numerator are 12 and −4, but only n = 12 is in the domain n ≥ 0. So the profit per member is 0 dollars when there are 12 members.",
+        "The real zeros of the numerator are 12 and −4, but only n = 12 is in the domain n ≥ 0. Therefore, the profit per member is 0 dollars when there are 12 members.",
       sourceIds: ["ced", "ced-topic-1-8"],
       choiceExplanations: [
         "n = 12 is the only real zero with n ≥ 0.",

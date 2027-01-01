@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -273,10 +273,10 @@
     "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better."
+    "summary": "How to use integrals to find position, displacement, and total distance traveled."
   },
   "framework": null,
-  "contentRevision": "c526963584e144e9",
+  "contentRevision": "e550ca936b763d01",
   "questions": [
     {
       "id": "calcbc-8-2-q01",
@@ -330,7 +330,7 @@
         "Speed is |v(t)|, and the integral of speed is distance."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The absolute value has to be taken before anything can cancel.",
+      "distinguisher": "The absolute value must be taken before anything can cancel.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -387,7 +387,7 @@
         "This is the size of the displacement, which is −5.",
         "This is only the distance from t = 0 to t = 3.",
         "v changes sign at t = 3. The particle goes 9 units back and then 4 units forward: 9 + 4 = 13.",
-        "This leaves out the −6."
+        "This omits the −6."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find when v = 0. Integrate on each side, and add the sizes.",
@@ -415,7 +415,7 @@
       "explanation": "The integral of 2t − 6 is t² − 6t. From 0 to 5, it is 25 − 30 = −5.",
       "choiceExplanations": [
         "This is the total distance.",
-        "The particle ends up behind where it started, so the sign is negative.",
+        "The particle finishes behind where it started, so the sign is negative.",
         "This is the change from t = 3 to t = 5.",
         "The integral of 2t − 6 is t² − 6t. From 0 to 5, it is 25 − 30 = −5."
       ],
@@ -474,8 +474,8 @@
       "correctAnswer": 2,
       "explanation": "When velocity and acceleration have the same sign, speed increases. The velocity is going from −3 to more negative values.",
       "choiceExplanations": [
-        "You have to compare the signs of both.",
-        "This tells you only the direction.",
+        "You must compare the signs of both.",
+        "This indicates only the direction.",
         "When velocity and acceleration have the same sign, speed increases. The velocity is going from −3 to more negative values.",
         "It can speed up in either direction."
       ],
@@ -502,12 +502,12 @@
         "At t = 2, because the velocity has its greatest value there"
       ],
       "correctAnswer": 0,
-      "explanation": "The particle moves right while v > 0, until t = 4, and then moves left. So its position has its maximum at t = 4.",
+      "explanation": "The particle moves right while v > 0, until t = 4, and then moves left. Therefore, its position has its maximum at t = 4.",
       "choiceExplanations": [
-        "The particle moves right while v > 0, until t = 4, and then moves left. So its position has its maximum at t = 4.",
+        "The particle moves right while v > 0, until t = 4, and then moves left. Therefore, its position has its maximum at t = 4.",
         "From t = 4 to t = 8, it moves left.",
         "It is moving left fastest at that time.",
-        "The particle is still moving right after that."
+        "The particle is still moving immediately after that."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Position is greatest when the particle turns around from right to left.",

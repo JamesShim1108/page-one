@@ -7,11 +7,11 @@ export const course = {
   title: "AP Chemistry",
   shortTitle: "AP Chemistry",
   description:
-    "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
   status: "ready",
   period: "Matter, particles, and energy",
   subject: "Science",
   order: 8,
   previewDescription:
-    "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what.",
+    "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts.",
 };

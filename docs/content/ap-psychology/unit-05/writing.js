@@ -4,7 +4,7 @@ import { frq } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "EBQ: Exercise and stress",
-    headline: "Use three short studies to support a claim, with ideas from the course.",
+    headline: "Use three short studies and course concepts to support a claim.",
     kind: "Evidence-Based Question",
     prompt:
       "Read the three sources. Then write an argument that answers this question: Does regular exercise help students handle stress? These studies were invented for practice. They are not real publications.",
@@ -64,7 +64,7 @@ export const writingQuizzes = [
         ],
         answer:
           "The students were randomly assigned, so the lower scores can be linked to the jogging. Exercise did not remove the exams, which were the stressor. It worked as emotion-focused coping, which reduces the feelings that a stressor causes. This supports the claim that exercise helps students handle stress.",
-        review: ["5.1", "coping", "Kinds of coping"],
+        review: ["5.1", "coping", "Types of coping"],
       },
       {
         id: "c1",
@@ -103,7 +103,7 @@ export const writingQuizzes = [
       "Writing a claim that only repeats the question, such as “Exercise may affect stress.”",
       "Quoting a source without explaining what it shows about the claim.",
       "Using the same concept in both explanations. The second must be different.",
-      "Saying that Source 2 proves that exercise lowers stress. It is a survey.",
+      "Stating that Source 2 proves that exercise lowers stress. It is a survey.",
     ],
   }),
 ];

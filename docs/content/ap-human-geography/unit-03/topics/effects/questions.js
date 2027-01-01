@@ -5,7 +5,7 @@ export const bank = build("3.8", [
     "four-outcomes",
     1,
     "easy",
-    "Immigrants learn a new language at work but keep their own at home, along with their religion and food. What is this?",
+    "Immigrants learn a new language at work but keep their own at home, along with their religion and food. Which concept does this illustrate?",
     [
       ["Assimilation", "They have kept most of their culture."],
       ["Acculturation", null],
@@ -68,12 +68,12 @@ export const bank = build("3.8", [
     "chosen-or-forced",
     1,
     "medium",
-    "A government takes children from an Indigenous group, changes their names, and bans their language. What is this?",
+    "A government takes children from an Indigenous group, changes their names, and bans their language. Which concept does this illustrate?",
     [
       ["Voluntary acculturation", "The children had no choice."],
       ["Forced assimilation", null],
       ["Multiculturalism", "The policy tries to end a culture."],
-      ["Stimulus diffusion", "This is about an idea that changes form."],
+      ["Stimulus diffusion", "This concerns an idea that changes form."],
     ],
     "D",
     "The aim is to replace the group’s culture, and it is done by force.",
@@ -86,7 +86,7 @@ export const bank = build("3.8", [
     "How does assimilation differ from acculturation?",
     [
       [
-        "Assimilation happens only to large groups.",
+        "Assimilation occurs only to large groups.",
         "The size of the group does not decide it.",
       ],
       [
@@ -133,7 +133,7 @@ export const bank = build("3.8", [
       ["Assimilation and placelessness", "The shop has changed to fit the place."],
       [
         "Relocation diffusion and ethnocentrism",
-        "Neither fits: no people moved, and nobody is judging.",
+        "Neither fits: no people moved, and no one is judging.",
       ],
       ["Stimulus diffusion and local custom", null],
       [

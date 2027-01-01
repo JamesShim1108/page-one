@@ -345,7 +345,7 @@ export const bank = {
       skill: "connections",
       reasoning: "comparison",
       prompt:
-        "How would Marx and Engels in 1848 most likely have interpreted the kind of work Smith describes?",
+        "How would Marx and Engels in 1848 most likely have interpreted the type of work Smith describes?",
       choices: [
         "As work that makes people “an appendage of the machine”",
         "As a model for farm work organized under feudal lords",

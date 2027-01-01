@@ -24,7 +24,7 @@ export const bank = topicBank("6.11", [
       ],
     ],
     "Ministers such as Washington Gladden applied religious teaching to labor and housing.",
-    "The poverty choice is close because some people of the time did blame the poor, but this movement rejected that view.",
+    "The “poverty” choice is plausible because some people of the time did blame the poor, but this movement rejected that view.",
   ),
   mc(
     "q02",
@@ -45,7 +45,7 @@ export const bank = topicBank("6.11", [
       ["Americans had gone back to small farms", "His future was industrial."],
     ],
     "The novel describes Boston in the year 2000, with no poverty and no private companies.",
-    "The single tax choice is close because it was another popular plan for reform, but it came from a different writer.",
+    "The “single tax” choice is plausible because it was another popular plan for reform, but it came from a different writer.",
   ),
   mc(
     "q03",
@@ -63,7 +63,7 @@ export const bank = topicBank("6.11", [
       ["wanted to end all use of machines", "Neither one opposed machines."],
     ],
     "They offered different plans in answer to the same problem.",
-    "The unions choice is close because both had support from workers, but neither led a union.",
+    "The “unions” choice is plausible because both had support from workers, but neither led a union.",
     { r: "comparison" },
   ),
   mc(
@@ -82,7 +82,7 @@ export const bank = topicBank("6.11", [
       ["It joined with the owners of breweries", "It opposed them."],
     ],
     "Willard’s motto, “Do everything,” linked the home with many public issues.",
-    "The gave up choice is close because the group did add other causes, but alcohol remained central.",
+    "The “gave up” choice is plausible because the group did add other causes, but alcohol remained central.",
     { kc: ["KC-6.3.II.B.ii"] },
   ),
   mc(
@@ -101,7 +101,7 @@ export const bank = topicBank("6.11", [
       ],
     ],
     "Mary Church Terrell and others built an organization that spoke for their own concerns.",
-    "The vote choice is close because suffrage was one of the issues of the time, but these women were often in favor of it.",
+    "The “vote” choice is plausible because suffrage was one of the issues of the time, but these women were often in favor of it.",
     { r: "causation", kc: ["KC-6.3.II.B.ii"] },
   ),
   mc(
@@ -120,7 +120,7 @@ export const bank = topicBank("6.11", [
       ["report events that had already taken place", "The novel is set in the future."],
     ],
     "A story about a man who sleeps for more than a century was easy to read and to share.",
-    "The report choice is close because the title is Looking Backward, but the narrator looks back from the year 2000.",
+    "The “report” choice is plausible because the title is Looking Backward, but the narrator looks back from the year 2000.",
   ),
   mc(
     "q07",
@@ -138,7 +138,7 @@ export const bank = topicBank("6.11", [
       ["a ban on books that criticized business", "Such books sold widely."],
     ],
     "Hard times made many people doubt that the system was fair.",
-    "The end of growth choice is close because growth did stop during depressions, but it returned each time.",
+    "The “end of growth” choice is plausible because growth did stop during depressions, but it returned each time.",
   ),
   mc(
     "q08",
@@ -148,15 +148,15 @@ export const bank = topicBank("6.11", [
     3,
     "Florence Kelley helped to win a law that limited child labor in Illinois",
     [
-      ["Vassar College opened its doors to women in 1865", "This is about education."],
-      ["Many women worked as typists in city offices", "This is about work."],
+      ["Vassar College opened its doors to women in 1865", "This concerns education."],
+      ["Many women worked as typists in city offices", "This concerns work."],
       [
         "Women made up a large part of the paying audience at vaudeville shows in the cities",
-        "This is about leisure.",
+        "This concerns leisure.",
       ],
     ],
     "It shows a change in law that a woman had helped to bring about, in 1893.",
-    "The Vassar choice is close because college gave some women the skills for public work, but it is not itself political influence.",
+    "The “Vassar” choice is plausible because college gave some women the skills for public work, but it is not itself political influence.",
     { kc: ["KC-6.3.II.B.ii"] },
   ),
 ]);

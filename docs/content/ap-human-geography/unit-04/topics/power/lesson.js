@@ -2,7 +2,7 @@ import { lesson as build, routeMap, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.3", {
   summary:
-    "Power on a map is control: of people, of land, of water, and sometimes of a strait only 21 miles wide.",
+    "How territoriality, neocolonialism, and choke points reflect political and economic power.",
   minutes: 7,
   learningGoals: [
     "PSO-4.C Describe the concepts of political power and territoriality as used by geographers.",

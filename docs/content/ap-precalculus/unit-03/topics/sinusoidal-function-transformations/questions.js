@@ -51,7 +51,7 @@ export const bank = {
         "The phase shift is −c; with c = −π/3, that is positive, to the right.",
         "Adding inside the cosine moves the graph horizontally, not vertically.",
         "−c = π/3, a shift to the right.",
-        "The shift is π/3 units, not 1/3; π stays in the shift.",
+        "The shift is π/3 units, not 1/3; π remains in the shift.",
       ],
       nearMissIndex: 0,
       distinguisher: "θ − π/3 shifts right, θ + π/3 shifts left.",
@@ -98,7 +98,7 @@ export const bank = {
         "2π/(π/3) = 6.",
         "b = 6 gives a period of 2π/6 = π/3, not 6.",
         "b = π/6 gives a period of 2π/(π/6) = 12.",
-        "This has amplitude 1 and midline y = 4, swapping a and d.",
+        "This has amplitude 1 and midline y = 4, interchanging a and d.",
       ],
       nearMissIndex: 1,
       distinguisher: "Solve 2π/|b| = period for b.",
@@ -188,7 +188,7 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "Factor out b: sin(2θ + π) = sin(2(θ + π/2)). So c = π/2, and the phase shift is −c = −π/2, which is π/2 units to the left.",
+        "Factor out b: sin(2θ + π) = sin(2(θ + π/2)). Therefore, c = π/2, and the phase shift is −c = −π/2, which is π/2 units to the left.",
       sourceIds: ["ced", "ced-topic-3-6"],
       choiceExplanations: [
         "π is the constant before b is factored out.",

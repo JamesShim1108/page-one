@@ -27,7 +27,7 @@ export const bank = build("2.1", [
       ["All people for each unit of arable land", null],
       [
         "Doctors for each unit of land where people live",
-        "Physiological density has nothing to do with doctors.",
+        "Physiological density is unrelated to doctors.",
       ],
     ],
     "B",
@@ -62,7 +62,7 @@ export const bank = build("2.1", [
     ],
     "B",
     "Ice and cold make it almost impossible to farm or build there.",
-    "Think of the physical factors first.",
+    "Consider the physical factors first.",
   ),
   question(
     "three-densities",
@@ -123,7 +123,7 @@ export const bank = build("2.1", [
       ["Belu, with 400 farmers for each square mile of arable land", null],
     ],
     "B",
-    "Many farmers on little land suggests work that is done by hand and not by machines.",
+    "Many farmers on little land suggests work that is done by hand rather than by machines.",
     "Divide the farmers by the arable land.",
     lands,
   ),
@@ -139,7 +139,7 @@ export const bank = build("2.1", [
       ],
       [
         "City residents never think about the weather when they choose a home to rent.",
-        "Some may, but the main reason is that the weather hardly varies.",
+        "Some may, but the primary reason is that the weather hardly varies.",
       ],
       [
         "Climate has an effect only on people who work as farmers in the countryside.",
@@ -152,17 +152,17 @@ export const bank = build("2.1", [
     ],
     "B",
     "A factor can explain a pattern only if it varies from place to place.",
-    "Ask what differs from one neighborhood to the next.",
+    "Determine what differs from one neighborhood to the next.",
   ),
   question(
     "read-density",
     1,
     "hard",
-    "Egypt’s arithmetic density is far lower than its physiological density. What does this show?",
+    "Egypt’s arithmetic density is far lower than its physiological density. What does this demonstrate?",
     [
       [
         "Egypt has more farmers than people who live in its cities.",
-        "Neither density tells you this.",
+        "Neither density indicates this.",
       ],
       ["Only a small part of Egypt’s land can be farmed.", null],
       ["Egypt’s population is falling.", "Density at one moment does not show change."],

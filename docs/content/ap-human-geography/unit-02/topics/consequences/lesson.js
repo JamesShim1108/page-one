@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary:
-    "Crowded or empty, a pattern of people shapes votes, clinics, roads, and rivers.",
+  summary: "How population distribution and density affect society and the environment.",
   minutes: 6,
   learningGoals: [
     "2.2 (PSO-2.D) Explain how population distribution and density affect society and the environment.",

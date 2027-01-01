@@ -21,7 +21,7 @@ export const bank = build("6.5", [
       ["Macbeth is a tragedy that Shakespeare wrote in about 1606.", "This is a fact."],
       [
         "Macbeth is interesting because he does many different things.",
-        "This says nothing about what they mean.",
+        "This does not address what they mean.",
       ],
     ],
     "A",
@@ -32,22 +32,22 @@ export const bank = build("6.5", [
     "choose",
     7,
     "easy",
-    "The third essay on the exam gives you a question and no passage. What must you bring?",
+    "The literary argument question on the exam provides a prompt but no passage. What must the student supply?",
     [
-      ["a printed copy of the novel or the play", "You may not bring one."],
+      ["a printed copy of the novel or the play", "Students may not bring one."],
       [
-        "a list of quotations that you have learned by heart",
+        "a list of quotations that the student has memorized",
         "Exact quotations help but are not needed.",
       ],
       [
-        "the name of the critic whom you agree with most, and of the book he wrote",
-        "You do not need a critic.",
+        "the name of the critic whom the student most agrees with, and of the book he wrote",
+        "A critic is not required.",
       ],
-      ["a longer work that you know well enough to discuss in detail", null],
+      ["a longer work that the student knows well enough to discuss in detail", null],
     ],
     "A",
     "You may refer to scenes, choices, and turning points in your own words. What matters is that they are specific and that you explain them.",
-    "What will you have in your head when you open the booklet?",
+    "What must a student already know before opening the booklet?",
   ),
   question(
     "choose",
@@ -62,7 +62,7 @@ export const bank = build("6.5", [
       ],
       [
         "Read a summary on the night before the exam.",
-        "A summary tells you what happens and not how.",
+        "A summary indicates what happens rather than how.",
       ],
       [
         "Write out one perfect essay and use it whatever the question is.",
@@ -97,7 +97,7 @@ export const bank = build("6.5", [
       ],
     ],
     "D",
-    "It says what kind of conflict this is. His mind is not divided about what is right. It is divided about whether that will stop him.",
+    "It says what type of conflict this is. His mind is not divided about what is right. It is divided about whether that will stop him.",
     "Which side wins the argument? Which side wins the play?",
     s,
   ),
@@ -137,7 +137,7 @@ export const bank = build("6.5", [
     [
       [
         "the kitchen, the bedroom, the garden, and the roof",
-        "This is a tour and not an argument.",
+        "This is a tour rather than an argument.",
       ],
       ["the house admired, the house neglected, and the house sold to a stranger", null],
       [
@@ -161,7 +161,7 @@ export const bank = build("6.5", [
     [
       [
         "Another example of Macbeth’s guilt is when he sees a ghost at dinner.",
-        "“Another example” shows a list and not a step.",
+        "“Another example” shows a list rather than a step.",
       ],
       [
         "In Act 3, Scene 4, Macbeth holds a banquet in his castle for the lords of Scotland.",
@@ -178,18 +178,15 @@ export const bank = build("6.5", [
     ],
     "A",
     "“Once” and “begins” show that the argument has moved. The first paragraph was about words, and this one will be about visions.",
-    "Which one tells you what the last paragraph was about?",
+    "Which one indicates what the last paragraph was about?",
   ),
   question(
     "choose",
     7,
     "medium",
-    "You have written a page on The Great Gatsby and see that you have told the whole plot. What is the quickest way to improve it?",
+    "A student has written a page on The Great Gatsby that only summarizes the plot. What is the most efficient way to improve it?",
     [
-      [
-        "After each event, add a sentence that says what it shows about your claim.",
-        null,
-      ],
+      ["After each event, add a sentence that says what it shows about the claim.", null],
       [
         "Cross out the title of the novel and begin again with a different work.",
         "There is no time, and the habit would remain.",
@@ -211,7 +208,7 @@ export const bank = build("6.5", [
     "complex",
     7,
     "hard",
-    "Which conclusion adds the most to an essay on Macbeth?",
+    "Which of the following conclusions adds the most to an essay on Macbeth?",
     [
       [
         "In conclusion, I have shown that Macbeth is a complex character with an inner conflict.",
@@ -223,7 +220,7 @@ export const bank = build("6.5", [
       ],
       [
         "In conclusion, Macbeth is one of the greatest plays that have ever been written.",
-        "This is praise and not an idea.",
+        "This is praise rather than an idea.",
       ],
       [
         "In conclusion, people should not be too ambitious, because it can lead to trouble.",

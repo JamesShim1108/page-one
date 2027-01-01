@@ -24,7 +24,7 @@ export const bank = build("4.3", [
         "This stayed with one group for life.",
       ],
       [
-        "People who came of age in the Vietnam War stayed wary of using troops.",
+        "People who came of age in the Vietnam War remained wary of using troops.",
         "This marked one generation.",
       ],
       [
@@ -35,7 +35,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "Buying a home is a stage that people of any generation may reach.",
-    "Ask whether it depends on the year or on the stage of life.",
+    "Determine whether it depends on the year or on the stage of life.",
   ),
   question(
     "two-effects",
@@ -46,10 +46,10 @@ export const bank = build("4.3", [
       ["A shared experience when a group is young", null],
       ["Reaching the age of retirement", "This is a stage of life."],
       ["Having children and paying for school", "This is a stage of life."],
-      ["Moving from one state to another", "This happens to single people at any age."],
+      ["Moving from one state to another", "This applies to single people at any age."],
     ],
     "B",
-    "Big events mark the people who are forming their views at the time.",
+    "Large events mark the people who are forming their views at the time.",
     "The word “shared” is the key.",
   ),
   question(
@@ -67,12 +67,12 @@ export const bank = build("4.3", [
         "The rows differ by more than ten points.",
       ],
       [
-        "A generational effect, because the groups differ and each stays nearly the same",
+        "A generational effect, because the groups differ and each remains nearly the same",
         null,
       ],
       [
         "A generational effect, because support is highest at age 65",
-        "The gain with age is tiny. The large gaps are between the rows.",
+        "The gain with age is very small. The large gaps are between the rows.",
       ],
     ],
     "A",
@@ -89,7 +89,7 @@ export const bank = build("4.3", [
       ["56%", "This is the figure for the group born before them."],
       ["43%", null],
       ["73%", "This is the figure for the oldest group."],
-      ["65%", "This is the age and not a prediction."],
+      ["65%", "This is the age rather than a prediction."],
     ],
     "A",
     "Each group gains about one point in 20 years, and this group was at 42% at age 45.",
@@ -118,7 +118,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "Different generations have shown the same view at the same age.",
-    "Ask who was over 65 in 1970.",
+    "Determine who was over 65 in 1970.",
   ),
   question(
     "sort-them",
@@ -127,8 +127,8 @@ export const bank = build("4.3", [
     "Young adults who lost jobs in a deep recession still favor strong unemployment benefits 30 years later. Which term fits?",
     [
       ["Life-cycle effect", "They have passed that stage of life and kept the view."],
-      ["Margin of error", "This is about the precision of a poll."],
-      ["Free enterprise", "This is a core value, and not a cause of change."],
+      ["Margin of error", "This concerns the precision of a poll."],
+      ["Free enterprise", "This is a core value, not a cause of change."],
       ["Generational effect", null],
     ],
     "A",
@@ -154,7 +154,7 @@ export const bank = build("4.3", [
     ],
     "D",
     "The gap could be generational. Only polls over time can follow the same people as they age.",
-    "One poll compares different people, and not the same people at two ages.",
+    "One poll compares different people, not the same people at two ages.",
   ),
   question(
     "two-effects",
@@ -165,7 +165,7 @@ export const bank = build("4.3", [
       ["Polls that show each generation keeping its views as it ages", null],
       [
         "Polls that show homeowners voting more often than renters do",
-        "This is about turnout, and not about which party.",
+        "This concerns turnout, not which party.",
       ],
       [
         "Polls that show each generation moving toward the party after age 40",

@@ -8,8 +8,8 @@ export const bank = build("3.3", [
     "Let g be the inverse of f. If f(2) = 5 and f′(2) = 3, what is g′(5)?",
     [
       ["3", "The slopes at matching points are reciprocals."],
-      ["1/5", "This is the reciprocal of f(2) and not of f′(2)."],
-      ["−3", "An inverse changes a slope to its reciprocal and not to its opposite."],
+      ["1/5", "This is the reciprocal of f(2) rather than of f′(2)."],
+      ["−3", "An inverse changes a slope to its reciprocal rather than to its opposite."],
       ["1/3", null],
     ],
     "A",
@@ -20,12 +20,12 @@ export const bank = build("3.3", [
     "reciprocal-slopes",
     2,
     "easy",
-    "The graph of f passes through (1, 3) with slope 4. Which statement is true of the graph of f⁻¹?",
+    "The graph of f passes through (1, 3) with slope 4. Which of the following statements is true of the graph of f⁻¹?",
     [
       ["It passes through (3, 1) with slope 1/4.", null],
       [
         "It passes through (1, 3) with slope 1/4.",
-        "The coordinates of the point trade places too.",
+        "The coordinates of the point trade places as well.",
       ],
       [
         "It passes through (3, 1) with slope −1/4.",
@@ -34,7 +34,7 @@ export const bank = build("3.3", [
       ["It passes through (3, 1) with slope 4.", "The slope becomes its reciprocal."],
     ],
     "D",
-    "An inverse swaps inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
+    "An inverse interchanges inputs and outputs, so the point is (3, 1) and the slope is 1/4.",
     "Both the point and the slope change.",
   ),
   question(
@@ -50,7 +50,7 @@ export const bank = build("3.3", [
     ],
     "A",
     "f(2) = 3, so g′(3) = 1/f′(2) = 1/6.",
-    "Look for 3 in the f(x) row and not in the x row.",
+    "Identify 3 in the f(x) row rather than in the x row.",
     stimulus(
       table(
         "Values of f and f′ (practice data)",
@@ -71,7 +71,7 @@ export const bank = build("3.3", [
       ["1/301", "This is 1/f′(10). First find the input where f equals 10."],
       ["13", "This is f′(2). Take its reciprocal."],
       ["1/13", null],
-      ["1/10", "This is 1/f(2) and not 1/f′(2)."],
+      ["1/10", "This is 1/f(2) rather than 1/f′(2)."],
     ],
     "A",
     "f(2) = 10 and f′(x) = 3x² + 1, so g′(10) = 1/f′(2) = 1/13.",
@@ -101,11 +101,11 @@ export const bank = build("3.3", [
       ["y − 2 = 3(x − 1)", "This is the tangent line to f at (1, 2)."],
       [
         "y − 1 = 3(x − 2)",
-        "The point is right, but the slope must be the reciprocal of 3.",
+        "The point is correct, but the slope must be the reciprocal of 3.",
       ],
       [
         "y = (1/3)x − 2",
-        "The slope is right, but this line passes through (0, −2) and not (2, 1).",
+        "The slope is correct, but this line passes through (0, −2) rather than (2, 1).",
       ],
       ["y − 1 = (1/3)(x − 2)", null],
     ],
@@ -122,7 +122,7 @@ export const bank = build("3.3", [
       ["It has a horizontal tangent line.", "This describes the graph of f at (4, 9)."],
       [
         "It has a tangent line with slope 1/9.",
-        "The slope comes from f′(4) and not from f(4).",
+        "The slope comes from f′(4) rather than from f(4).",
       ],
       ["It has a vertical tangent line.", null],
       [

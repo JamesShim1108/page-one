@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary: "A protein opens the door, but nobody is pushed through it.",
+  summary:
+    "How channel and carrier proteins allow substances to cross the membrane down their gradients without energy.",
   minutes: 6,
   learningGoals: [
     "2.6.A Explain how the structure of a molecule affects its ability to pass through the plasma membrane.",

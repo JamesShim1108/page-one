@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -236,10 +236,10 @@
     "title": "Introduction to Optimization Problems",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How to turn a “greatest” or “least” question into a function of one variable."
+    "summary": "How to express an optimization problem as a function of one variable."
   },
   "framework": null,
-  "contentRevision": "5b38c9a15ffcbb09",
+  "contentRevision": "6d0c476e0be13122",
   "questions": [
     {
       "id": "calcab-5-10-q01",
@@ -258,7 +258,7 @@
       "explanation": "The amount of fence is fixed, so it limits the possible gardens.",
       "choiceExplanations": [
         "This describes the objective.",
-        "This turns out to be true of the best garden, but it is not given.",
+        "This is in fact true of the best garden, but it is not given.",
         "Nothing in the problem says this.",
         "The amount of fence is fixed, so it limits the possible gardens."
       ],
@@ -375,9 +375,9 @@
         "0 < x < 2"
       ],
       "correctAnswer": 0,
-      "explanation": "The base has side 12 − 2x, which must be positive. So x < 6, and a cut must have x > 0.",
+      "explanation": "The base has side 12 − 2x, which must be positive. Therefore, x < 6, and a cut must have x > 0.",
       "choiceExplanations": [
-        "The base has side 12 − 2x, which must be positive. So x < 6, and a cut must have x > 0.",
+        "The base has side 12 − 2x, which must be positive. Therefore, x < 6, and a cut must have x > 0.",
         "Two squares are cut from each side, so 2x must be less than 12.",
         "A cut of 7 inches from each corner is not possible.",
         "The volume is greatest at 2, but larger cuts are possible."
@@ -439,11 +439,11 @@
       "choiceExplanations": [
         "This exchanges the roles of volume and surface area.",
         "The material covers the surface, which should be as small as possible. The volume is fixed at 500.",
-        "This leaves out the two ends.",
+        "This omits the two ends.",
         "This includes only one end."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask which quantity has a fixed number. That one is the constraint.",
+      "distinguisher": "Determine which quantity has a fixed number. That one is the constraint.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

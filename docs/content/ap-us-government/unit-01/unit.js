@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–22%",
   status: "ready",
   description:
-    "Meet the ideals, the bargains, and the arguments behind the Constitution, and see how power is divided between the nation and the states.",
+    "Examine the ideals, compromises, and debates behind the Constitution, and the division of power between the national government and the states.",
   quizzes: [
     {
       id: "gov-1-practice",

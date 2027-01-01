@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("1.8", {
   summary:
-    "How to trap a function between two others, and two famous limits that come from doing so.",
+    "How to apply the squeeze theorem, and two important limits that it establishes.",
   minutes: 10,
   learningGoals: [
     "LIM-1.E Determine the limits of functions using equivalent expressions for the function or the squeeze theorem.",

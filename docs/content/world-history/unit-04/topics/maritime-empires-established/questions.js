@@ -56,7 +56,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Risk sharing is right, but the companies were allowed to build forts and keep armies.",
+        "The reference to risk sharing is accurate, but the companies were allowed to build forts and keep armies.",
     },
     {
       id: "world-4-4-q03",
@@ -197,7 +197,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Ports are right, but the Mughals were largely unaffected by Portuguese power.",
+        "The reference to ports is accurate, but the Mughals were largely unaffected by Portuguese power.",
       stimulusId: "original-trading-posts",
       stimulusBlocks: [excerpts.originalTradingPosts],
     },
@@ -226,7 +226,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The author says most trade stayed in Asian hands, so control was far from complete.",
+        "The author says most trade remained in Asian hands, so control was far from complete.",
       stimulusId: "original-trading-posts",
       stimulusBlocks: [excerpts.originalTradingPosts],
     },
@@ -371,7 +371,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "His conversion is right, but he wrote letters protesting the enslavement of his subjects.",
+        "His conversion is accurate, but he wrote letters protesting the enslavement of his subjects.",
       stimulusId: "original-african-states",
       stimulusBlocks: [excerpts.originalAfricanStates],
     },
@@ -412,7 +412,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "claims-evidence",
       prompt:
-        "Which claim does Smith make about the effects of European voyages on the peoples of the Americas and Asia?",
+        "Which of the following claims does Smith make about the effects of European voyages on the peoples of the Americas and Asia?",
       choices: [
         "Commerce brought peoples of the East and West Indies a lasting improvement in their lives",
         "The benefits of commerce were swallowed up by the injustices Europeans committed",
@@ -576,7 +576,7 @@ export const bank = {
         "The Dutch had stronger ships and more capital, while Portugal was stretched thin and had been under Spanish rule from 1580 to 1640.",
       sourceIds: ["ced-topic-4-4"],
       choiceExplanations: [
-        "The Dutch took the strongholds by force and not by treaty.",
+        "The Dutch took the strongholds by force rather than by treaty.",
         "Portugal kept Goa, Macau, and other posts; it lost many strongholds to Dutch attacks.",
         "The VOC's campaigns were not part of an alliance with the Mughals.",
         "The Dutch had stronger ships and more capital, while Portugal was stretched thin and had been under Spanish rule from 1580 to 1640.",

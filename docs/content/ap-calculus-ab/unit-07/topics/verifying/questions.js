@@ -20,11 +20,11 @@ export const bank = build("7.2", [
     "verify",
     3,
     "easy",
-    "To verify that y = x² + 4 is a solution to x(dy/dx) = 2y − 8, what should you do first?",
+    "To verify that y = x² + 4 is a solution to x(dy/dx) = 2y − 8, what should be done first?",
     [
       [
         "Solve the equation for x.",
-        "You have a function to test, so nothing has to be solved.",
+        "You have a function to test, so nothing must be solved.",
       ],
       ["Integrate x² + 4.", "The equation has a derivative in it and no integral."],
       ["Put y = 0 into the equation.", "One value of y would not test the function."],
@@ -62,7 +62,7 @@ export const bank = build("7.2", [
     ],
     "A",
     "y′ = 3 cos(3x) and y″ = −9 sin(3x). Adding 9 sin(3x) gives 0.",
-    "The second derivative has to be −9 times the function.",
+    "The second derivative must be −9 times the function.",
   ),
   question(
     "many",
@@ -72,7 +72,7 @@ export const bank = build("7.2", [
     [
       ["1/7", "Then dy/dx would be y/7."],
       ["−7", "Then dy/dx would be −7y."],
-      ["e⁷", "k is the exponent’s coefficient and has to be a plain 7."],
+      ["e⁷", "k is the exponent’s coefficient and must be a plain 7."],
       ["7", null],
     ],
     "B",
@@ -100,7 +100,7 @@ export const bank = build("7.2", [
     "hard",
     "For which value of A is y = Ax + 5 a solution to dy/dx + y = 3x + 8 for all x?",
     [
-      ["8", "This matches the constant on the right and not the coefficient of x."],
+      ["8", "This matches the constant on the right rather than the coefficient of x."],
       ["5", "Then the left side would be 5 + 5x + 5."],
       ["3", null],
       ["There is none.", "Check A = 3: 3 + 3x + 5 = 3x + 8."],
@@ -117,7 +117,7 @@ export const bank = build("7.2", [
     [
       ["4", null],
       ["−2", "The derivative of −y is −dy/dx, and dy/dx is −3."],
-      ["1", "This leaves out the term −dy/dx."],
+      ["1", "This omits the term −dy/dx."],
       ["−3", "This is the first derivative at x = 1."],
     ],
     "C",

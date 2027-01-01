@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "Parties connect what voters want with what the government does. They are one of four links that do so.",
+  summary: "How political parties connect the public with government.",
   minutes: 6,
   learningGoals: [
     "5.3.A Describe linkage institutions.",

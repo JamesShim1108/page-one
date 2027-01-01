@@ -81,7 +81,7 @@ export const bank = topicBank("2.4", [
       ],
     ],
     why: "Mercantilists believed national wealth came from a favorable balance of trade and colonies that served the mother country.",
-    d: "The near miss mentions national power, but mercantilism located power in trade and wealth.",
+    d: "The closest incorrect choice mentions national power, but mercantilism located power in trade and wealth.",
   },
   {
     id: "q04",
@@ -267,7 +267,7 @@ export const bank = topicBank("2.4", [
       ],
     ],
     why: "The passage says that distance and Britain's other concerns made enforcement uneven.",
-    d: "The tobacco and sugar choice is tempting because those goods mattered, but the passage says they were regulated.",
+    d: "The “tobacco and sugar” choice is plausible because those goods mattered, but the passage says they were regulated.",
     stim: excerpts.originalMercantilism,
   },
   {
@@ -290,7 +290,7 @@ export const bank = topicBank("2.4", [
       ],
       [
         "The Dominion of New England in the 1680s tried to tighten control over the colonies",
-        "This shows an effort to enforce control and not different effects on groups.",
+        "This shows an effort to enforce control rather than different effects on groups.",
       ],
     ],
     why: "The passage says merchants and shipbuilders benefited, while planters and farmers lost markets and paid more for imports.",

@@ -2,7 +2,7 @@ import { excerpts, image, lesson as build, order, section, sort } from "../../..
 
 export const lesson = build("7.1", {
   summary:
-    "Franklin asks a room full of angry men to sign a plan that he does not entirely like. His best tool is the word “perhaps.”",
+    "How writers qualify claims, examined in Franklin’s speech to the Constitutional Convention.",
   minutes: 9,
   learningGoals: [
     "3.C (CLE-1) Explain ways claims are qualified through modifiers, counterarguments, and alternative perspectives.",

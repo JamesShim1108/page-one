@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary:
-    "Every point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all.",
+  summary: "How to use residuals to determine whether a linear model is appropriate.",
   minutes: 7,
   learningGoals: [
     "5.4.A Calculate the differences between observed and predicted values.",

@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Social Psychology and Personality",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "description": "Examine social influence, theories of personality, motivation, and emotion.",
     "quizzes": [
       {
         "id": "psych-4-practice",
@@ -197,7 +197,7 @@
       "title": "Attribution Theory and Person Perception",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How we explain what people do, and why our explanations are often unfair."
+      "summary": "How people explain behavior, and how biases affect their attributions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Psychodynamic and Humanistic Theories of Personality",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Two very different answers to the question of what drives a person."
+    "summary": "How psychodynamic and humanistic theories explain personality."
   },
   "framework": null,
-  "contentRevision": "4e666e95df5f7f9b",
+  "contentRevision": "c6f1c9764dc0bd0e",
   "questions": [
     {
       "id": "psych-4-4-q01",
@@ -231,7 +231,7 @@
       "concept": "defenses",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "After an argument with his coach, Theo goes home and yells at his little sister. Which defense mechanism is this?",
+      "prompt": "After an argument with his coach, Theo returns home and yells at his younger sister. Which defense mechanism is this?",
       "choices": [
         "Projection",
         "Displacement",
@@ -261,7 +261,7 @@
       "concept": "growth",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he show?",
+      "prompt": "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he demonstrate?",
       "choices": [
         "Unconditional positive regard",
         "Reaction formation",
@@ -273,7 +273,7 @@
       "choiceExplanations": [
         "He accepts and values her without conditions, even though he does not accept the lie.",
         "He is not hiding a feeling behind its opposite.",
-        "This is her own push to grow and not something that he gives.",
+        "This is her own push to grow rather than something that he gives.",
         "He is not making an excuse."
       ],
       "nearMissIndex": 2,
@@ -291,7 +291,7 @@
       "concept": "the-unconscious",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A psychologist shows a client an unclear picture and asks for a story about it. What is the purpose of this kind of test?",
+      "prompt": "A psychologist shows a client an unclear picture and asks for a story about it. What is the purpose of this type of test?",
       "choices": [
         "To measure how quickly the client can think",
         "To compare the client’s traits with those of other people",
@@ -303,7 +303,7 @@
       "choiceExplanations": [
         "Speed is not what a projective test measures.",
         "This is the purpose of a personality inventory.",
-        "This is a way of treating a person and not a test.",
+        "This is a way of treating a person rather than a test.",
         "This is a projective test. The picture is unclear, so the story is supposed to come from the client’s unconscious mind."
       ],
       "nearMissIndex": 1,
@@ -321,7 +321,7 @@
       "concept": "defenses",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Rosa cannot stand her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
+      "prompt": "Rosa intensely dislikes her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
       "choices": [
         "Denial",
         "Displacement",
@@ -337,7 +337,7 @@
         "Her behavior is not that of a younger child."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for behavior that is too strong and that points the wrong way.",
+      "distinguisher": "Identify behavior that is too strong and that points in the wrong direction.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -381,7 +381,7 @@
       "concept": "the-unconscious",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Two examiners scored the same inkblot answers. What do the results show about this test?",
+      "prompt": "Two examiners scored the same inkblot answers. What do the results demonstrate about this test?",
       "choices": [
         "It has low reliability, because the scores do not agree.",
         "It has high validity, because both examiners were trained.",
@@ -452,15 +452,15 @@
         "The student has watched others fail at the same tasks."
       ],
       "correctAnswer": 1,
-      "explanation": "Being valued only under conditions gets in the way of growth.",
+      "explanation": "Being valued only under conditions interferes with growth.",
       "choiceExplanations": [
         "This is a psychodynamic explanation.",
-        "Being valued only under conditions gets in the way of growth.",
+        "Being valued only under conditions interferes with growth.",
         "This is a trait explanation.",
         "This is a social-cognitive explanation."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for acceptance, growth, and how a person sees himself.",
+      "distinguisher": "Identify acceptance, growth, and how a person sees himself.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -490,7 +490,7 @@
         "He is not moving a feeling from one target to a safer one."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Ask who really has the trait. If it is the speaker, think of projection.",
+      "distinguisher": "Determine who actually has the trait. If it is the speaker, think of projection.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -504,7 +504,7 @@
       "concept": "the-unconscious",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A critic says that psychodynamic theory is hard to test scientifically. Which example best supports the criticism?",
+      "prompt": "A critic says that psychodynamic theory is difficult to test scientifically. Which example best supports the criticism?",
       "choices": [
         "Some people dislike what the theory says about them.",
         "The theory was first based on work with patients.",
@@ -512,15 +512,15 @@
         "If a man admits anger, that supports the theory, and if he denies it, that shows repression."
       ],
       "correctAnswer": 3,
-      "explanation": "When every possible result counts as support, no result could show that the theory is wrong.",
+      "explanation": "When every possible result counts as support, no result could show that the theory is incorrect.",
       "choiceExplanations": [
         "Being disliked does not make a theory hard to test.",
-        "This is about the sample. A theory can still be tested on others.",
+        "This concerns the sample. A theory can still be tested on others.",
         "Changing a theory is a normal part of science.",
-        "When every possible result counts as support, no result could show that the theory is wrong."
+        "When every possible result counts as support, no result could show that the theory is incorrect."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A scientific claim must be falsifiable. Look for the example in which nothing could count against it.",
+      "distinguisher": "A scientific claim must be falsifiable. Identify the example in which nothing could count against it.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -534,7 +534,7 @@
       "concept": "growth",
       "difficulty": "hard",
       "skill": "research-methods",
-      "prompt": "A researcher wants to test whether unconditional positive regard helps people grow. What is the main difficulty that she must solve first?",
+      "prompt": "A researcher wants to test whether unconditional positive regard helps people grow. What is the primary methodological difficulty that must be resolved first?",
       "choices": [
         "Finding clear ways to measure both ideas",
         "Finding participants who are willing to be accepted",

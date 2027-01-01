@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.7", {
-  summary:
-    "How much longer? How much heavier? An interval for a difference answers with a range.",
+  summary: "How to construct a confidence interval for a difference in means.",
   minutes: 6,
   learningGoals: [
     "4.7.A Identify an appropriate confidence interval procedure for the difference between two population means.",

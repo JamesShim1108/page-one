@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -244,7 +244,7 @@
       "choiceExplanations": [
         "The closest inputs around 2.5 are 2 and 3: (9 − 4)/(3 − 2) = 5.",
         "This uses x = 2 and x = 5. A closer input on the right is x = 3.",
-        "This averages over the whole table.",
+        "This averages over the entire table.",
         "This averages the two outputs f(2) and f(3)."
       ],
       "nearMissIndex": 1,
@@ -296,7 +296,7 @@
       "choiceExplanations": [
         "This describes W(5) = 3, an amount.",
         "This describes W(5) − W(0) = 3, a change over an interval.",
-        "The 5 is a time and not a length of time.",
+        "The 5 is a time rather than a length of time.",
         "A derivative is a rate at one time, with output units per input unit."
       ],
       "nearMissIndex": 2,
@@ -399,7 +399,7 @@
       "explanation": "(4.5 − 3.7)/(2.1 − 1.9) = 0.8/0.2 = 4.",
       "choiceExplanations": [
         "This is the change in output. Divide it by the change in input, 0.2.",
-        "The distance from 1.9 to 2.1 is 0.2 and not 0.1.",
+        "The distance from 1.9 to 2.1 is 0.2 rather than 0.1.",
         "(4.5 − 3.7)/(2.1 − 1.9) = 0.8/0.2 = 4.",
         "This divides the change in x by the change in f."
       ],
@@ -429,7 +429,7 @@
       "explanation": "The graph falls at 4.5 (negative), is level at 3 (zero), and rises at 1 (positive).",
       "choiceExplanations": [
         "The graph falls at 4.5 (negative), is level at 3 (zero), and rises at 1 (positive).",
-        "This orders the heights of the graph and not its slopes.",
+        "This orders the heights of the graph rather than its slopes.",
         "This orders by steepness and ignores the sign. A falling graph has a negative slope.",
         "The graph rises at x = 1, so f′(1) is positive and is the greatest."
       ],
@@ -518,7 +518,7 @@
         "(8.005547 − 8)/0.001 ≈ 5.547."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "A tiny change in output over a tiny change in input can be a large rate.",
+      "distinguisher": "A very small change in output over a very small change in input can be a large rate.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -575,7 +575,7 @@
         "These are the units of C(x).",
         "Output units go on top. The output is the cost.",
         "The units of a derivative are the output units per input unit.",
-        "The input is a mass and not a time."
+        "The input is a mass rather than a time."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Read dC/dx as dollars over kilograms.",

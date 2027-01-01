@@ -47,13 +47,13 @@ export const bank = build("2.4", [
     ],
     "D",
     "“Natural” means births and deaths only.",
-    "Think about which change does not come from birth or death.",
+    "Consider which change does not come from birth or death.",
   ),
   question(
     "rates",
     1,
     "easy",
-    "What happens if a country’s fertility rate stays below 2.1 for many years with no migration?",
+    "What happens if a country’s fertility rate remains below 2.1 for many years with no migration?",
     [
       ["Its population will shrink in time.", null],
       [
@@ -62,7 +62,7 @@ export const bank = build("2.4", [
       ],
       [
         "Its population will stay exactly the same size.",
-        "This happens at replacement level.",
+        "This occurs at replacement level.",
       ],
       ["Its population will become younger.", "It will become older."],
     ],
@@ -76,7 +76,10 @@ export const bank = build("2.4", [
     "medium",
     "What is Gala’s rate of natural increase?",
     [
-      ["28%", "The rates are per 1,000. Divide the difference by 10 to get a percent."],
+      [
+        "28%",
+        "The rates are per 1,000. Divide the difference by 10 to obtain a percent.",
+      ],
       ["5.6%", "This adds births and deaths."],
       ["2.8%", null],
       ["2.6%", "This includes migration."],
@@ -90,7 +93,7 @@ export const bank = build("2.4", [
     "growth",
     3,
     "medium",
-    "Which statement about Hesk is correct?",
+    "Which of the following statements about Hesk is correct?",
     [
       [
         "It has a positive rate of natural increase, and it is growing.",
@@ -103,7 +106,7 @@ export const bank = build("2.4", [
       ],
       [
         "It has a rate of natural increase of zero, and it is stable.",
-        "9 − 12 is −3 and not zero.",
+        "9 − 12 is −3 rather than zero.",
       ],
     ],
     "C",
@@ -152,7 +155,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "Fewer people die of disease almost at once. Birth rates take a generation or more to follow.",
-    "Ask which rate responds directly to health.",
+    "Determine which rate responds directly to health.",
   ),
   question(
     "rates",

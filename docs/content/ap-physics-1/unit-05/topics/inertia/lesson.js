@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
-  summary:
-    "A skater with her arms out is harder to spin than the same skater with her arms in. The mass is the same. Its place is not.",
+  summary: "How rotational inertia depends on mass and its distribution about an axis.",
   minutes: 7,
   learningGoals: [
     "5.4.A Describe the rotational inertia of a rigid system about an axis.",

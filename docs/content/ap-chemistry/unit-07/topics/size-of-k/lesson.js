@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.5", {
-  summary:
-    "Is K huge or tiny? You can see how a reaction ends without calculating anything.",
+  summary: "How the magnitude of K indicates the extent of a reaction.",
   minutes: 4,
   learningGoals: [
     "7.5.A Explain the relationship between very large or very small values of K and the relative concentrations of chemical species at equilibrium.",

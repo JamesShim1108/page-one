@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 8–13%",
   status: "ready",
   description:
-    "Find out when a market makes too much or too little, and what can be done about it.",
+    "Identify when markets produce inefficient quantities, and evaluate the policies that can correct them.",
   quizzes: [
     {
       id: "micro-6-practice",

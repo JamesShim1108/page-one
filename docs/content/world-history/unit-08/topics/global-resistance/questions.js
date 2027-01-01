@@ -121,7 +121,7 @@ export const bank = {
       choices: [
         "succeeded in creating democracies",
         "were crushed by military force",
-        "took place in the Soviet Union",
+        "occurred in the Soviet Union",
         "were led by the Shining Path",
       ],
       correctAnswer: 1,
@@ -130,12 +130,12 @@ export const bank = {
       choiceExplanations: [
         "Both were crushed.",
         "Armies ended both reform movements.",
-        "They took place in Czechoslovakia and China.",
+        "They occurred in Czechoslovakia and China.",
         "The Shining Path was in Peru.",
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Both took place in communist states, but neither in the Soviet Union itself.",
+        "Both occurred in communist states, but neither in the Soviet Union itself.",
     },
     {
       id: "world-8-7-t01",

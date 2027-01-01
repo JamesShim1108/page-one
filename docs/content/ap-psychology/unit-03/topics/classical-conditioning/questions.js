@@ -13,7 +13,7 @@ export const bank = build("3.7", [
     "the-four-parts",
     1,
     "easy",
-    "A cat runs to the kitchen when it hears a can opener, because the sound has always come before food. What is the sound of the can opener?",
+    "A cat runs to the kitchen when it hears a can opener because the sound has always preceded food. What is the sound of the can opener?",
     [
       [
         "The unconditioned stimulus",
@@ -25,7 +25,7 @@ export const bank = build("3.7", [
     ],
     "A",
     "The sound meant nothing at first. It became a signal because it came before food.",
-    "Ask whether the cat had to learn it. A kitten does not run to a can opener the first time.",
+    "Determine whether the cat had to learn it. A kitten does not run to a can opener the first time.",
   ),
   question(
     "over-time",
@@ -46,12 +46,12 @@ export const bank = build("3.7", [
     "similar-signals",
     1,
     "easy",
-    "After being stung by a bee, Eli is afraid of flies, wasps, and beetles too. What does this show?",
+    "After being stung by a bee, Eli is afraid of flies, wasps, and beetles as well. What does this demonstrate?",
     [
       ["Generalization", null],
       ["Discrimination", "Discrimination would mean that he fears only bees."],
       ["Extinction", "His fear has spread and has not faded."],
-      ["Habituation", "His response is not getting weaker with repetition."],
+      ["Habituation", "His response is not becoming weaker with repetition."],
     ],
     "B",
     "He responds with fear to insects that are similar to a bee.",
@@ -79,7 +79,7 @@ export const bank = build("3.7", [
     "emotion-and-biology",
     1,
     "medium",
-    "Raj ate a new kind of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this show best?",
+    "Raj ate a new type of curry and became sick from a virus that night. He now dislikes the curry, after only one bad experience. What does this demonstrate best?",
     [
       ["Higher-order conditioning", "This uses a stimulus that is already conditioned."],
       ["Biological preparedness", null],
@@ -103,14 +103,14 @@ export const bank = build("3.7", [
     ],
     "C",
     "The response grows until trial 8 and then fades, which is what happens when the food no longer follows the tone.",
-    "Look for the turning point. Extinction begins when the pairing stops and not when the response reaches 0.",
+    "Identify the turning point. Extinction begins when the pairing stops rather than when the response reaches 0.",
     trials,
   ),
   question(
     "emotion-and-biology",
     1,
     "medium",
-    "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this show?",
+    "Mei moves next to a train line. At first every train wakes her. After a month, she sleeps through them. What does this demonstrate?",
     [
       ["Habituation", null],
       [
@@ -128,7 +128,7 @@ export const bank = build("3.7", [
     "emotion-and-biology",
     1,
     "medium",
-    "A therapist helps a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room, and then a little closer each day. Which process is the therapist using?",
+    "A therapist treats a child who is afraid of dogs by giving him his favorite snack while a calm dog is across the room and then gradually closer each day. Which process is the therapist using?",
     [
       ["Acquisition of a new fear", "The goal is to reduce a fear."],
       ["Higher-order conditioning", "This builds a new signal on top of an old one."],
@@ -143,7 +143,7 @@ export const bank = build("3.7", [
     "similar-signals",
     1,
     "hard",
-    "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which statement is correct?",
+    "A tone makes a rat freeze, because it was paired with a mild shock. Now a light comes on just before the tone, with no shock. After several trials, the rat freezes at the light. Which of the following statements is correct?",
     [
       [
         "The light is an unconditioned stimulus.",
@@ -171,7 +171,7 @@ export const bank = build("3.7", [
     [
       [
         "The response fades more slowly in older animals.",
-        "This is about the speed of extinction and not about whether learning is erased.",
+        "This concerns the speed of extinction rather than whether learning is erased.",
       ],
       [
         "The animal never responds to the signal again.",
@@ -179,12 +179,12 @@ export const bank = build("3.7", [
       ],
       [
         "A different animal learns the same response.",
-        "This tells us nothing about the first animal.",
+        "This indicates nothing about the first animal.",
       ],
       ["After a day of rest, the response returns without new pairing.", null],
     ],
     "A",
     "Spontaneous recovery could not happen if nothing of the learning were left.",
-    "Look for evidence that something remained in the same animal.",
+    "Identify evidence that something remained in the same animal.",
   ),
 ]);

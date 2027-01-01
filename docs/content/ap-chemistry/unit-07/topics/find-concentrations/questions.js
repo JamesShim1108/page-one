@@ -9,18 +9,18 @@ export const bank = build("7.7", [
     [
       ["The reaction goes forward.", "There is already too much product."],
       ["The reaction goes in reverse.", null],
-      ["K rises to 20.", "K stays the same at a constant temperature."],
-      ["Nothing, because Q is positive", "Q has to be equal to K."],
+      ["K rises to 20.", "K remains the same at a constant temperature."],
+      ["Nothing, because Q is positive", "Q must be equal to K."],
     ],
     "C",
     "Q > K, so products turn into reactants until Q = 5.0.",
-    "Q has to come down.",
+    "Q must come down.",
   ),
   question(
     "direction",
     5,
     "easy",
-    "A ⇌ B has K = 2.0. A flask holds 0.40 M A and 0.40 M B. Which way does the reaction go?",
+    "A ⇌ B has K = 2.0. A flask holds 0.40 M A and 0.40 M B. In which direction does the reaction proceed?",
     [
       ["Toward A, because Q is larger than K", "Q = 1.0, which is smaller."],
       ["It is at equilibrium already.", "K is not 1."],
@@ -35,7 +35,7 @@ export const bank = build("7.7", [
     "solve",
     5,
     "medium",
-    "A ⇌ B has K = 4.0. You start with 1.00 M A. What is [B] at equilibrium?",
+    "A ⇌ B has K = 4.0. The initial concentration of A is 1.00 M. What is [B] at equilibrium?",
     [
       ["0.80 M", null],
       ["4.0 M", "There is not enough A to make so much."],
@@ -65,7 +65,7 @@ export const bank = build("7.7", [
     "small",
     4,
     "medium",
-    "When may you treat 0.10 − x as 0.10?",
+    "When is it acceptable to approximate 0.10 − x as 0.10?",
     [
       ["When K is very large", "Then x is large."],
       ["When x is negative", "x is a change that is counted as positive here."],
@@ -73,14 +73,14 @@ export const bank = build("7.7", [
       ["When K is very small", null],
     ],
     "A",
-    "Little of the reactant is used up, so x is tiny compared with 0.10.",
+    "Little of the reactant is used up, so x is very small compared with 0.10.",
     "When does hardly anything react?",
   ),
   question(
     "solve",
     5,
     "medium",
-    "H₂ + Br₂ ⇌ 2 HBr has K = 100 at some temperature. You start with 1.0 M H₂ and 1.0 M Br₂. Which equation gives x, the amount of H₂ that reacts?",
+    "H₂ + Br₂ ⇌ 2 HBr has K = 100 at a certain temperature. The initial concentrations of H₂ and Br₂ are each 1.0 M. Which equation gives x, the amount of H₂ that reacts?",
     [
       ["2x/(1.0 − x)² = 100", "Square 2x as well."],
       ["(2x)²/(1.0 − x)² = 100", null],
@@ -114,7 +114,7 @@ export const bank = build("7.7", [
     [
       ["4.5 atm", null],
       ["1.5 atm", "This is the pressure of A."],
-      ["3.0 atm", "K is a ratio and not a pressure."],
+      ["3.0 atm", "K is a ratio rather than a pressure."],
       ["5.5 atm", "Q > K, so B is used up."],
     ],
     "D",

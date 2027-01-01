@@ -25,7 +25,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Dependence on cotton and other staple crops shaped the South's economy and its distinct regional identity.",
-    d: "The textile manufacturing choice is close because Southern cotton supplied textile mills, but the mills were mainly in the North and Britain.",
+    d: "The “textile manufacturing” choice is plausible because Southern cotton supplied textile mills, but the mills were mainly in the North and Britain.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Tobacco and cotton exhausted the soil of the Southeast, so planters sought richer land.",
-    d: "The federal order choice is close because government policy opened western lands, but planters chose to move.",
+    d: "The “federal order” choice is plausible because government policy opened western lands, but planters chose to move.",
   },
   {
     id: "q03",
@@ -77,7 +77,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "The internal slave trade forced a very large migration, and traders sold people in markets in Richmond and New Orleans.",
-    d: "The freed choice is close because some planters did free enslaved people, but this was rare.",
+    d: "The “freed” choice is plausible because some planters did free enslaved people, but this was rare.",
   },
   {
     id: "q04",
@@ -103,7 +103,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Slaveholders were a minority of white Southerners, yet planters dominated Southern politics and defended slavery as a way of life.",
-    d: "The at-least-one choice is close because slaveholding was widespread in some areas, but most families owned none.",
+    d: "The “at-least-one” choice is plausible because slaveholding was widespread in some areas, but most families owned none.",
   },
   {
     id: "q05",
@@ -130,7 +130,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "As abolitionists attacked slavery, Southern leaders shifted from calling it a necessary evil to defending it.",
-    d: "The Supreme Court choice is close because the Court later decided slavery cases, but it did not cause the shift in the 1830s.",
+    d: "The “Supreme Court” choice is plausible because the Court later decided slavery cases, but it did not cause the shift in the 1830s.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Southern wealth was tied up in land and slaves, while the North invested in industry and transportation.",
-    d: "The more factories choice is close because the South did have some industry, but the North had far more.",
+    d: "The “more factories” choice is plausible because the South did have some industry, but the North had far more.",
   },
   {
     id: "q07",
@@ -182,7 +182,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Southerners shared an economy of staple crops and enslaved labor, which set them apart from the market economy of the North.",
-    d: "The decline of agriculture choice is close because the North was changing, but the South remained agricultural.",
+    d: "The “decline of agriculture” choice is plausible because the North was changing, but the South remained agricultural.",
   },
   {
     id: "q08",
@@ -208,7 +208,7 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "The warm, wet climate and rich soil of the Deep South suited cotton and made new land attractive.",
-    d: "The cold winters choice is close because winter frost affects pests, but cotton requires a long warm season.",
+    d: "The “cold winters” choice is plausible because winter frost affects pests, but cotton requires a long warm season.",
   },
   {
     id: "q09",
@@ -233,6 +233,6 @@ export const bank = topicBank("4.13", [
       ],
     ],
     why: "Many yeoman farmers hoped to rise in society and valued the racial status that slavery gave them.",
-    d: "The payment choice is close because some planters influenced politics, but no payment system explained support.",
+    d: "The “payment” choice is plausible because some planters influenced politics, but no payment system explained support.",
   },
 ]);

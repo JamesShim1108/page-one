@@ -22,7 +22,7 @@ export const bank = build("3.6", [
       ["The population will grow rapidly.", null],
       ["The population will shrink.", "This is suggested by a narrow base."],
       [
-        "The population will stay the same.",
+        "The population will remain the same.",
         "This is suggested by nearly straight sides.",
       ],
       [
@@ -128,7 +128,7 @@ export const bank = build("3.6", [
     "read-the-shape",
     2,
     "hard",
-    "The diagrams of two countries have the same shape, but the scale of one goes up to 1 million and the scale of the other goes up to 20 million. What do the countries have in common?",
+    "The diagrams of two countries have the same shape, but the scale of one extends to 1 million and the scale of the other extends to 20 million. What do the countries have in common?",
     [
       ["The same population", "The scales show that the sizes are very different."],
       ["A similar expected rate of growth", null],

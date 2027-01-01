@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("9.1", {
   summary:
-    "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it.",
+    "How stratospheric ozone protects life on Earth, and what causes its depletion.",
   minutes: 6,
   learningGoals: [
     "STB-4.A Explain the importance of stratospheric ozone to life on Earth.",

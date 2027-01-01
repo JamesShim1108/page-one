@@ -1,7 +1,8 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "One kind of loop says “enough.” The other says “more, more, more, done.”",
+  summary:
+    "How negative feedback maintains homeostasis and positive feedback amplifies a response.",
   minutes: 8,
   learningGoals: [
     "4.4.A Explain how positive and negative feedback helps maintain homeostasis.",

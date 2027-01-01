@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -221,7 +221,7 @@
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "What a statistical study is, and what makes a question worth asking of data."
+      "summary": "How statistical questions guide the collection and analysis of data."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Random Sampling",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Four ways to let chance choose, and when each one is worth the trouble."
+    "summary": "How to select a random sample, and when each sampling method is appropriate."
   },
   "framework": null,
-  "contentRevision": "b125bc265f0e520a",
+  "contentRevision": "4345fa77dccdb371",
   "questions": [
     {
       "id": "stats-1-11-q01",
@@ -309,7 +309,7 @@
         "There is a random start and then a fixed step."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for “every kth.”",
+      "distinguisher": "Identify “every kth.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -369,7 +369,7 @@
         "The schools are still chosen at random."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The main reason for clusters is practical.",
+      "distinguisher": "The primary reason for clusters is practical.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -395,7 +395,7 @@
       "choiceExplanations": [
         "This works, but it does not use what is known about the plans.",
         "This is not random.",
-        "This would leave out one plan completely.",
+        "This would omit one plan completely.",
         "The strata differ from each other, and members in the same plan are more alike, so stratifying gives a more precise estimate."
       ],
       "nearMissIndex": 0,
@@ -413,7 +413,7 @@
       "concept": "srs",
       "difficulty": "medium",
       "skill": "collect-data",
-      "prompt": "A student numbers 500 names from 1 to 500 and uses a random number generator to get 25 numbers. The number 118 comes up twice. What should the student do?",
+      "prompt": "A student numbers 500 names from 1 to 500 and uses a random number generator to select 25 numbers. The number 118 appears twice. What should the student do?",
       "choices": [
         "Survey person 118 twice, and count both of the answers.",
         "Ignore the repeat, and choose another random number instead.",
@@ -425,8 +425,8 @@
       "choiceExplanations": [
         "When sampling without replacement, each person is chosen once.",
         "The sample needs 25 different people, so repeats are skipped.",
-        "The list is fine. Only the repeat needs to be replaced.",
-        "The next number has to come from chance and not from a rule about neighbors."
+        "The list is acceptable. Only the repeat needs to be replaced.",
+        "The next number must come from chance rather than from a rule about neighbors."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Keep chance in charge of every choice.",
@@ -447,19 +447,19 @@
       "choices": [
         "Units in a stratum should be alike, and those in a cluster should vary.",
         "Units in a stratum should be varied, and units in a cluster should be alike.",
-        "Units in both kinds of groups should be exactly alike.",
+        "Units in both types of groups should be exactly alike.",
         "It does not matter, because both methods use every group."
       ],
       "correctAnswer": 0,
-      "explanation": "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one has to look like the population.",
+      "explanation": "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one must look like the population.",
       "choiceExplanations": [
-        "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one has to look like the population.",
+        "You take a few from every stratum, so a few can stand for the rest. You take whole clusters, so each one must look like the population.",
         "This reverses the two.",
         "A cluster of identical units would not represent the population.",
         "A cluster sample uses only some groups."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think about what each group has to stand for.",
+      "distinguisher": "Consider what each group has to stand for.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

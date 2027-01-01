@@ -9,8 +9,8 @@ export const bank = build("4.1", [
     [
       ["A house", "It can take months to sell."],
       ["Money in a checking account", null],
-      ["A ten-year government bond", "It has to be sold before you can spend it."],
-      ["A share of stock", "You have to sell it first, and its price changes."],
+      ["A ten-year government bond", "It must be sold before you can spend it."],
+      ["A share of stock", "You must sell it first, and its price changes."],
     ],
     "A",
     "It can be spent at once, with no loss of value.",
@@ -24,10 +24,7 @@ export const bank = build("4.1", [
     [
       ["A share in the ownership of a company", "This is a stock."],
       ["A bank account that pays no interest", "This is closer to money."],
-      [
-        "A promise by the government to raise wages",
-        "A bond has nothing to do with wages.",
-      ],
+      ["A promise by the government to raise wages", "A bond is unrelated to wages."],
       ["A loan to a government or a company", null],
     ],
     "B",
@@ -42,14 +39,14 @@ export const bank = build("4.1", [
     [
       ["It falls, because new bonds pay more.", null],
       [
-        "It stays the same, because the payment is fixed.",
-        "The payment stays the same, so the price has to change.",
+        "It remains the same, because the payment is fixed.",
+        "The payment remains the same, so the price must change.",
       ],
       ["It falls to zero.", "The bond still pays interest."],
       ["It rises, because bonds pay interest.", "The payment on an old bond is fixed."],
     ],
     "D",
-    "To compete with new bonds, an old one has to be sold for less.",
+    "To compete with new bonds, an old one must be sold for less.",
     "Who would pay full price for the lower payment?",
   ),
   question(
@@ -59,7 +56,7 @@ export const bank = build("4.1", [
     "A bond pays $60 a year forever. The market interest rate is 6%, and then it falls to 5%. What happens to the price of the bond?",
     [
       ["It falls from $1,000 to $833.", "The rate fell, so the price should rise."],
-      ["It stays at $1,000.", "At $1,000, it would pay 6% in a market that pays 5%."],
+      ["It remains at $1,000.", "At $1,000, it would pay 6% in a market that pays 5%."],
       ["It rises from $1,000 to $1,200.", null],
       ["It rises from $1,000 to $1,060.", "This adds one year’s payment."],
     ],
@@ -71,7 +68,7 @@ export const bank = build("4.1", [
     "cost",
     2,
     "medium",
-    "Interest rates on bonds go from 1% to 6%. How does this change the opportunity cost of holding cash?",
+    "Interest rates on bonds rise from 1% to 6%. How does this change the opportunity cost of holding cash?",
     [
       ["It falls, because cash is safer than bonds.", "Safety is not what changed."],
       [
@@ -104,7 +101,7 @@ export const bank = build("4.1", [
     "choose",
     3,
     "medium",
-    "A family will need its savings for a hospital bill next month. Which asset fits best?",
+    "A family will need its savings for a hospital bill next month. Which asset is most appropriate?",
     [
       ["Shares in a new company", "The price could fall just before the bill is due."],
       ["A thirty-year bond", "Its price could fall if rates rise."],

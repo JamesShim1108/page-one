@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.1", {
-  summary: "More are born than can live. They are not all alike. The rest follows.",
+  summary:
+    "How variation, heritability, and differential reproductive success produce natural selection.",
   minutes: 7,
   learningGoals: [
     "7.1.A Describe the causes of natural selection.",
@@ -36,7 +37,7 @@ export const lesson = build("7.1", {
       [
         "In biology, fitness has nothing to do with the gym. It is reproductive success: how many fertile offspring you leave. A weak animal with ten young is fitter than a strong one with none.",
         table(
-          "Three colors of lizard (made up for practice)",
+          "Three colors of lizard (hypothetical data)",
           ["Color", "Survived the first year", "Length of life", "Young"],
           [
             ["Green", "40%", "3 years", "9"],

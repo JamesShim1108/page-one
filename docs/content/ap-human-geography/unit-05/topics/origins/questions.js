@@ -32,7 +32,7 @@ export const bank = build("5.3", [
     ],
     "C",
     "This region of Southwest Asia includes parts of today’s Iraq, Syria, and Turkey. Farming began there about 11,000 years ago.",
-    "Which name tells you that the soil was good?",
+    "Which name indicates that the soil was good?",
   ),
   question(
     "exchange",
@@ -84,7 +84,7 @@ export const bank = build("5.3", [
     [
       [
         "It fell, because the new crops were poisonous",
-        "Some people feared this, but they were wrong.",
+        "Some people feared this, but they were incorrect.",
       ],
       ["It fell, because the farmers moved to the Americas", "Far too few people left."],
       ["It did not change, because no one ate the new crops", "They became basic foods."],
@@ -98,7 +98,7 @@ export const bank = build("5.3", [
     "spread",
     1,
     "medium",
-    "Settlers brought wheat seeds with them from Europe to the Great Plains. What kind of diffusion is this?",
+    "Settlers brought wheat seeds with them from Europe to the Great Plains. What type of diffusion is this?",
     [
       ["Hierarchical", "This spreads from important people or places to others."],
       ["Relocation", null],

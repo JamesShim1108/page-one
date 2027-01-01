@@ -19,7 +19,7 @@ export const bank = topicBank("6.12", [
       ["break up the largest corporations", "This was a demand of antitrust reformers."],
     ],
     "They believed that competition would bring growth in the long run.",
-    "The break up choice is close because some people wanted more competition, but laissez-faire opposed government action to create it.",
+    "The “break up” choice is plausible because some people wanted more competition, but laissez-faire opposed government action to create it.",
   ),
   mc(
     "q02",
@@ -33,8 +33,8 @@ export const bank = topicBank("6.12", [
       ["set the wages and hours of railroad workers", "It dealt with rates."],
       ["collect tariffs on foreign trade", "This was the work of the customs service."],
     ],
-    "It was the first federal agency set up to regulate a private industry.",
-    "The build choice is close because Congress did support railroads, but the commission was meant to control them.",
+    "It was the first federal agency established to regulate a private industry.",
+    "The “build” choice is plausible because Congress did support railroads, but the commission was meant to control them.",
   ),
   mc(
     "q03",
@@ -52,7 +52,7 @@ export const bank = topicBank("6.12", [
       ["The laws applied only to small businesses", "They were aimed at large ones."],
     ],
     "In the E. C. Knight case, for example, the Court let a sugar monopoly stand.",
-    "The opposed choice is close because unions were later hurt by the Sherman Act, but farmers and workers had supported regulation.",
+    "The “opposed” choice is plausible because unions were later hurt by the Sherman Act, but farmers and workers had supported regulation.",
     { r: "causation" },
   ),
   mc(
@@ -74,7 +74,7 @@ export const bank = topicBank("6.12", [
       ["It did not set a minimum wage for factory workers", "This supports the claim."],
     ],
     "Both policies used the power of the government to help business.",
-    "The panic choice is close because it is about the role of government, but doing nothing is what laissez-faire asks for.",
+    "The “panic” choice is plausible because it is about the role of government, but doing nothing is what laissez-faire asks for.",
   ),
   mc(
     "q05",
@@ -89,7 +89,7 @@ export const bank = topicBank("6.12", [
       ["Russia had offered to sell the islands", "Russia sold Alaska."],
     ],
     "The islands were on the route to Asia and had a harbor for ships.",
-    "The asked to join choice is close because planters there did ask for annexation, but the kingdom did not.",
+    "The “asked to join” choice is plausible because planters there did ask for annexation, but the kingdom did not.",
     { r: "causation", kc: ["KC-6.1.I.E.ii"] },
   ),
   mc(
@@ -108,7 +108,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "States could no longer set rates on traffic that crossed their borders, so reformers turned to Congress.",
-    "The upheld choice is close because an earlier case, Munn v. Illinois, had supported a Granger law.",
+    "The “upheld” choice is plausible because an earlier case, Munn v. Illinois, had supported a Granger law.",
     { r: "causation" },
   ),
   mc(
@@ -123,14 +123,14 @@ export const bank = topicBank("6.12", [
         "the end of the Civil War and the return of soldiers",
         "This was almost thirty years earlier.",
       ],
-      ["the purchase of Alaska from Russia", "This took place in 1867."],
+      ["the purchase of Alaska from Russia", "This occurred in 1867."],
       [
         "the success of federal programs to give work to the jobless",
         "There were no such programs.",
       ],
     ],
     "The marchers asked Congress to pay the jobless to build roads.",
-    "The federal programs choice is close because it is what Coxey asked for, but the government refused.",
+    "The “federal programs” choice is plausible because it is what Coxey asked for, but the government refused.",
   ),
   mc(
     "q08",
@@ -148,7 +148,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "They thought that the economy needed buyers and resources overseas.",
-    "The laissez-faire choice is close because it is an economic idea of the time, but it calls for less government action and not more.",
+    "The “laissez-faire” choice is plausible because it is an economic idea of the time, but it calls for less government action rather than more.",
     { kc: ["KC-6.1.I.E.ii"] },
   ),
   mc(
@@ -165,7 +165,7 @@ export const bank = topicBank("6.12", [
       ],
       [
         "The states should pay for seeds from their own taxes",
-        "He speaks of private charity and not of state taxes.",
+        "He speaks of private charity rather than of state taxes.",
       ],
       [
         "The Constitution requires Congress to feed the hungry in a time of drought",
@@ -173,7 +173,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "He writes that he can find “no warrant” in the Constitution for such spending.",
-    "The not in need choice is close because he does refuse help, but his reason is the limit on federal power.",
+    "The “not in need” choice is plausible because he does refuse help, but his reason is the limit on federal power.",
     T,
   ),
   mc(
@@ -198,7 +198,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "The People’s Party called for federal loans on crops and for public ownership of railroads.",
-    "The manufacturers choice is close because they did want tariffs from the government, but they did not want aid for farmers.",
+    "The “manufacturers” choice is plausible because they did want tariffs from the government, but they did not want aid for farmers.",
     { ...T, r: "comparison" },
   ),
   mc(
@@ -223,7 +223,7 @@ export const bank = topicBank("6.12", [
       ],
     ],
     "In the 1930s, the national government accepted a duty to help people through hard times.",
-    "The private charities choice is close because it is also about help for the poor, but it fits what Cleveland wanted.",
+    "The “private charities” choice is plausible because it is also about help for the poor, but it fits what Cleveland wanted.",
     T,
   ),
 ]);

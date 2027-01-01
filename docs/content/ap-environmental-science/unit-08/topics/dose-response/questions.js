@@ -23,7 +23,7 @@ export const bank = build("8.13", [
     [
       ["How the price of a drug changes over time", "It is not about price."],
       ["How an effect changes with the dose", null],
-      ["How fast a pollutant moves down a river", "This is another kind of graph."],
+      ["How fast a pollutant moves down a river", "This is another type of graph."],
       ["How the mass of an animal changes with age", "This is a growth curve."],
     ],
     "A",
@@ -37,7 +37,7 @@ export const bank = build("8.13", [
     "What is the LD₅₀ on this graph?",
     [
       ["10 mg/L", "At this dose, almost none die."],
-      ["50 mg/L", "The 50 refers to percent and not to the dose."],
+      ["50 mg/L", "The 50 refers to percent rather than to the dose."],
       ["60 mg/L", "At this dose, all of them die."],
       ["30 mg/L", null],
     ],
@@ -56,7 +56,7 @@ export const bank = build("8.13", [
       ["The dose that kills half of the population", "This is the LD₅₀."],
       [
         "The largest dose that can be sold in a store",
-        "This is a rule and not a feature of the curve.",
+        "This is a rule rather than a feature of the curve.",
       ],
       ["The dose that kills all of the population", "This is at the top of the curve."],
     ],
@@ -96,7 +96,7 @@ export const bank = build("8.13", [
       ],
       [
         "They are equally toxic, because both reach 50%.",
-        "Compare the doses and not the percent.",
+        "Compare the doses rather than the percent.",
       ],
       ["A is more toxic, because a smaller dose kills half.", null],
     ],
@@ -112,7 +112,7 @@ export const bank = build("8.13", [
     [
       ["It has no effect at any dose.", "It has a strong effect."],
       ["A small increase in dose does far more harm.", null],
-      ["It takes years to have an effect.", "The curve is about dose and not time."],
+      ["It takes years to have an effect.", "The curve concerns dose rather than time."],
       ["It works only on large animals.", "Steepness does not show this."],
     ],
     "A",
@@ -128,7 +128,7 @@ export const bank = build("8.13", [
       ["LD₅₀", "No one has died, so it is not a lethal dose."],
       ["Threshold", "This is where the effect begins."],
       ["ED₅₀", null],
-      ["Half-life", "This is about radioactive decay."],
+      ["Half-life", "This concerns radioactive decay."],
     ],
     "D",
     "ED stands for effective dose. The curve shows an effect other than death.",

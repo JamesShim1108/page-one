@@ -28,12 +28,12 @@ export const bank = build("2.8", [
       ["It lowers it.", null],
       [
         "It lowers it only in wealthy countries.",
-        "The pattern holds in poor countries too.",
+        "The pattern holds in poor countries as well.",
       ],
     ],
     "D",
     "Women with more schooling tend to marry later and have fewer children.",
-    "Think about what a girl does in the years that she spends in school.",
+    "Consider what a girl does in the years that she spends in school.",
   ),
   question(
     "mortality",
@@ -54,7 +54,7 @@ export const bank = build("2.8", [
     ],
     "D",
     "Skilled help at birth is one of the best protections for mothers and babies.",
-    "Look for direct medical care.",
+    "Identify direct medical care.",
   ),
   question(
     "migration",
@@ -75,11 +75,11 @@ export const bank = build("2.8", [
     "fertility",
     3,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "College causes women to dislike children.",
-        "The table shows how many children women have and not what they feel.",
+        "The table shows how many children women have rather than what they feel.",
       ],
       ["Women with more schooling marry later and have fewer children.", null],
       [
@@ -104,10 +104,10 @@ export const bank = build("2.8", [
     [
       [
         "Women who marry young are paid to have children.",
-        "The table says nothing about payments.",
+        "The table does not address payments.",
       ],
       [
-        "Women who marry late have usually had more children already.",
+        "Women who marry late have usually had a larger number of children already.",
         "The third column shows that they have fewer.",
       ],
       ["Women who marry late have fewer years in which to have children.", null],
@@ -125,7 +125,7 @@ export const bank = build("2.8", [
     "fertility",
     1,
     "medium",
-    "Why might a woman with a good job have fewer children than one who works on a family farm?",
+    "Why might a woman with a professional career have fewer children than a woman who works on a family farm?",
     [
       ["Time away from her job costs her income.", null],
       [
@@ -134,7 +134,7 @@ export const bank = build("2.8", [
       ],
       [
         "Children are more useful to her at work.",
-        "Children help on farms and not in offices.",
+        "Children help on farms rather than in offices.",
       ],
       [
         "Her job makes it harder to learn about birth control.",
@@ -160,7 +160,7 @@ export const bank = build("2.8", [
         "He thought that economic reasons were the most common.",
       ],
       [
-        "It has nothing to do with his laws, which were about animals.",
+        "It is unrelated to his laws, which were about animals.",
         "They were about people in Britain.",
       ],
       ["It goes against his law that men move abroad more than women.", null],
@@ -186,7 +186,7 @@ export const bank = build("2.8", [
       ],
       [
         "Women in the region live longer than men do.",
-        "This affects the oldest ages and not the youngest.",
+        "This affects the oldest ages rather than the youngest.",
       ],
     ],
     "A",

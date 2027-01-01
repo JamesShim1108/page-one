@@ -20,7 +20,7 @@ export const bank = topicBank("4.5", [
       ],
       [
         "a federal policy that set the prices and wages paid in each state's industries",
-        "Prices and wages were set in markets and not by federal policy.",
+        "Prices and wages were set in markets rather than by federal policy.",
       ],
       [
         "a political movement that demanded the end of all tariffs on imported manufactured goods",
@@ -28,7 +28,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "As manufacturing became more organized, market relationships between producers and consumers came to prevail.",
-    d: "The household production choice is close because many families still made goods at home, but the trend moved toward production for sale.",
+    d: "The “household production” choice is plausible because many families still made goods at home, but the trend moved toward production for sale.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "The cotton gin cleaned cotton far faster than hand labor, which made large-scale cotton farming profitable.",
-    d: "The power loom choice is close because both machines served the cotton trade, but the gin cleaned the fiber and the loom wove cloth.",
+    d: "The “power loom” choice is plausible because both machines served the cotton trade, but the gin cleaned the fiber and the loom wove cloth.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "The canal joined the Hudson River to Lake Erie and helped to make New York City the nation's leading port.",
-    d: "The Mississippi choice is close because the Mississippi also mattered to western trade, but the Erie Canal was in New York.",
+    d: "The “Mississippi” choice is plausible because the Mississippi also mattered to western trade, but the Erie Canal was in New York.",
   },
   {
     id: "q04",
@@ -106,7 +106,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "By upholding congressional authority over interstate commerce, the Court opened waterways to competition and strengthened national power over the economy.",
-    d: "The monopolies choice is close because the case arose from a state monopoly, but the Court ruled against it.",
+    d: "The “monopolies” choice is plausible because the case arose from a state monopoly, but the Court ruled against it.",
   },
   {
     id: "q05",
@@ -133,7 +133,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "Northern merchants financed and shipped Southern cotton, and New England mills used it, which tied the regions together.",
-    d: "The declining cotton exports choice is close because the cotton trade affected Northern investment, but exports rose.",
+    d: "The “declining cotton exports” choice is plausible because the cotton trade affected Northern investment, but exports rose.",
   },
   {
     id: "q06",
@@ -160,7 +160,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "When the embargo and the War of 1812 reduced British imports, American investors saw opportunities in domestic manufacturing.",
-    d: "The cheaper cotton choice is close because mills needed cotton, but the new investment followed the loss of British goods.",
+    d: "The “cheaper cotton” choice is plausible because mills needed cotton, but the new investment followed the loss of British goods.",
   },
   {
     id: "q07",
@@ -185,7 +185,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "Roads and canals extended markets by connecting farms in the interior with Eastern cities and ports.",
-    d: "The capital choice is close because the projects did help western settlement, but they were not part of a plan to move the capital.",
+    d: "The “capital” choice is plausible because the projects did help western settlement, but they were not part of a plan to move the capital.",
   },
   {
     id: "q08",
@@ -212,7 +212,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "Transportation networks linked the North and Midwest more closely than the South, whose cotton moved mostly by river to ports.",
-    d: "The South-and-Midwest choice is close because the Mississippi connected the South and the West, but canals and railroads tied the North and Midwest more closely.",
+    d: "The “South-and-Midwest” choice is plausible because the Mississippi connected the South and the West, but canals and railroads tied the North and Midwest more closely.",
   },
   {
     id: "q09",
@@ -229,15 +229,15 @@ export const bank = topicBank("4.5", [
       ],
       [
         "making each product unique so that craftsmen could set high prices for their goods",
-        "Interchangeable parts made products standard and not unique.",
+        "Interchangeable parts made products standard rather than unique.",
       ],
       [
         "replacing paper currency with metal coins that were accepted in every state",
-        "Interchangeable parts concerned manufacturing and had nothing to do with currency.",
+        "Interchangeable parts concerned manufacturing and were unrelated to currency.",
       ],
     ],
     why: "Standardized parts made it possible to manufacture goods in quantity and to replace broken pieces.",
-    d: "The no-power choice is close because machines reduced labor, but factories still relied on water or steam.",
+    d: "The “no-power” choice is plausible because machines reduced labor, but factories still relied on water or steam.",
   },
   {
     id: "t01",
@@ -263,7 +263,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "Each entry describes a technology that sped commerce, transportation, or the flow of information.",
-    d: "The railroads-first choice is close because railroads were important, but the table shows that steamboats and canals came earlier.",
+    d: "The “railroads-first” choice is plausible because railroads were important, but the table shows that steamboats and canals came earlier.",
     stim: excerpts.originalTransportTable,
   },
   {
@@ -291,7 +291,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "The canal lowered shipping costs between the Great Lakes region and New York City, which enlarged markets.",
-    d: "The Southern ports choice is close because the Mississippi also carried crops, but the canal drew trade to the Hudson.",
+    d: "The “Southern ports” choice is plausible because the Mississippi also carried crops, but the canal drew trade to the Hudson.",
     stim: excerpts.originalTransportTable,
   },
   {
@@ -317,7 +317,7 @@ export const bank = topicBank("4.5", [
       ],
     ],
     why: "The innovations helped expand markets and made it practical to produce goods for sale far from home.",
-    d: "The decline of commerce choice is close because the embargo briefly reduced trade, but these innovations expanded commerce.",
+    d: "The “decline of commerce” choice is plausible because the embargo briefly reduced trade, but these innovations expanded commerce.",
     stim: excerpts.originalTransportTable,
   },
 ]);

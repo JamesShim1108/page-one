@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.11", {
   summary:
-    "There is enough food for everyone on earth. Hundreds of millions of people are hungry. Both sentences are true.",
+    "The challenges of feeding a global population, including food insecurity and distribution.",
   minutes: 9,
   learningGoals: [
     "IMP-5.B Explain challenges and debates related to the changing nature of contemporary agriculture and food-production practices.",

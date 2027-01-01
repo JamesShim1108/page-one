@@ -53,7 +53,7 @@ export const bank = build("7.2", [
     [
       ["It rises after NO and NO₂ have peaked.", null],
       ["It is highest at 6 a.m., with NO.", "At 6 a.m., ozone is at its lowest."],
-      ["It stays the same all day.", "It goes from 10 to 110 ppb."],
+      ["It remains the same all day.", "It goes from 10 to 110 ppb."],
       ["It falls from morning to afternoon.", "It rises until 3 p.m."],
     ],
     "B",
@@ -108,7 +108,7 @@ export const bank = build("7.2", [
       ["Replacing cars with electric trains", null],
       [
         "Closing its parks in summer",
-        "Trees give off some VOCs, but traffic is the larger source.",
+        "Trees release some VOCs, but traffic is the larger source.",
       ],
       [
         "Building taller chimneys on its factories",
@@ -116,7 +116,7 @@ export const bank = build("7.2", [
       ],
     ],
     "C",
-    "Cars are the main source of NOₓ and a large source of VOCs in cities.",
+    "Cars are the primary source of NOₓ and a large source of VOCs in cities.",
     "Which one removes the ingredients of smog?",
   ),
   question(
@@ -143,7 +143,7 @@ export const bank = build("7.2", [
       ["Put both in the sun, with one wrapped in foil", null],
       [
         "Put both bags in the sun for different lengths of time",
-        "This tests time and not whether light is needed.",
+        "This tests time rather than whether light is needed.",
       ],
       [
         "Add more NO₂ to one bag and put both in the sun",

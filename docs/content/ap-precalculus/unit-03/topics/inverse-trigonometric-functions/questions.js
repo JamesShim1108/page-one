@@ -150,7 +150,7 @@ export const bank = {
         "tan(2π/3) = −√3, but 2π/3 is outside the range of arctangent.",
         "tan(−π/6) = −√3/3.",
         "−π/3 is in (−π/2, π/2) and has tangent −√3.",
-        "tan(π/3) = √3, which has the wrong sign.",
+        "tan(π/3) = √3, which has the incorrect sign.",
       ],
       nearMissIndex: 0,
       distinguisher: "Arctangent of a negative value is a negative angle.",
@@ -200,7 +200,7 @@ export const bank = {
         "Arccosine is defined only on [−1, 1], so it has no end behavior and no horizontal asymptotes.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Cosine decreases on [0, π], so arccosine decreases too.",
+      distinguisher: "Cosine decreases on [0, π], so arccosine decreases as well.",
     },
     {
       id: "precalculus-3-9-q10",

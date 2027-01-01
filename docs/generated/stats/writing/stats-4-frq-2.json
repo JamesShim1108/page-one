@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -506,21 +506,21 @@
         "field": "e",
         "label": "(e) Answer with 0",
         "points": 1,
-        "guidance": "Earn the point for saying yes, because 0 is not in the interval."
+        "guidance": "Earn the point for stating yes, because 0 is not in the interval."
       },
       {
         "id": "f-p1",
         "field": "f",
         "label": "(f) Sample size",
         "points": 1,
-        "guidance": "Earn the point for saying that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n."
+        "guidance": "Earn the point for stating that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n."
       },
       {
         "id": "g-p1",
         "field": "g",
         "label": "(g) Cause",
         "points": 1,
-        "guidance": "Earn the point for saying no, because trips were not assigned to lines at random, with a possible other cause."
+        "guidance": "Earn the point for stating no, because trips were not assigned to lines at random, with a possible other cause."
       }
     ],
     "modelResponse": "(a) Use a two-sample t-interval for the difference between two population means. The parameter is μR − μB, the difference in mean trip time, in minutes, for all trips on the Red Line and all trips on the Blue Line that month.\n\n(b) The two samples are random and independent. There are thousands of trips on each line, so 40 and 45 are each less than 10%. Both samples have at least 30 trips.\n\n(c) The point estimate is 41.2 − 34.6 = 6.6. The standard error is √(121/40 + 169/45) ≈ 2.604. The margin of error is 1.989(2.604) ≈ 5.18. The interval is 6.6 ± 5.18, or about (1.4, 11.8) minutes.\n\n(d) We are 95% confident that the interval from 1.4 to 11.8 minutes contains the difference in mean trip time (Red − Blue) for all trips on the two lines that month.\n\n(e) Yes. A difference of 0 is not in the interval, so equal means are not plausible. All of the plausible values are positive, so the mean for the Red Line is higher.\n\n(f) She should take samples about four times as large, 160 trips on the Red Line and 180 on the Blue Line. The margin of error is roughly proportional to 1/√n, so four times the sample cuts it in half.\n\n(g) No. This was not an experiment, and nothing was assigned at random. The Red Line may run at busier times or carry more riders, and either one could make its trips longer.",
@@ -528,11 +528,11 @@
     "commonErrors": [
       "Adding 40 and 45 to check for a sample of 30. Check each sample by itself.",
       "Interpreting the interval as the time of 95% of the trips.",
-      "Leaving out the order of subtraction, so that no one knows which line is slower.",
+      "Omitting the order of subtraction, so that no one knows which line is slower.",
       "Writing “twice as large” in (f). Twice the sample divides the margin of error by only √2."
     ],
     "title": "Two bus lines",
-    "headline": "Estimate a difference between two means, and use it to judge a claim.",
-    "prompt": "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are made up for practice.)"
+    "headline": "Estimate a difference between two means, and use it to evaluate a claim.",
+    "prompt": "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are hypothetical.)"
   }
 }

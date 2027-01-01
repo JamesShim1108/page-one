@@ -22,7 +22,7 @@ export const bank = build("5.3", [
     "easy",
     "Nominal GDP is $3,000 billion, and the money supply is $750 billion. What is velocity?",
     [
-      ["0.25", "This turns the fraction upside down."],
+      ["0.25", "This inverts the fraction."],
       ["2,250", "Divide, and do not subtract."],
       ["3,750", "Divide, and do not add."],
       ["4", null],
@@ -43,7 +43,7 @@ export const bank = build("5.3", [
       ["Real GDP", "This depends on resources and technology."],
     ],
     "D",
-    "In the long run, money is neutral: it changes prices and not output.",
+    "In the long run, money is neutral: it changes prices rather than output.",
     "What did a rightward shift of AD change in the long run?",
   ),
   question(
@@ -65,7 +65,7 @@ export const bank = build("5.3", [
     "theory",
     3,
     "medium",
-    "According to the quantity theory, a central bank that wants steady prices should let the money supply grow at what rate?",
+    "According to the quantity theory, a central bank that wants steady prices should allow the money supply to grow at what rate?",
     [
       ["0%", "With growing output, prices would fall."],
       ["As fast as possible", "This causes inflation."],
@@ -80,7 +80,7 @@ export const bank = build("5.3", [
     "theory",
     2,
     "medium",
-    "A country’s prices rise by 60% a year for ten years. What does the quantity theory say is the main cause?",
+    "A country’s prices rise by 60% a year for ten years. What does the quantity theory say is the primary cause?",
     [
       [
         "Unions that ask for higher wages every year",
@@ -115,7 +115,7 @@ export const bank = build("5.3", [
         "In the long run, output returns to full employment.",
       ],
       ["In the short run, but not in the long run", null],
-      ["Only in the long run, when prices adjust", "It is the other way around."],
+      ["Only in the long run, when prices adjust", "It is the reverse."],
     ],
     "A",
     "At first, AD rises along an upward-sloping SRAS. Later, wages and prices adjust, and output returns to Yf.",
@@ -134,12 +134,12 @@ export const bank = build("5.3", [
       ],
       [
         "Velocity does not change, because pay is the same.",
-        "Velocity is about how often money is spent.",
+        "Velocity concerns how often money is spent.",
       ],
       ["Velocity falls, and prices rise more slowly.", "Money is changing hands faster."],
     ],
     "D",
-    "With M and V both growing and Y about the same, P has to rise by more.",
+    "With M and V both growing and Y about the same, P must rise by more.",
     "How often does each bill change hands?",
   ),
 ]);

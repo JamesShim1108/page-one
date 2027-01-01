@@ -61,11 +61,11 @@ export const bank = build("6.3", [
     "links",
     1,
     "easy",
-    "Which of these links cities to one another around the world?",
+    "Which of the following links cities to one another around the world?",
     [
       ["An international airport", null],
       ["A local bakery", "This serves a neighborhood."],
-      ["A public school", "This serves a neighborhood too."],
+      ["A public school", "This serves a neighborhood as well."],
       ["A city park with a lake", "This serves people who live nearby."],
     ],
     "B",
@@ -76,7 +76,7 @@ export const bank = build("6.3", [
     "links",
     2,
     "medium",
-    "A bank in London makes a loan, a designer in Milan draws a shirt, and a factory near Dhaka sews it. What does this show?",
+    "A bank in London makes a loan, a designer in Milan draws a shirt, and a factory near Dhaka sews it. What does this demonstrate?",
     [
       ["Each city works alone and needs no others", "The three depend on one another."],
       [
@@ -136,10 +136,7 @@ export const bank = build("6.3", [
       ["A London shop closes early for the day", "This effect is local."],
       ["The British government calls a meeting", "This effect is national."],
       ["Prices fall in New York and Tokyo within hours", null],
-      [
-        "Heavy rain stops traffic in part of London",
-        "This has nothing to do with the market.",
-      ],
+      ["Heavy rain stops traffic in part of London", "This is unrelated to the market."],
     ],
     "A",
     "World cities are nodes in one network, so a shock in one passes quickly to the others.",

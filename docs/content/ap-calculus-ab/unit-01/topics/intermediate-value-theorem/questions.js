@@ -55,7 +55,7 @@ export const bank = build("1.16", [
     ],
     "B",
     "Let f(x) = x³ − 2x − 5. f is a polynomial, so it is continuous. f(2) = −1 and f(3) = 16, and 0 is between them.",
-    "Look for a sign change from one endpoint to the other.",
+    "Identify a sign change from one endpoint to the other.",
   ),
   question(
     "using-it",
@@ -102,18 +102,18 @@ export const bank = build("1.16", [
         "A proof that f is decreasing on [1, 4]",
         "The function does not have to be decreasing.",
       ],
-      ["The value f(0)", "0 is an output here and not an input."],
+      ["The value f(0)", "0 is an output here rather than an input."],
       ["A statement that f is continuous on [1, 4]", null],
     ],
     "A",
     "Without continuity, the theorem cannot be used, even if the conclusion happens to be true.",
-    "An existence theorem lets you conclude that c exists without finding it.",
+    "An existence theorem allows you to conclude that c exists without finding it.",
   ),
   question(
     "using-it",
     3,
     "hard",
-    "f and g are continuous on [0, 3], with f(0) = 5, f(3) = 2, g(0) = 1, and g(3) = 6. Which statement must be true?",
+    "f and g are continuous on [0, 3], with f(0) = 5, f(3) = 2, g(0) = 1, and g(3) = 6. Which of the following statements must be true?",
     [
       ["f(c) = g(c) for some c in (0, 3)", null],
       ["f(c) = 0 for some c in (0, 3)", "0 is not between 2 and 5."],
@@ -131,7 +131,7 @@ export const bank = build("1.16", [
     "statement",
     3,
     "hard",
-    "f is continuous on [−2, 6], f(−2) = 3, and f(6) = 3. Which statement must be true?",
+    "f is continuous on [−2, 6], f(−2) = 3, and f(6) = 3. Which of the following statements must be true?",
     [
       [
         "f(c) = 0 for some c in (−2, 6), by the IVT",
@@ -151,7 +151,7 @@ export const bank = build("1.16", [
       ],
     ],
     "B",
-    "There are no numbers strictly between 3 and 3, so the theorem says nothing about other values.",
+    "There are no numbers strictly between 3 and 3, so the theorem does not address other values.",
     "Equal endpoints do not make a function constant. They only leave the IVT with nothing to guarantee.",
   ),
 ]);

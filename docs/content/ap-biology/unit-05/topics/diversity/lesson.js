@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
   summary:
-    "Two parents could have trillions of different children. Here is where all of that variety comes from, and what happens when the machinery slips.",
+    "How crossing over, independent assortment, and fertilization generate variation, and what results from nondisjunction.",
   minutes: 9,
   learningGoals: [
     "5.2.A Explain how the process of meiosis generates genetic diversity.",

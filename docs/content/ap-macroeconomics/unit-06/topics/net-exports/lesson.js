@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
-  summary:
-    "When a currency climbs, a country’s goods get more expensive for everyone else.",
+  summary: "How changes in exchange rates affect exports, imports, and aggregate demand.",
   minutes: 7,
   learningGoals: [
     "MKT-5.F Explain how changes in the value of a currency change net exports and aggregate demand.",

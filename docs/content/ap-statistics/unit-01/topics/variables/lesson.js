@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "Name what you measured, what kind it is, and whether a number describes everyone or a sample.",
+    "How to identify variables and their types, and how to distinguish parameters from statistics.",
   minutes: 7,
   learningGoals: [
     "1.2.A Identify observational units, variables, parameters, and statistics.",

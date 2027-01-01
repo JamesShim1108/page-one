@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
   quizzes: [
     {
       id: "calcab-1-practice",

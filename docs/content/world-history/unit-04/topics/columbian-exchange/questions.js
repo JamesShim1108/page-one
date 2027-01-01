@@ -31,7 +31,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "No prior exposure is right, but the cause was the long separation of the hemispheres, not village life; the Americas had large cities.",
+        "The reference to a lack of prior exposure is accurate, but the cause was the long separation of the hemispheres, not village life; the Americas had large cities.",
     },
     {
       id: "world-4-3-q02",
@@ -191,7 +191,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Lack of exposure is right, but it resulted from the hemispheres' long separation, not diet.",
+        "The reference to lack of exposure is accurate, but it resulted from the hemispheres' long separation, not diet.",
       stimulusId: "original-disease",
       stimulusBlocks: [excerpts.originalDisease],
     },
@@ -294,7 +294,7 @@ export const bank = {
         "According to the passage, horses affected Indigenous peoples of the Great Plains by",
       choices: [
         "spreading smallpox across the region",
-        "replacing bison as the main source of food",
+        "replacing bison as the primary source of food",
         "ending warfare among Plains peoples",
         "transforming hunting and warfare",
       ],
@@ -351,7 +351,7 @@ export const bank = {
       difficulty: "Core",
       skill: "claims-evidence",
       prompt:
-        "Which statement about American crops in Asia is best supported by the passage?",
+        "Which of the following statements about American crops in Asia is best supported by the passage?",
       choices: [
         "New crops let farmers use land that older crops could not use",
         "American crops ended rice farming in China",
@@ -401,7 +401,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The New Laws of 1542 limited the enslavement of Indigenous people in Spanish lands, but demand for labor on sugar estates is the main cause in the passage.",
+        "The New Laws of 1542 limited the enslavement of Indigenous people in Spanish lands, but demand for labor on sugar estates is the primary cause in the passage.",
       stimulusId: "mock1-columbian-exchange-crops",
       stimulusBlocks: [excerpts.m1Crops],
     },

@@ -7,7 +7,7 @@ export const course = {
   title: "AP Precalculus",
   shortTitle: "AP Precalculus",
   description:
-    "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
+    "Develop the understanding of functions that calculus requires: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
   status: "ready",
   period: "Functions and modeling",
   subject: "Math",

@@ -27,7 +27,7 @@ export const bank = build("5.16", [
     ],
     "C",
     "“Aqua” means water, and “culture” here means raising living things.",
-    "Think about the word “agriculture.”",
+    "Consider the word “agriculture.”",
   ),
   question(
     "good",
@@ -45,7 +45,7 @@ export const bank = build("5.16", [
     ],
     "A",
     "Many fish can be raised in a small area, and boats do not have to search for them.",
-    "Think about space, fuel, and food.",
+    "Consider space, fuel, and food.",
   ),
   question(
     "bad",

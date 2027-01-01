@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "How the world is divided into states, who drew the lines, and what holds countries together or pulls them apart.",
+    "Examine how the world is divided into states, how boundaries were established, and which forces unify or divide countries.",
   quizzes: [
     {
       id: "hug-4-practice",

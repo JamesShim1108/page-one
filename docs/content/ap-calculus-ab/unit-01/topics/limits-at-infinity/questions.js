@@ -24,7 +24,7 @@ export const bank = build("1.15", [
     [
       ["x = 4", "This is a vertical line."],
       ["x = −4", "This is a vertical line, and the sign has been changed."],
-      ["y = −4", "The outputs approach 4 and not −4."],
+      ["y = −4", "The outputs approach 4 rather than −4."],
       ["y = 4", null],
     ],
     "A",
@@ -53,13 +53,13 @@ export const bank = build("1.15", [
     "What is lim x→−∞ √(9x² + 2)/x?",
     [
       ["3", "This is the limit as x→∞."],
-      ["9", "This leaves out the square root."],
+      ["9", "This omits the square root."],
       ["−3", null],
       ["0", "The numerator grows as fast as the denominator."],
     ],
     "A",
     "For x < 0, √(9x² + 2) is about 3|x| = −3x. Dividing by x gives −3.",
-    "The root is positive and x is negative, so the ratio has to be negative.",
+    "The root is positive and x is negative, so the ratio must be negative.",
   ),
   question(
     "rational-functions",
@@ -83,11 +83,11 @@ export const bank = build("1.15", [
     "horizontal-asymptotes",
     3,
     "medium",
-    "Which statement about horizontal asymptotes is true?",
+    "Which of the following statements about horizontal asymptotes is true?",
     [
       [
         "A graph can never cross its horizontal asymptote.",
-        "Many graphs do, such as (sin x)/x, which crosses y = 0 again and again.",
+        "Many graphs do, such as (sin x)/x, which crosses y = 0 repeatedly.",
       ],
       [
         "Every rational function has one.",
@@ -122,7 +122,7 @@ export const bank = build("1.15", [
     "growth",
     2,
     "hard",
-    "For positive functions f and g, lim x→∞ f(x)/g(x) = ∞. Which conclusion is best supported?",
+    "For positive functions f and g, lim x→∞ f(x)/g(x) = ∞. Which of the following conclusions is best supported?",
     [
       ["g(x) approaches 0 as x→∞.", "g could be growing too, only more slowly."],
       ["f and g grow at the same rate.", "Then the limit would be a positive number."],

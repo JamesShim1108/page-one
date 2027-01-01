@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
-  summary:
-    "A market can be perfectly efficient and leave one person with almost everything.",
+  summary: "How income and wealth inequality are measured, and what contributes to them.",
   minutes: 9,
   learningGoals: [
     "POL-5.A Define measures of inequality in income and wealth.",

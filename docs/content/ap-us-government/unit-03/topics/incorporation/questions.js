@@ -12,7 +12,7 @@ export const bank = build("3.7", [
         "The word is the same, but the meaning is not.",
       ],
       [
-        "It lets states choose which federal laws to follow.",
+        "It allows states to choose which federal laws to follow.",
         "The supremacy clause bars this.",
       ],
       ["It applies parts of the Bill of Rights to the states.", null],
@@ -68,7 +68,7 @@ export const bank = build("3.7", [
     "one-at-a-time",
     1,
     "medium",
-    "In which case would a lawyer need selective incorporation?",
+    "In which case would a lawyer rely on selective incorporation?",
     [
       [
         "The Army opens a soldier’s mail.",
@@ -145,17 +145,17 @@ export const bank = build("3.7", [
       ],
       [
         "“It has not stopped every unfair trial.”",
-        "This is about results and not about who should decide.",
+        "This concerns results rather than who should decide.",
       ],
       [
         "“It relies on an amendment that was ratified after a war.”",
-        "This is about history and not about dividing power.",
+        "This concerns history rather than dividing power.",
       ],
       ["“It takes choices away from the people of each state.”", null],
     ],
     "A",
     "Federalism is about which level of government decides. This critic wants states to decide.",
-    "Look for the claim about who should choose.",
+    "Identify the claim about who should choose.",
   ),
   question(
     "one-at-a-time",
@@ -171,11 +171,11 @@ export const bank = build("3.7", [
       ],
       [
         "Would the right have been approved by the people who wrote the Articles of Confederation?",
-        "The test looks to American history and liberty and not to the Articles.",
+        "The test looks to American history and liberty rather than to the Articles.",
       ],
     ],
     "C",
     "In McDonald, the Court asked if keeping arms for self-defense is fundamental and deeply rooted in the nation’s history.",
-    "What kind of right is worth protecting everywhere?",
+    "What type of right is worth protecting everywhere?",
   ),
 ]);

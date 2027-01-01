@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "Trust, then and now",
-    headline: "Read real poll results, and explain them with what you know.",
+    headline: "Interpret actual poll results, and explain them using course concepts.",
     kind: "Quantitative Analysis",
     prompt:
       "The table shows the percent of Americans who said that they trust the government in Washington to do what is right “just about always” or “most of the time.”",
@@ -39,7 +39,7 @@ export const writingQuizzes = [
         points: [
           [
             "Describe a trend",
-            "Earn the point for saying that trust fell, with support from the table, such as from 77% to 25%.",
+            "Earn the point for stating that trust fell, with support from the table, such as from 77% to 25%.",
           ],
         ],
         answer:
@@ -56,7 +56,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "In the Watergate scandal, Americans learned that President Nixon had helped to cover up a crime. People who had assumed that a president obeys the law now had proof that one did not. So they were less likely to say that Washington does what is right.",
+          "In the Watergate scandal, Americans learned that President Nixon had helped to cover up a crime. People who had assumed that a president obeys the law now had proof that one did not. Therefore, they were less likely to say that Washington does what is right.",
         review: ["4.4", "events", "Events that taught lessons"],
       },
       {
@@ -77,17 +77,17 @@ export const writingQuizzes = [
       "In (c), you could use the Vietnam War. Leaders said that the war was going well while the news showed that it was not, and many people concluded that the government was not honest with them.",
     errors: [
       "Naming an event from the wrong time in (c). The change ends in 1980, so September 11 cannot explain it.",
-      "Naming an event in (c) with no reason. Say why it would lower trust.",
+      "Naming an event in (c) with no reason. Explain why it would lower trust.",
       "Explaining in (d) why trust fell. The question asks what low trust does next.",
       "Writing that no one trusts the government. The lowest figure is 17%.",
     ],
   }),
   frq(4, 2, {
     title: "The poll and the stadium",
-    headline: "Judge a poll, and explain how it could affect a policy.",
+    headline: "Evaluate a poll, and explain how it could affect a policy.",
     kind: "Concept Application",
     prompt:
-      "This scenario is made up for practice. The owner of a baseball team wants a city to pay for a new stadium. The team posts a question on its own website: “Do you support the exciting new stadium that will bring thousands of jobs to our city?” Of 22,000 people who answer, 88% say yes. The owner tells the city council, “The people have spoken. Nearly nine in ten residents want this stadium.”",
+      "This scenario is hypothetical. The owner of a baseball team wants a city to pay for a new stadium. The team posts a question on its own website: “Do you support the exciting new stadium that will bring thousands of jobs to our city?” Of 22,000 people who answer, 88% say yes. The owner tells the city council, “The people have spoken. Nearly nine in ten residents want this stadium.”",
     parts: [
       {
         id: "a",
@@ -112,7 +112,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The question calls the stadium “exciting” and promises thousands of jobs, but it does not say that the city would pay. A person who reads only the benefits is more likely to say yes than one who is also told the cost. So the result is probably higher than true support.",
+          "The question calls the stadium “exciting” and promises thousands of jobs, but it does not say that the city would pay. A person who reads only the benefits is more likely to say yes than one who is also told the cost. Therefore, the result is probably higher than true support.",
         review: ["4.5", "wording", "How the question is asked"],
       },
       {
@@ -130,12 +130,12 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a), you could say that 22,000 answers do not fix the problem. The Literary Digest had more than two million in 1936, and it named the wrong winner.",
+      "In (a), you could state that 22,000 answers do not fix the problem. The Literary Digest had more than two million in 1936, and it named the wrong winner.",
     errors: [
-      "Saying in (a) that the sample is too small. It is large, and it is biased.",
-      "Writing “the wording is biased” in (b) and stopping. Say which words, and which way they push.",
+      "Stating in (a) that the sample is too small. It is large, and it is biased.",
+      "Writing “the wording is biased” in (b) and stopping. Explain which words, and which way they push.",
       "Giving a reason in (c) with no link to ideology, such as that the stadium would be ugly.",
-      "Leaving out the scenario. Parts (b) and (c) ask for it.",
+      "Omitting the scenario. Parts (b) and (c) ask for it.",
     ],
   }),
   frq(4, 3, {

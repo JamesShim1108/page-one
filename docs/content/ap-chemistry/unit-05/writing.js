@@ -5,10 +5,11 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Bleach and a purple dye",
-    headline: "Find a rate law from trials, use a straight line, and judge a mechanism.",
+    headline:
+      "Determine a rate law from trials, use a linear plot, and evaluate a mechanism.",
     kind: "Long question",
     prompt:
-      "A student studies how fast a dye, D, loses its color in a solution of OH⁻. The table shows initial rates at 25°C. (The data were made up for practice.)",
+      "A student studies how fast a dye, D, loses its color in a solution of OH⁻. The table shows initial rates at 25°C. (The data are hypothetical.)",
     blocks: [
       table(
         "Initial rates",
@@ -58,7 +59,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that [OH⁻] is so much larger than [D] that it hardly changes, so the rate depends only on [D].",
+            "Earn the point for stating that [OH⁻] is so much larger than [D] that it hardly changes, so the rate depends only on [D].",
           ],
         ],
         answer:
@@ -98,7 +99,7 @@ export const writingQuizzes = [
         points: [
           [
             "Energy",
-            "Earn the point for saying that a larger fraction of collisions have at least the activation energy.",
+            "Earn the point for stating that a larger fraction of collisions have at least the activation energy.",
           ],
         ],
         answer:
@@ -121,26 +122,26 @@ export const writingQuizzes = [
     ],
     alternate: "In (a2), any of the three trials gives the same value of k.",
     errors: [
-      "Writing “the rate doubled” in (a1) without saying which concentration was constant.",
-      "Leaving out the units of k, or writing s⁻¹.",
+      "Writing “the rate doubled” in (a1) without stating which concentration was constant.",
+      "Omitting the units of k, or writing s⁻¹.",
       "Writing “more collisions” as the only reason in (d1). The energy of the collisions matters more.",
       "Calling X a catalyst. It is made before it is used.",
     ],
   }),
   frq(5, 2, {
     title: "Ozone in two steps",
-    headline: "Remove an intermediate from a rate law.",
+    headline: "Eliminate an intermediate from a rate law.",
     kind: "Short question",
     prompt:
       "The reaction 2 O₃ → 3 O₂ may happen in two steps: (1) O₃ ⇌ O₂ + O, fast and reversible; (2) O₃ + O → 2 O₂, slow.",
     parts: [
       {
         id: "a1",
-        ask: "Show that the steps add up to the overall reaction.",
+        ask: "Show that the steps sum to the overall reaction.",
         points: [
           [
             "Sum",
-            "Earn the point for adding the steps and canceling O to get 2 O₃ → 3 O₂.",
+            "Earn the point for adding the steps and canceling O to obtain 2 O₃ → 3 O₂.",
           ],
         ],
         answer: "O₃ + O₃ + O → O₂ + O + 2 O₂. Cancel O on both sides: 2 O₃ → 3 O₂.",

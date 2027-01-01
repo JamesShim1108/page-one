@@ -10,7 +10,7 @@ export const bank = {
       difficulty: "Quick check",
       skill: "support-conclusions",
       prompt:
-        "A semi-log plot of a data set, with the y-axis logarithmically scaled, appears linear. Which conclusion is best supported?",
+        "A semi-log plot of a data set, with the y-axis logarithmically scaled, appears linear. Which of the following conclusions is best supported?",
       choices: [
         "A linear model is appropriate for the original data.",
         "A logarithmic model is appropriate for the original data.",
@@ -96,7 +96,7 @@ export const bank = {
       choices: ["y = 0.5(1)ˣ", "y = 10(3.162)ˣ", "y = 1(0.5)ˣ", "y = 3.162(10)ˣ"],
       correctAnswer: 1,
       explanation:
-        "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. So y ≈ 10(3.162)ˣ.",
+        "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. Therefore, y ≈ 10(3.162)ˣ.",
       sourceIds: ["ced", "ced-topic-2-15"],
       choiceExplanations: [
         "The slope and intercept are logarithms; undo them with powers of 10.",
@@ -136,12 +136,12 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "Data values 3, 5, 9, 17, 33 are recorded at x = 0, 1, 2, 3, 4. A semi-log plot of y is not linear for small x but becomes nearly linear for large x. Which statement is best supported?",
+        "Data values 3, 5, 9, 17, 33 are recorded at x = 0, 1, 2, 3, 4. A semi-log plot of y is not linear for small x but becomes nearly linear for large x. Which of the following statements is best supported?",
       choices: [
         "A transformation of an exponential function can model the data.",
         "The data cannot be modeled by any exponential function.",
         "A linear model is appropriate, because the plot becomes linear.",
-        "The semi-log plot must be wrong, because exponential data are always linear on it.",
+        "The semi-log plot must be incorrect, because exponential data are always linear on it.",
       ],
       correctAnswer: 0,
       explanation:

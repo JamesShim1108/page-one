@@ -10,7 +10,10 @@ export const bank = build("2.15", [
       ["It gives them only one place to go.", "It gives them several."],
       ["It gives them more places to try.", null],
       ["It guarantees that they will succeed.", "Nothing guarantees success."],
-      ["It lets them vote on each regulation.", "People do not vote on regulations."],
+      [
+        "It allows them to vote on each regulation.",
+        "People do not vote on regulations.",
+      ],
     ],
     "C",
     "Each branch is an access point.",
@@ -28,7 +31,7 @@ export const bank = build("2.15", [
       ["By striking down rules that go beyond the law", null],
     ],
     "A",
-    "Courts decide whether an agency has stayed within its power.",
+    "Courts decide whether an agency has remained within its power.",
     "What do courts do in general?",
   ),
   question(
@@ -43,14 +46,14 @@ export const bank = build("2.15", [
       ["It removes the courts from it.", "Courts can block policies."],
     ],
     "B",
-    "Several groups have to agree before anything happens.",
+    "Several groups must agree before anything occurs.",
     "Think of each branch as a lock.",
   ),
   question(
     "access",
     1,
     "medium",
-    "A group fails to get a bill on clean rivers through Congress. Which is the best use of another access point?",
+    "A group’s bill on clean rivers fails to pass Congress. Which is the best use of another access point?",
     [
       ["Wait 10 years for a new census", "This would not change the policy."],
       ["Ask the House to overrule the Senate", "One chamber cannot overrule the other."],
@@ -62,7 +65,7 @@ export const bank = build("2.15", [
     ],
     "D",
     "Agencies have discretion under laws that have already been passed.",
-    "Look for a body that already has the power to act.",
+    "Identify a body that already has the power to act.",
   ),
   question(
     "three-watchers",
@@ -104,7 +107,7 @@ export const bank = build("2.15", [
     "slow",
     5,
     "hard",
-    "Which claim could be supported with both Federalist No. 51 and an example of gridlock?",
+    "Which of the following claims could be supported with both Federalist No. 51 and an example of gridlock?",
     [
       ["Shared powers prevent hasty laws but can also block needed ones.", null],
       [
@@ -122,7 +125,7 @@ export const bank = build("2.15", [
     ],
     "C",
     "Madison explains the benefit of checks, and gridlock shows the cost.",
-    "The claim has to have room for a benefit and a cost.",
+    "The claim must have room for a benefit and a cost.",
   ),
   question(
     "three-watchers",
@@ -149,6 +152,6 @@ export const bank = build("2.15", [
     ],
     "D",
     "All three branches act on the same rule, and they do not want the same thing.",
-    "Look for more than one branch and a conflict.",
+    "Identify more than one branch and a conflict.",
   ),
 ]);

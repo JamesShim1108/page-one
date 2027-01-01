@@ -24,7 +24,7 @@ export const bank = build("2.6", [
     [
       ["3√x", "The exponent 1/2 must also decrease to −1/2."],
       ["6/√x", "The factor 1/2 is missing."],
-      ["1/(2√x)", "The coefficient 6 stays in the product."],
+      ["1/(2√x)", "The coefficient 6 remains in the product."],
       ["3/√x", null],
     ],
     "B",
@@ -88,14 +88,14 @@ export const bank = build("2.6", [
     "hard",
     "Which equation describes the line tangent to y = 2x³ − x² + 4 at x = 1?",
     [
-      ["y = 4x + 5", "5 is the height at x = 1 and not the y-intercept, which is 1."],
+      ["y = 4x + 5", "5 is the height at x = 1 rather than the y-intercept, which is 1."],
       ["y = 5x", "This line passes through (1, 5), but its slope should be 4."],
-      ["y = 6x − 1", "The slope is 6 − 2 = 4. The −x² term was left out."],
+      ["y = 6x − 1", "The slope is 6 − 2 = 4. The −x² term was omitted."],
       ["y − 5 = 4(x − 1)", null],
     ],
     "A",
     "y(1) = 5 and y′(1) = 6 − 2 = 4. In point-slope form, the line is y − 5 = 4(x − 1).",
-    "Start from point-slope form, so that the point goes in the right place.",
+    "Start from point-slope form, so that the point is substituted correctly.",
   ),
   question(
     "term-by-term",
@@ -128,6 +128,6 @@ export const bank = build("2.6", [
     ],
     "D",
     "f(1) = a + b = 5 and f′(1) = 2a + b = 8. Subtracting gives a = 3, so b = 2.",
-    "Both conditions have to hold. Check the slope as well as the height.",
+    "Both conditions must hold. Check the slope as well as the height.",
   ),
 ]);

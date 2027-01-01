@@ -57,7 +57,7 @@ export const bank = build("7.3", [
     "lid",
     2,
     "medium",
-    "On which day was there an inversion, and how can you tell?",
+    "On which day was there an inversion, and what evidence supports this conclusion?",
     [
       ["Tuesday, because the air at 400 m was warmer than at the ground", null],
       [
@@ -75,14 +75,14 @@ export const bank = build("7.3", [
     ],
     "B",
     "On Tuesday, the air went from 2°C at the ground to 9°C at 400 m. On Monday, it cooled steadily with height.",
-    "Look for a place where it gets warmer as you go up.",
+    "Identify a place where it becomes warmer as you go up.",
     heights,
   ),
   question(
     "lid",
     5,
     "medium",
-    "A factory in the valley released the same amount of smoke on both days. What would you expect at the ground on Tuesday?",
+    "A factory in the valley released the same amount of smoke on both days. What conditions are expected at ground level on Tuesday?",
     [
       ["Less smoke than on Monday", "The warm layer keeps smoke from rising."],
       [
@@ -93,7 +93,7 @@ export const bank = build("7.3", [
       ["No smoke at all", "The factory was running."],
     ],
     "A",
-    "The smoke stayed under the warm layer at about 400 m.",
+    "The smoke remained under the warm layer at about 400 m.",
     "Could the smoke rise on Tuesday?",
     heights,
   ),
@@ -127,7 +127,7 @@ export const bank = build("7.3", [
       ["A stormy night with heavy rain", "Storms mix the air."],
     ],
     "C",
-    "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air stays in place.",
+    "With no clouds, the ground loses heat quickly and cools the air next to it. With no wind, that air remains in place.",
     "When does the ground cool fastest?",
   ),
   question(

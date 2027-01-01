@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Learn what holds atoms together, draw molecules and solids, and use their shapes to explain how substances behave.",
+    "Examine chemical bonding, model molecules and solids, and use molecular geometry to explain the properties of substances.",
   quizzes: [
     {
       id: "chem-2-practice",

@@ -25,7 +25,7 @@ export const bank = build("7.1", [
     ],
     "A",
     "The word comes from Greek and means a showing or an appearing. Something that was there all along is suddenly seen.",
-    "Think of the moment when you understood a joke a day late.",
+    "Consider the moment when you understood a joke a day late.",
   ),
   question(
     "what",
@@ -71,7 +71,7 @@ export const bank = build("7.1", [
       ],
       [
         "It shows that the bazaar will be open again on the next day, when he can return.",
-        "This has nothing to do with it.",
+        "This is unrelated to it.",
       ],
       ["It lets a small coldness begin to break the picture he had in his mind.", null],
       [

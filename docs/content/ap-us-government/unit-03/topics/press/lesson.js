@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary: "The government almost never gets to stop a story before it is printed.",
+  summary:
+    "How the First Amendment protects the press, and why prior restraint is seldom permitted.",
   minutes: 6,
   learningGoals: [
     "3.4.A Explain the extent to which the Supreme Court’s interpretation of the First Amendment reflects a commitment to individual liberty.",

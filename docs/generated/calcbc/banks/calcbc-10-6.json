@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Comparison Tests for Convergence",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "This series looks a lot like one that I know. Two tests turn that feeling into a proof."
+    "summary": "How to determine convergence with the comparison test and the limit comparison test."
   },
   "framework": null,
-  "contentRevision": "c98081d83ec92264",
+  "contentRevision": "fda2d182235cfc28",
   "questions": [
     {
       "id": "calcbc-10-6-q01",
@@ -320,7 +320,7 @@
       "concept": "direct",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "Suppose that 0 ≤ aₙ ≤ bₙ for every n. Which statement must be true?",
+      "prompt": "Suppose that 0 ≤ aₙ ≤ bₙ for every n. Which of the following statements must be true?",
       "choices": [
         "If Σ aₙ converges, then Σ bₙ converges.",
         "If Σ bₙ diverges, then Σ aₙ diverges.",
@@ -380,7 +380,7 @@
       "concept": "limit",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "You want to test Σ (4n − 1)/(n³ + 2n) with the limit comparison test. Which series should you use?",
+      "prompt": "The limit comparison test is to be applied to Σ (4n − 1)/(n³ + 2n). Which series is the most appropriate comparison?",
       "choices": [
         "Σ 1/n",
         "Σ 1/n³",
@@ -393,7 +393,7 @@
         "The limit would be 0.",
         "The limit would be infinite.",
         "The terms act like 4n/n³ = 4/n², and the limit of the ratio is 4.",
-        "Keep the largest part of the bottom too."
+        "Keep the largest part of the bottom as well."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Keep the largest power on top and on the bottom.",
@@ -410,7 +410,7 @@
       "concept": "choose",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "Which statement about Σ 2ⁿ/(3ⁿ + 1) is true?",
+      "prompt": "Which of the following statements about Σ 2ⁿ/(3ⁿ + 1) is true?",
       "choices": [
         "It diverges, because 2ⁿ grows without limit.",
         "It diverges by comparison with Σ (2/3)ⁿ.",
@@ -440,7 +440,7 @@
       "concept": "direct",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "A student writes, “1/(n + 5) < 1/n and Σ 1/n diverges, so Σ 1/(n + 5) diverges.” What is wrong?",
+      "prompt": "A student writes, “1/(n + 5) < 1/n and Σ 1/n diverges, so Σ 1/(n + 5) diverges.” What is the error?",
       "choices": [
         "The inequality is false.",
         "The reason is not valid. Smaller terms prove nothing.",
@@ -500,7 +500,7 @@
       "concept": "limit",
       "difficulty": "hard",
       "skill": "procedures",
-      "prompt": "Which statement about Σ sin(1/n) is true?",
+      "prompt": "Which of the following statements about Σ sin(1/n) is true?",
       "choices": [
         "It diverges by limit comparison with Σ 1/n.",
         "It converges by limit comparison with Σ 1/n².",

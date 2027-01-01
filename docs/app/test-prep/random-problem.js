@@ -118,7 +118,7 @@ export function filterBar(test, items, filters) {
 
 export function randomTally(results) {
   if (!results.length)
-    return `<p class="tp-tally">Tap an answer to see right away if it is correct, and why.</p>`;
+    return `<p class="tp-tally">Select an answer to see immediately whether it is correct and why.</p>`;
   const right = results.filter(Boolean).length;
   const streak = streakOf(results);
   return `<p class="tp-tally" aria-live="polite"><span><strong>${right}</strong> of ${results.length} correct</span>${streak > 1 ? `<span class="tp-streak"><strong>${streak}</strong> in a row</span>` : ""}</p>`;

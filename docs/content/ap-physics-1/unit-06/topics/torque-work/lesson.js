@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("6.2", {
-  summary: "A force does work over a distance. A torque does work over an angle.",
+  summary: "How torque transfers energy into or out of a rotating system.",
   minutes: 5,
   learningGoals: [
     "6.2.A Describe the work done on a rigid system by a torque or a set of torques.",

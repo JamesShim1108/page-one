@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "description": "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
     "quizzes": [
       {
         "id": "phys1-7-practice",
@@ -161,7 +161,7 @@
       "title": "Defining Simple Harmonic Motion (SHM)",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+      "summary": "How a restoring force produces simple harmonic motion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "Representing and Analyzing SHM",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Three graphs of one motion: where the first is at its peak, the second is at zero, and the third is at its lowest."
+    "summary": "How to represent simple harmonic motion with graphs and equations."
   },
   "framework": null,
-  "contentRevision": "a58233c9a5f905bb",
+  "contentRevision": "11130c9a8b517b54",
   "questions": [
     {
       "id": "phys1-7-3-q01",
@@ -285,7 +285,7 @@
         "The velocity is the slope. At 1.5 s the graph crosses zero with its steepest upward slope."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for the steepest upward slope.",
+      "distinguisher": "Identify the steepest upward slope.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -401,7 +401,7 @@
       "concept": "position",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A block is let go from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
+      "prompt": "A block is released from rest at x = +5 cm at t = 0. Its frequency is 2 Hz. Which equation gives its position in cm, with t in seconds?",
       "choices": [
         "x = 5 sin(4πt)",
         "x = 5 cos(2t)",
@@ -412,7 +412,7 @@
       "explanation": "x = A cos(2πft), with A = 5 and 2πf = 4π.",
       "choiceExplanations": [
         "The sine starts at zero. This block starts at its farthest point.",
-        "This leaves out the 2π.",
+        "This omits the 2π.",
         "x = A cos(2πft), with A = 5 and 2πf = 4π.",
         "The amplitude is 5 cm, not the full width."
       ],
@@ -447,7 +447,7 @@
         "It moves 3 cm four times: to the middle, to the other end, to the middle, and back."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Follow the object, and add up each part.",
+      "distinguisher": "Follow the object, and add each part.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -504,7 +504,7 @@
         "The period does not depend on the amplitude.",
         "The peaks show the amplitude, so they are higher.",
         "The amplitude changes the height. The period is still 2π√(m/k).",
-        "The distance between the peaks is the period, which stays the same."
+        "The distance between the peaks is the period, which remains the same."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which feature of the graph shows the period?",

@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("10.8", {
-  summary: "Factorials? Powers of n? Ask how each term compares with the one before it.",
+  summary: "How to determine convergence with the ratio test.",
   minutes: 7,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea:

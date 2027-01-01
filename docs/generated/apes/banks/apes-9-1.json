@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "Stratospheric Ozone Depletion",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+    "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
   },
   "framework": null,
-  "contentRevision": "477b4ca59061d19c",
+  "contentRevision": "e889376c731135ad",
   "questions": [
     {
       "id": "apes-9-1-q01",
@@ -371,7 +371,7 @@
       "concept": "shield",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "What do the data show?",
+      "prompt": "What do the data demonstrate?",
       "choices": [
         "Regions with more ozone have more skin cancer.",
         "UV at the ground does not depend on ozone.",
@@ -507,7 +507,7 @@
       "concept": "shield",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "A student says, “The hole in the ozone layer lets in heat, and this causes global warming.” What is wrong?",
+      "prompt": "A student says, “The hole in the ozone layer lets in heat, and this causes global warming.” What is the error?",
       "choices": [
         "The ozone layer has never had a hole.",
         "Global warming is caused by less sunlight.",
@@ -545,15 +545,15 @@
         "People who live near noisy airports"
       ],
       "correctAnswer": 0,
-      "explanation": "They get the most UV light and have the highest risk of skin cancer.",
+      "explanation": "They receive the most UV light and have the highest risk of skin cancer.",
       "choiceExplanations": [
-        "They get the most UV light and have the highest risk of skin cancer.",
+        "They receive the most UV light and have the highest risk of skin cancer.",
         "UV light does not reach them.",
-        "They get little sunlight at work.",
-        "Noise has nothing to do with ozone."
+        "They receive little sunlight at work.",
+        "Noise is unrelated to ozone."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Who gets the most ultraviolet light?",
+      "distinguisher": "Who receives the most ultraviolet light?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

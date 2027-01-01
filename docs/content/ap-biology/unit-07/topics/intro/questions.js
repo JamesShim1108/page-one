@@ -22,7 +22,7 @@ export const bank = build("7.1", [
     "recipe",
     1,
     "easy",
-    "Which of these must be present in a population before natural selection can act?",
+    "Which of the following must be present in a population before natural selection can act?",
     [
       ["A need for the population to change", "Needing a trait does not produce it."],
       ["Differences that can be inherited", null],
@@ -67,7 +67,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "More young are born than resources can support. Those with helpful traits are more likely to live and reproduce.",
-    "Think about food and space. Is there enough for everyone?",
+    "Consider food and space. Is there enough for everyone?",
   ),
   question(
     "change",
@@ -101,7 +101,7 @@ export const bank = build("7.1", [
     [
       [
         "Brown, because the most brown lizards survived",
-        "Look at how many young each group left.",
+        "Consider how many young each group left.",
       ],
       [
         "Gray, because gray lizards lived the longest",
@@ -119,7 +119,7 @@ export const bank = build("7.1", [
     "change",
     6,
     "medium",
-    "If conditions stay the same, what will probably happen over many generations?",
+    "If conditions remain the same, what will probably happen over many generations?",
     [
       ["Each brown lizard will slowly turn green.", "Individuals do not evolve."],
       ["A larger share of the population will be green.", null],
@@ -141,7 +141,7 @@ export const bank = build("7.1", [
     "change",
     1,
     "medium",
-    "In a wet year, birds with small beaks survive best. In a dry year, birds with large beaks do. What does this show?",
+    "In a wet year, birds with small beaks survive best. In a dry year, birds with large beaks do. What does this demonstrate?",
     [
       ["The birds choose which beak to grow.", "Beaks do not change by choice."],
       [
@@ -162,7 +162,7 @@ export const bank = build("7.1", [
     "recipe",
     3,
     "hard",
-    "A scientist wants to know whether natural selection could change the size of a beetle’s horns. What should she find out first?",
+    "A scientist wants to know whether natural selection could change the size of a beetle’s horns. What should she determine first?",
     [
       ["Whether parents with large horns have young with large horns", null],
       [
@@ -180,7 +180,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "Selection leads to evolution only if the trait can be inherited.",
-    "There has to be variation, and it has to be what?",
+    "There must be variation, and it must be what?",
   ),
   question(
     "fitness",
@@ -218,7 +218,7 @@ export const bank = build("7.1", [
       ["About the same", null],
     ],
     "B",
-    "The differences came from the soil and not from genes, so choosing the tall plants does not change what is passed on.",
+    "The differences came from the soil rather than from genes, so choosing the tall plants does not change what is passed on.",
     "Was the difference between tall and short in the genes?",
   ),
 ]);

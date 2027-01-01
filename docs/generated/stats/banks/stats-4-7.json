@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -300,10 +300,10 @@
     "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How much longer? How much heavier? An interval for a difference answers with a range."
+    "summary": "How to construct a confidence interval for a difference in means."
   },
   "framework": null,
-  "contentRevision": "cb1e6f4b7ec39107",
+  "contentRevision": "a9ad2599880406e9",
   "questions": [
     {
       "id": "stats-4-7-q01",
@@ -441,8 +441,8 @@
       "correctAnswer": 3,
       "explanation": "8 ± 1.99(3) = 8 ± 5.97, or about (2.0, 14.0).",
       "choiceExplanations": [
-        "This leaves out the critical value.",
-        "This leaves out the standard error.",
+        "This omits the critical value.",
+        "This omits the standard error.",
         "This uses 1.96 in place of t*.",
         "8 ± 1.99(3) = 8 ± 5.97, or about (2.0, 14.0)."
       ],
@@ -493,9 +493,9 @@
       "skill": "collect-data",
       "prompt": "Which study calls for a two-sample t-interval and not a paired one?",
       "choices": [
-        "40 people drive the same car with two kinds of gas",
+        "40 people drive the same car with two types of gas",
         "The left and right eyes of 25 patients get different drops",
-        "80 cars are assigned at random to two kinds of gas",
+        "80 cars are assigned at random to two types of gas",
         "30 stores are measured before and after a sale"
       ],
       "correctAnswer": 2,
@@ -537,7 +537,7 @@
         "Both are centered on x̄₁ − x̄₂."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What happens to t* when df goes down?",
+      "distinguisher": "What happens to t* when df decreases?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

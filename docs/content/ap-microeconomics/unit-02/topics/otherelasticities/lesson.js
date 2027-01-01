@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary: "Two more fractions, and this time the sign is the answer.",
+  summary: "How to calculate and interpret income elasticity and cross-price elasticity.",
   minutes: 7,
   learningGoals: [
     "MKT-3.E Define and calculate income elasticity and cross-price elasticity, and use them to name the relationship between goods.",

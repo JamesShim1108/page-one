@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary:
-    "One motion can be a story, a row of dots, a graph, or an equation. Learn to go from any one to any other.",
+  summary: "How to represent motion with descriptions, diagrams, graphs, and equations.",
   minutes: 12,
   learningGoals: [
     "1.3.A Describe an object’s position, velocity, and acceleration with diagrams, graphs, and equations.",

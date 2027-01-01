@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "A loan at 7% may cost you 7%, or 2%, or nothing. It depends on inflation.",
+  summary: "How to distinguish nominal interest rates from real interest rates.",
   minutes: 7,
   learningGoals: [
     "MEA-3.B Define nominal and real interest rates, explain how they are related to expected inflation, and calculate them.",

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -364,14 +364,14 @@
         "field": "c",
         "label": "(c) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that f″ changes from negative to positive at x = 2."
+        "guidance": "Earn the point for stating that f″ changes from negative to positive at x = 2."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Conditions",
         "points": 1,
-        "guidance": "Earn the point for saying that f is continuous on [0, 3] and differentiable on (0, 3), because it is a polynomial."
+        "guidance": "Earn the point for stating that f is continuous on [0, 3] and differentiable on (0, 3), because it is a polynomial."
       },
       {
         "id": "d-p2",
@@ -387,7 +387,7 @@
       "Leaving the endpoints out of part (b), which gives 6 as the absolute maximum value.",
       "Justifying part (c) with “f″(2) = 0” alone.",
       "Including c = 3 in part (d). The theorem’s number is inside the open interval.",
-      "Saying in part (d) that the theorem applies without naming its conditions."
+      "Stating in part (d) that the theorem applies without naming its conditions."
     ],
     "title": "One function, from end to end",
     "headline": "Find and justify extrema and a point of inflection, and use a theorem.",

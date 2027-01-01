@@ -55,7 +55,7 @@ export const bank = build("6.5", [
       ["Combustion → steam → turbine → generator", null],
       [
         "Combustion → generator → turbine → steam",
-        "The steam has to come before the turbine.",
+        "The steam must come before the turbine.",
       ],
       [
         "Steam → combustion → generator → turbine",
@@ -76,7 +76,7 @@ export const bank = build("6.5", [
       ["Digging a large open pit to reach coal", "This is surface mining."],
       ["Separating crude oil into gasoline and diesel", "This is refining."],
       ["Cracking rock with fluid at high pressure to release gas", null],
-      ["Cooling steam with water from a river", "This happens in a condenser."],
+      ["Cooling steam with water from a river", "This occurs in a condenser."],
     ],
     "A",
     "Water, sand, and chemicals are pumped into shale, which cracks and lets gas or oil flow out.",
@@ -101,7 +101,7 @@ export const bank = build("6.5", [
     "costs",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       [
         "Coal releases less CO₂ than natural gas.",
@@ -148,7 +148,7 @@ export const bank = build("6.5", [
       ["Build a taller chimney", "This spreads smoke and does not cool the water."],
       [
         "Burn coal that has less sulfur in it",
-        "This would reduce acid rain and not heat.",
+        "This would reduce acid rain rather than heat.",
       ],
       [
         "Add fertilizer to the river",
@@ -157,6 +157,6 @@ export const bank = build("6.5", [
     ],
     "C",
     "The harm is thermal pollution, because warm water holds less oxygen. The water must lose its heat first.",
-    "Which kind of pollution is this?",
+    "Which type of pollution is this?",
   ),
 ]);

@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.8", {
   summary:
-    "The water had almost no DDT in it. The gulls had more than a million times as much.",
+    "How persistent substances accumulate in organisms and increase in concentration through a food chain.",
   minutes: 7,
   learningGoals: [
     "STB-3.I Describe bioaccumulation and biomagnification.",

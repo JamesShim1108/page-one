@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -404,7 +404,7 @@
       }
     ],
     "modelResponse": "(a) f′(x) = (1/2)(x² + 2)^(1/2)(2x) = x√(x² + 2). Then 1 + (f′(x))² = 1 + x⁴ + 2x² = (x² + 1)². The length is ∫[0, 3] (x² + 1) dx = 9 + 3 = 12.\n\n(b) Volume = lim(b→∞) π ∫[0, b] 1/(x + 1)² dx = lim(b→∞) π(−1/(b + 1) + 1) = π.\n\n(c) The length is ∫[0, x] √(1 + (g′(t))²) dt = 5x/4. Differentiating both sides gives √(1 + (g′(x))²) = 5/4, so (g′(x))² = 25/16 − 1 = 9/16. Since g is decreasing, g′(x) = −3/4. With g(0) = 1, g(x) = 1 − 3x/4.",
-    "alternateModel": "In (c), you can also say that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
+    "alternateModel": "In (c), you can also state that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
     "commonErrors": [
       "Squaring f in place of f′ in part (a).",
       "Using infinity as if it were a number in part (b). Write a limit.",
@@ -412,7 +412,7 @@
       "Stopping at g′ in part (c)."
     ],
     "title": "A curve, a horn, and a line",
-    "headline": "Find a length, a volume that goes on forever, and a function from its length.",
+    "headline": "Find an arc length, the volume of an unbounded solid, and a function from its arc length.",
     "prompt": "The three parts of this question are about different functions. Show the work that leads to each answer."
   }
 }

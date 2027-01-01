@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.4", {
-  summary:
-    "Mix an acid and a base, and first ask what is left when the reaction is over.",
+  summary: "How to determine the pH and composition of a mixture of acids and bases.",
   minutes: 9,
   learningGoals: [
     "8.4.A Explain the relationship among the concentrations of major species in a mixture of weak and strong acids and bases.",

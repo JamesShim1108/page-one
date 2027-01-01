@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.9", {
   summary:
-    "What divided power does to real policy: more doors, more delays, more variety.",
+    "How federalism affects the making of policy and creates multiple points of access.",
   minutes: 6,
   learningGoals: [
     "1.9.A Explain how the distribution of powers among three federal branches and between national and state governments impacts policymaking.",

@@ -29,7 +29,7 @@ export const bank = build("1.11", [
       ["Energy moves from the rabbit to the clover.", "This reverses the arrow."],
       [
         "The rabbit helps the clover to grow.",
-        "The arrow shows feeding and not a benefit.",
+        "The arrow shows feeding rather than a benefit.",
       ],
     ],
     "C",
@@ -48,12 +48,12 @@ export const bank = build("1.11", [
       ],
       [
         "Fire dries out a forest, and drier trees burn more easily.",
-        "The change increases itself, so this is positive feedback too.",
+        "The change increases itself, so this is positive feedback as well.",
       ],
       ["Mice increase, owls increase, and then mice decrease.", null],
       [
         "An oil spill kills birds, and people clean the beach.",
-        "This is a disaster and a response, and not a feedback loop within the ecosystem.",
+        "This is a disaster and a response, not a feedback loop within the ecosystem.",
       ],
     ],
     "A",
@@ -118,7 +118,7 @@ export const bank = build("1.11", [
       ],
       [
         "Wolves compete with elk for willows → both decrease",
-        "Wolves are predators of elk and not competitors.",
+        "Wolves are predators of elk rather than competitors.",
       ],
     ],
     "C",
@@ -129,7 +129,7 @@ export const bank = build("1.11", [
     "chains-and-webs",
     1,
     "medium",
-    "Which statement explains why a food web with many links is often more stable than one with few?",
+    "Which of the following statements explains why a food web with many links is often more stable than one with few?",
     [
       [
         "Energy is recycled in a web with many links.",
@@ -153,11 +153,11 @@ export const bank = build("1.11", [
     "feedback-loops",
     1,
     "hard",
-    "As Arctic tundra warms, permafrost thaws and releases methane, a greenhouse gas that causes more warming. Which statement is correct?",
+    "As Arctic tundra warms, permafrost thaws and releases methane, a greenhouse gas that causes more warming. Which of the following statements is correct?",
     [
       [
         "This is negative feedback, because it harms the environment.",
-        "“Negative” describes a change that is reduced, and not a change that is bad.",
+        "“Negative” describes a change that is reduced, not a change that is bad.",
       ],
       [
         "This is negative feedback, because the area of permafrost shrinks.",
@@ -171,7 +171,7 @@ export const bank = build("1.11", [
     ],
     "A",
     "The result adds to the original change, so the loop is positive.",
-    "Judge the loop by its effect on the first change and not by whether it is good or bad.",
+    "Judge the loop by its effect on the first change rather than by whether it is good or bad.",
   ),
   question(
     "ripple-effects",

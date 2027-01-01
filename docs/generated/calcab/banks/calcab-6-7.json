@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.",
     "quizzes": [
       {
         "id": "calcab-6-practice",
@@ -201,7 +201,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -232,10 +232,10 @@
     "title": "The Fundamental Theorem of Calculus and Definite Integrals",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "How to find an exact integral by subtracting two values of an antiderivative."
+    "summary": "How to evaluate a definite integral with an antiderivative."
   },
   "framework": null,
-  "contentRevision": "3fdbac7a7863df6e",
+  "contentRevision": "c9940088913aa1fc",
   "questions": [
     {
       "id": "calcab-6-7-q01",
@@ -341,12 +341,12 @@
         "4"
       ],
       "correctAnswer": 2,
-      "explanation": "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). So the integral is 2(2) − 2(1) = 2.",
+      "explanation": "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). Therefore, the integral is 2(2) − 2(1) = 2.",
       "choiceExplanations": [
         "This is 1/√4 − 1/√1, a difference of values of f.",
         "This uses √x as the antiderivative. Its derivative is 1/(2√x).",
-        "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). So the integral is 2(2) − 2(1) = 2.",
-        "This is the value at 4. The value at 1 has to be subtracted."
+        "1/√x = x^(−1/2), and an antiderivative is 2x^(1/2). Therefore, the integral is 2(2) − 2(1) = 2.",
+        "This is the value at 4. The value at 1 must be subtracted."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Dividing by the new exponent, 1/2, multiplies by 2.",
@@ -376,7 +376,7 @@
         "ln(e²) is 2, not 1.",
         "An antiderivative is 3 ln x, and 3 ln(e²) − 3 ln 1 = 3 · 2 − 0 = 6.",
         "This treats 3/x as if it were the constant 3.",
-        "This leaves out the constant factor 3."
+        "This omits the constant factor 3."
       ],
       "nearMissIndex": 0,
       "distinguisher": "ln and e undo each other, which leaves the exponent.",
@@ -409,7 +409,7 @@
         "1/x² has a vertical asymptote at x = 0, which is inside [−1, 1], so the theorem does not apply."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The same function can be fine on one interval and not on another. Check the interval.",
+      "distinguisher": "The theorem may apply to a function on one interval but not on another. Check the interval.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -465,7 +465,7 @@
       "choiceExplanations": [
         "∫[0, 1] 2x dx = 1. ∫[1, 2] (3x² − 1) dx = (8 − 2) − (1 − 1) = 6. The total is 7.",
         "This is only the part from 1 to 2.",
-        "This uses 2x on the whole interval.",
+        "This uses 2x on the entire interval.",
         "This is only the part from 0 to 1."
       ],
       "nearMissIndex": 1,

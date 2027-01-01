@@ -41,7 +41,7 @@ export const bank = build("4.8", [
     "Which policy gives more weight to social order than to individual liberty?",
     [
       [
-        "A law that lets people record the police in public",
+        "A law that allows people to record the police in public",
         "This protects a freedom to speak and record.",
       ],
       ["A rule that police need a warrant to enter a home", "This favors liberty."],
@@ -94,7 +94,7 @@ export const bank = build("4.8", [
     "liberty-order",
     1,
     "medium",
-    "After 2001, Congress expanded the power to collect phone records. In 2015, it limited that power. What does this best show?",
+    "After 2001, Congress expanded the power to collect phone records. In 2015, it limited that power. What does this best demonstrate?",
     [
       [
         "Congress may never change a law that protects the nation.",
@@ -109,7 +109,7 @@ export const bank = build("4.8", [
     ],
     "C",
     "As fear faded and concern about privacy grew, policy moved back toward liberty.",
-    "Look for a choice that explains both dates.",
+    "Identify a choice that explains both dates.",
   ),
   question(
     "who-shows-up",
@@ -119,21 +119,18 @@ export const bank = build("4.8", [
     [
       ["Individualism", null],
       ["Equality of outcome", "The law did not aim at equal incomes."],
-      [
-        "The invisible hand",
-        "The law was about public aid, and not about how markets work.",
-      ],
+      ["The invisible hand", "The law was about public aid, not about how markets work."],
       ["Popular sovereignty", "This is the idea that power comes from the people."],
     ],
     "B",
     "It rested on the view that people who can work should support themselves.",
-    "Think of the value that stresses self-reliance.",
+    "Consider the value that stresses self-reliance.",
   ),
   question(
     "liberty-order",
     1,
     "hard",
-    "A lawmaker opposes a ban on a type of rifle but supports longer sentences for selling drugs. Which statement is most accurate?",
+    "A lawmaker opposes a ban on a type of rifle but supports longer sentences for selling drugs. Which of the following statements is most accurate?",
     [
       ["He favors order on both issues.", "He rejects a limit on guns."],
       [

@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.7", {
-  summary:
-    "Does the capital decide, or do the regions? You can often see the answer on a railway map.",
+  summary: "How unitary and federal states distribute power.",
   minutes: 6,
   learningGoals: [
     "IMP-4.C Define federal and unitary states.",

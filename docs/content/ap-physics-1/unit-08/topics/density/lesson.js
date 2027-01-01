@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.1", {
-  summary:
-    "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them.",
+  summary: "How density describes a fluid, and how fluids differ from solids.",
   minutes: 5,
   learningGoals: ["8.1.A Describe the properties of a fluid."],
   bigIdea: "For a fluid, density does the job that mass does for a block.",

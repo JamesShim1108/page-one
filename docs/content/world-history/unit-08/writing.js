@@ -154,7 +154,7 @@ export const writingQuizzes = [
     commonErrors: [
       "Describing independence movements without ranking their importance against other causes.",
       "Treating all regions as if decolonization happened in the same way.",
-      "Naming the Cold War without saying how it changed what colonial powers or movements could do.",
+      "Naming the Cold War without explaining how it changed what colonial powers or movements could do.",
       "Using events after 1975 as the main evidence.",
     ],
   }),

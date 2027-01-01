@@ -29,7 +29,7 @@ export const bank = build("3.7", [
       ["The average number of children per woman", null],
       [
         "The percent of women who have children",
-        "TFR is an average number and not a percent.",
+        "TFR is an average number rather than a percent.",
       ],
       [
         "Babies who die in their first year",
@@ -74,7 +74,7 @@ export const bank = build("3.7", [
       ],
     ],
     "D",
-    "The extra 0.1 makes up for children who do not live to have children of their own.",
+    "The extra 0.1 compensates for children who do not live to have children of their own.",
     "Two children replace two parents only if both of the children grow up.",
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("3.7", [
       ],
       [
         "It raises TFR, because fewer babies die.",
-        "This describes infant mortality and not the age of the mother.",
+        "This describes infant mortality rather than the age of the mother.",
       ],
     ],
     "C",
@@ -127,7 +127,7 @@ export const bank = build("3.7", [
     "what-changes-it",
     1,
     "medium",
-    "In many countries, TFR falls some years after infant mortality falls. Which explanation is best?",
+    "In many countries, TFR falls some years after infant mortality falls. Which explanation is most accurate?",
     [
       [
         "Fewer babies are born because fewer women survive.",
@@ -166,7 +166,7 @@ export const bank = build("3.7", [
     ],
     "B",
     "Education delays the first birth, and clinics offer family planning and help babies survive.",
-    "Look for education, health care, and family planning together.",
+    "Identify education, health care, and family planning together.",
   ),
   question(
     "tfr",
@@ -182,7 +182,7 @@ export const bank = build("3.7", [
       ["Immigration, and a large group of young adults", null],
       [
         "Late marriage and widespread family planning",
-        "These help to explain a low TFR and not growth.",
+        "These help to explain a low TFR rather than growth.",
       ],
     ],
     "B",

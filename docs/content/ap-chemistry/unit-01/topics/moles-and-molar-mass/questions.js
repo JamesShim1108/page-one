@@ -20,7 +20,7 @@ export const bank = build("1.1", [
     "counting-by-weighing",
     1,
     "easy",
-    "Which statement about one mole of iron and one mole of silver is correct?",
+    "Which of the following statements about one mole of iron and one mole of silver is correct?",
     [
       ["They have the same mass.", "Iron is 55.85 g/mol, and silver is 107.87 g/mol."],
       [
@@ -35,7 +35,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "A mole of any element contains 6.022 × 10²³ atoms.",
-    "A mole fixes a number of particles and not a mass.",
+    "A mole fixes a number of particles rather than a mass.",
   ),
   question(
     "road-map",
@@ -65,7 +65,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "0.50 mol has 3.0 × 10²³ molecules. Each has 3 hydrogen atoms, for a total of 9.0 × 10²³.",
-    "Read carefully: atoms of hydrogen, and not molecules of ammonia.",
+    "Read carefully: atoms of hydrogen, not molecules of ammonia.",
   ),
   question(
     "check-the-size",
@@ -110,7 +110,7 @@ export const bank = build("1.1", [
     "A student claims that 10 g of hydrogen gas, H₂, has about as many molecules as 10 g of oxygen gas, O₂, because the masses are equal. Which is the best response?",
     [
       [
-        "The claim is wrong, because H₂ has about 16 times as many molecules as O₂ in equal masses.",
+        "The claim is incorrect, because H₂ has about 16 times as many molecules as O₂ in equal masses.",
         null,
       ],
       [
@@ -118,7 +118,7 @@ export const bank = build("1.1", [
         "Equal numbers of moles do, but equal masses do not.",
       ],
       [
-        "The claim is wrong, because O₂ has about 16 times as many molecules.",
+        "The claim is incorrect, because O₂ has about 16 times as many molecules.",
         "Oxygen molecules are heavier, so there are fewer of them.",
       ],
       [

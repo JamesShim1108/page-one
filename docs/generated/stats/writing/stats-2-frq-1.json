@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -322,7 +322,7 @@
           {
             "topicId": "stats-2-2",
             "sectionId": "three-kinds",
-            "label": "Three kinds of relative frequency"
+            "label": "Three types of relative frequency"
           }
         ]
       },
@@ -450,7 +450,7 @@
         "field": "c",
         "label": "(c) Conclusion",
         "points": 1,
-        "guidance": "Earn the point for saying that the events are not independent, because the values differ."
+        "guidance": "Earn the point for stating that the events are not independent, because the values differ."
       },
       {
         "id": "d1-p1",
@@ -474,16 +474,16 @@
         "guidance": "Earn the point for naming a possible variable in context, such as a job or stress that keeps students up late."
       }
     ],
-    "modelResponse": "(a) (i) P(streams and not rested) = 112/400 = 0.28.\n\n(a) (ii) P(streams or not rested) = 160/400 + 184/400 − 112/400 = 232/400 = 0.58.\n\n(b) P(rested | streams) = 48/160 = 0.30.\n\n(c) P(rested) = 216/400 = 0.54, and P(rested | streams) = 0.30. These are not equal, so the events are not independent. Students in the sample who stream after midnight are less likely to be rested.\n\n(d) (i) No. There are 48 students who stream after midnight and are rested. The joint probability is 48/400 = 0.12, which is not 0.\n\n(d) (ii) No. This was an observational study, and nobody was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
+    "modelResponse": "(a) (i) P(streams and not rested) = 112/400 = 0.28.\n\n(a) (ii) P(streams or not rested) = 160/400 + 184/400 − 112/400 = 232/400 = 0.58.\n\n(b) P(rested | streams) = 48/160 = 0.30.\n\n(c) P(rested) = 216/400 = 0.54, and P(rested | streams) = 0.30. These are not equal, so the events are not independent. Students in the sample who stream after midnight are less likely to be rested.\n\n(d) (i) No. There are 48 students who stream after midnight and are rested. The joint probability is 48/400 = 0.12, which is not 0.\n\n(d) (ii) No. This was an observational study, and no one was assigned to stream or not. A confounding variable could explain the association. For example, students who work late may stream shows after they get home and may be tired because of the job.",
     "alternateModel": "In (c), you can compare P(streams and rested) = 0.12 with P(streams) × P(rested) = 0.40 × 0.54 = 0.216. They are not equal, so the events are not independent.",
     "commonErrors": [
       "Adding 160 and 184 in part (a) without subtracting the 112 students who are in both groups.",
       "Dividing by 400 in part (b). “Given” means that the group is the 160 who stream.",
       "Writing “not independent” in part (c) with no numbers to compare.",
-      "Mixing up independent and mutually exclusive."
+      "Confusing independent and mutually exclusive."
     ],
     "title": "Streaming and sleep",
     "headline": "Use a two-way table to find probabilities and to test for independence.",
-    "prompt": "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are made up for practice.)"
+    "prompt": "A researcher asked a random sample of 400 students at a large university if they stream shows after midnight on most nights and if they usually feel rested. (The data are hypothetical.)"
   }
 }

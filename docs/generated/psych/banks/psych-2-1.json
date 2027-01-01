@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -189,7 +189,7 @@
       "title": "Perception",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -212,10 +212,10 @@
     "title": "Perception",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+    "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
   },
   "framework": null,
-  "contentRevision": "3eabdf4a3c323945",
+  "contentRevision": "fdf7960114f7fc6d",
   "questions": [
     {
       "id": "psych-2-1-q01",
@@ -235,11 +235,11 @@
       "choiceExplanations": [
         "She would build each word from its letters, but the letters are not clear enough.",
         "Lena uses her knowledge of language and the meaning of the sentence to interpret unclear marks.",
-        "This is a depth cue and has nothing to do with reading.",
+        "This is a depth cue and is unrelated to reading.",
         "Nothing in the note has changed without her noticing."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what is doing the work. Here it is expectation and not sensory detail.",
+      "distinguisher": "Determine what is doing the work. Here it is expectation rather than sensory detail.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -359,7 +359,7 @@
         "This is a binocular cue and does not work in a painting."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for overlap. Size is not mentioned.",
+      "distinguisher": "Identify overlap. Size is not mentioned.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -373,7 +373,7 @@
       "concept": "constancy-and-movement",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "As a bus drives away, its image on your retina shrinks. You do not think that the bus is getting smaller. Which concept explains this?",
+      "prompt": "As a bus drives away, its image on an observer’s retina shrinks, yet the observer does not perceive the bus as becoming smaller. Which concept explains this?",
       "choices": [
         "Relative size",
         "Change blindness",
@@ -384,12 +384,12 @@
       "explanation": "Size constancy, a type of perceptual constancy, keeps the bus’s perceived size the same as its image shrinks.",
       "choiceExplanations": [
         "This cue uses size to judge distance. The question is why the bus’s size seems not to change.",
-        "You can see the bus perfectly well, and it has not been altered.",
-        "The bus is really moving.",
+        "The bus is fully visible, and it has not been altered.",
+        "The bus is actually moving.",
         "Size constancy, a type of perceptual constancy, keeps the bus’s perceived size the same as its image shrinks."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "A cue tells you how far away something is. Constancy tells you that the thing itself has not changed.",
+      "distinguisher": "A cue indicates how far away something is. Constancy indicates that the thing itself has not changed.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -403,7 +403,7 @@
       "concept": "attention",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Based on the table, which conclusion is best supported?",
+      "prompt": "Based on the table, which of the following conclusions is best supported?",
       "choices": [
         "Talking on a phone caused drivers in the simulator to notice fewer signs.",
         "Listening to music greatly reduced the number of signs that drivers noticed.",
@@ -470,7 +470,7 @@
         "This is part of the independent variable, which the researchers controlled.",
         "The table does not mention a self-report.",
         "An operational definition says exactly how a variable is measured. Here attention is measured by the number of signs noticed.",
-        "This is how the groups were formed and not how anything was measured."
+        "This is how the groups were formed rather than how anything was measured."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The groups are what the researchers changed. The count of signs is what they measured.",
@@ -527,7 +527,7 @@
         "This is sensory adaptation and does not depend on expectation."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for evidence in which the stimulus stays the same and only the expectation changes.",
+      "distinguisher": "Identify evidence in which the stimulus remains the same and only the expectation changes.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

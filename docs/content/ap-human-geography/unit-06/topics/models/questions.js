@@ -52,10 +52,10 @@ export const bank = build("6.5", [
     [
       ["Land there is expensive, so builders go up", null],
       ["People prefer to live in the shade", "This is not a reason."],
-      ["City law forbids low buildings there", "The main reason is price."],
+      ["City law forbids low buildings there", "The primary reason is price."],
       [
         "The ground there is always the hardest",
-        "Builders can adapt to many kinds of ground.",
+        "Builders can adapt to many types of ground.",
       ],
     ],
     "B",
@@ -142,7 +142,7 @@ export const bank = build("6.5", [
     "Which is the most important limitation of the Burgess model?",
     [
       ["It is based on one city in the 1920s", null],
-      ["It includes too many kinds of transport", "It includes almost none."],
+      ["It includes too many types of transport", "It includes almost none."],
       ["It was made by a person who had never seen a city", "He lived in Chicago."],
       [
         "It uses circles, which do not exist in nature",

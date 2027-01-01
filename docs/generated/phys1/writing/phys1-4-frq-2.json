@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "description": "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
     "quizzes": [
       {
         "id": "phys1-4-practice",
@@ -161,7 +161,7 @@
       "title": "Linear Momentum",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Mass times velocity. One simple product that makes crashes easy."
+      "summary": "How to calculate the linear momentum of an object or a system."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -229,7 +229,7 @@
       {
         "id": "b1",
         "label": "Part (b) (i)",
-        "prompt": "(b) (i) Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the size of the impulse on the block for each ball, in terms of m and v.",
+        "prompt": "(b) (i) Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the magnitude of the impulse on the block for each ball, in terms of m and v.",
         "required": true,
         "rows": 8,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -285,14 +285,14 @@
         "field": "a1",
         "label": "(a) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the rubber ball reverses its direction, so its velocity changes by more than that of the clay ball."
+        "guidance": "Earn the point for stating that the rubber ball reverses its direction, so its velocity changes by more than that of the clay ball."
       },
       {
         "id": "a1-p3",
         "field": "a1",
         "label": "(a) (i) Pair",
         "points": 1,
-        "guidance": "Earn the point for saying that the impulse on the block has the same size as the impulse on the ball."
+        "guidance": "Earn the point for stating that the impulse on the block has the same size as the impulse on the ball."
       },
       {
         "id": "b1-p1",
@@ -327,7 +327,7 @@
         "field": "d1",
         "label": "(d) (i) Energy",
         "points": 1,
-        "guidance": "Earn the point for saying that the collision with the clay is inelastic, so its kinetic energy turns mostly into thermal energy and not into motion of the block."
+        "guidance": "Earn the point for stating that the collision with the clay is inelastic, so its kinetic energy turns mostly into thermal energy and not into motion of the block."
       }
     ],
     "modelResponse": "(a) (i) The rubber ball. The clay ball only has to stop, more or less. The rubber ball stops and is then sent back, so its momentum changes more. The impulse of the ball on the block has the same size as the impulse of the block on the ball.\n\n(b) (i) J = Δp = m(v_f − v_i). Clay: v_f is about 0, so the size is mv. Rubber: v_f = −0.8v, so the size is m(0.8v + v) = 1.8mv.\n\n(c) (i) Yes. 1.8mv is larger than mv. The additional 0.8mv comes from sending the ball back, which is the reason given in (a).\n\n(d) (i) The collision with the clay is inelastic. Most of the kinetic energy of the clay turns into thermal energy as the clay deforms. It is not given to the block as motion.",
@@ -335,7 +335,7 @@
     "commonErrors": [
       "Subtracting 0.8v from v for the rubber ball. The velocities have opposite signs, so the sizes add.",
       "Answering (a) with an equation only. The question asks for words.",
-      "Saying that momentum is lost when the clay sticks."
+      "Stating that momentum is lost when the clay sticks."
     ],
     "title": "Which ball knocks over the block?",
     "headline": "Compare a ball that bounces with a ball that sticks.",

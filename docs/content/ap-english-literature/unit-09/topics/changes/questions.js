@@ -16,7 +16,7 @@ export const bank = build("9.4", [
     ],
     "A",
     "“'All right, then, I’ll go to hell'—and tore it up.” The most important action in the novel takes four words.",
-    "Look at the words after his decision.",
+    "Consider the words after his decision.",
     h,
   ),
   question(
@@ -115,7 +115,7 @@ export const bank = build("9.4", [
       ["He calls it wickedness, and it is the best thing that he has ever done.", null],
     ],
     "A",
-    "There are two judges here. Huck condemns himself, and the reader does not. Twain never tells us which one to believe.",
+    "There are two judges here. Huck condemns himself, and the reader does not. Twain never indicates which one to believe.",
     "What would you call it?",
     h,
   ),
@@ -140,7 +140,7 @@ export const bank = build("9.4", [
       ],
     ],
     "A",
-    "He has no word for what he is doing. “Good” has been taken, and it is on the side of the letter. So he has to call it “hell.”",
+    "He has no word for what he is doing. “Good” has been taken, and it is on the side of the letter. So he must call it “hell.”",
     "Whose rules is he breaking? Whose words is he using?",
     h,
   ),
@@ -208,7 +208,7 @@ export const bank = build("9.4", [
     [
       [
         "He tells us that he has changed, but his actions show that he is just the same as before.",
-        "It is the other way around.",
+        "It is the reverse.",
       ],
       [
         "He believes that he has failed to be good, and we can see that he has become so.",
@@ -220,11 +220,11 @@ export const bank = build("9.4", [
       ],
       [
         "He changes his name so often that he no longer knows who he is.",
-        "This is a matter of plot and not of the passage.",
+        "This is a matter of plot rather than of the passage.",
       ],
     ],
     "C",
-    "The change is in what he does and not in what he thinks. We understand him better than he understands himself, and this is why the passage hurts.",
+    "The change is in what he does rather than in what he thinks. We understand him better than he understands himself, and this is why the passage hurts.",
     "What does he think has happened? What has happened?",
     h,
   ),
@@ -252,7 +252,7 @@ export const bank = build("9.4", [
       ],
     ],
     "A",
-    "It says what the narrator leaves out, and what this makes us do.",
+    "It says what the narrator omits, and what this makes us do.",
     "Who says that Huck was right?",
     h,
   ),

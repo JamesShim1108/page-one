@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("1.6", {
   summary:
-    "How a chain of four letters stores information, and how to read it in the right direction.",
+    "How nucleotide sequence stores information, and how the directionality of nucleic acids is read.",
   minutes: 9,
   learningGoals: ["1.6.A Describe the structure and function of DNA and RNA."],
   bigIdea:

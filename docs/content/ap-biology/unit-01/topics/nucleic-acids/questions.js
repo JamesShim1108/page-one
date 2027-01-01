@@ -29,7 +29,7 @@ export const bank = build("1.6", [
     ],
     "A",
     "Every nucleotide has a five-carbon sugar, a phosphate group, and a nitrogenous base.",
-    "Look for the phosphate and the base.",
+    "Identify the phosphate and the base.",
   ),
   question(
     "direction",
@@ -59,7 +59,7 @@ export const bank = build("1.6", [
     "A nucleic acid contains ribose and uracil. What is it?",
     [
       ["DNA with two strands", "DNA has deoxyribose and thymine."],
-      ["DNA with one strand", "The sugar and the base tell you that it is not DNA."],
+      ["DNA with one strand", "The sugar and the base indicate that it is not DNA."],
       ["A polypeptide", "Polypeptides have no sugar and no bases."],
       ["RNA", null],
     ],
@@ -75,8 +75,11 @@ export const bank = build("1.6", [
     [
       ["5′-CTAAG-3′", "These bases pair, but the direction was not turned around."],
       ["5′-GAATC-3′", null],
-      ["5′-GATTC-3′", "This is the same strand and not its partner."],
-      ["5′-CUAAG-3′", "DNA has T and not U, and the direction was not turned around."],
+      ["5′-GATTC-3′", "This is the same strand rather than its partner."],
+      [
+        "5′-CUAAG-3′",
+        "DNA has T rather than U, and the direction was not turned around.",
+      ],
     ],
     "A",
     "Pairing gives 3′-CTAAG-5′. Read from the 5′ end, it is 5′-GAATC-3′.",
@@ -113,7 +116,7 @@ export const bank = build("1.6", [
       ],
       [
         "Samples 2 and 3, because their bases add up to 100%",
-        "Every sample adds up to 100%.",
+        "Every sample totals 100%.",
       ],
       ["Sample 1, because A equals T and G equals C", null],
     ],
@@ -147,7 +150,7 @@ export const bank = build("1.6", [
     "pairing",
     6,
     "hard",
-    "DNA from species X separates into single strands at a higher temperature than DNA of the same length from species Y. G–C pairs have three hydrogen bonds, and A–T pairs have two. Which claim is best supported?",
+    "DNA from species X separates into single strands at a higher temperature than DNA of the same length from species Y. G–C pairs have three hydrogen bonds, and A–T pairs have two. Which of the following claims is best supported?",
     [
       [
         "The DNA of species X has a higher share of A–T pairs.",

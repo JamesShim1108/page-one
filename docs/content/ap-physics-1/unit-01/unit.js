@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
   quizzes: [
     {
       id: "phys1-1-practice",

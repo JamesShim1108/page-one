@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "Invasive Species",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "Zebra mussels came to the Great Lakes in the tanks of ships. Nothing there was ready to eat them."
+    "summary": "How invasive species affect native ecosystems, and how they can be controlled."
   },
   "framework": null,
-  "contentRevision": "6d788d6212daa791",
+  "contentRevision": "4c8c24ba91007de2",
   "questions": [
     {
       "id": "apes-9-8-q01",
@@ -283,7 +283,7 @@
       "skill": "concept-explanation",
       "prompt": "Which traits are typical of invasive species?",
       "choices": [
-        "They eat one kind of food and breed slowly.",
+        "They eat one type of food and breed slowly.",
         "They live only in the place where they evolved.",
         "They need the care of people to survive.",
         "They are generalists that breed quickly."
@@ -297,7 +297,7 @@
         "They can use many resources, and their numbers grow fast."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of r-selected species from Unit 3.",
+      "distinguisher": "Consider r-selected species from Unit 3.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -351,7 +351,7 @@
       "correctAnswer": 2,
       "explanation": "Plankton fell by 75%, and young perch fell from 40 to 11 per net.",
       "choiceExplanations": [
-        "Mussels filter tiny food from water.",
+        "Mussels filter very small food from water.",
         "The water became clearer.",
         "Plankton fell by 75%, and young perch fell from 40 to 11 per net.",
         "Plankton fell from 12 to 3 µg/L."
@@ -480,7 +480,7 @@
       "prompt": "What is a risk of biological control?",
       "choices": [
         "It uses too much electricity.",
-        "The new species may harm native species too.",
+        "The new species may harm native species as well.",
         "It leaves chemicals in the soil.",
         "It works only in winter."
       ],
@@ -507,7 +507,7 @@
       "concept": "control",
       "difficulty": "medium",
       "skill": "environmental-solutions",
-      "prompt": "Which step would best keep zebra mussels out of a lake that has none?",
+      "prompt": "Which measure would best prevent zebra mussels from entering a lake that has none?",
       "choices": [
         "Adding more fish to the lake each spring",
         "Counting the native mussels once a year",
@@ -537,7 +537,7 @@
       "concept": "control",
       "difficulty": "hard",
       "skill": "environmental-solutions",
-      "prompt": "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant for good?",
+      "prompt": "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant permanently?",
       "choices": [
         "Remove all of the goats and stop new ones from landing",
         "Bring in wolves to hunt the goats",

@@ -23,7 +23,7 @@ export const bank = build("7.9", [
     "In dP/dt = kP(a − P), with k > 0, at which value of P is the population growing fastest?",
     [
       ["a", "The rate is zero there."],
-      ["0", "The rate is zero there too."],
+      ["0", "The rate is zero there as well."],
       ["ka", "k does not affect where the rate is greatest."],
       ["a/2", null],
     ],
@@ -103,7 +103,7 @@ export const bank = build("7.9", [
     "hard",
     "A logistic model has a carrying capacity of 60, and dP/dt = 16 when P = 20. In dP/dt = kP(60 − P), what is k?",
     [
-      ["0.8", "This divides 16 by 20 and leaves out 60 − 20."],
+      ["0.8", "This divides 16 by 20 and omits 60 − 20."],
       ["50", "This is 1/k."],
       ["0.02", null],
       ["0.013", "This uses 20 · 60 and does not subtract."],
@@ -120,11 +120,14 @@ export const bank = build("7.9", [
     [
       ["1,000 people per day", null],
       ["4 people per day", "This is k times 1,000."],
-      ["2,000 people per day", "When N is 500, the other factor is 500 and not 1,000."],
+      [
+        "2,000 people per day",
+        "When N is 500, the other factor is 500 rather than 1,000.",
+      ],
       ["500 people per day", "This is the value of N at which the rate is greatest."],
     ],
     "C",
     "The rate is greatest at N = 500: 0.004(500)(500) = 1,000.",
-    "Find the N that gives the fastest growth, and put it back into the equation.",
+    "Find the N that gives the fastest growth, and substitute it into the equation.",
   ),
 ]);

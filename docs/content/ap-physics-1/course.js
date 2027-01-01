@@ -7,11 +7,11 @@ export const course = {
   title: "AP Physics 1",
   shortTitle: "AP Physics 1",
   description:
-    "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
   status: "ready",
   period: "Motion, forces, and energy",
   subject: "Science",
   order: 17,
   previewDescription:
-    "Describe motion with graphs, explain it with forces, and check it with energy and momentum.",
+    "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum.",
 };

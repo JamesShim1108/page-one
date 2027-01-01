@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Follow a signal from the outside of a cell to its answer inside, see how the body keeps itself steady, and learn how one cell becomes two without losing anything.",
+    "Trace signals from reception to cellular response, examine how feedback maintains homeostasis, and explain how the cell cycle is carried out and regulated.",
   quizzes: [
     {
       id: "bio-4-practice",

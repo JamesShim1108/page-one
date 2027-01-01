@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
   summary:
-    "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing.",
+    "How to distinguish scalars from vectors, and how to add vectors in one dimension.",
   minutes: 6,
   learningGoals: [
     "1.1.A Tell scalars from vectors, and describe a vector by its size and direction.",

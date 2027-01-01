@@ -53,7 +53,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "Decomposers need oxygen. Tilling gives them more, and they release carbon dioxide as they work.",
-    "What do decomposers do when they get more oxygen?",
+    "What do decomposers do when they receive more oxygen?",
   ),
   question(
     "slash",
@@ -92,7 +92,7 @@ export const bank = build("5.4", [
     "fertilizer",
     1,
     "medium",
-    "Which statement compares inorganic and organic fertilizer correctly?",
+    "Which of the following statements compares inorganic and organic fertilizer correctly?",
     [
       ["Inorganic fertilizer adds more organic matter.", "It adds none."],
       [
@@ -135,7 +135,7 @@ export const bank = build("5.4", [
     "fertilizer",
     5,
     "hard",
-    "Which conclusion do plots 1 and 3 support?",
+    "Which of the following conclusions do plots 1 and 3 support?",
     [
       [
         "Synthetic fertilizer greatly reduced erosion.",

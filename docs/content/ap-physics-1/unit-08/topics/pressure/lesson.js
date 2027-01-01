@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.2", {
-  summary:
-    "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter.",
+  summary: "How pressure in a fluid depends on depth and density.",
   minutes: 9,
   learningGoals: [
     "8.2.A Describe the pressure that a force exerts on a surface.",

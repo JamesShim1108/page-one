@@ -54,11 +54,11 @@ export const writingQuizzes = [
         points: [
           [
             "Meaning of the statistic",
-            "Earn the point for saying that reaction times varied more in the 5-hour group (41) than in the 8-hour group (24).",
+            "Earn the point for stating that reaction times varied more in the 5-hour group (41) than in the 8-hour group (24).",
           ],
         ],
         answer:
-          "The standard deviation was 41 in the 5-hour group and 24 in the 8-hour group. So reaction times were more spread out around the mean in the group that slept less.",
+          "The standard deviation was 41 in the 5-hour group and 24 in the 8-hour group. Therefore, reaction times were more spread out around the mean in the group that slept less.",
         review: ["1.5", "why-sleep-and-dream", "Why we sleep"],
       },
       {

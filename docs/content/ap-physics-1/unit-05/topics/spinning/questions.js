@@ -38,9 +38,9 @@ export const bank = build("5.1", [
     "A wheel that turns at 6 rad/s speeds up at 2 rad/s² for 4 s. Through what angle does it turn in this time?",
     [
       ["40 rad", null],
-      ["16 rad", "This leaves out the angular velocity at the start."],
+      ["16 rad", "This omits the angular velocity at the start."],
       ["56 rad", "Take half of αt², not all of it."],
-      ["24 rad", "This leaves out the acceleration."],
+      ["24 rad", "This omits the acceleration."],
     ],
     "D",
     "Δθ = 6(4) + ½(2)(4²) = 24 + 16 = 40 rad.",
@@ -52,8 +52,8 @@ export const bank = build("5.1", [
     "medium",
     "Through what angle does the turntable turn from t = 0 to t = 10 s?",
     [
-      ["80 rad", "This uses 8 rad/s for the whole time."],
-      ["48 rad", "This leaves out the first 4 s."],
+      ["80 rad", "This uses 8 rad/s for the entire time."],
+      ["48 rad", "This omits the first 4 s."],
       ["64 rad", null],
       ["40 rad", "This is the area of a triangle over all 10 s."],
     ],
@@ -84,7 +84,7 @@ export const bank = build("5.1", [
     "quantities",
     3,
     "easy",
-    "A door swings open. Which statement about its points is correct?",
+    "A door swings open. Which of the following statements about its points is correct?",
     [
       [
         "The handle has a larger angular velocity than a point near the hinge.",
@@ -111,7 +111,7 @@ export const bank = build("5.1", [
     "Counterclockwise is positive. A wheel has ω = −8 rad/s and α = +2 rad/s². What is it doing?",
     [
       ["It turns counterclockwise and speeds up.", "The negative ω means clockwise."],
-      ["It turns clockwise, and its spin gets slower.", null],
+      ["It turns clockwise, and its spin becomes slower.", null],
       ["It turns counterclockwise and slows down.", "The negative ω means clockwise."],
       ["It turns clockwise and speeds up.", "The signs are opposite, so it slows down."],
     ],

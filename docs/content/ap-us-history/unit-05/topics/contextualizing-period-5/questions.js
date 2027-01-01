@@ -26,7 +26,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "Many Americans supported expansion for economic opportunity and security, and the nation grew to the Pacific.",
-    d: "The Louisiana Purchase choice is close because earlier leaders expected gradual growth, but by the 1840s popular enthusiasm pressed the borders to the Pacific.",
+    d: "The “Louisiana Purchase” choice is plausible because earlier leaders expected gradual growth, but by the 1840s popular enthusiasm pressed the borders to the Pacific.",
   },
   {
     id: "q02",
@@ -51,8 +51,8 @@ export const bank = topicBank("5.1", [
         "Americans did not seriously debate that change.",
       ],
     ],
-    why: "Questions about the rights of women, immigrants, American Indians, and African Americans, enslaved and free, stayed at the center of public debate.",
-    d: "The property requirements choice is close because voting rights were a major question in the early 1800s, but most states had dropped those rules for white men.",
+    why: "Questions about the rights of women, immigrants, American Indians, and African Americans, enslaved and free, remained at the center of public debate.",
+    d: "The “property requirements” choice is plausible because voting rights were a major question in the early 1800s, but most states had dropped those rules for white men.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "Each new territory raised the question of slavery, and the debate hardened the differences between the North and the South.",
-    d: "The Oregon boundary choice is close because it was part of the era's expansion, but it was settled by treaty and did not involve slavery.",
+    d: "The “Oregon boundary” choice is plausible because it was part of the era's expansion, but it was settled by treaty and did not involve slavery.",
   },
   {
     id: "q04",
@@ -97,7 +97,7 @@ export const bank = topicBank("5.1", [
       ],
       [
         "The closing of European ports to trade with the United States after the Mexican War",
-        "European ports stayed open to American trade.",
+        "European ports remained open to American trade.",
       ],
       [
         "A treaty that gave Irish families the right to settle in Canada before the United States",
@@ -105,7 +105,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "Hardship at home pushed many Irish and German families to cross the Atlantic, and the United States offered work and land.",
-    d: "The federal program choice is close because land policy did attract settlers, but the government did not pay for the voyage of migrants.",
+    d: "The “federal program” choice is plausible because land policy did attract settlers, but the government did not pay for the voyage of migrants.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "The Union victory and the new amendments gave the federal government more authority over the states.",
-    d: "The secession choice is close because the question of leaving the Union was the cause of the war, but the war settled it against secession.",
+    d: "The “secession” choice is plausible because the question of leaving the Union was the cause of the war, but the war settled it against secession.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "Questions about who held rights and citizenship continued from before the war through Reconstruction.",
-    d: "The legal property choice is close because slavery was the central issue before the war, but it ended in 1865 and so was a change, not a continuity.",
+    d: "The “legal property” choice is plausible because slavery was the central issue before the war, but it ended in 1865 and so was a change, not a continuity.",
   },
   {
     id: "q07",
@@ -184,7 +184,7 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "The North's population and factories, strong leadership, and the decision to emancipate led to the Union's victory.",
-    d: "The cotton choice is close because cotton was the South's best-known resource, but the Confederacy controlled it and could not turn it into a victory.",
+    d: "The “cotton” choice is plausible because cotton was the South's best-known resource, but the Confederacy controlled it and could not turn it into a victory.",
   },
   {
     id: "q08",
@@ -209,6 +209,6 @@ export const bank = topicBank("5.1", [
       ],
     ],
     why: "Once slavery had ended, the nation had to decide what rights the formerly enslaved would hold.",
-    d: "The Dred Scott choice is close because the case addressed citizenship, but it held the opposite and was overturned by the Fourteenth Amendment.",
+    d: "The “Dred Scott” choice is plausible because the case addressed citizenship, but it held the opposite and was overturned by the Fourteenth Amendment.",
   },
 ]);

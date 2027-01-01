@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings.",
+  summary: "How to calculate torque from a force and its lever arm.",
   minutes: 8,
   learningGoals: [
     "5.3.A Identify the torques on a rigid system.",

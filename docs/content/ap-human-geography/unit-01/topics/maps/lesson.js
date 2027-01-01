@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
   summary:
-    "Every map leaves something out and bends something else. Learn to ask what, and why.",
+    "The types and projections of maps, and how each selects and distorts information.",
   minutes: 9,
   learningGoals: [
     "1.1 (IMP-1.A) Identify types of maps, the types of information presented in maps, and different kinds of spatial patterns and relationships portrayed in maps.",

@@ -20,7 +20,7 @@ export const bank = topicBank("5.8", [
       ],
       [
         "Both fought almost entirely on the territory of the Confederate states",
-        "Battles took place in the North as well.",
+        "Battles occurred in the North as well.",
       ],
       [
         "Both paid for the war entirely through taxes and avoided paper money",
@@ -28,7 +28,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The Confederacy passed a draft in 1862 and the Union in 1863, and both laws provoked protest.",
-    d: "The navy choice is close because both sides had ships, but the Union held the navy and used it to blockade the South.",
+    d: "The “navy” choice is plausible because both sides had ships, but the Union held the navy and used it to blockade the South.",
   },
   {
     id: "q02",
@@ -41,7 +41,7 @@ export const bank = topicBank("5.8", [
     wrong: [
       [
         "a Confederate attack on New York harbor that threatened the city's trade",
-        "No such attack took place.",
+        "No such attack occurred.",
       ],
       [
         "a tax on imported goods that had raised prices in the city's stores",
@@ -53,7 +53,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "Many poor workers resented a law that allowed the wealthy to buy their way out of service, and the riot turned violent.",
-    d: "The Confederate attack choice is close because the war made many Northerners fear for their cities, but the riot was a protest against the draft.",
+    d: "The “Confederate attack” choice is plausible because the war made many Northerners fear for their cities, but the riot was a protest against the draft.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The plan aimed to squeeze the Confederacy by closing its ports and splitting it along the Mississippi.",
-    d: "The Richmond choice is close because the capture of Richmond was a Union goal, but the Anaconda Plan was a slow strategy of blockade and river control.",
+    d: "The “Richmond” choice is plausible because the capture of Richmond was a Union goal, but the Anaconda Plan was a slow strategy of blockade and river control.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The North could put more soldiers in the field and could supply and move them more easily.",
-    d: "The Confederate navy choice is close because the Confederacy did use some ships and raiders, but it never broke the Union blockade.",
+    d: "The “Confederate navy” choice is plausible because the Confederacy did use some ships and raiders, but it never broke the Union blockade.",
   },
   {
     id: "q05",
@@ -130,7 +130,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "Gettysburg turned back Lee's army in Pennsylvania, and the fall of Vicksburg split the Confederacy.",
-    d: "The peace within months choice is close because the victories changed the course of the war, but the fighting continued for nearly two more years.",
+    d: "The “peace within months” choice is plausible because the victories changed the course of the war, but the fighting continued for nearly two more years.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "Grant and Sherman moved from limited battles to a war on the South's resources, as in Sherman's march across Georgia.",
-    d: "The avoiding battle choice is close because Union commanders in the East had once been cautious, but Grant fought Lee continuously in 1864.",
+    d: "The “avoiding battle” choice is plausible because Union commanders in the East had once been cautious, but Grant fought Lee continuously in 1864.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "Before the victory many Northerners were tired of the war, and the fall of Atlanta renewed their hope of success.",
-    d: "The surrender choice is close because Atlanta was a major blow, but the Confederate armies kept fighting until the spring of 1865.",
+    d: "The “surrender” choice is plausible because Atlanta was a major blow, but the Confederate armies kept fighting until the spring of 1865.",
   },
   {
     id: "q08",
@@ -208,7 +208,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The war disrupted farming and trade, and the blockade and inflation made food scarce and costly.",
-    d: "The capture of Richmond choice is close because the city was a target of the Union, but it was not captured until 1865.",
+    d: "The “capture of Richmond” choice is plausible because the city was a target of the Union, but it was not captured until 1865.",
   },
   {
     id: "t01",
@@ -233,7 +233,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The table shows the Union with about 22 million people to the Confederacy's 9 million, more railroad mileage, and most of the nation's manufacturing.",
-    d: "The railroads choice is close because the table does list railroad mileage, but it shows that the Union had more.",
+    d: "The “railroads” choice is plausible because the table does list railroad mileage, but it shows that the Union had more.",
     stim: excerpts.originalResourcesTable,
   },
   {
@@ -261,7 +261,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The table lists the Union as the holder of nearly all of the navy, which it used to close Southern ports.",
-    d: "The Northern states choice is close because Britain needed a supply of cotton, but the North grew little and could not replace the South.",
+    d: "The “Northern states” choice is plausible because Britain needed a supply of cotton, but the North grew little and could not replace the South.",
     stim: excerpts.originalResourcesTable,
   },
   {
@@ -288,7 +288,7 @@ export const bank = topicBank("5.8", [
       ],
     ],
     why: "The North developed factories, railroads, and cities, while the South invested in land and enslaved laborers and exported cotton.",
-    d: "The federal program choice is close because the government did support some economic growth, but private investors built the Northern factories.",
+    d: "The “federal program” choice is plausible because the government did support some economic growth, but private investors built the Northern factories.",
     stim: excerpts.originalResourcesTable,
   },
 ]);

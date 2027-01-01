@@ -1,7 +1,7 @@
 import { excerpts, image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "How to set two things side by side so that the reader sees something new.",
+  summary: "How comparison and contrast develop an argument.",
   minutes: 10,
   learningGoals: [
     "5.C (REO-1) Recognize and explain the use of methods of development to accomplish a purpose.",

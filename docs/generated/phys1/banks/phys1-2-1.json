@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Systems and Center of Mass",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+    "summary": "How to define a system, and how to locate its center of mass."
   },
   "framework": null,
-  "contentRevision": "f5e1b1aed58d0056",
+  "contentRevision": "2b7cd496f760d63e",
   "questions": [
     {
       "id": "phys1-2-1-q01",
@@ -330,7 +330,7 @@
       "explanation": "x_cm = (2 · 0 + 6 · 8)/(2 + 6) = 48/8 = 6 m.",
       "choiceExplanations": [
         "This is too close to the smaller mass. The heavier one counts for more.",
-        "This is the midpoint, which is right only for equal masses.",
+        "This is the midpoint, which is correct only for equal masses.",
         "The smaller mass still counts, so the center of mass is not at the larger one.",
         "x_cm = (2 · 0 + 6 · 8)/(2 + 6) = 48/8 = 6 m."
       ],
@@ -349,7 +349,7 @@
       "concept": "moves",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A firework shell flies along an arc and explodes in midair. Ignore air resistance. What does the center of mass of all the pieces do right after the explosion?",
+      "prompt": "A firework shell flies along an arc and explodes in midair. Air resistance is negligible. What does the center of mass of all the pieces do immediately after the explosion?",
       "choices": [
         "It keeps following the same arc as before.",
         "It moves faster than before, because of the energy of the explosion.",
@@ -409,7 +409,7 @@
       "concept": "boundary",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A tugboat pulls a barge. You want to know only the acceleration of the two together, and you know the push of the water on each. Which system makes this easiest?",
+      "prompt": "A tugboat pulls a barge. Only the acceleration of the two together is needed, and the force of the water on each is known. Which choice of system is most efficient?",
       "choices": [
         "The tugboat alone",
         "The barge alone",
@@ -421,7 +421,7 @@
       "choiceExplanations": [
         "Then you also need to know the tension in the rope.",
         "Then you also need to know the tension in the rope.",
-        "The rope tells you nothing about the push of the water.",
+        "The rope indicates nothing about the push of the water.",
         "With both in one system, the pull of the rope is internal and drops out."
       ],
       "nearMissIndex": 1,
@@ -447,10 +447,10 @@
         "Closer to where the heavier skater is heading"
       ],
       "correctAnswer": 1,
-      "explanation": "There is no external horizontal force, so a center of mass at rest stays at rest.",
+      "explanation": "There is no external horizontal force, so a center of mass at rest remains at rest.",
       "choiceExplanations": [
         "The lighter skater moves faster, but the average position stays put.",
-        "There is no external horizontal force, so a center of mass at rest stays at rest.",
+        "There is no external horizontal force, so a center of mass at rest remains at rest.",
         "The midpoint is the center of mass only for equal masses.",
         "The heavier skater moves more slowly, and the two effects cancel."
       ],
@@ -482,7 +482,7 @@
         "This is the average of the points, without the masses.",
         "These are the sums of mass times position. Divide them by the total mass.",
         "x = (0 + 12 + 0)/6 = 2 m, and y = (0 + 0 + 12)/6 = 2 m.",
-        "This leaves out the ball at the origin, or treats the masses as equal."
+        "This omits the ball at the origin, or treats the masses as equal."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Do the x-values and the y-values one at a time.",

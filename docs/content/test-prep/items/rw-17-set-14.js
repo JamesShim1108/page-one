@@ -83,7 +83,7 @@ export const items = [
     [
       [
         "Tourists prefer to visit volcanoes that are not explosive.",
-        "This is about visitors and not about magma.",
+        "This concerns visitors rather than magma.",
       ],
       [
         "The volcanoes of Hawaii are taller than most others when they are measured from the sea floor.",
@@ -91,7 +91,7 @@ export const items = [
       ],
       [
         "Several volcanoes that erupt andesite are found near the edges of plates.",
-        "This tells where they are and not how they erupt.",
+        "This tells where they are rather than how they erupt.",
       ],
       ["Volcanoes elsewhere that erupt basalt are also usually not explosive.", null],
     ],
@@ -107,7 +107,7 @@ export const items = [
     [
       [
         "The Mississippi River has changed its course many times.",
-        "This is about a river that still flows through soft ground.",
+        "This concerns a river that still flows through soft ground.",
       ],
       [
         "The walls of the canyons are made of rock that is hard to wear away.",
@@ -131,7 +131,7 @@ export const items = [
     [
       [
         "91% of students with one alarm were on time, compared with 72% of those with none.",
-        "These figures are right, but the statement is about a second alarm.",
+        "These figures are right, but the statement concerns a second alarm.",
       ],
       [
         "92% of students with two alarms were on time, compared with 91% of those with one.",
@@ -139,7 +139,7 @@ export const items = [
       ],
       [
         "92% of students with two alarms were on time, compared with 72% of those with none.",
-        "This leaves out the students with one alarm.",
+        "This omits the students with one alarm.",
       ],
       [
         "72% of students with two alarms were on time, compared with 91% of those with one.",
@@ -174,7 +174,7 @@ export const items = [
       ],
       [
         "owls used 12 of the 50 boxes in deep forest and 9 of the 50 in open fields.",
-        "This leaves out the edges, where two habitats meet.",
+        "This omits the edges, where two habitats meet.",
       ],
       [
         "owls used 34 of the 50 boxes at forest edges, and the boxes there were checked twice a month.",
@@ -182,7 +182,7 @@ export const items = [
       ],
       [
         "owls used fewer than half of all the boxes that the biologists put up.",
-        "This is about the total and says nothing about habitats.",
+        "This concerns the total and does not address habitats.",
       ],
     ],
     "“Where two habitats meet” is the forest edge. A preference shows only when the edge is compared with another place.",
@@ -274,10 +274,13 @@ export const items = [
     meaning("antiquity"),
     "A",
     [
-      ["beauty", "The facts that follow are about time and depth and not about looks."],
+      [
+        "beauty",
+        "The facts that follow are about time and depth rather than about looks.",
+      ],
       ["great age", null],
       ["value", "The text does not say what the rincon is worth."],
-      ["danger", "Nothing in the text is about safety."],
+      ["danger", "Nothing in the text concerns safety."],
     ],
     "The text shows how long ago the cutoff was: the river has cut 350 feet since then, though another bend “has shown no visible deepening in 97 years.”",
   ),
@@ -293,7 +296,7 @@ export const items = [
     [
       [
         "To describe how the landslide at Mount St. Helens began",
-        "The text is about what the landslide taught and not about how it started.",
+        "The text concerns what the landslide taught rather than how it started.",
       ],
       [
         "To argue that landslides are more dangerous than lava flows",
@@ -416,7 +419,7 @@ export const items = [
         "body,",
         "“Runs” and “shows” each have their own subject, and a comma is too weak between them.",
       ],
-      ["body and,", "The comma belongs before “and” and not after it."],
+      ["body and,", "The comma belongs before “and” rather than after it."],
       ["body", "Nothing marks where one sentence ends and the next begins."],
     ],
     "What comes before the blank is a complete sentence, and so is what comes after. A comma with “and” can join them.",
@@ -433,7 +436,7 @@ export const items = [
         "Pole,",
         "A comma would run into the list, and the reader would not see where it starts.",
       ],
-      ["Pole", "A list that follows a complete sentence has to be introduced."],
+      ["Pole", "A list that follows a complete sentence must be introduced."],
     ],
     "“Three explorers have a claim to be the first at the North Pole” is a complete sentence. A colon introduces the list that explains it.",
   ),
@@ -520,7 +523,7 @@ export const items = [
     [
       [
         "Volunteers in a study waited in a room for ten minutes, and half of them could see a clock.",
-        "This describes the method and not the result.",
+        "This describes the method rather than the result.",
       ],
       [
         "A ten-minute wait seemed longer to people who could see a clock than to people who could not.",
@@ -528,7 +531,7 @@ export const items = [
       ],
       [
         "Researchers wanted to know how people judge the length of time that they have waited.",
-        "This gives the question and not the answer.",
+        "This gives the question rather than the answer.",
       ],
       [
         "People who could not see a clock guessed that they had waited for 9 minutes.",
@@ -556,7 +559,7 @@ export const items = [
       ],
       [
         "Mount Fuji can be seen behind a huge wave in a well-known print.",
-        "This is about the print and does not name the artist.",
+        "This concerns the print and does not name the artist.",
       ],
       [
         "Katsushika Hokusai (1760–1849) was a Japanese artist best known for a print of a huge wave.",

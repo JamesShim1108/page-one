@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -273,10 +273,10 @@
     "title": "Finding the Area Between Curves Expressed as Functions of y",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Some regions are awkward from above and easy from the side. Turn your head."
+    "summary": "How to find the area between two curves by integrating with respect to y."
   },
   "framework": null,
-  "contentRevision": "5134118f540e4f6f",
+  "contentRevision": "a43cf39fc87358fe",
   "questions": [
     {
       "id": "calcbc-8-5-q01",
@@ -325,7 +325,7 @@
       "explanation": "Squaring both sides of y = √x gives x = y², for y ≥ 0.",
       "choiceExplanations": [
         "Solve for x by squaring both sides.",
-        "Squaring and not a reciprocal undoes a square root.",
+        "Squaring rather than a reciprocal undoes a square root.",
         "Undoing a square root is not dividing by 2.",
         "Squaring both sides of y = √x gives x = y², for y ≥ 0."
       ],
@@ -446,7 +446,7 @@
       "choiceExplanations": [
         "The integral of e^y from 0 to 1 is e¹ minus e⁰.",
         "x = e^y, so the area is the integral of e^y from 0 to 1, which is e − 1.",
-        "Solve y = ln x for x, which gives e^y and not e^(−y).",
+        "Solve y = ln x for x, which gives e^y rather than e^(−y).",
         "This is the area under ln x from 1 to e."
       ],
       "nearMissIndex": 3,

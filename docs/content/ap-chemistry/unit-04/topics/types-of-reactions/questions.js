@@ -5,7 +5,7 @@ export const bank = build("4.7", [
     "three-kinds",
     1,
     "easy",
-    "What kind of reaction is Ag⁺(aq) + Br⁻(aq) → AgBr(s)?",
+    "What type of reaction is Ag⁺(aq) + Br⁻(aq) → AgBr(s)?",
     [
       ["Precipitation", null],
       ["Combustion", "Combustion needs O₂."],
@@ -24,7 +24,7 @@ export const bank = build("4.7", [
     [
       ["0", "This is for the element sulfur by itself."],
       ["+2", "Each O is −2, and there are two of them."],
-      ["−4", "The sign is wrong. The numbers must add up to 0."],
+      ["−4", "The sign is incorrect. The numbers must sum to 0."],
       ["+4", null],
     ],
     "B",
@@ -37,7 +37,7 @@ export const bank = build("4.7", [
     "easy",
     "In Mg + Cl₂ → MgCl₂, what happens to magnesium?",
     [
-      ["It gains electrons and is reduced.", "This happens to chlorine."],
+      ["It gains electrons and is reduced.", "This is what happens to chlorine."],
       ["It gains electrons and is oxidized.", "Oxidation is a loss of electrons."],
       ["It loses electrons and is oxidized.", null],
       ["It loses electrons and is reduced.", "Reduction is a gain of electrons."],
@@ -73,11 +73,11 @@ export const bank = build("4.7", [
       ["+6", null],
       ["+7", "This makes the total 0. The ion has a charge of 2−."],
       ["+12", "This is the total for two Cr atoms."],
-      ["+3", "Cr is +3 in Cr³⁺ and not in this ion."],
+      ["+3", "Cr is +3 in Cr³⁺ rather than in this ion."],
     ],
     "B",
     "2(Cr) + 7(−2) = −2, so 2(Cr) = +12 and each Cr is +6.",
-    "The numbers must add up to the charge of the ion. Then divide by the number of atoms.",
+    "The numbers must sum to the charge of the ion. Then divide by the number of atoms.",
   ),
   question(
     "solubility",
@@ -98,7 +98,7 @@ export const bank = build("4.7", [
     "oxidation-numbers",
     6,
     "medium",
-    "A student says that CH₄ + 2O₂ → CO₂ + 2H₂O is a redox reaction. Which statement best justifies this?",
+    "A student says that CH₄ + 2O₂ → CO₂ + 2H₂O is a redox reaction. Which of the following statements best justifies this?",
     [
       [
         "Oxygen is present on both sides of the equation.",
@@ -106,11 +106,11 @@ export const bank = build("4.7", [
       ],
       [
         "The number of molecules is the same on both sides.",
-        "The number of molecules has nothing to do with electrons.",
+        "The number of molecules is unrelated to electrons.",
       ],
       [
-        "Heat is given off when methane burns in air.",
-        "Acid-base reactions also give off heat.",
+        "Heat is released when methane burns in air.",
+        "Acid-base reactions also release heat.",
       ],
       ["The oxidation number of carbon goes from −4 in CH₄ to +4 in CO₂.", null],
     ],
@@ -135,11 +135,11 @@ export const bank = build("4.7", [
       ],
       [
         "Because MgCl₂ is soluble, and no precipitate is produced",
-        "This rules out precipitation and not an acid-base reaction.",
+        "This rules out precipitation rather than an acid-base reaction.",
       ],
     ],
     "A",
     "Mg goes from 0 to +2, and H goes from +1 to 0. Electrons move, and no proton is accepted by a base.",
-    "Classify by what is transferred and not by which substances are present.",
+    "Classify by what is transferred rather than by which substances are present.",
   ),
 ]);

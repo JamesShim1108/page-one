@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 20–30%",
   status: "ready",
   description:
-    "Policies that work today have effects tomorrow: on inflation, on debt, on investment, and on growth.",
+    "Evaluate the long-run effects of stabilization policies on inflation, debt, investment, and growth.",
   quizzes: [
     {
       id: "macro-5-practice",

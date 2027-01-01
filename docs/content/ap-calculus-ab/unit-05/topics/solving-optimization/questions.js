@@ -14,7 +14,7 @@ export const bank = build("5.11", [
       ["The greatest profit is $800, from selling 50 tickets.", null],
       [
         "Each ticket brings a profit of $800.",
-        "800 is the total profit and not the profit for one ticket.",
+        "800 is the total profit rather than the profit for one ticket.",
       ],
       [
         "The profit always rises as more tickets are sold.",
@@ -34,11 +34,11 @@ export const bank = build("5.11", [
       ["$40", "P′(x) = −4x + 80, which is 0 at 20."],
       ["$500", "This is the greatest profit, P(20)."],
       ["$20", null],
-      ["$80", "This is P′(0) and not a solution of P′(x) = 0."],
+      ["$80", "This is P′(0) rather than a solution of P′(x) = 0."],
     ],
     "A",
     "P′(x) = −4x + 80 = 0 gives x = 20. P″(x) = −4 < 0, so P is greatest there.",
-    "The question asks for the price and not for the profit.",
+    "The question asks for the price rather than for the profit.",
   ),
   question(
     "interpret",
@@ -86,7 +86,7 @@ export const bank = build("5.11", [
     ],
     "C",
     "S′(r) = 4πr − 32π/r² = 0 gives r³ = 8, so r = 2. S″(r) > 0 for all r > 0, so this is the minimum.",
-    "Multiply S′(r) = 0 by r² to get 4πr³ = 32π.",
+    "Multiply S′(r) = 0 by r² to obtain 4πr³ = 32π.",
   ),
   question(
     "full-solution",
@@ -107,7 +107,7 @@ export const bank = build("5.11", [
     "full-solution",
     3,
     "medium",
-    "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which statement justifies that S(4) is the absolute minimum?",
+    "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which of the following statements justifies that S(4) is the absolute minimum?",
     [
       ["S has a relative minimum at 4, and 4 is the only critical point.", null],
       [

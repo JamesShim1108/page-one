@@ -64,10 +64,13 @@ export const bank = build("6.9", [
     "medium",
     "How can a dam harm salmon?",
     [
-      ["It makes the ocean too warm for them.", "A dam does not change the whole ocean."],
+      [
+        "It makes the ocean too warm for them.",
+        "A dam does not change the entire ocean.",
+      ],
       ["It gives them too much space.", "Space is not the problem."],
       ["It blocks their way up the river.", null],
-      ["It fills the river with radiation.", "A dam has nothing to do with radiation."],
+      ["It fills the river with radiation.", "A dam is unrelated to radiation."],
     ],
     "D",
     "Adult salmon swim up rivers to breed. Without a way past the dam, they cannot reach those places.",
@@ -96,7 +99,7 @@ export const bank = build("6.9", [
     [
       ["12.5%", "This is 1.5 ÷ 12, the share that is left."],
       ["87.5%", null],
-      ["10.5%", "This is the change in millions of tons and not a percent."],
+      ["10.5%", "This is the change in millions of tons rather than a percent."],
       ["700%", "This divides by the later value."],
     ],
     "A",
@@ -108,7 +111,7 @@ export const bank = build("6.9", [
     "river",
     5,
     "medium",
-    "Farmers in the valley below the dam have to buy more fertilizer than before. Which data help to explain this?",
+    "Farmers in the valley below the dam must buy more fertilizer than before. Which data help to explain this?",
     [
       [
         "The number of salmon fell to 3,000.",
@@ -130,7 +133,7 @@ export const bank = build("6.9", [
     "river",
     7,
     "hard",
-    "An old dam makes little electricity and blocks salmon. Which argument for removing it is supported best by environmental science?",
+    "An old dam makes little electricity and blocks salmon. Which argument for removing it is best supported by environmental science?",
     [
       ["Salmon and sediment could move along the river again.", null],
       [

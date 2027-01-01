@@ -12,7 +12,7 @@ export const unit = {
   period: "Concession and rebuttal",
   status: "ready",
   description:
-    "Give a point away, answer it, or prove it wrong, and let the other side speak well enough that your answer means something.",
+    "Concede, rebut, or refute opposing arguments, and represent other perspectives fairly.",
   quizzes: [
     {
       id: "lang-9-practice",

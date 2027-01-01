@@ -22,7 +22,7 @@ export const bank = build("4.8", [
     [
       [
         "A dark cloud that brings rain to a mountain",
-        "The word “shadow” here means a sheltered area and not a cloud.",
+        "The word “shadow” here means a sheltered area rather than a cloud.",
       ],
       [
         "A wet area on the side of a mountain that faces the wind",
@@ -74,7 +74,7 @@ export const bank = build("4.8", [
       ["The ocean cools down slowly and warms the air.", null],
     ],
     "B",
-    "Water gives off its stored heat slowly during the winter.",
+    "Water releases its stored heat slowly during the winter.",
     "Water changes temperature slowly, and this works in summer as well as in winter.",
   ),
   question(
@@ -90,7 +90,7 @@ export const bank = build("4.8", [
       ["From the west, because station 2 gets far more rain than station 3", null],
       [
         "From the east, because station 4 gets the least rain",
-        "The windward side gets the most rain.",
+        "The windward side receives the most rain.",
       ],
       [
         "The direction cannot be found from rainfall.",

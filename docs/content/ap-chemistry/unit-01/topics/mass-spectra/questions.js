@@ -22,7 +22,7 @@ export const bank = build("1.2", [
     [
       [
         "An atom of this isotope has 60 neutrons.",
-        "The vertical axis shows abundance and not neutrons.",
+        "The vertical axis shows abundance rather than neutrons.",
       ],
       [
         "This isotope has a mass of 60 amu.",
@@ -52,7 +52,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "20(0.90) + 22(0.10) = 18.0 + 2.2 = 20.2 amu.",
-    "The average has to be much closer to 20, because most of the atoms have that mass.",
+    "The average must be much closer to 20, because most of the atoms have that mass.",
   ),
   question(
     "weighted-average",
@@ -80,7 +80,7 @@ export const bank = build("1.2", [
     "reading-a-spectrum",
     1,
     "medium",
-    "Which statement about chlorine-35 and chlorine-37 is correct?",
+    "Which of the following statements about chlorine-35 and chlorine-37 is correct?",
     [
       [
         "They have different numbers of protons.",
@@ -92,7 +92,7 @@ export const bank = build("1.2", [
       ],
       [
         "Chlorine-35 atoms are heavier, because they are more common.",
-        "Abundance has nothing to do with the mass of one atom.",
+        "Abundance is unrelated to the mass of one atom.",
       ],
       ["Chlorine-37 has two more neutrons.", null],
     ],
@@ -111,7 +111,7 @@ export const bank = build("1.2", [
       ["Nickel (58.69)", "The average cannot be lower than the lightest isotope."],
       [
         "Gadolinium (157.25, atomic number 64)",
-        "The number 64 is an atomic number here and not a mass.",
+        "The number 64 is an atomic number here rather than a mass.",
       ],
     ],
     "B",
@@ -140,19 +140,19 @@ export const bank = build("1.2", [
     "A student says that the average atomic mass of bromine, 79.90 amu, shows that most bromine atoms have a mass of 80 amu. The spectrum has peaks at 79 amu (51%) and 81 amu (49%). Which response is best?",
     [
       [
-        "The student is right, because the average rounds to 80.",
+        "The student is correct, because the average rounds to 80.",
         "The spectrum has no peak at 80.",
       ],
       [
-        "The student is wrong, because the average should be 160.",
+        "The student is incorrect, because the average should be 160.",
         "Averages lie between the masses, so 160 is not possible.",
       ],
       [
-        "The student is right, because the two peaks combine into one at 80.",
+        "The student is correct, because the two peaks combine into one at 80.",
         "The spectrum shows two separate peaks.",
       ],
       [
-        "The student is wrong, because no bromine atoms have a mass of 80. The average falls between two isotopes.",
+        "The student is incorrect, because no bromine atoms have a mass of 80. The average falls between two isotopes.",
         null,
       ],
     ],

@@ -4,12 +4,12 @@
     "id": "macro",
     "title": "AP Macroeconomics",
     "shortTitle": "AP Macroeconomics",
-    "description": "Follow one change, such as a tax cut or a jump in the price of oil, through a whole economy, one graph at a time.",
+    "description": "Trace the effects of an economic change, such as a tax cut or an increase in oil prices, through the entire economy with graphical models.",
     "status": "ready",
     "period": "Markets, money, and policy",
     "subject": "Social sciences",
     "order": 16,
-    "previewDescription": "Read and draw the graphs that show why prices rise, jobs vanish, and governments and central banks act."
+    "previewDescription": "Interpret and construct the graphs that explain inflation, unemployment, and the actions of governments and central banks."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Financial Sector",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Banks, bonds, and interest rates: how money is made and how a central bank steers the economy.",
+    "description": "Examine banks, bonds, and interest rates, including how money is created and how a central bank influences the economy.",
     "quizzes": [
       {
         "id": "macro-4-practice",
@@ -203,7 +203,7 @@
       "title": "Financial Assets",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Cash, bonds, and stocks are three ways to hold wealth. Each one gives you something and takes something away."
+      "summary": "How cash, bonds, and stocks differ in liquidity, return, and risk."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Nominal v. Real Interest Rates",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "A loan at 7% may cost you 7%, or 2%, or nothing. It depends on inflation."
+    "summary": "How to distinguish nominal interest rates from real interest rates."
   },
   "framework": null,
-  "contentRevision": "ffb4515557c27d2c",
+  "contentRevision": "6b0f4ffa78ed0a9d",
   "questions": [
     {
       "id": "macro-4-2-q01",
@@ -286,12 +286,12 @@
       "explanation": "Nominal rate = expected real rate + expected inflation = 2 + 3 = 5%.",
       "choiceExplanations": [
         "Add expected inflation, and do not subtract it.",
-        "This only makes up for inflation.",
+        "This only compensates for inflation.",
         "This leaves inflation out.",
         "Nominal rate = expected real rate + expected inflation = 2 + 3 = 5%."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The bank has to cover inflation and still earn 2%.",
+      "distinguisher": "The bank must cover inflation and still earn 2%.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -351,7 +351,7 @@
         "This is the difference between the two inflation rates."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Which inflation rate really happened?",
+      "distinguisher": "Which inflation rate actually happened?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -395,12 +395,12 @@
       "concept": "expect",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want stays the same. What happens to nominal interest rates?",
+      "prompt": "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want remains the same. What happens to nominal interest rates?",
       "choices": [
         "They fall by about 4 points.",
         "They rise by about 4 points.",
         "They rise by about 7 points.",
-        "They stay the same until inflation rises."
+        "They remain the same until inflation rises."
       ],
       "correctAnswer": 1,
       "explanation": "Expected inflation is added to the real rate, so a rise of 4 points in one raises the other by 4 points.",
@@ -425,7 +425,7 @@
       "concept": "two",
       "difficulty": "medium",
       "skill": "manipulation",
-      "prompt": "Your savings account pays 1%, and inflation is 3%. What is happening to your savings?",
+      "prompt": "A savings account pays 1% interest, and inflation is 3%. What is happening to the purchasing power of the savings?",
       "choices": [
         "They buy 1% more each year.",
         "They buy 4% more each year.",
@@ -468,7 +468,7 @@
         "Year 1: 10 − 9 = 1%. Year 2: 4 − 1 = 3%.",
         "Higher inflation makes a given loan cheaper to repay.",
         "The differences are not the same.",
-        "Most of the 10% only makes up for inflation."
+        "Most of the 10% only compensates for inflation."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Find the real rate in each year.",

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.6", {
   summary:
-    "ΔH is a price tag. It tells you how much energy goes with each mole of a reaction, exactly as it is written.",
+    "How to calculate the heat transferred in a reaction from its enthalpy change.",
   minutes: 6,
   learningGoals: [
     "6.6.A Calculate the heat q absorbed or released by a system undergoing a chemical reaction in relationship to the amount of the reacting substance in moles and the molar enthalpy of reaction.",

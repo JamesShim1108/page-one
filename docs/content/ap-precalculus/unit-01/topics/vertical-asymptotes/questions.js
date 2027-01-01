@@ -19,7 +19,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The denominator is 0 at x = 3 and x = −2, and the numerator x + 1 is not 0 at either value. So the graph has vertical asymptotes at x = 3 and x = −2.",
+        "The denominator is 0 at x = 3 and x = −2, and the numerator x + 1 is not 0 at either value. Therefore, the graph has vertical asymptotes at x = 3 and x = −2.",
       sourceIds: ["ced", "ced-topic-1-9"],
       choiceExplanations: [
         "x = −1 is a real zero of the numerator, so r(−1) = 0 there, not an asymptote.",
@@ -139,7 +139,7 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "From the left, the output values are negative and grow in magnitude, and from the right they are positive and grow in magnitude. So lim x→−1⁻ g(x) = −∞ and lim x→−1⁺ g(x) = ∞.",
+        "From the left, the output values are negative and grow in magnitude, and from the right they are positive and grow in magnitude. Therefore, lim x→−1⁻ g(x) = −∞ and lim x→−1⁺ g(x) = ∞.",
       sourceIds: ["ced", "ced-topic-1-9"],
       choiceExplanations: [
         "The output values decrease without bound from the left and increase without bound from the right.",
@@ -253,7 +253,7 @@ export const bank = {
       choiceExplanations: [
         "The limit is ∞, not 0. Slower speeds take more time.",
         "This reverses the input and output. The limit describes T as s approaches 0.",
-        "T(1) = 120, but T keeps increasing as s gets closer to 0.",
+        "T(1) = 120, but T keeps increasing as s approaches 0.",
         "T(s) increases without bound as s approaches 0 from the right.",
       ],
       nearMissIndex: 1,

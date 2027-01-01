@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.9", {
   summary:
-    "Why build walls inside a cell? So that you can cook and clean at the same time.",
+    "How internal membranes separate incompatible processes and increase the efficiency of eukaryotic cells.",
   minutes: 5,
   learningGoals: [
     "2.9.A Describe the membrane-bound structures of the eukaryotic cell.",

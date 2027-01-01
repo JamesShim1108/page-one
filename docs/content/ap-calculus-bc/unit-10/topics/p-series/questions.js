@@ -10,7 +10,7 @@ export const bank = build("10.5", [
       ["p ≥ 1", "At p = 1, it is the harmonic series, which diverges."],
       ["p > 1", null],
       ["p < 1", "These values make the terms shrink too slowly."],
-      ["p > 0", "Try p = 1/2."],
+      ["p > 0", "Test p = 1/2."],
     ],
     "D",
     "The border is at 1, and 1 itself does not work.",
@@ -20,7 +20,7 @@ export const bank = build("10.5", [
     "harmonic",
     3,
     "easy",
-    "Which statement about the harmonic series, Σ 1/n, is true?",
+    "Which of the following statements about the harmonic series, Σ 1/n, is true?",
     [
       ["It converges to 2.", "S₄ is already more than 2."],
       [
@@ -53,7 +53,7 @@ export const bank = build("10.5", [
     "powers",
     1,
     "medium",
-    "Which statement about Σ √n/n² is true?",
+    "Which of the following statements about Σ √n/n² is true?",
     [
       ["It diverges, because p = 1/2.", "This is the power of n on top."],
       ["It diverges, because √n grows without limit.", "n² grows faster."],
@@ -70,7 +70,7 @@ export const bank = build("10.5", [
     "medium",
     "For which values of k does Σ 1/n^(2k − 1) converge?",
     [
-      ["k > 1/2", "This makes the power greater than 0. It has to be greater than 1."],
+      ["k > 1/2", "This makes the power greater than 0. It must be greater than 1."],
       ["k ≥ 1", "At k = 1, the series is Σ 1/n."],
       ["k > 2", "Solve 2k − 1 > 1."],
       ["k > 1", null],
@@ -87,7 +87,7 @@ export const bank = build("10.5", [
     [
       ["Both converge to the same sum.", "The harmonic series diverges."],
       ["Only the alternating harmonic series converges.", null],
-      ["Only the harmonic series converges.", "It is the other way around."],
+      ["Only the harmonic series converges.", "It is the reverse."],
       [
         "Both diverge, but not at the same speed.",
         "With alternating signs, the totals settle down.",
@@ -120,7 +120,7 @@ export const bank = build("10.5", [
     [
       ["1 < p < 2", null],
       ["p < 2", "This is only the condition for the second series."],
-      ["0 < p < 3", "Each power has to be greater than 1 and not only positive."],
+      ["0 < p < 3", "Each power must be greater than 1 and not only positive."],
       ["p > 1", "The second series also has a condition."],
     ],
     "B",

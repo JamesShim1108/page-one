@@ -242,7 +242,7 @@ export const writingQuizzes = [
     alternateModel:
       "An essay could argue that change was greater than continuity because disease alone remade Native societies everywhere that Europeans reached, and then use the encomienda, Spanish missions, and the Columbian Exchange of horses and livestock as further evidence. To earn the complexity point it would still need to qualify the claim, for example by showing that the Pueblos and the Tlaxcalans shaped the terms of contact.",
     commonErrors: [
-      "Describing only what the Spanish did without explaining how Native societies changed or stayed the same.",
+      "Describing only what the Spanish did without explaining how Native societies changed or remained the same.",
       'Writing a thesis that restates the prompt ("Contact changed Native societies in some ways and not in others") without a claim about extent.',
       "Using evidence from after 1607, such as the Pueblo Revolt of 1680 (a Period 2 event) or the Powhatan wars.",
       "Listing examples of change without explaining why they mattered for Native societies.",

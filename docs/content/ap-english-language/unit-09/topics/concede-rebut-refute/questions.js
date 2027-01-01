@@ -26,7 +26,7 @@ export const bank = build("9.1", [
     ],
     "A",
     "To concede is to give something up on purpose. Writers do it to be honest, and because it makes the rest of the argument easier to trust.",
-    "Think of the word “concession.” What is being given away?",
+    "Consider the word “concession.” What is being given away?",
   ),
   question(
     "name",
@@ -49,7 +49,7 @@ export const bank = build("9.1", [
       ["that America did well under Britain and so must stay with Britain", null],
     ],
     "A",
-    "“I have heard it asserted by some” tells us that this is not his own view. He states it clearly before he attacks it.",
+    "“I have heard it asserted by some” indicates that this is not his own view. He states it clearly before he attacks it.",
     "Whose opinion comes after “asserted by some”?",
     milk,
   ),
@@ -101,7 +101,7 @@ export const bank = build("9.1", [
       ],
     ],
     "A",
-    "A reader who has just thought, “But the eye!” finds that the author has thought so too. Now they can look at the problem together.",
+    "A reader who has just thought, “But the eye!” finds that the author has thought so as well. Now they can look at the problem together.",
     "What is the reader thinking at this moment?",
     eye,
   ),
@@ -184,15 +184,15 @@ export const bank = build("9.1", [
     "choose",
     4,
     "medium",
-    "You argue for a later start to the school day. A critic says that it would make sports end after dark. This is true. What is the best response?",
+    "A writer argues for a later start to the school day. A critic correctly observes that sports would then end after dark. What is the writer’s best response?",
     [
       ["Grant it, and explain why sleep matters more or how lights could help.", null],
       [
-        "Leave the point out, because it does not help your side of the question.",
+        "Leave the point out, because it does not help the writer’s side of the question.",
         "Many readers will think of it themselves.",
       ],
       [
-        "Change your thesis, because an argument with one weakness has already failed.",
+        "Change the thesis, because an argument with one weakness has already failed.",
         "Most good positions have costs.",
       ],
       [
@@ -202,7 +202,7 @@ export const bank = build("9.1", [
     ],
     "D",
     "When a critic is right about a fact, concede the fact and argue about what it is worth.",
-    "Can you win by denying something that everyone can see?",
+    "Can a writer win by denying something that everyone can see?",
   ),
   question(
     "credit",
@@ -225,7 +225,7 @@ export const bank = build("9.1", [
       ],
     ],
     "C",
-    "He concedes the feeling and rebuts the conclusion. We cannot picture it, he says, but this is a fact about us and not about the eye.",
+    "He concedes the feeling and rebuts the conclusion. We cannot picture it, he says, but this is a fact about us rather than about the eye.",
     "If you cannot imagine something, does this show that it cannot happen?",
     eye,
   ),
@@ -241,7 +241,7 @@ export const bank = build("9.1", [
       ],
       [
         "“Only people who hate the poor would say that free buses cost too much, and nobody should listen to them.”",
-        "This attacks the critics and not their claim.",
+        "This attacks the critics rather than their claim.",
       ],
       [
         "“It is true that free buses would cost too much, and it is hard to know what the city should do about it.”",

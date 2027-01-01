@@ -16,9 +16,9 @@ export const bank = build("1.7", [
     "processes",
     1,
     "easy",
-    "What is the main source of energy for the water cycle?",
+    "What is the primary source of energy for the water cycle?",
     [
-      ["Wind", "Wind moves water vapor, but the sun powers the wind too."],
+      ["Wind", "Wind moves water vapor, but the sun powers the wind as well."],
       ["Ocean currents", "Currents move water but are not the main energy source."],
       ["The sun", null],
       ["Earth’s magnetic field", "It has no role in moving water."],
@@ -49,7 +49,7 @@ export const bank = build("1.7", [
     "land-use",
     5,
     "medium",
-    "Based on the table, which statement is correct?",
+    "Based on the table, which of the following statements is correct?",
     [
       [
         "The city received less rain than the forest did, so it had less infiltration.",
@@ -141,13 +141,13 @@ export const bank = build("1.7", [
     "Earth has about 1,400 million cubic kilometers of water. About 2.5% of it is fresh, and about 1% of the fresh water is easy to reach in lakes, rivers, and shallow soil. About how much is that?",
     [
       ["35 million km³", "This is all of the fresh water."],
-      ["14 million km³", "This is 1% of all water and not 1% of the fresh water."],
+      ["14 million km³", "This is 1% of all water rather than 1% of the fresh water."],
       ["3.5 million km³", "This takes 10% of the fresh water instead of 1%."],
       ["0.35 million km³", null],
     ],
     "A",
     "1,400 × 0.025 = 35 million km³ of fresh water, and 35 × 0.01 = 0.35 million km³.",
-    "The second percentage applies to the fresh water and not to the total.",
+    "The second percentage applies to the fresh water rather than to the total.",
   ),
   question(
     "processes",
@@ -161,8 +161,8 @@ export const bank = build("1.7", [
       ],
       ["The amount of groundwater falls, because infiltration refills it slowly.", null],
       [
-        "The amount of water on Earth decreases, because groundwater is used up for good.",
-        "Water is moved to another reservoir and not destroyed.",
+        "The amount of water on Earth decreases, because groundwater is used up permanently.",
+        "Water is moved to another reservoir rather than destroyed.",
       ],
       [
         "Rainfall increases until the groundwater is replaced.",

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -225,7 +225,7 @@
       "title": "DNA and RNA Structure",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+      "summary": "The structure of DNA and RNA, and how genetic material is organized in cells."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "Transcription and RNA Processing",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "The gene never leaves the nucleus. A copy does, after some careful cutting."
+    "summary": "How transcription produces RNA from DNA, and how eukaryotic cells process mRNA."
   },
   "framework": null,
-  "contentRevision": "382274c005738078",
+  "contentRevision": "1b143ae884da2f75",
   "questions": [
     {
       "id": "bio-6-3-q01",
@@ -339,7 +339,7 @@
       "choiceExplanations": [
         "Introns are cut out, and exons are joined together.",
         "The ribosome will need this.",
-        "This is added and not removed.",
+        "This is added rather than removed.",
         "Exons are kept and expressed."
       ],
       "nearMissIndex": 2,
@@ -368,7 +368,7 @@
       "explanation": "The cap helps the ribosome to recognize the mRNA, and the tail makes it more stable.",
       "choiceExplanations": [
         "They are not part of the code for the protein.",
-        "The introns are within the transcript and not at its ends.",
+        "The introns are within the transcript rather than at its ends.",
         "The cap helps the ribosome to recognize the mRNA, and the tail makes it more stable.",
         "This takes reverse transcriptase."
       ],
@@ -387,7 +387,7 @@
       "concept": "processing",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Humans have about 20,000 genes for proteins but make many more kinds of proteins than that. What helps to explain this?",
+      "prompt": "Humans have about 20,000 genes for proteins but make many more types of proteins than that. What helps to explain this?",
       "choices": [
         "Each gene is copied several times in S phase.",
         "Each codon stands for several amino acids.",
@@ -417,7 +417,7 @@
       "concept": "reading",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement about RNA polymerase is correct?",
+      "prompt": "Which of the following statements about RNA polymerase is correct?",
       "choices": [
         "It reads the template 5′ to 3′.",
         "It builds RNA in the 5′ to 3′ direction.",
@@ -477,7 +477,7 @@
       "concept": "processing",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "Which conclusion is best supported by the table?",
+      "prompt": "Which of the following conclusions is best supported by the table?",
       "choices": [
         "The two cells keep different sets of exons.",
         "Muscle cells have a shorter gene than nerve cells do.",
@@ -540,9 +540,9 @@
       "correctAnswer": 1,
       "explanation": "rRNA is a working part of the ribosome. Without ribosomes that work, mRNA cannot be translated.",
       "choiceExplanations": [
-        "This uses RNA polymerase and not ribosomes.",
+        "This uses RNA polymerase rather than ribosomes.",
         "rRNA is a working part of the ribosome. Without ribosomes that work, mRNA cannot be translated.",
-        "This happens in the nucleus, before any ribosome is needed.",
+        "This occurs in the nucleus, before any ribosome is needed.",
         "This does not use ribosomes directly."
       ],
       "nearMissIndex": 2,
@@ -568,12 +568,12 @@
         "The mRNA has extra bases, and the protein is changed."
       ],
       "correctAnswer": 3,
-      "explanation": "The intron may stay in the mRNA. The ribosome would read it as if it were part of the message.",
+      "explanation": "The intron may remain in the mRNA. The ribosome would read it as if it were part of the message.",
       "choiceExplanations": [
         "Splicing comes after transcription.",
-        "Splicing does not change the kind of nucleic acid.",
+        "Splicing does not change the type of nucleic acid.",
         "Introns do not matter only when they are removed.",
-        "The intron may stay in the mRNA. The ribosome would read it as if it were part of the message."
+        "The intron may remain in the mRNA. The ribosome would read it as if it were part of the message."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What will the ribosome do with a piece that should not be there?",

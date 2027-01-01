@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "Evaluating Improper Integrals",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "How a region that never ends can have a finite area. This topic is on the BC Exam only."
+    "summary": "How to evaluate improper integrals and determine whether they converge. This topic is on the BC Exam only."
   },
   "framework": null,
-  "contentRevision": "9f6cac0f1a11dee5",
+  "contentRevision": "cfc4cc65581dc4b9",
   "questions": [
     {
       "id": "calcbc-6-13-q01",
@@ -313,7 +313,7 @@
         "1/x² is unbounded only near 0, which is outside [1, 4].",
         "1/(x − 2)² has a vertical asymptote at x = 2, which is inside [0, 3].",
         "The asymptote is at x = −1.",
-        "√x is defined and bounded on the whole interval."
+        "√x is defined and bounded on the entire interval."
       ],
       "nearMissIndex": 0,
       "distinguisher": "An asymptote matters only if it is in the interval.",
@@ -338,12 +338,12 @@
         "1/3"
       ],
       "correctAnswer": 3,
-      "explanation": "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term goes to 0 as b → ∞.",
+      "explanation": "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term approaches 0 as b → ∞.",
       "choiceExplanations": [
         "The function is positive, so the area cannot be negative.",
         "This is the exponent. Integrate and take a limit.",
         "p = 4 is greater than 1.",
-        "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term goes to 0 as b → ∞."
+        "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term approaches 0 as b → ∞."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Subtracting the value at 1, which is −1/3, makes the answer positive.",
@@ -368,12 +368,12 @@
         "every p > 0"
       ],
       "correctAnswer": 0,
-      "explanation": "The area up to b has b^(1 − p) in it, and that goes to 0 only if 1 − p is negative.",
+      "explanation": "The area up to b has b^(1 − p) in it, and that approaches 0 only if 1 − p is negative.",
       "choiceExplanations": [
-        "The area up to b has b^(1 − p) in it, and that goes to 0 only if 1 − p is negative.",
+        "The area up to b has b^(1 − p) in it, and that approaches 0 only if 1 − p is negative.",
         "At p = 1 the integral is ln b, which grows without limit.",
         "With a small p, the graph falls too slowly.",
-        "The function goes to 0, but that is not enough."
+        "The function approaches 0, but that is not enough."
       ],
       "nearMissIndex": 1,
       "distinguisher": "1/x is the borderline case, and it diverges.",
@@ -403,7 +403,7 @@
         "The antiderivative divides by 3.",
         "Subtracting −1/3 at the lower limit gives a positive number.",
         "∫[0, b] e^(−3x) dx = −(1/3)e^(−3b) + 1/3. As b → ∞, this approaches 1/3.",
-        "e^(−3x) goes to 0 fast enough for the area to be finite."
+        "e^(−3x) approaches 0 fast enough for the area to be finite."
       ],
       "nearMissIndex": 1,
       "distinguisher": "At x = 0 the antiderivative is −1/3, and you subtract it.",
@@ -450,7 +450,7 @@
       "concept": "unbounded",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement about ∫[−1, 1] 1/x² dx is true?",
+      "prompt": "Which of the following statements about ∫[−1, 1] 1/x² dx is true?",
       "choices": [
         "It equals −2.",
         "It equals 0, by symmetry.",
@@ -466,7 +466,7 @@
         "This doubles a value of −1/x and ignores the asymptote."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for asymptotes inside the interval before you use the Fundamental Theorem.",
+      "distinguisher": "Identify asymptotes inside the interval before you use the Fundamental Theorem.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -520,7 +520,7 @@
       "correctAnswer": 1,
       "explanation": "By parts, an antiderivative is −x e^(−x) − e^(−x). From 0 to b that is −b e^(−b) − e^(−b) + 1. By L’Hospital’s Rule, b/eᵇ → 0, so the limit is 1.",
       "choiceExplanations": [
-        "The term b e^(−b) goes to 0, but another term does not.",
+        "The term b e^(−b) approaches 0, but another term does not.",
         "By parts, an antiderivative is −x e^(−x) − e^(−x). From 0 to b that is −b e^(−b) − e^(−b) + 1. By L’Hospital’s Rule, b/eᵇ → 0, so the limit is 1.",
         "The value at the lower limit is −e⁰ = −1.",
         "x grows, but e^(−x) shrinks much faster."

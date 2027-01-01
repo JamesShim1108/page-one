@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("4.2", {
   summary:
-    "You do not know μ. That is why you are sampling. You do not know σ either, and that takes a new curve.",
+    "How to construct a confidence interval for a population mean with the t-distribution.",
   minutes: 9,
   learningGoals: [
     "4.2.A Describe t-distributions.",

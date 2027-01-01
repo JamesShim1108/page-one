@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.15", {
   summary:
-    "Two world wars, two waves of reform, two debates over America’s role. This period was made for comparison essays.",
+    "A guide to comparing developments in Period 7, including two world wars, two eras of reform, and debates over foreign policy.",
   minutes: 9,
   goals: [
     "Compare the home fronts of the two world wars.",

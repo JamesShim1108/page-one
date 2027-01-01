@@ -14,7 +14,7 @@ export const bank = {
       choices: ["(64, 3)", "(3, 64)", "(−3, 64)", "(4, 3)"],
       correctAnswer: 0,
       explanation:
-        "If (s, t) is on g(x) = bˣ, then (t, s) is on f(x) = log_b x. So (64, 3) is on the graph of f.",
+        "If (s, t) is on g(x) = bˣ, then (t, s) is on f(x) = log_b x. Therefore, (64, 3) is on the graph of f.",
       sourceIds: ["ced", "ced-topic-2-10"],
       choiceExplanations: [
         "log₄ 64 = 3, so (64, 3) is on f.",
@@ -45,7 +45,8 @@ export const bank = {
         "Reflecting over y = −x does not give an inverse.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Inverses swap coordinates, which is a reflection over y = x.",
+      distinguisher:
+        "Inverses interchange coordinates, which is a reflection over y = x.",
     },
     {
       id: "precalculus-2-10-q03",
@@ -53,7 +54,7 @@ export const bank = {
       concept: "inverse-relationship",
       difficulty: "Quick check",
       skill: "describe",
-      prompt: "Which statement describes logarithmic growth?",
+      prompt: "Which of the following statements describes logarithmic growth?",
       choices: [
         "Output values change multiplicatively as input values change additively.",
         "Output values change additively as input values change additively.",
@@ -133,7 +134,7 @@ export const bank = {
       choices: ["4", "27", "6", "54"],
       correctAnswer: 0,
       explanation:
-        "The inputs are multiplied by 3 each time, and the outputs increase by 1. So h(81) = 4.",
+        "The inputs are multiplied by 3 each time, and the outputs increase by 1. Therefore, h(81) = 4.",
       sourceIds: ["ced", "ced-topic-2-10"],
       choiceExplanations: [
         "Multiplying the input by 3 adds 1 to the output: 3 + 1 = 4.",
@@ -225,7 +226,7 @@ export const bank = {
       difficulty: "Core",
       skill: "describe",
       prompt:
-        "For the exponential function g(x) = 6ˣ, output values change proportionally as input values increase in equal-length intervals. Which statement is true for f(x) = log₆ x?",
+        "For the exponential function g(x) = 6ˣ, output values change proportionally as input values increase in equal-length intervals. Which of the following statements is true for f(x) = log₆ x?",
       choices: [
         "Output values change proportionally as input values increase in equal-length intervals.",
         "Output values decrease as input values increase in equal-length intervals.",

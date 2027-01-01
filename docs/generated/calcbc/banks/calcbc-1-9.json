@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -393,7 +393,7 @@
       "choiceExplanations": [
         "This would suggest a vertical asymptote, but x − 4 cancels.",
         "This would suggest a limit of 0.",
-        "This fits x + 4 and not x.",
+        "This fits x + 4 rather than x.",
         "x(x − 4)/(x − 4) = x for x ≠ 4, so f(3.99) = 3.99 and f(4.01) = 4.01."
       ],
       "nearMissIndex": 2,
@@ -423,7 +423,7 @@
       "choiceExplanations": [
         "This uses f(3) = 1 and g(3) = 7.",
         "The numerator approaches 4, and the denominator approaches −2 + 3 = 1, so the limit is about 4.",
-        "This leaves out the x in the denominator.",
+        "This omits the x in the denominator.",
         "This uses 2 for the limit of g instead of −2."
       ],
       "nearMissIndex": 2,
@@ -566,7 +566,7 @@
       "concept": "mixing-forms",
       "difficulty": "hard",
       "skill": "notation",
-      "prompt": "The table is the only information given about g. Which statement about lim x→3 g(x) uses the most appropriate language?",
+      "prompt": "The table is the only information given about g. Which of the following statements about lim x→3 g(x) uses the most appropriate language?",
       "choices": [
         "lim x→3 g(x) = 7, because g(3) = 7",
         "The table proves that lim x→3 g(x) = −2",

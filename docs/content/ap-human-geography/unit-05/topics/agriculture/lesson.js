@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
   summary:
-    "Why does Italy grow olives, Kansas grow wheat, and Mongolia raise horses? Start with the weather, and then ask how much work goes into each acre.",
+    "How climate influences agriculture, and how intensive and extensive practices differ.",
   minutes: 8,
   learningGoals: [
     "PSO-5.A Explain the connection between physical geography and agricultural practices.",

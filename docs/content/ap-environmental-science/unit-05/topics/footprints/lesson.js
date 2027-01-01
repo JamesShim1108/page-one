@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.11", {
   summary:
-    "How much land and sea does it take to feed, warm, and clean up after you? The answer can be measured in hectares.",
+    "How to measure and compare the ecological footprints of individuals and populations.",
   minutes: 5,
   learningGoals: ["EIN-2.N Explain the variables measured in an ecological footprint."],
   bigIdea:

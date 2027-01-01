@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
   summary:
-    "The kinds of memory you have, the biology behind them, and three models of how memory works.",
+    "The types of memory, their biological basis, and three models of how memory functions.",
   minutes: 14,
   learningGoals: [
     "2.3.A Explain how the types, structures, and processes of memory work.",

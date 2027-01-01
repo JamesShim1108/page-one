@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.3", {
   summary:
-    "Kale, broccoli, and cabbage are one species. Someone, a long time ago, was choosing.",
+    "How humans change populations through selective breeding, and how this compares with natural selection.",
   minutes: 6,
   learningGoals: ["7.3.A Explain how humans can affect diversity within a population."],
   bigIdea:
@@ -16,7 +16,7 @@ export const lesson = build("7.3", {
       [
         "In artificial selection, people decide which individuals breed. The rules are the same as in nature. There must be variation, and it must be inherited. Only the judge is different.",
         table(
-          "Mean hairs per leaf (made up for practice)",
+          "Mean hairs per leaf (hypothetical data)",
           ["Generation", "Hairiest 10% bred", "Parents chosen at random"],
           [
             ["1", "11", "11"],

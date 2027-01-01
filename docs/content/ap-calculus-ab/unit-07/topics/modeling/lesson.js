@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.1", {
-  summary:
-    "An equation that does not tell you where something is, but only how it is changing.",
+  summary: "How to write a differential equation that models a described relationship.",
   minutes: 8,
   learningGoals: [
     "FUN-7.A Interpret verbal statements of problems as differential equations involving a derivative expression.",

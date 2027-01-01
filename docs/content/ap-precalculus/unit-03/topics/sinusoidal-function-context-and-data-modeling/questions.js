@@ -45,7 +45,7 @@ export const bank = {
       choiceExplanations: [
         "26 is the full difference; the amplitude is half of it.",
         "d is the midline, the average of 38 and 12, not the minimum.",
-        "This swaps the amplitude and the midline.",
+        "This interchanges the amplitude and the midline.",
         "Half the difference and the average.",
       ],
       nearMissIndex: 1,
@@ -62,7 +62,7 @@ export const bank = {
       choices: ["c = −2π/3", "c = 4", "c = −4", "c = 2π/3"],
       correctAnswer: 2,
       explanation:
-        "Sine increases through its midline when its input is 0. So (π/6)(4 + c) = 0, which gives c = −4: the graph is shifted 4 units to the right.",
+        "Sine increases through its midline when its input is 0. Therefore, (π/6)(4 + c) = 0, which gives c = −4: the graph is shifted 4 units to the right.",
       sourceIds: ["ced", "ced-topic-3-7"],
       choiceExplanations: [
         "−2π/3 = −(π/6)(4) mixes in the factor b; c is measured in units of t.",
@@ -122,7 +122,7 @@ export const bank = {
         "h(0) = 25 − 20 = 5, the bottom of the wheel.",
         "h(0) = 45, the top of the wheel, but the rider boards at the bottom.",
         "b = 8 makes the period 2π/8, about 0.79 minute.",
-        "This swaps the radius and the height of the center.",
+        "This interchanges the radius and the height of the center.",
       ],
       nearMissIndex: 1,
       distinguisher: "Starting at a minimum means −a cos, with a > 0.",

@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -217,7 +217,7 @@
       "title": "Rotational Kinematics",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+      "summary": "How to describe rotation with angular displacement, velocity, and acceleration."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Torque",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Push a door near the hinge, and nothing much happens. Push at the handle, and it swings."
+    "summary": "How to calculate torque from a force and its lever arm."
   },
   "framework": null,
-  "contentRevision": "76e937fefcff3839",
+  "contentRevision": "dd042ae67664e059",
   "questions": [
     {
       "id": "phys1-5-3-q01",
@@ -259,7 +259,7 @@
       "concept": "define",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "You push on a door at a right angle with 20 N, 0.80 m from the hinges. What is the torque?",
+      "prompt": "A 20 N force is applied to a door at a right angle, 0.80 m from the hinges. What is the torque?",
       "choices": [
         "25 N·m",
         "16 N·m",
@@ -272,7 +272,7 @@
         "This divides the force by the distance.",
         "τ = rF sin 90° = 0.80(20) = 16 N·m.",
         "This adds the force and the distance.",
-        "That would be right for a push straight toward the hinges."
+        "That would be correct for a push straight toward the hinges."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Multiply the force by the distance from the axis.",
@@ -352,7 +352,7 @@
       "prompt": "What is the lever arm of a force?",
       "choices": [
         "The distance from the axis to the center of mass",
-        "The length of the whole object",
+        "The length of the entire object",
         "The shortest distance from the axis to the force’s line",
         "The distance from one end of the object to the force"
       ],
@@ -365,7 +365,7 @@
         "Measure from the axis, not from an end."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of the word “shortest.”",
+      "distinguisher": "Consider the word “shortest.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -390,7 +390,7 @@
       "explanation": "Left: 300(2.0) = 600 N·m counterclockwise. Right: 400(1.2) = 480 N·m clockwise. The net is 120 N·m counterclockwise.",
       "choiceExplanations": [
         "The two torques turn in opposite directions, so subtract them.",
-        "The size is right. Compare 600 with 480 to find the direction.",
+        "The size is correct. Compare 600 with 480 to find the direction.",
         "This subtracts the weights. Multiply by the distances first.",
         "Left: 300(2.0) = 600 N·m counterclockwise. Right: 400(1.2) = 480 N·m clockwise. The net is 120 N·m counterclockwise."
       ],
@@ -417,10 +417,10 @@
         "Forces on a beam are not vectors."
       ],
       "correctAnswer": 1,
-      "explanation": "The same force gives a different torque at a different place, so the drawing has to show the place.",
+      "explanation": "The same force gives a different torque at a different place, so the drawing must show the place.",
       "choiceExplanations": [
         "A dot can stand for any mass.",
-        "The same force gives a different torque at a different place, so the drawing has to show the place.",
+        "The same force gives a different torque at a different place, so the drawing must show the place.",
         "It does, at the center of mass.",
         "Every force is a vector."
       ],
@@ -450,7 +450,7 @@
       "explanation": "The center of mass of a uniform beam is its middle. A downward force to the right of the axis turns the beam clockwise.",
       "choiceExplanations": [
         "The weight acts at the center of mass, which is not at the hinge.",
-        "The direction is right, but the mass is not all at the end.",
+        "The direction is correct, but the mass is not all at the end.",
         "The center of mass of a uniform beam is its middle. A downward force to the right of the axis turns the beam clockwise.",
         "The middle is half a length away from the hinge."
       ],
@@ -482,7 +482,7 @@
         "Up at the end: 2(30) = 60 N·m counterclockwise. Down at the middle: 1(40) = 40 N·m clockwise. The net is 20 N·m counterclockwise.",
         "The two torques have opposite directions.",
         "Check which of the two torques is larger.",
-        "This subtracts the forces and leaves out the distances."
+        "This subtracts the forces and omits the distances."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The smaller force has the longer arm.",

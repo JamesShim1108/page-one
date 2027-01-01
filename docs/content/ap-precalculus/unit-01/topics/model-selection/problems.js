@@ -451,7 +451,7 @@ export const problems = [
         ],
         solution: [
           `The first differences are ${differences(values).map(num).join(", ")}.`,
-          `The first differences equal ${num(m1)} for the first ${breakpoint} intervals and ${num(m2)} after that. So the rate is ${num(m1)} gallons per minute at first and ${num(m2)} gallons per minute later.`,
+          `The first differences equal ${num(m1)} for the first ${breakpoint} intervals and ${num(m2)} after that. Therefore, the rate is ${num(m1)} gallons per minute at first and ${num(m2)} gallons per minute later.`,
           `The rate changes at x = ${breakpoint} minutes, so a piecewise-defined function with two linear pieces models the data.`,
         ],
         data: { values, breakpoint, m1, m2 },

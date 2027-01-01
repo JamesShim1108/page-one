@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.2", {
   summary:
-    "Selection sees what an organism does and never what its genes say. Three curves show what it can do to a population.",
+    "How selection acts on phenotypes, and how directional, stabilizing, and disruptive selection differ.",
   minutes: 8,
   learningGoals: [
     "7.2.A Describe the importance of phenotypic variation in a population.",
@@ -19,7 +19,7 @@ export const lesson = build("7.2", {
       [
         "Anything that makes some phenotypes do better than others is a selective pressure. It may be a predator, a disease, a drought, or a poison sprayed on a field.",
         table(
-          "Percent of people who live to be adults (made up for practice)",
+          "Percent of people who live to be adults (hypothetical data)",
           ["Genotype", "With malaria", "Without malaria"],
           [
             ["AA", "84%", "96%"],

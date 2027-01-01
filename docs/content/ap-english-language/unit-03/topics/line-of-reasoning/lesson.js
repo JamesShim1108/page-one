@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary:
-    "An argument is a path. Can your reader follow it from the first step to the last?",
+  summary: "How to trace and construct a line of reasoning that leads to a conclusion.",
   minutes: 8,
   learningGoals: [
     "5.A (REO-1) Describe the line of reasoning and explain whether it supports an argument’s overarching thesis.",

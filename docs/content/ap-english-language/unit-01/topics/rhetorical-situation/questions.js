@@ -13,7 +13,7 @@ export const bank = build("1.1", [
     [
       [
         "The importance of swimming",
-        "This is a topic and not an event that set off the essay.",
+        "This is a topic rather than an event that set off the essay.",
       ],
       ["The coach’s wish to keep the pool open", "This is the purpose."],
       ["The city’s plan to close the pool", null],
@@ -39,7 +39,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "It names a group and something that the group cares about.",
-    "Ask which description would help you to explain a writer’s choice.",
+    "Determine which description would help you to explain a writer’s choice.",
   ),
   question(
     "read-one",
@@ -49,7 +49,7 @@ export const bank = build("1.1", [
     [
       [
         "A trial of a man who escaped from slavery",
-        "“Mourn” and “stripes” describe slavery and not a trial.",
+        "“Mourn” and “stripes” describe slavery rather than a trial.",
       ],
       [
         "A meeting of members of Congress",
@@ -63,7 +63,7 @@ export const bank = build("1.1", [
     ],
     "C",
     "The introduction says so, and so does “this glorious anniversary.”",
-    "Look at the lines above the passage before the passage itself.",
+    "Consider the lines above the passage before the passage itself.",
     july,
   ),
   question(
@@ -123,7 +123,7 @@ export const bank = build("1.1", [
     "exigence-purpose",
     1,
     "medium",
-    "Which statement best describes the exigence of the letter?",
+    "Which of the following statements best describes the exigence of the letter?",
     [
       [
         "Douglass wants to be praised for his achievements.",
@@ -141,7 +141,7 @@ export const bank = build("1.1", [
     ],
     "C",
     "The introduction names the request, and the letter names the moment: slavery is “at the bar of public opinion.”",
-    "Look for what was happening before he wrote.",
+    "Identify what was happening before he wrote.",
     letter,
   ),
   question(
@@ -189,12 +189,12 @@ export const bank = build("1.1", [
       ],
       [
         "It proves that he has not prepared for the lectures.",
-        "He is anxious about their hopes and not about his preparation.",
+        "He is anxious about their hopes rather than about his preparation.",
       ],
     ],
     "C",
     "He is an expert speaking to people who expect a great deal. A gentle warning protects their trust.",
-    "Ask what this audience hopes for, and what could go wrong.",
+    "Determine what this audience hopes for, and what could go wrong.",
     james,
   ),
   question(
@@ -205,13 +205,13 @@ export const bank = build("1.1", [
     [
       [
         "Teachers preside over “several schoolrooms” around the country.",
-        "This describes the audience and not what led to the talks.",
+        "This describes the audience rather than what led to the talks.",
       ],
       ["James will speak for only a “few hours.”", "This is part of the context."],
       ["Teachers have “more and more” turned to psychologists for help.", null],
       [
         "James calls his own lectures “simple talks.”",
-        "This is a modest description and not a cause.",
+        "This is a modest description rather than a cause.",
       ],
     ],
     "B",

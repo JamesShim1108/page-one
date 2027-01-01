@@ -43,7 +43,7 @@ export const bank = build("6.1", [
       ],
       [
         "The average rate of flow over the 10 minutes",
-        "You would divide the area by 10 to get the average rate.",
+        "You would divide the area by 10 to obtain the average rate.",
       ],
     ],
     "C",
@@ -72,7 +72,7 @@ export const bank = build("6.1", [
     "The rate of snowfall rises steadily from 0 to 4 inches per hour over 3 hours. How much snow falls in the 3 hours?",
     [
       ["6 inches", null],
-      ["12 inches", "This is 4 × 3, as if the rate were 4 the whole time."],
+      ["12 inches", "This is 4 × 3, as if the rate were 4 the entire time."],
       ["4/3 inches", "This is the slope of the rate graph."],
       ["7 inches", "This adds the rate and the time."],
     ],
@@ -142,8 +142,8 @@ export const bank = build("6.1", [
       ["The amount is less at t = 6 than at t = 2.", null],
     ],
     "B",
-    "A negative rate means that the amount goes down for the whole interval.",
-    "A negative rate tells you the direction of change and nothing about the size of the amount.",
+    "A negative rate means that the amount decreases for the entire interval.",
+    "A negative rate indicates the direction of change and nothing about the size of the amount.",
   ),
   question(
     "sign-and-units",

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -237,7 +237,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     {
       "id": "calcab-5-2",
@@ -248,7 +248,7 @@
       "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Where the highest and lowest values of a function can be."
+      "summary": "How the extreme value theorem and critical points locate the extrema of a function."
     },
     {
       "id": "calcab-5-3",
@@ -259,7 +259,7 @@
       "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How the sign of f′ shows where f rises and falls."
+      "summary": "How the sign of f′ determines where f increases and decreases."
     },
     {
       "id": "calcab-5-4",
@@ -270,7 +270,7 @@
       "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How a sign change in f′ tells a peak from a valley."
+      "summary": "How the first derivative test identifies relative maximums and minimums."
     },
     {
       "id": "calcab-5-5",
@@ -292,7 +292,7 @@
       "title": "Determining Concavity of Functions over Their Domains",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How f″ shows which way a graph bends."
+      "summary": "How the second derivative determines the concavity of a graph."
     },
     {
       "id": "calcab-5-7",
@@ -303,7 +303,7 @@
       "title": "Using the Second Derivative Test to Determine Extrema",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How to classify a critical point with one value of f″."
+      "summary": "How the second derivative test classifies critical points."
     },
     {
       "id": "calcab-5-8",
@@ -314,7 +314,7 @@
       "title": "Sketching Graphs of Functions and Their Derivatives",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How to go from f′ and f″ to the shape of f, and back."
+      "summary": "How to sketch the graph of f from f′ and f″, and the graphs of its derivatives from f."
     },
     {
       "id": "calcab-5-9",
@@ -325,7 +325,7 @@
       "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How the key features of f, f′, and f″ line up."
+      "summary": "How the key features of f, f′, and f″ are related."
     },
     {
       "id": "calcab-5-10",
@@ -336,7 +336,7 @@
       "title": "Introduction to Optimization Problems",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How to turn a “greatest” or “least” question into a function of one variable."
+      "summary": "How to express an optimization problem as a function of one variable."
     },
     {
       "id": "calcab-5-11",
@@ -347,7 +347,7 @@
       "title": "Solving Optimization Problems",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How to solve an optimization problem, prove the answer, and say what it means."
+      "summary": "How to solve an optimization problem, justify the answer, and interpret it in context."
     },
     {
       "id": "calcab-5-12",

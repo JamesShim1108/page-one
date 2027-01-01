@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary:
-    "Claim, evidence, and the sentence that everyone forgets: what the evidence shows.",
+  summary: "How to write a paragraph that links a claim and evidence with commentary.",
   minutes: 7,
   learningGoals: [
     "7.A (LAN-1) Develop a paragraph that includes a claim that requires defense with evidence from the text and the evidence itself.",

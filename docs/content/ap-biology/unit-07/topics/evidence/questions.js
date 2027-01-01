@@ -30,7 +30,7 @@ export const bank = build("7.6", [
     ],
     "A",
     "Each layer was laid down on the one below, so the lowest is the oldest.",
-    "Think of a pile of newspapers. Where is last month’s?",
+    "Consider a pile of newspapers. Where is last month’s?",
   ),
   question(
     "bodies",
@@ -62,10 +62,10 @@ export const bank = build("7.6", [
         "This would not show in a sequence.",
       ],
       ["To find the age of a rock", "This is done with isotopes."],
-      ["To find out which species is the best", "Evolution has no best species."],
+      ["To determine which species is the best", "Evolution has no best species."],
     ],
     "C",
-    "The more recently two species shared an ancestor, the less time there has been for differences to build up.",
+    "The more recently two species shared an ancestor, the less time there has been for differences to accumulate.",
     "Fewer differences point to what?",
   ),
   question(
@@ -76,7 +76,7 @@ export const bank = build("7.6", [
     [
       [
         "Whales are growing legs.",
-        "The bones are what is left of something and not the beginning of it.",
+        "The bones are what is left of something rather than the beginning of it.",
       ],
       ["Whales use these bones for walking.", "They have no legs."],
       ["Whales had ancestors with legs.", null],
@@ -96,7 +96,7 @@ export const bank = build("7.6", [
       ["17,100 years", "After three, 12.5% would be left."],
       [
         "22,800 years",
-        "Multiply by the number of half-lives, which is two, and not by four.",
+        "Multiply by the number of half-lives, which is two, not by four.",
       ],
       ["11,400 years", null],
     ],
@@ -117,7 +117,7 @@ export const bank = build("7.6", [
     ],
     "C",
     "It has only 1 difference from the human protein.",
-    "Look for the smallest number.",
+    "Identify the smallest number.",
     cytochrome,
   ),
   question(
@@ -127,7 +127,7 @@ export const bank = build("7.6", [
     "Cytochrome c works in the electron transport chain. Why is it useful for comparing species as different as humans and flies?",
     [
       ["It is different in every individual.", "It is nearly the same within a species."],
-      ["It is found only in animals.", "Plants and fungi have it too."],
+      ["It is found only in animals.", "Plants and fungi have it as well."],
       ["Nearly all eukaryotes have it.", null],
       ["It changes to suit each environment.", "Its job is the same everywhere."],
     ],
@@ -140,7 +140,7 @@ export const bank = build("7.6", [
     "bodies",
     6,
     "hard",
-    "Sharks and dolphins have similar shapes, but dolphins have the same bones in their flippers that land mammals have in their legs. What does this show?",
+    "Sharks and dolphins have similar shapes, but dolphins have the same bones in their flippers that land mammals have in their legs. What does this demonstrate?",
     [
       ["Similar shapes can evolve separately.", null],
       [
@@ -168,7 +168,7 @@ export const bank = build("7.6", [
     [
       [
         "One fish of this kind grew legs during its own life.",
-        "This is about a lineage over millions of years.",
+        "This concerns a lineage over millions of years.",
       ],
       ["The fossil may show a step between the two groups.", null],
       ["All fish now have leg-like fins.", "Most do not."],
@@ -176,13 +176,13 @@ export const bank = build("7.6", [
     ],
     "C",
     "It has features of both, and it comes from a time between them. This is what common descent predicts.",
-    "Put the three in order by age, and look at the limbs.",
+    "Put the three in order by age, and examine the limbs.",
   ),
   question(
     "sequences",
     6,
     "hard",
-    "Two species of mice look almost the same. Their DNA differs in many places. A third species looks different but has DNA very close to that of the first. Which two are more closely related, and why?",
+    "Two species of mice are nearly identical in appearance, but their DNA differs at many positions. A third species differs in appearance but has DNA very similar to that of the first. Which two are more closely related, and why?",
     [
       [
         "The two that look alike, because looks show ancestry best",
@@ -197,6 +197,6 @@ export const bank = build("7.6", [
     ],
     "B",
     "Similar looks can evolve separately. Matches at many places in the DNA are much harder to explain by chance.",
-    "Which kind of evidence is harder to fool?",
+    "Which type of evidence is harder to mislead?",
   ),
 ]);

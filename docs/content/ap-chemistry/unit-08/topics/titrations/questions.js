@@ -21,7 +21,7 @@ export const bank = build("8.5", [
     "easy",
     "The equivalence point is at 15.0 mL. What is the concentration of the acid?",
     [
-      ["0.133 M", "Divide the moles by 20.0 mL and not by 15.0 mL of acid."],
+      ["0.133 M", "Divide the moles by 20.0 mL rather than by 15.0 mL of acid."],
       ["0.0750 M", null],
       ["1.50 M", "Convert milliliters to liters."],
       ["0.100 M", "This is the concentration of the base."],
@@ -39,7 +39,7 @@ export const bank = build("8.5", [
     [
       ["2.7", "This is the pH at the start."],
       ["8.6", "This is the pH at the equivalence point."],
-      ["5.0", "This is at 12.5 mL and not halfway."],
+      ["5.0", "This is at 12.5 mL rather than halfway."],
       ["4.2", null],
     ],
     "B",
@@ -56,7 +56,7 @@ export const bank = build("8.5", [
       ["The pH at the equivalence point is above 7.", null],
       ["It takes 15.0 mL of base.", "This shows the number of moles."],
       ["The final pH is above 12.", "This comes from the extra base."],
-      ["The pH rises as base is added.", "This happens with strong acids too."],
+      ["The pH rises as base is added.", "This occurs with strong acids as well."],
     ],
     "D",
     "The conjugate base of a weak acid makes the solution basic.",
@@ -82,7 +82,7 @@ export const bank = build("8.5", [
     "shapes",
     1,
     "medium",
-    "A titration curve has two steep parts, at 12 mL and 24 mL. What does this tell you about the acid?",
+    "A titration curve has two steep parts, at 12 mL and 24 mL. What does this indicate about the acid?",
     [
       ["It is strong.", "The number of steep parts does not show strength."],
       ["Its concentration is 24 M.", "These are volumes."],

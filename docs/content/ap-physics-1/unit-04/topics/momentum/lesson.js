@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary: "Mass times velocity. One simple product that makes crashes easy.",
+  summary: "How to calculate the linear momentum of an object or a system.",
   minutes: 5,
   learningGoals: ["4.1.A Describe the linear momentum of an object or system."],
   bigIdea: "p = mv. Momentum is a vector, so its sign matters as much as its size.",

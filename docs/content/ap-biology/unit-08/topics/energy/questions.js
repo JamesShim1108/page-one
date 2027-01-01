@@ -33,22 +33,19 @@ export const bank = build("8.2", [
     "cycles",
     1,
     "easy",
-    "Which statement about energy and matter in an ecosystem is correct?",
+    "Which of the following statements about energy and matter in an ecosystem is correct?",
     [
       ["Both are recycled.", "Energy leaves as heat and is not used again."],
-      [
-        "Energy is recycled, and matter flows through.",
-        "This has them the wrong way around.",
-      ],
+      ["Energy is recycled, and matter flows through.", "This reverses them."],
       [
         "Neither one is recycled.",
-        "Carbon, nitrogen, and other matter are used again and again.",
+        "Carbon, nitrogen, and other matter are used repeatedly.",
       ],
       ["Matter is recycled, and energy flows through.", null],
     ],
     "B",
     "Atoms go around. Energy comes in as light and leaves as heat.",
-    "Does the sun have to keep shining? Do new carbon atoms have to keep arriving?",
+    "Does the sun must keep shining? Do new carbon atoms must keep arriving?",
   ),
   question(
     "budget",
@@ -109,7 +106,7 @@ export const bank = build("8.2", [
     "medium",
     "Which organisms turn nitrogen gas from the air into a form that plants can use?",
     [
-      ["Animals", "They get nitrogen from their food."],
+      ["Animals", "They obtain nitrogen from their food."],
       ["Certain bacteria", null],
       [
         "Fungi that break down wood",
@@ -122,7 +119,7 @@ export const bank = build("8.2", [
     ],
     "D",
     "Nitrogen-fixing bacteria make ammonia from N₂. Some live in the roots of beans and clover.",
-    "The job is done by microorganisms in the soil.",
+    "This process is carried out by microorganisms in the soil.",
   ),
   question(
     "cycles",
@@ -136,7 +133,7 @@ export const bank = build("8.2", [
       ],
       ["It does not follow the law of conservation of matter.", "All of the cycles do."],
       ["It has no important stage in the air.", null],
-      ["It happens only in the ocean.", "It takes place on land as well."],
+      ["It occurs only in the ocean.", "It occurs on land as well."],
     ],
     "A",
     "Phosphate comes from rocks. It moves through soil, water, and living things.",
@@ -160,7 +157,7 @@ export const bank = build("8.2", [
       ["The lizard, because it is colder", "A colder ectotherm uses less energy."],
     ],
     "B",
-    "An endotherm burns food to keep its body warm. In a cool room, this takes a lot of energy.",
+    "An endotherm burns food to keep its body warm. In a cool room, this takes a large amount of energy.",
     "Which one has to heat itself?",
   ),
   question(
@@ -181,8 +178,8 @@ export const bank = build("8.2", [
       ],
     ],
     "C",
-    "These bacteria are chemosynthetic. They get energy from small inorganic molecules, such as hydrogen sulfide, and are the producers of the community.",
-    "Someone has to be the producer. What could it use in place of light?",
+    "These bacteria are chemosynthetic. They obtain energy from small inorganic molecules, such as hydrogen sulfide, and are the producers of the community.",
+    "Someone must be the producer. What could it use in place of light?",
   ),
   question(
     "pyramid",
@@ -196,7 +193,7 @@ export const bank = build("8.2", [
       ["200 kcal", null],
     ],
     "B",
-    "Producers have 20,000, primary consumers get 2,000, and secondary consumers get 200.",
+    "Producers have 20,000, primary consumers receive 2,000, and secondary consumers receive 200.",
     "Count the steps from producers to secondary consumers. There are two.",
   ),
 ]);

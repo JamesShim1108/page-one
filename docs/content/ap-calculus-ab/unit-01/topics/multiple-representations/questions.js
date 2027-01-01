@@ -69,7 +69,7 @@ export const bank = build("1.9", [
         "This would suggest a vertical asymptote, but x − 4 cancels.",
       ],
       ["f(3.99) = 0.01, f(4.01) = −0.01", "This would suggest a limit of 0."],
-      ["f(3.99) = 7.99, f(4.01) = 8.01", "This fits x + 4 and not x."],
+      ["f(3.99) = 7.99, f(4.01) = 8.01", "This fits x + 4 rather than x."],
       ["f(3.99) = 3.99, f(4.01) = 4.01", null],
     ],
     "C",
@@ -84,7 +84,7 @@ export const bank = build("1.9", [
     [
       ["1/10", "This uses f(3) = 1 and g(3) = 7."],
       ["4", null],
-      ["−2", "This leaves out the x in the denominator."],
+      ["−2", "This omits the x in the denominator."],
       ["4/5", "This uses 2 for the limit of g instead of −2."],
     ],
     "C",
@@ -135,7 +135,7 @@ export const bank = build("1.9", [
     "mixing-forms",
     4,
     "hard",
-    "The table is the only information given about g. Which statement about lim x→3 g(x) uses the most appropriate language?",
+    "The table is the only information given about g. Which of the following statements about lim x→3 g(x) uses the most appropriate language?",
     [
       ["lim x→3 g(x) = 7, because g(3) = 7", "The value at 3 does not decide the limit."],
       ["The table proves that lim x→3 g(x) = −2", "A few values cannot prove a limit."],

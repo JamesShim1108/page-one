@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.5", {
   summary:
-    "In 1992, almost one voter in five chose Ross Perot. He won no electoral votes. The reason is in the rules.",
+    "How winner-take-all rules and other barriers limit the success of third parties.",
   minutes: 6,
   learningGoals: [
     "5.5.A Explain how structural barriers impact third-party and independent candidate success.",

@@ -20,7 +20,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for 5, with supporting work."],
         ],
         answer:
-          "For x < 3, f(x) = (x − 3)(x + 2)/(x − 3) = x + 2. So the limit from the left is 3 + 2 = 5.",
+          "For x < 3, f(x) = (x − 3)(x + 2)/(x − 3) = x + 2. Therefore, the limit from the left is 3 + 2 = 5.",
         review: ["1.6", "factor-and-cancel", "Factor and cancel"],
       },
       {
@@ -31,10 +31,10 @@ export const writingQuizzes = [
             "Limit from the right",
             "Earn the point for finding that the limit from the right, and f(3), equal 3k − 1.",
           ],
-          ["Value of k", "Earn the point for solving 3k − 1 = 5 to get k = 2."],
+          ["Value of k", "Earn the point for solving 3k − 1 = 5 to obtain k = 2."],
           [
             "Justification",
-            "Earn the point for saying that with k = 2 the two one-sided limits are equal and that they equal f(3).",
+            "Earn the point for stating that with k = 2 the two one-sided limits are equal and that they equal f(3).",
           ],
         ],
         answer:
@@ -61,7 +61,7 @@ export const writingQuizzes = [
         points: [
           [
             "Continuity",
-            "Earn the point for saying that h is continuous on [1, 2], for example because it is a polynomial.",
+            "Earn the point for stating that h is continuous on [1, 2], for example because it is a polynomial.",
           ],
           [
             "Values and conclusion",
@@ -79,7 +79,7 @@ export const writingQuizzes = [
       "Writing that the limit “equals 0/0” in part (a).",
       "Finding k in part (b) without mentioning f(3).",
       "Naming only x = 2 in part (c), because x² = 4 has two solutions.",
-      "Using the Intermediate Value Theorem in part (d) without saying that h is continuous.",
+      "Using the Intermediate Value Theorem in part (d) without stating that h is continuous.",
     ],
   }),
 ];

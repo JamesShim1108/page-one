@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.7", {
-  summary: "Who holds which power, and how money moves the line.",
+  summary:
+    "How the Constitution allocates power between the national and state governments, and how federal funding affects that balance.",
   minutes: 9,
   learningGoals: [
     "1.7.A Explain how societal needs affect the constitutional allocation of power between the national and state governments.",

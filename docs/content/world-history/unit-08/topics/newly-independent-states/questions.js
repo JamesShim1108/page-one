@@ -199,12 +199,13 @@ export const bank = {
       concept: "borders-migration",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "The passage best supports which claim about the end of empire?",
+      prompt:
+        "The passage best supports which of the following claims about the end of empire?",
       choices: [
         "It caused large movements of people",
         "It ended conflict in South Asia",
         "It had no effect on Europe",
-        "It took place without violence",
+        "It occurred without violence",
       ],
       correctAnswer: 0,
       explanation:
@@ -241,7 +242,7 @@ export const bank = {
       choiceExplanations: [
         "Egypt kept the canal.",
         "US and Soviet pressure forced Britain, France, and Israel out.",
-        "Nasser stayed in power.",
+        "Nasser remained in power.",
         "Israel withdrew.",
       ],
       nearMissIndex: 0,
@@ -267,7 +268,7 @@ export const bank = {
       explanation: "New states sought economic independence from former colonial powers.",
       sourceIds: ["ced-topic-8-6"],
       choiceExplanations: [
-        "The scramble for Africa took place in the 1880s, long before Suez.",
+        "The scramble for Africa occurred in the 1880s, long before Suez.",
         "New states sought economic independence from former colonial powers.",
         "The nationalization challenged Britain.",
         "The League of Nations dated from the 1919 peace settlement, long before 1956.",

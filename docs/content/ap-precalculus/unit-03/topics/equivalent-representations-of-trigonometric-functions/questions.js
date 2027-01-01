@@ -17,7 +17,7 @@ export const bank = {
         "cos²θ = 1 − sin²θ = 1 − 0.36 = 0.64, so cos θ = ±0.8. In Quadrant II, cosine is negative: cos θ = −0.8.",
       sourceIds: ["ced", "ced-topic-3-12"],
       choiceExplanations: [
-        "The size is right, but cosine is negative in Quadrant II.",
+        "The size is correct, but cosine is negative in Quadrant II.",
         "cos²θ = 0.64, and Quadrant II makes cos θ negative.",
         "0.4 = 1 − 0.6 skips the squares in the identity.",
         "−0.64 is −cos²θ; take the square root.",
@@ -170,7 +170,7 @@ export const bank = {
       ],
       correctAnswer: 0,
       explanation:
-        "Replace sin²θ with 1 − cos²θ: 2 − 2 cos²θ + cos θ − 1 = 0, so 2 cos²θ − cos θ − 1 = 0, which factors as (2 cos θ + 1)(cos θ − 1) = 0. So cos θ = −1/2, giving 2π/3 and 4π/3, or cos θ = 1, giving 0.",
+        "Replace sin²θ with 1 − cos²θ: 2 − 2 cos²θ + cos θ − 1 = 0, so 2 cos²θ − cos θ − 1 = 0, which factors as (2 cos θ + 1)(cos θ − 1) = 0. Therefore, cos θ = −1/2, giving 2π/3 and 4π/3, or cos θ = 1, giving 0.",
       sourceIds: ["ced", "ced-topic-3-12"],
       choiceExplanations: [
         "cos θ = 1 or −1/2.",

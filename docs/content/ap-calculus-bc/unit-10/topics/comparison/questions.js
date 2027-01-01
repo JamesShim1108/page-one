@@ -26,7 +26,7 @@ export const bank = build("10.6", [
     "direct",
     3,
     "easy",
-    "Suppose that 0 ≤ aₙ ≤ bₙ for every n. Which statement must be true?",
+    "Suppose that 0 ≤ aₙ ≤ bₙ for every n. Which of the following statements must be true?",
     [
       ["If Σ aₙ converges, then Σ bₙ converges.", "bₙ could be much larger."],
       ["If Σ bₙ diverges, then Σ aₙ diverges.", "aₙ could be much smaller."],
@@ -65,12 +65,12 @@ export const bank = build("10.6", [
     "limit",
     1,
     "medium",
-    "You want to test Σ (4n − 1)/(n³ + 2n) with the limit comparison test. Which series should you use?",
+    "The limit comparison test is to be applied to Σ (4n − 1)/(n³ + 2n). Which series is the most appropriate comparison?",
     [
       ["Σ 1/n", "The limit would be 0."],
       ["Σ 1/n³", "The limit would be infinite."],
       ["Σ 1/n²", null],
-      ["Σ 4n", "Keep the largest part of the bottom too."],
+      ["Σ 4n", "Keep the largest part of the bottom as well."],
     ],
     "A",
     "The terms act like 4n/n³ = 4/n², and the limit of the ratio is 4.",
@@ -80,7 +80,7 @@ export const bank = build("10.6", [
     "choose",
     1,
     "medium",
-    "Which statement about Σ 2ⁿ/(3ⁿ + 1) is true?",
+    "Which of the following statements about Σ 2ⁿ/(3ⁿ + 1) is true?",
     [
       ["It diverges, because 2ⁿ grows without limit.", "3ⁿ grows faster."],
       ["It diverges by comparison with Σ (2/3)ⁿ.", "This geometric series converges."],
@@ -95,7 +95,7 @@ export const bank = build("10.6", [
     "direct",
     3,
     "medium",
-    "A student writes, “1/(n + 5) < 1/n and Σ 1/n diverges, so Σ 1/(n + 5) diverges.” What is wrong?",
+    "A student writes, “1/(n + 5) < 1/n and Σ 1/n diverges, so Σ 1/(n + 5) diverges.” What is the error?",
     [
       ["The inequality is false.", "It is true."],
       ["The reason is not valid. Smaller terms prove nothing.", null],
@@ -128,7 +128,7 @@ export const bank = build("10.6", [
     "limit",
     1,
     "hard",
-    "Which statement about Σ sin(1/n) is true?",
+    "Which of the following statements about Σ sin(1/n) is true?",
     [
       ["It diverges by limit comparison with Σ 1/n.", null],
       [

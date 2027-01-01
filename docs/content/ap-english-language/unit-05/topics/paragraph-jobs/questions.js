@@ -8,7 +8,7 @@ export const bank = build("5.1", [
     "jobs",
     5,
     "easy",
-    "What is the main job of the sentence that begins “They were the first objects”?",
+    "What is the primary function of the sentence that begins “They were the first objects”?",
     [
       ["To give the city’s official count of the boxes", "No number appears."],
       ["To show how the boxes were part of every stage of growing up", null],
@@ -27,10 +27,10 @@ export const bank = build("5.1", [
     "parts",
     6,
     "easy",
-    "In a body paragraph, which kind of sentence usually explains how the evidence supports the claim?",
+    "In a body paragraph, which type of sentence usually explains how the evidence supports the claim?",
     [
       ["The title", "A title names the essay."],
-      ["The first sentence of the next paragraph", "That one begins a new job."],
+      ["The first sentence of the next paragraph", "That one introduces a new function."],
       ["The quotation", "This is the evidence itself."],
       ["The commentary", null],
     ],
@@ -60,7 +60,7 @@ export const bank = build("5.1", [
     ],
     "B",
     "A paragraph that does not help the thesis is in the wrong essay, however interesting it may be.",
-    "Think about the whole essay and not about the paragraph alone.",
+    "Think about the entire essay rather than about the paragraph alone.",
   ),
   question(
     "jobs",
@@ -109,7 +109,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "The military words are comic, but the missiles are rotten food. The reader smiles and then thinks again.",
-    "Ask what the “missiles” really are.",
+    "Determine what the “missiles” actually are.",
     boxes,
   ),
   question(
@@ -134,7 +134,7 @@ export const bank = build("5.1", [
     ],
     "C",
     "She lists what the boxes meant to children, and then says that you must keep this in mind “before” you can understand the residents’ enthusiasm.",
-    "Look at the word “before” in the last sentence. What has to come first?",
+    "Consider the word “before” in the last sentence. What has to come first?",
     boxes,
   ),
   question(
@@ -157,16 +157,16 @@ export const bank = build("5.1", [
     "link",
     6,
     "medium",
-    "The writer wants to add a sentence that ties the paragraph to a thesis about giving students more control over their day. Which would do this best?",
+    "The writer wants to add a sentence that ties the paragraph to a thesis about giving students more control over their day. Which would accomplish this best?",
     [
       [
         "A break that students can use as they choose teaches them to manage their own attention.",
         null,
       ],
-      ["Many teachers enjoy recess as well.", "This is about teachers."],
+      ["Many teachers enjoy recess as well.", "This concerns teachers."],
       [
         "Recess has been part of the school day for more than a hundred years.",
-        "This is history and not a link.",
+        "This is history rather than a link.",
       ],
       [
         "For all of these reasons, recess is very important and should always be given.",
@@ -175,7 +175,7 @@ export const bank = build("5.1", [
     ],
     "D",
     "It takes the subject of the paragraph, rest, and connects it with the idea in the thesis, control.",
-    "Look for the sentence that has a word or an idea from the thesis in it.",
+    "Identify the sentence that has a word or an idea from the thesis in it.",
     d,
   ),
   question(
@@ -203,7 +203,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "Readers who lived far from the ward could forget a number. A toddler who learns to climb on a garbage box is harder to forget.",
-    "Think about who would read this book, and how far they lived from Halsted Street.",
+    "Consider who would read this book, and how far they lived from Halsted Street.",
     boxes,
   ),
   question(
@@ -224,7 +224,7 @@ export const bank = build("5.1", [
       ],
     ],
     "B",
-    "A paragraph should do one job. The price of lunch belongs somewhere else or nowhere.",
+    "A paragraph should serve one purpose. The price of lunch belongs in another paragraph or should be omitted.",
     "Cover sentence 5 and read the paragraph again. Is anything missing?",
     d,
   ),

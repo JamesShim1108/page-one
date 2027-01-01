@@ -26,7 +26,7 @@ export const bank = build("9.2", [
     ],
     "A",
     "“I fancy I hear some one of my audience say.” He gives the critic a voice, and even a polite one.",
-    "Look at the words that come just before.",
+    "Consider the words that come just before.",
     w,
   ),
   question(
@@ -44,7 +44,7 @@ export const bank = build("9.2", [
       ["“Those who disagree point out that”", null],
     ],
     "C",
-    "The reader has to know whose idea is speaking. If the change of voice is not marked, your critic’s view may be taken for yours.",
+    "The reader must know whose idea is speaking. If the change of voice is not marked, your critic’s view may be taken for yours.",
     "Which one introduces another person?",
   ),
   question(
@@ -90,7 +90,7 @@ export const bank = build("9.2", [
       ],
     ],
     "A",
-    "An objection that is left unspoken stays in the room. He says it aloud and in its best form, and then he takes it apart.",
+    "An objection that is left unspoken remains in the room. He says it aloud and in its best form, and then he takes it apart.",
     "What would these listeners be thinking if he had not said it?",
     w,
   ),
@@ -106,7 +106,7 @@ export const bank = build("9.2", [
       ],
       [
         "They prove that enslaved people in Virginia committed very few crimes of any kind.",
-        "He speaks of laws and not of how often they were broken.",
+        "He speaks of laws rather than of how often they were broken.",
       ],
       [
         "They show that the listener has never read the laws of his own country.",
@@ -143,7 +143,7 @@ export const bank = build("9.2", [
       ],
     ],
     "C",
-    "It is commentary on what happened in Elm Falls, so it belongs right after the evidence.",
+    "It is commentary on what happened in Elm Falls, so it belongs immediately after the evidence.",
     "Which fact does this sentence explain?",
     d,
   ),
@@ -186,7 +186,7 @@ export const bank = build("9.2", [
       ],
       [
         "A claim that is supported only by a very old source",
-        "This is another kind of weakness.",
+        "This is another type of weakness.",
       ],
       [
         "An opponent who has agreed to lose the argument on purpose",
@@ -221,7 +221,7 @@ export const bank = build("9.2", [
       ],
       [
         "He changes the subject to a different question that will be easier to win.",
-        "He stays exactly on this one.",
+        "He remains exactly on this one.",
       ],
     ],
     "A",
@@ -237,7 +237,7 @@ export const bank = build("9.2", [
     [
       [
         "always in the last paragraph, just before the conclusion",
-        "This is a habit and not a rule.",
+        "This is a habit rather than a rule.",
       ],
       [
         "always in the first paragraph, so that it will be out of the way",

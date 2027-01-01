@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.2", {
-  summary: "About four fifths of the world’s energy still comes from coal, oil, and gas.",
+  summary:
+    "How energy consumption varies among countries and changes with industrialization.",
   minutes: 6,
   learningGoals: ["ENG-3.B Describe trends in energy consumption."],
   bigIdea:

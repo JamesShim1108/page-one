@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("9.2", {
   summary:
-    "Douglass gives his critic a voice, lets him speak politely, and then uses the laws of Virginia to answer him.",
+    "How to respond to opposing arguments through concession, rebuttal, and refutation, examined in a speech by Douglass.",
   minutes: 9,
   learningGoals: [
     "3.C (CLE-1) Explain how writers engage positions that have already been considered and argued.",

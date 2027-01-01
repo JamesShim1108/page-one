@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -300,10 +300,10 @@
     "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Look for zero. Then look at how far away the interval is."
+    "summary": "How to use a confidence interval to evaluate a claim about a difference in means."
   },
   "framework": null,
-  "contentRevision": "e80a64d7596b2ef8",
+  "contentRevision": "10f8e628a521efe6",
   "questions": [
     {
       "id": "stats-4-8-q01",
@@ -311,7 +311,7 @@
       "concept": "interpret",
       "difficulty": "easy",
       "skill": "interpret-results",
-      "prompt": "A 95% interval for the difference in mean commute, city − suburb, is (−14, −6) minutes. What does it say?",
+      "prompt": "A 95% interval for the difference in mean commute, city − suburb, is (−14, −6) minutes. What does the interval indicate?",
       "choices": [
         "City commutes are 6 to 14 minutes longer on average",
         "City commutes are 6 to 14 minutes shorter on average",
@@ -324,7 +324,7 @@
         "The sign is negative.",
         "City − suburb is negative, so the mean for the city is lower.",
         "0 is not in the interval.",
-        "It is about a difference in means."
+        "It concerns a difference in means."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which mean must be smaller for the difference to be negative?",
@@ -357,7 +357,7 @@
         "0 is not in the interval, so “no difference” is not plausible."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for the one that leaves out 0.",
+      "distinguisher": "Identify the one that omits 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -403,10 +403,10 @@
       "skill": "interpret-results",
       "prompt": "A 95% interval for the difference in mean test score, new method − old method, is (−1.5, 8.2). A salesperson says, “The interval is mostly positive, so the new method is better.” What is the best reply?",
       "choices": [
-        "He is right, since 8.2 is much greater than 1.5 is",
-        "He is right, since the middle is positive",
-        "He is wrong, since 0 is a plausible difference",
-        "He is wrong, since the interval is too narrow"
+        "He is correct, since 8.2 is much greater than 1.5 is",
+        "He is correct, since the middle is positive",
+        "He is incorrect, since 0 is a plausible difference",
+        "He is incorrect, since the interval is too narrow"
       ],
       "correctAnswer": 2,
       "explanation": "The interval contains 0, so there is not convincing evidence of a difference.",
@@ -433,15 +433,15 @@
       "skill": "interpret-results",
       "prompt": "A 95% interval for the difference in mean weight loss, plan A − plan B, is (0.4, 1.1) pounds. A magazine writes, “Plan A is FAR better.” What is the best comment?",
       "choices": [
-        "The headline is right, since 0 is not in the interval",
-        "The headline is wrong, since the plans are equal",
-        "The headline is right, since 1.1 is more than twice 0.4",
+        "The headline is correct, since 0 is not in the interval",
+        "The headline is incorrect, since the plans are equal",
+        "The headline is correct, since 1.1 is more than twice 0.4",
         "Plan A does better on average, but by about a pound at most"
       ],
       "correctAnswer": 3,
       "explanation": "The evidence for a difference is convincing. Its size is small.",
       "choiceExplanations": [
-        "This shows a difference and not a large one.",
+        "This shows a difference rather than a large one.",
         "0 is not plausible.",
         "These are the ends of the interval.",
         "The evidence for a difference is convincing. Its size is small."
@@ -461,7 +461,7 @@
       "concept": "cause",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "A random sample of coffee drinkers and one of tea drinkers give an interval for the difference in mean stress that is entirely above 0. May we say that coffee causes stress?",
+      "prompt": "A random sample of coffee drinkers and one of tea drinkers give an interval for the difference in mean stress that is entirely above 0. Does this justify the claim that coffee causes stress?",
       "choices": [
         "Yes, because 0 is not in the interval",
         "No, because no one assigned people to coffee or tea",
@@ -471,13 +471,13 @@
       "correctAnswer": 1,
       "explanation": "People who choose coffee may differ in other ways, such as working longer hours.",
       "choiceExplanations": [
-        "This shows a difference and not its cause.",
+        "This shows a difference rather than its cause.",
         "People who choose coffee may differ in other ways, such as working longer hours.",
-        "This is always true and is not the main reason.",
+        "This is always true and is not the primary reason.",
         "This allows us to speak about the populations."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "What kind of study allows a claim about cause?",
+      "distinguisher": "What type of study allows a claim about cause?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

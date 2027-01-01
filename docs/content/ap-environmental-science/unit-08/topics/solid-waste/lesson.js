@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.9", {
   summary:
-    "A landfill is not a hole with trash in it. It is a machine for keeping trash away from water and air.",
+    "How solid waste is disposed of, and how sanitary landfills are designed and managed.",
   minutes: 7,
   learningGoals: [
     "STB-3.K Describe solid waste disposal methods.",

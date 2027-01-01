@@ -109,7 +109,7 @@ export const writingQuizzes = [
           prove:
             "He ends by contrasting Ottoman merit with Europe, where “birth is the standard for everything,” and asks his reader to keep the comparison private.",
           explain:
-            "A writer who wants to make a point about his own society has reason to idealize the other side, and he leaves out that the devshirme took boys from their families by force.",
+            "A writer who wants to make a point about his own society has reason to idealize the other side, and he omits that the devshirme took boys from their families by force.",
         },
         alternatives:
           "Answers can also note that as an ambassador he saw the court during formal audiences, or that he had diplomatic reasons to study Ottoman strength closely, which could make parts of the account more informed.",

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -173,7 +173,7 @@
       "title": "Structure of Water and Hydrogen Bonding",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Why one small, lopsided molecule lets life work."
+      "summary": "How the polarity of water and hydrogen bonding give water the properties that support life."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -204,10 +204,10 @@
     "title": "Elements of Life",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "The short list of atoms that living things are built from, and where each one goes."
+    "summary": "The elements that make up living systems, and how organisms use each of them."
   },
   "framework": null,
-  "contentRevision": "56c05119b1fd5a04",
+  "contentRevision": "5cadeacc6289b416",
   "questions": [
     {
       "id": "bio-1-2-q01",
@@ -245,7 +245,7 @@
       "concept": "where-atoms-go",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Nitrogen is needed to build which two kinds of molecules?",
+      "prompt": "Nitrogen is needed to build which two types of molecules?",
       "choices": [
         "Starch and structural proteins",
         "Fats and nucleic acids",
@@ -275,7 +275,7 @@
       "concept": "exchange",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Where does an animal get most of the nitrogen in its proteins?",
+      "prompt": "From what source does an animal obtain most of the nitrogen in its proteins?",
       "choices": [
         "From the air it breathes",
         "From the water it drinks",
@@ -305,7 +305,7 @@
       "concept": "where-atoms-go",
       "difficulty": "medium",
       "skill": "representing-data",
-      "prompt": "Which claim about the samples is best supported by the table?",
+      "prompt": "Which of the following claims about the samples is best supported by the table?",
       "choices": [
         "Sample 1 must be DNA, and sample 2 must be a protein.",
         "Sample 1 could be a protein, and sample 2 could be DNA.",
@@ -321,7 +321,7 @@
         "DNA has nitrogen and phosphorus, and sample 3 has neither."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for S and P first. They separate protein from DNA.",
+      "distinguisher": "Identify S and P first. They separate protein from DNA.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -390,7 +390,7 @@
       "explanation": "Phosphorus is in every nucleotide and is not part of the amino acids in proteins.",
       "choiceExplanations": [
         "Carbon is in both DNA and protein.",
-        "Sulfur is in protein and not in DNA.",
+        "Sulfur is in protein rather than in DNA.",
         "Phosphorus is in every nucleotide and is not part of the amino acids in proteins.",
         "Nitrogen is in both DNA and protein."
       ],
@@ -422,7 +422,7 @@
         "Every nucleotide has a phosphate group, so DNA cannot be copied without phosphorus.",
         "Starch contains only C, H, and O.",
         "Water has no phosphorus, and there is plenty of it.",
-        "This needs sulfur and not phosphorus."
+        "This needs sulfur rather than phosphorus."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Match the missing element to the molecule that contains it.",
@@ -439,7 +439,7 @@
       "concept": "where-atoms-go",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which feature of carbon makes it a good frame for large molecules?",
+      "prompt": "Which feature of carbon makes it well suited to forming the framework of large molecules?",
       "choices": [
         "It forms weak hydrogen bonds with other carbon atoms.",
         "It is the most common element in the air around us today.",
@@ -455,7 +455,7 @@
         "Four bonds let a carbon atom join other carbons and still hold other atoms."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think about how many neighbors one atom can hold at once.",
+      "distinguisher": "Consider how many neighbors one atom can hold at once.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -469,7 +469,7 @@
       "concept": "tracing",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Cells are grown with radioactive sulfur. Later, radioactivity is found in the cell’s enzymes but not in its DNA, starch, or fats. Which conclusion is best supported?",
+      "prompt": "Cells are grown with radioactive sulfur. Later, radioactivity is found in the cell’s enzymes but not in its DNA, starch, or fats. Which of the following conclusions is best supported?",
       "choices": [
         "Enzymes are the only new molecules that the cells were able to make.",
         "Enzymes contain sulfur, and the other three molecules do not.",
@@ -479,7 +479,7 @@
       "correctAnswer": 1,
       "explanation": "A label shows up only in molecules that are built with that element, and most enzymes are proteins.",
       "choiceExplanations": [
-        "The cells made others too. Those just do not contain sulfur.",
+        "The cells made others as well. Those just do not contain sulfur.",
         "A label shows up only in molecules that are built with that element, and most enzymes are proteins.",
         "The other molecules were found. They were not radioactive.",
         "Enzymes are proteins, so carbon is their frame."

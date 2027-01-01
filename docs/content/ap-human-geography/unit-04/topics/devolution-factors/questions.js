@@ -35,7 +35,7 @@ export const bank = build("4.8", [
       ],
       [
         "The loss of people from a region through migration to cities",
-        "This changes population and not power.",
+        "This changes population rather than power.",
       ],
     ],
     "A",
@@ -50,7 +50,7 @@ export const bank = build("4.8", [
     [
       [
         "The belief that a state’s borders should be open to everyone who wants to move",
-        "This is about migration.",
+        "This concerns migration.",
       ],
       [
         "The use of violence to frighten people and reach a political goal",
@@ -75,10 +75,10 @@ export const bank = build("4.8", [
       ["Ethnic separatism", null],
       [
         "Physical geography",
-        "Mountains play some part, but the question is about culture.",
+        "Mountains play some part, but the question concerns culture.",
       ],
       ["Irredentism", "No state is claiming the land for its own people."],
-      ["Economic problems", "The question is about language and identity."],
+      ["Economic problems", "The question concerns language and identity."],
     ],
     "C",
     "A group with its own identity wants to separate from a larger state.",
@@ -109,7 +109,7 @@ export const bank = build("4.8", [
     "factors",
     1,
     "medium",
-    "Catalonia is one of the richest regions of Spain, and many people there say that it pays more in taxes than it gets back. Which factor does this show?",
+    "Catalonia is one of the wealthiest regions of Spain, and many people there say that it pays more in taxes than it receives in return. Which factor does this illustrate?",
     [
       ["Acts of terrorism by separatists", "No violence is described."],
       ["Ethnic cleansing of a minority", "No one is being removed."],
@@ -152,7 +152,10 @@ export const bank = build("4.8", [
         "They are two names for the same thing.",
         "One is a wish to leave, and the other is a crime against a group.",
       ],
-      ["Separatism is always violent, and cleansing is not.", "This has it backward."],
+      [
+        "Separatism is always violent, and cleansing is not.",
+        "This reverses the relationship.",
+      ],
       ["In one, a group wants to leave. In the other, it is forced out.", null],
       [
         "Both describe a state that joins a larger organization.",
@@ -179,6 +182,6 @@ export const bank = build("4.8", [
     ],
     "C",
     "Scotland received a parliament in 1999. Support for independence did not disappear, and a referendum was held in 2014, in which 55 percent voted to stay.",
-    "Think of what a regional parliament gives to each side.",
+    "Consider what a regional parliament gives to each side.",
   ),
 ]);

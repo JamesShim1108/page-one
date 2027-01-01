@@ -52,8 +52,8 @@ export const bank = build("6.12", [
     [
       ["Heat from the sun moves the air.", null],
       ["Wind blows only during the daylight hours.", "It blows at any hour."],
-      ["The blades are painted to take in light.", "Paint has no part in it."],
-      ["Turbines need sunlight to turn.", "They work at night too."],
+      ["The blades are painted to absorb light.", "Paint has no part in it."],
+      ["Turbines need sunlight to turn.", "They work at night as well."],
     ],
     "B",
     "Warm air rises, and cooler air moves in to take its place.",
@@ -78,7 +78,7 @@ export const bank = build("6.12", [
     "judge",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       ["The ridge has stronger wind.", "The wind there is 7.0 m/s, compared with 9.5."],
       ["Offshore turbines are cheaper to build.", "They cost more than twice as much."],

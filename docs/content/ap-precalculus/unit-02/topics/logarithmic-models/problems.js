@@ -507,7 +507,7 @@ export const problems = [
         solution: [
           `${context.output}(${x1}) = ${num(A)} + ${num(B)} ln ${x1} ≈ ${predicted.toFixed(3)}.`,
           `Solve ${num(A)} + ${num(B)} ln ${context.input} = ${num(T)}: ln ${context.input} = (${num(T)} − ${num(A)})/${num(B)}, so ${context.input} = e^((${num(T)} − ${num(A)})/${num(B)}) ≈ ${answer.toFixed(2)}.`,
-          `Doubling the input adds ${num(B)} ln 2 to the output, since ln(2${context.input}) = ln 2 + ln ${context.input}. So the increase is ${num(B)}(0.6931…) ≈ ${doubling.toFixed(3)}.`,
+          `Doubling the input adds ${num(B)} ln 2 to the output, since ln(2${context.input}) = ln 2 + ln ${context.input}. Therefore, the increase is ${num(B)}(0.6931…) ≈ ${doubling.toFixed(3)}.`,
         ],
         data: { A, B, x1, T, answer, doubling, predicted },
       });

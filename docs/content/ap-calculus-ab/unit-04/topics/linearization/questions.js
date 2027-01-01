@@ -7,8 +7,8 @@ export const bank = build("4.6", [
     "easy",
     "If f(2) = 5 and f′(2) = 3, what is the tangent-line estimate of f(2.1)?",
     [
-      ["8", "This adds the whole slope. Multiply it by the distance, 0.1."],
-      ["5.1", "This adds the distance, but leaves out the slope."],
+      ["8", "This adds the entire slope. Multiply it by the distance, 0.1."],
+      ["5.1", "This adds the distance, but omits the slope."],
       ["5.3", null],
       ["6.3", "This uses 3(2.1). The distance is 2.1 − 2 = 0.1."],
     ],
@@ -24,8 +24,8 @@ export const bank = build("4.6", [
     [
       ["L(x) = 1 + x", null],
       ["L(x) = x", "The line must pass through (0, 1)."],
-      ["L(x) = 1 + eˣ · x", "The slope is the number f′(0) = 1 and not a function."],
-      ["L(x) = e + x", "e⁰ is 1 and not e."],
+      ["L(x) = 1 + eˣ · x", "The slope is the number f′(0) = 1 rather than a function."],
+      ["L(x) = e + x", "e⁰ is 1 rather than e."],
     ],
     "C",
     "f(0) = 1 and f′(0) = 1, so L(x) = 1 + 1(x − 0) = 1 + x.",
@@ -39,7 +39,7 @@ export const bank = build("4.6", [
     [
       [
         "It is too high, because f is increasing.",
-        "f″ says nothing about whether f is increasing.",
+        "f″ does not address whether f is increasing.",
       ],
       ["It is too low, because the tangent line is below the graph.", null],
       [
@@ -52,7 +52,7 @@ export const bank = build("4.6", [
       ],
     ],
     "C",
-    "When f″ > 0 the graph bends upward, away from its tangent lines. So the lines are below the graph.",
+    "When f″ > 0 the graph bends upward, away from its tangent lines. Therefore, the lines are below the graph.",
     "Sketch a curve like x² and draw a tangent line. It lies under the curve.",
   ),
   question(
@@ -62,8 +62,8 @@ export const bank = build("4.6", [
     "What estimate of √9.06 does the tangent line to f(x) = √x at x = 9 give?",
     [
       ["3.06", "This adds the distance without multiplying by the slope."],
-      ["3.03", "The slope is 1/(2√9) = 1/6 and not 1/2."],
-      ["3.02", "The slope is 1/(2√9) = 1/6 and not 1/3."],
+      ["3.03", "The slope is 1/(2√9) = 1/6 rather than 1/2."],
+      ["3.02", "The slope is 1/(2√9) = 1/6 rather than 1/3."],
       ["3.01", null],
     ],
     "C",
@@ -89,7 +89,7 @@ export const bank = build("4.6", [
     "high-or-low",
     3,
     "medium",
-    "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which statement is true?",
+    "The tangent line to f(x) = ln x at x = 1 is used to estimate ln 1.2. Which of the following statements is true?",
     [
       [
         "The estimate is 1.2, and it is too high.",
@@ -117,8 +117,8 @@ export const bank = build("4.6", [
     [
       ["3.1", "This moves up by the distance 0.1. The slope is not 1."],
       ["3.2", null],
-      ["4.2", "This multiplies the slope by 0.6 and not by 0.1."],
-      ["5", "This adds the whole slope, 2."],
+      ["4.2", "This multiplies the slope by 0.6 rather than by 0.1."],
+      ["5", "This adds the entire slope, 2."],
     ],
     "A",
     "2y · dy/dx = 3x², so the slope at (2, 3) is 12/6 = 2. Then y ≈ 3 + 2(0.1) = 3.2.",

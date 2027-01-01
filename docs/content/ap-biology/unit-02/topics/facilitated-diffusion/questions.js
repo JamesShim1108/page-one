@@ -41,9 +41,12 @@ export const bank = build("2.6", [
     "What do aquaporins do?",
     [
       ["They let water cross the membrane quickly.", null],
-      ["They use ATP to pump water out of the cell.", "They are channels and not pumps."],
+      [
+        "They use ATP to pump water out of the cell.",
+        "They are channels rather than pumps.",
+      ],
       ["They keep all water from entering.", "They do the reverse."],
-      ["They turn water into oxygen.", "This happens in photosynthesis."],
+      ["They turn water into oxygen.", "This occurs in photosynthesis."],
     ],
     "B",
     "They are channel proteins for water.",
@@ -68,7 +71,7 @@ export const bank = build("2.6", [
     "saturation",
     5,
     "medium",
-    "Why does the rate stop rising above 10 to 20 mM?",
+    "Why does the rate level off above 10 to 20 mM?",
     [
       ["The sugar has run out.", "There is more sugar outside at each step."],
       ["The transport proteins are all in use.", null],
@@ -80,7 +83,7 @@ export const bank = build("2.6", [
     ],
     "C",
     "With every carrier busy, more sugar outside cannot make it enter any faster.",
-    "Think of a store with only so many doors.",
+    "Consider a store with only so many doors.",
     rate,
   ),
   question(
@@ -113,7 +116,7 @@ export const bank = build("2.6", [
         "Glucose is polar and needs a protein.",
       ],
       [
-        "All transport through a protein needs ATP, so the student is right.",
+        "All transport proteins need ATP, so the student is correct.",
         "Facilitated diffusion does not.",
       ],
       [
@@ -130,7 +133,7 @@ export const bank = build("2.6", [
     "saturation",
     2,
     "hard",
-    "On a graph of rate against concentration, line A rises in a straight line, and line B rises and then levels off. Which statement is best?",
+    "On a graph of rate against concentration, line A rises in a straight line, and line B rises and then levels off. Which of the following statements is best?",
     [
       ["A is simple diffusion, and B uses transport proteins.", null],
       [
@@ -138,12 +141,12 @@ export const bank = build("2.6", [
         "Simple diffusion does not level off.",
       ],
       [
-        "Both are active transport, because the rate goes up.",
+        "Both are active transport, because the rate increases.",
         "A rising rate does not show that energy is used.",
       ],
       [
         "B has stopped moving the substance after it levels off.",
-        "It goes on at its highest rate.",
+        "It continues at its highest rate.",
       ],
     ],
     "B",
@@ -154,7 +157,7 @@ export const bank = build("2.6", [
     "charge",
     6,
     "hard",
-    "A mutation makes a cell’s sodium channels stay closed. The gradient for sodium is normal. What is the most direct effect?",
+    "A mutation causes a cell’s sodium channels to remain closed. The gradient for sodium is normal. What is the most direct effect?",
     [
       [
         "Sodium will cross the bilayer directly.",

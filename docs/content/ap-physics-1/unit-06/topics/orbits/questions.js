@@ -5,7 +5,7 @@ export const bank = build("6.6", [
     "circle",
     3,
     "easy",
-    "A satellite moves in a circular orbit. Which of these quantities changes as it moves around the planet?",
+    "A satellite moves in a circular orbit. Which of the following quantities changes as it moves around the planet?",
     [
       ["Its kinetic energy", "The speed is constant in a circular orbit."],
       ["The direction of its velocity", null],
@@ -19,7 +19,7 @@ export const bank = build("6.6", [
       ],
     ],
     "A",
-    "The speed and the distance stay the same. The velocity keeps turning toward the planet.",
+    "The speed and the distance remain the same. The velocity keeps turning toward the planet.",
     "Which one is not just a number?",
   ),
   question(
@@ -28,10 +28,10 @@ export const bank = build("6.6", [
     "easy",
     "A comet moves toward the Sun along its elliptical orbit. What happens to its kinetic energy and to the potential energy of the comet and the Sun?",
     [
-      ["Both grow as the comet comes closer.", "The total has to stay the same."],
+      ["Both grow as the comet comes closer.", "The total must remain the same."],
       [
         "The kinetic energy falls, and the potential energy grows.",
-        "This happens on the way out.",
+        "This occurs on the way out.",
       ],
       [
         "Neither changes, because the orbit is closed.",
@@ -40,7 +40,7 @@ export const bank = build("6.6", [
       ["The kinetic energy grows, and the potential energy falls.", null],
     ],
     "B",
-    "The distance shrinks, so U becomes more negative. The total stays constant, so K grows.",
+    "The distance shrinks, so U becomes more negative. The total remains constant, so K grows.",
     "Does the comet speed up or slow down as it falls toward the Sun?",
   ),
   question(
@@ -92,7 +92,7 @@ export const bank = build("6.6", [
       ],
       [
         "It grows as the object moves away.",
-        "Only gravity acts, so the total stays the same.",
+        "Only gravity acts, so the total remains the same.",
       ],
       ["It is zero, with U = 0 at an infinite distance.", null],
     ],
@@ -130,11 +130,11 @@ export const bank = build("6.6", [
         "E = −GMm/(2r) comes closer to zero, so it grows.",
       ],
       ["Its speed falls, and the total energy grows.", null],
-      ["Its speed and the total energy stay the same.", "Both depend on r."],
+      ["Its speed and the total energy remain the same.", "Both depend on r."],
     ],
     "A",
-    "v = √(GM/r) gets smaller, and E = −GMm/(2r) becomes less negative. The engines have to add energy.",
-    "Look at v and E as functions of r.",
+    "v = √(GM/r) becomes smaller, and E = −GMm/(2r) becomes less negative. The engines must add energy.",
+    "Consider v and E as functions of r.",
   ),
   question(
     "circle",
@@ -145,13 +145,13 @@ export const bank = build("6.6", [
       ["K = 4 × 10⁹ J and E = −4 × 10⁹ J", null],
       [
         "K = 4 × 10⁹ J and E = 4 × 10⁹ J",
-        "The first part is right. Add U with its sign.",
+        "The first part is correct. Add U with its sign.",
       ],
       ["K = −4 × 10⁹ J and E = −12 × 10⁹ J", "Kinetic energy is never negative."],
       ["K = 8 × 10⁹ J and E = 0", "This is the case of escape, not of a circular orbit."],
     ],
     "D",
-    "In a circular orbit K = GMm/(2r), which is half the size of U. So E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
+    "In a circular orbit K = GMm/(2r), which is half the size of U. Therefore, E = 4 × 10⁹ − 8 × 10⁹ = −4 × 10⁹ J.",
     "Use GMm/r² = mv²/r to compare K with U.",
   ),
 ]);

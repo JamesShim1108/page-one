@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary:
-    "Do people change because they grow older, or because of when they were born? Both, and the exam wants you to tell them apart.",
+  summary: "How generational and life cycle effects influence political attitudes.",
   minutes: 6,
   learningGoals: [
     "4.3.A Explain how generational and life-cycle effects influence political socialization and ideology.",

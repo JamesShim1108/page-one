@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(6, 1, {
     title: "A cold pack",
     headline:
-      "Measure a heat of solution, find errors, and explain the cooling with particles.",
+      "Measure a heat of solution, identify errors, and explain the cooling at the particle level.",
     kind: "Long question",
     prompt:
       "A student studies the salt in a cold pack, NH₄NO₃ (80.0 g/mol). She dissolves 8.00 g of it in 100.0 g of water at 23.0°C in a foam cup. The lowest temperature is 17.4°C. The specific heat of the solution is 4.18 J/(g·°C).",
@@ -17,7 +17,7 @@ export const writingQuizzes = [
         points: [
           [
             "Conclusion with a reason",
-            "Earn the point for endothermic, because the temperature of the solution fell, so the system took in energy.",
+            "Earn the point for endothermic, because the temperature of the solution fell, so the system absorbed energy.",
           ],
         ],
         answer:
@@ -59,7 +59,7 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "Dissolving an ionic solid involves separating its ions and then surrounding them with water. Which of these absorbs energy, and which releases it?",
+        ask: "Dissolving an ionic solid involves separating its ions and then surrounding them with water. Which of the following absorbs energy, and which releases it?",
         points: [
           [
             "Both parts",
@@ -76,7 +76,7 @@ export const writingQuizzes = [
         points: [
           [
             "Comparison",
-            "Earn the point for saying that the energy absorbed is larger than the energy released.",
+            "Earn the point for stating that the energy absorbed is larger than the energy released.",
           ],
         ],
         answer: "The energy absorbed is larger, so the overall process is endothermic.",
@@ -94,7 +94,7 @@ export const writingQuizzes = [
         review: ["6.5", "calculate", "Moles times enthalpy"],
       },
     ],
-    alternate: "In (d1), if you keep more digits, you get 12.85 kJ and 38.5 g.",
+    alternate: "In (d1), if you keep more digits, you obtain 12.85 kJ and 38.5 g.",
     errors: [
       "Using 100.0 g, and not 108.0 g, for the mass of the solution.",
       "Giving a negative ΔH. The temperature fell, so the system absorbed energy.",
@@ -149,7 +149,7 @@ export const writingQuizzes = [
         points: [
           [
             "Reason",
-            "Earn the point for saying that bond energies are averages over many molecules.",
+            "Earn the point for stating that bond energies are averages over many molecules.",
           ],
         ],
         answer:

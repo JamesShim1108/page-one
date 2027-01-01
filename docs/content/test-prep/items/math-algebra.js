@@ -452,7 +452,7 @@ export const items = [
     choices: choices(["−8", "8", "38/3", "24"]),
     answer: "B",
     nearMiss: "C",
-    explanation: "Subtract 7 from both sides to get 3x = 24, then divide by 3: x = 8.",
+    explanation: "Subtract 7 from both sides to obtain 3x = 24, then divide by 3: x = 8.",
     rationales: {
       A: "This divides correctly but makes a sign error, giving −8 instead of 8.",
       C: "This adds 7 to 31 instead of subtracting it before dividing by 3.",

@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.9", {
-  summary: "How to undo the chain rule by renaming part of the integrand.",
+  summary: "How to integrate by substitution, the reverse of the chain rule.",
   minutes: 14,
   learningGoals: [
     "FUN-6.D.a Determine indefinite integrals that require substitution or rearrangement into equivalent forms.",

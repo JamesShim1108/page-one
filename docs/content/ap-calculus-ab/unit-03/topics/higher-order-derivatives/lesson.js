@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary: "What you get when you differentiate a derivative, and how to write it.",
+  summary: "How to find and write second and higher-order derivatives.",
   minutes: 8,
   learningGoals: ["FUN-3.F Determine higher order derivatives of a function."],
   bigIdea:

@@ -6,10 +6,10 @@ export const writingQuizzes = [
   frq(2, 1, {
     title: "Potatoes in sugar water",
     headline:
-      "Read an osmosis experiment, calculate a water potential, and justify a prediction.",
+      "Interpret an osmosis experiment, calculate a water potential, and justify a prediction.",
     kind: "Long question",
     prompt:
-      "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are made up for practice.)",
+      "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are hypothetical.)",
     blocks: [
       table(
         "Change in mass of potato pieces",
@@ -30,7 +30,7 @@ export const writingQuizzes = [
         points: [
           [
             "Osmosis",
-            "Earn the point for saying that water moves across a selectively permeable membrane from higher to lower water potential.",
+            "Earn the point for stating that water moves across a selectively permeable membrane from higher to lower water potential.",
           ],
         ],
         answer:
@@ -54,7 +54,7 @@ export const writingQuizzes = [
         points: [
           [
             "Percent change",
-            "Earn the point for saying that the pieces had different starting masses, so a percent allows a fair comparison.",
+            "Earn the point for stating that the pieces had different starting masses, so a percent allows a fair comparison.",
           ],
         ],
         answer:
@@ -87,7 +87,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that water will leave the potato cells.",
+            "Earn the point for stating that water will leave the potato cells.",
           ],
         ],
         answer: "Water will move out of the potato cells and into the solution.",
@@ -99,7 +99,7 @@ export const writingQuizzes = [
         points: [
           [
             "Comparison",
-            "Earn the point for saying that a 0.5 M solution is hypertonic to the cells, or has a lower water potential than they do.",
+            "Earn the point for stating that a 0.5 M solution is hypertonic to the cells, or has a lower water potential than they do.",
           ],
           [
             "Reasoning",
@@ -114,10 +114,10 @@ export const writingQuizzes = [
     alternate:
       "In (d2), you can use the numbers. The solute potential of 0.5 M sucrose at 300 K is about −12.5 bars, which is lower than the −10.0 bars of the cells.",
     errors: [
-      "Saying that water moves “to where there is more water.” It moves toward the lower water potential.",
+      "Stating that water moves “to where there is more water.” It moves toward the lower water potential.",
       "Using 27 for the temperature. The equation needs kelvins.",
-      "Leaving out the negative sign, or using i = 2 for sucrose.",
-      "Writing “hypertonic” without saying what is compared with what.",
+      "Omitting the negative sign, or using i = 2 for sucrose.",
+      "Writing “hypertonic” without stating what is compared with what.",
     ],
   }),
   frq(2, 2, {
@@ -133,7 +133,7 @@ export const writingQuizzes = [
         points: [
           [
             "Function",
-            "Earn the point for saying that its ribosomes build the enzymes, or that it makes and folds proteins that will be shipped.",
+            "Earn the point for stating that its ribosomes build the enzymes, or that it makes and folds proteins that will be shipped.",
           ],
         ],
         answer:
@@ -150,7 +150,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Vesicles normally carry the finished enzymes from the Golgi complex to the plasma membrane, where they are released by exocytosis. Without these vesicles, the enzymes stay in the cell and are not released.",
+          "Vesicles normally carry the finished enzymes from the Golgi complex to the plasma membrane, where they are released by exocytosis. Without these vesicles, the enzymes remain in the cell and are not released.",
         review: ["2.5", "bulk", "Moving large cargo"],
       },
       {
@@ -159,7 +159,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that the Golgi complex would swell or become larger.",
+            "Earn the point for stating that the Golgi complex would swell or become larger.",
           ],
         ],
         answer: "The Golgi complex would become larger.",
@@ -180,10 +180,10 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), you could write about membrane only. Each vesicle that joins the Golgi complex adds membrane, and each one that leaves takes some away. With arrivals and no departures, the amount of membrane goes up.",
+      "In (d), you could write about membrane only. Each vesicle that joins the Golgi complex adds membrane, and each one that leaves takes some away. With arrivals and no departures, the amount of membrane increases.",
     errors: [
-      "Saying that the enzymes will not be made. The mutation acts after the ribosomes have done their work.",
-      "Mixing up endocytosis and exocytosis in (b).",
+      "Stating that the enzymes will not be made. The mutation acts after the ribosomes have done their work.",
+      "Confusing endocytosis and exocytosis in (b).",
       "Giving a prediction in (c) with no reason in (d) that deals with what comes in and what goes out.",
     ],
   }),

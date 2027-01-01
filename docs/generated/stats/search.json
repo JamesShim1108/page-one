@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "courseId": "stats",
-  "revision": "605ae839477f4cd0",
+  "revision": "97276c6835e8d753",
   "records": [
     {
       "id": "stats",
       "type": "course",
       "courseId": "stats",
       "title": "AP Statistics",
-      "text": "AP Statistics\nAP Statistics\nTurn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.\nData, chance, and inference",
-      "excerpt": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+      "text": "AP Statistics\nAP Statistics\nDraw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.\nData, chance, and inference",
+      "excerpt": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
       "route": "/course/stats"
     },
     {
@@ -18,8 +18,8 @@
       "courseId": "stats",
       "unitId": "stats-1",
       "title": "Exploring One-Variable Data and Collecting Data",
-      "text": "Exploring One-Variable Data and Collecting Data\nDescribe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.\nAP Exam weighting 20–30%",
-      "excerpt": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+      "text": "Exploring One-Variable Data and Collecting Data\nDescribe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.\nAP Exam weighting 20–30%",
+      "excerpt": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
       "route": "/unit/stats-1"
     },
     {
@@ -31,8 +31,8 @@
       "code": "1.1",
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "aliases": [],
-      "text": "Introducing Statistics: What Can We Learn from Data?\nWhat a statistical study is, and what makes a question worth asking of data.\nYou can almost never measure everyone. So you measure some, and you use them to answer a question about all.\nThis is the first topic of the course. Its four words, population, sample, data, and context, are in every question after it.",
-      "excerpt": "What a statistical study is, and what makes a question worth asking of data.",
+      "text": "Introducing Statistics: What Can We Learn from Data?\nHow statistical questions guide the collection and analysis of data.\nYou can almost never measure everyone. So you measure some, and you use them to answer a question about all.\nThis is the first topic of the course. Its four words, population, sample, data, and context, are in every question after it.",
+      "excerpt": "How statistical questions guide the collection and analysis of data.",
       "route": "/topic/stats-1-1"
     },
     {
@@ -169,8 +169,8 @@
       "code": "1.2",
       "title": "Variables",
       "aliases": [],
-      "text": "Variables\nName what you measured, what kind it is, and whether a number describes everyone or a sample.\nThe kind of variable decides almost everything that follows: which graph to draw, which summary to use, and, later, which test to run.\nTopic 1.1 named the study. Now you name what is inside it.",
-      "excerpt": "Name what you measured, what kind it is, and whether a number describes everyone or a sample.",
+      "text": "Variables\nHow to identify variables and their types, and how to distinguish parameters from statistics.\nThe kind of variable decides almost everything that follows: which graph to draw, which summary to use, and, later, which test to run.\nTopic 1.1 named the study. Now you name what is inside it.",
+      "excerpt": "How to identify variables and their types, and how to distinguish parameters from statistics.",
       "route": "/topic/stats-1-2"
     },
     {
@@ -339,8 +339,8 @@
       "code": "1.3",
       "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
       "aliases": [],
-      "text": "Tabular Representation and Summary Statistics for One Categorical Variable\nCounts, proportions, and why comparing counts can fool you.\nFor categories, you count, and then you divide by the total. The proportion is what lets you compare groups of different sizes.\nYou know how to spot a categorical variable. This is the first way to summarize one.",
-      "excerpt": "Counts, proportions, and why comparing counts can fool you.",
+      "text": "Tabular Representation and Summary Statistics for One Categorical Variable\nHow to summarize categorical data with frequencies and relative frequencies.\nFor categories, you count, and then you divide by the total. The proportion is what lets you compare groups of different sizes.\nYou know how to spot a categorical variable. This is the first way to summarize one.",
+      "excerpt": "How to summarize categorical data with frequencies and relative frequencies.",
       "route": "/topic/stats-1-3"
     },
     {
@@ -354,7 +354,7 @@
       "aliases": [],
       "sectionId": "two-tables",
       "heading": "Count, then divide.",
-      "text": "Count, then divide.\nRelative frequency = count ÷ total.\nA frequency table shows how many units are in each category. A relative frequency table shows the proportion in each one, which is the count divided by the total.\nHow 80 students get to school (made up for practice)\nMethod\nFrequency\nRelative frequency\nBus\n36\n0.45\nCar\n24\n0.30\nWalk\n12\n0.15\nBicycle\n8\n0.10\nTotal\n80\n1.00\nCheck two sums. The frequencies add to the number of units, and the relative frequencies add to 1. Rounding can make the second sum a little off, such as 0.99 or 1.01.",
+      "text": "Count, then divide.\nRelative frequency = count ÷ total.\nA frequency table shows how many units are in each category. A relative frequency table shows the proportion in each one, which is the count divided by the total.\nHow 80 students get to school (hypothetical data)\nMethod\nFrequency\nRelative frequency\nBus\n36\n0.45\nCar\n24\n0.30\nWalk\n12\n0.15\nBicycle\n8\n0.10\nTotal\n80\n1.00\nCheck two sums. The frequencies add to the number of units, and the relative frequencies add to 1. Rounding can make the second sum a little off, such as 0.99 or 1.01.",
       "excerpt": "Relative frequency = count ÷ total.",
       "route": "/topic/stats-1-3?section=two-tables"
     },
@@ -477,8 +477,8 @@
       "code": "1.4",
       "title": "Graphical Representations for One Categorical Variable",
       "aliases": [],
-      "text": "Graphical Representations for One Categorical Variable\nBar charts and pie charts, and the small choices that make one honest or misleading.\nA graph of categories turns counts into lengths or slices. It tells the truth only if the lengths match the numbers.\nTopic 1.3 gave you the numbers. This topic draws them. From Topic 1.5 on, graphs are for quantitative variables, and they are not the same graphs.",
-      "excerpt": "Bar charts and pie charts, and the small choices that make one honest or misleading.",
+      "text": "Graphical Representations for One Categorical Variable\nHow to represent categorical data with graphs, and how to recognize misleading displays.\nA graph of categories turns counts into lengths or slices. It tells the truth only if the lengths match the numbers.\nTopic 1.3 gave you the numbers. This topic draws them. From Topic 1.5 on, graphs are for quantitative variables, and they are not the same graphs.",
+      "excerpt": "How to represent categorical data with graphs, and how to recognize misleading displays.",
       "route": "/topic/stats-1-4"
     },
     {
@@ -631,8 +631,8 @@
       "code": "1.5",
       "title": "Graphical Representations for One Quantitative Variable",
       "aliases": [],
-      "text": "Graphical Representations for One Quantitative Variable\nDotplots, stem-and-leaf plots, and histograms: three ways to see every value or the big picture.\nA list of numbers hides its pattern. Put the numbers in order along a line, and you can see where they pile up, where they thin out, and which ones stand alone.\nYou are now working with quantitative variables. The order along the axis is fixed, so shape finally means something.",
-      "excerpt": "Dotplots, stem-and-leaf plots, and histograms: three ways to see every value or the big picture.",
+      "text": "Graphical Representations for One Quantitative Variable\nHow to represent quantitative data with dotplots, stem-and-leaf plots, and histograms.\nA list of numbers hides its pattern. Put the numbers in order along a line, and you can see where they pile up, where they thin out, and which ones stand alone.\nYou are now working with quantitative variables. The order along the axis is fixed, so shape finally means something.",
+      "excerpt": "How to represent quantitative data with dotplots, stem-and-leaf plots, and histograms.",
       "route": "/topic/stats-1-5"
     },
     {
@@ -646,7 +646,7 @@
       "aliases": [],
       "sectionId": "every-value",
       "heading": "Graphs that keep every value.",
-      "text": "Graphs that keep every value.\nDotplots and stemplots show every value, so they suit small data sets.\nA dotplot puts one dot above the number line for each value. Equal values stack up.\nNumber of pets owned by 15 families (made up for practice)\nA stem-and-leaf plot splits each number. The stem is the first part, and the leaf is the last digit. It needs a key, because 2 | 4 could mean 24 or 2.4.\nAges of 11 people in a chess club. Key: 2 | 4 means 24 years\nStem\nLeaves\n1\n6 7 7 9\n2\n1 4 8\n3\n0 5\n4\nnone\n5\n2 8\nKeep a stem that has no leaves, such as the 4 here. The empty row shows a gap.",
+      "text": "Graphs that keep every value.\nDotplots and stemplots show every value, so they suit small data sets.\nA dotplot puts one dot above the number line for each value. Equal values stack up.\nNumber of pets owned by 15 families (hypothetical data)\nA stem-and-leaf plot splits each number. The stem is the first part, and the leaf is the last digit. It needs a key, because 2 | 4 could mean 24 or 2.4.\nAges of 11 people in a chess club. Key: 2 | 4 means 24 years\nStem\nLeaves\n1\n6 7 7 9\n2\n1 4 8\n3\n0 5\n4\nnone\n5\n2 8\nKeep a stem that has no leaves, such as the 4 here. The empty row shows a gap.",
       "excerpt": "Dotplots and stemplots show every value, so they suit small data sets.",
       "route": "/topic/stats-1-5?section=every-value"
     },
@@ -709,7 +709,7 @@
       "aliases": [],
       "sectionId": "histograms",
       "heading": "Histograms group the values.",
-      "text": "Histograms group the values.\nHistograms suit large data sets and trade detail for the big picture.\nA histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do.\nMinutes that 30 customers waited (made up for practice)\nYou lose the exact values. This graph tells you that 9 customers waited from 10 up to 15 minutes, but not who waited 11 and who waited 14.\nUsually the bin on its right. So a wait of exactly 15 minutes is counted in the bin from 15 to 20.",
+      "text": "Histograms group the values.\nHistograms suit large data sets and trade detail for the big picture.\nA histogram cuts the number line into bins of equal width. The height of each bar is the count, or the relative frequency, in that bin. The bars touch, because the bins do.\nMinutes that 30 customers waited (hypothetical data)\nYou lose the exact values. This graph tells you that 9 customers waited from 10 up to 15 minutes, but not who waited 11 and who waited 14.\nUsually the bin on its right. So a wait of exactly 15 minutes is counted in the bin from 15 to 20.",
       "excerpt": "Histograms suit large data sets and trade detail for the big picture.",
       "route": "/topic/stats-1-5?section=histograms"
     },
@@ -801,8 +801,8 @@
       "code": "1.6",
       "title": "Descriptions for One Quantitative Variable Distributions",
       "aliases": [],
-      "text": "Descriptions for One Quantitative Variable Distributions\nShape, center, spread, and anything unusual, always in context.\nA full description answers four questions: what shape is it, where is the middle, how spread out is it, and does anything stand out?\nYou can draw the graph. Now you put it into words. This is one of the most common free-response tasks on the exam.",
-      "excerpt": "Shape, center, spread, and anything unusual, always in context.",
+      "text": "Descriptions for One Quantitative Variable Distributions\nHow to describe the shape, center, variability, and unusual features of a distribution.\nA full description answers four questions: what shape is it, where is the middle, how spread out is it, and does anything stand out?\nYou can draw the graph. Now you put it into words. This is one of the most common free-response tasks on the exam.",
+      "excerpt": "How to describe the shape, center, variability, and unusual features of a distribution.",
       "route": "/topic/stats-1-6"
     },
     {
@@ -816,7 +816,7 @@
       "aliases": [],
       "sectionId": "shape",
       "heading": "Shape: follow the tail.",
-      "text": "Shape: follow the tail.\nThe tail names the skew.\nA distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images.\nSkewed right: prices of 40 used bikes (made up for practice)\nThe name comes from the tail and not from the peak. In this graph, the tall bars are on the left, and the distribution is skewed right.\nThen count the peaks. One clear peak is unimodal, and two are bimodal. If all of the bars are about the same height, the distribution is approximately uniform.",
+      "text": "Shape: follow the tail.\nThe tail names the skew.\nA distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images.\nSkewed right: prices of 40 used bikes (hypothetical data)\nThe name comes from the tail and not from the peak. In this graph, the tall bars are on the left, and the distribution is skewed right.\nThen count the peaks. One clear peak is unimodal, and two are bimodal. If all of the bars are about the same height, the distribution is approximately uniform.",
       "excerpt": "The tail names the skew.",
       "route": "/topic/stats-1-6?section=shape"
     },
@@ -955,8 +955,8 @@
       "code": "1.7",
       "title": "Summary Statistics for One Quantitative Variable",
       "aliases": [],
-      "text": "Summary Statistics for One Quantitative Variable\nMean or median, standard deviation or IQR, and two rules for calling a value an outlier.\nEvery summary statistic keeps some of the data and throws some away. The good choice depends on the shape and on whether anything extreme is there.\nTopic 1.6 described center and spread by eye. Now you calculate them, and you say why you chose the ones you did.",
-      "excerpt": "Mean or median, standard deviation or IQR, and two rules for calling a value an outlier.",
+      "text": "Summary Statistics for One Quantitative Variable\nHow to calculate measures of center, variability, and position, and how to identify outliers.\nEvery summary statistic keeps some of the data and throws some away. The good choice depends on the shape and on whether anything extreme is there.\nTopic 1.6 described center and spread by eye. Now you calculate them, and you say why you chose the ones you did.",
+      "excerpt": "How to calculate measures of center, variability, and position, and how to identify outliers.",
       "route": "/topic/stats-1-7"
     },
     {
@@ -1188,8 +1188,8 @@
       "code": "1.8",
       "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
       "aliases": [],
-      "text": "Graphical Representations of Summary Statistics for One Quantitative Variable\nFive numbers, one box, and what the picture leaves out.\nA boxplot cuts the data into four groups with about the same number of values. Where a piece is long, the values are spread out. Where it is short, they are crowded.\nYou found the quartiles and the fences in Topic 1.7. A boxplot is the drawing of those numbers.",
-      "excerpt": "Five numbers, one box, and what the picture leaves out.",
+      "text": "Graphical Representations of Summary Statistics for One Quantitative Variable\nHow to construct and interpret boxplots and the five-number summary.\nA boxplot cuts the data into four groups with about the same number of values. Where a piece is long, the values are spread out. Where it is short, they are crowded.\nYou found the quartiles and the fences in Topic 1.7. A boxplot is the drawing of those numbers.",
+      "excerpt": "How to construct and interpret boxplots and the five-number summary.",
       "route": "/topic/stats-1-8"
     },
     {
@@ -1326,8 +1326,8 @@
       "code": "1.9",
       "title": "Comparisons of the Distributions for One Quantitative Variable",
       "aliases": [],
-      "text": "Comparisons of the Distributions for One Quantitative Variable\nCompare two groups with comparing words, and compare two values with z-scores.\nA comparison needs a comparing word. And to compare values from different scales, count standard deviations instead of points.\nYou have all of the tools for one distribution. This topic puts two next to each other, which is where the interesting questions are.",
-      "excerpt": "Compare two groups with comparing words, and compare two values with z-scores.",
+      "text": "Comparisons of the Distributions for One Quantitative Variable\nHow to compare distributions, and how to use z-scores to compare values.\nA comparison needs a comparing word. And to compare values from different scales, count standard deviations instead of points.\nYou have all of the tools for one distribution. This topic puts two next to each other, which is where the interesting questions are.",
+      "excerpt": "How to compare distributions, and how to use z-scores to compare values.",
       "route": "/topic/stats-1-9"
     },
     {
@@ -1341,7 +1341,7 @@
       "aliases": [],
       "sectionId": "two-groups",
       "heading": "Two groups, side by side.",
-      "text": "Two groups, side by side.\nName both groups, use a comparing word, and stay in context.\nMinutes to get to work for people in two offices (made up for practice)\nCompare the same four things that you use to describe one distribution: shape, center, spread, and unusual features. Use words such as “greater than,” “less than,” or “about the same as.”\nNot a comparison, and a comparison\nNot yet\nBetter\n“Office A has a median of 25. Office B has a median of 38.”\n“The median commute is longer at office B (38 minutes) than at office A (25 minutes).”\n“B has an outlier.”\n“Office B has an outlier at 85 minutes, but office A has none.”",
+      "text": "Two groups, side by side.\nName both groups, use a comparing word, and stay in context.\nMinutes to get to work for people in two offices (hypothetical data)\nCompare the same four things that you use to describe one distribution: shape, center, spread, and unusual features. Use words such as “greater than,” “less than,” or “about the same as.”\nNot a comparison, and a comparison\nNot yet\nBetter\n“Office A has a median of 25. Office B has a median of 38.”\n“The median commute is longer at office B (38 minutes) than at office A (25 minutes).”\n“B has an outlier.”\n“Office B has an outlier at 85 minutes, but office A has none.”",
       "excerpt": "Name both groups, use a comparing word, and stay in context.",
       "route": "/topic/stats-1-9?section=two-groups"
     },
@@ -1480,8 +1480,8 @@
       "code": "1.10",
       "title": "The Investigative Question Revisited and Data Collection",
       "aliases": [],
-      "text": "The Investigative Question Revisited and Data Collection\nWatch or assign? The answer decides if you may say “caused.”\nHow the data were collected decides what you may claim. No calculation can fix a claim that the design does not allow.\nThe first half of the unit described data. The second half asks where the data came from. These four topics are worth a lot of points, and there is very little arithmetic in them.",
-      "excerpt": "Watch or assign? The answer decides if you may say “caused.”",
+      "text": "The Investigative Question Revisited and Data Collection\nHow observational studies and experiments differ, and what conclusions each supports.\nHow the data were collected decides what you may claim. No calculation can fix a claim that the design does not allow.\nThe first half of the unit described data. The second half asks where the data came from. These four topics are worth a lot of points, and there is very little arithmetic in them.",
+      "excerpt": "How observational studies and experiments differ, and what conclusions each supports.",
       "route": "/topic/stats-1-10"
     },
     {
@@ -1665,8 +1665,8 @@
       "code": "1.11",
       "title": "Random Sampling",
       "aliases": [],
-      "text": "Random Sampling\nFour ways to let chance choose, and when each one is worth the trouble.\nChance is fair in a way that people are not. A random sample gives every part of the population a chance to be seen.\nTopic 1.10 said that random selection lets you generalize. This topic shows how to do it.",
-      "excerpt": "Four ways to let chance choose, and when each one is worth the trouble.",
+      "text": "Random Sampling\nHow to select a random sample, and when each sampling method is appropriate.\nChance is fair in a way that people are not. A random sample gives every part of the population a chance to be seen.\nTopic 1.10 said that random selection lets you generalize. This topic shows how to do it.",
+      "excerpt": "How to select a random sample, and when each sampling method is appropriate.",
       "route": "/topic/stats-1-11"
     },
     {
@@ -1835,8 +1835,8 @@
       "code": "1.12",
       "title": "Potential Problems with Sampling",
       "aliases": [],
-      "text": "Potential Problems with Sampling\nFour ways that a sample can lean, and why a larger one does not help.\nBias is not bad luck. It is a method that misses in the same direction every time, so repeating it or making it larger only makes you more sure of a wrong answer.\nTopic 1.11 gave you good methods. This topic shows what goes wrong, even when the method looks good.",
-      "excerpt": "Four ways that a sample can lean, and why a larger one does not help.",
+      "text": "Potential Problems with Sampling\nThe sources of bias in sampling, and why a larger sample does not correct them.\nBias is not bad luck. It is a method that misses in the same direction every time, so repeating it or making it larger only makes you more sure of a wrong answer.\nTopic 1.11 gave you good methods. This topic shows what goes wrong, even when the method looks good.",
+      "excerpt": "The sources of bias in sampling, and why a larger sample does not correct them.",
       "route": "/topic/stats-1-12"
     },
     {
@@ -1973,8 +1973,8 @@
       "code": "1.13",
       "title": "Experimental Design",
       "aliases": [],
-      "text": "Experimental Design\nBuild an experiment that can say “caused,” and choose the right design for it.\nMake the groups alike in every way but one. Then, if they end up different, that one thing is the likely reason.\nThis topic finishes the unit. Unit 3 and Unit 4 will test if a difference is too large to be chance, but only a good design lets you say what caused it.",
-      "excerpt": "Build an experiment that can say “caused,” and choose the right design for it.",
+      "text": "Experimental Design\nHow to design an experiment that supports conclusions about cause and effect.\nMake the groups alike in every way but one. Then, if they end up different, that one thing is the likely reason.\nThis topic finishes the unit. Unit 3 and Unit 4 will test if a difference is too large to be chance, but only a good design lets you say what caused it.",
+      "excerpt": "How to design an experiment that supports conclusions about cause and effect.",
       "route": "/topic/stats-1-13"
     },
     {
@@ -2187,8 +2187,8 @@
       "courseId": "stats",
       "unitId": "stats-2",
       "title": "Probability, Random Variables, and Probability Distributions",
-      "text": "Probability, Random Variables, and Probability Distributions\nFind links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.\nAP Exam weighting 15–25%",
-      "excerpt": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+      "text": "Probability, Random Variables, and Probability Distributions\nExamine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.\nAP Exam weighting 15–25%",
+      "excerpt": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
       "route": "/unit/stats-2"
     },
     {
@@ -2200,8 +2200,8 @@
       "code": "2.1",
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "aliases": [],
-      "text": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables\nTwo questions, one table, and three graphs that show if the answers go together.\nTo see if two categorical variables are linked, compare the groups by percent and not by count.\nIn Unit 1, you summarized one categorical variable. Now each person answers two questions.",
-      "excerpt": "Two questions, one table, and three graphs that show if the answers go together.",
+      "text": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables\nHow to use two-way tables and graphs to determine whether two categorical variables are associated.\nTo see if two categorical variables are linked, compare the groups by percent and not by count.\nIn Unit 1, you summarized one categorical variable. Now each person answers two questions.",
+      "excerpt": "How to use two-way tables and graphs to determine whether two categorical variables are associated.",
       "route": "/topic/stats-2-1"
     },
     {
@@ -2215,7 +2215,7 @@
       "aliases": [],
       "sectionId": "tables",
       "heading": "One table for two variables.",
-      "text": "One table for two variables.\nEach cell answers two questions at once.\nA two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell.\nGrade and favorite lunch of 200 students (made up for practice)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\n“84 students are in 9th grade and chose pizza.” Say both facts. If you say only one of them, you are reading a total.",
+      "text": "One table for two variables.\nEach cell answers two questions at once.\nA two-way table has the categories of one variable down the side and those of the other across the top. Each person belongs in exactly one cell.\nGrade and favorite lunch of 200 students (hypothetical data)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\n“84 students are in 9th grade and chose pizza.” Say both facts. If you say only one of them, you are reading a total.",
       "excerpt": "Each cell answers two questions at once.",
       "route": "/topic/stats-2-1?section=tables"
     },
@@ -2338,8 +2338,8 @@
       "code": "2.2",
       "title": "Summary Statistics for Two Categorical Variables",
       "aliases": [],
-      "text": "Summary Statistics for Two Categorical Variables\nThe same 84 students can be 42%, 70%, or 68%. It depends on what you divide by.\nThe hard part is never the division. It is choosing the number on the bottom.\nConditional relative frequencies return in Topic 2.6 as conditional probability. Learn them well here.",
-      "excerpt": "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by.",
+      "text": "Summary Statistics for Two Categorical Variables\nHow to calculate joint, marginal, and conditional relative frequencies from a two-way table.\nThe hard part is never the division. It is choosing the number on the bottom.\nConditional relative frequencies return in Topic 2.6 as conditional probability. Learn them well here.",
+      "excerpt": "How to calculate joint, marginal, and conditional relative frequencies from a two-way table.",
       "route": "/topic/stats-2-2"
     },
     {
@@ -2353,7 +2353,7 @@
       "aliases": [],
       "sectionId": "three-kinds",
       "heading": "Three kinds of relative frequency.",
-      "text": "Three kinds of relative frequency.\nJoint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.\nGrade and favorite lunch of 200 students (made up for practice)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\nWhat do you divide by?\nKind\nDivide\nExample\nJoint\nA cell by the grand total\n9th grade and pizza: 84/200 = 0.42\nMarginal\nA row or column total by the grand total\nPizza: 124/200 = 0.62\nConditional\nA cell by its row or column total\nPizza among 9th graders: 84/120 = 0.70\nThe totals are in the margins of the table. That is where the name comes from.",
+      "text": "Three kinds of relative frequency.\nJoint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.\nGrade and favorite lunch of 200 students (hypothetical data)\nGrade\nPizza\nSalad\nTotal\n9th\n84\n36\n120\n12th\n40\n40\n80\nTotal\n124\n76\n200\nWhat do you divide by?\nKind\nDivide\nExample\nJoint\nA cell by the grand total\n9th grade and pizza: 84/200 = 0.42\nMarginal\nA row or column total by the grand total\nPizza: 124/200 = 0.62\nConditional\nA cell by its row or column total\nPizza among 9th graders: 84/120 = 0.70\nThe totals are in the margins of the table. That is where the name comes from.",
       "excerpt": "Joint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.",
       "route": "/topic/stats-2-2?section=three-kinds"
     },
@@ -2476,8 +2476,8 @@
       "code": "2.3",
       "title": "Estimating Probabilities Using Simulation",
       "aliases": [],
-      "text": "Estimating Probabilities Using Simulation\nDo not know the probability? Act it out a few thousand times.\nProbability describes the long run. It says little about the next try and a great deal about the next thousand.\nThis topic explains what a probability is. The rest of the unit shows how to calculate one.",
-      "excerpt": "Do not know the probability? Act it out a few thousand times.",
+      "text": "Estimating Probabilities Using Simulation\nHow to estimate probabilities with simulation.\nProbability describes the long run. It says little about the next try and a great deal about the next thousand.\nThis topic explains what a probability is. The rest of the unit shows how to calculate one.",
+      "excerpt": "How to estimate probabilities with simulation.",
       "route": "/topic/stats-2-3"
     },
     {
@@ -2585,7 +2585,7 @@
       "aliases": [],
       "sectionId": "estimate",
       "heading": "Read the results.",
-      "text": "Read the results.\nEstimated probability = trials in which it happened ÷ all trials.\nFree throws made in 10 tries by a player who makes 70%, in 500 simulated games (made up for practice)\nMade\nGames\nRelative frequency\n4 or fewer\n24\n0.048\n5\n52\n0.104\n6\n99\n0.198\n7\n134\n0.268\n8 or more\n191\n0.382\nBased on the simulation, the probability that this player makes 5 or fewer is about 0.048 + 0.104 = 0.152. More trials would give a better estimate.\nSuppose that she makes only 3 of 10. In the simulation, results that low were rare. That would be some evidence that she is not making 70% any more.",
+      "text": "Read the results.\nEstimated probability = trials in which it happened ÷ all trials.\nFree throws made in 10 tries by a player who makes 70%, in 500 simulated games (hypothetical data)\nMade\nGames\nRelative frequency\n4 or fewer\n24\n0.048\n5\n52\n0.104\n6\n99\n0.198\n7\n134\n0.268\n8 or more\n191\n0.382\nBased on the simulation, the probability that this player makes 5 or fewer is about 0.048 + 0.104 = 0.152. More trials would give a better estimate.\nSuppose that she makes only 3 of 10. In the simulation, results that low were rare. That would be some evidence that she is not making 70% any more.",
       "excerpt": "Estimated probability = trials in which it happened ÷ all trials.",
       "route": "/topic/stats-2-3?section=estimate"
     },
@@ -2630,8 +2630,8 @@
       "code": "2.4",
       "title": "Introduction to Probability",
       "aliases": [],
-      "text": "Introduction to Probability\nList what can happen, count what you want, and divide. Then learn the shortcut for “at least one.”\nAll of the outcomes together have a probability of 1. If you know one part, you know the rest.\nThe last topic estimated probabilities by acting them out. This one calculates them exactly.",
-      "excerpt": "List what can happen, count what you want, and divide. Then learn the shortcut for “at least one.”",
+      "text": "Introduction to Probability\nHow to calculate probabilities from a sample space, and how to apply the complement rule.\nAll of the outcomes together have a probability of 1. If you know one part, you know the rest.\nThe last topic estimated probabilities by acting them out. This one calculates them exactly.",
+      "excerpt": "How to calculate probabilities from a sample space, and how to apply the complement rule.",
       "route": "/topic/stats-2-4"
     },
     {
@@ -2784,8 +2784,8 @@
       "code": "2.5",
       "title": "Mutually Exclusive Events",
       "aliases": [],
-      "text": "Mutually Exclusive Events\nCan both happen at once? If not, you may simply add.\nMutually exclusive events never happen together, so P(A and B) = 0.\nThis is a short topic with one famous trap. Students mix up “mutually exclusive” and “independent.”",
-      "excerpt": "Can both happen at once? If not, you may simply add.",
+      "text": "Mutually Exclusive Events\nHow to determine whether events are mutually exclusive.\nMutually exclusive events never happen together, so P(A and B) = 0.\nThis is a short topic with one famous trap. Students mix up “mutually exclusive” and “independent.”",
+      "excerpt": "How to determine whether events are mutually exclusive.",
       "route": "/topic/stats-2-5"
     },
     {
@@ -2830,7 +2830,7 @@
       "aliases": [],
       "sectionId": "justify",
       "heading": "Prove it with a number.",
-      "text": "Prove it with a number.\nFind P(A ∩ B). Is it 0?\nTravel to school of 100 students (made up for practice)\nGrade\nBus\nBicycle\nTotal\n9th\n50\n0\n50\n10th\n35\n15\n50\nTotal\n85\n15\n100\nAre “9th grade” and “bicycle” mutually exclusive? Find the cell where they meet. It is 0, so P(9th and bicycle) = 0/100 = 0. Yes, they are.\nAre “10th grade” and “bicycle” mutually exclusive? P(10th and bicycle) = 15/100, which is not 0. No, they are not.\nOn the exam, “they can’t both happen” is a start. Add “because P(A ∩ B) = 0,” and show where the 0 comes from.",
+      "text": "Prove it with a number.\nFind P(A ∩ B). Is it 0?\nTravel to school of 100 students (hypothetical data)\nGrade\nBus\nBicycle\nTotal\n9th\n50\n0\n50\n10th\n35\n15\n50\nTotal\n85\n15\n100\nAre “9th grade” and “bicycle” mutually exclusive? Find the cell where they meet. It is 0, so P(9th and bicycle) = 0/100 = 0. Yes, they are.\nAre “10th grade” and “bicycle” mutually exclusive? P(10th and bicycle) = 15/100, which is not 0. No, they are not.\nOn the exam, “they can’t both happen” is a start. Add “because P(A ∩ B) = 0,” and show where the 0 comes from.",
       "excerpt": "Find P(A ∩ B). Is it 0?",
       "route": "/topic/stats-2-5?section=justify"
     },
@@ -2938,8 +2938,8 @@
       "code": "2.6",
       "title": "Conditional Probability",
       "aliases": [],
-      "text": "Conditional Probability\nNew information shrinks the group, and the probability changes with it.\n“Given B” means that you may throw away everyone who is not in B.\nYou did this with tables in Topic 2.2. Now it has a symbol and a formula.",
-      "excerpt": "New information shrinks the group, and the probability changes with it.",
+      "text": "Conditional Probability\nHow to calculate and interpret conditional probabilities.\n“Given B” means that you may throw away everyone who is not in B.\nYou did this with tables in Topic 2.2. Now it has a symbol and a formula.",
+      "excerpt": "How to calculate and interpret conditional probabilities.",
       "route": "/topic/stats-2-6"
     },
     {
@@ -2953,7 +2953,7 @@
       "aliases": [],
       "sectionId": "shrink",
       "heading": "Shrink the group.",
-      "text": "Shrink the group.\nWhat comes after the bar goes on the bottom.\nP(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.\nP(A | B) = P(A ∩ B) ÷ P(B)\nAge and phone of 300 customers (made up for practice)\nAge\nPhone X\nPhone Y\nTotal\nUnder 30\n90\n30\n120\n30 or over\n60\n120\n180\nTotal\n150\n150\n300\nP(phone X) = 150/300 = 0.50. But P(phone X | under 30) = 90/120 = 0.75. Knowing the age changed the probability.\nP(X | under 30) = 90/120 = 0.75, but P(under 30 | X) = 90/150 = 0.60. The one after the bar is the group.",
+      "text": "Shrink the group.\nWhat comes after the bar goes on the bottom.\nP(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.\nP(A | B) = P(A ∩ B) ÷ P(B)\nAge and phone of 300 customers (hypothetical data)\nAge\nPhone X\nPhone Y\nTotal\nUnder 30\n90\n30\n120\n30 or over\n60\n120\n180\nTotal\n150\n150\n300\nP(phone X) = 150/300 = 0.50. But P(phone X | under 30) = 90/120 = 0.75. Knowing the age changed the probability.\nP(X | under 30) = 90/120 = 0.75, but P(under 30 | X) = 90/150 = 0.60. The one after the bar is the group.",
       "excerpt": "What comes after the bar goes on the bottom.",
       "route": "/topic/stats-2-6?section=shrink"
     },
@@ -3108,8 +3108,8 @@
       "code": "2.7",
       "title": "Independent Events and Unions of Events",
       "aliases": [],
-      "text": "Independent Events and Unions of Events\nTwo events are independent if news about one is no news about the other.\nFor “and,” you multiply. For “or,” you add and take away the overlap.\nThis topic finishes the rules. It also untangles “independent” from “mutually exclusive.”",
-      "excerpt": "Two events are independent if news about one is no news about the other.",
+      "text": "Independent Events and Unions of Events\nHow to determine whether events are independent, and how to find the probability of a union.\nFor “and,” you multiply. For “or,” you add and take away the overlap.\nThis topic finishes the rules. It also untangles “independent” from “mutually exclusive.”",
+      "excerpt": "How to determine whether events are independent, and how to find the probability of a union.",
       "route": "/topic/stats-2-7"
     },
     {
@@ -3123,7 +3123,7 @@
       "aliases": [],
       "sectionId": "independent",
       "heading": "Independent: no news.",
-      "text": "Independent: no news.\nIs P(A | B) equal to P(A)?\nA and B are independent if P(A | B) = P(A). Learning that B happened does not change the probability of A. Then the multiplication rule becomes simpler: P(A ∩ B) = P(A) × P(B).\nEye color and hand of 200 people (made up for practice)\nHand\nBrown eyes\nOther\nTotal\nLeft\n12\n8\n20\nRight\n108\n72\n180\nTotal\n120\n80\n200\nP(left) = 20/200 = 0.10. P(left | brown) = 12/120 = 0.10. These are equal, so in this group the events are independent.\nOn the exam, show two numbers and compare them. “Eyes have nothing to do with hands” earns no points.",
+      "text": "Independent: no news.\nIs P(A | B) equal to P(A)?\nA and B are independent if P(A | B) = P(A). Learning that B happened does not change the probability of A. Then the multiplication rule becomes simpler: P(A ∩ B) = P(A) × P(B).\nEye color and hand of 200 people (hypothetical data)\nHand\nBrown eyes\nOther\nTotal\nLeft\n12\n8\n20\nRight\n108\n72\n180\nTotal\n120\n80\n200\nP(left) = 20/200 = 0.10. P(left | brown) = 12/120 = 0.10. These are equal, so in this group the events are independent.\nOn the exam, show two numbers and compare them. “Eyes have nothing to do with hands” earns no points.",
       "excerpt": "Is P(A | B) equal to P(A)?",
       "route": "/topic/stats-2-7?section=independent"
     },
@@ -3309,8 +3309,8 @@
       "code": "2.8",
       "title": "Introduction to Random Variables and Probability Distributions",
       "aliases": [],
-      "text": "Introduction to Random Variables and Probability Distributions\nTurn a chance event into a number, and list how likely each number is.\nA probability distribution is the full list: every value that can happen, and the probability of each one.\nUntil now, events had names, such as “heads.” From here on, they have numbers, so you can average them.",
-      "excerpt": "Turn a chance event into a number, and list how likely each number is.",
+      "text": "Introduction to Random Variables and Probability Distributions\nHow to represent the probability distribution of a discrete random variable.\nA probability distribution is the full list: every value that can happen, and the probability of each one.\nUntil now, events had names, such as “heads.” From here on, they have numbers, so you can average them.",
+      "excerpt": "How to represent the probability distribution of a discrete random variable.",
       "route": "/topic/stats-2-8"
     },
     {
@@ -3355,7 +3355,7 @@
       "aliases": [],
       "sectionId": "distribution",
       "heading": "Show every value and its chance.",
-      "text": "Show every value and its chance.\nEvery value, every probability, and a sum of 1.\nX = number of siblings of a random student at a school (made up for practice)\nx\nP(X = x)\n0\n0.20\n1\n0.40\n2\n0.25\n3\n0.10\n4\n0.05\nThe same distribution as a graph\nThe probabilities must add to 1. If one is missing, subtract the others from 1 to find it.\nX is the random variable, a number that you do not know yet. The small x is one value that it might have. P(X = 2) is read “the probability that X is 2.”",
+      "text": "Show every value and its chance.\nEvery value, every probability, and a sum of 1.\nX = number of siblings of a random student at a school (hypothetical data)\nx\nP(X = x)\n0\n0.20\n1\n0.40\n2\n0.25\n3\n0.10\n4\n0.05\nThe same distribution as a graph\nThe probabilities must add to 1. If one is missing, subtract the others from 1 to find it.\nX is the random variable, a number that you do not know yet. The small x is one value that it might have. P(X = 2) is read “the probability that X is 2.”",
       "excerpt": "Every value, every probability, and a sum of 1.",
       "route": "/topic/stats-2-8?section=distribution"
     },
@@ -3447,8 +3447,8 @@
       "code": "2.9",
       "title": "Parameters of Random Variables",
       "aliases": [],
-      "text": "Parameters of Random Variables\nWhat would you get on average if you played forever, and how far off is one try?\nThe mean is a long-run average. It does not have to be a value that can ever happen.\nIn Unit 1, you found the mean and the standard deviation of data. This is the same idea for chance.",
-      "excerpt": "What would you get on average if you played forever, and how far off is one try?",
+      "text": "Parameters of Random Variables\nHow to calculate and interpret the mean and standard deviation of a random variable.\nThe mean is a long-run average. It does not have to be a value that can ever happen.\nIn Unit 1, you found the mean and the standard deviation of data. This is the same idea for chance.",
+      "excerpt": "How to calculate and interpret the mean and standard deviation of a random variable.",
       "route": "/topic/stats-2-9"
     },
     {
@@ -3617,8 +3617,8 @@
       "code": "2.10",
       "title": "The Binomial Distribution",
       "aliases": [],
-      "text": "The Binomial Distribution\nCount the successes in a fixed number of tries, and one formula does the rest.\nCheck four things first. If all four hold, you know the whole distribution from two numbers, n and p.\nA mistake that teachers see often is using this model without checking it.",
-      "excerpt": "Count the successes in a fixed number of tries, and one formula does the rest.",
+      "text": "The Binomial Distribution\nHow to calculate probabilities, the mean, and the standard deviation for a binomial distribution.\nCheck four things first. If all four hold, you know the whole distribution from two numbers, n and p.\nA mistake that teachers see often is using this model without checking it.",
+      "excerpt": "How to calculate probabilities, the mean, and the standard deviation for a binomial distribution.",
       "route": "/topic/stats-2-10"
     },
     {
@@ -3739,8 +3739,8 @@
       "code": "2.11",
       "title": "The Normal Distribution",
       "aliases": [],
-      "text": "The Normal Distribution\nOne curve, two numbers, and three percents that you will know by heart.\nFor a continuous variable, probability is area under a curve.\nMany things that you measure are close to normal. So are many averages, as the next topic shows.",
-      "excerpt": "One curve, two numbers, and three percents that you will know by heart.",
+      "text": "The Normal Distribution\nHow to use the normal distribution to find probabilities and percentiles.\nFor a continuous variable, probability is area under a curve.\nMany things that you measure are close to normal. So are many averages, as the next topic shows.",
+      "excerpt": "How to use the normal distribution to find probabilities and percentiles.",
       "route": "/topic/stats-2-11"
     },
     {
@@ -3940,8 +3940,8 @@
       "code": "2.12",
       "title": "Sampling Distributions and the Central Limit Theorem",
       "aliases": [],
-      "text": "Sampling Distributions and the Central Limit Theorem\nTake a sample, find its mean, and do it again. The means form a bell, even if the data do not.\nOne sample gives one number. A sampling distribution shows all the numbers that you could have gotten.\nEverything in Units 3, 4, and 5 stands on this topic. Go slowly.",
-      "excerpt": "Take a sample, find its mean, and do it again. The means form a bell, even if the data do not.",
+      "text": "Sampling Distributions and the Central Limit Theorem\nHow the central limit theorem describes the distribution of sample means.\nOne sample gives one number. A sampling distribution shows all the numbers that you could have gotten.\nEverything in Units 3, 4, and 5 stands on this topic. Go slowly.",
+      "excerpt": "How the central limit theorem describes the distribution of sample means.",
       "route": "/topic/stats-2-12"
     },
     {
@@ -4059,8 +4059,8 @@
       "courseId": "stats",
       "unitId": "stats-3",
       "title": "Inference for Categorical Data: Proportions",
-      "text": "Inference for Categorical Data: Proportions\nUse a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.\nAP Exam weighting 15–25%",
-      "excerpt": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+      "text": "Inference for Categorical Data: Proportions\nDraw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.\nAP Exam weighting 15–25%",
+      "excerpt": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
       "route": "/unit/stats-3"
     },
     {
@@ -4072,8 +4072,8 @@
       "code": "3.1",
       "title": "Estimators",
       "aliases": [],
-      "text": "Estimators\nYou want a number about everyone. You have a number from some. How good is the guess?\nAn unbiased estimator is not always right. It is right on average.\nFrom here on, you use samples to say something about populations. This is called inference.",
-      "excerpt": "You want a number about everyone. You have a number from some. How good is the guess?",
+      "text": "Estimators\nHow to use an estimator, and how to evaluate its bias and variability.\nAn unbiased estimator is not always right. It is right on average.\nFrom here on, you use samples to say something about populations. This is called inference.",
+      "excerpt": "How to use an estimator, and how to evaluate its bias and variability.",
       "route": "/topic/stats-3-1"
     },
     {
@@ -4147,8 +4147,8 @@
       "code": "3.2",
       "title": "Sampling Distributions for Sample Proportions",
       "aliases": [],
-      "text": "Sampling Distributions for Sample Proportions\nEvery random sample gives a different p-hat. Together, they make a pattern that you can predict.\nIf you know p and n, you know which values of p̂ are ordinary and which are surprising.\nEvery interval and test in this unit rests on this one distribution.",
-      "excerpt": "Every random sample gives a different p-hat. Together, they make a pattern that you can predict.",
+      "text": "Sampling Distributions for Sample Proportions\nHow to describe the sampling distribution of a sample proportion.\nIf you know p and n, you know which values of p̂ are ordinary and which are surprising.\nEvery interval and test in this unit rests on this one distribution.",
+      "excerpt": "How to describe the sampling distribution of a sample proportion.",
       "route": "/topic/stats-3-2"
     },
     {
@@ -4269,8 +4269,8 @@
       "code": "3.3",
       "title": "Constructing a Confidence Interval for a Population Proportion",
       "aliases": [],
-      "text": "Constructing a Confidence Interval for a Population Proportion\nDo not give one number. Give a range, and say how you got it.\nEstimate, plus or minus a margin of error. That is every confidence interval that you will ever see.\nOn the exam, name the procedure, check the conditions, calculate, and interpret. Topic 3.4 covers the last step.",
-      "excerpt": "Do not give one number. Give a range, and say how you got it.",
+      "text": "Constructing a Confidence Interval for a Population Proportion\nHow to construct a confidence interval for a population proportion.\nEstimate, plus or minus a margin of error. That is every confidence interval that you will ever see.\nOn the exam, name the procedure, check the conditions, calculate, and interpret. Topic 3.4 covers the last step.",
+      "excerpt": "How to construct a confidence interval for a population proportion.",
       "route": "/topic/stats-3-3"
     },
     {
@@ -4407,8 +4407,8 @@
       "code": "3.4",
       "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
       "aliases": [],
-      "text": "Justifying a Claim Based on a Confidence Interval for a Population Proportion\nWhat “95% confident” means, what it does not mean, and how to use an interval to judge a claim.\nThe 95% belongs to the method. It is not a probability about the interval in your hand.\nTwo sentences in this lesson are worth learning by heart. The exam asks for them again and again.",
-      "excerpt": "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim.",
+      "text": "Justifying a Claim Based on a Confidence Interval for a Population Proportion\nHow to interpret a confidence level and an interval for a proportion.\nThe 95% belongs to the method. It is not a probability about the interval in your hand.\nTwo sentences in this lesson are worth learning by heart. The exam asks for them again and again.",
+      "excerpt": "How to interpret a confidence level and an interval for a proportion.",
       "route": "/topic/stats-3-4"
     },
     {
@@ -4497,8 +4497,8 @@
       "code": "3.5",
       "title": "Setting Up a Test for a Population Proportion",
       "aliases": [],
-      "text": "Setting Up a Test for a Population Proportion\nBefore you look for evidence, write down what you would believe without it.\nThe null says that nothing is going on. The alternative is what you hope to show.\nAn interval estimates p. A test asks if one claimed value of p is believable.",
-      "excerpt": "Before you look for evidence, write down what you would believe without it.",
+      "text": "Setting Up a Test for a Population Proportion\nHow to set up a test for a population proportion.\nThe null says that nothing is going on. The alternative is what you hope to show.\nAn interval estimates p. A test asks if one claimed value of p is believable.",
+      "excerpt": "How to set up a test for a population proportion.",
       "route": "/topic/stats-3-5"
     },
     {
@@ -4603,8 +4603,8 @@
       "code": "3.6",
       "title": "p-Values",
       "aliases": [],
-      "text": "p-Values\nIf nothing special is going on, how often would you see something like this?\nA p-value measures surprise. The smaller it is, the harder it is to go on believing the null.\nThis is the idea that people get wrong most often, in class and in the news.",
-      "excerpt": "If nothing special is going on, how often would you see something like this?",
+      "text": "p-Values\nHow to interpret a p-value.\nA p-value measures surprise. The smaller it is, the harder it is to go on believing the null.\nThis is the idea that people get wrong most often, in class and in the news.",
+      "excerpt": "How to interpret a p-value.",
       "route": "/topic/stats-3-6"
     },
     {
@@ -4725,8 +4725,8 @@
       "code": "3.7",
       "title": "Carrying Out a Test for a Population Proportion",
       "aliases": [],
-      "text": "Carrying Out a Test for a Population Proportion\nTurn the data into a z-score, the z-score into a p-value, and the p-value into a sentence.\nThe number is not the end. The conclusion, in context, is what earns the last point.\nIn Topic 3.5 you named the test and checked it. Now you carry it out.",
-      "excerpt": "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence.",
+      "text": "Carrying Out a Test for a Population Proportion\nHow to carry out a test for a population proportion.\nThe number is not the end. The conclusion, in context, is what earns the last point.\nIn Topic 3.5 you named the test and checked it. Now you carry it out.",
+      "excerpt": "How to carry out a test for a population proportion.",
       "route": "/topic/stats-3-7"
     },
     {
@@ -4879,8 +4879,8 @@
       "code": "3.8",
       "title": "Potential Errors When Performing Tests",
       "aliases": [],
-      "text": "Potential Errors When Performing Tests\nA good test can still be wrong, and in two ways. Decide in advance which one you fear more.\nType I: you cry wolf. Type II: you miss the wolf.\nExam questions ask you to describe an error in context and then to give a consequence. These are two separate points.",
-      "excerpt": "A good test can still be wrong, and in two ways. Decide in advance which one you fear more.",
+      "text": "Potential Errors When Performing Tests\nHow Type I and Type II errors differ, and which factors affect the power of a test.\nType I: you cry wolf. Type II: you miss the wolf.\nExam questions ask you to describe an error in context and then to give a consequence. These are two separate points.",
+      "excerpt": "How Type I and Type II errors differ, and which factors affect the power of a test.",
       "route": "/topic/stats-3-8"
     },
     {
@@ -4985,8 +4985,8 @@
       "code": "3.9",
       "title": "Sampling Distributions for the Difference Between Sample Proportions",
       "aliases": [],
-      "text": "Sampling Distributions for the Difference Between Sample Proportions\nNow there are two groups, and the thing that varies is the gap between them.\nSubtract the proportions. Add the variances.\nThis is Topic 3.2 again, with two samples. You met the rule for adding variances in Topic 2.9.",
-      "excerpt": "Now there are two groups, and the thing that varies is the gap between them.",
+      "text": "Sampling Distributions for the Difference Between Sample Proportions\nHow to describe the sampling distribution of a difference in sample proportions.\nSubtract the proportions. Add the variances.\nThis is Topic 3.2 again, with two samples. You met the rule for adding variances in Topic 2.9.",
+      "excerpt": "How to describe the sampling distribution of a difference in sample proportions.",
       "route": "/topic/stats-3-9"
     },
     {
@@ -5075,8 +5075,8 @@
       "code": "3.10",
       "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
       "aliases": [],
-      "text": "Constructing a Confidence Interval for the Difference Between Two Population Proportions\nHow far apart are two groups? Give a range.\nIt is the same recipe: estimate ± critical value × standard error. The estimate is now a difference.\nThe procedure is a two-sample z-interval for a difference in population proportions.",
-      "excerpt": "How far apart are two groups? Give a range.",
+      "text": "Constructing a Confidence Interval for the Difference Between Two Population Proportions\nHow to construct a confidence interval for a difference in proportions.\nIt is the same recipe: estimate ± critical value × standard error. The estimate is now a difference.\nThe procedure is a two-sample z-interval for a difference in population proportions.",
+      "excerpt": "How to construct a confidence interval for a difference in proportions.",
       "route": "/topic/stats-3-10"
     },
     {
@@ -5197,8 +5197,8 @@
       "code": "3.11",
       "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
       "aliases": [],
-      "text": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions\nIs zero in the interval? Start there.\nZero means “no difference.” If zero is not in the interval, the data say that there is one.\nYou built the interval in Topic 3.10: (0.076, 0.324) for missed appointments, without a text minus with a text.",
-      "excerpt": "Is zero in the interval? Start there.",
+      "text": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions\nHow to use a confidence interval to evaluate a claim about a difference in proportions.\nZero means “no difference.” If zero is not in the interval, the data say that there is one.\nYou built the interval in Topic 3.10: (0.076, 0.324) for missed appointments, without a text minus with a text.",
+      "excerpt": "How to use a confidence interval to evaluate a claim about a difference in proportions.",
       "route": "/topic/stats-3-11"
     },
     {
@@ -5335,8 +5335,8 @@
       "code": "3.12",
       "title": "Setting Up a Test for the Difference Between Two Population Proportions",
       "aliases": [],
-      "text": "Setting Up a Test for the Difference Between Two Population Proportions\nAre two groups really different, or did the samples just come out that way? Set up the test.\nIf the null says that the two groups are the same, treat them as one group. This is why you pool.\nThe procedure is a two-sample z-test for a difference between two population proportions.",
-      "excerpt": "Are two groups really different, or did the samples just come out that way? Set up the test.",
+      "text": "Setting Up a Test for the Difference Between Two Population Proportions\nHow to set up a test for a difference in proportions.\nIf the null says that the two groups are the same, treat them as one group. This is why you pool.\nThe procedure is a two-sample z-test for a difference between two population proportions.",
+      "excerpt": "How to set up a test for a difference in proportions.",
       "route": "/topic/stats-3-12"
     },
     {
@@ -5457,8 +5457,8 @@
       "code": "3.13",
       "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
       "aliases": [],
-      "text": "Carrying Out a Test for the Difference Between Two Population Proportions\nMeasure the gap in standard errors, find the p-value, and answer the question about both groups.\nThe steps have not changed. Only the formula under the square root has.\nYou set up the postcard test in Topic 3.12: 90 of 200 voted with a postcard, 70 of 200 without, and p̂c = 0.40.",
-      "excerpt": "Measure the gap in standard errors, find the p-value, and answer the question about both groups.",
+      "text": "Carrying Out a Test for the Difference Between Two Population Proportions\nHow to carry out a test for a difference in proportions.\nThe steps have not changed. Only the formula under the square root has.\nYou set up the postcard test in Topic 3.12: 90 of 200 voted with a postcard, 70 of 200 without, and p̂c = 0.40.",
+      "excerpt": "How to carry out a test for a difference in proportions.",
       "route": "/topic/stats-3-13"
     },
     {
@@ -5563,8 +5563,8 @@
       "code": "3.14",
       "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
       "aliases": [],
-      "text": "Setting Up a Chi-Square Test for Homogeneity or Independence\nWhat if there are more than two groups, or more than two answers? One number can take in the whole table.\nCompare what you saw with what you would expect if nothing were going on.\nA two-sample z-test handles two groups and yes or no. A chi-square test handles any two-way table.",
-      "excerpt": "What if there are more than two groups, or more than two answers? One number can take in the whole table.",
+      "text": "Setting Up a Chi-Square Test for Homogeneity or Independence\nHow to set up a chi-square test for a two-way table.\nCompare what you saw with what you would expect if nothing were going on.\nA two-sample z-test handles two groups and yes or no. A chi-square test handles any two-way table.",
+      "excerpt": "How to set up a chi-square test for a two-way table.",
       "route": "/topic/stats-3-14"
     },
     {
@@ -5653,8 +5653,8 @@
       "code": "3.15",
       "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
       "aliases": [],
-      "text": "Carrying Out a Chi-Square Test for Homogeneity or Independence\nFind what you would expect, measure how far off the table is, and draw your conclusion.\n(Observed − expected)² ÷ expected, for each cell. Then add.\nA calculator can do all of this. The exam still asks for one expected count or for one part of the sum, so know how they work.",
-      "excerpt": "Find what you would expect, measure how far off the table is, and draw your conclusion.",
+      "text": "Carrying Out a Chi-Square Test for Homogeneity or Independence\nHow to calculate a chi-square statistic and draw a conclusion from the test.\n(Observed − expected)² ÷ expected, for each cell. Then add.\nA calculator can do all of this. The exam still asks for one expected count or for one part of the sum, so know how they work.",
+      "excerpt": "How to calculate a chi-square statistic and draw a conclusion from the test.",
       "route": "/topic/stats-3-15"
     },
     {
@@ -5668,7 +5668,7 @@
       "aliases": [],
       "sectionId": "expected",
       "heading": "Expected counts.",
-      "text": "Expected counts.\nRow total × column total ÷ table total.\nA researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.\nObserved counts (made up for practice)\nCollege\nSocial media\nTelevision\nWebsites\nTotal\nEast\n40\n30\n30\n100\nWest\n20\n30\n50\n100\nTotal\n60\n60\n80\n200\nIf the two distributions are the same, each college should have the same share of the 60 who chose social media. The expected count for a cell is (row total × column total)/table total. For East and social media, it is 100 × 60/200 = 30.\nExpected counts\nCollege\nSocial media\nTelevision\nWebsites\nEast\n30\n30\n40\nWest\n30\n30\n40",
+      "text": "Expected counts.\nRow total × column total ÷ table total.\nA researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.\nObserved counts (hypothetical data)\nCollege\nSocial media\nTelevision\nWebsites\nTotal\nEast\n40\n30\n30\n100\nWest\n20\n30\n50\n100\nTotal\n60\n60\n80\n200\nIf the two distributions are the same, each college should have the same share of the 60 who chose social media. The expected count for a cell is (row total × column total)/table total. For East and social media, it is 100 × 60/200 = 30.\nExpected counts\nCollege\nSocial media\nTelevision\nWebsites\nEast\n30\n30\n40\nWest\n30\n30\n40",
       "excerpt": "Row total × column total ÷ table total.",
       "route": "/topic/stats-3-15?section=expected"
     },
@@ -5804,8 +5804,8 @@
       "courseId": "stats",
       "unitId": "stats-4",
       "title": "Inference for Quantitative Data: Means",
-      "text": "Inference for Quantitative Data: Means\nEstimate and test means: one group, matched pairs, and two groups.\nAP Exam weighting 10–20%",
-      "excerpt": "Estimate and test means: one group, matched pairs, and two groups.",
+      "text": "Inference for Quantitative Data: Means\nEstimate and test means for one sample, matched pairs, and two independent samples.\nAP Exam weighting 10–20%",
+      "excerpt": "Estimate and test means for one sample, matched pairs, and two independent samples.",
       "route": "/unit/stats-4"
     },
     {
@@ -5817,8 +5817,8 @@
       "code": "4.1",
       "title": "Sampling Distributions for Sample Means",
       "aliases": [],
-      "text": "Sampling Distributions for Sample Means\nOne apple may weigh anything. The mean of 36 apples is much easier to predict.\nSample means center on μ, vary less than single values, and look more and more normal as samples grow.\nUnit 3 did all of this for proportions. The ideas return here with means, and one new curve.",
-      "excerpt": "One apple may weigh anything. The mean of 36 apples is much easier to predict.",
+      "text": "Sampling Distributions for Sample Means\nHow to describe the sampling distribution of a sample mean.\nSample means center on μ, vary less than single values, and look more and more normal as samples grow.\nUnit 3 did all of this for proportions. The ideas return here with means, and one new curve.",
+      "excerpt": "How to describe the sampling distribution of a sample mean.",
       "route": "/topic/stats-4-1"
     },
     {
@@ -5955,8 +5955,8 @@
       "code": "4.2",
       "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
       "aliases": [],
-      "text": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference\nYou do not know μ. That is why you are sampling. You do not know σ either, and that takes a new curve.\nUse s in place of σ, and pay for it with t in place of z.\nAn interval for a mean has the same form as one for a proportion: estimate ± critical value × standard error.",
-      "excerpt": "You do not know μ. That is why you are sampling. You do not know σ either, and that takes a new curve.",
+      "text": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference\nHow to construct a confidence interval for a population mean with the t-distribution.\nUse s in place of σ, and pay for it with t in place of z.\nAn interval for a mean has the same form as one for a proportion: estimate ± critical value × standard error.",
+      "excerpt": "How to construct a confidence interval for a population mean with the t-distribution.",
       "route": "/topic/stats-4-2"
     },
     {
@@ -6124,8 +6124,8 @@
       "code": "4.3",
       "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
       "aliases": [],
-      "text": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference\nAn interval is a list of values that could reasonably be true. A claim is either on the list or off it.\nValues inside the interval are plausible. Values outside are not.\nThe wording is nearly the same as in Topic 3.4. Change “proportion” to “mean,” and keep the rest.",
-      "excerpt": "An interval is a list of values that could reasonably be true. A claim is either on the list or off it.",
+      "text": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference\nHow to use a confidence interval to evaluate a claim about a population mean.\nValues inside the interval are plausible. Values outside are not.\nThe wording is nearly the same as in Topic 3.4. Change “proportion” to “mean,” and keep the rest.",
+      "excerpt": "How to use a confidence interval to evaluate a claim about a population mean.",
       "route": "/topic/stats-4-3"
     },
     {
@@ -6293,8 +6293,8 @@
       "code": "4.4",
       "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
       "aliases": [],
-      "text": "Setting Up a Test for a Population Mean or Population Mean Difference\nBefore any calculation, a test needs four sentences. They are worth points by themselves.\nName the test, define the parameter, write the hypotheses, and check the conditions.\nIn Unit 3, the test statistic was z. For means it is t, because σ is unknown.",
-      "excerpt": "Before any calculation, a test needs four sentences. They are worth points by themselves.",
+      "text": "Setting Up a Test for a Population Mean or Population Mean Difference\nHow to set up a test for a population mean.\nName the test, define the parameter, write the hypotheses, and check the conditions.\nIn Unit 3, the test statistic was z. For means it is t, because σ is unknown.",
+      "excerpt": "How to set up a test for a population mean.",
       "route": "/topic/stats-4-4"
     },
     {
@@ -6462,8 +6462,8 @@
       "code": "4.5",
       "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
       "aliases": [],
-      "text": "Carrying Out a Test for a Population Mean or Population Mean Difference\nHow many standard errors is your sample from the claim? That is all a t-statistic says.\nA result far from μ₀, measured in standard errors, would be rare if H₀ were true. That is evidence against H₀.\nThe setup is done. Now the arithmetic, which is short, and the conclusion, which needs care.",
-      "excerpt": "How many standard errors is your sample from the claim? That is all a t-statistic says.",
+      "text": "Carrying Out a Test for a Population Mean or Population Mean Difference\nHow to carry out a test for a population mean.\nA result far from μ₀, measured in standard errors, would be rare if H₀ were true. That is evidence against H₀.\nThe setup is done. Now the arithmetic, which is short, and the conclusion, which needs care.",
+      "excerpt": "How to carry out a test for a population mean.",
       "route": "/topic/stats-4-5"
     },
     {
@@ -6647,8 +6647,8 @@
       "code": "4.6",
       "title": "Sampling Distributions for the Difference Between Two Sample Means",
       "aliases": [],
-      "text": "Sampling Distributions for the Difference Between Two Sample Means\nSubtract two means, and the uncertainty in both comes along. It adds up. It never cancels.\nx̄₁ − x̄₂ centers on μ₁ − μ₂, and its variances add.\nFrom one mean to two. The rest of the unit compares two groups.",
-      "excerpt": "Subtract two means, and the uncertainty in both comes along. It adds up. It never cancels.",
+      "text": "Sampling Distributions for the Difference Between Two Sample Means\nHow to describe the sampling distribution of a difference in sample means.\nx̄₁ − x̄₂ centers on μ₁ − μ₂, and its variances add.\nFrom one mean to two. The rest of the unit compares two groups.",
+      "excerpt": "How to describe the sampling distribution of a difference in sample means.",
       "route": "/topic/stats-4-6"
     },
     {
@@ -6831,8 +6831,8 @@
       "code": "4.7",
       "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
       "aliases": [],
-      "text": "Constructing a Confidence Interval for the Difference Between Two Population Means\nHow much longer? How much heavier? An interval for a difference answers with a range.\nDifference ± t* × standard error, for two independent groups.\nSame form as always. The new parts are the standard error and the degrees of freedom.",
-      "excerpt": "How much longer? How much heavier? An interval for a difference answers with a range.",
+      "text": "Constructing a Confidence Interval for the Difference Between Two Population Means\nHow to construct a confidence interval for a difference in means.\nDifference ± t* × standard error, for two independent groups.\nSame form as always. The new parts are the standard error and the degrees of freedom.",
+      "excerpt": "How to construct a confidence interval for a difference in means.",
       "route": "/topic/stats-4-7"
     },
     {
@@ -6968,8 +6968,8 @@
       "code": "4.8",
       "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
       "aliases": [],
-      "text": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means\nLook for zero. Then look at how far away the interval is.\nIf 0 is outside, there is convincing evidence of a difference. The interval also tells you how large it may be.\nEverything from Topic 4.3 still holds. Now the value to look for is nearly always 0.",
-      "excerpt": "Look for zero. Then look at how far away the interval is.",
+      "text": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means\nHow to use a confidence interval to evaluate a claim about a difference in means.\nIf 0 is outside, there is convincing evidence of a difference. The interval also tells you how large it may be.\nEverything from Topic 4.3 still holds. Now the value to look for is nearly always 0.",
+      "excerpt": "How to use a confidence interval to evaluate a claim about a difference in means.",
       "route": "/topic/stats-4-8"
     },
     {
@@ -7090,8 +7090,8 @@
       "code": "4.9",
       "title": "Setting Up a Test for the Difference Between Two Population Means",
       "aliases": [],
-      "text": "Setting Up a Test for the Difference Between Two Population Means\nTwo groups, two means, one question: could they be the same?\nThe null says that the two population means are equal. Your job is to see whether the data can put up with that.\nThis is Topic 4.4 again with a second group.",
-      "excerpt": "Two groups, two means, one question: could they be the same?",
+      "text": "Setting Up a Test for the Difference Between Two Population Means\nHow to set up a test for a difference in means.\nThe null says that the two population means are equal. Your job is to see whether the data can put up with that.\nThis is Topic 4.4 again with a second group.",
+      "excerpt": "How to set up a test for a difference in means.",
       "route": "/topic/stats-4-9"
     },
     {
@@ -7227,8 +7227,8 @@
       "code": "4.10",
       "title": "Carrying Out a Test for the Difference Between Two Population Means",
       "aliases": [],
-      "text": "Carrying Out a Test for the Difference Between Two Population Means\nThis is the last test for means. If you can do this one, you can do the others.\nHow many standard errors from 0 is the difference that you saw?\nName, hypotheses, and conditions are done. What is left is t, p, and a careful sentence.",
-      "excerpt": "This is the last test for means. If you can do this one, you can do the others.",
+      "text": "Carrying Out a Test for the Difference Between Two Population Means\nHow to carry out a test for a difference in means.\nHow many standard errors from 0 is the difference that you saw?\nName, hypotheses, and conditions are done. What is left is t, p, and a careful sentence.",
+      "excerpt": "How to carry out a test for a difference in means.",
       "route": "/topic/stats-4-10"
     },
     {
@@ -7273,7 +7273,7 @@
       "aliases": [],
       "sectionId": "output",
       "heading": "Read a printout",
-      "text": "Read a printout\nt, df, p, and the direction.\nTwo-sample t-test (made up for practice)\nMeasure\nGroup 1\nGroup 2\nTest\nMean\n48.2\n45.1\n—\nStandard deviation\n7.9\n8.6\n—\nn\n40\n44\n—\nt\n—\n—\n1.72\ndf\n—\n—\n82.0\np-value\n—\n—\n0.089\nFind three things: t, df, and the p-value. Check whether the p-value is for the same alternative as yours. If the computer gives a two-sided value and your test is one-sided, cut it in half, as long as the difference is in the direction that you expected.",
+      "text": "Read a printout\nt, df, p, and the direction.\nTwo-sample t-test (hypothetical data)\nMeasure\nGroup 1\nGroup 2\nTest\nMean\n48.2\n45.1\n—\nStandard deviation\n7.9\n8.6\n—\nn\n40\n44\n—\nt\n—\n—\n1.72\ndf\n—\n—\n82.0\np-value\n—\n—\n0.089\nFind three things: t, df, and the p-value. Check whether the p-value is for the same alternative as yours. If the computer gives a two-sided value and your test is one-sided, cut it in half, as long as the difference is in the direction that you expected.",
       "excerpt": "t, df, p, and the direction.",
       "route": "/topic/stats-4-10?section=output"
     },
@@ -7377,8 +7377,8 @@
       "courseId": "stats",
       "unitId": "stats-5",
       "title": "Regression Analysis",
-      "text": "Regression Analysis\nTwo numbers for each person: scatterplots, correlation, and the line that fits best.\nAP Exam weighting 10–20%",
-      "excerpt": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+      "text": "Regression Analysis\nAnalyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.\nAP Exam weighting 10–20%",
+      "excerpt": "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
       "route": "/unit/stats-5"
     },
     {
@@ -7390,8 +7390,8 @@
       "code": "5.1",
       "title": "Graphical Representations Between Two Quantitative Variables",
       "aliases": [],
-      "text": "Graphical Representations Between Two Quantitative Variables\nOne dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can.\nDirection, form, strength, unusual features, and context. Say all five.\nIn Units 1 to 4, each person usually gave you one number. In this unit, each one gives you two.",
-      "excerpt": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can.",
+      "text": "Graphical Representations Between Two Quantitative Variables\nHow to represent and describe the relationship between two quantitative variables.\nDirection, form, strength, unusual features, and context. Say all five.\nIn Units 1 to 4, each person usually gave you one number. In this unit, each one gives you two.",
+      "excerpt": "How to represent and describe the relationship between two quantitative variables.",
       "route": "/topic/stats-5-1"
     },
     {
@@ -7467,7 +7467,7 @@
       "aliases": [],
       "sectionId": "reading",
       "heading": "Read one",
-      "text": "Read one\nDescribe the pattern, and then the exception.\nHours of study and test scores for 17 students (made up for practice)\nHere is a description that would earn full credit. “There is a strong, positive, linear association between hours of study and test score. One student, who studied for 8 hours and scored 61, is far below the pattern.”",
+      "text": "Read one\nDescribe the pattern, and then the exception.\nHours of study and test scores for 17 students (hypothetical data)\nHere is a description that would earn full credit. “There is a strong, positive, linear association between hours of study and test score. One student, who studied for 8 hours and scored 61, is far below the pattern.”",
       "excerpt": "Describe the pattern, and then the exception.",
       "route": "/topic/stats-5-1?section=reading"
     },
@@ -7527,8 +7527,8 @@
       "code": "5.2",
       "title": "Correlation",
       "aliases": [],
-      "text": "Correlation\nA single number between −1 and 1. It says a great deal, and people make it say too much.\nr measures the strength and direction of a linear association, and nothing else.\nYou described strength with words. Now put a number on it, and learn what it cannot tell you.",
-      "excerpt": "A single number between −1 and 1. It says a great deal, and people make it say too much.",
+      "text": "Correlation\nHow to interpret correlation, and what its limitations are.\nr measures the strength and direction of a linear association, and nothing else.\nYou described strength with words. Now put a number on it, and learn what it cannot tell you.",
+      "excerpt": "How to interpret correlation, and what its limitations are.",
       "route": "/topic/stats-5-2"
     },
     {
@@ -7712,8 +7712,8 @@
       "code": "5.3",
       "title": "Linear Regression Models",
       "aliases": [],
-      "text": "Linear Regression Models\nGive the line an x, and it gives you a guess. Know when the guess is worth having.\nŷ = a + bx predicts a response. Trust it only for values of x like the ones that made it.\nIf a scatterplot looks linear, a line can stand in for the whole cloud.",
-      "excerpt": "Give the line an x, and it gives you a guess. Know when the guess is worth having.",
+      "text": "Linear Regression Models\nHow to use a linear model to make predictions, and how to recognize extrapolation.\nŷ = a + bx predicts a response. Trust it only for values of x like the ones that made it.\nIf a scatterplot looks linear, a line can stand in for the whole cloud.",
+      "excerpt": "How to use a linear model to make predictions, and how to recognize extrapolation.",
       "route": "/topic/stats-5-3"
     },
     {
@@ -7850,8 +7850,8 @@
       "code": "5.4",
       "title": "Residuals",
       "aliases": [],
-      "text": "Residuals\nEvery point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all.\nResidual = observed − predicted. If the residuals have a pattern, the line has missed something.\nThe last topic made predictions. This one checks them.",
-      "excerpt": "Every point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all.",
+      "text": "Residuals\nHow to use residuals to determine whether a linear model is appropriate.\nResidual = observed − predicted. If the residuals have a pattern, the line has missed something.\nThe last topic made predictions. This one checks them.",
+      "excerpt": "How to use residuals to determine whether a linear model is appropriate.",
       "route": "/topic/stats-5-4"
     },
     {
@@ -7988,8 +7988,8 @@
       "code": "5.5",
       "title": "Least-Squares Regression",
       "aliases": [],
-      "text": "Least-Squares Regression\nMany lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use.\nTechnology finds the line. You say what its slope, its intercept, and r² mean.\nThis is the last topic of the course, and the exam uses it often: read a printout, and write sentences about it.",
-      "excerpt": "Many lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use.",
+      "text": "Least-Squares Regression\nHow to find and interpret the least-squares regression line.\nTechnology finds the line. You say what its slope, its intercept, and r² mean.\nThis is the last topic of the course, and the exam uses it often: read a printout, and write sentences about it.",
+      "excerpt": "How to find and interpret the least-squares regression line.",
       "route": "/topic/stats-5-5"
     },
     {
@@ -8176,7 +8176,7 @@
       "aliases": [],
       "sectionId": "output",
       "heading": "Read a printout",
-      "text": "Read a printout\nConstant: intercept. Variable name: slope.\nComputer output: score and hours of study (made up for practice)\nPredictor\nCoefficient\nConstant\n41.6\nHours\n3.2\nr²\n0.81\n“Constant” is the y-intercept. The number beside the name of the variable is the slope. So the line is: predicted score = 41.6 + 3.2(hours).",
+      "text": "Read a printout\nConstant: intercept. Variable name: slope.\nComputer output: score and hours of study (hypothetical data)\nPredictor\nCoefficient\nConstant\n41.6\nHours\n3.2\nr²\n0.81\n“Constant” is the y-intercept. The number beside the name of the variable is the slope. So the line is: predicted score = 41.6 + 3.2(hours).",
       "excerpt": "Constant: intercept. Variable name: slope.",
       "route": "/topic/stats-5-5?section=output"
     },

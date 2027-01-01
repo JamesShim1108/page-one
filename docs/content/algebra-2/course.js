@@ -7,7 +7,7 @@ export const course = {
   shortTitle: "Advanced Algebra 2",
   description: "Advanced Algebra 2 lessons and practice are coming soon.",
   previewDescription:
-    "A future Advanced Algebra 2 course space for lessons, review, and practice.",
+    "Lessons, review, and practice for Advanced Algebra 2 are in development.",
   status: "soon",
   period: "Mathematics",
   subject: "Math",

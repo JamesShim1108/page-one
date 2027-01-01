@@ -17,12 +17,12 @@ export const bank = build("6.11", [
     "cell",
     1,
     "easy",
-    "What comes out of a hydrogen fuel cell as it makes electricity?",
+    "What does a hydrogen fuel cell emit as it generates electricity?",
     [
       ["Carbon dioxide", "No carbon goes into the cell."],
       ["Water", null],
       ["Sulfur dioxide", "This comes from burning coal and oil."],
-      ["Methane", "This is a fuel and not a product of the cell."],
+      ["Methane", "This is a fuel rather than a product of the cell."],
     ],
     "A",
     "Hydrogen joins with oxygen from the air to form water.",
@@ -58,7 +58,7 @@ export const bank = build("6.11", [
       ],
     ],
     "B",
-    "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+    "The hydrogen returns energy that someone put in to separate it from water or methane.",
     "What has to happen before you have hydrogen gas?",
   ),
   question(
@@ -97,14 +97,14 @@ export const bank = build("6.11", [
       ["Few stations sell hydrogen.", null],
     ],
     "A",
-    "The technology costs a great deal, and hydrogen is hard to store and move.",
+    "The technology costs a great deal, and hydrogen is difficult to store and move.",
     "Think about cost and about where you would fill the tank.",
   ),
   question(
     "source",
     5,
     "medium",
-    "What do the data show about hydrogen from natural gas?",
+    "What do the data demonstrate about hydrogen from natural gas?",
     [
       [
         "The bus releases more from its exhaust than a diesel bus does.",
@@ -119,7 +119,7 @@ export const bank = build("6.11", [
     ],
     "A",
     "0 g leaves the exhaust, but 900 g is released earlier, when the hydrogen is made.",
-    "Look at both columns.",
+    "Consider both columns.",
     buses,
   ),
   question(
@@ -146,15 +146,15 @@ export const bank = build("6.11", [
     [
       ["It depends on how the hydrogen is made.", null],
       [
-        "The mayor is wrong, because all hydrogen comes from coal.",
+        "The mayor is incorrect, because all hydrogen comes from coal.",
         "Hydrogen can be made in several ways.",
       ],
       [
-        "The mayor is right only if the buses are small.",
+        "The mayor is correct only if the buses are small.",
         "The size of the bus is not the point.",
       ],
       [
-        "The mayor is right, because nothing leaves the exhaust.",
+        "The mayor is correct, because nothing leaves the exhaust.",
         "Water leaves the exhaust, and making the fuel also counts.",
       ],
     ],

@@ -10,7 +10,7 @@ export const bank = build("2.5", [
     "two-parts",
     6,
     "easy",
-    "Which of these is a simile?",
+    "Which of the following is a simile?",
     [
       [
         "The moon was a bright coin in a dark pocket.",
@@ -22,7 +22,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "It uses “like” to compare the moon to a balloon.",
-    "Look for the comparing word.",
+    "Identify the comparing word.",
   ),
   question(
     "two-parts",
@@ -32,8 +32,11 @@ export const bank = build("2.5", [
     [
       ["The speaker’s life", null],
       ["The candle", "This is the comparison subject."],
-      ["The night", "This is part of the picture and not the thing described."],
-      ["The foes and friends of the speaker", "They are addressed and not described."],
+      ["The night", "This is part of the picture rather than the thing described."],
+      [
+        "The foes and friends of the speaker",
+        "They are addressed rather than described.",
+      ],
     ],
     "B",
     "The candle stands for her life or her energy, which she is using up twice as fast.",
@@ -48,7 +51,7 @@ export const bank = build("2.5", [
     [
       ["Loyalty to a master", "The chain points to something else."],
       ["Danger, barely held", null],
-      ["A good sense of smell", "This has nothing to do with anger."],
+      ["A good sense of smell", "This is unrelated to anger."],
       ["Being old and tired", "Nothing suggests it."],
     ],
     "A",
@@ -119,7 +122,7 @@ export const bank = build("2.5", [
     "function",
     6,
     "medium",
-    "Which statement best explains how the candle metaphor works in the poem?",
+    "Which of the following statements best explains how the candle metaphor works in the poem?",
     [
       ["It makes a short life seem bright and chosen, and so not entirely sad.", null],
       [

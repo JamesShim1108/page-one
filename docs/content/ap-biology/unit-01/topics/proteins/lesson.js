@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("1.7", {
   summary:
-    "How a chain of amino acids folds into a machine, and what makes it fall apart.",
+    "How amino acid sequence determines protein folding, and what conditions cause denaturation.",
   minutes: 10,
   learningGoals: ["1.7.A Describe the structure and function of proteins."],
   bigIdea:

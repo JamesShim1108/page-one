@@ -150,7 +150,7 @@ export const bank = build("6.10", [
       ],
     ],
     "D",
-    "A few meters down, the ground stays at a steady, mild temperature almost everywhere. A heat pump can use this to heat and cool a building.",
+    "A few meters down, the ground remains at a steady, mild temperature almost everywhere. A heat pump can use this to heat and cool a building.",
     "What is the ground like a few meters down?",
   ),
 ]);

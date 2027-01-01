@@ -22,7 +22,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "He acted by executive order, because Southern members of Congress would have blocked a law.",
-    "The schools choice is close because federal action on schools came next, but it came from the Supreme Court.",
+    "The “schools” choice is plausible because federal action on schools came next, but it came from the Supreme Court.",
     { kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
@@ -41,7 +41,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "Charles Hamilton Houston and Thurgood Marshall began with law schools and graduate schools.",
-    "The amendment choice is close because the Constitution was at the heart of the plan, but they relied on a part of it that was already there.",
+    "The “amendment” choice is plausible because the Constitution was at the heart of the plan, but they relied on a part of it that was already there.",
   ),
   mc(
     "q03",
@@ -59,7 +59,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "Plessy had allowed “separate but equal” since 1896.",
-    "The Dred Scott choice is close because it also denied rights to Black Americans, but it had been dead since the 1860s.",
+    "The “Dred Scott” choice is plausible because it also denied rights to Black Americans, but it had been dead since the 1860s.",
     { kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
@@ -78,7 +78,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "He was not a strong supporter of Brown, but he would not let a state defy a federal court.",
-    "The Union choice is close because the conflict was over states’ rights, but no state left the Union.",
+    "The “Union” choice is plausible because the conflict was over states’ rights, but no state left the Union.",
     { r: "causation", kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
@@ -100,7 +100,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "The boycott hurt the company, and in 1956 the Supreme Court ruled against segregated buses.",
-    "The churches choice is close because churches organized the boycott, but they did not own the buses.",
+    "The “churches” choice is plausible because churches organized the boycott, but they did not own the buses.",
     { r: "causation" },
   ),
   mc(
@@ -125,7 +125,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "White officials used delay, new laws, and threats, a campaign called massive resistance.",
-    "The act choice is close because the law did little, but as a fact it points to change and not to delay.",
+    "The “act” choice is plausible because the law did little, but as a fact it points to change rather than to delay.",
   ),
   mc(
     "q07",
@@ -146,7 +146,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "Soviet newspapers reported on lynchings, and diplomats warned that it hurt the nation’s cause.",
-    "The Supreme Court choice is close because the Court was important to the movement, but it did not say this.",
+    "The “Supreme Court” choice is plausible because the Court was important to the movement, but it did not say this.",
   ),
   mc(
     "q08",
@@ -169,15 +169,15 @@ export const bank = topicBank("8.6", [
         "The boycott was nonviolent.",
       ],
     ],
-    "In the end, the movement needed both kinds of pressure.",
-    "The schools choice is close because it names the two subjects, but it has them reversed.",
+    "In the end, the movement needed both types of pressure.",
+    "The “schools” choice is plausible because it names the two subjects, but it has them reversed.",
     { r: "comparison", kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
     "t01",
     "brown",
     "3.A",
-    "What is the main reason that the Court gives for its decision in the excerpt?",
+    "What is the primary reason that the Court gives for its decision in the excerpt?",
     0,
     "Separation by race harms children, even if the buildings are the same",
     [
@@ -192,7 +192,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "The Court says that separation “generates a feeling of inferiority.”",
-    "The money choice is close because schools for Black children did get less, but the Court rested its decision on the harm of separation itself.",
+    "The “money” choice is plausible because schools for Black children did receive less, but the Court rested its decision on the harm of separation itself.",
     { ...T, kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
@@ -211,7 +211,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "“Separate but equal” had been the rule since 1896.",
-    "The first time choice is close because the amendment was the basis for the ruling, but it had been used in court since the 1870s.",
+    "The “first time” choice is plausible because the amendment was the basis for the ruling, but it had been used in court since the 1870s.",
     { ...T, kc: ["KC-8.2.I.B.i"] },
   ),
   mc(
@@ -233,7 +233,7 @@ export const bank = topicBank("8.6", [
       ],
     ],
     "About a hundred Southern members of Congress signed a statement against the ruling in 1956.",
-    "The one year choice is close because a few border areas did move quickly, but the Deep South did not.",
+    "The “one year” choice is plausible because a few border areas did move quickly, but the Deep South did not.",
     { ...T, r: "causation" },
   ),
 ]);

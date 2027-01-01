@@ -28,7 +28,7 @@ export const bank = build("5.2", [
       ],
       [
         "Max has 3 times the angular velocity and 3 times the speed.",
-        "The speed is right. The angular velocity is shared.",
+        "The speed is correct. The angular velocity is shared.",
       ],
       [
         "Both have the same angular velocity and the same speed.",
@@ -47,7 +47,7 @@ export const bank = build("5.2", [
     "A gear with a radius of 6 cm turns at 5 rad/s and drives a gear with a radius of 2 cm. How fast does the small gear turn?",
     [
       ["15 rad/s", null],
-      ["1.7 rad/s", "The smaller gear has to turn faster, not slower."],
+      ["1.7 rad/s", "The smaller gear must turn faster, not slower."],
       ["45 rad/s", "The ratio of the radii is not squared."],
       ["5 rad/s", "The rims have the same speed, not the same angular velocity."],
     ],
@@ -62,9 +62,9 @@ export const bank = build("5.2", [
     "A drill bit with a radius of 5 mm turns at 1,200 revolutions per minute. What is the speed of a point on its edge?",
     [
       ["6.0 m/s", "This multiplies by 1,200 without changing the units."],
-      ["0.10 m/s", "This leaves out the 2π."],
+      ["0.10 m/s", "This omits the 2π."],
       ["0.63 m/s", null],
-      ["38 m/s", "This leaves out the change from minutes to seconds."],
+      ["38 m/s", "This omits the change from minutes to seconds."],
     ],
     "D",
     "ω = 1,200(2π)/60 = 126 rad/s, and v = 0.005(126) = 0.63 m/s.",
@@ -100,7 +100,7 @@ export const bank = build("5.2", [
       ["0.30 rad/s²", "This multiplies by the radius. Divide by it."],
       ["30 rad/s²", null],
       ["300 rad/s²", "The radius is not squared."],
-      ["3 rad/s²", "This would be right for a radius of 1 m."],
+      ["3 rad/s²", "This would be correct for a radius of 1 m."],
     ],
     "D",
     "a = rα, so α = 3/0.10 = 30 rad/s².",
@@ -110,11 +110,11 @@ export const bank = build("5.2", [
     "link",
     3,
     "medium",
-    "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity stays constant. What happens to the bug’s speed around the center?",
+    "A bug walks slowly from the center of a spinning record toward its edge. The record’s angular velocity remains constant. What happens to the bug’s speed around the center?",
     [
-      ["It stays the same, because ω is constant.", "The speed also depends on r."],
+      ["It remains the same, because ω is constant.", "The speed also depends on r."],
       [
-        "It falls, because the bug’s circle gets larger.",
+        "It falls, because the bug’s circle becomes larger.",
         "A larger circle in the same time means a larger speed.",
       ],
       ["It grows, because the bug is farther from the axis.", null],
@@ -138,7 +138,7 @@ export const bank = build("5.2", [
       ],
       [
         "a_T = 1 m/s² and a_c = 2 m/s²",
-        "The tangential part is right. The centripetal part is rω², with ω squared.",
+        "The tangential part is correct. The centripetal part is rω², with ω squared.",
       ],
     ],
     "D",

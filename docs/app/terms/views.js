@@ -4,7 +4,7 @@ import { reportButton, sharePanel } from "../share/views.js";
 export function termsIndexPage({ course, unit }) {
   return `<div class="container terms-page">${breadcrumbs(contextCrumbs({ course, unit }, "Terms"))}
     <header class="study-heading"><p class="eyebrow">Unit ${unit.number} · Terms</p><h1>Term sets</h1>
-      <p>Read the list or use the flashcards. The definitions are word for word from class.</p></header>
+      <p>Study the list or use the flashcards. Definitions match the class materials exactly.</p></header>
     ${sharePanel({ path: `/terms/${unit.id}`, title: `Unit ${unit.number} terms`, label: "Share these term sets without private classifications or notes." })}${link(`/print?course=${encodeURIComponent(course.id)}&kind=unit&unit=${encodeURIComponent(unit.id)}&terms=1&reading=0&practice=0`, "Print unit Terms", "text-link")}
     <div class="term-set-grid">${unit.termSets
       .map(
@@ -15,7 +15,7 @@ export function termsIndexPage({ course, unit }) {
     </a>`,
       )
       .join("")}</div>
-    ${unit.termSets.length ? "" : `<div class="study-empty"><h2>No class term sets yet</h2><p>Terms will appear here when the required class list is added. We won’t substitute vocabulary from other sources.</p>${link(`/unit/${unit.id}`, "Back to study hub", "btn secondary")}</div>`}
+    ${unit.termSets.length ? "" : `<div class="study-empty"><h2>No class term sets yet</h2><p>Terms will appear here when the required class list is added. Vocabulary from other sources is not substituted.</p>${link(`/unit/${unit.id}`, "Back to study hub", "btn secondary")}</div>`}
   </div>`;
 }
 

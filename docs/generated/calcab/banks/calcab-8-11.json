@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -217,7 +217,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "When there is a gap between the region and the axis, every slice has a hole in it."
+    "summary": "How to find the volume of a solid of revolution with the washer method."
   },
   "framework": null,
-  "contentRevision": "72b36e247946e1f2",
+  "contentRevision": "9d48ca1eb534b0e2",
   "questions": [
     {
       "id": "calcab-8-11-q01",
@@ -271,7 +271,7 @@
       "choiceExplanations": [
         "This squares the difference. Take one circle away from another.",
         "The area of the large circle minus that of the hole is πR² − πr².",
-        "The hole is taken away and not added.",
+        "The hole is taken away rather than added.",
         "This is a difference of distances around circles."
       ],
       "nearMissIndex": 0,
@@ -319,7 +319,7 @@
       "concept": "ring",
       "difficulty": "easy",
       "skill": "representations",
-      "prompt": "When do you need washers and not discs?",
+      "prompt": "When is the washer method required instead of the disc method?",
       "choices": [
         "When there is a gap between the region and the axis",
         "When the axis is the y-axis",
@@ -362,7 +362,7 @@
         "This squares the difference, x − x².",
         "This does not square the radii.",
         "The outer radius is x, and the inner is x². The integral of π(x² − x⁴) from 0 to 1 is π(1/3 − 1/5) = 2π/15.",
-        "Subtract: 1/3 − 1/5 and not 1/3 + 1/5."
+        "Subtract: 1/3 − 1/5 rather than 1/3 + 1/5."
       ],
       "nearMissIndex": 0,
       "distinguisher": "On (0, 1), which is larger, x or x²?",
@@ -389,7 +389,7 @@
       "correctAnswer": 3,
       "explanation": "The parabola is x = √y, and the line is x = y/2. At y = 1, these are 1 and 1/2, so the parabola is farther from the axis.",
       "choiceExplanations": [
-        "These are heights and not distances from the y-axis.",
+        "These are heights rather than distances from the y-axis.",
         "For 0 < y < 4, √y is larger.",
         "Solve each equation for x.",
         "The parabola is x = √y, and the line is x = y/2. At y = 1, these are 1 and 1/2, so the parabola is farther from the axis."
@@ -452,7 +452,7 @@
         "y = 1 is above 1/x for x > 1, so this is negative.",
         "The two radii are squared one at a time.",
         "The line gives the outer radius, 1, and the curve gives the inner radius, 1/x.",
-        "Both radii have to be squared."
+        "Both radii must be squared."
       ],
       "nearMissIndex": 0,
       "distinguisher": "At x = 2, which is farther from the axis?",
@@ -481,7 +481,7 @@
       "choiceExplanations": [
         "Each slice is a washer with an area of π(25 − 9) = 16π. 16π · 12 = 192π.",
         "This does not square the radii.",
-        "This is the whole cylinder.",
+        "This is the entire cylinder.",
         "This squares the difference of the radii."
       ],
       "nearMissIndex": 2,

@@ -116,7 +116,7 @@ export const bank = build("3.7", [
     "two-kinds",
     2,
     "hard",
-    "Two maps show religions A and B. A covers parts of every continent. B is dense in one country, with small groups in cities abroad. Which conclusion is best?",
+    "Two maps show religions A and B. A covers parts of every continent. B is dense in one country, with small groups in cities abroad. Which of the following conclusions is best?",
     [
       [
         "A is older than B, because it has had more time to spread.",

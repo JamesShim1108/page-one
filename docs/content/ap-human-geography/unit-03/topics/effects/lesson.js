@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
-  summary: "Two cultures meet. What happens to each of them?",
+  summary:
+    "How acculturation, assimilation, syncretism, and multiculturalism result from cultural contact.",
   minutes: 6,
   learningGoals: [
     "SPS-3.B Explain how the process of diffusion results in changes to the cultural landscape.",

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "Integrating Using Substitution",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "How to undo the chain rule by renaming part of the integrand."
+    "summary": "How to integrate by substitution, the reverse of the chain rule."
   },
   "framework": null,
-  "contentRevision": "cd2337a2ba936f16",
+  "contentRevision": "e64727557c27a871",
   "questions": [
     {
       "id": "calcbc-6-9-q01",
@@ -400,13 +400,13 @@
       "correctAnswer": 1,
       "explanation": "x dx = (1/2) du. When x = 0, u = 1, and when x = 2, u = 5.",
       "choiceExplanations": [
-        "0 and 2 are values of x. The limits have to be values of u.",
+        "0 and 2 are values of x. The limits must be values of u.",
         "x dx = (1/2) du. When x = 0, u = 1, and when x = 2, u = 5.",
         "x dx = (1/2) du, so the constant is 1/2.",
         "du = 2x dx, but the integral has only x dx."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Put each old limit into u = x² + 1 to get the new one.",
+      "distinguisher": "Substitute each original limit into u = x² + 1 to obtain the new one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -436,7 +436,7 @@
         "This multiplies two derivatives together."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Here ln x is in the numerator, so the integral in u is of u and not of 1/u.",
+      "distinguisher": "Here ln x is in the numerator, so the integral in u is of u rather than of 1/u.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -460,8 +460,8 @@
       "correctAnswer": 3,
       "explanation": "With u = x² + 9, the integral is (1/2) ∫[9, 25] u^(−1/2) du. That equals √25 − √9 = 2.",
       "choiceExplanations": [
-        "u runs from 9 to 25, and this uses (1/2)(25 − 9). It leaves out the square root.",
-        "This leaves out the factor of 1/2 that comes with x dx.",
+        "u runs from 9 to 25, and this uses (1/2)(25 − 9). It omits the square root.",
+        "This omits the factor of 1/2 that comes with x dx.",
         "This is the value at the top limit. Subtract √9.",
         "With u = x² + 9, the integral is (1/2) ∫[9, 25] u^(−1/2) du. That equals √25 − √9 = 2."
       ],
@@ -518,9 +518,9 @@
         "Not enough information"
       ],
       "correctAnswer": 0,
-      "explanation": "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. So the integral is (1/2)(12) = 6.",
+      "explanation": "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. Therefore, the integral is (1/2)(12) = 6.",
       "choiceExplanations": [
-        "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. So the integral is (1/2)(12) = 6.",
+        "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. Therefore, the integral is (1/2)(12) = 6.",
         "This multiplies by 2. Since dx = (1/2) du, the integral is halved.",
         "This changes the limits but not the dx.",
         "The new limits, 1 and 5, match the integral you were given."

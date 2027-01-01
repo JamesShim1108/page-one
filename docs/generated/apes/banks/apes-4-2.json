@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -193,7 +193,7 @@
       "title": "Plate Tectonics",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "What happens where plates meet, and how to find it on a map."
+      "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -216,10 +216,10 @@
     "title": "Soil Formation and Erosion",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How rock becomes soil, what its layers are, and how it is lost."
+    "summary": "How soil forms, how its horizons differ, and how it erodes."
   },
   "framework": null,
-  "contentRevision": "f8127558eca6c61b",
+  "contentRevision": "08101619d3c42ce8",
   "questions": [
     {
       "id": "apes-4-2-q01",
@@ -257,7 +257,7 @@
       "concept": "from-rock-to-soil",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Water seeps into a crack in a rock, freezes, and splits the rock. What is this an example of?",
+      "prompt": "Water seeps into a crack in a rock, freezes, and splits the rock. Of which concept is this an example?",
       "choices": [
         "Erosion",
         "Leaching",
@@ -303,7 +303,7 @@
         "Leaves break the force of the rain. Acid would not help."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of what happens to a hillside after its trees are cut.",
+      "distinguisher": "Consider what happens to a hillside after its trees are cut.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -329,7 +329,7 @@
       "choiceExplanations": [
         "This multiplies 48 by 0.8.",
         "48 ÷ 0.8 = 60.",
-        "This is the difference and not the ratio.",
+        "This is the difference rather than the ratio.",
         "This compares bare soil with forest."
       ],
       "nearMissIndex": 3,
@@ -375,7 +375,7 @@
       "concept": "erosion",
       "difficulty": "medium",
       "skill": "environmental-solutions",
-      "prompt": "A corn farmer wants to lose less soil but must go on growing corn. Based on the table, what should the farmer do?",
+      "prompt": "A corn farmer wants to reduce soil loss but must continue growing corn. Based on the table, what should the farmer do?",
       "choices": [
         "Plow the field after harvest and leave it bare until spring.",
         "Turn the field into a forest.",
@@ -467,7 +467,7 @@
       "choices": [
         "Area 2 has deeper soil, because cold air keeps it from blowing away.",
         "Both have the same soil, because the parent rock is the same.",
-        "Area 1 has deeper soil, because rock weathers faster and soil stays in place.",
+        "Area 1 has deeper soil, because rock weathers faster and soil remains in place.",
         "Area 1 has no soil, because the rain washes all of it away."
       ],
       "correctAnswer": 2,
@@ -496,7 +496,7 @@
       "prompt": "Students test whether roots reduce erosion. They pour water on a tray of soil with grass and on a tray of bare soil, and they weigh the soil that washes off. Which step is most important for a fair test?",
       "choices": [
         "Use a different slope for each tray so that more conditions are tested.",
-        "Use the same amount of water, slope, and kind of soil for both trays.",
+        "Use the same amount of water, slope, and type of soil for both trays.",
         "Pour more water on the tray with grass, because the grass needs it to grow.",
         "Weigh only the soil from the bare tray, because it will lose the most."
       ],

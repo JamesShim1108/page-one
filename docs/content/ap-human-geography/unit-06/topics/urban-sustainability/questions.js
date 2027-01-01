@@ -24,7 +24,7 @@ export const bank = build("6.11", [
     "easy",
     "What is a brownfield?",
     [
-      ["A park where the grass has died", "The term is about industry."],
+      ["A park where the grass has died", "The term concerns industry."],
       ["A former industrial site that may be polluted", null],
       ["A field at the edge of a city where crops grow", "This is farmland."],
       ["A new suburb that has no trees yet", "This is a new development."],
@@ -115,7 +115,7 @@ export const bank = build("6.11", [
     ],
     "D",
     "Its people live closer together, drive less, and use less electricity.",
-    "Look for the lowest use of energy and travel.",
+    "Identify the lowest use of energy and travel.",
     metro,
   ),
   question(

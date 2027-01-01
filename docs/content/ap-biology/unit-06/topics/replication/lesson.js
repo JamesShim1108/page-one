@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("6.2", {
   summary:
-    "To copy a zipper, open it and build a new half on each side. The trouble is that you can only build in one direction.",
+    "How DNA is replicated, including the enzymes involved and the difference between the leading and lagging strands.",
   minutes: 9,
   learningGoals: [
     "6.2.A Describe the mechanisms by which genetic information is copied for transmission between generations.",

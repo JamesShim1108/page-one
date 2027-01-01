@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.9", {
   summary:
-    "When the second step is the slow one, an intermediate gets into your rate law. Here is how to get it out.",
+    "How the pre-equilibrium approximation yields a rate law when the first step is not rate-limiting.",
   minutes: 8,
   learningGoals: [
     "5.9.A Identify the rate law for a reaction from a mechanism in which the first step is not rate limiting.",

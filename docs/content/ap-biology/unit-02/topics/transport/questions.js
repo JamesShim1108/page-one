@@ -27,7 +27,7 @@ export const bank = build("2.5", [
       ["Movement from low to high concentration, using ATP", "This is active transport."],
       ["Movement from high to low concentration, with no energy from the cell", null],
       ["Movement of large particles in vesicles", "This needs energy."],
-      ["Movement that happens only in plant cells", "All cells have passive transport."],
+      ["Movement that occurs only in plant cells", "All cells have passive transport."],
     ],
     "A",
     "The gradient itself drives the movement.",
@@ -63,14 +63,14 @@ export const bank = build("2.5", [
       ["It has the same DNA as the cell that takes it in.", "It does not."],
     ],
     "B",
-    "The membrane has to wrap around it.",
-    "Think about the size of a channel.",
+    "The membrane must wrap around it.",
+    "Consider the size of a channel.",
   ),
   question(
     "gradients",
     5,
     "medium",
-    "What do the data show about how substance K enters the cells?",
+    "What do the data demonstrate about how substance K enters the cells?",
     [
       [
         "It enters by passive transport, because it moves from high to low.",
@@ -107,7 +107,7 @@ export const bank = build("2.5", [
     ],
     "C",
     "Its concentration is higher outside, so it enters by passive transport.",
-    "Look at the two concentrations.",
+    "Consider the two concentrations.",
     uptake,
   ),
   question(
@@ -129,7 +129,7 @@ export const bank = build("2.5", [
     "gradients",
     2,
     "hard",
-    "A substance has the same concentration on both sides of a membrane that it can cross. Which statement is correct?",
+    "A substance has the same concentration on both sides of a membrane that it can cross. Which of the following statements is correct?",
     [
       ["Molecules cross in both directions at equal rates.", null],
       ["Molecules have stopped crossing the membrane.", "They keep moving at random."],
@@ -137,7 +137,7 @@ export const bank = build("2.5", [
         "Molecules cross only from the inside to the outside.",
         "Nothing favors one direction.",
       ],
-      ["Molecules can cross only if the cell uses ATP.", "Passive movement goes on."],
+      ["Molecules can cross only if the cell uses ATP.", "Passive movement continues."],
     ],
     "B",
     "There is movement but no net movement. This is equilibrium.",
@@ -147,7 +147,7 @@ export const bank = build("2.5", [
     "bulk",
     6,
     "hard",
-    "A nerve cell releases signals by exocytosis thousands of times an hour, but its membrane does not keep getting larger. Which is the best explanation?",
+    "A nerve cell releases signals by exocytosis thousands of times per hour, but the surface area of its membrane does not increase over time. Which is the best explanation?",
     [
       ["The vesicles have no membrane of their own.", "Vesicles are made of membrane."],
       ["The signals dissolve the extra membrane.", "Signals do not do this."],

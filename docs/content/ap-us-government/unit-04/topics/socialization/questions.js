@@ -21,7 +21,7 @@ export const bank = build("4.2", [
     [
       [
         "Meeting other voters at a party event",
-        "This is a social event, and not the process of forming views.",
+        "This is a social event, not the process of forming views.",
       ],
       ["Government ownership of major industries", "This describes socialism."],
       ["The process of forming political beliefs", null],
@@ -47,7 +47,7 @@ export const bank = build("4.2", [
     ],
     "D",
     "Families come first and shape how children see leaders and government.",
-    "Think of who is there from the beginning.",
+    "Consider who is there from the beginning.",
   ),
   question(
     "tendency",
@@ -78,7 +78,7 @@ export const bank = build("4.2", [
     "tendency",
     3,
     "medium",
-    "Which claim do the data best support?",
+    "Which of the following claims do the data best support?",
     [
       [
         "Parents have no effect if they talk about politics often.",
@@ -108,14 +108,14 @@ export const bank = build("4.2", [
       ["They will move toward the center.", "She sees less that would pull her there."],
       [
         "They will come to match her parents’ views.",
-        "Nothing in the case is about her parents.",
+        "Nothing in the case concerns her parents.",
       ],
       ["They will become stronger.", null],
       ["They will change to the opposite views.", "She rarely sees the other side."],
     ],
     "A",
     "Media that repeat a person’s views tend to strengthen them.",
-    "Ask what she is no longer seeing.",
+    "Determine what she is no longer seeing.",
   ),
   question(
     "globalization",
@@ -139,13 +139,13 @@ export const bank = build("4.2", [
     ],
     "D",
     "An idea from another country shaped how Americans took part in politics.",
-    "Look for an idea that crosses a national border.",
+    "Identify an idea that crosses a national border.",
   ),
   question(
     "tendency",
     1,
     "hard",
-    "A study finds that people who attend college tend to change their views more than people of the same age who do not. Which conclusion is most careful?",
+    "A study finds that people who attend college tend to change their views more than people of the same age who do not. Which of the following conclusions is most careful?",
     [
       ["College may shape views, but the two groups may have differed before.", null],
       [
@@ -181,7 +181,7 @@ export const bank = build("4.2", [
       ],
       [
         "Most public schools require a course in government.",
-        "This shows that the course exists, and not that it has an effect.",
+        "This shows that the course exists, not that it has an effect.",
       ],
       [
         "Students from homes with no voters vote more often if they took a civics course.",

@@ -35,11 +35,11 @@ export const bank = build("3.2", [
       ["It is cut into single amino acids.", "The peptide bonds are not broken."],
       ["It turns into a substrate.", "It is still a protein chain."],
       ["It binds more tightly to its substrate.", "The active site no longer fits."],
-      ["It loses its shape and stops working.", null],
+      ["It loses its shape and ceases functioning.", null],
     ],
     "A",
     "Without its folded shape, there is no working active site.",
-    "Think of an egg white in a hot pan.",
+    "Consider an egg white in a hot pan.",
   ),
   question(
     "inhibitors",
@@ -104,7 +104,7 @@ export const bank = build("3.2", [
     "inhibitors",
     5,
     "medium",
-    "Which inhibitor is most likely competitive, and how do you know?",
+    "Which inhibitor is most likely competitive, and what evidence supports this conclusion?",
     [
       ["P, because a large amount of substrate overcomes it", null],
       [
@@ -118,7 +118,7 @@ export const bank = build("3.2", [
       ],
     ],
     "D",
-    "With P, the rate rises from 20 to 98 when there is plenty of substrate, almost as high as with no inhibitor.",
+    "With P, the rate rises from 20 to 98 when there is ample substrate, almost as high as with no inhibitor.",
     "What happens to each one when substrate crowds in?",
     blocked,
   ),
@@ -165,7 +165,7 @@ export const bank = build("3.2", [
     "temperature-ph",
     3,
     "hard",
-    "A student heats an enzyme to 60°C, and its activity stops. She cools it to 37°C, and the activity comes back. What does this show?",
+    "A student heats an enzyme to 60°C, and its activity stops. When it is cooled to 37°C, the activity returns. What does this demonstrate?",
     [
       [
         "The heat had broken the enzyme’s peptide bonds.",

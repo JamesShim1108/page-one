@@ -19,7 +19,7 @@ export const bank = build("2.4", [
     "easy",
     "What does the consumer price index compare?",
     [
-      ["The incomes of consumers in different years", "The CPI is about prices."],
+      ["The incomes of consumers in different years", "The CPI concerns prices."],
       ["The cost of the same basket in different years", null],
       [
         "What consumers choose to buy in different years",
@@ -31,8 +31,8 @@ export const bank = build("2.4", [
       ],
     ],
     "D",
-    "The basket stays the same, so any change in its cost comes from prices.",
-    "What stays fixed?",
+    "The basket remains the same, so any change in its cost comes from prices.",
+    "What remains fixed?",
   ),
   question(
     "rate",
@@ -42,7 +42,7 @@ export const bank = build("2.4", [
     [
       ["6%", "6 is the change in points. Divide it by 200."],
       ["2.9%", "This divides by the new index."],
-      ["106%", "Inflation is the change and not the level."],
+      ["106%", "Inflation is the change rather than the level."],
       ["3%", null],
     ],
     "A",
@@ -56,13 +56,13 @@ export const bank = build("2.4", [
     "Inflation was 7% last year and is 3% this year. What is this called?",
     [
       ["Disinflation", null],
-      ["A lower price level", "The price level went up by 3%."],
-      ["Zero real growth", "This is about output and not about prices."],
+      ["A lower price level", "The price level increased by 3%."],
+      ["Zero real growth", "This concerns output rather than prices."],
       ["Deflation", "In deflation, prices fall. Here they still rise."],
     ],
     "D",
     "Prices are still rising, but more slowly than before.",
-    "Are prices going down, or only rising more slowly?",
+    "Are prices decreasing, or only rising more slowly?",
   ),
   question(
     "basket",
@@ -70,14 +70,14 @@ export const bank = build("2.4", [
     "medium",
     "What is the CPI in year 2?",
     [
-      ["88.9", "This turns the fraction upside down."],
+      ["88.9", "This inverts the fraction."],
       ["225", "This is the cost of the basket in dollars."],
       ["112.5", null],
       ["125", "This uses only the price of bread."],
     ],
     "B",
     "Year 1: 25 × 4 + 5 × 20 = $200. Year 2: 25 × 5 + 5 × 20 = $225. 225 ÷ 200 × 100 = 112.5.",
-    "Find the cost of the whole basket in each year.",
+    "Find the cost of the entire basket in each year.",
     basket,
   ),
   question(
@@ -104,7 +104,7 @@ export const bank = build("2.4", [
     [
       ["It rises by $3 an hour.", "This is the change in her nominal wage."],
       ["It falls to $27.50 an hour.", null],
-      ["It stays the same.", "Her pay and prices did not rise by the same percentage."],
+      ["It remains the same.", "Her pay and prices did not rise by the same percentage."],
       ["It rises by 10%.", "Her pay rose by 10%, but prices rose by 20%."],
     ],
     "C",
@@ -119,9 +119,9 @@ export const bank = build("2.4", [
     [
       [
         "The CPI drops oranges from the basket.",
-        "The basket does not change right away.",
+        "The basket does not change immediately.",
       ],
-      ["The CPI leaves out food prices.", "Food is in the CPI."],
+      ["The CPI omits food prices.", "Food is in the CPI."],
       ["The CPI goes on counting the oranges.", null],
       [
         "Apples are not made in the country.",
@@ -139,7 +139,7 @@ export const bank = build("2.4", [
     "A worker’s contract gives her a 4% raise every year. In which year does her real wage rise the most?",
     [
       ["A year with deflation of 1%", null],
-      ["A year with inflation of 4%", "Her real wage stays the same."],
+      ["A year with inflation of 4%", "Her real wage remains the same."],
       [
         "A year with inflation of 1%",
         "Her real wage rises by about 3%, but one year is better.",

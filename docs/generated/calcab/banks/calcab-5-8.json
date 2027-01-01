@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -236,10 +236,10 @@
     "title": "Sketching Graphs of Functions and Their Derivatives",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How to go from f′ and f″ to the shape of f, and back."
+    "summary": "How to sketch the graph of f from f′ and f″, and the graphs of its derivatives from f."
   },
   "framework": null,
-  "contentRevision": "c6597eaa35a7e3b7",
+  "contentRevision": "0ed21592f154a984",
   "questions": [
     {
       "id": "calcab-5-8-q01",
@@ -258,7 +258,7 @@
       "explanation": "A horizontal tangent means f′(2) = 0, so the graph of f′ passes through (2, 0).",
       "choiceExplanations": [
         "That would describe f″(2) = 0.",
-        "Extrema of f′ go with points of inflection of f.",
+        "Extrema of f′ correspond to points of inflection of f.",
         "A horizontal line has slope 0, which is a number.",
         "A horizontal tangent means f′(2) = 0, so the graph of f′ passes through (2, 0)."
       ],
@@ -345,9 +345,9 @@
         "It is increasing for x < −2."
       ],
       "correctAnswer": 0,
-      "explanation": "f rises, falls between −2 and 1, and rises again. So f′ is positive, then negative, and then positive.",
+      "explanation": "f rises, falls between −2 and 1, and rises again. Therefore, f′ is positive, then negative, and then positive.",
       "choiceExplanations": [
-        "f rises, falls between −2 and 1, and rises again. So f′ is positive, then negative, and then positive.",
+        "f rises, falls between −2 and 1, and rises again. Therefore, f′ is positive, then negative, and then positive.",
         "f falls between −2 and 1, so its slopes there are negative.",
         "These are the extrema of f. f′ is 0 there.",
         "f is concave down there, so f′ is decreasing."
@@ -404,12 +404,12 @@
         "It falls and levels off."
       ],
       "correctAnswer": 3,
-      "explanation": "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph gets less steep.",
+      "explanation": "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph becomes less steep.",
       "choiceExplanations": [
         "f′ is negative, so f falls.",
         "f″ is positive, so the slopes rise toward 0.",
         "f′ is negative, so f falls.",
-        "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph gets less steep."
+        "f′ < 0 means that f falls. f″ > 0 means that the slopes are increasing, so the graph becomes less steep."
       ],
       "nearMissIndex": 1,
       "distinguisher": "A positive f″ with a negative f′ gives slopes such as −5, −3, −1.",
@@ -468,7 +468,7 @@
         "The slopes near 1 are 2 and −1, which are not large."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "f has a maximum at 1, but f′(1) is undefined and not 0.",
+      "distinguisher": "f has a maximum at 1, but f′(1) is undefined rather than 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

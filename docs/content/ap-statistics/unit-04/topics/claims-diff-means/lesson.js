@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.8", {
-  summary: "Look for zero. Then look at how far away the interval is.",
+  summary:
+    "How to use a confidence interval to evaluate a claim about a difference in means.",
   minutes: 5,
   learningGoals: [
     "4.8.A Interpret a confidence interval in context for the difference between two population means.",

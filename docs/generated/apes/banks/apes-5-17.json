@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -273,7 +273,7 @@
       "title": "The Tragedy of the Commons",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One extra cow helps the family that owns it. If every family adds one, the pasture dies."
+      "summary": "How individual use of shared resources can lead to their depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -304,10 +304,10 @@
     "title": "Sustainable Forestry",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Sometimes the best way to protect a forest is to cut some of it. Sometimes it is to set it on fire."
+    "summary": "How sustainable forestry, including selective cutting and prescribed burns, protects forests."
   },
   "framework": null,
-  "contentRevision": "5508e2195a4e98ec",
+  "contentRevision": "c3f41482153dbc8f",
   "questions": [
     {
       "id": "apes-5-17-q01",
@@ -345,7 +345,7 @@
       "concept": "wood",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which action by a shopper would help to reduce deforestation?",
+      "prompt": "Which consumer action would help reduce deforestation?",
       "choices": [
         "Buying furniture made from old rainforest trees",
         "Printing a new copy of a book that he or she already owns",
@@ -353,12 +353,12 @@
         "Buying wood from forests that are managed sustainably"
       ],
       "correctAnswer": 3,
-      "explanation": "Buyers can reward companies that replant and that cut with care. Reusing wood helps too.",
+      "explanation": "Buyers can reward companies that replant and that cut with care. Reusing wood helps as well.",
       "choiceExplanations": [
         "This would support more cutting.",
         "This uses more paper.",
         "Reusing it would save trees.",
-        "Buyers can reward companies that replant and that cut with care. Reusing wood helps too."
+        "Buyers can reward companies that replant and that cut with care. Reusing wood helps as well."
       ],
       "nearMissIndex": 2,
       "distinguisher": "How could your money reward careful forestry?",
@@ -375,7 +375,7 @@
       "concept": "fire",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "What is the main purpose of a prescribed burn?",
+      "prompt": "What is the primary purpose of a prescribed burn?",
       "choices": [
         "To make later wildfires less severe",
         "To clear land for a parking lot",
@@ -437,7 +437,7 @@
       "skill": "concept-explanation",
       "prompt": "A forest has a few trees with bark beetles. Which step fits sustainable forestry best?",
       "choices": [
-        "Clearcut the whole forest",
+        "Clearcut the entire forest",
         "Spray every tree from the air each week",
         "Do nothing until all of the trees are dead",
         "Remove the infected trees"
@@ -465,7 +465,7 @@
       "concept": "fire",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data support?",
+      "prompt": "Which of the following conclusions do the data support?",
       "choices": [
         "Prescribed burns increased the amount of dead wood.",
         "The burned forest had less fuel and lost fewer trees.",

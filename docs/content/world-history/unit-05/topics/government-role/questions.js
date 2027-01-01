@@ -108,7 +108,8 @@ export const bank = {
         "The Russian state built the railway, begun in 1891.",
       ],
       nearMissIndex: 2,
-      distinguisher: "State sponsorship is right, but the railway was Russian.",
+      distinguisher:
+        "The reference to state sponsorship is accurate, but the railway was Russian.",
     },
     {
       id: "world-5-6-q05",

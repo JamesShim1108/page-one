@@ -30,7 +30,7 @@ export const bank = build("3.8", [
       ],
       [
         "K₂ molecules and S atoms, all apart",
-        "The compound separates into ions and not into elements.",
+        "The compound separates into ions rather than into elements.",
       ],
     ],
     "C",
@@ -105,7 +105,7 @@ export const bank = build("3.8", [
     "show-the-ions",
     3,
     "medium",
-    "Based on the table, drawing 1 and drawing 2 show the same solute. What could be done to the solution in drawing 2 to give the concentration in drawing 1?",
+    "Based on the table, drawing 1 and drawing 2 show the same solute. What could be done to the solution in drawing 2 to produce the concentration in drawing 1?",
     [
       ["Take out half of the solution.", "This leaves the concentration the same."],
       ["Add more solute.", "This would raise the concentration."],
@@ -142,7 +142,7 @@ export const bank = build("3.8", [
     "face-the-right-way",
     6,
     "hard",
-    "Energy is needed to separate the ions in solid NaCl. Which interaction makes up for most of this energy when NaCl dissolves in water?",
+    "Energy is needed to separate the ions in solid NaCl. Which interaction compensates for most of this energy when NaCl dissolves in water?",
     [
       [
         "The hydrogen bonds between water molecules",
@@ -150,7 +150,7 @@ export const bank = build("3.8", [
       ],
       [
         "The attraction between Na⁺ and Cl⁻ ions",
-        "This is the attraction that has to be overcome.",
+        "This is the attraction that must be overcome.",
       ],
       ["The attraction of ions to water molecules", null],
       [

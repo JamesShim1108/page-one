@@ -225,7 +225,7 @@ export async function createSessionController({
     if (currentPreview.questionIds.length !== preview.questionIds.length) {
       preview = currentPreview;
       notice =
-        "The questions changed while this page was open. Check the new number, and then start.";
+        "The questions changed while this page was open. Review the updated total, and then begin.";
       starting = false;
       repaint();
       return false;
@@ -251,7 +251,7 @@ export async function createSessionController({
         shortage: true,
       };
       notice =
-        "Some of the questions could not load. Check the new number, and then start.";
+        "Some of the questions could not load. Review the updated total, and then begin.";
       starting = false;
       repaint();
       return false;
@@ -350,7 +350,7 @@ export async function createSessionController({
         ? sharePanel({
             path: share.path,
             title: "Short practice session",
-            label: "Send these topics to a friend. Your answers are not included.",
+            label: "Share these topics. Your answers are not included.",
           })
         : "";
     return true;

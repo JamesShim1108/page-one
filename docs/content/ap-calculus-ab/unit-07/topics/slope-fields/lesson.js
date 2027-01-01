@@ -1,8 +1,7 @@
 import { lesson as build, order, section, slopeField, sort } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary:
-    "At each point, draw a short line with the slope that the equation gives. Then step back and look.",
+  summary: "How to construct a slope field from a differential equation.",
   minutes: 8,
   learningGoals: ["FUN-7.C Estimate solutions to differential equations."],
   bigIdea:

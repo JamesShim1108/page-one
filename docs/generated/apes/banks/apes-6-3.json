@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -221,7 +221,7 @@
       "title": "Renewable and Nonrenewable Resources",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      "summary": "How renewable and nonrenewable energy sources differ."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Fuel Types and Uses",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Wood, peat, and three kinds of coal are steps on one path. Heat, pressure, and time move a fuel along it."
+    "summary": "The types of fuel, including wood, peat, coal, natural gas, and crude oil, and their uses."
   },
   "framework": null,
-  "contentRevision": "92041546196d73f3",
+  "contentRevision": "3b2056b50ad4780a",
   "questions": [
     {
       "id": "apes-6-3-q01",
@@ -263,7 +263,7 @@
       "concept": "solid",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which kind of coal has the most carbon and energy?",
+      "prompt": "Which type of coal has the most carbon and energy?",
       "choices": [
         "Lignite",
         "Anthracite",
@@ -353,7 +353,7 @@
       "concept": "liquid",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Why does it take a great deal of energy to get oil from tar sands?",
+      "prompt": "Why does extracting oil from tar sands require a great deal of energy?",
       "choices": [
         "The oil is far out at sea.",
         "The sand must first be turned into coal.",
@@ -393,7 +393,7 @@
       "correctAnswer": 3,
       "explanation": "Heat that would be wasted warms buildings or is used in a factory, so less fuel is needed in all.",
       "choiceExplanations": [
-        "The word refers to two products and not two fuels.",
+        "The word refers to two products rather than two fuels.",
         "No fuel is changed into another.",
         "The word is not about owners.",
         "Heat that would be wasted warms buildings or is used in a factory, so less fuel is needed in all."
@@ -429,7 +429,7 @@
         "One of them has the low energy and high water of lignite."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for the least carbon and the most water.",
+      "distinguisher": "Identify the least carbon and the most water.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -475,7 +475,7 @@
       "concept": "solid",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 would it burn?",
+      "prompt": "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 is required?",
       "choices": [
         "20 kg",
         "36 kg",

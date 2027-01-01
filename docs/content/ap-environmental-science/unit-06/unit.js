@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
   quizzes: [
     {
       id: "apes-6-practice",

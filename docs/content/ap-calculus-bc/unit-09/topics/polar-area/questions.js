@@ -24,7 +24,7 @@ export const bank = build("9.8", [
     [
       ["4π", "This is the area of the full circle, for a full turn."],
       ["2π", "This is twice the area of the slice."],
-      ["π/2", "This uses r = 2 and not r² = 4."],
+      ["π/2", "This uses r = 2 rather than r² = 4."],
       ["π", null],
     ],
     "A",
@@ -55,7 +55,7 @@ export const bank = build("9.8", [
       ["8π", "The limits 0 to 2π count the circle twice."],
       ["2π", "This is half of the area. The circle needs every angle from 0 to π."],
       ["4π", null],
-      ["16π", "The radius of the circle is 2 and not 4."],
+      ["16π", "The radius of the circle is 2 rather than 4."],
     ],
     "D",
     "(1/2) ∫[0, π] 16sin² θ dθ = 8 · π/2 = 4π. It is a circle with a radius of 2.",
@@ -67,7 +67,7 @@ export const bank = build("9.8", [
     "medium",
     "Which integral gives the area of one petal of r = 6sin 3θ?",
     [
-      ["(1/2) ∫[0, 2π] 36sin² 3θ dθ", "This covers the whole curve, more than once."],
+      ["(1/2) ∫[0, 2π] 36sin² 3θ dθ", "This covers the entire curve, more than once."],
       ["(1/2) ∫[0, π] 36sin² 3θ dθ", "This covers all three petals."],
       ["(1/2) ∫[0, π/3] 6sin 3θ dθ", "Square r."],
       ["(1/2) ∫[0, π/3] 36sin² 3θ dθ", null],
@@ -89,7 +89,7 @@ export const bank = build("9.8", [
     ],
     "A",
     "(1/2) ∫[0, 2π] (1 + 2sin θ + sin² θ) dθ = (1/2)(2π + 0 + π) = 3π/2.",
-    "Expand the square. Over a full turn, sin θ adds up to 0.",
+    "Expand the square. Over a full turn, the values of sin θ sum to 0.",
   ),
   question(
     "wedge",

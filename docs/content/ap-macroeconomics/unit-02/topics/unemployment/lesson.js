@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("2.3", {
   summary:
-    "Not everyone without a job is unemployed. The word has an exact meaning, and the exam uses it.",
+    "How to define and calculate unemployment and labor force participation, and how the types of unemployment differ.",
   minutes: 11,
   learningGoals: [
     "MEA-1.C Define and calculate the unemployment rate and the labor force participation rate.",

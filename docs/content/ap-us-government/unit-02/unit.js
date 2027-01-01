@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 25–36%",
   status: "ready",
   description:
-    "Congress, the president, the courts, and the bureaucracy: what each can do, and who can stop it.",
+    "Examine the powers of Congress, the president, the courts, and the bureaucracy, and the checks on each.",
   quizzes: [
     {
       id: "gov-2-practice",

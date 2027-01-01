@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.4", {
   summary:
-    "A house in Levittown, New York, sold for $7,990, and a veteran could buy it with almost nothing down. A Black veteran could not buy it at all.",
+    "How economic growth, federal programs, and suburbanization changed the nation after 1945, and who was excluded from the benefits.",
   minutes: 9,
   goals: [
     "Explain the causes of the postwar boom.",

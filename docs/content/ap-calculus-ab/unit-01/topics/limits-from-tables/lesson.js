@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
   summary:
-    "How to estimate a limit from a table of values, and when a table can fool you.",
+    "How to estimate a limit from a table of values, and when a table can be misleading.",
   minutes: 7,
   learningGoals: ["LIM-1.C Estimate limits of functions."],
   bigIdea:

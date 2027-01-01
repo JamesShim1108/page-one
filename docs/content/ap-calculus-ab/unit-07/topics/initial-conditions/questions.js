@@ -39,8 +39,8 @@ export const bank = build("7.7", [
     [
       ["y = 4e^(x²/2)", null],
       ["y = 4eˣ", "The integral of x is x²/2."],
-      ["y = x²/2 + 4", "This leaves out the y."],
-      ["y = e^(x²/2) + 3", "The constant is a factor and not a term."],
+      ["y = x²/2 + 4", "This omits the y."],
+      ["y = e^(x²/2) + 3", "The constant is a factor rather than a term."],
     ],
     "C",
     "ln|y| = x²/2 + C₁, so y = Ce^(x²/2). At x = 0, 4 = C.",
@@ -52,7 +52,7 @@ export const bank = build("7.7", [
     "medium",
     "What is the solution to dy/dx = x/y with y(0) = −3?",
     [
-      ["y = √(x² + 9)", "At x = 0, this gives 3 and not −3."],
+      ["y = √(x² + 9)", "At x = 0, this gives 3 rather than −3."],
       ["y = −√(x² − 9)", "This is not defined at x = 0."],
       ["y = −√(x² + 9)", null],
       [
@@ -88,7 +88,7 @@ export const bank = build("7.7", [
     "medium",
     "If dy/dx = 2y²x and y(1) = 1, what is y(0)?",
     [
-      ["2", "This is 1/y at x = 0 and not y."],
+      ["2", "This is 1/y at x = 0 rather than y."],
       ["1/2", null],
       ["−1/2", "The sign is lost when you take the reciprocal."],
       ["0", "y = 0 is a solution of its own and does not pass through (1, 1)."],
@@ -105,7 +105,7 @@ export const bank = build("7.7", [
     [
       [
         "All real numbers except x = 1",
-        "The solution has to be one unbroken piece that contains x = 0.",
+        "The solution must be one unbroken piece that contains x = 0.",
       ],
       ["x > 1, the piece on the right", "This piece does not contain x = 0."],
       ["x < 1, the piece that contains x = 0", null],

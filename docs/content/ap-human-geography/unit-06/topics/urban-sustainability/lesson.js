@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.11", {
-  summary:
-    "A city covers a small patch of the map. The land that feeds it, powers it, and takes its trash is far larger.",
+  summary: "The environmental challenges of urban growth, and the responses to them.",
   minutes: 6,
   learningGoals: [
     "SPS-6.B Describe the effectiveness of different attempts to address urban sustainability challenges.",
@@ -19,7 +18,7 @@ export const lesson = build("6.11", {
         "The ecological footprint of a city is all of the land and water needed to supply its people and take in their waste. It is many times larger than the city itself.",
         "The course description lists the main challenges: sprawl, sanitation, climate change, air and water quality, a large footprint, and energy use.",
         table(
-          "Three metropolitan areas, per person (made up for practice)",
+          "Three metropolitan areas, per person (hypothetical data)",
           [
             "Area",
             "People per square mile",

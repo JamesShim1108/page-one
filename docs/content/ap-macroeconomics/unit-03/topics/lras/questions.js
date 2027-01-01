@@ -20,7 +20,7 @@ export const bank = build("3.4", [
     ],
     "D",
     "When wages and prices have fully adjusted, output is set by resources and technology.",
-    "Look at the shape of the line.",
+    "Consider the shape of the line.",
   ),
   question(
     "vertical",
@@ -31,14 +31,14 @@ export const bank = build("3.4", [
       ["The output of the current year", "Actual output can be above or below LRAS."],
       [
         "The highest output ever reached",
-        "An economy can go above its potential for a while.",
+        "An economy can go above its potential for a time.",
       ],
       ["The output at which prices are lowest", "LRAS does not depend on prices."],
       ["The output at full employment", null],
     ],
     "A",
     "LRAS is at potential output, where unemployment is at its natural rate.",
-    "Which rate of unemployment goes with LRAS?",
+    "Which rate of unemployment corresponds to LRAS?",
   ),
   question(
     "ppc",
@@ -80,9 +80,9 @@ export const bank = build("3.4", [
     "Why do firms not produce more in the long run when the price level doubles?",
     [
       ["The government limits their output.", "No such rule is needed."],
-      ["They have run out of buyers.", "The question is about supply."],
+      ["They have run out of buyers.", "The question concerns supply."],
       ["They forget to raise their prices.", "Prices have doubled."],
-      ["Their costs have doubled too.", null],
+      ["Their costs have doubled as well.", null],
     ],
     "B",
     "With prices and costs up by the same share, producing more brings no extra gain.",
@@ -94,10 +94,13 @@ export const bank = build("3.4", [
     "medium",
     "An economy’s PPC shifts outward. What happens on its AD–AS graph?",
     [
-      ["AD shifts right, and LRAS stays.", "The PPC shows capacity and not spending."],
+      [
+        "AD shifts right, and LRAS stays.",
+        "The PPC shows capacity rather than spending.",
+      ],
       ["LRAS shifts to the right.", null],
       ["SRAS shifts left, and LRAS stays.", "More capacity does not raise costs."],
-      ["LRAS becomes flatter.", "It stays vertical."],
+      ["LRAS becomes flatter.", "It remains vertical."],
     ],
     "A",
     "An outward shift of the PPC is growth in capacity, and LRAS shows capacity.",
@@ -128,9 +131,9 @@ export const bank = build("3.4", [
     "vertical",
     2,
     "hard",
-    "Output is above full employment this year. Does this mean that LRAS was drawn in the wrong place?",
+    "Output is above full employment this year. Does this mean that LRAS was drawn incorrectly?",
     [
-      ["No, because people can work overtime for a while.", null],
+      ["No, because people can work overtime for a time.", null],
       [
         "Yes, because LRAS moves to wherever output is.",
         "LRAS moves only when capacity changes.",
@@ -142,7 +145,7 @@ export const bank = build("3.4", [
       ["Yes, because output can never be to the right of LRAS.", "It can, for a time."],
     ],
     "D",
-    "LRAS is what an economy can keep up. Long hours and skipped repairs can push output past it, but not for good.",
+    "LRAS is what an economy can keep up. Long hours and skipped repairs can push output past it, but not permanently.",
     "Is LRAS a wall, or a level that can be kept up?",
   ),
 ]);

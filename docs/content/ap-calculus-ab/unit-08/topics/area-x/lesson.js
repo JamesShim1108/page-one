@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.4", {
-  summary:
-    "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one.",
+  summary: "How to find the area between two curves by integrating with respect to x.",
   minutes: 8,
   learningGoals: ["CHA-5.A Calculate areas in the plane using the definite integral."],
   bigIdea: "Area = ∫ (top − bottom) dx, between the places where the curves meet.",

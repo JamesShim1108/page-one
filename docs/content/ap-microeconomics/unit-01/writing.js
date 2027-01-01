@@ -5,7 +5,8 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "Two islands and a boat",
-    headline: "Read a table, find who should make what, and set a price.",
+    headline:
+      "Interpret a table, determine who should specialize in each good, and identify terms of trade.",
     kind: "Long question",
     prompt:
       "The islands of Osk and Pell each have 100 workers, and they make only fish and rope. The table shows what each island can make in a week if all of its workers make one good. Opportunity costs are constant on both islands. (The islands and the numbers are made up for practice.)",
@@ -99,7 +100,7 @@ export const writingQuizzes = [
         points: [
           [
             "Consumption after trade",
-            "Earn the point for saying that Osk consumes 400 boxes of fish and 150 coils of rope.",
+            "Earn the point for stating that Osk consumes 400 boxes of fish and 150 coils of rope.",
           ],
           [
             "Comparison with the PPC",
@@ -107,7 +108,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Osk keeps 600 − 200 = 400 boxes and gets 150 coils. Alone, it could make only 100 coils along with 400 boxes, so the point is outside its PPC.",
+          "Osk keeps 600 − 200 = 400 boxes and receives 150 coils. Alone, it could make only 100 coils along with 400 boxes, so the point is outside its PPC.",
         review: ["1.4", "price", "A price that both accept"],
       },
       {
@@ -130,15 +131,15 @@ export const writingQuizzes = [
       "Comparing 600 with 400 to find the comparative advantage in fish. That is the absolute advantage.",
       "Writing the cost of a coil of rope when the question asks about a box of fish.",
       "Drawing a bowed-out curve, although the question says that the cost is constant.",
-      "Saying that trade moves Osk’s PPC. Trade moves what Osk consumes, not what it can make.",
+      "Stating that trade moves Osk’s PPC. Trade moves what Osk consumes, not what it can make.",
     ],
   }),
   frq(1, 2, {
     title: "A budget for lunch",
-    headline: "Spend $24 so that no dollar could do better elsewhere.",
+    headline: "Allocate $24 to maximize total utility.",
     kind: "Short question",
     prompt:
-      "Priya has $24 for wraps, which cost $6, and salads, which cost $3. The table shows her marginal utility for each. (The numbers are made up for practice.)",
+      "Priya has $24 for wraps, which cost $6, and salads, which cost $3. The table shows her marginal utility for each. (The numbers are hypothetical.)",
     blocks: [
       table(
         "Priya’s marginal utility",
@@ -179,16 +180,16 @@ export const writingQuizzes = [
         points: [
           [
             "Best combination",
-            "Earn the point for 3 wraps and 2 salads, because the last wrap and the last salad that she can afford give the most utility per dollar and the whole budget is spent.",
+            "Earn the point for 3 wraps and 2 salads, because the last wrap and the last salad that she can afford give the most utility per dollar and the entire budget is spent.",
           ],
         ],
         answer:
-          "3 wraps and 2 salads. The best buys per dollar are 10, 9, 8, and 8, which cost $18. With the last $6, a third wrap gives 30 utils, and two more salads give 15 + 9 = 24. So she buys the wrap: 3 × $6 + 2 × $3 = $24.",
+          "3 wraps and 2 salads. The best buys per dollar are 10, 9, 8, and 8, which cost $18. With the last $6, a third wrap gives 30 utils, and two more salads give 15 + 9 = 24. Therefore, she buys the wrap: 3 × $6 + 2 × $3 = $24.",
         review: ["1.6", "budget", "The most from a budget"],
       },
       {
         id: "c1",
-        ask: "The price of a wrap rises. Does Priya’s marginal utility per dollar from wraps rise, fall, or stay the same? Explain.",
+        ask: "The price of a wrap rises. Does Priya’s marginal utility per dollar from wraps rise, fall, or remain the same? Explain.",
         points: [
           [
             "Change in the ratio",
@@ -217,7 +218,7 @@ export const writingQuizzes = [
     errors: [
       "Comparing 48 with 24 without dividing by the prices.",
       "Choosing a combination that costs more than $24.",
-      "Stopping at $18 because the ratios are equal there. The rule also says to spend the whole budget.",
+      "Stopping at $18 because the ratios are equal there. The rule also says to spend the entire budget.",
     ],
   }),
 ];

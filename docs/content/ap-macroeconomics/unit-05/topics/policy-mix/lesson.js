@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary:
-    "Two drivers share one car. When they steer the same way, it goes fast. When they do not, watch the interest rate.",
+  summary: "How fiscal and monetary policy interact in the short run.",
   minutes: 9,
   learningGoals: [
     "POL-1.F Explain how fiscal and monetary policy work together, and what they do to output, prices, and interest rates.",

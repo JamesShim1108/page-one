@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -221,7 +221,7 @@
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "What a statistical study is, and what makes a question worth asking of data."
+      "summary": "How statistical questions guide the collection and analysis of data."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -595,7 +595,7 @@
           {
             "topicId": "stats-1-2",
             "sectionId": "kinds",
-            "label": "Kinds of variables"
+            "label": "Types of variables"
           }
         ]
       },
@@ -687,14 +687,14 @@
         "field": "b",
         "label": "(b) Comparison",
         "points": 1,
-        "guidance": "Earn the point for saying that 17 is greater than 14, so it is an outlier."
+        "guidance": "Earn the point for stating that 17 is greater than 14, so it is an outlier."
       },
       {
         "id": "c-p1",
         "field": "c",
         "label": "(c) Center",
         "points": 1,
-        "guidance": "Earn the point for saying that the median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes)."
+        "guidance": "Earn the point for stating that the median wait is longer on line 2 (8 minutes) than on line 1 (5 minutes)."
       },
       {
         "id": "c-p2",
@@ -708,7 +708,7 @@
         "field": "c",
         "label": "(c) Shape or unusual features",
         "points": 1,
-        "guidance": "Earn the point for saying that line 1 is skewed right or has outliers and that line 2 does not."
+        "guidance": "Earn the point for stating that line 1 is skewed right or has outliers and that line 2 does not."
       },
       {
         "id": "d-p1",
@@ -722,7 +722,7 @@
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that line 1 is skewed right or has outliers, and that the median is resistant while the mean is pulled up."
+        "guidance": "Earn the point for stating that line 1 is skewed right or has outliers, and that the median is resistant while the mean is pulled up."
       },
       {
         "id": "e-p1",
@@ -738,10 +738,10 @@
       "Measuring the fence from the median in part (b). It starts at Q3.",
       "Writing two separate descriptions in part (c) with no comparing words.",
       "Comparing the mean of one line with the median of the other.",
-      "Leaving out minutes or wait times. Answers without context can lose points."
+      "Omitting minutes or wait times. Answers without context can lose points."
     ],
     "title": "Waiting for help",
-    "headline": "Read two boxplots, test for outliers, and justify a claim.",
-    "prompt": "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are made up for practice.)"
+    "headline": "Compare two boxplots, test for outliers, and justify a claim.",
+    "prompt": "A company has two help lines. For each line, a manager took a random sample of 200 calls from last month and recorded how long each caller waited, in minutes. The boxplots and the table summarize the wait times. (The data are hypothetical.)"
   }
 }

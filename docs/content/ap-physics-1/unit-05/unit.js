@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
   quizzes: [
     {
       id: "phys1-5-practice",

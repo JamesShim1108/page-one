@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.5", {
   summary:
-    "Know the velocity and one position, and you can find every other position. You need one constant for each direction.",
+    "How to integrate vector-valued functions and determine position from velocity and an initial condition.",
   minutes: 6,
   learningGoals: [
     "FUN-8.A Determine a particular solution given a rate vector and initial conditions.",

@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.11", {
   summary:
-    "What different kinds of light do to molecules, and what that tells a chemist.",
+    "How different regions of the electromagnetic spectrum affect molecules, and what each reveals about structure.",
   minutes: 6,
   learningGoals: [
     "3.11.A Explain the relationship between a region of the electromagnetic spectrum and the types of molecular or electronic transitions associated with that region.",

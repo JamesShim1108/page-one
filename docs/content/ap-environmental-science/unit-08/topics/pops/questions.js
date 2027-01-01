@@ -69,7 +69,7 @@ export const bank = build("8.7", [
     "medium",
     "POPs are found in Arctic seals, though no one used them there. Why?",
     [
-      ["The seals travel to farms to feed.", "They stay in the Arctic."],
+      ["The seals travel to farms to feed.", "They remain in the Arctic."],
       ["The ice makes POPs from sea salt.", "They are made by people."],
       ["Wind and water carried them there.", null],
       ["The cold air creates them in winter.", "No natural process does this."],
@@ -97,12 +97,12 @@ export const bank = build("8.7", [
     "examples",
     5,
     "medium",
-    "What do the data show about PCBs after the ban?",
+    "What do the data demonstrate about PCBs after the ban?",
     [
       ["They disappeared within ten years.", "They fell by about half in ten years."],
       ["They fell slowly over decades.", null],
       ["They kept rising for 40 years.", "They fell in every period."],
-      ["They stayed the same.", "They fell from 20.0 to 1.3 ppm."],
+      ["They remained the same.", "They fell from 20.0 to 1.3 ppm."],
     ],
     "A",
     "The level fell by about half every ten years, so some PCBs were still there after 40 years.",
@@ -129,11 +129,11 @@ export const bank = build("8.7", [
     "examples",
     7,
     "hard",
-    "A country with many deaths from malaria sprays small amounts of DDT inside houses. Which statement gives a fair view of this choice?",
+    "A country with many deaths from malaria sprays small amounts of DDT inside houses. Which of the following statements presents a balanced evaluation of this choice?",
     [
       ["It saves lives now and carries a risk over time.", null],
       [
-        "It can never be right, because DDT has no benefits.",
+        "It can never be correct, because DDT has no benefits.",
         "It kills the mosquitoes that carry malaria.",
       ],
       [

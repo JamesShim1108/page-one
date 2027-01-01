@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("9.3", {
   summary:
-    "Without greenhouse gases, the Earth would be frozen. The problem is not the effect. The problem is the extra.",
+    "How increased concentrations of greenhouse gases intensify the greenhouse effect.",
   minutes: 7,
   learningGoals: [
     "STB-4.C Identify the greenhouse gases.",

@@ -10,7 +10,7 @@ export const bank = build("2.10", [
       ["sec x tan x", "This is the derivative of sec x."],
       ["−csc² x", "This is the derivative of cot x."],
       ["sec² x", null],
-      ["cot x", "Cotangent is the reciprocal of tangent and not its derivative."],
+      ["cot x", "Cotangent is the reciprocal of tangent rather than its derivative."],
     ],
     "A",
     "By the quotient rule on sin x/cos x, the derivative is 1/cos² x = sec² x.",
@@ -98,7 +98,7 @@ export const bank = build("2.10", [
     ],
     "B",
     "f′g + fg′ = 1 · tan x + x · sec² x.",
-    "In the second term, x is the factor left alone, so it has to appear.",
+    "In the second term, x is the factor left alone, so it must appear.",
   ),
   question(
     "use-them",
@@ -121,7 +121,7 @@ export const bank = build("2.10", [
     "hard",
     "On the interval 0 < x < π/2, where does the tangent line to y = tan x have slope 4?",
     [
-      ["x = π/6", "sec²(π/6) = 4/3. The cosine must be 1/2 and not √3/2."],
+      ["x = π/6", "sec²(π/6) = 4/3. The cosine must be 1/2 rather than √3/2."],
       ["x = π/4", "sec²(π/4) = 2."],
       [
         "Nowhere on the interval",

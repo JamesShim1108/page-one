@@ -16,7 +16,7 @@ export const bank = build("3.5", [
       ["Implicit differentiation", "The equation is already solved for y."],
     ],
     "A",
-    "To evaluate y, the last step is to multiply x² by e^(3x). So the product rule comes first.",
+    "To evaluate y, the last step is to multiply x² by e^(3x). Therefore, the product rule comes first.",
     "Both rules are used. The question is which one is on the outside.",
   ),
   question(
@@ -46,7 +46,7 @@ export const bank = build("3.5", [
       ],
       [
         "Use the chain rule with √x as the inside function",
-        "√x is a denominator here and not an inside function.",
+        "√x is a denominator here rather than an inside function.",
       ],
       [
         "Differentiate the numerator and the denominator separately, and divide",
@@ -115,7 +115,7 @@ export const bank = build("3.5", [
     "hard",
     "If f(x) = cos²(3x), what is f′(x)?",
     [
-      ["−2 cos x sin x", "The inside stays 3x, and its derivative adds a factor of 3."],
+      ["−2 cos x sin x", "The inside remains 3x, and its derivative adds a factor of 3."],
       ["2 cos(3x)", "This is only the derivative of the square."],
       [
         "−3 sin²(3x)",

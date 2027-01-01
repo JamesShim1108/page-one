@@ -85,7 +85,7 @@ export const bank = build("9.4", [
       ["⟨4, 8⟩", "This is r(2), the position."],
       ["⟨1, 3⟩", null],
       ["⟨1, 1⟩", "This has a slope of 1. The path has a slope of 3."],
-      ["⟨3, 1⟩", "The slope is 3 and not 1/3."],
+      ["⟨3, 1⟩", "The slope is 3 rather than 1/3."],
     ],
     "A",
     "r′(2) = ⟨4, 12⟩, which is 4 times ⟨1, 3⟩.",

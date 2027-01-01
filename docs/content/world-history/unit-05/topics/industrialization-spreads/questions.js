@@ -28,7 +28,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Germany is right, but the Ottoman Empire had little heavy industry.",
+        "The reference to Germany is accurate, but the Ottoman Empire had little heavy industry.",
     },
     {
       id: "world-5-4-q02",

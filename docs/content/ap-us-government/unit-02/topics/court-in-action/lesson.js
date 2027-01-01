@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.10", {
   summary:
-    "Nine people who never face voters decide questions that voters care about. Is that a flaw or the point?",
+    "How life tenure and judicial independence lead to debate about the power of the Supreme Court.",
   minutes: 5,
   learningGoals: [
     "2.10.A Explain how life tenure can lead to debate about the Supreme Court’s power.",

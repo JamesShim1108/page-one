@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
   summary:
-    "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are.",
+    "The structure of DNA and RNA, and how genetic material is organized in cells.",
   minutes: 7,
   learningGoals: [
     "6.1.A Describe the structures involved in passing hereditary information from one generation to the next.",
@@ -59,7 +59,7 @@ export const lesson = build("6.1", {
       [
         "DNA has to do two things: keep the message safe, and be easy to copy. Its strong backbone does the first. Its weak hydrogen bonds do the second, because the strands can be pulled apart without breaking either one.",
         table(
-          "Bases in the genetic material of two viruses (made up for practice)",
+          "Bases in the genetic material of two viruses (hypothetical data)",
           ["Virus", "A", "T", "U", "G", "C"],
           [
             ["1", "31%", "31%", "0", "19%", "19%"],

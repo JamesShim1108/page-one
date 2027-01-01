@@ -2,7 +2,7 @@ import { lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("5.7", {
   summary:
-    "Follow a chocolate bar backward, and you will meet a store, a factory, a ship, a buyer, and a farmer who may never have tasted it.",
+    "How the global system of agriculture connects producers, processors, and consumers.",
   minutes: 6,
   learningGoals: [
     "PSO-5.C Explain how economic forces influence agricultural practices.",

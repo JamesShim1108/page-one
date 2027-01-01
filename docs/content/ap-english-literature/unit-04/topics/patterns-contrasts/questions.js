@@ -62,9 +62,9 @@ export const bank = build("4.3", [
       ["She now talks loudly while washing the floor.", null],
       [
         "She still remembers the evening of the ball.",
-        "This shows something that has stayed the same.",
+        "This shows something that has remained the same.",
       ],
-      ["Her husband still goes to work at the office.", "This is about her husband."],
+      ["Her husband still goes to work at the office.", "This concerns her husband."],
       ["She sits down near the window.", "Many people do this."],
     ],
     "B",
@@ -141,7 +141,7 @@ export const bank = build("4.3", [
     ],
     "D",
     "We expect a reward, and we are given a bill. The author has used the old pattern in order to break it.",
-    "What does the familiar version leave out?",
+    "What does the familiar version omit?",
     aft,
   ),
   question(
@@ -168,7 +168,7 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "The outside has changed completely. The “But” lets us see that something inside has not.",
+    "The outside has changed completely. The “But” allows us to see that something inside has not.",
     "What does the sentence add that the red hands do not show?",
     aft,
   ),
@@ -232,11 +232,11 @@ export const bank = build("4.3", [
     "function",
     7,
     "hard",
-    "A student wants to write about the contrast between the first dinner and the ten years of work. Which claim would lead to the best essay?",
+    "A student wants to write about the contrast between the first dinner and the ten years of work. Which of the following claims would lead to the best essay?",
     [
       [
         "There is a big contrast between Mathilde’s life at the beginning and her life at the end.",
-        "This is true, but it says nothing about meaning.",
+        "This is true, but it does not address meaning.",
       ],
       [
         "Mathilde was unhappy at first, and then she became poorer, and then she met her friend.",

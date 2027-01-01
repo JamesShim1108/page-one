@@ -30,7 +30,7 @@ export const bank = build("4.2", [
       ],
       [
         "An ion that is left out of the solution",
-        "A spectator ion is in the solution the whole time.",
+        "A spectator ion is in the solution the entire time.",
       ],
     ],
     "B",
@@ -50,7 +50,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "K₂SO₄ is a dissolved ionic compound, so it is present as 2K⁺ and SO₄²⁻.",
-    "Look at the state symbol. Only (aq) substances can be split, and only if they are strong electrolytes.",
+    "Consider the state symbol. Only (aq) substances can be split, and only if they are strong electrolytes.",
   ),
   question(
     "three-equations",
@@ -59,16 +59,16 @@ export const bank = build("4.2", [
     "Solutions of Pb(NO₃)₂ and KI are mixed, and solid PbI₂ forms. What is the net ionic equation?",
     [
       ["Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)", "This is the molecular equation."],
-      ["K⁺(aq) + NO₃⁻(aq) → KNO₃(s)", "K⁺ and NO₃⁻ stay dissolved."],
+      ["K⁺(aq) + NO₃⁻(aq) → KNO₃(s)", "K⁺ and NO₃⁻ remain dissolved."],
       ["Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)", null],
       [
         "Pb²⁺(aq) + I₂(aq) → PbI₂(s)",
-        "The solution contains I⁻ ions and not I₂ molecules. The charge does not balance either.",
+        "The solution contains I⁻ ions rather than I₂ molecules. The charge does not balance either.",
       ],
     ],
     "A",
     "Pb²⁺ and I⁻ form the solid. K⁺ and NO₃⁻ are spectators.",
-    "A net ionic equation leaves out every ion that stays dissolved.",
+    "A net ionic equation omits every ion that remains dissolved.",
   ),
   question(
     "three-equations",
@@ -81,7 +81,7 @@ export const bank = build("4.2", [
         "HNO₃ is a strong acid, so it is already in the form of ions.",
       ],
       ["H⁺(aq) + OH⁻(aq) → H₂O(l)", null],
-      ["Na⁺(aq) + NO₃⁻(aq) → NaNO₃(aq)", "These ions stay dissolved and do not react."],
+      ["Na⁺(aq) + NO₃⁻(aq) → NaNO₃(aq)", "These ions remain dissolved and do not react."],
       ["HNO₃(aq) + NaOH(aq) → NaNO₃(aq) + H₂O(l)", "This is the molecular equation."],
     ],
     "A",
@@ -119,8 +119,8 @@ export const bank = build("4.2", [
     "When Al + O₂ → Al₂O₃ is balanced with the smallest whole numbers, what is the sum of all the coefficients?",
     [
       ["9", null],
-      ["7", "This leaves out the coefficient 2 of Al₂O₃."],
-      ["5", "This leaves out the coefficient 4 of Al."],
+      ["7", "This omits the coefficient 2 of Al₂O₃."],
+      ["5", "This omits the coefficient 4 of Al."],
       ["3", "The equation is not balanced with a 1 in front of each formula."],
     ],
     "B",
@@ -147,11 +147,11 @@ export const bank = build("4.2", [
       ],
       [
         "Na⁺ + C₂H₃O₂⁻ → NaC₂H₃O₂, because the salt is what forms",
-        "The salt stays dissolved as ions.",
+        "The salt remains dissolved as ions.",
       ],
     ],
     "A",
-    "A weak acid ionizes only a little, so it is written as a whole molecule. Na⁺ is the only spectator.",
+    "A weak acid ionizes only slightly, so it is written as a whole molecule. Na⁺ is the only spectator.",
     "Write each substance in the form that most of its particles have.",
   ),
 ]);

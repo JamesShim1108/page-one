@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("9.2", {
   summary:
-    "Hamlet has his sword out, and his enemy is on his knees. Nothing happens. Everything follows.",
+    "How a missed opportunity affects the development of a plot, examined in Hamlet.",
   minutes: 10,
   learningGoals: [
     "3.E (STR-1) Explain the function of a significant event or related set of significant events in a plot.",

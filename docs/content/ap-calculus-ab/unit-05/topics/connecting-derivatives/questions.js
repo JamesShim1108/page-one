@@ -58,7 +58,7 @@ export const bank = build("5.9", [
     ],
     "A",
     "f′ changes from increasing to decreasing at 5, so f changes from concave up to concave down.",
-    "Extrema of f′ go with points of inflection of f.",
+    "Extrema of f′ correspond to points of inflection of f.",
   ),
   question(
     "the-chain",
@@ -132,7 +132,7 @@ export const bank = build("5.9", [
     "the-chain",
     3,
     "medium",
-    "Use the table. Which statement about f on 0 < x < 4 must be true?",
+    "Use the table. Which of the following statements about f on 0 < x < 4 must be true?",
     [
       ["f has a relative maximum at x = 2, and its graph is concave down.", null],
       [
@@ -171,7 +171,7 @@ export const bank = build("5.9", [
       ["f′ changes from increasing to decreasing at x = 2.", null],
     ],
     "C",
-    "Increasing slopes mean concave up, and decreasing slopes mean concave down. So the concavity changes at 2.",
+    "Increasing slopes mean concave up, and decreasing slopes mean concave down. Therefore, the concavity changes at 2.",
     "Name the change, and name the function that changes.",
   ),
   question(

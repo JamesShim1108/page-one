@@ -4,7 +4,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "A temple, a map, and a menu",
-    headline: "Use two sources to explain how culture spreads and changes.",
+    headline: "Use two sources to explain how culture diffuses and changes.",
     kind: "Two stimuli",
     prompt:
       "The first table shows where followers of two religions live. The second describes restaurants of one company in four countries. (The religions, the company, and the data are made up for practice.)",
@@ -37,7 +37,7 @@ export const writingQuizzes = [
         ask: "Identify the type of religion that Religion X most likely is.",
         points: [["Type", "Earn the point for a universalizing religion."]],
         answer: "Religion X is a universalizing religion.",
-        review: ["3.7", "two-kinds", "Two kinds of religion"],
+        review: ["3.7", "two-kinds", "Two types of religion"],
       },
       {
         id: "b",
@@ -45,7 +45,7 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that its followers are spread over many regions and that few live in its hearth, with a number.",
+            "Earn the point for stating that its followers are spread over many regions and that few live in its hearth, with a number.",
           ],
         ],
         answer:
@@ -82,7 +82,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Many people in India are Hindu, and for them the cow is sacred. So the company sells burgers made of spiced potato and leaves out beef.",
+          "Many people in India are Hindu, and for them the cow is sacred. Therefore, the company sells burgers made of spiced potato and omits beef.",
         review: ["3.8", "blends", "New things from old ones"],
       },
       {
@@ -91,7 +91,7 @@ export const writingQuizzes = [
         points: [
           [
             "Convergence",
-            "Earn the point for a cause and an effect, such as that people in many countries begin to eat the same fast food in the same kind of building, so that cities look and live more alike.",
+            "Earn the point for a cause and an effect, such as that people in many countries begin to eat the same fast food in the same type of building, so that cities look and live more alike.",
           ],
         ],
         answer:
@@ -108,7 +108,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "A town might hold a yearly festival of traditional cooking and teach old recipes in its schools. Children would then learn dishes that the chain does not sell, and the local food culture would stay alive.",
+          "A town might hold a yearly festival of traditional cooking and teach old recipes in its schools. Children would then learn dishes that the chain does not sell, and the local food culture would remain alive.",
         review: ["3.6", "two-results", "Two results"],
       },
     ],
@@ -116,9 +116,9 @@ export const writingQuizzes = [
       "In (c), you could add that rulers once moved workers from one part of an empire to another, as Britain did when it brought Indian workers to Trinidad.",
     errors: [
       "Calling Religion X “ethnic” because it began in one place. Every religion has a hearth.",
-      "Leaving out numbers in (b) when the table gives them.",
+      "Omitting numbers in (b) when the table gives them.",
       "Writing “missionaries” in (c). An ethnic religion spreads mainly when its members move.",
-      "Saying only “the menus are different” in (e). Link the food to a belief.",
+      "Stating only “the menus are different” in (e). Link the food to a belief.",
     ],
   }),
   frq(3, 2, {
@@ -160,11 +160,11 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that a pidgin is a simple mix that is nobody’s first language, and a creole is a mix that people grow up speaking.",
+            "Earn the point for stating that a pidgin is a simple mix that is no one’s first language, and a creole is a mix that people grow up speaking.",
           ],
         ],
         answer:
-          "A pidgin is a simple mix of languages that people use for trade, and nobody grows up with it. A creole is a mixed language that has become the first language of a community.",
+          "A pidgin is a simple mix of languages that people use for trade, and no one grows up with it. A creole is a mixed language that has become the first language of a community.",
         review: ["3.5", "new-languages", "When languages meet"],
       },
       {
@@ -221,12 +221,12 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), place names work well too. Towns called San José or Santa Fe show that Spanish-speaking Catholics named them.",
+      "In (d), place names work well as well. Towns called San José or Santa Fe show that Spanish-speaking Catholics named them.",
     errors: [
       "Defining a lingua franca as “the official language.” The two can be the same, but the terms mean different things.",
       "Describing something in (d) that cannot be seen, such as a law.",
-      "Mixing up syncretism and assimilation. In syncretism, both cultures are still there in the new form.",
-      "Writing only “the internet” in (g). Say who uses it and how it makes new speakers.",
+      "Confusing syncretism and assimilation. In syncretism, both cultures are still there in the new form.",
+      "Writing only “the internet” in (g). Explain who uses it and how it makes new speakers.",
     ],
   }),
 ];

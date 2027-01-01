@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.11", {
-  summary: "Is zero in the interval? Start there.",
+  summary:
+    "How to use a confidence interval to evaluate a claim about a difference in proportions.",
   minutes: 5,
   learningGoals: [
     "3.11.A Interpret a confidence interval for a difference between population proportions.",

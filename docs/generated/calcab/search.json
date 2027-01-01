@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "courseId": "calcab",
-  "revision": "77ae65076d590050",
+  "revision": "595fd3bef339fe5f",
   "records": [
     {
       "id": "calcab",
       "type": "course",
       "courseId": "calcab",
       "title": "AP Calculus AB",
-      "text": "AP Calculus AB\nAP Calculus AB\nStudy how things change and how change adds up, with graphs you can move and reasons for every rule.\nLimits, derivatives, and integrals",
-      "excerpt": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+      "text": "AP Calculus AB\nAP Calculus AB\nStudy rates of change and accumulation through interactive graphs and a justification for every rule.\nLimits, derivatives, and integrals",
+      "excerpt": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
       "route": "/course/calcab"
     },
     {
@@ -18,8 +18,8 @@
       "courseId": "calcab",
       "unitId": "calcab-1",
       "title": "Limits and Continuity",
-      "text": "Limits and Continuity\nUse limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.\nAP Exam weighting 10–15%",
-      "excerpt": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+      "text": "Limits and Continuity\nUse limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.\nAP Exam weighting 10–15%",
+      "excerpt": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
       "route": "/unit/calcab-1"
     },
     {
@@ -527,8 +527,8 @@
       "code": "1.4",
       "title": "Estimating Limit Values from Tables",
       "aliases": [],
-      "text": "Estimating Limit Values from Tables\nHow to estimate a limit from a table of values, and when a table can fool you.\nA table shows a limit when the outputs settle toward one number as the inputs close in on c from both sides.\nThis is the third way to see a limit, after words and graphs. The AP Exam often gives a table for a function whose formula you never see.",
-      "excerpt": "How to estimate a limit from a table of values, and when a table can fool you.",
+      "text": "Estimating Limit Values from Tables\nHow to estimate a limit from a table of values, and when a table can be misleading.\nA table shows a limit when the outputs settle toward one number as the inputs close in on c from both sides.\nThis is the third way to see a limit, after words and graphs. The AP Exam often gives a table for a function whose formula you never see.",
+      "excerpt": "How to estimate a limit from a table of values, and when a table can be misleading.",
       "route": "/topic/calcab-1-4"
     },
     {
@@ -1129,8 +1129,8 @@
       "code": "1.8",
       "title": "Determining Limits Using the Squeeze Theorem",
       "aliases": [],
-      "text": "Determining Limits Using the Squeeze Theorem\nHow to trap a function between two others, and two famous limits that come from doing so.\nIf a function is trapped between two others that meet at the same height, it has to go through that height too.\nFactoring and conjugates cannot handle x² cos(1/x) or (sin x)/x. The squeeze theorem can.",
-      "excerpt": "How to trap a function between two others, and two famous limits that come from doing so.",
+      "text": "Determining Limits Using the Squeeze Theorem\nHow to apply the squeeze theorem, and two important limits that it establishes.\nIf a function is trapped between two others that meet at the same height, it has to go through that height too.\nFactoring and conjugates cannot handle x² cos(1/x) or (sin x)/x. The squeeze theorem can.",
+      "excerpt": "How to apply the squeeze theorem, and two important limits that it establishes.",
       "route": "/topic/calcab-1-8"
     },
     {
@@ -1406,8 +1406,8 @@
       "code": "1.10",
       "title": "Exploring Types of Discontinuities",
       "aliases": [],
-      "text": "Exploring Types of Discontinuities\nThe three ways a graph can break: a hole, a jump, or a vertical asymptote.\nTo name a break, look at the limits at that point. They tell you which of three types it is.\nIn Topic 1.3 you saw limits fail in different ways. Now those failures help classify the breaks in a graph.",
-      "excerpt": "The three ways a graph can break: a hole, a jump, or a vertical asymptote.",
+      "text": "Exploring Types of Discontinuities\nThe types of discontinuity: removable, jump, and infinite.\nTo name a break, look at the limits at that point. They tell you which of three types it is.\nIn Topic 1.3 you saw limits fail in different ways. Now those failures help classify the breaks in a graph.",
+      "excerpt": "The types of discontinuity: removable, jump, and infinite.",
       "route": "/topic/calcab-1-10"
     },
     {
@@ -1775,8 +1775,8 @@
       "code": "1.13",
       "title": "Removing Discontinuities",
       "aliases": [],
-      "text": "Removing Discontinuities\nHow to fill a hole with the right value, and how to choose a constant so that two pieces meet.\nTo make a function continuous at c, set its value there equal to its limit there.\nTopic 1.10 said that only one type of break can be repaired by a single value. Here is how to do it.",
-      "excerpt": "How to fill a hole with the right value, and how to choose a constant so that two pieces meet.",
+      "text": "Removing Discontinuities\nHow to remove a discontinuity, and how to choose a constant that makes a piecewise function continuous.\nTo make a function continuous at c, set its value there equal to its limit there.\nTopic 1.10 said that only one type of break can be repaired by a single value. Here is how to do it.",
+      "excerpt": "How to remove a discontinuity, and how to choose a constant that makes a piecewise function continuous.",
       "route": "/topic/calcab-1-13"
     },
     {
@@ -2069,8 +2069,8 @@
       "code": "1.15",
       "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
       "aliases": [],
-      "text": "Connecting Limits at Infinity and Horizontal Asymptotes\nWhat happens to a function far to the left and right, and how to tell which part of it wins.\nFor very large x, only the fastest-growing terms matter. Compare them, and you know the end behavior.\nTopic 1.14 had infinite outputs. This topic has infinite inputs, and it gives horizontal asymptotes.",
-      "excerpt": "What happens to a function far to the left and right, and how to tell which part of it wins.",
+      "text": "Connecting Limits at Infinity and Horizontal Asymptotes\nHow to determine the limits of a function at infinity, and how to identify the dominant term.\nFor very large x, only the fastest-growing terms matter. Compare them, and you know the end behavior.\nTopic 1.14 had infinite outputs. This topic has infinite inputs, and it gives horizontal asymptotes.",
+      "excerpt": "How to determine the limits of a function at infinity, and how to identify the dominant term.",
       "route": "/topic/calcab-1-15"
     },
     {
@@ -2391,8 +2391,8 @@
       "courseId": "calcab",
       "unitId": "calcab-2",
       "title": "Differentiation: Definition and Fundamental Properties",
-      "text": "Differentiation: Definition and Fundamental Properties\nDefine the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.\nAP Exam weighting 10–15%",
-      "excerpt": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+      "text": "Differentiation: Definition and Fundamental Properties\nDefine the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.\nAP Exam weighting 10–15%",
+      "excerpt": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
       "route": "/unit/calcab-2"
     },
     {
@@ -3333,8 +3333,8 @@
       "code": "2.7",
       "title": "Derivatives of cos x, sin x, eˣ, and ln x",
       "aliases": [],
-      "text": "Derivatives of cos x, sin x, eˣ, and ln x\nFour derivatives to know by heart, and how to spot a derivative hiding inside a limit.\nSine and cosine are each other’s derivatives up to a sign, eˣ is its own derivative, and the derivative of ln x is 1/x.\nThe power rule covers a variable raised to a constant. These functions need rules of their own.",
-      "excerpt": "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit.",
+      "text": "Derivatives of cos x, sin x, eˣ, and ln x\nFour derivatives to memorize, and how to recognize a limit that represents a derivative.\nSine and cosine are each other’s derivatives up to a sign, eˣ is its own derivative, and the derivative of ln x is 1/x.\nThe power rule covers a variable raised to a constant. These functions need rules of their own.",
+      "excerpt": "Four derivatives to memorize, and how to recognize a limit that represents a derivative.",
       "route": "/topic/calcab-2-7"
     },
     {
@@ -3902,8 +3902,8 @@
       "courseId": "calcab",
       "unitId": "calcab-3",
       "title": "Differentiation: Composite, Implicit, and Inverse Functions",
-      "text": "Differentiation: Composite, Implicit, and Inverse Functions\nDifferentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.\nAP Exam weighting 5–10%",
-      "excerpt": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+      "text": "Differentiation: Composite, Implicit, and Inverse Functions\nDifferentiate composite, implicit, and inverse functions, and select the appropriate rule for each.\nAP Exam weighting 5–10%",
+      "excerpt": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
       "route": "/unit/calcab-3"
     },
     {
@@ -3915,8 +3915,8 @@
       "code": "3.1",
       "title": "The Chain Rule",
       "aliases": [],
-      "text": "The Chain Rule\nHow to differentiate a function inside another function.\nWhen one change drives another, the rates multiply. The derivative of f(g(x)) is the outside rate times the inside rate.\nThe rules of Unit 2 handle x² and sin x, but not sin(x²). The chain rule covers compositions, and you will use it in almost every topic that follows.",
-      "excerpt": "How to differentiate a function inside another function.",
+      "text": "The Chain Rule\nHow to differentiate composite functions with the chain rule.\nWhen one change drives another, the rates multiply. The derivative of f(g(x)) is the outside rate times the inside rate.\nThe rules of Unit 2 handle x² and sin x, but not sin(x²). The chain rule covers compositions, and you will use it in almost every topic that follows.",
+      "excerpt": "How to differentiate composite functions with the chain rule.",
       "route": "/topic/calcab-3-1"
     },
     {
@@ -4054,8 +4054,8 @@
       "code": "3.2",
       "title": "Implicit Differentiation",
       "aliases": [],
-      "text": "Implicit Differentiation\nHow to find dy/dx when x and y are mixed together in one equation.\nTreat y as a function of x. Then every y that you differentiate brings a factor of dy/dx by the chain rule.\nThe circle x² + y² = 25 is not the graph of one function, but it has a tangent line at every point. You can find the slope without solving for y.",
-      "excerpt": "How to find dy/dx when x and y are mixed together in one equation.",
+      "text": "Implicit Differentiation\nHow to find dy/dx for an equation that defines y implicitly.\nTreat y as a function of x. Then every y that you differentiate brings a factor of dy/dx by the chain rule.\nThe circle x² + y² = 25 is not the graph of one function, but it has a tangent line at every point. You can find the slope without solving for y.",
+      "excerpt": "How to find dy/dx for an equation that defines y implicitly.",
       "route": "/topic/calcab-3-2"
     },
     {
@@ -4193,8 +4193,8 @@
       "code": "3.3",
       "title": "Differentiating Inverse Functions",
       "aliases": [],
-      "text": "Differentiating Inverse Functions\nHow the slope of an inverse function comes from the slope of the original.\nAn inverse swaps inputs and outputs, so its slope swaps rise and run. The slopes at matching points are reciprocals.\nYou can find the derivative of an inverse even when you cannot find a formula for the inverse.",
-      "excerpt": "How the slope of an inverse function comes from the slope of the original.",
+      "text": "Differentiating Inverse Functions\nHow the derivative of an inverse function is related to the derivative of the original function.\nAn inverse swaps inputs and outputs, so its slope swaps rise and run. The slopes at matching points are reciprocals.\nYou can find the derivative of an inverse even when you cannot find a formula for the inverse.",
+      "excerpt": "How the derivative of an inverse function is related to the derivative of the original function.",
       "route": "/topic/calcab-3-3"
     },
     {
@@ -4316,8 +4316,8 @@
       "code": "3.4",
       "title": "Differentiating Inverse Trigonometric Functions",
       "aliases": [],
-      "text": "Differentiating Inverse Trigonometric Functions\nThe derivatives of arcsine, arctangent, and the rest, and where they come from.\nThe derivatives of the inverse trigonometric functions are algebraic. No trigonometry is left in the answer.\nThese functions are inverses, so Topic 3.3 gives their slopes. Implicit differentiation makes the work short.",
-      "excerpt": "The derivatives of arcsine, arctangent, and the rest, and where they come from.",
+      "text": "Differentiating Inverse Trigonometric Functions\nThe derivatives of the inverse trigonometric functions, and how they are derived.\nThe derivatives of the inverse trigonometric functions are algebraic. No trigonometry is left in the answer.\nThese functions are inverses, so Topic 3.3 gives their slopes. Implicit differentiation makes the work short.",
+      "excerpt": "The derivatives of the inverse trigonometric functions, and how they are derived.",
       "route": "/topic/calcab-3-4"
     },
     {
@@ -4423,8 +4423,8 @@
       "code": "3.5",
       "title": "Selecting Procedures for Calculating Derivatives",
       "aliases": [],
-      "text": "Selecting Procedures for Calculating Derivatives\nHow to look at a function, decide which rule comes first, and avoid extra work.\nFind the last operation that you would do to evaluate the function. That operation tells you which rule to use first.\nYou know every differentiation rule that the course uses. The skill now is choosing among them.",
-      "excerpt": "How to look at a function, decide which rule comes first, and avoid extra work.",
+      "text": "Selecting Procedures for Calculating Derivatives\nHow to select a differentiation procedure, and how to simplify before differentiating.\nFind the last operation that you would do to evaluate the function. That operation tells you which rule to use first.\nYou know every differentiation rule that the course uses. The skill now is choosing among them.",
+      "excerpt": "How to select a differentiation procedure, and how to simplify before differentiating.",
       "route": "/topic/calcab-3-5"
     },
     {
@@ -4498,8 +4498,8 @@
       "code": "3.6",
       "title": "Calculating Higher-Order Derivatives",
       "aliases": [],
-      "text": "Calculating Higher-Order Derivatives\nWhat you get when you differentiate a derivative, and how to write it.\nThe derivative of f′ is f″, which tells you how the slope is changing. You can keep going as long as derivatives exist.\nA derivative is a function, so it has a derivative of its own. Units 4 and 5 use the second derivative for acceleration and for the bend of a graph.",
-      "excerpt": "What you get when you differentiate a derivative, and how to write it.",
+      "text": "Calculating Higher-Order Derivatives\nHow to find and write second and higher-order derivatives.\nThe derivative of f′ is f″, which tells you how the slope is changing. You can keep going as long as derivatives exist.\nA derivative is a function, so it has a derivative of its own. Units 4 and 5 use the second derivative for acceleration and for the bend of a graph.",
+      "excerpt": "How to find and write second and higher-order derivatives.",
       "route": "/topic/calcab-3-6"
     },
     {
@@ -4634,8 +4634,8 @@
       "courseId": "calcab",
       "unitId": "calcab-4",
       "title": "Contextual Applications of Differentiation",
-      "text": "Contextual Applications of Differentiation\nPut derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.\nAP Exam weighting 10–15%",
-      "excerpt": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+      "text": "Contextual Applications of Differentiation\nApply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.\nAP Exam weighting 10–15%",
+      "excerpt": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
       "route": "/unit/calcab-4"
     },
     {
@@ -4647,8 +4647,8 @@
       "code": "4.1",
       "title": "Interpreting the Meaning of the Derivative in Context",
       "aliases": [],
-      "text": "Interpreting the Meaning of the Derivative in Context\nHow to say what a derivative means in a real situation, with units.\nA derivative is a rate at one instant. Its units are the units of the function per unit of the input.\nYou can now differentiate almost anything. Unit 4 asks what the answer tells you about a tank, a moving particle, or a balloon.",
-      "excerpt": "How to say what a derivative means in a real situation, with units.",
+      "text": "Interpreting the Meaning of the Derivative in Context\nHow to interpret the meaning of a derivative in context, with units.\nA derivative is a rate at one instant. Its units are the units of the function per unit of the input.\nYou can now differentiate almost anything. Unit 4 asks what the answer tells you about a tank, a moving particle, or a balloon.",
+      "excerpt": "How to interpret the meaning of a derivative in context, with units.",
       "route": "/topic/calcab-4-1"
     },
     {
@@ -4877,8 +4877,8 @@
       "code": "4.3",
       "title": "Rates of Change in Applied Contexts Other Than Motion",
       "aliases": [],
-      "text": "Rates of Change in Applied Contexts Other Than Motion\nHow to use derivatives for tanks, crowds, costs, and other changing amounts.\nFirst decide whether a function gives an amount or a rate. Its derivative means something different in each case.\nThe derivative works the same way for a tank as for a particle. What changes is the story, and the exam checks whether you can follow it.",
-      "excerpt": "How to use derivatives for tanks, crowds, costs, and other changing amounts.",
+      "text": "Rates of Change in Applied Contexts Other Than Motion\nHow to use derivatives to interpret rates of change in applied contexts.\nFirst decide whether a function gives an amount or a rate. Its derivative means something different in each case.\nThe derivative works the same way for a tank as for a particle. What changes is the story, and the exam checks whether you can follow it.",
+      "excerpt": "How to use derivatives to interpret rates of change in applied contexts.",
       "route": "/topic/calcab-4-3"
     },
     {
@@ -5262,8 +5262,8 @@
       "code": "4.6",
       "title": "Approximating Values of a Function Using Local Linearity and Linearization",
       "aliases": [],
-      "text": "Approximating Values of a Function Using Local Linearity and Linearization\nHow to estimate a function’s value with a tangent line, and tell if the estimate is high or low.\nClose to the point of tangency, a curve and its tangent line are almost the same. The line is much easier to evaluate.\nZoom in on a differentiable function and it looks straight. This topic uses that straight line to estimate values that are hard to find by hand.",
-      "excerpt": "How to estimate a function’s value with a tangent line, and tell if the estimate is high or low.",
+      "text": "Approximating Values of a Function Using Local Linearity and Linearization\nHow to approximate a function’s value with a tangent line, and how to determine whether it is an overestimate or an underestimate.\nClose to the point of tangency, a curve and its tangent line are almost the same. The line is much easier to evaluate.\nZoom in on a differentiable function and it looks straight. This topic uses that straight line to estimate values that are hard to find by hand.",
+      "excerpt": "How to approximate a function’s value with a tangent line, and how to determine whether it is an overestimate or an underestimate.",
       "route": "/topic/calcab-4-6"
     },
     {
@@ -5521,8 +5521,8 @@
       "courseId": "calcab",
       "unitId": "calcab-5",
       "title": "Analytical Applications of Differentiation",
-      "text": "Analytical Applications of Differentiation\nUse derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.\nAP Exam weighting 15–20%",
-      "excerpt": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+      "text": "Analytical Applications of Differentiation\nUse derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.\nAP Exam weighting 15–20%",
+      "excerpt": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
       "route": "/unit/calcab-5"
     },
     {
@@ -5534,8 +5534,8 @@
       "code": "5.1",
       "title": "Using the Mean Value Theorem",
       "aliases": [],
-      "text": "Using the Mean Value Theorem\nHow an average rate of change guarantees an instantaneous one.\nIf you average 60 miles per hour on a trip, then at some moment your speed was exactly 60. The Mean Value Theorem says the same about any smooth function.\nThis unit uses derivatives to prove things about functions. The Mean Value Theorem is what makes most of those proofs work.",
-      "excerpt": "How an average rate of change guarantees an instantaneous one.",
+      "text": "Using the Mean Value Theorem\nHow the mean value theorem relates an average rate of change to an instantaneous one.\nIf you average 60 miles per hour on a trip, then at some moment your speed was exactly 60. The Mean Value Theorem says the same about any smooth function.\nThis unit uses derivatives to prove things about functions. The Mean Value Theorem is what makes most of those proofs work.",
+      "excerpt": "How the mean value theorem relates an average rate of change to an instantaneous one.",
       "route": "/topic/calcab-5-1"
     },
     {
@@ -5657,8 +5657,8 @@
       "code": "5.2",
       "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
       "aliases": [],
-      "text": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points\nWhere the highest and lowest values of a function can be.\nA continuous function on a closed interval always has a highest and a lowest value, and derivatives tell you where to look for them.\nThe next three topics each give a test for extrema. This one says when extrema must exist and which points are worth testing.",
-      "excerpt": "Where the highest and lowest values of a function can be.",
+      "text": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points\nHow the extreme value theorem and critical points locate the extrema of a function.\nA continuous function on a closed interval always has a highest and a lowest value, and derivatives tell you where to look for them.\nThe next three topics each give a test for extrema. This one says when extrema must exist and which points are worth testing.",
+      "excerpt": "How the extreme value theorem and critical points locate the extrema of a function.",
       "route": "/topic/calcab-5-2"
     },
     {
@@ -5796,8 +5796,8 @@
       "code": "5.3",
       "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
       "aliases": [],
-      "text": "Determining Intervals on Which a Function Is Increasing or Decreasing\nHow the sign of f′ shows where f rises and falls.\nWhere f′ is positive, f goes up. Where f′ is negative, f goes down.\nYou found critical points in the last topic. They divide the number line into intervals, and on each one f only rises or only falls.",
-      "excerpt": "How the sign of f′ shows where f rises and falls.",
+      "text": "Determining Intervals on Which a Function Is Increasing or Decreasing\nHow the sign of f′ determines where f increases and decreases.\nWhere f′ is positive, f goes up. Where f′ is negative, f goes down.\nYou found critical points in the last topic. They divide the number line into intervals, and on each one f only rises or only falls.",
+      "excerpt": "How the sign of f′ determines where f increases and decreases.",
       "route": "/topic/calcab-5-3"
     },
     {
@@ -5903,8 +5903,8 @@
       "code": "5.4",
       "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
       "aliases": [],
-      "text": "Using the First Derivative Test to Determine Relative (Local) Extrema\nHow a sign change in f′ tells a peak from a valley.\nUp and then down makes a peak. Down and then up makes a valley. The First Derivative Test says exactly that, in terms of f′.\nA critical point is only a suspect. The signs of f′ on its two sides settle whether it is a relative extremum.",
-      "excerpt": "How a sign change in f′ tells a peak from a valley.",
+      "text": "Using the First Derivative Test to Determine Relative (Local) Extrema\nHow the first derivative test identifies relative maximums and minimums.\nUp and then down makes a peak. Down and then up makes a valley. The First Derivative Test says exactly that, in terms of f′.\nA critical point is only a suspect. The signs of f′ on its two sides settle whether it is a relative extremum.",
+      "excerpt": "How the first derivative test identifies relative maximums and minimums.",
       "route": "/topic/calcab-5-4"
     },
     {
@@ -6149,8 +6149,8 @@
       "code": "5.6",
       "title": "Determining Concavity of Functions over Their Domains",
       "aliases": [],
-      "text": "Determining Concavity of Functions over Their Domains\nHow f″ shows which way a graph bends.\nf′ tells you whether a graph goes up or down. f″ tells you whether it bends up or down.\nTwo graphs can both rise from 0 to 10 and look very different, because one speeds up and the other slows down. Concavity is the word for that difference.",
-      "excerpt": "How f″ shows which way a graph bends.",
+      "text": "Determining Concavity of Functions over Their Domains\nHow the second derivative determines the concavity of a graph.\nf′ tells you whether a graph goes up or down. f″ tells you whether it bends up or down.\nTwo graphs can both rise from 0 to 10 and look very different, because one speeds up and the other slows down. Concavity is the word for that difference.",
+      "excerpt": "How the second derivative determines the concavity of a graph.",
       "route": "/topic/calcab-5-6"
     },
     {
@@ -6272,8 +6272,8 @@
       "code": "5.7",
       "title": "Using the Second Derivative Test to Determine Extrema",
       "aliases": [],
-      "text": "Using the Second Derivative Test to Determine Extrema\nHow to classify a critical point with one value of f″.\nIf the graph is flat at c and bends up there, c is the bottom of a cup. If it bends down, c is the top of a hill.\nThe First Derivative Test needs the sign of f′ on two sides. When f″ is easy to find, this test needs only one number.",
-      "excerpt": "How to classify a critical point with one value of f″.",
+      "text": "Using the Second Derivative Test to Determine Extrema\nHow the second derivative test classifies critical points.\nIf the graph is flat at c and bends up there, c is the bottom of a cup. If it bends down, c is the top of a hill.\nThe First Derivative Test needs the sign of f′ on two sides. When f″ is easy to find, this test needs only one number.",
+      "excerpt": "How the second derivative test classifies critical points.",
       "route": "/topic/calcab-5-7"
     },
     {
@@ -6411,8 +6411,8 @@
       "code": "5.8",
       "title": "Sketching Graphs of Functions and Their Derivatives",
       "aliases": [],
-      "text": "Sketching Graphs of Functions and Their Derivatives\nHow to go from f′ and f″ to the shape of f, and back.\nThe signs of f′ and f″ give four basic shapes. Put the shapes side by side, and you have a sketch.\nYou can now find where a graph rises, falls, and bends. This topic puts the pieces together, and it also works in reverse.",
-      "excerpt": "How to go from f′ and f″ to the shape of f, and back.",
+      "text": "Sketching Graphs of Functions and Their Derivatives\nHow to sketch the graph of f from f′ and f″, and the graphs of its derivatives from f.\nThe signs of f′ and f″ give four basic shapes. Put the shapes side by side, and you have a sketch.\nYou can now find where a graph rises, falls, and bends. This topic puts the pieces together, and it also works in reverse.",
+      "excerpt": "How to sketch the graph of f from f′ and f″, and the graphs of its derivatives from f.",
       "route": "/topic/calcab-5-8"
     },
     {
@@ -6518,8 +6518,8 @@
       "code": "5.9",
       "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
       "aliases": [],
-      "text": "Connecting a Function, Its First Derivative, and Its Second Derivative\nHow the key features of f, f′, and f″ line up.\nf″ is to f′ exactly what f′ is to f. Learn one set of rules, and use it twice.\nExam questions often show the graph of f′ and ask about f and f″. This topic is practice in moving up and down that chain.",
-      "excerpt": "How the key features of f, f′, and f″ line up.",
+      "text": "Connecting a Function, Its First Derivative, and Its Second Derivative\nHow the key features of f, f′, and f″ are related.\nf″ is to f′ exactly what f′ is to f. Learn one set of rules, and use it twice.\nExam questions often show the graph of f′ and ask about f and f″. This topic is practice in moving up and down that chain.",
+      "excerpt": "How the key features of f, f′, and f″ are related.",
       "route": "/topic/calcab-5-9"
     },
     {
@@ -6609,8 +6609,8 @@
       "code": "5.10",
       "title": "Introduction to Optimization Problems",
       "aliases": [],
-      "text": "Introduction to Optimization Problems\nHow to turn a “greatest” or “least” question into a function of one variable.\nOptimization is the work you already know, finding a maximum or a minimum. The new part is writing the function.\nWhat shape uses the least metal? Which price brings in the most money? Such questions all have the same structure.",
-      "excerpt": "How to turn a “greatest” or “least” question into a function of one variable.",
+      "text": "Introduction to Optimization Problems\nHow to express an optimization problem as a function of one variable.\nOptimization is the work you already know, finding a maximum or a minimum. The new part is writing the function.\nWhat shape uses the least metal? Which price brings in the most money? Such questions all have the same structure.",
+      "excerpt": "How to express an optimization problem as a function of one variable.",
       "route": "/topic/calcab-5-10"
     },
     {
@@ -6732,8 +6732,8 @@
       "code": "5.11",
       "title": "Solving Optimization Problems",
       "aliases": [],
-      "text": "Solving Optimization Problems\nHow to solve an optimization problem, prove the answer, and say what it means.\nA solution has three parts: the critical point, a reason that it is the best one, and a sentence that answers the question.\nThe last topic was about writing the function. This one takes a problem from the first sketch to the final sentence.",
-      "excerpt": "How to solve an optimization problem, prove the answer, and say what it means.",
+      "text": "Solving Optimization Problems\nHow to solve an optimization problem, justify the answer, and interpret it in context.\nA solution has three parts: the critical point, a reason that it is the best one, and a sentence that answers the question.\nThe last topic was about writing the function. This one takes a problem from the first sketch to the final sentence.",
+      "excerpt": "How to solve an optimization problem, justify the answer, and interpret it in context.",
       "route": "/topic/calcab-5-11"
     },
     {
@@ -7007,8 +7007,8 @@
       "courseId": "calcab",
       "unitId": "calcab-6",
       "title": "Integration and Accumulation of Change",
-      "text": "Integration and Accumulation of Change\nAdd up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.\nAP Exam weighting 15–20%",
-      "excerpt": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+      "text": "Integration and Accumulation of Change\nInterpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.\nAP Exam weighting 15–20%",
+      "excerpt": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.",
       "route": "/unit/calcab-6"
     },
     {
@@ -7020,8 +7020,8 @@
       "code": "6.1",
       "title": "Exploring Accumulations of Change",
       "aliases": [],
-      "text": "Exploring Accumulations of Change\nWhy the area under a rate graph tells you how much something changed.\nA derivative turns an amount into a rate. Accumulation goes the other way: the area between a rate graph and the axis is the change in the amount.\nYour phone shows how fast you are walking, and you want to know how far you went. If you know the rate at every moment, you already have enough information.",
-      "excerpt": "Why the area under a rate graph tells you how much something changed.",
+      "text": "Exploring Accumulations of Change\nHow the area under a rate graph represents accumulated change.\nA derivative turns an amount into a rate. Accumulation goes the other way: the area between a rate graph and the axis is the change in the amount.\nYour phone shows how fast you are walking, and you want to know how far you went. If you know the rate at every moment, you already have enough information.",
+      "excerpt": "How the area under a rate graph represents accumulated change.",
       "route": "/topic/calcab-6-1"
     },
     {
@@ -7159,8 +7159,8 @@
       "code": "6.2",
       "title": "Approximating Areas with Riemann Sums",
       "aliases": [],
-      "text": "Approximating Areas with Riemann Sums\nHow to estimate the area under a curve with rectangles and trapezoids.\nCut the region into thin strips, replace each strip with a shape you can measure, and add.\nGeometry handles triangles and rectangles. The region under a curve has a curved top, so there is no simple formula. A good estimate is the first step, and it is all you can get when the data come from a table.",
-      "excerpt": "How to estimate the area under a curve with rectangles and trapezoids.",
+      "text": "Approximating Areas with Riemann Sums\nHow to approximate the area under a curve with Riemann sums and trapezoidal sums.\nCut the region into thin strips, replace each strip with a shape you can measure, and add.\nGeometry handles triangles and rectangles. The region under a curve has a curved top, so there is no simple formula. A good estimate is the first step, and it is all you can get when the data come from a table.",
+      "excerpt": "How to approximate the area under a curve with Riemann sums and trapezoidal sums.",
       "route": "/topic/calcab-6-2"
     },
     {
@@ -7174,7 +7174,7 @@
       "aliases": [],
       "sectionId": "rectangles",
       "heading": "Each rectangle takes its height from the curve.",
-      "text": "Each rectangle takes its height from the curve.\nRiemann sum = width × height, added over every subinterval.\nTo estimate the area under a graph, cut the interval into subintervals. On each one, draw a rectangle. In a left Riemann sum, the height is the value of the function at the left end of the subinterval. In a right sum, it is the value at the right end. In a midpoint sum, it is the value in the middle.\nA left Riemann sum for y = x² on [0, 3]\nThe exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5.\nThe strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height.\nSpeed of a runner (made up for practice)\nt (seconds)\n0\n2\n5\n6\nv(t) (meters per second)\n4\n6\n7\n5\nA right sum uses the widths 2, 3, and 1 and the heights 6, 7, and 5. The estimate is 2 · 6 + 3 · 7 + 1 · 5 = 38 meters.",
+      "text": "Each rectangle takes its height from the curve.\nRiemann sum = width × height, added over every subinterval.\nTo estimate the area under a graph, cut the interval into subintervals. On each one, draw a rectangle. In a left Riemann sum, the height is the value of the function at the left end of the subinterval. In a right sum, it is the value at the right end. In a midpoint sum, it is the value in the middle.\nA left Riemann sum for y = x² on [0, 3]\nThe exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5.\nThe strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height.\nSpeed of a runner (hypothetical data)\nt (seconds)\n0\n2\n5\n6\nv(t) (meters per second)\n4\n6\n7\n5\nA right sum uses the widths 2, 3, and 1 and the heights 6, 7, and 5. The estimate is 2 · 6 + 3 · 7 + 1 · 5 = 38 meters.",
       "excerpt": "Riemann sum = width × height, added over every subinterval.",
       "route": "/topic/calcab-6-2?section=rectangles"
     },
@@ -7345,8 +7345,8 @@
       "code": "6.3",
       "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
       "aliases": [],
-      "text": "Riemann Sums, Summation Notation, and Definite Integral Notation\nHow a sum of thinner and thinner rectangles becomes a definite integral.\nThe definite integral is the number that Riemann sums approach as the widths shrink to 0.\nMore rectangles give a better estimate. A limit is how calculus gets from “better and better” to “exact,” and it worked for slopes in the same way.",
-      "excerpt": "How a sum of thinner and thinner rectangles becomes a definite integral.",
+      "text": "Riemann Sums, Summation Notation, and Definite Integral Notation\nHow the limit of a Riemann sum defines a definite integral.\nThe definite integral is the number that Riemann sums approach as the widths shrink to 0.\nMore rectangles give a better estimate. A limit is how calculus gets from “better and better” to “exact,” and it worked for slopes in the same way.",
+      "excerpt": "How the limit of a Riemann sum defines a definite integral.",
       "route": "/topic/calcab-6-3"
     },
     {
@@ -7547,8 +7547,8 @@
       "code": "6.4",
       "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
       "aliases": [],
-      "text": "The Fundamental Theorem of Calculus and Accumulation Functions\nWhy the derivative of an area function is the function you started with.\nIf g(x) is the area collected under f up to x, then g grows at the rate f(x). So g′ = f.\nDerivatives came from slopes and integrals came from areas. They look unrelated. The Fundamental Theorem of Calculus says that each one undoes the other.",
-      "excerpt": "Why the derivative of an area function is the function you started with.",
+      "text": "The Fundamental Theorem of Calculus and Accumulation Functions\nHow the fundamental theorem of calculus relates accumulation functions to derivatives.\nIf g(x) is the area collected under f up to x, then g grows at the rate f(x). So g′ = f.\nDerivatives came from slopes and integrals came from areas. They look unrelated. The Fundamental Theorem of Calculus says that each one undoes the other.",
+      "excerpt": "How the fundamental theorem of calculus relates accumulation functions to derivatives.",
       "route": "/topic/calcab-6-4"
     },
     {
@@ -7749,8 +7749,8 @@
       "code": "6.5",
       "title": "Interpreting the Behavior of Accumulation Functions Involving Area",
       "aliases": [],
-      "text": "Interpreting the Behavior of Accumulation Functions Involving Area\nHow to describe an area function by looking at the graph of f.\nIf g(x) = ∫[a, x] f(t) dt, then f is the derivative of g. Everything you know about f′ and f from Unit 5 now applies to f and g.\nIn Unit 5 you were given the graph of f′ and asked about f. This is the same skill with new names. The graph you see is a rate, and the question is about the total.",
-      "excerpt": "How to describe an area function by looking at the graph of f.",
+      "text": "Interpreting the Behavior of Accumulation Functions Involving Area\nHow to analyze an accumulation function from the graph of f.\nIf g(x) = ∫[a, x] f(t) dt, then f is the derivative of g. Everything you know about f′ and f from Unit 5 now applies to f and g.\nIn Unit 5 you were given the graph of f′ and asked about f. This is the same skill with new names. The graph you see is a rate, and the question is about the total.",
+      "excerpt": "How to analyze an accumulation function from the graph of f.",
       "route": "/topic/calcab-6-5"
     },
     {
@@ -7919,8 +7919,8 @@
       "code": "6.6",
       "title": "Applying Properties of Definite Integrals",
       "aliases": [],
-      "text": "Applying Properties of Definite Integrals\nHow to find integrals from shapes and from other integrals.\nAn integral is a sum, so it follows the rules of sums. You can split it, scale it, and join it to another one.\nSome integrals never need an antiderivative. If the graph is a triangle or part of a circle, you already know its area. If you are told the value of one integral, you can often find another.",
-      "excerpt": "How to find integrals from shapes and from other integrals.",
+      "text": "Applying Properties of Definite Integrals\nHow to evaluate definite integrals with geometry and the properties of integrals.\nAn integral is a sum, so it follows the rules of sums. You can split it, scale it, and join it to another one.\nSome integrals never need an antiderivative. If the graph is a triangle or part of a circle, you already know its area. If you are told the value of one integral, you can often find another.",
+      "excerpt": "How to evaluate definite integrals with geometry and the properties of integrals.",
       "route": "/topic/calcab-6-6"
     },
     {
@@ -8105,8 +8105,8 @@
       "code": "6.7",
       "title": "The Fundamental Theorem of Calculus and Definite Integrals",
       "aliases": [],
-      "text": "The Fundamental Theorem of Calculus and Definite Integrals\nHow to find an exact integral by subtracting two values of an antiderivative.\nTo add up infinitely many thin strips, find an antiderivative and subtract its values at the two ends.\nRiemann sums took a table and a limit to show that ∫[0, 3] x² dx = 9. With the second part of the Fundamental Theorem, the same answer takes one line.",
-      "excerpt": "How to find an exact integral by subtracting two values of an antiderivative.",
+      "text": "The Fundamental Theorem of Calculus and Definite Integrals\nHow to evaluate a definite integral with an antiderivative.\nTo add up infinitely many thin strips, find an antiderivative and subtract its values at the two ends.\nRiemann sums took a table and a limit to show that ∫[0, 3] x² dx = 9. With the second part of the Fundamental Theorem, the same answer takes one line.",
+      "excerpt": "How to evaluate a definite integral with an antiderivative.",
       "route": "/topic/calcab-6-7"
     },
     {
@@ -8323,8 +8323,8 @@
       "code": "6.8",
       "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
       "aliases": [],
-      "text": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation\nHow to run the derivative rules backward, and why + C is there.\nEvery derivative rule you know is also an antiderivative rule, read from right to left.\nThe Fundamental Theorem needs an antiderivative. You already know dozens of them, because each fact such as “the derivative of tan x is sec² x” can be read in the other direction.",
-      "excerpt": "How to run the derivative rules backward, and why + C is there.",
+      "text": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation\nHow to find antiderivatives by reversing the derivative rules, and why the constant of integration is required.\nEvery derivative rule you know is also an antiderivative rule, read from right to left.\nThe Fundamental Theorem needs an antiderivative. You already know dozens of them, because each fact such as “the derivative of tan x is sec² x” can be read in the other direction.",
+      "excerpt": "How to find antiderivatives by reversing the derivative rules, and why the constant of integration is required.",
       "route": "/topic/calcab-6-8"
     },
     {
@@ -8509,8 +8509,8 @@
       "code": "6.9",
       "title": "Integrating Using Substitution",
       "aliases": [],
-      "text": "Integrating Using Substitution\nHow to undo the chain rule by renaming part of the integrand.\nIf you see a function together with the derivative of its inside, call the inside u. The integral gets simpler.\nThe derivative of sin(x²) is cos(x²) · 2x. So ∫ 2x cos(x²) dx must be sin(x²) + C. Substitution is a way to find that answer without guessing.",
-      "excerpt": "How to undo the chain rule by renaming part of the integrand.",
+      "text": "Integrating Using Substitution\nHow to integrate by substitution, the reverse of the chain rule.\nIf you see a function together with the derivative of its inside, call the inside u. The integral gets simpler.\nThe derivative of sin(x²) is cos(x²) · 2x. So ∫ 2x cos(x²) dx must be sin(x²) + C. Substitution is a way to find that answer without guessing.",
+      "excerpt": "How to integrate by substitution, the reverse of the chain rule.",
       "route": "/topic/calcab-6-9"
     },
     {
@@ -8695,8 +8695,8 @@
       "code": "6.10",
       "title": "Integrating Functions Using Long Division and Completing the Square",
       "aliases": [],
-      "text": "Integrating Functions Using Long Division and Completing the Square\nTwo algebra moves that turn a hard fraction into one you can integrate.\nIf a fraction does not match any rule, change how it is written. Compare the degree of the top with the degree of the bottom to see which move to try.\nYou know how to integrate 1/x and 1/(1 + x²). Many other fractions are one of these in disguise, and algebra takes off the disguise.",
-      "excerpt": "Two algebra moves that turn a hard fraction into one you can integrate.",
+      "text": "Integrating Functions Using Long Division and Completing the Square\nHow to integrate rational functions by long division and by completing the square.\nIf a fraction does not match any rule, change how it is written. Compare the degree of the top with the degree of the bottom to see which move to try.\nYou know how to integrate 1/x and 1/(1 + x²). Many other fractions are one of these in disguise, and algebra takes off the disguise.",
+      "excerpt": "How to integrate rational functions by long division and by completing the square.",
       "route": "/topic/calcab-6-10"
     },
     {
@@ -8881,8 +8881,8 @@
       "code": "6.14",
       "title": "Selecting Techniques for Antidifferentiation",
       "aliases": [],
-      "text": "Selecting Techniques for Antidifferentiation\nA short list of questions to ask before you start an integral.\nOn an exam, nobody tells you which method to use. Spend a few seconds looking at the structure before you write anything.\nIn each earlier topic, you knew which method was coming. Mixed practice feels harder because you have to choose, and that is the skill the exam tests.",
-      "excerpt": "A short list of questions to ask before you start an integral.",
+      "text": "Selecting Techniques for Antidifferentiation\nHow to select an appropriate technique of integration.\nOn an exam, nobody tells you which method to use. Spend a few seconds looking at the structure before you write anything.\nIn each earlier topic, you knew which method was coming. Mixed practice feels harder because you have to choose, and that is the skill the exam tests.",
+      "excerpt": "How to select an appropriate technique of integration.",
       "route": "/topic/calcab-6-14"
     },
     {
@@ -9048,8 +9048,8 @@
       "courseId": "calcab",
       "unitId": "calcab-7",
       "title": "Differential Equations",
-      "text": "Differential Equations\nTurn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.\nAP Exam weighting 5–10%",
-      "excerpt": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+      "text": "Differential Equations\nTranslate statements about rates into differential equations, interpret slope fields, and find particular solutions.\nAP Exam weighting 5–10%",
+      "excerpt": "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
       "route": "/unit/calcab-7"
     },
     {
@@ -9061,8 +9061,8 @@
       "code": "7.1",
       "title": "Modeling Situations with Differential Equations",
       "aliases": [],
-      "text": "Modeling Situations with Differential Equations\nAn equation that does not tell you where something is, but only how it is changing.\nTranslate the sentence one phrase at a time. “The rate of change” is a derivative, “is” is an equal sign, and “proportional to” is a constant times something.\nUntil now, you were given f and asked for f′. In the world, it is often the other way around: we can see how fast something changes, and we want to know the thing itself.",
-      "excerpt": "An equation that does not tell you where something is, but only how it is changing.",
+      "text": "Modeling Situations with Differential Equations\nHow to write a differential equation that models a described relationship.\nTranslate the sentence one phrase at a time. “The rate of change” is a derivative, “is” is an equal sign, and “proportional to” is a constant times something.\nUntil now, you were given f and asked for f′. In the world, it is often the other way around: we can see how fast something changes, and we want to know the thing itself.",
+      "excerpt": "How to write a differential equation that models a described relationship.",
       "route": "/topic/calcab-7-1"
     },
     {
@@ -9215,8 +9215,8 @@
       "code": "7.2",
       "title": "Verifying Solutions for Differential Equations",
       "aliases": [],
-      "text": "Verifying Solutions for Differential Equations\nYou do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree.\nA function is a solution if both sides of the equation come out the same when you put it in.\nChecking comes before solving. It needs nothing but the derivative rules from Units 2 and 3.",
-      "excerpt": "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree.",
+      "text": "Verifying Solutions for Differential Equations\nHow to verify that a function is a solution of a differential equation.\nA function is a solution if both sides of the equation come out the same when you put it in.\nChecking comes before solving. It needs nothing but the derivative rules from Units 2 and 3.",
+      "excerpt": "How to verify that a function is a solution of a differential equation.",
       "route": "/topic/calcab-7-2"
     },
     {
@@ -9369,8 +9369,8 @@
       "code": "7.3",
       "title": "Sketching Slope Fields",
       "aliases": [],
-      "text": "Sketching Slope Fields\nAt each point, draw a short line with the slope that the equation gives. Then step back and look.\nA slope field is a picture of a differential equation. You can draw it without solving anything.\nMany differential equations have no solution that anyone can write down. You can still see what the solutions do.",
-      "excerpt": "At each point, draw a short line with the slope that the equation gives. Then step back and look.",
+      "text": "Sketching Slope Fields\nHow to construct a slope field from a differential equation.\nA slope field is a picture of a differential equation. You can draw it without solving anything.\nMany differential equations have no solution that anyone can write down. You can still see what the solutions do.",
+      "excerpt": "How to construct a slope field from a differential equation.",
       "route": "/topic/calcab-7-3"
     },
     {
@@ -9491,8 +9491,8 @@
       "code": "7.4",
       "title": "Reasoning Using Slope Fields",
       "aliases": [],
-      "text": "Reasoning Using Slope Fields\nDrop a cork in a river and watch where it goes. A slope field is the river.\nA solution curve follows the segments. The initial condition says where it starts.\nThe slope field is drawn. Now you put a point in it and let go.",
-      "excerpt": "Drop a cork in a river and watch where it goes. A slope field is the river.",
+      "text": "Reasoning Using Slope Fields\nHow to use a slope field to describe and sketch solution curves.\nA solution curve follows the segments. The initial condition says where it starts.\nThe slope field is drawn. Now you put a point in it and let go.",
+      "excerpt": "How to use a slope field to describe and sketch solution curves.",
       "route": "/topic/calcab-7-4"
     },
     {
@@ -9660,8 +9660,8 @@
       "code": "7.6",
       "title": "Finding General Solutions Using Separation of Variables",
       "aliases": [],
-      "text": "Finding General Solutions Using Separation of Variables\nPut every y on one side and every x on the other. Then do what Unit 6 taught you, twice.\nIf you can write dy/dx as a function of x times a function of y, you can separate the variables and integrate each side.\nThis is the one method for solving a differential equation that the exam expects of you. It is in the free-response section nearly every year.",
-      "excerpt": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice.",
+      "text": "Finding General Solutions Using Separation of Variables\nHow to find general solutions by separation of variables.\nIf you can write dy/dx as a function of x times a function of y, you can separate the variables and integrate each side.\nThis is the one method for solving a differential equation that the exam expects of you. It is in the free-response section nearly every year.",
+      "excerpt": "How to find general solutions by separation of variables.",
       "route": "/topic/calcab-7-6"
     },
     {
@@ -9798,8 +9798,8 @@
       "code": "7.7",
       "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
       "aliases": [],
-      "text": "Finding Particular Solutions Using Initial Conditions and Separation of Variables\nOne point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends.\nSeparate, integrate, add C, use the point, and solve for y, in that order.\nThis is the whole free-response part in one lesson. It is usually worth about five points.",
-      "excerpt": "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends.",
+      "text": "Finding Particular Solutions Using Initial Conditions and Separation of Variables\nHow an initial condition determines a particular solution and its domain.\nSeparate, integrate, add C, use the point, and solve for y, in that order.\nThis is the whole free-response part in one lesson. It is usually worth about five points.",
+      "excerpt": "How an initial condition determines a particular solution and its domain.",
       "route": "/topic/calcab-7-7"
     },
     {
@@ -9983,8 +9983,8 @@
       "code": "7.8",
       "title": "Exponential Models with Differential Equations",
       "aliases": [],
-      "text": "Exponential Models with Differential Equations\n“The more there is, the faster it grows.” One sentence, one equation, and one function.\nIf the rate of change is proportional to the amount, the amount is y₀e^(kt).\nYou have solved this equation already. It comes up so often that it is worth knowing by heart.",
-      "excerpt": "“The more there is, the faster it grows.” One sentence, one equation, and one function.",
+      "text": "Exponential Models with Differential Equations\nHow to model exponential growth and decay with the differential equation dy/dt = ky.\nIf the rate of change is proportional to the amount, the amount is y₀e^(kt).\nYou have solved this equation already. It comes up so often that it is worth knowing by heart.",
+      "excerpt": "How to model exponential growth and decay with the differential equation dy/dt = ky.",
       "route": "/topic/calcab-7-8"
     },
     {
@@ -10118,8 +10118,8 @@
       "courseId": "calcab",
       "unitId": "calcab-8",
       "title": "Applications of Integration",
-      "text": "Applications of Integration\nUse one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.\nAP Exam weighting 10–15%",
-      "excerpt": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+      "text": "Applications of Integration\nApply definite integrals to average value, distance, area, and the volumes of solids.\nAP Exam weighting 10–15%",
+      "excerpt": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
       "route": "/unit/calcab-8"
     },
     {
@@ -10131,8 +10131,8 @@
       "code": "8.1",
       "title": "Finding the Average Value of a Function on an Interval",
       "aliases": [],
-      "text": "Finding the Average Value of a Function on an Interval\nHow do you average infinitely many numbers? Level out the area.\nThe average value of f on [a, b] is the height of the rectangle that has the same area as the region under f.\nThis unit asks what integrals are good for. The first answer is averages.",
-      "excerpt": "How do you average infinitely many numbers? Level out the area.",
+      "text": "Finding the Average Value of a Function on an Interval\nHow to find the average value of a function on an interval.\nThe average value of f on [a, b] is the height of the rectangle that has the same area as the region under f.\nThis unit asks what integrals are good for. The first answer is averages.",
+      "excerpt": "How to find the average value of a function on an interval.",
       "route": "/topic/calcab-8-1"
     },
     {
@@ -10316,8 +10316,8 @@
       "code": "8.2",
       "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
       "aliases": [],
-      "text": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals\nWalk ten steps forward and ten steps back. Your displacement is zero, and your feet know better.\nIntegrate velocity to get displacement. Integrate speed to get distance.\nIn Unit 4, you went from position to velocity to acceleration by taking derivatives. Now you can go back.",
-      "excerpt": "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better.",
+      "text": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals\nHow to use integrals to find position, displacement, and total distance traveled.\nIntegrate velocity to get displacement. Integrate speed to get distance.\nIn Unit 4, you went from position to velocity to acceleration by taking derivatives. Now you can go back.",
+      "excerpt": "How to use integrals to find position, displacement, and total distance traveled.",
       "route": "/topic/calcab-8-2"
     },
     {
@@ -10501,8 +10501,8 @@
       "code": "8.3",
       "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
       "aliases": [],
-      "text": "Using Accumulation Functions and Definite Integrals in Applied Contexts\nPeople come in, people go out, and you want to know how many are in the room.\nAmount now = amount at the start + ∫ (rate in − rate out).\nThe first free-response question on many exams is one of these. The story changes from year to year, and the calculus does not.",
-      "excerpt": "People come in, people go out, and you want to know how many are in the room.",
+      "text": "Using Accumulation Functions and Definite Integrals in Applied Contexts\nHow to use definite integrals to find accumulated change in applied contexts.\nAmount now = amount at the start + ∫ (rate in − rate out).\nThe first free-response question on many exams is one of these. The story changes from year to year, and the calculus does not.",
+      "excerpt": "How to use definite integrals to find accumulated change in applied contexts.",
       "route": "/topic/calcab-8-3"
     },
     {
@@ -10655,8 +10655,8 @@
       "code": "8.4",
       "title": "Finding the Area Between Curves Expressed as Functions of x",
       "aliases": [],
-      "text": "Finding the Area Between Curves Expressed as Functions of x\nSlice the region into thin strips. Each strip is as tall as the top curve minus the bottom one.\nArea = ∫ (top − bottom) dx, between the places where the curves meet.\nIn Unit 6, the bottom of the region was always the x-axis. Now it can be anything.",
-      "excerpt": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one.",
+      "text": "Finding the Area Between Curves Expressed as Functions of x\nHow to find the area between two curves by integrating with respect to x.\nArea = ∫ (top − bottom) dx, between the places where the curves meet.\nIn Unit 6, the bottom of the region was always the x-axis. Now it can be anything.",
+      "excerpt": "How to find the area between two curves by integrating with respect to x.",
       "route": "/topic/calcab-8-4"
     },
     {
@@ -10777,8 +10777,8 @@
       "code": "8.5",
       "title": "Finding the Area Between Curves Expressed as Functions of y",
       "aliases": [],
-      "text": "Finding the Area Between Curves Expressed as Functions of y\nSome regions are awkward from above and easy from the side. Turn your head.\nArea = ∫ (right − left) dy, with everything written in terms of y.\nThe strips can lie down as well as stand up. This is the same idea with the letters traded.",
-      "excerpt": "Some regions are awkward from above and easy from the side. Turn your head.",
+      "text": "Finding the Area Between Curves Expressed as Functions of y\nHow to find the area between two curves by integrating with respect to y.\nArea = ∫ (right − left) dy, with everything written in terms of y.\nThe strips can lie down as well as stand up. This is the same idea with the letters traded.",
+      "excerpt": "How to find the area between two curves by integrating with respect to y.",
       "route": "/topic/calcab-8-5"
     },
     {
@@ -10899,8 +10899,8 @@
       "code": "8.6",
       "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
       "aliases": [],
-      "text": "Finding the Area Between Curves That Intersect at More Than Two Points\nWhen two curves cross, the top becomes the bottom. If you do not notice, the areas cancel.\nSplit at every crossing, and make every piece positive.\nYou have met this problem before, as total distance. It is the same idea in a new picture.",
-      "excerpt": "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel.",
+      "text": "Finding the Area Between Curves That Intersect at More Than Two Points\nHow to find the total area between curves that intersect at more than two points.\nSplit at every crossing, and make every piece positive.\nYou have met this problem before, as total distance. It is the same idea in a new picture.",
+      "excerpt": "How to find the total area between curves that intersect at more than two points.",
       "route": "/topic/calcab-8-6"
     },
     {
@@ -11037,8 +11037,8 @@
       "code": "8.7",
       "title": "Volumes with Cross Sections: Squares and Rectangles",
       "aliases": [],
-      "text": "Volumes with Cross Sections: Squares and Rectangles\nA loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf.\nVolume = ∫ (area of a cross section) dx.\nYou added up strips to get an area. Now add up slices to get a volume.",
-      "excerpt": "A loaf of bread is a pile of slices. If you know the area of every slice, you know the volume of the loaf.",
+      "text": "Volumes with Cross Sections: Squares and Rectangles\nHow to find the volume of a solid with square or rectangular cross sections.\nVolume = ∫ (area of a cross section) dx.\nYou added up strips to get an area. Now add up slices to get a volume.",
+      "excerpt": "How to find the volume of a solid with square or rectangular cross sections.",
       "route": "/topic/calcab-8-7"
     },
     {
@@ -11191,8 +11191,8 @@
       "code": "8.8",
       "title": "Volumes with Cross Sections: Triangles and Semicircles",
       "aliases": [],
-      "text": "Volumes with Cross Sections: Triangles and Semicircles\nThe same loaf, cut into new shapes. You need three area formulas.\nEvery one of these areas is a constant times s². Find the constant, and the rest is the last lesson.\nNothing about the integral is new. Only A changes.",
-      "excerpt": "The same loaf, cut into new shapes. You need three area formulas.",
+      "text": "Volumes with Cross Sections: Triangles and Semicircles\nHow to find the volume of a solid with triangular or semicircular cross sections.\nEvery one of these areas is a constant times s². Find the constant, and the rest is the last lesson.\nNothing about the integral is new. Only A changes.",
+      "excerpt": "How to find the volume of a solid with triangular or semicircular cross sections.",
       "route": "/topic/calcab-8-8"
     },
     {
@@ -11329,8 +11329,8 @@
       "code": "8.9",
       "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
       "aliases": [],
-      "text": "Volume with Disc Method: Revolving Around the x- or y-Axis\nSpin a region around a line, and it sweeps out a solid. Every slice of the solid is a circle.\nVolume = π ∫ (radius)² dx. The radius is the distance from the axis to the curve.\nThis is slicing again. The slices are circles, so their area is πr².",
-      "excerpt": "Spin a region around a line, and it sweeps out a solid. Every slice of the solid is a circle.",
+      "text": "Volume with Disc Method: Revolving Around the x- or y-Axis\nHow to find the volume of a solid of revolution with the disc method.\nVolume = π ∫ (radius)² dx. The radius is the distance from the axis to the curve.\nThis is slicing again. The slices are circles, so their area is πr².",
+      "excerpt": "How to find the volume of a solid of revolution with the disc method.",
       "route": "/topic/calcab-8-9"
     },
     {
@@ -11451,8 +11451,8 @@
       "code": "8.10",
       "title": "Volume with Disc Method: Revolving Around Other Axes",
       "aliases": [],
-      "text": "Volume with Disc Method: Revolving Around Other Axes\nMove the axis, and only one thing changes: how far away the curve is.\nThe radius is a distance. Subtract the smaller number from the larger one.\nDiscs work when the region touches the axis all the way along, whatever line the axis is.",
-      "excerpt": "Move the axis, and only one thing changes: how far away the curve is.",
+      "text": "Volume with Disc Method: Revolving Around Other Axes\nHow to apply the disc method to revolution about lines other than the axes.\nThe radius is a distance. Subtract the smaller number from the larger one.\nDiscs work when the region touches the axis all the way along, whatever line the axis is.",
+      "excerpt": "How to apply the disc method to revolution about lines other than the axes.",
       "route": "/topic/calcab-8-10"
     },
     {
@@ -11573,8 +11573,8 @@
       "code": "8.11",
       "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
       "aliases": [],
-      "text": "Volume with Washer Method: Revolving Around the x- or y-Axis\nWhen there is a gap between the region and the axis, every slice has a hole in it.\nVolume = π ∫ (R² − r²) dx: the big circle minus the hole.\nA washer is a disc with a smaller disc taken out of its middle.",
-      "excerpt": "When there is a gap between the region and the axis, every slice has a hole in it.",
+      "text": "Volume with Washer Method: Revolving Around the x- or y-Axis\nHow to find the volume of a solid of revolution with the washer method.\nVolume = π ∫ (R² − r²) dx: the big circle minus the hole.\nA washer is a disc with a smaller disc taken out of its middle.",
+      "excerpt": "How to find the volume of a solid of revolution with the washer method.",
       "route": "/topic/calcab-8-11"
     },
     {
@@ -11711,8 +11711,8 @@
       "code": "8.12",
       "title": "Volume with Washer Method: Revolving Around Other Axes",
       "aliases": [],
-      "text": "Volume with Washer Method: Revolving Around Other Axes\nTwo curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it.\nFind both distances from the axis. The larger one is R, even if it belongs to the lower curve.\nPut together 8.10, where the axis moved, and 8.11, where there was a hole.",
-      "excerpt": "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it.",
+      "text": "Volume with Washer Method: Revolving Around Other Axes\nHow to apply the washer method to revolution about lines other than the axes.\nFind both distances from the axis. The larger one is R, even if it belongs to the lower curve.\nPut together 8.10, where the axis moved, and 8.11, where there was a hole.",
+      "excerpt": "How to apply the washer method to revolution about lines other than the axes.",
       "route": "/topic/calcab-8-12"
     },
     {

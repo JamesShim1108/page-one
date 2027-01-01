@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -217,7 +217,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel."
+    "summary": "How to find the total area between curves that intersect at more than two points."
   },
   "framework": null,
-  "contentRevision": "2d6e72f6cd9a0554",
+  "contentRevision": "3ac0c90063a2d0e3",
   "questions": [
     {
       "id": "calcab-8-6-q01",
@@ -259,7 +259,7 @@
       "concept": "crossings",
       "difficulty": "easy",
       "skill": "procedures",
-      "prompt": "Two curves cross at x = 1, x = 3, and x = 6. At least how many integrals of the form ∫ (top − bottom) dx do you need for the whole area between them from 1 to 6?",
+      "prompt": "Two curves cross at x = 1, x = 3, and x = 6. What is the minimum number of integrals of the form ∫ (top − bottom) dx needed to calculate the total area between them from 1 to 6?",
       "choices": [
         "1",
         "2",
@@ -301,7 +301,7 @@
       "choiceExplanations": [
         "The positive and negative parts would cancel first.",
         "The parts would cancel where g is on top.",
-        "The absolute value has to be taken of the difference.",
+        "The absolute value must be taken of the difference.",
         "|f(x) − g(x)| is the distance between the graphs, whichever one is on top."
       ],
       "nearMissIndex": 2,
@@ -390,7 +390,7 @@
       "explanation": "f is on top in the first region, which adds 5. g is on top in the second, which subtracts 2.",
       "choiceExplanations": [
         "This is the total area.",
-        "The second region counts too.",
+        "The second region counts as well.",
         "f is on top in the larger region, so the result is positive.",
         "f is on top in the first region, which adds 5. g is on top in the second, which subtracts 2."
       ],
@@ -540,7 +540,7 @@
         "The area is 0 only if the graphs are the same."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "How can something that is not zero add up to zero?",
+      "distinguisher": "How can something that is not zero sum to zero?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

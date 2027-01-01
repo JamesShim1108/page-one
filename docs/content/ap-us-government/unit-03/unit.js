@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 13–18%",
   status: "ready",
   description:
-    "What the government may not do to you, what it must do for everyone, and the cases that drew the lines.",
+    "Examine the protections that limit government, the guarantee of equal protection, and the cases that defined both.",
   quizzes: [
     {
       id: "gov-3-practice",

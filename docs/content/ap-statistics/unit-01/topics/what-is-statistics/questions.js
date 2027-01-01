@@ -12,20 +12,23 @@ export const bank = build("1.1", [
       ["The height of an oak tree", "This is what was measured."],
       [
         "All of the trees in the park, of every kind",
-        "The study is about oak trees only.",
+        "The study concerns oak trees only.",
       ],
     ],
     "A",
     "The sample is the part of the population that gives you data.",
-    "Ask which trees the ranger really measured.",
+    "Determine which trees the ranger actually measured.",
   ),
   question(
     "population-and-sample",
     2,
     "easy",
-    "Why do people usually study a sample instead of the whole population?",
+    "Why do people usually study a sample instead of the entire population?",
     [
-      ["The population may be too large, or it may be too hard to measure it all.", null],
+      [
+        "The population may be too large, or it may be too difficult to measure it all.",
+        null,
+      ],
       [
         "A sample always gives exactly the same result as the population.",
         "A sample gives an estimate, and it can differ.",
@@ -41,7 +44,7 @@ export const bank = build("1.1", [
     ],
     "B",
     "Measuring everyone can cost too much, take too long, or destroy what is measured.",
-    "A sample is useful because it is practical and not because it is perfect.",
+    "A sample is useful because it is practical rather than because it is perfect.",
   ),
   question(
     "good-questions",
@@ -53,32 +56,32 @@ export const bank = build("1.1", [
         "What is the capital of Texas, and where is it on a map?",
         "This has one answer that you can look up.",
       ],
-      ["Is 91 a prime number?", "This is settled by mathematics and not by data."],
+      ["Is 91 a prime number?", "This is settled by mathematics rather than by data."],
       ["When does the next bus leave?", "This has one answer on a schedule."],
       ["How far do students at this school travel to class?", null],
     ],
     "C",
     "Distances vary from student to student, and you could collect them.",
-    "Look for a question whose answers would differ from one person to the next.",
+    "Identify a question whose answers would differ from one person to the next.",
   ),
   question(
     "context",
     4,
     "medium",
-    "A sample of 80 bus riders in a city waited an average of 11 minutes. Which conclusion is best stated in context?",
+    "A sample of 80 bus riders in a city waited an average of 11 minutes. Which of the following conclusions is best stated in context?",
     [
       [
         "The average was 11.",
         "This does not name the group, the variable, or the units.",
       ],
       [
-        "Every bus rider in the whole city waits for exactly 11 minutes.",
+        "Every bus rider in the entire city waits for exactly 11 minutes.",
         "An average does not describe each person.",
       ],
       ["The 80 riders waited an average of 11 minutes for a bus.", null],
       [
         "The sample proves that the buses are late.",
-        "Nothing here says when the buses were due.",
+        "The information provided does not indicate when the buses were due.",
       ],
     ],
     "A",
@@ -91,7 +94,7 @@ export const bank = build("1.1", [
     "medium",
     "A student wants to study screen time. Which change most improves the question “Do kids use screens too much?”",
     [
-      ["Is it bad that kids use screens so much?", "This still asks for an opinion."],
+      ["Is it bad that children use screens so much?", "This still asks for an opinion."],
       ["How many hours a day do our seventh graders use a phone?", null],
       ["Why are screens so popular?", "This does not say what to measure."],
       [
@@ -116,7 +119,7 @@ export const bank = build("1.1", [
       ],
       [
         "She should not have collected any data about colds.",
-        "Collecting it is fine. The trouble is how she used it.",
+        "Collecting it is acceptable. The trouble is how she used it.",
       ],
       [
         "She should have kept searching for a second result.",
@@ -124,14 +127,14 @@ export const bank = build("1.1", [
       ],
     ],
     "C",
-    "With enough searching, some difference will appear by chance. The question has to come first.",
-    "Ask what was decided before the data and what was decided after.",
+    "With enough searching, some difference will appear by chance. The question must come first.",
+    "Determine what was decided before the data and what was decided after.",
   ),
   question(
     "population-and-sample",
     2,
     "hard",
-    "A company wants to know how long its light bulbs last. It lights 100 bulbs until they burn out. Why would a study of the whole population make no sense here?",
+    "A company wants to know how long its light bulbs last. It lights 100 bulbs until they burn out. Why would a study of the entire population make no sense here?",
     [
       [
         "The bulbs would all last for the same time.",
@@ -148,14 +151,14 @@ export const bank = build("1.1", [
       ["Testing every bulb would leave none to sell.", null],
     ],
     "B",
-    "The test destroys the bulb, so the company has to learn from a sample.",
-    "Think about what happens to a bulb once it has been tested.",
+    "The test destroys the bulb, so the company must learn from a sample.",
+    "Consider what happens to a bulb once it has been tested.",
   ),
   question(
     "population-and-sample",
     2,
     "hard",
-    "A school newspaper asks 50 students from the honors classes how much homework they do. The article says, “Students at our school do 3 hours a night.” What is wrong with this claim?",
+    "A school newspaper surveys 50 students from the honors classes about how much homework they complete. The article says, “Students at our school do 3 hours a night.” What is the error in this claim?",
     [
       [
         "Fifty students are not enough to calculate an average.",
@@ -172,7 +175,7 @@ export const bank = build("1.1", [
       ],
     ],
     "A",
-    "Students in honors classes may have more homework than other students, so the sample does not stand for the whole school.",
+    "Students in honors classes may have more homework than other students, so the sample does not stand for the entire school.",
     "Compare the group that was asked with the group in the claim.",
   ),
 ]);

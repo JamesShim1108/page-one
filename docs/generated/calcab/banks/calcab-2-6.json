@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcab-2-practice",
@@ -273,7 +273,7 @@
       "choiceExplanations": [
         "The exponent 1/2 must also decrease to −1/2.",
         "The factor 1/2 is missing.",
-        "The coefficient 6 stays in the product.",
+        "The coefficient 6 remains in the product.",
         "f(x) = 6x^(1/2), so f′(x) = 6 · (1/2)x^(−1/2) = 3/√x."
       ],
       "nearMissIndex": 1,
@@ -391,13 +391,13 @@
       "correctAnswer": 3,
       "explanation": "y(1) = 5 and y′(1) = 6 − 2 = 4. In point-slope form, the line is y − 5 = 4(x − 1).",
       "choiceExplanations": [
-        "5 is the height at x = 1 and not the y-intercept, which is 1.",
+        "5 is the height at x = 1 rather than the y-intercept, which is 1.",
         "This line passes through (1, 5), but its slope should be 4.",
-        "The slope is 6 − 2 = 4. The −x² term was left out.",
+        "The slope is 6 − 2 = 4. The −x² term was omitted.",
         "y(1) = 5 and y′(1) = 6 − 2 = 4. In point-slope form, the line is y − 5 = 4(x − 1)."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Start from point-slope form, so that the point goes in the right place.",
+      "distinguisher": "Start from point-slope form, so that the point is substituted correctly.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -457,7 +457,7 @@
         "The sum is 5, but f′(1) would be 7."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Both conditions have to hold. Check the slope as well as the height.",
+      "distinguisher": "Both conditions must hold. Check the slope as well as the height.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -28,7 +28,7 @@ export const lesson = build("2.6", {
           "The variation comes first. The insecticide does not create the gene. It changes which insects survive.",
         ),
         graph(
-          "Share of insects that are resistant (invented data for practice)",
+          "Share of insects that are resistant (hypothetical data)",
           "An S-shaped curve. The share is near 2% at first, rises steeply between generations 5 and 12, and levels off near 98%.",
           [0, 20],
           [0, 100],

@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
   summary:
-    "What happens to bonds and to forces between particles in each kind of change.",
+    "How bonds and intermolecular forces are affected in chemical and physical changes.",
   minutes: 8,
   learningGoals: [
     "4.4.A Explain the relationship between macroscopic characteristics and bond interactions for chemical and physical processes.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 8–10%",
   status: "ready",
   description:
-    "Learn the tools of the course: maps, data, scale, and regions, and the words that link people to places.",
+    "Study the foundations of the course: maps, geographic data, scale, regions, and the concepts that link people to places.",
   quizzes: [
     {
       id: "hug-1-practice",

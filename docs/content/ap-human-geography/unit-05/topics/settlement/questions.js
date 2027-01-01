@@ -18,7 +18,7 @@ export const bank = build("5.2", [
       ["Dispersed", "Here, houses would be far apart."],
       ["Clustered", null],
       ["Linear", "Here, houses would be in a line."],
-      ["Township", "This is a way to divide land and not a pattern of houses."],
+      ["Township", "This is a way to divide land rather than a pattern of houses."],
     ],
     "A",
     "People live near one another and walk out to their fields. This is common in Europe and much of Asia.",
@@ -28,7 +28,7 @@ export const bank = build("5.2", [
     "patterns",
     1,
     "easy",
-    "Where would you most likely find a linear settlement?",
+    "Where is a linear settlement most likely to be found?",
     [
       ["On a wide plain with one farm per square mile", "This would be dispersed."],
       ["Around the walls of an old castle", "This would be clustered."],
@@ -52,7 +52,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "It covers much of the United States west of the original colonies. Each township is 6 miles on a side.",
-    "Think of the view from an airplane over Iowa.",
+    "Consider the view from an airplane over Iowa.",
   ),
   question(
     "surveys",
@@ -65,7 +65,7 @@ export const bank = build("5.2", [
       ["Metes and bounds", null],
       [
         "Dispersed settlement",
-        "This describes where houses are and not how land is divided.",
+        "This describes where houses are rather than how land is divided.",
       ],
     ],
     "A",
@@ -102,7 +102,7 @@ export const bank = build("5.2", [
       ["A government surveyed it before it was sold", null],
       ["It has been farmed for thousands of years", "Older land is seldom so regular."],
       [
-        "French colonists settled it along a river",
+        "French colonists settled it along a major river",
         "This would leave long, narrow lots.",
       ],
     ],
@@ -117,13 +117,13 @@ export const bank = build("5.2", [
     "What is one disadvantage of a dispersed settlement compared with a clustered one?",
     [
       [
-        "Farmers have to walk far to reach their fields",
+        "Farmers must walk far to reach their fields",
         "They live on their land, so this is not a problem.",
       ],
-      ["Farms have to be much smaller than in a village", "They are usually larger."],
+      ["Farms must be much smaller than in a village", "They are usually larger."],
       ["Schools and other services are harder to reach", null],
       [
-        "Fields have to be shared by the whole village",
+        "Fields must be shared by the entire village",
         "This is more common with a clustered settlement.",
       ],
     ],

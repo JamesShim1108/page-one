@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 42–49% with Units 1 and 4",
   status: "ready",
   description:
-    "Read Joyce, Hawthorne, Crane, and Gilman. Find the moment when someone sees, hear a crowd think, and follow one image as it comes back.",
+    "Read Joyce, Hawthorne, Crane, and Gilman. Identify epiphanies, analyze collective perspectives, and trace recurring images.",
   quizzes: [
     {
       id: "lit-7-practice",

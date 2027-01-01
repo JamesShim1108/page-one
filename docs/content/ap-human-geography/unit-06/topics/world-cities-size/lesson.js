@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.2", {
   summary:
-    "In 1950, most of the largest cities were in rich countries. Look at a list today, and you will be in Asia, Africa, and Latin America.",
+    "How urbanization is changing cities around the world, including the growth of megacities.",
   minutes: 7,
   learningGoals: [
     "PSO-6.A Explain the processes that initiate and drive urbanization and suburbanization.",

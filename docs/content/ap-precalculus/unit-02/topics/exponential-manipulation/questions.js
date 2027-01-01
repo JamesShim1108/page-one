@@ -56,7 +56,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-4"],
       choiceExplanations: [
         "60.75 = 81(3/4) multiplies by the exponent.",
-        "243 = 3⁵ uses the wrong power.",
+        "243 = 3⁵ uses the incorrect power.",
         "9 is 81^(1/2), the square root.",
         "The fourth root of 81 is 3, and 3³ = 27.",
       ],
@@ -78,11 +78,11 @@ export const bank = {
       choiceExplanations: [
         "There is no subtracted 1 in the rewritten form.",
         "1/4 = 4⁻¹, and the power property gives 4^(−(x − 1)) = 4^(1 − x).",
-        "The negative sign must apply to the whole exponent x − 1, giving 1 − x.",
+        "The negative sign must apply to the entire exponent x − 1, giving 1 − x.",
         "A negative exponent gives a reciprocal, not a negative number.",
       ],
       nearMissIndex: 2,
-      distinguisher: "Negate the whole exponent: −(x − 1) = 1 − x.",
+      distinguisher: "Negate the entire exponent: −(x − 1) = 1 − x.",
     },
     {
       id: "precalculus-2-4-q05",
@@ -185,7 +185,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-4"],
       choiceExplanations: [
         "The power property raises the base to a power; it does not multiply the base.",
-        "The answer 2 is right, but the reason is 4^(1/2) = 2, not 4/2 = 2. For 9^(x/2), 9/2 would give the wrong base.",
+        "The answer 2 is correct, but the reason is 4^(1/2) = 2, not 4/2 = 2. For 9^(x/2), 9/2 would give the incorrect base.",
         "(4^(1/2))ˣ = 2ˣ.",
         "16 = 4² corresponds to 4^(2x), a horizontal dilation by a factor of 1/2.",
       ],

@@ -75,7 +75,7 @@ export const bank = build("1.3", [
     "medium",
     "How far does the toy car travel from t = 0 to t = 8 s?",
     [
-      ["48 m", "This is 6 × 8, as if it moved at 6 m/s the whole time."],
+      ["48 m", "This is 6 × 8, as if it moved at 6 m/s the entire time."],
       ["18 m", "This is only the part with the steady velocity."],
       ["24 m", "This uses an average of 3 m/s, but the velocity is 6 m/s for 3 s."],
       ["33 m", null],
@@ -114,12 +114,12 @@ export const bank = build("1.3", [
     "equations",
     2,
     "medium",
-    "A car brakes from 24 m/s to a stop over 48 m, with constant acceleration. What is the size of the acceleration?",
+    "A car brakes from 24 m/s to a stop over 48 m, with constant acceleration. What is the magnitude of the acceleration?",
     [
       ["0.50 m/s²", "This divides the velocity by the distance."],
-      ["12 m/s²", "Do not leave out the 2 in v² = v₀² + 2aΔx."],
+      ["12 m/s²", "Do not omit the 2 in v² = v₀² + 2aΔx."],
       ["6.0 m/s²", null],
-      ["2.0 m/s²", "48 ÷ 24 is the time that the trip would take at a steady 24 m/s."],
+      ["2.0 m/s²", "48 ÷ 24 is the time that the trip would take at a constant 24 m/s."],
     ],
     "D",
     "Time is not given, so use v² = v₀² + 2aΔx: 0 = 576 + 2a(48), and a = −6.0 m/s².",
@@ -150,7 +150,7 @@ export const bank = build("1.3", [
     "dots",
     3,
     "easy",
-    "A motion diagram marks the position of a cart once every second. From left to right, the gaps between the dots get smaller and smaller. The cart moves to the right. What can you conclude?",
+    "A motion diagram marks the position of a cart once every second. From left to right, the gaps between the dots become smaller and smaller. The cart moves to the right. What can be concluded?",
     [
       ["It moves at a constant velocity.", "Then the gaps would all be equal."],
       ["It slows down.", null],
@@ -165,7 +165,7 @@ export const bank = build("1.3", [
     "equations",
     3,
     "medium",
-    "For which motion can you use v = v₀ + at for the whole trip?",
+    "For which motion can v = v₀ + at be applied to the entire trip?",
     [
       [
         "A car whose acceleration rises steadily from 0 to 4 m/s²",

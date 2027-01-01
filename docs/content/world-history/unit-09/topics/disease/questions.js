@@ -117,7 +117,8 @@ export const bank = {
       concept: "epidemics",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about disease after 1900 is most defensible?",
+      prompt:
+        "Which of the following claims about disease after 1900 is most defensible?",
       choices: [
         "Medicine ended the threat of new epidemics by 1980",
         "Medical advances were real but unevenly shared",
@@ -284,7 +285,8 @@ export const bank = {
       concept: "medical-advances",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "The passage best supports which claim about medicine after 1900?",
+      prompt:
+        "The passage best supports which of the following claims about medicine after 1900?",
       choices: [
         "It eliminated all infectious diseases by 1980",
         "It won major victories but did not end disease",

@@ -13,7 +13,7 @@ export const bank = build("5.1", [
     "check-conditions",
     3,
     "easy",
-    "Which conditions let you apply the Mean Value Theorem to f on [a, b]?",
+    "Which conditions justify applying the Mean Value Theorem to f on [a, b]?",
     [
       [
         "f is continuous on [a, b] and f(a) = f(b).",
@@ -21,7 +21,7 @@ export const bank = build("5.1", [
       ],
       [
         "f is differentiable at a and at b.",
-        "The theorem needs a derivative between the endpoints and not at them.",
+        "The theorem needs a derivative between the endpoints rather than at them.",
       ],
       ["f is continuous on [a, b] and differentiable on (a, b).", null],
       [
@@ -85,7 +85,7 @@ export const bank = build("5.1", [
     ],
     "B",
     "The graph has a corner at x = 2, which is inside the interval, so f′(2) does not exist.",
-    "A corner breaks differentiability and not continuity.",
+    "A corner breaks differentiability rather than continuity.",
   ),
   question(
     "the-theorem",
@@ -106,7 +106,7 @@ export const bank = build("5.1", [
     "the-theorem",
     3,
     "medium",
-    "The depth D(t) of water in a tank is a differentiable function. Based on the table, which statement must be true?",
+    "The depth D(t) of water in a tank is a differentiable function. Based on the table, which of the following statements must be true?",
     [
       ["D′(t) = −1 for some t between 3 and 8.", null],
       [
@@ -134,7 +134,7 @@ export const bank = build("5.1", [
     "A truck enters a toll road at 1:00 and leaves it 130 miles later at 3:00. Its position is a differentiable function of time. What does the Mean Value Theorem show?",
     [
       [
-        "The truck traveled at 65 miles per hour for the whole trip.",
+        "The truck traveled at 65 miles per hour for the entire trip.",
         "Only the average is known to be 65.",
       ],
       ["The truck’s speed was exactly 65 miles per hour at some moment.", null],
@@ -144,7 +144,7 @@ export const bank = build("5.1", [
       ],
       [
         "The truck was going exactly 65 miles per hour at 2:00.",
-        "The theorem does not say when the moment happens.",
+        "The theorem does not say when the moment occurs.",
       ],
     ],
     "D",
@@ -159,11 +159,11 @@ export const bank = build("5.1", [
     [
       ["15", "This is the greatest possible change. Add it to f(0)."],
       ["7", "This adds 5 once, but x increases by 3."],
-      ["5", "This is a bound on f′ and not on f."],
+      ["5", "This is a bound on f′ rather than on f."],
       ["17", null],
     ],
     "A",
-    "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. So f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it.",
+    "By the Mean Value Theorem, (f(3) − 2)/3 = f′(c) ≤ 5. Therefore, f(3) ≤ 2 + 15 = 17, and f(x) = 5x + 2 reaches it.",
     "Start from f(0) = 2, and then add the greatest change, 3 · 5.",
   ),
 ]);

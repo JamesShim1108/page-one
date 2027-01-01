@@ -17,7 +17,7 @@ export const bank = build("1.5", [
     "costs",
     1,
     "easy",
-    "Which of these is an implicit cost of going to college for a year?",
+    "Which of the following is an implicit cost of going to college for a year?",
     [
       ["Tuition", "This is paid in money."],
       ["Wages from a job that you turned down", null],
@@ -32,7 +32,7 @@ export const bank = build("1.5", [
     "choose",
     1,
     "easy",
-    "A choice cannot be divided into small steps. How should you decide?",
+    "A decision cannot be divided into small increments. How should it be made?",
     [
       [
         "Take the option with the largest total benefit.",
@@ -80,10 +80,10 @@ export const bank = build("1.5", [
     "medium",
     "Ida runs a bookshop in a building that she owns. She could rent it to someone else for $24,000 a year. Her bills are $60,000 a year. What does the shop cost her in a year?",
     [
-      ["$24,000", "This leaves out the bills."],
+      ["$24,000", "This omits the bills."],
       ["$36,000", "Do not subtract the rent. She gives it up."],
       ["$84,000", null],
-      ["$60,000", "This leaves out the rent that she could have."],
+      ["$60,000", "This omits the rent that she could have."],
     ],
     "D",
     "The explicit costs, $60,000, and the implicit cost, $24,000, are both given up.",
@@ -93,7 +93,7 @@ export const bank = build("1.5", [
     "count",
     3,
     "medium",
-    "Kai wants to spend an evening at a concert. Which amount should he leave out when he works out the cost?",
+    "Kai wants to spend an evening at a concert. Which amount should he omit when he works out the cost?",
     [
       ["The $25 fare for a taxi to the concert hall", "He pays it only if he goes."],
       [
@@ -105,22 +105,22 @@ export const bank = build("1.5", [
     ],
     "B",
     "He owes the bill either way, so it does not affect the choice.",
-    "Which one stays the same if he stays home?",
+    "Which one remains the same if he stays home?",
   ),
   question(
     "costs",
     3,
     "medium",
-    "A friend offers you a free ticket to a game. You would have worked that evening for $80. The bus costs $6. What is the opportunity cost of going?",
+    "Lee is offered a free ticket to a game but would otherwise have earned $80 by working that evening. The bus costs $6. What is the opportunity cost of going?",
     [
       ["$0", "The ticket is free, but the evening is not."],
       ["$86", null],
-      ["$80", "This leaves out the bus."],
-      ["$6", "This leaves out the pay."],
+      ["$80", "This omits the bus."],
+      ["$6", "This omits the pay."],
     ],
     "A",
-    "You give up $80 of pay and $6 for the bus.",
-    "List everything that changes if you go.",
+    "Lee gives up $80 of pay and $6 for the bus.",
+    "List everything that changes if Lee goes.",
   ),
   question(
     "choose",
@@ -147,7 +147,7 @@ export const bank = build("1.5", [
     "count",
     1,
     "hard",
-    "A student writes: “Lunch costs $12 at the museum, so the visit costs me the $20 ticket plus $12.” At home, she would eat a lunch that costs $5. What is wrong?",
+    "A student writes: “Lunch costs $12 at the museum, so the visit costs me the $20 ticket plus $12.” At home, she would eat a lunch that costs $5. What is the error?",
     [
       ["Only the additional $7 for lunch is caused by the visit.", null],
       [

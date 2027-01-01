@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Aquatic and Terrestrial Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+    "description": "Trace pollutants through water, soil, food chains, and human populations, and interpret dose-response curves.",
     "quizzes": [
       {
         "id": "apes-8-practice",
@@ -247,7 +247,7 @@
       "title": "Sources of Pollution",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "You can point at a pipe. You cannot point at a thousand lawns."
+      "summary": "How to distinguish point sources of pollution from nonpoint sources."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Lethal Dose 50% (LD₅₀)",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "The dose makes the poison. LD50 is a way to put a number on it."
+    "summary": "How to define and use LD50 to compare the toxicity of substances."
   },
   "framework": null,
-  "contentRevision": "fab9717656181724",
+  "contentRevision": "bb04b5768665cc33",
   "questions": [
     {
       "id": "apes-8-12-q01",
@@ -301,7 +301,7 @@
       "choiceExplanations": [
         "At the LD₅₀, half of the group dies.",
         "LD stands for lethal dose.",
-        "The number is a percent and not a time.",
+        "The number is a percent rather than a time.",
         "The number does not refer to mass."
       ],
       "nearMissIndex": 2,
@@ -497,18 +497,18 @@
       "skill": "concept-explanation",
       "prompt": "Why is LD₅₀ given per kilogram of body mass?",
       "choices": [
-        "Heavy animals never die from any kind of poison.",
+        "Heavy animals never die from any type of poison.",
         "Larger animals can stand larger doses.",
         "Poison is sold by the kilogram.",
         "Rats are always weighed in kilograms."
       ],
       "correctAnswer": 1,
-      "explanation": "Dividing by mass lets scientists compare animals of different sizes.",
+      "explanation": "Dividing by mass allows scientists to compare animals of different sizes.",
       "choiceExplanations": [
         "They can, at a higher dose.",
-        "Dividing by mass lets scientists compare animals of different sizes.",
+        "Dividing by mass allows scientists to compare animals of different sizes.",
         "This is not the reason either.",
-        "The unit of the scale does not matter here."
+        "The unit of the scale is not relevant here."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Would the same pill affect a mouse and a horse in the same way?",

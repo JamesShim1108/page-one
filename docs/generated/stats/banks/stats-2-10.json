@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -260,10 +260,10 @@
     "title": "The Binomial Distribution",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Count the successes in a fixed number of tries, and one formula does the rest."
+    "summary": "How to calculate probabilities, the mean, and the standard deviation for a binomial distribution."
   },
   "framework": null,
-  "contentRevision": "bf5a2e77176f4454",
+  "contentRevision": "a48b3eb40578e0ab",
   "questions": [
     {
       "id": "stats-2-10-q01",
@@ -312,7 +312,7 @@
       "explanation": "μ = np = 50(0.2) = 10.",
       "choiceExplanations": [
         "μ = np = 50(0.2) = 10.",
-        "This is np(1 − p). Leave out the last factor for the mean.",
+        "This is np(1 − p). Omit the last factor for the mean.",
         "This is the standard deviation.",
         "This would be the mean if p were 0.5."
       ],
@@ -403,7 +403,7 @@
       "choiceExplanations": [
         "μ = 400(0.1) = 40, and σ = √(400 · 0.1 · 0.9) = √36 = 6.",
         "This is the variance.",
-        "This leaves out the factor 1 − p.",
+        "This omits the factor 1 − p.",
         "The mean is np, which is 10% of 400."
       ],
       "nearMissIndex": 2,
@@ -434,10 +434,10 @@
         "The number made changes from set to set.",
         "This chance is only about 0.20.",
         "A mean describes the long run.",
-        "The 75% is for each try and not for sets."
+        "The 75% is for each try rather than for sets."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for an average over many sets.",
+      "distinguisher": "Identify an average over many sets.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -463,7 +463,7 @@
       "choiceExplanations": [
         "This is only one of the four checks.",
         "This is only one of the four checks.",
-        "The value of p does not matter here.",
+        "The value of p is not relevant here.",
         "The choices are made without replacement from a small group, so they are not independent."
       ],
       "nearMissIndex": 2,
@@ -481,7 +481,7 @@
       "concept": "formula",
       "difficulty": "hard",
       "skill": "analyze-data",
-      "prompt": "A machine makes 5% of its parts badly, independently. What is the probability that a box of 20 has at least 2 bad parts?",
+      "prompt": "Each part that a machine produces has a 5% chance of being defective, independently of the others. What is the probability that a box of 20 contains at least 2 defective parts?",
       "choices": [
         "0.189",
         "0.264",

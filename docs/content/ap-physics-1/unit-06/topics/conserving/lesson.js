@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary: "Pull your arms in on a spinning chair, and you speed up. Nobody pushed you.",
+  summary: "How to apply conservation of angular momentum.",
   minutes: 9,
   learningGoals: [
     "6.4.A Use the conservation of angular momentum to describe a system.",

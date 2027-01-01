@@ -22,19 +22,19 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "The Taliban had refused to hand over Osama bin Laden.",
-    "The Kuwait choice is close because it was the cause of an earlier war in the region, but against another country.",
+    "The “Kuwait” choice is plausible because it was the cause of an earlier war in the region, but against another country.",
   ),
   mc(
     "q02",
     "war-on-terror",
     "1.B",
-    "The main reason that the Bush administration gave for the invasion of Iraq in 2003 was that Iraq",
+    "The primary reason that the Bush administration gave for the invasion of Iraq in 2003 was that Iraq",
     3,
     "was hiding weapons of mass destruction",
     [
       [
         "had attacked Israel that year",
-        "Iraq had fired missiles at Israel in 1991 and not in 2003.",
+        "Iraq had fired missiles at Israel in 1991 rather than in 2003.",
       ],
       [
         "had carried out the attacks of September 11 by itself",
@@ -46,7 +46,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "No such weapons were found after the invasion.",
-    "The September 11 choice is close because officials did suggest links between Iraq and Al Qaeda, but Iraq had not carried out the attacks.",
+    "The “September 11” choice is plausible because officials did suggest links between Iraq and Al Qaeda, but Iraq had not carried out the attacks.",
   ),
   mc(
     "q03",
@@ -64,7 +64,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "Both asked how much freedom should be given up for safety.",
-    "The Highway choice is close because defense was one of its aims, but it did not raise questions about rights.",
+    "The “Highway” choice is plausible because defense was one of its aims, but it did not raise questions about rights.",
     { r: "continuity", kc: ["KC-9.3.II.B"] },
   ),
   mc(
@@ -89,7 +89,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "The Supreme Court ruled that prisoners there had some rights to challenge their detention.",
-    "The airports choice is close because it is about security and individuals, but it is a much smaller limit.",
+    "The “airports” choice is plausible because it is about security and individuals, but it is a much smaller limit.",
     { kc: ["KC-9.3.II.B"] },
   ),
   mc(
@@ -108,7 +108,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "When house prices fell, banks around the world lost huge amounts of money.",
-    "The tariffs choice is close because it was a cause of the Great Depression’s depth, but the two crises differed in this.",
+    "The “tariffs” choice is plausible because it was a cause of the Great Depression’s depth, but the two crises differed in this.",
     { r: "causation", kc: ["KC-9.3.II.D"] },
   ),
   mc(
@@ -119,15 +119,15 @@ export const bank = topicBank("9.6", [
     0,
     "how quickly to reduce the use of coal, oil, and gas",
     [
-      ["whether the nation should return to the gold standard", "This is about money."],
+      ["whether the nation should return to the gold standard", "This concerns money."],
       ["whether to give the national parks to the states", "This is a separate debate."],
       [
         "how to divide the lands of the West among railroads and farmers",
         "This belonged to the 1800s.",
       ],
     ],
-    "Scientists have found that burning these fuels is the main cause of recent warming.",
-    "The national parks choice is close because it is also about the environment, but it is not about climate.",
+    "Scientists have found that burning these fuels is the primary cause of recent warming.",
+    "The “national parks” choice is plausible because it is also about the environment, but it is not about climate.",
     { kc: ["KC-9.3.II.C"] },
   ),
   mc(
@@ -148,8 +148,8 @@ export const bank = topicBank("9.6", [
         "Fighting had gone on for years.",
       ],
     ],
-    "Troops stayed in Afghanistan until 2021, which made it the longest American war up to that time.",
-    "The more power choice is close because the power of the president was part of the debate, but the wars led many people to want limits.",
+    "Troops remained in Afghanistan until 2021, which made it the longest American war up to that time.",
+    "The “more power” choice is plausible because the power of the president was part of the debate, but the wars led many people to want limits.",
     { r: "causation" },
   ),
   mc(
@@ -168,7 +168,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "Many people had lost homes and jobs while the government rescued large banks.",
-    "The attacks choice is close because the attacks also shook the economy, but the rules were about risky lending.",
+    "The “attacks” choice is plausible because the attacks also shook the economy, but the rules were about risky lending.",
     { kc: ["KC-9.3.II.D"] },
   ),
   mc(
@@ -181,7 +181,7 @@ export const bank = topicBank("9.6", [
     [
       [
         "the religion of Islam and all who follow it",
-        "He says that Muslims are friends and not enemies.",
+        "He says that Muslims are friends rather than enemies.",
       ],
       ["the nation of Iraq", "Iraq is not named in the excerpt."],
       [
@@ -190,7 +190,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "He says that “the enemy of America is not our many Muslim friends.”",
-    "The every country choice is close because he does contrast elected leaders with others, but he does not call all such nations enemies.",
+    "The “every country” choice is plausible because he does contrast elected leaders with others, but he does not call all such nations enemies.",
     { ...T },
   ),
   mc(
@@ -212,7 +212,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "Congress and the public were waiting to hear how the nation would respond.",
-    "The Iraq choice is close because the phrase “war on terror” was used for that war as well, but it came later.",
+    "The “Iraq” choice is plausible because the phrase “war on terror” was used for that war as well, but it came later.",
     { ...T },
   ),
   mc(
@@ -234,7 +234,7 @@ export const bank = topicBank("9.6", [
       ],
     ],
     "The USA PATRIOT Act passed by large majorities five weeks later.",
-    "The voting age choice is close because it is tied to an earlier war, but it had been settled thirty years before.",
+    "The “voting age” choice is plausible because it is tied to an earlier war, but it had been settled thirty years before.",
     { ...T, r: "causation", kc: ["KC-9.3.II.B"] },
   ),
 ]);

@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.1", {
-  summary: "How do you average infinitely many numbers? Level out the area.",
+  summary: "How to find the average value of a function on an interval.",
   minutes: 7,
   learningGoals: [
     "CHA-4.B Determine the average value of a function using definite integrals.",

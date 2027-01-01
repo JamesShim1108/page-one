@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary:
-    "Writers seldom tell you what a person is like. They let you catch the person in the act.",
+  summary: "How description, dialogue, and behavior reveal character.",
   minutes: 9,
   learningGoals: [
     "1.A (CHR-1) Identify and describe what specific textual details reveal about a character, that character’s perspective, and that character’s motives.",

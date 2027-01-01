@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -308,7 +308,7 @@
         "f′(x) = (1/2)x^(−1/2) = 1/(2√x), so f′(16) = 1/(2 · 4) = 1/8."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The exponent 1/2 comes down as a factor and stays in the answer.",
+      "distinguisher": "The exponent 1/2 comes down as a factor and remains in the answer.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -332,7 +332,7 @@
       "correctAnswer": 1,
       "explanation": "f′(x) = (5/3)x^(2/3). Since 8^(2/3) = 4, f′(8) = 20/3.",
       "choiceExplanations": [
-        "This leaves out the factor 8^(2/3) = 4.",
+        "This omits the factor 8^(2/3) = 4.",
         "f′(x) = (5/3)x^(2/3). Since 8^(2/3) = 4, f′(8) = 20/3.",
         "This is f(8)/3. The derivative needs both a new factor and a new exponent.",
         "This multiplies by 5/3 but does not lower the exponent."
@@ -363,12 +363,12 @@
       "explanation": "f(x) = x^(−1/2), so f′(x) = −(1/2)x^(−3/2) = −1/(2x√x).",
       "choiceExplanations": [
         "f(x) = x^(−1/2), so f′(x) = −(1/2)x^(−3/2) = −1/(2x√x).",
-        "This is the derivative of √x and not of 1/√x.",
+        "This is the derivative of √x rather than of 1/√x.",
         "The exponent −1/2 − 1 is −3/2, so the power of x is lower than this.",
-        "Subtracting 1 from −1/2 gives −3/2 and not 1/2."
+        "Subtracting 1 from −1/2 gives −3/2 rather than 1/2."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The exponent has to move from −1/2 to −3/2.",
+      "distinguisher": "The exponent must move from −1/2 to −3/2.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -428,7 +428,7 @@
         "π⁴ is a constant, about 97.4. A constant function has slope 0."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for the variable. If there is none, the derivative is 0.",
+      "distinguisher": "Identify the variable. If there is none, the derivative is 0.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

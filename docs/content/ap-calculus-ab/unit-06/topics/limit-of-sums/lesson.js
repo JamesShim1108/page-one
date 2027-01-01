@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary: "How a sum of thinner and thinner rectangles becomes a definite integral.",
+  summary: "How the limit of a Riemann sum defines a definite integral.",
   minutes: 12,
   learningGoals: [
     "LIM-5.B Interpret the limiting case of the Riemann sum as a definite integral.",

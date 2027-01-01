@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.8", {
   summary:
-    "Let electrons go from one metal to another, but make them take the long way, through a wire. That is a battery.",
+    "How galvanic and electrolytic cells convert between chemical and electrical energy.",
   minutes: 9,
   learningGoals: [
     "9.8.A Explain the relationship between the physical components of an electrochemical cell and the overall operational principles of the cell.",

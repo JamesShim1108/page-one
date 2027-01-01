@@ -29,7 +29,7 @@ export const bank = build("9.2", [
         "It banned trade in ivory and tiger skins.",
         "CITES deals with trade in endangered species.",
       ],
-      ["It set a tax on carbon dioxide in each country.", "This treaty is about ozone."],
+      ["It set a tax on carbon dioxide in each country.", "This treaty concerns ozone."],
     ],
     "A",
     "Countries agreed in 1987 to stop making chemicals that destroy ozone.",
@@ -84,7 +84,7 @@ export const bank = build("9.2", [
     ],
     "A",
     "Molecules that were released long ago are still breaking down and releasing chlorine.",
-    "How long do CFCs stay in the air?",
+    "How long do CFCs remain in the air?",
   ),
   question(
     "substitutes",
@@ -99,7 +99,7 @@ export const bank = build("9.2", [
     ],
     "A",
     "Its harm to ozone is 0, and its GWP is 1,400.",
-    "Look for 0 in one column and a large number in the other.",
+    "Identify 0 in one column and a large number in the other.",
     cool,
   ),
   question(
@@ -110,7 +110,7 @@ export const bank = build("9.2", [
     [
       ["3,333 tons", "This divides 10,000 by 3."],
       ["30,000 tons", null],
-      ["2.4 tons", "This uses the harm to ozone and not the GWP."],
+      ["2.4 tons", "This uses the harm to ozone rather than the GWP."],
       ["10,003 tons", "This adds the numbers. Multiply them."],
     ],
     "C",
@@ -122,7 +122,7 @@ export const bank = build("9.2", [
     "substitutes",
     7,
     "medium",
-    "Which coolant would you choose to protect both the ozone layer and the climate, and what might limit its use?",
+    "Which coolant would best protect both the ozone layer and the climate, and what might limit its use?",
     [
       ["CFC-12, because it is easy to make", "It harms both."],
       ["HFC-134a, because it has no effect on ozone", "It still adds to warming."],

@@ -161,7 +161,7 @@ export const bank = topicBank("1.5", [
       ],
     ],
     why: "Peninsulares, born in Spain, held the top offices, and criollos, born in the Americas, were generally shut out of them.",
-    d: "The near miss describes a real group, mestizos, with Spanish and Native ancestry, but peninsulares were Spanish-born.",
+    d: "The closest incorrect choice describes a real group, mestizos, with Spanish and Native ancestry, but peninsulares were Spanish-born.",
   },
   {
     id: "q07",
@@ -188,7 +188,7 @@ export const bank = topicBank("1.5", [
       ],
     ],
     why: "Spain first used Native labor through the encomienda and mita and then turned increasingly to enslaved Africans as Native populations fell.",
-    d: "The near miss has the right two groups but reverses the order in which they were used.",
+    d: "The closest incorrect choice has the right two groups but reverses the order in which they were used.",
   },
   {
     id: "q08",
@@ -241,7 +241,7 @@ export const bank = topicBank("1.5", [
       ],
     ],
     why: "The passage describes encomienda and mita labor, the use of enslaved Africans, and a ranking by ancestry.",
-    d: "The near miss gets the ranking wrong and replaces forced labor with wage labor.",
+    d: "The closest incorrect choice gets the ranking wrong and replaces forced labor with wage labor.",
     stim: excerpts.originalSpanishLabor,
   },
   {

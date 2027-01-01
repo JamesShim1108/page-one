@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -273,7 +273,7 @@
       "title": "The Tragedy of the Commons",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One extra cow helps the family that owns it. If every family adds one, the pasture dies."
+      "summary": "How individual use of shared resources can lead to their depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -304,10 +304,10 @@
     "title": "Impact of Agricultural Practices",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Plowing, burning, and fertilizing all help this year’s crop. Each can hurt the land that next year’s crop needs."
+    "summary": "How tilling, slash-and-burn farming, and fertilizer use affect the environment."
   },
   "framework": null,
-  "contentRevision": "e0928bfefd14d5ff",
+  "contentRevision": "3160b9ae81860fa2",
   "questions": [
     {
       "id": "apes-5-4-q01",
@@ -361,7 +361,7 @@
         "Decomposers need oxygen. Tilling gives them more, and they release carbon dioxide as they work."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "What do decomposers do when they get more oxygen?",
+      "distinguisher": "What do decomposers do when they receive more oxygen?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -435,7 +435,7 @@
       "concept": "fertilizer",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement compares inorganic and organic fertilizer correctly?",
+      "prompt": "Which of the following statements compares inorganic and organic fertilizer correctly?",
       "choices": [
         "Inorganic fertilizer adds more organic matter.",
         "Organic fertilizer is made from nitrogen fixed in factories.",
@@ -527,7 +527,7 @@
       "concept": "fertilizer",
       "difficulty": "hard",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do plots 1 and 3 support?",
+      "prompt": "Which of the following conclusions do plots 1 and 3 support?",
       "choices": [
         "Synthetic fertilizer greatly reduced erosion.",
         "Synthetic fertilizer doubled the organic matter in the soil.",

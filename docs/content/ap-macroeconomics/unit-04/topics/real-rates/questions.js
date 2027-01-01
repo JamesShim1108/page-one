@@ -23,13 +23,13 @@ export const bank = build("4.2", [
     "A bank wants to earn a real return of 2% and expects inflation of 3%. What nominal rate does it charge?",
     [
       ["1%", "Add expected inflation, and do not subtract it."],
-      ["3%", "This only makes up for inflation."],
+      ["3%", "This only compensates for inflation."],
       ["2%", "This leaves inflation out."],
       ["5%", null],
     ],
     "A",
     "Nominal rate = expected real rate + expected inflation = 2 + 3 = 5%.",
-    "The bank has to cover inflation and still earn 2%.",
+    "The bank must cover inflation and still earn 2%.",
   ),
   question(
     "which",
@@ -59,7 +59,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "After the fact, use actual inflation: 6 − 5 = 1%.",
-    "Which inflation rate really happened?",
+    "Which inflation rate actually happened?",
   ),
   question(
     "expect",
@@ -86,13 +86,13 @@ export const bank = build("4.2", [
     "expect",
     3,
     "medium",
-    "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want stays the same. What happens to nominal interest rates?",
+    "People begin to expect inflation of 7% in place of 3%. The real rate that lenders want remains the same. What happens to nominal interest rates?",
     [
       ["They fall by about 4 points.", "Lenders would lose twice."],
       ["They rise by about 4 points.", null],
       ["They rise by about 7 points.", "Lenders were already charging for 3%."],
       [
-        "They stay the same until inflation rises.",
+        "They remain the same until inflation rises.",
         "Expectations are built into new loans at once.",
       ],
     ],
@@ -104,7 +104,7 @@ export const bank = build("4.2", [
     "two",
     3,
     "medium",
-    "Your savings account pays 1%, and inflation is 3%. What is happening to your savings?",
+    "A savings account pays 1% interest, and inflation is 3%. What is happening to the purchasing power of the savings?",
     [
       ["They buy 1% more each year.", "This is the nominal gain."],
       ["They buy 4% more each year.", "Subtract inflation, and do not add it."],
@@ -132,7 +132,7 @@ export const bank = build("4.2", [
       ],
       [
         "Year 1, because the nominal rate is higher",
-        "Most of the 10% only makes up for inflation.",
+        "Most of the 10% only compensates for inflation.",
       ],
     ],
     "D",

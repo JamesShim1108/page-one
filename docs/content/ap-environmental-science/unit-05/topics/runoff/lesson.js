@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.13", {
-  summary: "A city can be built to work more like a sponge and less like a slide.",
+  summary: "How cities can reduce runoff and increase the infiltration of water.",
   minutes: 5,
   learningGoals: [
     "STB-1.B Describe methods for mitigating problems related to urban runoff.",

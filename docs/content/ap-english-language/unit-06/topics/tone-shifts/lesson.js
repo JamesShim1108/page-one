@@ -2,7 +2,7 @@ import { excerpts, image, lesson as build, order, section, sort } from "../../..
 
 export const lesson = build("6.3", {
   summary:
-    "Lincoln promotes a general and scolds him in the same letter. Watch the tone change, and ask why.",
+    "How shifts in tone reveal a writer’s attitude, examined in a letter by Lincoln.",
   minutes: 9,
   learningGoals: [
     "7.A (STL-1) Explain how word choice, comparisons, and syntax contribute to the specific tone or style of a text.",

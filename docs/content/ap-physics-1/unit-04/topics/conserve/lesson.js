@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "Whatever momentum one part of a system gains, another part loses.",
+  summary: "How to apply conservation of linear momentum to interacting objects.",
   minutes: 10,
   learningGoals: [
     "4.3.A Use the conservation of linear momentum to describe a system.",

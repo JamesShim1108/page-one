@@ -24,7 +24,7 @@ export const bank = build("3.12", [
     [
       ["0.20", "This is the difference."],
       ["0.40", null],
-      ["0.80", "Divide by 200 and not by 100."],
+      ["0.80", "Divide by 200 rather than by 100."],
       ["0.50", "This is p̂₂ alone."],
     ],
     "C",
@@ -42,7 +42,7 @@ export const bank = build("3.12", [
       ["The pooled proportion is easier to calculate.", "Ease is not the reason."],
       [
         "The alternative says that the two are different.",
-        "The test assumes the null and not the alternative.",
+        "The test assumes the null rather than the alternative.",
       ],
     ],
     "D",
@@ -53,12 +53,12 @@ export const bank = build("3.12", [
     "hypotheses",
     1,
     "medium",
-    "A clinic wants to know if a new cream clears a rash in a greater proportion of patients than the old cream. Group 1 gets the new cream. What is the alternative hypothesis?",
+    "A clinic wants to determine whether a new cream clears a rash in a greater proportion of patients than the old cream. Group 1 receives the new cream. What is the alternative hypothesis?",
     [
       ["p₁ − p₂ = 0", "This is the null hypothesis."],
       ["p₁ − p₂ < 0", "This would mean that the old cream works better."],
       ["p₁ − p₂ > 0", null],
-      ["p̂₁ − p̂₂ > 0", "This is about the samples."],
+      ["p̂₁ − p̂₂ > 0", "This concerns the samples."],
     ],
     "B",
     "“Greater” for the new cream, which is group 1, means that p₁ − p₂ is positive.",
@@ -94,7 +94,7 @@ export const bank = build("3.12", [
       ],
       [
         "Yes, because 0.15 is greater than 0.10",
-        "Compare counts with 10 and not proportions with 0.10.",
+        "Compare counts with 10 rather than proportions with 0.10.",
       ],
       ["No, because the samples have different sizes", "They may differ."],
       ["No, because 50 × 0.15 is less than 10", null],
@@ -116,11 +116,11 @@ export const bank = build("3.12", [
       ["Is the proportion admitted different for men and for women?", null],
       [
         "Is the proportion admitted equal to 0?",
-        "The 0 is the difference and not a proportion.",
+        "The 0 is the difference rather than a proportion.",
       ],
       [
         "Is the number of men who apply different from the number of women?",
-        "The parameters are proportions admitted and not counts of people.",
+        "The parameters are proportions admitted rather than counts of people.",
       ],
     ],
     "D",

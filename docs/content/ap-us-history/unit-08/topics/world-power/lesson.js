@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.7", {
   summary:
-    "The Cold War went global. In Guatemala, Iran, and the Congo, the United States had to choose between its fear of communism and its faith in elections.",
+    "How Cold War competition influenced American policy in Latin America, the Middle East, Africa, and Asia.",
   minutes: 8,
   goals: [
     "Explain American policy toward Latin America in the Cold War.",

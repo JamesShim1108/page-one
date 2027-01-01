@@ -22,7 +22,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-10"],
       choiceExplanations: [
         "arccos gives only 2π/3; cosine is also −1/2 in Quadrant III.",
-        "cos(π/3) = 1/2, which has the wrong sign.",
+        "cos(π/3) = 1/2, which has the incorrect sign.",
         "cos(5π/3) = 1/2, not −1/2.",
         "Quadrants II and III, both related to π/3.",
       ],

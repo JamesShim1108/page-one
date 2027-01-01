@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary: "The AD–AS graph has a twin. It puts inflation and unemployment on the axes.",
+  summary:
+    "How the Phillips curve represents the relationship between inflation and unemployment.",
   minutes: 12,
   learningGoals: [
     "MOD-3.A Define the short-run and long-run Phillips curves, and explain equilibrium.",

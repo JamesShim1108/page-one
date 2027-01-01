@@ -9,7 +9,7 @@ export const unit = {
   period: "AP Exam weighting 30–40%",
   status: "ready",
   description:
-    "See how outputs change with inputs, then use rates of change, zeros, end behavior, asymptotes, and holes to describe polynomial and rational functions and build models from them.",
+    "Examine how outputs change with inputs, and then use rates of change, zeros, end behavior, asymptotes, and holes to describe polynomial and rational functions and build models from them.",
   // Typed-answer practice. Each part takes the unit-practice problems from its topics.
   practice: [
     {

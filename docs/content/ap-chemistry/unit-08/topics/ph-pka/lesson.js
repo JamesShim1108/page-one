@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.7", {
-  summary: "Compare two numbers, and you know whether a molecule is holding its proton.",
+  summary:
+    "How the relationship between pH and pKa determines the predominant form of an acid or a base.",
   minutes: 6,
   learningGoals: [
     "8.7.A Explain the relationship between the predominant form of a weak acid or base in solution at a given pH and the pKa of the conjugate acid or the pKb of the conjugate base.",

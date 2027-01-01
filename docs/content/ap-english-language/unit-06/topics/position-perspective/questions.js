@@ -77,7 +77,7 @@ export const bank = build("6.1", [
     ],
     "D",
     "Only the doctor describes a study: 400 students, followed for two years.",
-    "Look for a number of students and a length of time.",
+    "Identify a number of students and a length of time.",
     v,
   ),
   question(
@@ -123,7 +123,7 @@ export const bank = build("6.1", [
       ["“No serious person supports it.”", null],
     ],
     "C",
-    "The coach refuses to consider that anyone could honestly disagree. How far a source considers other positions tells you how biased it is.",
+    "The coach refuses to consider that anyone could honestly disagree. How far a source considers other positions indicates how biased it is.",
     "Which speaker leaves no room for anyone else?",
     v,
   ),
@@ -187,7 +187,7 @@ export const bank = build("6.1", [
     "weigh",
     4,
     "medium",
-    "You are writing about whether a town should ban leaf blowers. Which source would add the most to a paragraph on health?",
+    "A writer is developing an argument about whether a town should ban leaf blowers. Which source would add the most to a paragraph on health?",
     [
       ["A hospital’s study of the hearing of forty gardeners who use leaf blowers", null],
       [
@@ -200,7 +200,7 @@ export const bank = build("6.1", [
       ],
       [
         "A famous actor who says that the noise ruins his mornings",
-        "This is about comfort and not health.",
+        "This concerns comfort rather than health.",
       ],
     ],
     "C",
@@ -211,7 +211,7 @@ export const bank = build("6.1", [
     "limits",
     4,
     "hard",
-    "You want to use the doctor’s study in an essay that argues for a later start. Which sentence handles its limits best?",
+    "A writer wants to use the doctor’s study in an essay that argues for a later start time. Which sentence best addresses the study’s limitations?",
     [
       [
         "“A study proves that every student in the country needs a later start.”",
@@ -227,7 +227,7 @@ export const bank = build("6.1", [
       ],
       [
         "“A study says that a later start helps, but it is probably wrong, like most studies.”",
-        "This throws away good evidence.",
+        "This discards good evidence.",
       ],
     ],
     "D",

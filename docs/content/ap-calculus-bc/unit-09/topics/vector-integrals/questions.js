@@ -58,7 +58,7 @@ export const bank = build("9.5", [
       ["⟨e, 4⟩", "This is r′(1)."],
     ],
     "A",
-    "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+    "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to obtain ⟨e + 1, 3⟩.",
     "New position = old position + change.",
   ),
   question(
@@ -73,7 +73,7 @@ export const bank = build("9.5", [
       ["⟨−7, 2⟩", null],
     ],
     "A",
-    "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩.",
+    "From 0 to 2, the change is ⟨12, 8⟩. Therefore, r(0) = ⟨5 − 12, 10 − 8⟩.",
     "Find the change, and undo it.",
   ),
   question(
@@ -85,7 +85,7 @@ export const bank = build("9.5", [
       ["⟨6, 5⟩", "This is not the height. The velocity at t = 2 is ⟨3, 5⟩."],
       ["⟨6, 30⟩", null],
       ["⟨6, 10⟩", "The antiderivative of −10t is −5t²."],
-      ["⟨6, 50⟩", "This leaves out the acceleration."],
+      ["⟨6, 50⟩", "This omits the acceleration."],
     ],
     "D",
     "v(t) = ⟨3, 25 − 10t⟩ and r(t) = ⟨3t, 25t − 5t²⟩. At t = 2, this is ⟨6, 30⟩.",
@@ -97,7 +97,7 @@ export const bank = build("9.5", [
     "medium",
     "A path has r′(t) = ⟨1, 2t⟩ and passes through (3, 5) at t = 1. What are the constants in r(t) = ⟨t + C₁, t² + C₂⟩?",
     [
-      ["C₁ = 3, C₂ = 5", "This would be right if the point were given at t = 0."],
+      ["C₁ = 3, C₂ = 5", "This would be correct if the point were given at t = 0."],
       ["C₁ = 4, C₂ = 6", "Subtract 1. Do not add it."],
       ["C₁ = 2, C₂ = 4", null],
       ["C₁ = 2, C₂ = 3", "t² = 1 at t = 1, so C₂ = 5 − 1."],

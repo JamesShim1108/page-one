@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.2", {
   summary:
-    "The most useful series of all. You can tell at a glance whether it converges, and you can find its sum.",
+    "How to determine whether a geometric series converges, and how to find its sum.",
   minutes: 6,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea: "If |r| < 1, then a + ar + ar² + ⋯ = a/(1 − r).",

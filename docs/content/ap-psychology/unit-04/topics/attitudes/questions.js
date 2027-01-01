@@ -17,12 +17,15 @@ export const bank = build("4.2", [
     "thought-feeling-action",
     1,
     "easy",
-    "A store owner refuses to interview anyone over the age of 50. What is this an example of?",
+    "A store owner refuses to interview anyone over the age of 50. Of which concept is this an example?",
     [
       ["A stereotype", "A stereotype is a thought, such as “older people are slow.”"],
       ["Discrimination", null],
       ["An implicit attitude", "The owner acts openly. The question describes behavior."],
-      ["Cognitive dissonance", "Nothing here shows a conflict or any discomfort."],
+      [
+        "Cognitive dissonance",
+        "The information provided does not show a conflict or any discomfort.",
+      ],
     ],
     "A",
     "Refusing to interview people because of their group is an action.",
@@ -32,7 +35,7 @@ export const bank = build("4.2", [
     "implicit-attitudes",
     1,
     "easy",
-    "Fans of one team say, “Our fans are all kinds of people, but fans of the other team are all the same.” What does this show?",
+    "Fans of one team say, “Our fans are all kinds of people, but fans of the other team are all the same.” What does this demonstrate?",
     [
       [
         "The just-world phenomenon",
@@ -50,15 +53,15 @@ export const bank = build("4.2", [
     "keep-or-change",
     1,
     "easy",
-    "Omar sees strong evidence that his favorite diet does not work, but he believes in it as much as before. What does this show?",
+    "Omar sees strong evidence that his favorite diet does not work, but he believes in it as much as before. What does this demonstrate?",
     [
       ["Belief perseverance", null],
       [
         "Cognitive dissonance leading to a change of attitude",
         "His attitude has not changed.",
       ],
-      ["Ethnocentrism", "This is about judging other cultures."],
-      ["In-group bias", "This is about favoring one’s own group."],
+      ["Ethnocentrism", "This concerns judging other cultures."],
+      ["In-group bias", "This concerns favoring one’s own group."],
     ],
     "B",
     "He holds on to a belief in spite of evidence against it.",
@@ -119,7 +122,7 @@ export const bank = build("4.2", [
     ],
     "B",
     "A payment of $20 explains the lie, so there is little conflict. A payment of $1 does not, so those participants reduced the dissonance by deciding that the task was enjoyable.",
-    "Ask who had a good reason for lying. Those without one had to change something else.",
+    "Determine who had a good reason for lying. Those without one had to change something else.",
     boring,
   ),
   question(
@@ -139,7 +142,7 @@ export const bank = build("4.2", [
       ["People may not know or may not admit such attitudes.", null],
       [
         "A timed task makes random assignment unnecessary.",
-        "The kind of measure does not replace random assignment.",
+        "The type of measure does not replace random assignment.",
       ],
     ],
     "B",
@@ -150,7 +153,7 @@ export const bank = build("4.2", [
     "thought-feeling-action",
     1,
     "medium",
-    "Which sequence goes from stereotype to prejudice to discrimination?",
+    "Which sequence correctly progresses from stereotype to prejudice to discrimination?",
     [
       [
         "“Artists are lazy.” Disliking artists. Refusing to rent a room to an artist.",
@@ -207,7 +210,7 @@ export const bank = build("4.2", [
       ],
       [
         "Teams that competed in games became less friendly over time.",
-        "This is about competition. It does not show that working together helps.",
+        "This concerns competition. It does not show that working together helps.",
       ],
       [
         "Clubs with more members tend to win more of the competitions at the school.",

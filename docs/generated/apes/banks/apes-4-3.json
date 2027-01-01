@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -193,7 +193,7 @@
       "title": "Plate Tectonics",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "What happens where plates meet, and how to find it on a map."
+      "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -216,10 +216,10 @@
     "title": "Soil Composition and Properties",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Why sand drains, clay holds, and loam grows the best crops."
+    "summary": "How soil texture affects water retention, drainage, and fertility."
   },
   "framework": null,
-  "contentRevision": "880e0e7853345962",
+  "contentRevision": "890e00dcc50a1849",
   "questions": [
     {
       "id": "apes-4-3-q01",
@@ -227,7 +227,7 @@
       "concept": "particle-size",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which kind of soil particle is the largest?",
+      "prompt": "Which type of soil particle is the largest?",
       "choices": [
         "Clay",
         "Silt",
@@ -240,7 +240,7 @@
         "Clay particles are the smallest.",
         "Silt is between clay and sand.",
         "Sand particles are the largest, and you can see and feel them.",
-        "Loam is a mixture and not a size of particle."
+        "Loam is a mixture rather than a size of particle."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Gritty means large. Smooth or sticky means small.",
@@ -273,7 +273,7 @@
         "Large particles leave wide spaces."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look at the size of each space and not at the number of spaces.",
+      "distinguisher": "Consider the size of each space rather than the number of spaces.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -391,7 +391,7 @@
         "The soil is already too acidic."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Compare 4.8 with 6.5. The pH must go up.",
+      "distinguisher": "Compare 4.8 with 6.5. The pH must increase.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -445,7 +445,7 @@
       "correctAnswer": 2,
       "explanation": "Porosity is the total space. Permeability depends on the size of the spaces and how they connect.",
       "choiceExplanations": [
-        "Clay has many tiny spaces.",
+        "Clay has many very small spaces.",
         "Water moves slowly through clay.",
         "Porosity is the total space. Permeability depends on the size of the spaces and how they connect.",
         "Clay holds water well."
@@ -473,10 +473,10 @@
         "The students should measure temperature in place of time."
       ],
       "correctAnswer": 1,
-      "explanation": "Dry soil soaks up some of the water. A difference in time could come from the moisture and not from the kind of soil.",
+      "explanation": "Dry soil soaks up some of the water. A difference in time could come from the moisture rather than from the type of soil.",
       "choiceExplanations": [
         "It should be the same, so this part is correct.",
-        "Dry soil soaks up some of the water. A difference in time could come from the moisture and not from the kind of soil.",
+        "Dry soil soaks up some of the water. A difference in time could come from the moisture rather than from the type of soil.",
         "The numbers do not need to follow such a rule.",
         "Time is a suitable measure of the rate of flow."
       ],

@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.9", {
-  summary:
-    "Spin a region around a line, and it sweeps out a solid. Every slice of the solid is a circle.",
+  summary: "How to find the volume of a solid of revolution with the disc method.",
   minutes: 8,
   learningGoals: [
     "CHA-5.C Calculate volumes of solids of revolution using definite integrals.",

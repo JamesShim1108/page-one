@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.2", {
   summary:
-    "Nearly every country on Earth agreed to stop making a useful chemical. The ozone layer is healing.",
+    "How international agreements and substitutes for CFCs have reduced ozone depletion.",
   minutes: 4,
   learningGoals: [
     "STB-4.B Describe chemicals used to substitute for chlorofluorocarbons (CFCs).",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.1", {
-  summary:
-    "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why.",
+  summary: "How to predict changes in entropy from the dispersal of matter and energy.",
   minutes: 6,
   learningGoals: [
     "9.1.A Identify the sign and relative magnitude of the entropy change associated with chemical or physical processes.",

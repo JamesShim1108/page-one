@@ -47,7 +47,7 @@ export const bank = build("2.13", [
     ],
     "B",
     "Members of Congress cannot be experts on every chemical, drug, and airplane part.",
-    "Think about time and knowledge.",
+    "Consider time and knowledge.",
   ),
   question(
     "agencies",
@@ -143,17 +143,17 @@ export const bank = build("2.13", [
       ],
       [
         "Agencies can respond to new problems faster than Congress can.",
-        "This supports it too.",
+        "This supports it as well.",
       ],
       [
         "Agencies ask for public comments before they finish writing a rule.",
         "This makes the process more open.",
       ],
-      ["Officials whom nobody elected make decisions with the force of law.", null],
+      ["Officials whom no one elected make decisions with the force of law.", null],
     ],
     "B",
     "Voters can remove members of Congress for a bad law, but they cannot vote out the head of an agency.",
-    "Look for a problem of democracy.",
+    "Identify a problem of democracy.",
   ),
   question(
     "delegate",

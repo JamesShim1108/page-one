@@ -9,7 +9,7 @@ import {
 
 export const lesson = build("7.9", {
   summary:
-    "Growth that starts out like an explosion and ends like a ceiling. You can read nearly everything about it without solving it.",
+    "How to interpret logistic growth from its differential equation without solving it.",
   minutes: 9,
   learningGoals: [
     "FUN-7.H Interpret the meaning of the logistic growth model in context.",

@@ -28,7 +28,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "Federalism divides authority between the national government and the states, each of which has its own sphere of power.",
-    d: "The three-branches choice is close because the Constitution does separate powers, but that is a different principle called the separation of powers.",
+    d: "The “three-branches” choice is plausible because the Constitution does separate powers, but that is a different principle called the separation of powers.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The power to tax and to regulate commerce addressed the weaknesses of the Articles.",
-    d: "The treaty choice is close because Congress shares in foreign policy, but the Senate must approve treaties.",
+    d: "The “treaty” choice is plausible because Congress shares in foreign policy, but the Senate must approve treaties.",
   },
   {
     id: "q03",
@@ -80,7 +80,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "Supremacy ensured that national law would prevail over state law in the areas where the Constitution gave power to the nation.",
-    d: "The state-priority choice is close because it describes the Articles' approach, but the Constitution reversed it.",
+    d: "The “state-priority” choice is plausible because it describes the Articles' approach, but the Constitution reversed it.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The Constitution corrected one of the Articles' main weaknesses by giving Congress the power to raise its own revenue.",
-    d: "The one-vote choice is close because representation changed, but it reverses what the two documents provided.",
+    d: "The “one-vote” choice is plausible because representation changed, but it reverses what the two documents provided.",
   },
   {
     id: "q05",
@@ -133,7 +133,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "Each branch has powers that limit the others, which prevents any one branch from dominating.",
-    d: "The Court-appoints choice is close because it names two branches, but it reverses who appoints whom.",
+    d: "The “Court-appoints” choice is plausible because it names two branches, but it reverses who appoints whom.",
   },
   {
     id: "q06",
@@ -160,7 +160,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "Fear of concentrated power shaped a system in which each branch checks the others.",
-    d: "The weak-government choice is close because the framers did fear power, but they also wanted the government to be effective.",
+    d: "The “weak-government” choice is plausible because the framers did fear power, but they also wanted the government to be effective.",
   },
   {
     id: "q07",
@@ -187,7 +187,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The framers kept the republic and the states, and changed the structure and powers of the national government.",
-    d: "The taxation choice is close because both were national governments, but only the Constitution gave the power to tax.",
+    d: "The “taxation” choice is plausible because both were national governments, but only the Constitution gave the power to tax.",
   },
   {
     id: "q08",
@@ -213,7 +213,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The clause gave Congress flexibility, which is part of why the Constitution created a dynamic government.",
-    d: "The Bill of Rights choice is close because the Tenth Amendment limits federal powers, but the clause itself expanded Congress's options.",
+    d: "The “Bill of Rights” choice is plausible because the Tenth Amendment limits federal powers, but the clause itself expanded Congress's options.",
   },
   {
     id: "t01",
@@ -239,7 +239,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The excerpt lists the powers to tax, to borrow, and to regulate commerce, which gave Congress financial and economic powers.",
-    d: "The tribes choice is close because the tribes are mentioned, but the excerpt refers only to commerce with them.",
+    d: "The “tribes” choice is plausible because the tribes are mentioned, but the excerpt refers only to commerce with them.",
     stim: excerpts.constitutionPowers,
   },
   {
@@ -266,7 +266,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The Articles denied Congress the power to tax citizens or to regulate commerce, and the Constitution gave it both powers.",
-    d: "The asking-for-contributions choice is close because it concerns money, but it describes the earlier system.",
+    d: "The “asking-for-contributions” choice is plausible because it concerns money, but it describes the earlier system.",
     stim: excerpts.constitutionPowers,
   },
   {
@@ -294,7 +294,7 @@ export const bank = topicBank("3.9", [
       ],
     ],
     why: "The framers gave Congress powers over revenue and commerce to remedy the financial and trade problems that had weakened the Confederation government.",
-    d: "The Stamp Act choice is close because it also concerned taxes, but it was a British measure that the Constitution did not respond to.",
+    d: "The “Stamp Act” choice is plausible because it also concerned taxes, but it was a British measure that the Constitution did not respond to.",
     stim: excerpts.constitutionPowers,
   },
 ]);

@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.10", {
-  summary:
-    "This is the last test for means. If you can do this one, you can do the others.",
+  summary: "How to carry out a test for a difference in means.",
   minutes: 7,
   learningGoals: [
     "4.10.A Calculate an appropriate test statistic and p-value.",
@@ -38,7 +37,7 @@ export const lesson = build("4.10", {
       "Read a printout",
       [
         table(
-          "Two-sample t-test (made up for practice)",
+          "Two-sample t-test (hypothetical data)",
           ["Measure", "Group 1", "Group 2", "Test"],
           [
             ["Mean", "48.2", "45.1", "—"],

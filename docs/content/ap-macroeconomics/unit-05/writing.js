@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "A boom in Lindow",
-    headline: "One economy on three graphs, now and in the long run.",
+    headline: "Represent one economy on three graphs, in the short run and the long run.",
     kind: "Long question",
     prompt:
       "The economy of Lindow is in long-run equilibrium with inflation of 2% and a natural rate of unemployment of 5%. Then the government greatly increases its purchases and borrows to pay for them. (The country and the numbers are made up for practice.)",
@@ -111,12 +111,12 @@ export const writingQuizzes = [
       "Shifting SRPC in (b). A change in AD moves the economy along it.",
       "Using the nominal rate or the money market in (c).",
       "Stopping at “investment falls” in (c) (iii). Go on to capital and growth.",
-      "Saying in (d) (ii) that unemployment stays low. In the long run, it returns to the natural rate.",
+      "Stating in (d) (ii) that unemployment remains low. In the long run, it returns to the natural rate.",
     ],
   }),
   frq(5, 2, {
     title: "Money and prices in Garda",
-    headline: "Use the equation of exchange, and say what money cannot do.",
+    headline: "Use the equation of exchange, and explain the limits of monetary policy.",
     kind: "Short question",
     prompt:
       "In Garda, the money supply is $400 billion, the price level is 1.5, and real GDP is $800 billion. The economy is at full employment, and velocity is constant. (The country and the numbers are made up for practice.)",

@@ -28,8 +28,8 @@ export const bank = build("8.3", [
     "easy",
     "A tank holds 50 liters at t = 0, and water enters at a rate of R(t) liters per hour. Which expression gives the amount at t = 6?",
     [
-      ["∫[0, 6] R(t) dt", "This leaves out the water that was there at the start."],
-      ["50 + R(6)", "R(6) is a rate and not an amount."],
+      ["∫[0, 6] R(t) dt", "This omits the water that was there at the start."],
+      ["50 + R(6)", "R(6) is a rate rather than an amount."],
       ["50R(6)", "This multiplies an amount by a rate."],
       ["50 + ∫[0, 6] R(t) dt", null],
     ],
@@ -52,7 +52,7 @@ export const bank = build("8.3", [
       ["E(3) − L(3)", "This is how fast the number is changing at t = 3."],
     ],
     "C",
-    "The number changes at a rate of E − L, and the integral adds up the change.",
+    "The number changes at a rate of E − L, and the integral sums the change.",
     "In minus out, added up over time.",
   ),
   question(
@@ -92,7 +92,7 @@ export const bank = build("8.3", [
     "meaning",
     3,
     "medium",
-    "Oil leaks from a pipe at a rate of r(t) gallons per hour, and r is decreasing. Which statement about ∫[0, 5] r(t) dt is true?",
+    "Oil leaks from a pipe at a rate of r(t) gallons per hour, and r is decreasing. Which of the following statements about ∫[0, 5] r(t) dt is true?",
     [
       ["It is the rate at which the leak slows down.", "This would be r′."],
       ["It is the amount that leaks out in the first 5 hours.", null],

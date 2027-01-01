@@ -18,11 +18,11 @@ export const bank = build("6.9", [
     "kinds",
     3,
     "easy",
-    "Which of these is quantitative data?",
+    "Which of the following is quantitative data?",
     [
       ["A resident’s story about moving to the city", "This is qualitative."],
       ["The number of people in each census tract", null],
-      ["A photograph of a street market", "This is qualitative too."],
+      ["A photograph of a street market", "This is qualitative as well."],
       ["Notes from a walk through a neighborhood", "These describe and do not count."],
     ],
     "A",
@@ -36,7 +36,7 @@ export const bank = build("6.9", [
     "A geographer wants to know how older residents feel about new cafés on their street. What should she use?",
     [
       ["A count of the cafés on each block", "This would not show feelings."],
-      ["A map of property taxes", "This would show money and not feelings."],
+      ["A map of property taxes", "This would show money rather than feelings."],
       [
         "The population figures from the census",
         "The census does not ask this question.",
@@ -45,7 +45,7 @@ export const bank = build("6.9", [
     ],
     "C",
     "Qualitative data from interviews and field studies show attitudes and reasons.",
-    "How do you find out what someone thinks?",
+    "How do you determine what someone thinks?",
   ),
   question(
     "census",
@@ -68,7 +68,7 @@ export const bank = build("6.9", [
     "medium",
     "What is most likely happening in the neighborhood in the table?",
     [
-      ["Many poor families are moving in", "Income went up by 80 percent."],
+      ["Many poor families are moving in", "Income increased by 80 percent."],
       [
         "Its buildings are being abandoned",
         "Rent more than doubled, so demand is strong.",
@@ -108,7 +108,7 @@ export const bank = build("6.9", [
       ["Interviews are always more accurate", "Each kind has its own limits."],
     ],
     "D",
-    "Each kind of data answers questions that the other cannot.",
+    "Each type of data answers questions that the other cannot.",
     "What does each source do well?",
   ),
   question(
@@ -127,7 +127,7 @@ export const bank = build("6.9", [
     ],
     "A",
     "People who most need the bus were probably not there. The sample is not representative.",
-    "Who was asked, and who was left out?",
+    "Who was asked, and who was excluded?",
   ),
   question(
     "kinds",

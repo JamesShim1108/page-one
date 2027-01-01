@@ -46,7 +46,7 @@ export const bank = build("8.7", [
     "easy",
     "Fertilizer washes into a lake, and algae grow thickly. Later, fish die. What is this called?",
     [
-      ["Biomagnification", "This is about a poison that builds up along a food chain."],
+      ["Biomagnification", "This concerns a poison that accumulates along a food chain."],
       ["Nitrogen fixation", "This is done by bacteria and does not kill fish."],
       ["Speciation", "No new species has formed."],
       ["Eutrophication", null],
@@ -59,7 +59,7 @@ export const bank = build("8.7", [
     "chance",
     1,
     "easy",
-    "Which statement about mutations is correct?",
+    "Which of the following statements about mutations is correct?",
     [
       ["They happen at random.", null],
       ["They always make an organism stronger.", "Many are harmful or have no effect."],
@@ -67,7 +67,7 @@ export const bank = build("8.7", [
       ["They appear when an organism needs them.", "Need has no effect on mutation."],
     ],
     "C",
-    "The environment can affect how many mutations take place, but it does not choose the helpful ones.",
+    "The environment can affect how many mutations occur, but it does not choose the helpful ones.",
     "Does DNA know what is coming?",
   ),
   question(
@@ -98,13 +98,13 @@ export const bank = build("8.7", [
       ],
       [
         "Eagles drink more water than fish.",
-        "The food and not the water is the main source.",
+        "The food rather than the water is the primary source.",
       ],
       [
         "Eagles live nearer to the factory than the fish in the lake do.",
-        "The table is about feeding levels.",
+        "The table concerns feeding levels.",
       ],
-      ["It eats many fish, and mercury stays in the body.", null],
+      ["It eats many fish, and mercury remains in the body.", null],
     ],
     "C",
     "Each animal keeps most of the mercury from everything that it eats, so it becomes more concentrated at each level.",
@@ -123,14 +123,14 @@ export const bank = build("8.7", [
       ["Genetic drift", "The difference in survival is not a matter of chance."],
     ],
     "D",
-    "The heterozygote has the highest fitness, so both alleles stay in the population.",
+    "The heterozygote has the highest fitness, so both alleles remain in the population.",
     "Which of the three genotypes does best?",
   ),
   question(
     "earth",
     1,
     "medium",
-    "Fossils of one kind of land reptile are found in both South America and Africa. What is the best explanation?",
+    "Fossils of one type of land reptile are found in both South America and Africa. What is the best explanation?",
     [
       [
         "The reptile swam across the ocean.",
@@ -145,7 +145,7 @@ export const bank = build("8.7", [
     ],
     "A",
     "Continental drift separated them. Biogeography, the study of where species live, gives evidence for this.",
-    "Look at the shapes of the two coasts.",
+    "Consider the shapes of the two coasts.",
   ),
   question(
     "invaders",
@@ -196,7 +196,7 @@ export const bank = build("8.7", [
     [
       ["They cannot fly.", "The question says that they are moving up."],
       ["They are used to warm weather.", "They live where it is cool."],
-      ["They have more DNA than other butterflies.", "This has nothing to do with it."],
+      ["They have more DNA than other butterflies.", "This is unrelated to it."],
       ["They will run out of mountain.", null],
     ],
     "A",

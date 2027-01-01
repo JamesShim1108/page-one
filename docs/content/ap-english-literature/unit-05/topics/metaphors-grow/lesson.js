@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("5.4", {
   summary:
-    "Hope has feathers. A soul spins thread. Follow a comparison as far as the poet does, and no farther.",
+    "How extended metaphor and personification develop an idea, examined in works by Dickinson and Whitman.",
   minutes: 9,
   learningGoals: [
     "6.B (FIG-1) Identify and explain the function of a metaphor.",

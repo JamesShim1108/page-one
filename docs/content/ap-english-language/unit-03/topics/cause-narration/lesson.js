@@ -1,8 +1,7 @@
 import { excerpts, image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.4", {
-  summary:
-    "Two ways to build an argument: show what leads to what, or tell what happened and what it meant.",
+  summary: "How cause and effect and narration function as methods of development.",
   minutes: 8,
   learningGoals: [
     "5.C (REO-1) Recognize and explain the use of methods of development to accomplish a purpose.",

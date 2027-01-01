@@ -2,7 +2,7 @@ import { lesson as build, order, section, sketch, sort, table } from "../../../k
 
 export const lesson = build("6.4", {
   summary:
-    "Four things move a currency: tastes, incomes, prices, and interest rates. The last one moves it fastest.",
+    "How changes in tastes, incomes, price levels, and interest rates affect exchange rates.",
   minutes: 11,
   learningGoals: [
     "MKT-5.E Explain what shifts the demand for and the supply of a currency, and what this does to the exchange rate, including the effects of fiscal and monetary policy.",

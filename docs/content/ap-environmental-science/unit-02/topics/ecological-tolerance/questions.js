@@ -35,7 +35,7 @@ export const bank = build("2.4", [
     ],
     "D",
     "Tolerance describes limits, such as the lowest and highest temperatures that an organism can survive.",
-    "Tolerance belongs to organisms and species and not to a whole ecosystem.",
+    "Tolerance belongs to organisms and species rather than to a whole ecosystem.",
   ),
   question(
     "tolerance-curve",
@@ -45,7 +45,7 @@ export const bank = build("2.4", [
     [
       ["6", "The curve is close to 0 here."],
       ["24", null],
-      ["100", "This is close to the greatest number of mussels and not a salinity."],
+      ["100", "This is close to the greatest number of mussels rather than a salinity."],
       ["42", "The curve is close to 0 here."],
     ],
     "C",
@@ -69,14 +69,14 @@ export const bank = build("2.4", [
     ],
     "B",
     "A salinity of 12 is in the zone of stress: within the limits, but far from the optimum.",
-    "Low is not zero. Look for where the curve touches the axis.",
+    "Low is not zero. Identify where the curve touches the axis.",
     curve,
   ),
   question(
     "individuals-and-species",
     1,
     "medium",
-    "A heat wave kills most of the fish in a pond, but a few survive. What does this show best?",
+    "A heat wave kills most of the fish in a pond, but a few survive. What does this demonstrate best?",
     [
       [
         "The fish that survived belong to a different species.",
@@ -114,7 +114,7 @@ export const bank = build("2.4", [
       ],
     ],
     "D",
-    "A wide tolerance lets a species live in more kinds of places.",
+    "A wide tolerance lets a species live in more types of places.",
     "Match the width of the range with the number of places that would fit it.",
   ),
   question(
@@ -151,22 +151,22 @@ export const bank = build("2.4", [
     "A company claims, “Our warm water is harmless, because the river’s fish can survive at 25°C.” The fish reproduce well only between 11°C and 21°C. What is the best response?",
     [
       [
-        "The claim is right, because survival is all that matters to a population.",
+        "The claim is correct, because survival is all that matters to a population.",
         "A population also has to reproduce.",
       ],
       [
-        "The claim is wrong, because every fish dies at 25°C.",
+        "The claim is incorrect, because every fish dies at 25°C.",
         "The fish can survive at that temperature.",
       ],
       [
-        "The claim is right, because warm water holds more oxygen.",
+        "The claim is correct, because warm water holds more oxygen.",
         "Warm water holds less oxygen than cold water does.",
       ],
       ["The claim is weak, because fish that survive may not reproduce.", null],
     ],
     "B",
     "25°C is outside the optimum. The fish are under stress, and few young will replace the adults that die.",
-    "The company tells the truth about survival and leaves out reproduction.",
+    "The company tells the truth about survival and omits reproduction.",
   ),
   question(
     "tolerance-curve",

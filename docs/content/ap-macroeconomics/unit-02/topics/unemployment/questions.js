@@ -44,7 +44,10 @@ export const bank = build("2.3", [
     "A robot replaces workers in a warehouse, and their skills do not fit the jobs that are open. Which type of unemployment is this?",
     [
       ["Frictional", "Frictional unemployment is the short time between jobs that fit."],
-      ["Cyclical", "Nothing here says that the economy is in a recession."],
+      [
+        "Cyclical",
+        "The information provided does not indicate that the economy is in a recession.",
+      ],
       ["Seasonal", "The time of year is not the cause."],
       ["Structural", null],
     ],
@@ -95,7 +98,7 @@ export const bank = build("2.3", [
         "The number of people with jobs is the same.",
       ],
       [
-        "It stays the same, because no one found a job.",
+        "It remains the same, because no one found a job.",
         "The count of unemployed people has changed.",
       ],
       [
@@ -113,7 +116,7 @@ export const bank = build("2.3", [
     "types",
     2,
     "medium",
-    "The natural rate of unemployment is 5%, and the actual rate is 8%. What does this tell you?",
+    "The natural rate of unemployment is 5%, and the actual rate is 8%. What does this indicate?",
     [
       ["Structural unemployment is 3%.", "Structural unemployment is part of the 5%."],
       ["Cyclical unemployment is 3%.", null],

@@ -27,7 +27,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Most Northerners saw the war as a fight to save the nation, and the aim of ending slavery came later.",
-    d: "The end slavery choice is close because Lincoln disliked slavery, but at the start he said that the war was to preserve the Union.",
+    d: "The “end slavery” choice is plausible because Lincoln disliked slavery, but at the start he said that the war was to preserve the Union.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Enslaved labor supported the Confederate war effort, and freeing it would weaken the South and add soldiers to the Union army.",
-    d: "The border states choice is close because Lincoln needed their loyalty, but they opposed emancipation and he did not apply the Proclamation to them.",
+    d: "The “border states” choice is plausible because Lincoln needed their loyalty, but they opposed emancipation and he did not apply the Proclamation to them.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Lincoln issued the order as a war measure, so it covered only the territory held by the enemy.",
-    d: "The all enslaved people choice is close because the Proclamation is remembered as ending slavery, but it excluded the border states and did not end slavery everywhere.",
+    d: "The “all enslaved people” choice is plausible because the Proclamation is remembered as ending slavery, but it excluded the border states and did not end slavery everywhere.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Once the war was a fight against slavery, Britain and France could not easily support the South without seeming to support slavery.",
-    d: "The recognition choice is close because the Confederacy hoped for recognition, but the Proclamation made it less likely.",
+    d: "The “recognition” choice is plausible because the Confederacy hoped for recognition, but the Proclamation made it less likely.",
   },
   {
     id: "q05",
@@ -130,7 +130,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Enslaved workers grew food and built defenses, and when they left for Union lines the Confederacy lost their labor.",
-    d: "The Confederate army choice is close because the Confederacy did draft some enslaved men as laborers, but those who fled joined the Union.",
+    d: "The “Confederate army” choice is plausible because the Confederacy did draft some enslaved men as laborers, but those who fled joined the Union.",
   },
   {
     id: "q06",
@@ -156,7 +156,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Lincoln spoke at a cemetery during a long and costly war, and he tied the dead to the idea “that all men are created equal.”",
-    d: "The Union victory choice is close because Gettysburg was a Union victory, but the war was not over, and Lincoln spoke of the work that remained.",
+    d: "The “Union victory” choice is plausible because Gettysburg was a Union victory, but the war was not over, and Lincoln spoke of the work that remained.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "The Emancipation Proclamation added the end of slavery to the aim of preserving the Union.",
-    d: "The reversed choice is close because it names the same two purposes, but it puts them in the wrong order.",
+    d: "The “reversed” choice is plausible because it names the same two purposes, but it puts them in the incorrect order.",
   },
   {
     id: "q08",
@@ -208,7 +208,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Without Southern votes, Congress could pass western development laws that the South had blocked.",
-    d: "The ended the tariff choice is close because the South had opposed those policies, but Congress raised the tariff and created a national bank.",
+    d: "The “ended the tariff” choice is plausible because the South had opposed those policies, but Congress raised the tariff and created a national bank.",
   },
   {
     id: "t01",
@@ -234,7 +234,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "Lincoln writes “by virtue of the power in me vested as Commander-in-Chief” and “as a fit and necessary war measure for suppressing said rebellion.”",
-    d: "The peacetime reform choice is close because emancipation was also a moral cause, but the excerpt bases the order on Lincoln's war powers.",
+    d: "The “peacetime reform” choice is plausible because emancipation was also a moral cause, but the excerpt bases the order on Lincoln's war powers.",
     stim: excerpts.emancipationProclamation,
   },
   {
@@ -258,7 +258,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "About 180,000 Black men served in the Union army, and their service strengthened the Union and the claim of African Americans to citizenship.",
-    d: "The citizenship choice is close because Black service later supported claims to citizenship, but the Proclamation did not grant it.",
+    d: "The “citizenship” choice is plausible because Black service later supported claims to citizenship, but the Proclamation did not grant it.",
     stim: excerpts.emancipationProclamation,
   },
   {
@@ -285,7 +285,7 @@ export const bank = topicBank("5.9", [
       ],
     ],
     why: "As commander-in-chief, Lincoln could take measures against the enemy, and he wished to keep the loyal slave states in the Union.",
-    d: "The Supreme Court choice is close because the Court was shaping the debate over slavery, but it had not limited Lincoln's order.",
+    d: "The “Supreme Court” choice is plausible because the Court was shaping the debate over slavery, but it had not limited Lincoln's order.",
     stim: excerpts.emancipationProclamation,
   },
 ]);

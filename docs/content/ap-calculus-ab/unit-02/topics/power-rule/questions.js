@@ -44,7 +44,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "f′(x) = (1/2)x^(−1/2) = 1/(2√x), so f′(16) = 1/(2 · 4) = 1/8.",
-    "The exponent 1/2 comes down as a factor and stays in the answer.",
+    "The exponent 1/2 comes down as a factor and remains in the answer.",
   ),
   question(
     "the-pattern",
@@ -52,7 +52,7 @@ export const bank = build("2.5", [
     "medium",
     "If f(x) = x^(5/3), what is f′(8)?",
     [
-      ["5/3", "This leaves out the factor 8^(2/3) = 4."],
+      ["5/3", "This omits the factor 8^(2/3) = 4."],
       ["20/3", null],
       [
         "32/3",
@@ -71,16 +71,16 @@ export const bank = build("2.5", [
     "If f(x) = 1/√x, what is f′(x)?",
     [
       ["−1/(2x√x)", null],
-      ["1/(2√x)", "This is the derivative of √x and not of 1/√x."],
+      ["1/(2√x)", "This is the derivative of √x rather than of 1/√x."],
       [
         "−1/(2√x)",
         "The exponent −1/2 − 1 is −3/2, so the power of x is lower than this.",
       ],
-      ["−√x/2", "Subtracting 1 from −1/2 gives −3/2 and not 1/2."],
+      ["−√x/2", "Subtracting 1 from −1/2 gives −3/2 rather than 1/2."],
     ],
     "C",
     "f(x) = x^(−1/2), so f′(x) = −(1/2)x^(−3/2) = −1/(2x√x).",
-    "The exponent has to move from −1/2 to −3/2.",
+    "The exponent must move from −1/2 to −3/2.",
   ),
   question(
     "the-pattern",
@@ -110,7 +110,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "π⁴ is a constant, about 97.4. A constant function has slope 0.",
-    "Look for the variable. If there is none, the derivative is 0.",
+    "Identify the variable. If there is none, the derivative is 0.",
   ),
   question(
     "the-pattern",

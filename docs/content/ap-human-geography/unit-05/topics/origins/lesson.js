@@ -1,8 +1,7 @@
 import { lesson as build, routeMap, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "There were no tomatoes in Italy, no chili peppers in Thailand, and no potatoes in Ireland until people carried them there.",
+  summary: "How crops and animals spread from centers of domestication around the world.",
   minutes: 8,
   learningGoals: [
     "SPS-5.A Identify major centers of domestication of plants and animals.",

@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -342,7 +342,7 @@
       {
         "id": "d",
         "label": "Part (d)",
-        "prompt": "(d) The company wants only 2.5% of bags to be light. The standard deviation will stay at 2 grams. What should the mean weight be? Show your work.",
+        "prompt": "(d) The company wants only 2.5% of bags to be light. The standard deviation will remain at 2 grams. What should the mean weight be? Show your work.",
         "required": true,
         "rows": 6,
         "placeholder": "Answer in context: name the variable, the units, and the group.",
@@ -410,14 +410,14 @@
         "field": "c",
         "label": "(c) Interpretation",
         "points": 1,
-        "guidance": "Earn the point for saying that over many random samples of 10 bags, the average number of light bags would be about 1.6."
+        "guidance": "Earn the point for stating that over many random samples of 10 bags, the average number of light bags would be about 1.6."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Boundary",
         "points": 1,
-        "guidance": "Earn the point for saying that 150 grams must be about 2 standard deviations below the mean (z = −1.96 is more exact)."
+        "guidance": "Earn the point for stating that 150 grams must be about 2 standard deviations below the mean (z = −1.96 is more exact)."
       },
       {
         "id": "d-p2",
@@ -427,12 +427,12 @@
         "guidance": "Earn the point for about 154 grams (153.92), with work that uses 150 = μ − 2(2)."
       }
     ],
-    "modelResponse": "(a) Let W be the weight of a bag. W is approximately normal with a mean of 152 grams and a standard deviation of 2 grams. For 150 grams, z = (150 − 152)/2 = −1. P(W < 150) = P(z < −1), or about 0.16.\n\n(b) (i) Each bag is light or it is not. The bags are chosen at random from a very large number, so they can be treated as independent. The number of bags is fixed at 10, and the probability that a bag is light is the same for each, about 0.16.\n\n(b) (ii) P(X ≥ 1) = 1 − P(X = 0) = 1 − 0.84¹⁰, or about 1 − 0.175 = 0.825.\n\n(c) μ = np = 10(0.16) = 1.6 bags. If the inspector took many random samples of 10 bags, the average number of light bags in a sample would be about 1.6.\n\n(d) In a normal distribution, about 2.5% of values are more than 2 standard deviations below the mean. So 150 = μ − 2(2), and μ = 154 grams.",
+    "modelResponse": "(a) Let W be the weight of a bag. W is approximately normal with a mean of 152 grams and a standard deviation of 2 grams. For 150 grams, z = (150 − 152)/2 = −1. P(W < 150) = P(z < −1), or about 0.16.\n\n(b) (i) Each bag is light or it is not. The bags are chosen at random from a very large number, so they can be treated as independent. The number of bags is fixed at 10, and the probability that a bag is light is the same for each, about 0.16.\n\n(b) (ii) P(X ≥ 1) = 1 − P(X = 0) = 1 − 0.84¹⁰, or about 1 − 0.175 = 0.825.\n\n(c) μ = np = 10(0.16) = 1.6 bags. If the inspector took many random samples of 10 bags, the average number of light bags in a sample would be about 1.6.\n\n(d) In a normal distribution, about 2.5% of values are more than 2 standard deviations below the mean. Therefore, 150 = μ − 2(2), and μ = 154 grams.",
     "alternateModel": "In (a), the empirical rule is enough. 150 grams is 1 standard deviation below the mean. About 68% of bags are within 1, so 32% are outside, and half of these, 16%, are light.",
     "commonErrors": [
       "Giving only a calculator command. Name the distribution, its mean, and its standard deviation.",
       "Listing the binomial conditions in part (b) without the chips.",
-      "Saying in part (c) that a sample will have 1.6 light bags. A mean describes many samples.",
+      "Stating in part (c) that a sample will have 1.6 light bags. A mean describes many samples.",
       "Lowering the mean in part (d). To have fewer light bags, the machine must put in more."
     ],
     "title": "Checking the chips",

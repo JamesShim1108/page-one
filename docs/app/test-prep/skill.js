@@ -35,10 +35,10 @@ function stepView(step, position, state) {
     <div class="tp-step-options" role="group" aria-labelledby="tp-step-ask">${step.options
       .map((option, index) => {
         const wrong = state.wrong.includes(index);
-        return `<button type="button" class="tp-step-option ${wrong ? "is-wrong" : ""}" data-tp-step="${index}" ${wrong ? "disabled" : ""}>${esc(option)}${wrong ? '<span class="visually-hidden"> (not this one)</span>' : ""}</button>`;
+        return `<button type="button" class="tp-step-option ${wrong ? "is-wrong" : ""}" data-tp-step="${index}" ${wrong ? "disabled" : ""}>${esc(option)}${wrong ? '<span class="visually-hidden"> (incorrect)</span>' : ""}</button>`;
       })
       .join("")}</div>
-    <p class="tp-step-hint" aria-live="polite">${state.wrong.length ? "Not that one. Try another." : ""}</p></div></li>`;
+    <p class="tp-step-hint" aria-live="polite">${state.wrong.length ? "Incorrect. Select another answer." : ""}</p></div></li>`;
 }
 
 export function createSkillPage({
@@ -70,13 +70,13 @@ export function createSkillPage({
     const next = skills[position + 1];
     const words =
       right === total
-        ? "Every one. This skill comes back later in your mixed sets, so that you keep it."
+        ? "All correct. This skill will reappear in later mixed sets to reinforce it."
         : right >= total / 2
-          ? "Good start. A few more of these will make it stick."
-          : "This one needs more work, and that is normal. Read the three moves again, and then practice.";
+          ? "Good progress. Additional practice will reinforce this skill."
+          : "This skill needs further practice. Review the three steps, and then try again.";
     return `<p>${words}</p>
       ${lesson ? `<ul class="tp-recap">${lesson.recap.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>` : ""}
-      <div class="actions">${next ? link(`/test-skill/${test.id}?skill=${next.id}`, `Next lesson: ${esc(next.title)} ${arrow}`, "btn") : link(`/test-learn/${test.id}`, `All lessons ${arrow}`, "btn")}${link(`/test-practice/${test.id}?mode=random&skill=${skill.id}`, "More of these, one at a time", "btn secondary")}<button type="button" class="text-button" data-tp-quiz="again">Try these again</button></div>`;
+      <div class="actions">${next ? link(`/test-skill/${test.id}?skill=${next.id}`, `Next lesson: ${esc(next.title)} ${arrow}`, "btn") : link(`/test-learn/${test.id}`, `All lessons ${arrow}`, "btn")}${link(`/test-practice/${test.id}?mode=random&skill=${skill.id}`, "More questions, one at a time", "btn secondary")}<button type="button" class="text-button" data-tp-quiz="again">Retry these questions</button></div>`;
   }
 
   // Links to each part, with a check mark on the ones already finished.
@@ -85,20 +85,24 @@ export function createSkillPage({
     const entry = finished.value.lessons[skill.id];
     const row = (href, title, done) =>
       `<li class="${done ? "is-done" : ""}"><button type="button" data-tp-jump="${href}">${esc(title)}${done ? '<span class="visually-hidden"> (finished)</span>' : ""}</button></li>`;
-    return `<nav class="tp-contents" aria-label="In this lesson"><ol>${lesson.parts.map((part, index) => row(`part-${index + 1}`, part.title.replace(/\.$/, ""), entry?.checks.includes(index))).join("")}${row("guide", "The method in three moves", false)}${quiz.html() ? row("quiz", "Lesson quiz", Boolean(entry?.of)) : ""}</ol></nav>`;
+    return `<nav class="tp-contents" aria-label="In this lesson"><ol>${lesson.parts.map((part, index) => row(`part-${index + 1}`, part.title.replace(/\.$/, ""), entry?.checks.includes(index))).join("")}${row("guide", "The method in three steps", false)}${quiz.html() ? row("quiz", "Lesson quiz", Boolean(entry?.of)) : ""}</ol></nav>`;
   }
 
   function practice() {
     const base = `/test-practice/${test.id}?skill=${skill.id}`;
     const endless = templatesFor(skill.id, test.id).length
-      ? link(`${base}&mode=endless`, "Endless, new numbers", "btn secondary")
+      ? link(
+          `${base}&mode=endless`,
+          "Unlimited practice with new values",
+          "btn secondary",
+        )
       : "";
-    return `<div class="actions tp-skill-actions">${skill.itemCount ? link(base, `Practice ${skill.itemCount} ${skill.itemCount === 1 ? "question" : "questions"} ${arrow}`, "btn") : ""}${endless}${skill.id === "rw-words-in-context" ? link(`/test-words/${test.id}`, "Word gym", "btn secondary") : ""}</div>`;
+    return `<div class="actions tp-skill-actions">${skill.itemCount ? link(base, `Practice ${skill.itemCount} ${skill.itemCount === 1 ? "question" : "questions"} ${arrow}`, "btn") : ""}${endless}${skill.id === "rw-words-in-context" ? link(`/test-words/${test.id}`, "Vocabulary practice", "btn secondary") : ""}</div>`;
   }
 
   function page() {
     if (!skill || !guide)
-      return `<div class="container tp-page"><section class="empty-state"><h1>That skill is not on the ${esc(test.title)}.</h1>${link(`/test-prep/${test.id}`, "See every skill", "btn")}</section></div>`;
+      return `<div class="container tp-page"><section class="empty-state"><h1>That skill is not on the ${esc(test.title)}.</h1>${link(`/test-prep/${test.id}`, "View all skills", "btn")}</section></div>`;
     const { steps, prompt } = guide.example;
     const done = state.index >= steps.length;
     const next = skills[position + 1];
@@ -115,14 +119,14 @@ export function createSkillPage({
         <p class="tp-lesson-facts">${levelMeter(skillLevel(progress, skill.id))}${lesson ? `<span>${lesson.minutes} minutes</span>` : ""}${lessonStatus(finished.value, skill).state === "done" ? "<span>✓ Lesson finished</span>" : ""}</p>${lesson ? contents() : practice()}</div>
       ${lesson ? partsView(lesson, checks) : ""}
       <div class="tp-guide-grid" id="guide" tabindex="-1">
-        <section class="tp-guide-card tp-guide-spot"><h2>Spot it</h2><p>${esc(guide.spot)}</p></section>
-        <section class="tp-guide-card"><h2>Three moves</h2><ol>${guide.moves.map((move) => `<li>${esc(move)}</li>`).join("")}</ol></section>
-        <section class="tp-guide-card tp-guide-trap"><h2>The trap</h2><p>${esc(guide.trap)}</p></section>
+        <section class="tp-guide-card tp-guide-spot"><h2>Recognizing the question</h2><p>${esc(guide.spot)}</p></section>
+        <section class="tp-guide-card"><h2>Three steps</h2><ol>${guide.moves.map((move) => `<li>${esc(move)}</li>`).join("")}</ol></section>
+        <section class="tp-guide-card tp-guide-trap"><h2>Common error</h2><p>${esc(guide.trap)}</p></section>
       </div>
-      <section class="tp-walk" aria-labelledby="tp-walk-title"><p class="eyebrow">Walk through one</p><h2 id="tp-walk-title">You choose each move</h2>
+      <section class="tp-walk" aria-labelledby="tp-walk-title"><p class="eyebrow">Guided example</p><h2 id="tp-walk-title">Select each step</h2>
         <div class="tp-walk-prompt">${paragraphs(prompt)}</div>
         <ol class="tp-steps">${steps.map((step, index) => stepView(step, index, state)).join("")}</ol>
-        ${done ? `<div class="tp-walk-done" tabindex="-1"><p><strong>That is the whole method.</strong> Now try one with no help.</p>${lesson ? "" : practice()}<button type="button" class="text-button" data-tp-step-reset>Walk through it again</button></div>` : ""}
+        ${done ? `<div class="tp-walk-done" tabindex="-1"><p><strong>You have completed the method.</strong> Next, solve a question independently.</p>${lesson ? "" : practice()}<button type="button" class="text-button" data-tp-step-reset>Repeat the guided example</button></div>` : ""}
       </section>
       ${guide.lab ? labView(guide.lab) : ""}
       ${quiz.html()}

@@ -1,7 +1,7 @@
 import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.12", {
-  summary: "In many villages, the person who feeds the family cannot sign for the land.",
+  summary: "How the roles and opportunities of women in agriculture vary among regions.",
   minutes: 6,
   learningGoals: [
     "IMP-5.C Explain geographic variations in female roles in food production and consumption.",

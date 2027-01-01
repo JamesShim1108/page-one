@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.10", {
-  summary: "Two algebra moves that turn a hard fraction into one you can integrate.",
+  summary:
+    "How to integrate rational functions by long division and by completing the square.",
   minutes: 12,
   learningGoals: [
     "FUN-6.D.a Determine indefinite integrals that require substitution or rearrangement into equivalent forms.",

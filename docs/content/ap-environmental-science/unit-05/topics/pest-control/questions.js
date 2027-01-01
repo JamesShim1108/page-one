@@ -28,7 +28,7 @@ export const bank = build("5.6", [
     ],
     "A",
     "“Herb” refers to plants. Farmers use herbicides on plants that compete with the crop.",
-    "Think of the word “herb.”",
+    "Consider the word “herb.”",
   ),
   question(
     "kinds",
@@ -91,7 +91,7 @@ export const bank = build("5.6", [
     ],
     "D",
     "The same dose killed 98% at first and only 18% after nine years. The population had changed.",
-    "The dose stayed the same. What changed?",
+    "The dose remained the same. What changed?",
     beetles,
   ),
   question(
@@ -102,7 +102,7 @@ export const bank = build("5.6", [
     [
       ["2,100", "This is the number that would die."],
       ["420", "Check the place value. 42% of 5,000 is 2,100."],
-      ["58", "This is the percent that survive and not the number."],
+      ["58", "This is the percent that survive rather than the number."],
       ["2,900", null],
     ],
     "A",
@@ -127,12 +127,12 @@ export const bank = build("5.6", [
       ],
       [
         "A test that shows how fast insects can move",
-        "The term is about farmers and chemicals.",
+        "The term concerns farmers and chemicals.",
       ],
     ],
     "A",
     "Each new spray selects for resistance, so farmers must spray more or change to something stronger.",
-    "On a treadmill, you run and stay in the same place.",
+    "On a treadmill, you run and remain in the same place.",
   ),
   question(
     "gmo",
@@ -149,10 +149,7 @@ export const bank = build("5.6", [
         "It targets certain insects, and those can become resistant.",
       ],
       ["It can be grown with less insecticide.", null],
-      [
-        "It removes the need for water.",
-        "Resistance to insects has nothing to do with water.",
-      ],
+      ["It removes the need for water.", "Resistance to insects is unrelated to water."],
     ],
     "A",
     "The plant protects itself, so farmers can spray less.",
@@ -162,11 +159,11 @@ export const bank = build("5.6", [
     "gmo",
     7,
     "hard",
-    "A region replaces 40 local kinds of corn with one engineered variety. What is a likely unintended consequence?",
+    "A region replaces 40 local types of corn with one engineered variety. What is a likely unintended consequence?",
     [
-      ["One new disease could spread through the whole crop.", null],
+      ["One new disease could spread through the entire crop.", null],
       [
-        "Every insect pest in the region disappears for good.",
+        "Every insect pest in the region disappears permanently.",
         "Pests can adapt, and new ones can arrive.",
       ],
       ["Soil turns to salt.", "Salinization comes from irrigation."],

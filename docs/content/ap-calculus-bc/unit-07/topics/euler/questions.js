@@ -7,7 +7,7 @@ export const bank = build("7.5", [
     "easy",
     "With Euler’s method, dy/dx = x + y, y(0) = 1, and a step of 0.5, what is the estimate of y(0.5)?",
     [
-      ["1.25", "The slope at (0, 1) is 1 and not 0.5."],
+      ["1.25", "The slope at (0, 1) is 1 rather than 0.5."],
       ["1.5", null],
       ["1", "This is the starting value."],
       ["2", "This uses a step of 1."],
@@ -32,7 +32,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "At each point, the method finds the slope from the differential equation and goes along that line for one step.",
-    "What does a differential equation tell you at a point?",
+    "What does a differential equation specify at a point?",
   ),
   question(
     "step",
@@ -55,8 +55,8 @@ export const bank = build("7.5", [
     "medium",
     "For dy/dx = y − x and f(0) = 2, two steps of size 1 are used. What is the estimate of f(2)?",
     [
-      ["6", "The slope at (1, 4) is 3 and not 2."],
-      ["8", "The second slope is 4 − 1 and not 4."],
+      ["6", "The slope at (1, 4) is 3 rather than 2."],
+      ["8", "The second slope is 4 − 1 rather than 4."],
       ["7", null],
       ["4", "This is the estimate of f(1)."],
     ],
@@ -71,10 +71,10 @@ export const bank = build("7.5", [
     "A solution curve is concave up on the interval of interest. How does an Euler’s method estimate compare with the true value?",
     [
       ["It is exact.", "It would be exact if the curve were a line."],
-      ["It is too large.", "This happens when the curve is concave down."],
+      ["It is too large.", "This occurs when the curve is concave down."],
       [
         "It may be either one, whatever the concavity.",
-        "When the curve is concave up all along, the lines stay below.",
+        "When the curve is concave up all along, the lines remain below.",
       ],
       ["It is too small.", null],
     ],
@@ -86,18 +86,18 @@ export const bank = build("7.5", [
     "error",
     1,
     "medium",
-    "How can you usually make an Euler’s method estimate more accurate?",
+    "How can the accuracy of an Euler’s method approximation usually be improved?",
     [
       ["Start from a different initial condition.", "This would give another solution."],
       ["Use more and smaller steps.", null],
       ["Use larger steps.", "A larger step goes farther along the wrong slope."],
       [
         "Use the slope at the end of the interval for every step.",
-        "The slope has to be found at each new point.",
+        "The slope must be found at each new point.",
       ],
     ],
     "A",
-    "With a smaller step, the slope is corrected more often, and the path stays closer to the curve.",
+    "With a smaller step, the slope is corrected more often, and the path remains closer to the curve.",
     "How often should you check the direction?",
   ),
   question(
@@ -106,7 +106,7 @@ export const bank = build("7.5", [
     "hard",
     "Let dy/dx = 3 + ky, where k is a constant, and y(0) = 1. One step of Euler’s method with size 0.2 gives y(0.2) ≈ 2. What is k?",
     [
-      ["5", "This is the slope, 3 + k, and not k."],
+      ["5", "This is the slope, 3 + k, not k."],
       ["1", "Then the slope would be 4, and the estimate would be 1.8."],
       ["2", null],
       ["0.2", "This is the size of the step."],

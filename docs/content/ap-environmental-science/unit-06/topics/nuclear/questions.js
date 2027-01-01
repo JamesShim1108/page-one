@@ -22,7 +22,7 @@ export const bank = build("6.6", [
     [
       [
         "Two small atoms join to make a larger one.",
-        "This is fusion, which happens in the sun.",
+        "This is fusion, which occurs in the sun.",
       ],
       ["A large atom splits and releases heat.", null],
       ["Uranium burns with oxygen.", "Nothing is burned in a reactor."],
@@ -30,7 +30,7 @@ export const bank = build("6.6", [
     ],
     "A",
     "A neutron strikes uranium-235. The atom splits and releases heat and more neutrons.",
-    "Think of the word “fissure,” a split or crack.",
+    "Consider the word “fissure,” a split or crack.",
   ),
   question(
     "fission",
@@ -73,12 +73,12 @@ export const bank = build("6.6", [
     [
       ["It turns into a gas at room temperature.", "Used fuel is solid."],
       ["It weighs more than all of the coal ash in the world.", "Its mass is small."],
-      ["It stays radioactive for thousands of years.", null],
+      ["It remains radioactive for thousands of years.", null],
       ["It can be used as fertilizer only once.", "It must never be used in this way."],
     ],
     "A",
     "Storage sites must keep people and groundwater safe for a very long time.",
-    "Think about how long it stays dangerous.",
+    "Consider how long it remains dangerous.",
   ),
   question(
     "halflife",
@@ -134,7 +134,7 @@ export const bank = build("6.6", [
     "halflife",
     6,
     "hard",
-    "Waste from a hospital must fall to 1/8 of its first level of radioactivity before it can be thrown away. Its half-life is 6 hours. How long must it be stored?",
+    "Waste from a hospital must fall to 1/8 of its first level of radioactivity before it can be discarded. Its half-life is 6 hours. How long must it be stored?",
     [
       ["18 hours", null],
       ["12 hours", "After 12 hours, 1/4 is left."],
@@ -143,6 +143,6 @@ export const bank = build("6.6", [
     ],
     "D",
     "1/8 = 1/2 × 1/2 × 1/2, so three half-lives must pass. 3 × 6 = 18 hours.",
-    "How many times must you halve 1 to get 1/8?",
+    "How many times must you halve 1 to obtain 1/8?",
   ),
 ]);

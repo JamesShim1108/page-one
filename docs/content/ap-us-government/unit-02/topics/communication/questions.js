@@ -23,7 +23,7 @@ export const bank = build("2.7", [
         "The power to threaten members of Congress with jail",
         "Presidents have no such power.",
       ],
-      ["A position from which the president can speak to the whole nation", null],
+      ["A position from which the president can speak to the entire nation", null],
       [
         "The right to preach in any place of worship",
         "“Pulpit” is a figure of speech here.",
@@ -53,7 +53,7 @@ export const bank = build("2.7", [
     ],
     "C",
     "Families heard the president’s own voice, without a reporter in between.",
-    "Ask who stood between the president and the listener.",
+    "Determine who stood between the president and the listener.",
   ),
   question(
     "agenda",
@@ -66,7 +66,7 @@ export const bank = build("2.7", [
         "To choose the members of a congressional committee",
         "Party leaders in Congress do this.",
       ],
-      ["To count the votes in an election", "This has nothing to do with it."],
+      ["To count the votes in an election", "This is unrelated to it."],
       ["To shape which issues people pay attention to", null],
     ],
     "B",
@@ -77,7 +77,7 @@ export const bank = build("2.7", [
     "agenda",
     3,
     "medium",
-    "Which conclusion about the speech do the data best support?",
+    "Which of the following conclusions about the speech do the data best support?",
     [
       [
         "It changed most people’s minds about the bill.",
@@ -138,7 +138,7 @@ export const bank = build("2.7", [
     ],
     "C",
     "The message may be loud and still not reach the people whom it is meant to persuade.",
-    "Think about who follows whom.",
+    "Consider who follows whom.",
   ),
   question(
     "tools",
@@ -159,7 +159,7 @@ export const bank = build("2.7", [
     ],
     "B",
     "Lincoln tied the war to the idea of equality and to government by the people.",
-    "Ask what changed in how people thought.",
+    "Determine what changed in how people thought.",
   ),
   question(
     "agenda",
@@ -178,11 +178,11 @@ export const bank = build("2.7", [
       ["One president gets far more news coverage than all 535 members combined.", null],
       [
         "Presidents have had to work with Congress since the Constitution was adopted.",
-        "This says nothing about communication.",
+        "This does not address communication.",
       ],
     ],
     "A",
     "It compares the two branches directly on how much attention they get.",
-    "The claim is a comparison, so the evidence should be one too.",
+    "The claim is a comparison, so the evidence should be one as well.",
   ),
 ]);

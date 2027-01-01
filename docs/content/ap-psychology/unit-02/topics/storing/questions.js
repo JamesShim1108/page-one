@@ -73,7 +73,7 @@ export const bank = build("2.5", [
       ],
     ],
     "A",
-    "Short-term memory holds about seven items or fewer. Nobody has found the limit of long-term memory.",
+    "Short-term memory holds about seven items or fewer. No one has found the limit of long-term memory.",
     "Sensory memory takes in a great deal but loses it almost at once.",
   ),
   question(
@@ -98,7 +98,7 @@ export const bank = build("2.5", [
     ],
     "A",
     "Relating terms to her own life gives them meaning and links them with what she already knows.",
-    "Ask whether the student is adding a connection or only going over the words.",
+    "Determine whether the student is adding a connection or only going over the words.",
   ),
   question(
     "when-storage-fails",
@@ -111,12 +111,12 @@ export const bank = build("2.5", [
       ["Source amnesia", "This is forgetting where information came from."],
       [
         "Encoding specificity",
-        "This is about cues that match the conditions of learning.",
+        "This concerns cues that match the conditions of learning.",
       ],
     ],
     "B",
     "Infantile amnesia is normal and is linked to the development of the brain and of language.",
-    "Nobody was injured. This happens to nearly everyone.",
+    "No one was injured. This happens to nearly everyone.",
   ),
   question(
     "rehearsal",
@@ -151,7 +151,7 @@ export const bank = build("2.5", [
     [
       [
         "The number of words was the same for all students.",
-        "This controls the difficulty of the task and not the ability of the students.",
+        "This controls the difficulty of the task rather than the ability of the students.",
       ],
       ["The students were randomly assigned to the tasks.", null],
       [
@@ -172,7 +172,7 @@ export const bank = build("2.5", [
     "when-storage-fails",
     1,
     "medium",
-    "After an operation that removed most of his hippocampus, the patient H.M. improved at a mirror-tracing task over several days but did not remember having done it. What does this show?",
+    "After an operation that removed most of his hippocampus, the patient H.M. improved at a mirror-tracing task over several days but did not remember having done it. What does this demonstrate?",
     [
       [
         "He had retrograde amnesia for all of his childhood",
@@ -190,13 +190,13 @@ export const bank = build("2.5", [
     ],
     "A",
     "His skill improved, so procedural learning was stored. He had no memory of the practice sessions themselves.",
-    "Two kinds of memory are involved: what he could do and what he could tell you.",
+    "Two types of memory are involved: what he could do and what he could tell you.",
   ),
   question(
     "when-storage-fails",
     4,
     "hard",
-    "Researchers find that a woman with highly superior autobiographical memory has some brain structures that differ in size from those of other people. Which conclusion is best supported?",
+    "Researchers find that a woman with highly superior autobiographical memory has some brain structures that differ in size from those of other people. Which of the following conclusions is best supported?",
     [
       ["Brain differences may be related to her memory.", null],
       [
@@ -208,7 +208,7 @@ export const bank = build("2.5", [
         "One case cannot support a claim about everyone.",
       ],
       [
-        "Autobiographical memory has nothing to do with the brain.",
+        "Autobiographical memory is unrelated to the brain.",
         "The finding suggests that there is a connection.",
       ],
     ],

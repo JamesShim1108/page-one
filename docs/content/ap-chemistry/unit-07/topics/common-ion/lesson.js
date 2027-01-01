@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.12", {
-  summary: "Salt dissolves less in salty water. Le Châtelier could have told you.",
+  summary: "How a common ion reduces the solubility of a salt.",
   minutes: 6,
   learningGoals: [
     "7.12.A Identify the solubility of a salt, and/or the value of Ksp for the salt, based on the concentration of a common ion already present in solution.",

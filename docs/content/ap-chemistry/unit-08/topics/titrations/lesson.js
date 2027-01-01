@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("8.5", {
   summary:
-    "A titration curve is a story with four scenes. Learn to read them, and you can find a concentration, a pKa, and even the number of protons.",
+    "How to interpret titration curves to determine concentration, pKa, and the number of acidic protons.",
   minutes: 10,
   learningGoals: [
     "8.5.A Explain results from the titration of a mono- or polyprotic acid or base solution, in relation to the properties of the solution and its components.",

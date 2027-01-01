@@ -24,7 +24,7 @@ export const bank = build("9.4", [
       ["Melting land ice and the expansion of warm water", null],
       [
         "Stronger tides and larger waves",
-        "These change the level for hours and not for years.",
+        "These change the level for hours rather than for years.",
       ],
       [
         "Melting sea ice and falling temperatures",
@@ -88,10 +88,7 @@ export const bank = build("9.4", [
     [
       ["33%", "This is the number of millimeters. Divide it by the total."],
       ["59%", "This is the share of all the other causes."],
-      [
-        "70%",
-        "This leaves out the melting of ice sheets and other causes from the total.",
-      ],
+      ["70%", "This omits the melting of ice sheets and other causes from the total."],
       ["41%", null],
     ],
     "A",
@@ -103,7 +100,7 @@ export const bank = build("9.4", [
     "sea",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       ["Glaciers added more than ice sheets did.", "17 mm is less than 24."],
       ["Melting ice added more than expansion did.", null],
@@ -134,7 +131,7 @@ export const bank = build("9.4", [
     "people",
     7,
     "hard",
-    "A coastal city can spend money on a higher sea wall or on cutting its emissions. Which statement compares them fairly?",
+    "A coastal city can spend money on a higher sea wall or on cutting its emissions. Which of the following statements compares them fairly?",
     [
       ["The wall protects the city sooner, and the cuts deal with the cause.", null],
       ["Both would stop the rise within a year.", "Neither one could."],

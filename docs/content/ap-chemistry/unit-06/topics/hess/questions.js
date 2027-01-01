@@ -24,11 +24,11 @@ export const bank = build("6.9", [
     [
       ["+60 kJ/mol", "The equation has been multiplied."],
       ["+20 kJ/mol", "Multiply by 3. Do not divide."],
-      ["+360 kJ/mol", "The factor is 3 and not 6."],
+      ["+360 kJ/mol", "The factor is 3 rather than 6."],
       ["+180 kJ/mol", null],
     ],
     "B",
-    "Every coefficient is multiplied by 3, so ΔH is too.",
+    "Every coefficient is multiplied by 3, so ΔH is as well.",
     "By which number was the equation multiplied?",
   ),
   question(
@@ -47,7 +47,7 @@ export const bank = build("6.9", [
     ],
     "D",
     "Only the start and the end decide the total change.",
-    "Think of two trails to the same campsite.",
+    "Consider two trails to the same campsite.",
   ),
   question(
     "solve",
@@ -61,7 +61,7 @@ export const bank = build("6.9", [
       ["−1,000 kJ/mol", "Add the values. Do not multiply them."],
     ],
     "D",
-    "The two reactions add up to the target: −50 + 20 = −30.",
+    "The two reactions sum to the target: −50 + 20 = −30.",
     "Add the equations. What cancels?",
   ),
   question(
@@ -98,16 +98,13 @@ export const bank = build("6.9", [
     "solve",
     4,
     "medium",
-    "To reach a target equation, you reverse one reaction and double another. What must you do to the ΔH values?",
+    "To obtain a target equation, one reaction is reversed and another is doubled. How must the ΔH values be adjusted?",
     [
       [
         "Nothing, because energy is conserved",
         "The values belong to the equations as written.",
       ],
-      [
-        "Reverse both signs, and double both values",
-        "Each reaction gets its own change.",
-      ],
+      ["Reverse both signs, and double both values", "Each reaction has its own change."],
       ["Change the sign of the first, and double the second", null],
       ["Square the second value", "Multiply it by 2."],
     ],
@@ -122,12 +119,12 @@ export const bank = build("6.9", [
     "(1) C + O₂ → CO₂, −394; (2) H₂ + ½ O₂ → H₂O, −286; (3) CH₄ + 2 O₂ → CO₂ + 2 H₂O, −890 (all in kJ/mol). What is ΔH for C + 2 H₂ → CH₄?",
     [
       ["−76 kJ/mol", null],
-      ["+210 kJ/mol", "Reaction 2 has to be doubled."],
+      ["+210 kJ/mol", "Reaction 2 must be doubled."],
       ["+76 kJ/mol", "Check the signs when you add."],
       ["−1,856 kJ/mol", "Reverse reaction 3, so its sign changes."],
     ],
     "C",
     "−394 + 2(−286) + 890 = −76 kJ/mol.",
-    "CH₄ has to be on the right, so which reaction is reversed?",
+    "CH₄ must be on the right, so which reaction is reversed?",
   ),
 ]);

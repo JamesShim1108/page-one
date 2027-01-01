@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.8", {
   summary:
-    "Suppose that you could walk to school, to work, and to a bakery. Who would like this, and who could still afford the rent?",
+    "The benefits and drawbacks of sustainable design, including mixed land use and walkability.",
   minutes: 7,
   learningGoals: [
     "IMP-6.C Identify the different urban design initiatives and practices.",

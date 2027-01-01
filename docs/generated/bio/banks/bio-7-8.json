@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -344,10 +344,10 @@
     "title": "Continuing Evolution",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "You do not need a fossil to see evolution. You need a hospital, a field, or a week with some bacteria."
+    "summary": "Evidence of ongoing evolution, including resistance to antibiotics and pesticides."
   },
   "framework": null,
-  "contentRevision": "de94b80a2a8e52c4",
+  "contentRevision": "1c2148f1069939c3",
   "questions": [
     {
       "id": "bio-7-8-q01",
@@ -385,23 +385,23 @@
       "concept": "watch",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which statement about evolution is correct?",
+      "prompt": "Which of the following statements about evolution is correct?",
       "choices": [
         "It ended when humans appeared.",
-        "It takes place only in simple organisms.",
+        "It occurs only in simple organisms.",
         "It can be seen only in fossils.",
         "It goes on in all living things."
       ],
       "correctAnswer": 3,
       "explanation": "Mutation, drift, and selection never stop.",
       "choiceExplanations": [
-        "Humans are still evolving too.",
+        "Humans are still evolving as well.",
         "All living things evolve.",
         "It can be watched in bacteria within weeks.",
         "Mutation, drift, and selection never stop."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Is there any population in which mutation never takes place?",
+      "distinguisher": "Is there any population in which mutation never occurs?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -427,7 +427,7 @@
       "choiceExplanations": [
         "Mutations change the proteins on the surface of the virus, so immune cells may no longer recognize it.",
         "They do not.",
-        "It goes on changing.",
+        "It continues changing.",
         "Protection lasts longer than this."
       ],
       "nearMissIndex": 2,
@@ -455,7 +455,7 @@
       "correctAnswer": 2,
       "explanation": "Evolution is counted in generations. Some bacteria divide every 20 minutes, and an elephant has a calf after about 22 months.",
       "choiceExplanations": [
-        "Evolution has nothing to do with wanting.",
+        "Evolution is unrelated to wanting.",
         "All species continue to evolve.",
         "Evolution is counted in generations. Some bacteria divide every 20 minutes, and an elephant has a calf after about 22 months.",
         "They have far fewer."
@@ -548,9 +548,9 @@
       "correctAnswer": 1,
       "explanation": "The table shows that the two rose together. A control group is needed to see whether resistance would have risen in any case.",
       "choiceExplanations": [
-        "This has nothing to do with resistance.",
+        "This is unrelated to resistance.",
         "The table shows that the two rose together. A control group is needed to see whether resistance would have risen in any case.",
-        "There would still be nothing to compare it with.",
+        "There would still be no basis for comparison.",
         "This has been done."
       ],
       "nearMissIndex": 2,
@@ -674,7 +674,7 @@
         "Nothing suggests this.",
         "This is natural selection within one body. The drug removed the cells that it could kill.",
         "Cells do not decide.",
-        "The tumor cells and not the body are what changed."
+        "The tumor cells rather than the body are what changed."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Think of the tumor as a population.",
@@ -691,7 +691,7 @@
       "concept": "resistance",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A patient stops taking an antibiotic as soon as he feels better, though his doctor told him to go on. Why might this be a problem?",
+      "prompt": "A patient stops taking an antibiotic as soon as he feels better, although his doctor instructed him to complete the full course. Why might this be a problem?",
       "choices": [
         "The antibiotic will turn into a virus and infect him again.",
         "The bacteria will learn the shape of the drug.",

@@ -122,7 +122,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "Over 5 years the population is multiplied by 22000/18000. So the growth factor per 5 years is 22000/18000, and P(t) = 18000(22000/18000)^(t/5). Check: P(5) = 22000.",
+        "Over 5 years the population is multiplied by 22000/18000. Therefore, the growth factor per 5 years is 22000/18000, and P(t) = 18000(22000/18000)^(t/5). Check: P(5) = 22000.",
       sourceIds: ["ced", "ced-topic-2-5"],
       choiceExplanations: [
         "Adding 800 per year is a linear model.",
@@ -238,7 +238,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "The number of visitors to a website t months after launch is modeled by V(t) = 900(1.15)ᵗ for 0 ≤ t ≤ 12. Which statement about using the model to predict V(60) is most appropriate?",
+        "The number of visitors to a website t months after launch is modeled by V(t) = 900(1.15)ᵗ for 0 ≤ t ≤ 12. Which of the following statements about using the model to predict V(60) is most appropriate?",
       choices: [
         "V(60) is a reliable prediction, because exponential models are valid for all real inputs.",
         "V(60) cannot be computed, because 60 is not a whole number of years.",

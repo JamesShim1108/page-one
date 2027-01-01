@@ -23,7 +23,7 @@ export const bank = {
       ],
       choices: ["4", "1", "5", "3"],
       correctAnswer: 2,
-      explanation: "g(3) = 1, and f(1) = 5. So f(g(3)) = 5.",
+      explanation: "g(3) = 1, and f(1) = 5. Therefore, f(g(3)) = 5.",
       sourceIds: ["ced", "ced-topic-2-7"],
       choiceExplanations: [
         "4 is f(3), which ignores g.",
@@ -100,7 +100,7 @@ export const bank = {
         "f(g(x)) = (5x)³ + 2 = 125x³ + 2.",
       ],
       nearMissIndex: 0,
-      distinguisher: "The inner function is what sits inside the parentheses.",
+      distinguisher: "The inner function is what appears inside the parentheses.",
     },
     {
       id: "precalculus-2-7-q05",
@@ -122,7 +122,7 @@ export const bank = {
       ],
       choices: ["−1", "1", "2", "3"],
       correctAnswer: 1,
-      explanation: "f(0) = 3, and g(3) = 1. So g(f(0)) = 1.",
+      explanation: "f(0) = 3, and g(3) = 1. Therefore, g(f(0)) = 1.",
       sourceIds: ["ced", "ced-topic-2-7"],
       choiceExplanations: [
         "f(g(0)) = f(2) = −1 composes in the other order.",

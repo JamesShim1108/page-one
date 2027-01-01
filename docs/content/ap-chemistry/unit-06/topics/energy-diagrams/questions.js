@@ -42,7 +42,7 @@ export const bank = build("6.2", [
     ],
     "B",
     "P is 45 kJ/mol higher than Q.",
-    "Which one goes up?",
+    "Which one increases?",
     levels,
   ),
   question(
@@ -53,7 +53,7 @@ export const bank = build("6.2", [
     [
       ["The system has lost energy.", null],
       ["The surroundings have lost energy.", "They have gained it."],
-      ["The process is slow.", "The sign says nothing about speed."],
+      ["The process is slow.", "The sign does not address speed."],
       ["The system has gained energy.", "Then the sign would be positive."],
     ],
     "C",
@@ -74,7 +74,7 @@ export const bank = build("6.2", [
       ["The liquid is higher than the solid, and the arrow points up.", null],
       [
         "The solid is higher than the liquid, and the arrow points up.",
-        "The arrow has to go from the solid to the liquid.",
+        "The arrow must go from the solid to the liquid.",
       ],
     ],
     "A",
@@ -89,7 +89,7 @@ export const bank = build("6.2", [
     [
       ["25 kJ/mol", "This is for R → P."],
       ["45 kJ/mol", "This is for P → Q."],
-      ["0 kJ/mol", "The system loses energy, and it has to go somewhere."],
+      ["0 kJ/mol", "The system loses energy, and it must go somewhere."],
       ["70 kJ/mol", null],
     ],
     "A",
@@ -101,7 +101,7 @@ export const bank = build("6.2", [
     "signs",
     4,
     "medium",
-    "What can you NOT learn from a diagram that shows only the levels of reactants and products?",
+    "What can NOT be determined from a diagram that shows only the levels of reactants and products?",
     [
       ["Whether energy is released", "Compare the two levels."],
       ["How fast the reaction goes at first", null],
@@ -110,7 +110,7 @@ export const bank = build("6.2", [
     ],
     "C",
     "For speed, you need the activation energy, which is not shown.",
-    "What does the hill in the middle tell you?",
+    "What does the hill in the middle indicate?",
   ),
   question(
     "levels",
@@ -137,12 +137,12 @@ export const bank = build("6.2", [
       ["60 kJ, from the surroundings to the system", null],
       [
         "30 kJ, from the surroundings to the system",
-        "This would be right for half as much reaction.",
+        "This would be correct for half as much reaction.",
       ],
       ["15 kJ, from the system to the surroundings", "Multiply by the number of moles."],
       [
         "60 kJ, from the system to the surroundings",
-        "The reverse reaction goes up, so it takes energy in.",
+        "The reverse reaction increases, so it takes energy in.",
       ],
     ],
     "D",

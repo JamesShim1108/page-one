@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.9", {
-  summary: "One equation gives the pH of any buffer. You only need pKa and a ratio.",
+  summary: "How to calculate the pH of a buffer with the Henderson–Hasselbalch equation.",
   minutes: 6,
   learningGoals: [
     "8.9.A Identify the pH of a buffer solution based on the identity and concentrations of the conjugate acid-base pair used to create the buffer.",

@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "Why sand drains, clay holds, and loam grows the best crops.",
+  summary: "How soil texture affects water retention, drainage, and fertility.",
   minutes: 10,
   learningGoals: [
     "ERT-4.C Describe similarities and differences between properties of different soil types.",
@@ -28,7 +28,7 @@ export const lesson = build("4.3", {
         ),
         "Porosity is the share of the soil that is open space. Permeability is how easily water flows through it. They are not the same. Clay has a lot of open space in total, but each pore is tiny, so water moves through it very slowly.",
         graph(
-          "Water left in two soils after a heavy rain (invented data for practice)",
+          "Water left in two soils after a heavy rain (hypothetical data)",
           "Two falling curves over 48 hours. The sand curve drops quickly from 40 to about 8 percent. The clay curve falls slowly from 48 to about 38 percent.",
           [0, 48],
           [0, 55],

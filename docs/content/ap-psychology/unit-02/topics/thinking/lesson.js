@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
   summary:
-    "How people form concepts, solve problems, and decide, and the shortcuts that lead them astray.",
+    "How people form concepts, solve problems, and make decisions, and how heuristics and biases affect judgment.",
   minutes: 14,
   learningGoals: [
     "2.2.A Explain how psychological concepts and theories account for thinking, problem-solving, judgment, and decision-making.",

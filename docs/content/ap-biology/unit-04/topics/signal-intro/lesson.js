@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "How a molecule that stays outside the cell changes what happens inside it.",
+  summary:
+    "How reception, transduction, and response convert an external signal into a change within the cell.",
   minutes: 9,
   learningGoals: [
     "4.2.A Describe the components of a signal transduction pathway.",

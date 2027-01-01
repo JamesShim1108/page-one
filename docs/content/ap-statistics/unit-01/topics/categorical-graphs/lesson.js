@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("1.4", {
   summary:
-    "Bar charts and pie charts, and the small choices that make one honest or misleading.",
+    "How to represent categorical data with graphs, and how to recognize misleading displays.",
   minutes: 6,
   learningGoals: [
     "1.4.A Construct graphical representations for categorical data.",

@@ -26,7 +26,7 @@ export const bank = build("6.5", [
       ["To an amino acid", "Repressors that control operons bind to DNA."],
     ],
     "C",
-    "The operator is a stretch of DNA near the promoter. When a repressor sits there, RNA polymerase cannot go forward.",
+    "The operator is a stretch of DNA near the promoter. When a repressor is bound there, RNA polymerase cannot go forward.",
     "It is a stretch of DNA that works as an on-off switch.",
   ),
   question(
@@ -57,7 +57,7 @@ export const bank = build("6.5", [
     ],
     "B",
     "Epigenetic changes affect how genes are used without changing the order of the bases, and they can be undone.",
-    "Look for a change that leaves the sequence as it was.",
+    "Identify a change that leaves the sequence as it was.",
   ),
   question(
     "operon",
@@ -81,7 +81,7 @@ export const bank = build("6.5", [
     "What is a constitutively expressed gene?",
     [
       ["One that is on only when a signal arrives", "This is an inducible gene."],
-      ["One that has been silenced for good", "A gene that is expressed is on."],
+      ["One that has been silenced permanently", "A gene that is expressed is on."],
       ["One that is found only in bacteria", "Eukaryotes have many of them."],
       ["One that is on all the time", null],
     ],
@@ -117,7 +117,7 @@ export const bank = build("6.5", [
       ["Their RNA polymerase does not work.", "The gene would then never be expressed."],
     ],
     "A",
-    "The enzyme is made at a high level with or without lactose. The switch is stuck on, as it would be with no working repressor.",
+    "The enzyme is made at a high level with or without lactose. The switch is permanently active, as it would be with no working repressor.",
     "The gene is always on. What usually keeps it off?",
     lac,
   ),
@@ -148,10 +148,7 @@ export const bank = build("6.5", [
     "hard",
     "Six genes on four different chromosomes of a mouse are all turned on by one hormone. What is the best explanation?",
     [
-      [
-        "The six genes are part of one operon.",
-        "The genes of an operon sit side by side.",
-      ],
+      ["The six genes are part of one operon.", "The genes of an operon are adjacent."],
       ["They have the same regulatory sequence.", null],
       [
         "The genes move to one chromosome when the hormone arrives.",
@@ -170,7 +167,7 @@ export const bank = build("6.5", [
     "When acetyl groups are added to histones, DNA is wound around them less tightly. Which effect on nearby genes is most likely?",
     [
       ["They are lost from the chromosome.", "Loosening does not remove DNA."],
-      ["Their codons change.", "The order of bases stays the same."],
+      ["Their codons change.", "The order of bases remains the same."],
       [
         "They are transcribed less.",
         "This is what happens when DNA is wound more tightly.",

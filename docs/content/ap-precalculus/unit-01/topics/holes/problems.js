@@ -233,7 +233,7 @@ export const problems = [
           ask.equations("Vertical asymptotes", [xEquals(a), xEquals(c)]),
         ],
         solution: [
-          `The factor ${rootText(a)} appears once in the numerator and twice in the denominator. One copy cancels, but one copy stays in the denominator.`,
+          `The factor ${rootText(a)} appears once in the numerator and twice in the denominator. One copy cancels, but one copy remains in the denominator.`,
           `Because ${rootText(a)} is still in the denominator after canceling, the graph has no hole there. It has a vertical asymptote at x = ${num(a)}, and another at x = ${num(c)}.`,
         ],
         data: { a, b, c, text },

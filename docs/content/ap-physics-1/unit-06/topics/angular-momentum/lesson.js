@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary: "How much spin does it have, and how long do you have to twist to change it?",
+  summary: "How to calculate angular momentum and angular impulse.",
   minutes: 8,
   learningGoals: [
     "6.3.A Describe the angular momentum of an object or system.",

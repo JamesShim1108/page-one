@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "description": "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
     "quizzes": [
       {
         "id": "psych-3-practice",
@@ -205,7 +205,7 @@
       "title": "Themes and Methods in Developmental Psychology",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "The big questions about how people change, and two ways to study them."
+      "summary": "The major themes of developmental psychology, and the use of cross-sectional and longitudinal research."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Operant Conditioning",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "How consequences make a behavior more or less likely, and why timing matters."
+    "summary": "How reinforcement and punishment shape behavior, and how schedules of reinforcement differ."
   },
   "framework": null,
-  "contentRevision": "8b322280798bee7b",
+  "contentRevision": "86ca46584e342298",
   "questions": [
     {
       "id": "psych-3-8-q01",
@@ -239,7 +239,7 @@
       "concept": "consequences",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A car beeps until the driver fastens the seat belt. The driver now fastens it sooner. What is this an example of?",
+      "prompt": "A car beeps until the driver fastens the seat belt. The driver now fastens it sooner. Of which concept is this an example?",
       "choices": [
         "Positive punishment",
         "Negative punishment",
@@ -280,7 +280,7 @@
       "explanation": "The reward comes after a set number of responses.",
       "choiceExplanations": [
         "The number does not change. It is always ten.",
-        "The reward depends on the number of drinks and not on time.",
+        "The reward depends on the number of drinks rather than on time.",
         "Most purchases do not earn a reward.",
         "The reward comes after a set number of responses."
       ],
@@ -299,7 +299,7 @@
       "concept": "consequences",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Ty argues with a referee and is sent to the bench. He argues less in later games. What is this an example of?",
+      "prompt": "Ty argues with a referee and is sent to the bench. He argues less in later games. Of which concept is this an example?",
       "choices": [
         "Negative punishment",
         "Negative reinforcement",
@@ -339,13 +339,13 @@
       "correctAnswer": 1,
       "explanation": "The trainer rewards steps that get closer and closer to the goal.",
       "choiceExplanations": [
-        "The trainer is building a behavior and not ending one.",
+        "The trainer is building a behavior rather than ending one.",
         "The trainer rewards steps that get closer and closer to the goal.",
         "This is a return to natural behavior.",
         "Nothing unpleasant is taken away."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for a standard that rises. Each reward asks for a little more than the last.",
+      "distinguisher": "Look for a standard that rises. Each reward asks for slightly more than the last.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -371,7 +371,7 @@
       "choiceExplanations": [
         "Responding speeds up as a predictable time comes near, which gives the scalloped pattern.",
         "Quizzes on unknown days would lead to steadier studying.",
-        "The quiz depends on the day and not on how much students study.",
+        "The quiz depends on the day rather than on how much students study.",
         "The quiz does not come after a changing number of responses."
       ],
       "nearMissIndex": 1,
@@ -445,7 +445,7 @@
       "concept": "strange-results",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "A golfer taps her shoe twice, makes a long putt, and taps her shoe before every putt from then on. What does this show?",
+      "prompt": "A golfer taps her shoe twice, makes a long putt, and taps her shoe before every putt from then on. What does this demonstrate?",
       "choices": [
         "Shaping",
         "Superstitious behavior",
@@ -461,7 +461,7 @@
         "She has not given up."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask whether the behavior caused the result. Here it did not.",
+      "distinguisher": "Determine whether the behavior caused the result. Here it did not.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -475,7 +475,7 @@
       "concept": "reinforcers-and-shaping",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Which of these is a primary reinforcer?",
+      "prompt": "Which of the following is a primary reinforcer?",
       "choices": [
         "A gold star",
         "Money",
@@ -505,7 +505,7 @@
       "concept": "consequences",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "Whenever Ivy whines in a store, her father buys her candy, and the whining stops. Over time, she whines more, and he buys candy more quickly. Which statement describes both people?",
+      "prompt": "Whenever Ivy whines in a store, her father buys her candy, and the whining stops. Over time, she whines more, and he buys candy more quickly. Which of the following statements describes both people?",
       "choices": [
         "Ivy is punished, and her father is reinforced.",
         "Both are positively reinforced.",
@@ -513,11 +513,11 @@
         "Ivy is negatively reinforced, and her father is punished."
       ],
       "correctAnswer": 2,
-      "explanation": "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+      "explanation": "Ivy receives candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
       "choiceExplanations": [
         "Whining increased, so it was not punished.",
-        "The father does not gain something. He gets rid of the whining.",
-        "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+        "The father does not gain something. He eliminates the whining.",
+        "Ivy receives candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
         "Ivy receives candy, and her father’s behavior increases."
       ],
       "nearMissIndex": 1,

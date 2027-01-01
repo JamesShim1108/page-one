@@ -135,7 +135,7 @@ export const writingQuizzes = [
       title: "A short paragraph is enough.",
       paragraphs: [
         "Use a concrete example, then explain what it shows. Part C needs evidence for both societies.",
-        "You do not need an introduction or conclusion for the whole question.",
+        "You do not need an introduction or conclusion for the entire question.",
       ],
     },
   },

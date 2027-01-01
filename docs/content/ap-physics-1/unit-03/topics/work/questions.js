@@ -5,7 +5,7 @@ export const bank = build("3.2", [
     "define",
     2,
     "easy",
-    "You push a crate 6 m across a floor with a horizontal force of 50 N. How much work do you do on the crate?",
+    "A worker pushes a crate 6 m across a floor with a horizontal force of 50 N. How much work does the worker do on the crate?",
     [
       ["8.3 J", "This divides the force by the distance."],
       ["300 J", null],
@@ -23,16 +23,16 @@ export const bank = build("3.2", [
     "A waiter carries a tray across a level room at a constant velocity. How much work does the upward force of his hand do on the tray?",
     [
       [
-        "Positive work, because he gets tired",
+        "Positive work, because he becomes tired",
         "Tired muscles do not mean that energy goes into the tray.",
       ],
       [
         "Negative work, because gravity pulls the tray down",
-        "The question is about his hand. Its force is up, and the motion is sideways.",
+        "The question concerns his hand. Its force is up, and the motion is sideways.",
       ],
       [
         "Positive work, because the tray moves",
-        "The force has to have a part along the motion.",
+        "The force must have a part along the motion.",
       ],
       ["No work, because the force is at a right angle to the motion", null],
     ],
@@ -62,7 +62,7 @@ export const bank = build("3.2", [
     "What is the net work on the cart from x = 0 to x = 8 m?",
     [
       ["60 J", "This counts the area below the axis as positive."],
-      ["80 J", "This is 10 N × 8 m, but the force does not stay at 10 N."],
+      ["80 J", "This is 10 N × 8 m, but the force does not remain at 10 N."],
       ["40 J", null],
       ["50 J", "This stops at 6 m. The force does negative work after that."],
     ],
@@ -117,11 +117,11 @@ export const bank = build("3.2", [
     "theorem",
     3,
     "medium",
-    "You lift a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
+    "A student lifts a book from the floor to a shelf at a constant speed. What is the net work on the book while it moves at that speed?",
     [
       [
         "Positive, because the book gains height",
-        "Your work is positive. The net work includes the work of gravity.",
+        "The student’s work is positive. The net work includes the work of gravity.",
       ],
       ["Zero, because the kinetic energy does not change", null],
       [
@@ -130,11 +130,11 @@ export const bank = build("3.2", [
       ],
       [
         "Negative, because gravity acts against the motion",
-        "Gravity does negative work, but you do just as much positive work.",
+        "Gravity does negative work, but the student does just as much positive work.",
       ],
     ],
     "A",
-    "W_net = ΔK = 0. Your positive work and the negative work of gravity cancel.",
+    "W_net = ΔK = 0. The student’s positive work and the negative work of gravity cancel.",
     "Which change does the net work equal?",
   ),
   question(
@@ -144,7 +144,7 @@ export const bank = build("3.2", [
     "A child pulls a 5 kg sled 20 m with a force of 30 N at 37° above the horizontal. (cos 37° = 0.80, sin 37° = 0.60) Friction on the sled is 10 N. What is the net work on the sled?",
     [
       ["480 J", "This is the work of the child alone."],
-      ["400 J", "This leaves out the angle: (30 − 10)(20)."],
+      ["400 J", "This omits the angle: (30 − 10)(20)."],
       ["280 J", null],
       ["160 J", "This uses the sine in place of the cosine."],
     ],
@@ -165,6 +165,6 @@ export const bank = build("3.2", [
     ],
     "D",
     "F_f d = ½mv². Twice the speed gives 4 times the kinetic energy, so the distance is 4 × 20 = 80 m.",
-    "Compare the kinetic energies that friction has to remove.",
+    "Compare the kinetic energies that friction must remove.",
   ),
 ]);

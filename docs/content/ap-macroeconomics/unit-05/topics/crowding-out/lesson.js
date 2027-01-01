@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary: "When the government borrows more, someone else ends up borrowing less.",
+  summary: "How government borrowing affects interest rates and private investment.",
   minutes: 8,
   learningGoals: [
     "POL-3.C Define crowding out, and explain how fiscal policy may cause it.",

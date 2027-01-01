@@ -41,7 +41,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for x = 1 and x = 6."],
           [
             "Reason",
-            "Earn the point for saying that f′ changes from negative to positive at these values.",
+            "Earn the point for stating that f′ changes from negative to positive at these values.",
           ],
         ],
         answer:
@@ -55,7 +55,7 @@ export const writingQuizzes = [
           ["Intervals", "Earn the point for 0 < x < 1 and 4 < x < 6."],
           [
             "Reason",
-            "Earn the point for saying that f′ is negative and increasing on these intervals.",
+            "Earn the point for stating that f′ is negative and increasing on these intervals.",
           ],
         ],
         answer:
@@ -69,7 +69,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for x = 2 and x = 4."],
           [
             "Reason",
-            "Earn the point for saying that f′ changes from increasing to decreasing at x = 2 and from decreasing to increasing at x = 4.",
+            "Earn the point for stating that f′ changes from increasing to decreasing at x = 2 and from decreasing to increasing at x = 4.",
           ],
         ],
         answer:
@@ -85,17 +85,17 @@ export const writingQuizzes = [
           ["Conclusion", "Earn the point for “increasing, because h′(2) > 0.”"],
         ],
         answer:
-          "By the chain rule, h′(x) = 2f(x) · f′(x). So h′(2) = 2(3)(2) = 12. Since h′(2) > 0, h is increasing at x = 2.",
+          "By the chain rule, h′(x) = 2f(x) · f′(x). Therefore, h′(2) = 2(3)(2) = 12. Since h′(2) > 0, h is increasing at x = 2.",
         review: ["5.3", "sign-of-f-prime", "Increasing and decreasing"],
       },
     ],
     alternate:
-      "In (c), you can say that f″ changes sign: the slope of the graph of f′ is 2, then −2, and then 1.",
+      "In (c), you can state that f″ changes sign: the slope of the graph of f′ is 2, then −2, and then 1.",
     errors: [
       "Reading the graph as if it showed f, and giving x = 4 as the only minimum in part (a).",
-      "Writing “it changes from negative to positive” without saying that f′ is what changes.",
+      "Writing “it changes from negative to positive” without stating that f′ is what changes.",
       "Giving 0 < x < 2 in part (b). f is increasing on part of that interval.",
-      "Leaving out the factor f′(x) in part (d).",
+      "Omitting the factor f′(x) in part (d).",
     ],
   }),
   frq(5, 2, {
@@ -144,7 +144,7 @@ export const writingQuizzes = [
           ["Second derivative", "Earn the point for f″(x) = 6x − 12 and x = 2."],
           [
             "Reason",
-            "Earn the point for saying that f″ changes from negative to positive at x = 2.",
+            "Earn the point for stating that f″ changes from negative to positive at x = 2.",
           ],
         ],
         answer:
@@ -157,7 +157,7 @@ export const writingQuizzes = [
         points: [
           [
             "Conditions",
-            "Earn the point for saying that f is continuous on [0, 3] and differentiable on (0, 3), because it is a polynomial.",
+            "Earn the point for stating that f is continuous on [0, 3] and differentiable on (0, 3), because it is a polynomial.",
           ],
           [
             "Value of c",
@@ -175,7 +175,7 @@ export const writingQuizzes = [
       "Leaving the endpoints out of part (b), which gives 6 as the absolute maximum value.",
       "Justifying part (c) with “f″(2) = 0” alone.",
       "Including c = 3 in part (d). The theorem’s number is inside the open interval.",
-      "Saying in part (d) that the theorem applies without naming its conditions.",
+      "Stating in part (d) that the theorem applies without naming its conditions.",
     ],
   }),
 ];

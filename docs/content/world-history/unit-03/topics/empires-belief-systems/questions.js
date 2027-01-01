@@ -112,7 +112,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Conflict is right, but the Ottomans were Sunni, which is why the Safavids' Shi'ism alarmed them.",
+        "The reference to conflict is accurate, but the Ottomans were Sunni, which is why the Safavids' Shi'ism alarmed them.",
     },
     {
       id: "world-3-3-q05",
@@ -140,7 +140,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "The blending is right, but Guru Nanak rejected caste distinctions in worship.",
+        "The blending is accurate, but Guru Nanak rejected caste distinctions in worship.",
     },
     {
       id: "world-3-3-q06",
@@ -304,11 +304,11 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "Trent reaffirmed Catholic doctrine rather than accepting Protestant teaching, and Christians stayed divided.",
+        "Trent reaffirmed Catholic doctrine rather than accepting Protestant teaching, and Christians remained divided.",
       sourceIds: ["ced-topic-3-3"],
       choiceExplanations: [
         "The Jesuits were founded in 1540.",
-        "Trent reaffirmed Catholic doctrine rather than accepting Protestant teaching, and Christians stayed divided.",
+        "Trent reaffirmed Catholic doctrine rather than accepting Protestant teaching, and Christians remained divided.",
         "Trent ordered bishops to correct abuses such as selling church offices.",
         "Trent reaffirmed Catholic teachings.",
       ],
@@ -579,7 +579,7 @@ export const bank = {
       choiceExplanations: [
         "Long border wars show rivalry but not how the Safavids used religion.",
         "Ottoman weapons show military strength, not Safavid religious policy.",
-        "A capital city says nothing about the use of religion.",
+        "A capital city does not address the use of religion.",
         "Imposing a minority faith on a mostly Sunni population gave the dynasty a distinct identity that set it apart from its rivals.",
       ],
       nearMissIndex: 0,
@@ -609,7 +609,7 @@ export const bank = {
       choiceExplanations: [
         "The Safavids fought at Chaldiran; the passage does not say they refused to defend.",
         "The passage says Ottoman muskets and cannon defeated the Safavid cavalry.",
-        "The battle took place in the Safavid heartland, far from the Indian Ocean.",
+        "The battle occurred in the Safavid heartland, far from the Indian Ocean.",
         "Nothing in the passage mentions Janissary divisions; the Ottoman army won.",
       ],
       nearMissIndex: 3,

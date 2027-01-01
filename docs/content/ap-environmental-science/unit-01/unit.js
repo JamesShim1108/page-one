@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 6–8%",
   status: "ready",
   description:
-    "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
   quizzes: [
     {
       id: "apes-1-practice",

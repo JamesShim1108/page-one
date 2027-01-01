@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.11", {
-  summary:
-    "How does a calculator know cos(0.3)? It uses a polynomial that copies the curve near one point.",
+  summary: "How to approximate a function near a point with a Taylor polynomial.",
   minutes: 9,
   learningGoals: [
     "LIM-8.A Represent a function at a point as a Taylor polynomial.",

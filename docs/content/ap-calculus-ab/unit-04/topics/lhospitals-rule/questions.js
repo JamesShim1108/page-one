@@ -58,7 +58,7 @@ export const bank = build("4.7", [
       ["1", "The derivatives are 1/x and 1, and their quotient approaches 0."],
       ["∞", "ln x grows without bound, but much more slowly than x."],
       ["0", null],
-      ["e", "This is where (ln x)/x has its largest value, and not the limit."],
+      ["e", "This is where (ln x)/x has its largest value, not the limit."],
     ],
     "B",
     "The form is ∞/∞. The derivatives are 1/x and 1, and (1/x)/1 approaches 0.",
@@ -86,7 +86,10 @@ export const bank = build("4.7", [
     "Differentiable functions f and g have f(3) = 0, g(3) = 0, f′(3) = 6, and g′(3) = −2. Both derivatives are continuous. What is the limit of f(x)/g(x) as x approaches 3?",
     [
       ["0", "f(3) = 0, but g(3) = 0 as well."],
-      ["−1/3", "This is g′(3)/f′(3). The derivative of the top goes on top."],
+      [
+        "−1/3",
+        "This is g′(3)/f′(3). The derivative of the top belongs in the numerator.",
+      ],
       ["3", "Check the sign of g′(3)."],
       ["−3", null],
     ],
@@ -101,19 +104,19 @@ export const bank = build("4.7", [
     "What is the limit of (x² + 4)/(x + 2) as x approaches 2?",
     [
       ["4", "This is 2x/1 at x = 2. The rule does not apply, because the form is 8/4."],
-      ["0", "The top approaches 8 and not 0."],
+      ["0", "The top approaches 8 rather than 0."],
       ["2", null],
       ["1", "Neither substitution nor cancelling gives this value."],
     ],
     "A",
     "Substitution gives 8/4 = 2. The limit is not indeterminate, so nothing else is needed.",
-    "Substitute first. Using the rule on a limit that is not 0/0 or ∞/∞ gives a wrong answer.",
+    "Substitute first. Using the rule on a limit that is not 0/0 or ∞/∞ gives an incorrect answer.",
   ),
   question(
     "the-rule",
     4,
     "hard",
-    "A student wants to use L’Hospital’s Rule to find the limit of (x³ − 1)/(ln x) as x approaches 1. Which statement best shows that the rule applies?",
+    "A student wants to use L’Hospital’s Rule to find the limit of (x³ − 1)/(ln x) as x approaches 1. Which of the following statements best shows that the rule applies?",
     [
       ["As x → 1, x³ − 1 → 0 and ln x → 0.", null],
       ["The limit equals 0/0.", "0/0 is not a number, so a limit cannot equal it."],

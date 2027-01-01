@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary:
-    "From an airplane window, you can often tell who settled the land, even after 300 years.",
+  summary: "How settlement patterns and survey methods shape rural landscapes.",
   minutes: 7,
   learningGoals: [
     "PSO-5.B Identify different rural settlement patterns and methods of surveying rural settlements.",

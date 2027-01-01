@@ -2,8 +2,7 @@
 import { image, order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.10", {
-  summary:
-    "Four students sat down at a lunch counter in 1960. Five years later, Congress had passed the two strongest civil rights laws in the nation’s history.",
+  summary: "How activism and federal legislation advanced civil rights in the 1960s.",
   minutes: 10,
   goals: [
     "Explain how nonviolent direct action worked.",

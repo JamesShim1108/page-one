@@ -49,7 +49,7 @@ export const bank = build("7.4", [
     "flow",
     1,
     "easy",
-    "Pollen from one field of flowers is blown to a field far away and fertilizes plants there. What is this an example of?",
+    "Pollen from one field of flowers is blown to a field far away and fertilizes plants there. Of which concept is this an example?",
     [
       ["Gene flow", null],
       ["A bottleneck", "The population has not become small."],
@@ -77,7 +77,7 @@ export const bank = build("7.4", [
       ["They have less genetic diversity than before.", null],
       [
         "They have become a new species.",
-        "Nothing here shows that they cannot breed with others.",
+        "The information provided does not show that they cannot breed with others.",
       ],
     ],
     "A",
@@ -90,7 +90,10 @@ export const bank = build("7.4", [
     "medium",
     "Fifteen people settle on an empty island. One of them carries a rare allele. Two hundred years later, the allele is common there. What is this called?",
     [
-      ["Natural selection", "Nothing here says that the allele was helpful."],
+      [
+        "Natural selection",
+        "The information provided does not indicate that the allele was helpful.",
+      ],
       ["Gene flow", "No one has moved between the two populations since."],
       ["Artificial selection", "No one chose the trait."],
       ["The founder effect", null],
@@ -121,15 +124,18 @@ export const bank = build("7.4", [
     "chance",
     6,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       [
         "Red is a helpful color for beetles.",
         "In some of the small jars, red disappeared.",
       ],
-      ["Large jars cause mutations.", "Nothing here shows a new allele."],
+      [
+        "Large jars cause mutations.",
+        "The information provided does not show a new allele.",
+      ],
       ["Allele frequencies vary more in small groups.", null],
-      ["Drift takes place only in jars.", "It takes place in all populations."],
+      ["Drift occurs only in jars.", "It occurs in all populations."],
     ],
     "A",
     "All of the jars started at 0.50. After ten generations, the small jars ranged from 0.00 to 0.95, and the large ones only from 0.46 to 0.55.",
@@ -162,7 +168,7 @@ export const bank = build("7.4", [
     "flow",
     6,
     "hard",
-    "A road divides a forest, and the frogs on one side can no longer reach the other. Each side has about 40 frogs. What should happen to the two groups over many generations?",
+    "A road divides a forest, and the frogs on one side can no longer reach the other. Each side has about 40 frogs. What is most likely to happen to the two populations over many generations?",
     [
       [
         "They will become more alike.",

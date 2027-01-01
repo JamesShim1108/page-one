@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("6.2", {
   summary:
-    "Gatsby says that you can repeat the past. Then Fitzgerald shows it to us. The order is not an accident.",
+    "How flashback and other departures from chronological order affect a narrative, examined in The Great Gatsby.",
   minutes: 9,
   learningGoals: [
     "3.A (STR-1) Identify and describe how plot orders events in a narrative.",

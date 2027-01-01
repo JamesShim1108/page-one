@@ -103,7 +103,7 @@ export const bank = topicBank("2.7", [
       ],
       [
         "the importance of emotional religious conversion as the surest path to knowledge of God",
-        "That describes the Great Awakening and not the Enlightenment.",
+        "That describes the Great Awakening rather than the Enlightenment.",
       ],
     ],
     why: "The Enlightenment stressed reason, observation, and natural rights, and thinkers such as Locke argued that government rested on the consent of the governed.",
@@ -231,11 +231,11 @@ export const bank = topicBank("2.7", [
       ],
       [
         "To argue that reason and scientific observation, not faith, were the best guides to moral life",
-        "The sermon appeals to fear of God and not to reason.",
+        "The sermon appeals to fear of God rather than to reason.",
       ],
       [
         "To persuade ministers to unite behind a single church supported by the colonial government",
-        "The sermon is addressed to sinners in a congregation and not to ministers.",
+        "The sermon is addressed to sinners in a congregation rather than to ministers.",
       ],
     ],
     why: "Edwards used frightening images to make listeners feel their danger and seek a personal religious experience during the Great Awakening.",
@@ -280,7 +280,7 @@ export const bank = topicBank("2.7", [
     wrong: [
       [
         "The Enlightenment, which encouraged colonists to rely on reason and natural rights",
-        "The sermon appeals to religious fear and not to reason.",
+        "The sermon appeals to religious fear rather than to reason.",
       ],
       [
         "The Zenger trial of 1735, which strengthened colonists' belief in freedom of the press",

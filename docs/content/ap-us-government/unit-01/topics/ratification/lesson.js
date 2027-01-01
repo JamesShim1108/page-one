@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
-  summary: "The deals that made a constitution possible, and what they left undone.",
+  summary:
+    "The compromises that made ratification possible, and the issues they left unresolved.",
   minutes: 9,
   learningGoals: [
     "1.5.A Explain the ongoing impact of political negotiation and compromise at the Constitutional Convention on the development of the constitutional system.",

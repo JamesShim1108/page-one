@@ -6,10 +6,10 @@ export const writingQuizzes = [
   frq(8, 1, {
     title: "Aspirin in a flask",
     headline:
-      "Read a titration, find pKa, and explain what is in the flask at each stage.",
+      "Interpret a titration, determine pKa, and identify the species present at each stage.",
     kind: "Long question",
     prompt:
-      "Aspirin is a weak acid with one acidic proton. A student dissolves 0.450 g of aspirin (180.2 g/mol) in water to make 50.0 mL of solution and titrates it with 0.100 M NaOH at 25°C. The pH is 3.50 when 12.5 mL of NaOH has been added, and the equivalence point is at 25.0 mL. (The data were made up for practice.)",
+      "Aspirin is a weak acid with one acidic proton. A student dissolves 0.450 g of aspirin (180.2 g/mol) in water to make 50.0 mL of solution and titrates it with 0.100 M NaOH at 25°C. The pH is 3.50 when 12.5 mL of NaOH has been added, and the equivalence point is at 25.0 mL. (The data are hypothetical.)",
     parts: [
       {
         id: "a1",
@@ -114,7 +114,7 @@ export const writingQuizzes = [
   }),
   frq(8, 2, {
     title: "Same pH, different strength",
-    headline: "Make a buffer, and compare two of them.",
+    headline: "Prepare a buffer, and compare it with another.",
     kind: "Short question",
     prompt:
       "A student needs a buffer with pH 4.44 and has 0.200 M HCOOH (formic acid, pKa = 3.74) and solid HCOONa.",
@@ -157,9 +157,9 @@ export const writingQuizzes = [
     ],
     alternate: "In (a1), you can check your answer: 3.74 + log 5.0 = 4.44.",
     errors: [
-      "Turning the ratio upside down. The pH is above pKa, so there is more base.",
+      "Inverting the ratio. The pH is above pKa, so there is more base.",
       "Writing Cl⁻ or Na⁺ in the net ionic equation.",
-      "Saying that dilution changes the pH of a buffer.",
+      "Stating that dilution changes the pH of a buffer.",
     ],
   }),
 ];

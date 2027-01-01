@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
   summary:
-    "Wood, peat, and three kinds of coal are steps on one path. Heat, pressure, and time move a fuel along it.",
+    "The types of fuel, including wood, peat, coal, natural gas, and crude oil, and their uses.",
   minutes: 7,
   learningGoals: ["ENG-3.C Identify types of fuels and their uses."],
   bigIdea:

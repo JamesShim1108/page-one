@@ -7,10 +7,10 @@ export const bank = build("7.10", [
     "easy",
     "Product is removed from a system at equilibrium. What happens to Q and K at that moment?",
     [
-      ["Q rises, and K stays the same.", "The numerator becomes smaller."],
-      ["Q falls, and K stays the same.", null],
+      ["Q rises, and K remains the same.", "The numerator becomes smaller."],
+      ["Q falls, and K remains the same.", null],
       ["Both fall.", "Only one of them changes."],
-      ["K falls, and Q stays the same.", "K depends only on temperature."],
+      ["K falls, and Q remains the same.", "K depends only on temperature."],
     ],
     "A",
     "The numerator of Q is smaller, so Q < K, and the reaction goes forward.",
@@ -20,7 +20,7 @@ export const bank = build("7.10", [
     "k-changes",
     1,
     "easy",
-    "What is the only change that gives K a new value?",
+    "Which change is the only one that alters the value of K?",
     [
       ["A change in pressure", "This can change Q."],
       ["A change in concentration", "This changes Q."],
@@ -35,7 +35,7 @@ export const bank = build("7.10", [
     "k-changes",
     6,
     "medium",
-    "K for a reaction is 50 at 300 K and 8 at 400 K. What can you conclude?",
+    "K for a reaction is 50 at 300 K and 8 at 400 K. What can be concluded?",
     [
       ["The reaction is exothermic.", null],
       ["The reaction is slower at 400 K.", "K is not about speed."],
@@ -50,7 +50,7 @@ export const bank = build("7.10", [
     "q-changes",
     3,
     "medium",
-    "On a graph of concentrations, one curve jumps straight up at 5 min, and then all of the curves bend to new flat lines. What happened at 5 min?",
+    "On a graph of concentrations, one curve rises vertically at 5 min, and then all of the curves approach new constant values. What occurred at 5 min?",
     [
       ["The temperature was raised.", "Then no curve would jump."],
       ["A catalyst was added.", "Then nothing would change."],
@@ -98,9 +98,9 @@ export const bank = build("7.10", [
     "k-changes",
     4,
     "medium",
-    "Which statement about a shift caused by heating is correct?",
+    "Which of the following statements about a shift caused by heating is correct?",
     [
-      ["Q changes first, and K stays the same.", "Heating changes K."],
+      ["Q changes first, and K remains the same.", "Heating changes K."],
       [
         "Neither changes, but the concentrations do.",
         "The concentrations change because Q ≠ K.",

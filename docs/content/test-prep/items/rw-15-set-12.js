@@ -53,7 +53,7 @@ export const items = [
       ],
       [
         "It carries more water than a stream on level ground.",
-        "Both texts discuss speed and slope and not the amount of water.",
+        "Both texts discuss speed and slope rather than the amount of water.",
       ],
       ["It has more power to wear away or move rock.", null],
       [
@@ -188,7 +188,7 @@ export const items = [
       ],
       [
         "Settlers’ first shelters were so rude that none of them has survived.",
-        "The text gives the shelters as examples of skilled work and not of failure.",
+        "The text gives the shelters as examples of skilled work rather than of failure.",
       ],
     ],
     "The first sentence says that the style was English “insofar as local materials permitted.” The rest shows how “vast forests” shaped the work.",
@@ -227,13 +227,13 @@ export const items = [
     [
       [
         "It flowed downhill and gathered smaller glaciers on its way.",
-        "The text describes height and snow and not the gathering of other glaciers.",
+        "The text describes height and snow rather than the gathering of other glaciers.",
       ],
       ["It blocked rivers, whose water then froze onto it.", "No rivers are mentioned."],
       ["It rose so high that more snow fell and stayed.", null],
       [
         "It cooled the lake below it, which added ice from underneath.",
-        "The text says nothing about ice forming from below.",
+        "The text does not address ice forming from below.",
       ],
     ],
     "The ice “became so high that it caused more snow to fall upon itself,” and it was cold enough to keep that snow.",
@@ -257,7 +257,7 @@ export const items = [
       ],
       [
         "It probably belonged to “WC/E.”",
-        "These initials are on a different kind of spoon.",
+        "These initials are on a different type of spoon.",
       ],
     ],
     "Spoons “made after 1650 usually have oval bowls and flat, 4-sided handles.” The word “usually” is why the claim should say “probably.”",
@@ -302,7 +302,7 @@ export const items = [
       ],
       [
         "hotter in winter than they are in summer.",
-        "The text is about water and does not mention heat.",
+        "The text concerns water and does not mention heat.",
       ],
       [
         "wetter in late summer than at any other time of year.",
@@ -340,7 +340,7 @@ export const items = [
       ],
       [
         "It tells readers how many glaciers there are.",
-        "The question asks why and not how many.",
+        "The question asks why rather than how many.",
       ],
     ],
     "The rest of the text is the answer: more snow falls than melts, because of the height and the cold.",
@@ -360,7 +360,7 @@ export const items = [
       ["It offers a reason for a puzzling pattern.", null],
       [
         "It names one more city that suffered in the earthquake.",
-        "It describes a kind of ground and not a city.",
+        "It describes a type of ground rather than a city.",
       ],
       [
         "It argues that the earthquake was weaker than reported.",
@@ -387,7 +387,7 @@ export const items = [
       ],
       [
         "It describes a volcano today and then predicts its future.",
-        "The text is about the past.",
+        "The text concerns the past.",
       ],
       ["It says that one idea answers two questions and then lays out that idea.", null],
       [
@@ -426,7 +426,7 @@ export const items = [
     [
       [
         "burn, fuel, heat,",
-        "The list has to be introduced by something stronger than a comma.",
+        "The list must be introduced by something stronger than a comma.",
       ],
       [
         "burn; fuel, heat,",
@@ -494,11 +494,11 @@ export const items = [
       ],
       [
         "For example,",
-        "The second sentence is what follows and not a case of otters eating urchins.",
+        "The second sentence is what follows rather than a case of otters eating urchins.",
       ],
       [
         "Likewise,",
-        "The second sentence is a result and not a second case that is similar.",
+        "The second sentence is a result rather than a second case that is similar.",
       ],
       ["As a result,", null],
     ],
@@ -540,11 +540,11 @@ export const items = [
     [
       [
         "Some bristlecone pines, which grow in the mountains of the western United States, are more than 4,000 years old.",
-        "This gives the age and not the method.",
+        "This gives the age rather than the method.",
       ],
       [
         "Taking a core that is as wide as a pencil does not kill a bristlecone pine.",
-        "This tells part of the method and leaves out how the age is found.",
+        "This tells part of the method and omits how the age is found.",
       ],
       [
         "Scientists drill a thin core from the trunk of a bristlecone pine and count its rings, one for each year.",
@@ -576,11 +576,11 @@ export const items = [
       ],
       [
         "Phobos and Deimos, the two moons of Mars, were both discovered by Asaph Hall in 1877.",
-        "This is about their discovery.",
+        "This concerns their discovery.",
       ],
       [
         "Phobos is about 14 miles across and circles Mars about three times a day.",
-        "This leaves out Deimos.",
+        "This omits Deimos.",
       ],
       [
         "Mars has two moons, and both of them are very small.",

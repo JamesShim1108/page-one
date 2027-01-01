@@ -12,7 +12,7 @@ export const unit = {
   period: "Readers, values, and a thesis",
   status: "ready",
   description:
-    "Learn how writers use what an audience believes, how they choose evidence for it, and how a thesis holds everything together.",
+    "Examine how writers appeal to an audience’s beliefs, how they select evidence, and how a thesis unifies an argument.",
   quizzes: [
     {
       id: "lang-2-practice",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.6", {
-  summary:
-    "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice.",
+  summary: "How to find general solutions by separation of variables.",
   minutes: 10,
   learningGoals: ["FUN-7.D Determine general solutions to differential equations."],
   bigIdea:

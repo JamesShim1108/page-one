@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary: "How to read the future of a population from the shape of a diagram.",
+  summary: "How to predict population change from the shape of an age structure diagram.",
   minutes: 7,
   learningGoals: ["EIN-1.A Explain age structure diagrams."],
   bigIdea:

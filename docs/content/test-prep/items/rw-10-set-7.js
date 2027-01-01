@@ -95,7 +95,7 @@ export const items = [
       ],
       [
         "Bees gather propolis from whichever kinds of trees grow near the hive.",
-        "The source changes, but the bees still use propolis and not a substitute.",
+        "The source changes, but the bees still use propolis rather than a substitute.",
       ],
       [
         "Bees offered a man-made cement used it to seal cracks and stopped collecting propolis.",
@@ -122,11 +122,11 @@ export const items = [
       ],
       [
         "A 1727 paper in which another astronomer also defends Newton’s work",
-        "Support from someone else says nothing about Halley’s friendship.",
+        "Support from someone else does not address Halley’s friendship.",
       ],
       [
         "A record showing that Newton and Halley first met in the 1680s",
-        "The claim is about how the friendship ended and not about when it began.",
+        "The claim concerns how the friendship ended rather than when it began.",
       ],
       [
         "A 1725 letter in which Halley questions one of Newton’s calculations",
@@ -145,12 +145,12 @@ export const items = [
     [
       [
         "Mason-bees choose large stones more often than they choose small ones.",
-        "This concerns the choice of a stone and not where a bee lays all her eggs.",
+        "This concerns the choice of a stone rather than where a bee lays all her eggs.",
       ],
       ["Bees marked with paint built on one stone and laid every egg there.", null],
       [
         "Old nests often contain eggs that were laid by more than one bee.",
-        "The claim is about new nests, and the author treats old nests as a different case.",
+        "The claim concerns new nests, and the author treats old nests as a different case.",
       ],
       [
         "A mason-bee needs several trips to gather the mortar for one nest.",
@@ -194,7 +194,7 @@ export const items = [
       ["capable of remaining in excellent condition for years.", null],
       [
         "too hard for the young bees to leave when they are grown.",
-        "The text describes how strong the nest is and says nothing about how the young bees leave.",
+        "The text describes how strong the nest is and does not address how the young bees leave.",
       ],
       [
         "likely to fall apart when the liquid dries.",
@@ -229,7 +229,7 @@ export const items = [
         "Her attention was “never for a moment withdrawn from him.”",
       ],
     ],
-    "She waits “with easy indifference,” so she seems untroubled. But what she waits for is “an opportunity to reclaim his attention,” so her interest has not ended.",
+    "She waits “with easy indifference,” so she seems untroubled. However, what she waits for is “an opportunity to reclaim his attention,” so her interest has not ended.",
   ),
   item(
     "010",
@@ -245,7 +245,7 @@ export const items = [
         "welcoming",
         "Her friends call her back, but she walks on and does not invite them to join her.",
       ],
-      ["graceful", "The word tells what the wave means and not how it looks."],
+      ["graceful", "The word tells what the wave means rather than how it looks."],
     ],
     "Her friends call to her, and she waves, goes on, and pays “no further heed.” The wave therefore says no.",
   ),

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Populations",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "description": "Explain why some populations fluctuate while others remain stable, and use birth rates, death rates, and age structure to project human population change.",
     "quizzes": [
       {
         "id": "apes-3-practice",
@@ -193,7 +193,7 @@
       "title": "Generalist and Specialist Species",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Why raccoons are everywhere and giant pandas are not."
+      "summary": "How generalist and specialist species differ in their ability to survive change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -216,10 +216,10 @@
     "title": "Generalist and Specialist Species",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Why raccoons are everywhere and giant pandas are not."
+    "summary": "How generalist and specialist species differ in their ability to survive change."
   },
   "framework": null,
-  "contentRevision": "81b8bb5433fd3bad",
+  "contentRevision": "b833a6775747c18c",
   "questions": [
     {
       "id": "apes-3-1-q01",
@@ -229,10 +229,10 @@
       "skill": "concept-explanation",
       "prompt": "Which description fits a specialist species?",
       "choices": [
-        "It eats many kinds of food.",
+        "It eats many types of food.",
         "It lives in many habitats.",
         "It adapts easily to change.",
-        "It depends on one kind of food."
+        "It depends on one type of food."
       ],
       "correctAnswer": 3,
       "explanation": "A specialist has a narrow niche, so it relies on a few resources.",
@@ -243,7 +243,7 @@
         "A specialist has a narrow niche, so it relies on a few resources."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Special means particular. Look for “one” or “only.”",
+      "distinguisher": "Special means particular. Identify “one” or “only.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -262,18 +262,18 @@
         "A raccoon that eats almost anything",
         "An owl that nests only in old trees",
         "A frog that lives only in shaded streams",
-        "A beetle that eats one kind of forest fungus"
+        "A beetle that eats one type of forest fungus"
       ],
       "correctAnswer": 0,
-      "explanation": "A generalist can find food and shelter in many kinds of places.",
+      "explanation": "A generalist can find food and shelter in many types of places.",
       "choiceExplanations": [
-        "A generalist can find food and shelter in many kinds of places.",
+        "A generalist can find food and shelter in many types of places.",
         "The old trees have been cut down.",
         "The shade and the streams may be gone.",
         "Its food is likely to disappear with the forest."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask which species still has what it needs after the change.",
+      "distinguisher": "Determine which species still has what it needs after the change.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -287,7 +287,7 @@
       "concept": "two-strategies",
       "difficulty": "easy",
       "skill": "data-analysis",
-      "prompt": "Based on the table, which statement is best supported?",
+      "prompt": "Based on the table, which of the following statements is best supported?",
       "choices": [
         "Species A is a generalist, because it eats snails.",
         "Species A and species B are both specialists.",
@@ -295,15 +295,15 @@
         "Species B is a specialist, because it eats fish."
       ],
       "correctAnswer": 2,
-      "explanation": "Species B uses four kinds of food, and no single one makes up more than 32 percent.",
+      "explanation": "Species B uses four types of food, and no single one constitutes more than 32 percent.",
       "choiceExplanations": [
         "Eating mostly one food is the sign of a specialist.",
-        "Species B eats four kinds of food in similar amounts.",
-        "Species B uses four kinds of food, and no single one makes up more than 32 percent.",
-        "Fish make up less than a quarter of its diet."
+        "Species B eats four types of food in similar amounts.",
+        "Species B uses four types of food, and no single one constitutes more than 32 percent.",
+        "Fish constitute less than a quarter of its diet."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look at how the diet is spread out, and not at any one food.",
+      "distinguisher": "Consider how the diet is distributed, not any one food.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -418,7 +418,7 @@
         "A new predator arrives on an island.",
         "A drought changes which plants grow in a valley.",
         "A city spreads into a wetland.",
-        "A rain forest stays the same for ages."
+        "A rain forest remains the same for ages."
       ],
       "correctAnswer": 3,
       "explanation": "In a stable habitat, a specialist can become very good at using one resource.",
@@ -459,7 +459,7 @@
         "Size does not decide it. Zebra mussels are small."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think about the first week in a new place. What would the species have to do?",
+      "distinguisher": "Consider the first week in a new place. What would the species have to do?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -481,11 +481,11 @@
         "The snail kite competes with many species for food."
       ],
       "correctAnswer": 2,
-      "explanation": "The bill suits one kind of food, and the bird rarely eats anything else.",
+      "explanation": "The bill suits one type of food, and the bird rarely eats anything else.",
       "choiceExplanations": [
         "The report says that it rarely eats anything else, and its bill suits snails.",
         "Nothing in the report suggests that it lives in many habitats.",
-        "The bill suits one kind of food, and the bird rarely eats anything else.",
+        "The bill suits one type of food, and the bird rarely eats anything else.",
         "A specialist often has few competitors for its food."
       ],
       "nearMissIndex": 0,
@@ -505,7 +505,7 @@
       "skill": "environmental-solutions",
       "prompt": "Managers have money to help one of two declining species. The first is a mouse that eats many seeds and lives in fields and forests. The second is a moth whose young eat only one rare plant. Which action would most directly help the moth?",
       "choices": [
-        "Planting several common kinds of seed plants",
+        "Planting several common types of seed plants",
         "Protecting and replanting the rare plant",
         "Adding shelters in fields and in forests",
         "Moving the moths to a new forest"

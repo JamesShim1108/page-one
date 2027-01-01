@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(6, 1, {
     title: "Heating a town",
-    headline: "Do the energy math, and use it to choose a system.",
+    headline: "Calculate energy use, and apply the results to select a system.",
     kind: "Analyze a problem and do the calculations",
     prompt:
       "A town of 4,000 homes uses electricity from a coal plant. Each home uses 900 kWh of electricity per month. The plant burns 0.45 kg of coal to make 1 kWh, and each kilogram of coal releases 2.4 kg of carbon dioxide.",
@@ -50,7 +50,7 @@ export const writingQuizzes = [
         points: [
           [
             "Description",
-            "Earn the point for saying that heat boils water, and that steam spins a turbine, which turns a generator.",
+            "Earn the point for stating that heat boils water, and that steam spins a turbine, which turns a generator.",
           ],
         ],
         answer:
@@ -63,7 +63,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that heat that is now wasted could warm homes, so less fuel would be needed for heating.",
+            "Earn the point for stating that heat that is now wasted could warm homes, so less fuel would be needed for heating.",
           ],
         ],
         answer:
@@ -83,7 +83,7 @@ export const writingQuizzes = [
         points: [
           [
             "Disadvantage",
-            "Earn the point for saying that birds or bats can be killed by the blades, or that habitat is cleared for roads and towers.",
+            "Earn the point for stating that birds or bats can be killed by the blades, or that habitat is cleared for roads and towers.",
           ],
         ],
         answer: "Birds and bats can be killed if they fly into the spinning blades.",
@@ -95,7 +95,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that wind is intermittent, so the turbines make no electricity when the air is still.",
+            "Earn the point for stating that wind is intermittent, so the turbines make no electricity when the air is still.",
           ],
         ],
         answer:
@@ -104,7 +104,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a3), you can also multiply 43,200,000 kWh by 0.45 and 2.4 to get 46,656,000 kg, and then divide by 1,000.",
+      "In (a3), you can also multiply 43,200,000 kWh by 0.45 and 2.4 to obtain 46,656,000 kg, and then divide by 1,000.",
     errors: [
       "Stopping at one month in (a1).",
       "Leaving the answer to (a2) in kilograms when the question asks for metric tons.",
@@ -114,7 +114,7 @@ export const writingQuizzes = [
   }),
   frq(6, 2, {
     title: "A nuclear plant and its river",
-    headline: "Explain how the plant works, and weigh its benefits against its waste.",
+    headline: "Explain how the plant operates, and weigh its benefits against its waste.",
     kind: "Analyze a problem and propose a solution",
     prompt:
       "A nuclear power plant has run beside a river for 40 years. The river is 6°C warmer below the plant than above it, and there are fewer trout there. Used fuel is stored in pools and steel containers at the plant.",
@@ -132,7 +132,7 @@ export const writingQuizzes = [
         points: [
           [
             "Role",
-            "Earn the point for saying that they absorb neutrons and so slow or stop the reaction.",
+            "Earn the point for stating that they absorb neutrons and so slow or stop the reaction.",
           ],
         ],
         answer:
@@ -152,7 +152,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that warm water holds less dissolved oxygen, and that trout need a great deal of oxygen.",
+            "Earn the point for stating that warm water holds less dissolved oxygen, and that trout need a great deal of oxygen.",
           ],
         ],
         answer:
@@ -169,7 +169,7 @@ export const writingQuizzes = [
           ],
           [
             "Explanation",
-            "Earn the point for saying that the water loses heat before it returns to the river.",
+            "Earn the point for stating that the water loses heat before it returns to the river.",
           ],
         ],
         answer:
@@ -192,7 +192,7 @@ export const writingQuizzes = [
         points: [
           [
             "Argument",
-            "Earn the point for saying that burning gas releases carbon dioxide, which adds to climate change, while the nuclear plant releases none as it runs.",
+            "Earn the point for stating that burning gas releases carbon dioxide, which adds to climate change, while the nuclear plant releases none as it runs.",
           ],
         ],
         answer:
@@ -205,7 +205,7 @@ export const writingQuizzes = [
         points: [
           [
             "Argument",
-            "Earn the point for saying that no more radioactive waste would be made, or that the risk of an accident that releases radiation would end.",
+            "Earn the point for stating that no more radioactive waste would be made, or that the risk of an accident that releases radiation would end.",
           ],
         ],
         answer:
@@ -217,9 +217,9 @@ export const writingQuizzes = [
       "In (b3), you could also propose to use the warm water to heat nearby buildings, which is a form of cogeneration.",
     errors: [
       "Writing fusion in (a1).",
-      "Saying in (b2) that the fish were killed by radiation. The prompt gives a change in temperature.",
+      "Stating in (b2) that the fish were killed by radiation. The prompt gives a change in temperature.",
       "Stopping after three half-lives in (c1).",
-      "Saying that nuclear power is renewable in (c2).",
+      "Stating that nuclear power is renewable in (c2).",
     ],
   }),
 ];

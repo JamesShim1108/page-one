@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
   summary:
-    "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong.",
+    "How the brain organizes and interprets sensory information, and why perceptual errors occur.",
   minutes: 14,
   learningGoals: [
     "2.1.A Explain how internal and external factors influence perception.",

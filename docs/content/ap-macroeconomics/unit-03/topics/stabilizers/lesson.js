@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary: "Some help arrives in a recession before anyone has voted for it.",
+  summary: "How automatic stabilizers moderate the business cycle.",
   minutes: 6,
   learningGoals: [
     "POL-1.C Define automatic stabilizers, and explain how they moderate business cycles.",

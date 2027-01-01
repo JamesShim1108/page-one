@@ -1,7 +1,7 @@
 import { forces, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary: "Nothing needs a push to keep moving. It needs a push to change.",
+  summary: "How Newton’s first law describes motion when the net force is zero.",
   minutes: 6,
   learningGoals: [
     "2.4.A Describe the conditions under which a system’s velocity stays constant.",

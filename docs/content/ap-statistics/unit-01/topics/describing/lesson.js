@@ -1,7 +1,8 @@
 import { histogram, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Shape, center, spread, and anything unusual, always in context.",
+  summary:
+    "How to describe the shape, center, variability, and unusual features of a distribution.",
   minutes: 8,
   learningGoals: [
     "1.6.A Describe the characteristics of quantitative data distributions.",
@@ -18,7 +19,7 @@ export const lesson = build("1.6", {
       [
         "A distribution is skewed right when its longer tail goes to the right, toward the large values. It is skewed left when the longer tail goes to the left. It is approximately symmetric when the two halves are close to mirror images.",
         histogram(
-          "Skewed right: prices of 40 used bikes (made up for practice)",
+          "Skewed right: prices of 40 used bikes (hypothetical data)",
           "A histogram with bins that are 50 dollars wide from 0 to 400. The counts are 9, 13, 8, 4, 3, 1, 1, and 1. The tail goes to the right.",
           { start: 0, width: 50, counts: [9, 13, 8, 4, 3, 1, 1, 1], unit: "dollars" },
         ),

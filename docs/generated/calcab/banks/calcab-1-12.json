@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -405,7 +405,7 @@
       "concept": "families",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement justifies that h(x) = eˣ cos x is continuous for all real numbers?",
+      "prompt": "Which of the following statements justifies that h(x) = eˣ cos x is continuous for all real numbers?",
       "choices": [
         "Its graph can be drawn on a calculator without any visible breaks.",
         "Every product of two functions is continuous for all real numbers.",
@@ -415,7 +415,7 @@
       "correctAnswer": 3,
       "explanation": "Exponential functions and cosine are continuous on all real numbers, and so is their product.",
       "choiceExplanations": [
-        "Many functions with breaks can be graphed too.",
+        "Many functions with breaks can be graphed as well.",
         "A product may fail to be continuous if a factor is not.",
         "One value does not show continuity everywhere.",
         "Exponential functions and cosine are continuous on all real numbers, and so is their product."
@@ -445,13 +445,13 @@
       "correctAnswer": 2,
       "explanation": "sin x = 0 at x = 0, π, and 2π. All three are in the closed interval, and f is undefined at each.",
       "choiceExplanations": [
-        "This counts only π and leaves out the endpoints.",
+        "This counts only π and omits the endpoints.",
         "This counts only the endpoints, or only one endpoint and π.",
         "sin x = 0 at x = 0, π, and 2π. All three are in the closed interval, and f is undefined at each.",
         "sin x equals 0 at some inputs in the interval."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Brackets include the endpoints, so check them too.",
+      "distinguisher": "Brackets include the endpoints, so check them as well.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -481,7 +481,7 @@
         "This solves 0 < x < 9 rather than 9 − x² > 0."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The logarithm of 0 is undefined, so the endpoints are left out. For a square root, they would be included.",
+      "distinguisher": "The logarithm of 0 is undefined, so the endpoints are excluded. For a square root, they would be included.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

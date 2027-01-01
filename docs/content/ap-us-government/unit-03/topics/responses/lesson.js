@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.11", {
-  summary: "One court case and three laws: how the government answered.",
+  summary:
+    "How the government responded to social movements through court decisions and legislation.",
   minutes: 6,
   learningGoals: ["3.11.A Explain how the government has responded to social movements."],
   bigIdea:

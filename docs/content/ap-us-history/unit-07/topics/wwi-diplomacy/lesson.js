@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.5", {
   summary:
-    "In 1916, Wilson won an election with the slogan “He kept us out of war.” Five months later, he asked for one. Then the Senate turned down his peace.",
+    "Why the United States entered World War I, how it contributed to the Allied victory, and why the Senate rejected the Treaty of Versailles.",
   minutes: 9,
   goals: [
     "Explain why the United States entered the war.",

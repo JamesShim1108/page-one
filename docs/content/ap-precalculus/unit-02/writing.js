@@ -392,7 +392,7 @@ export const writingQuizzes = [
       },
     ],
     modelResponse:
-      "A (i). U(1) = 1200 and U(3) = 2700 give ab = 1200 and ab³ = 2700.\n\nA (ii). Dividing, ab³/(ab) = b² = 2700/1200 = 2.25, so b = 1.5 (b > 0). Then a = 1200/1.5 = 800. U(t) = 800(1.5)ᵗ.\n\nB (i). (U(3) − U(1))/(3 − 1) = (2700 − 1200)/2 = 750. The average rate of change is 750 students per month.\n\nB (ii). U(2) = 800(1.5)² = 1800. Over [1, 2] the average rate of change is (1800 − 1200)/1 = 600 students per month, and over [2, 3] it is (2700 − 1800)/1 = 900 students per month. Both are positive and the second is greater, so the number of students is increasing at an increasing rate.\n\nC (i). 800(1.5)ᵗ = 10000, so (1.5)ᵗ = 12.5. Using a graphing calculator, t = 6.229 months.\n\nC (ii). The model gives U(12) = 800(1.5)¹² ≈ 103,797 students. An exponential model with b > 1 increases without bound, but the number of users cannot be more than the 15,000 students in the district. So U is not appropriate for t = 12.",
+      "A (i). U(1) = 1200 and U(3) = 2700 give ab = 1200 and ab³ = 2700.\n\nA (ii). Dividing, ab³/(ab) = b² = 2700/1200 = 2.25, so b = 1.5 (b > 0). Then a = 1200/1.5 = 800. U(t) = 800(1.5)ᵗ.\n\nB (i). (U(3) − U(1))/(3 − 1) = (2700 − 1200)/2 = 750. The average rate of change is 750 students per month.\n\nB (ii). U(2) = 800(1.5)² = 1800. Over [1, 2] the average rate of change is (1800 − 1200)/1 = 600 students per month, and over [2, 3] it is (2700 − 1800)/1 = 900 students per month. Both are positive and the second is greater, so the number of students is increasing at an increasing rate.\n\nC (i). 800(1.5)ᵗ = 10000, so (1.5)ᵗ = 12.5. Using a graphing calculator, t = 6.229 months.\n\nC (ii). The model gives U(12) = 800(1.5)¹² ≈ 103,797 students. An exponential model with b > 1 increases without bound, but the number of users cannot be more than the 15,000 students in the district. Therefore, U is not appropriate for t = 12.",
     alternateModel:
       "In A (ii) a graphing calculator may be used to solve the system. In C (ii) it is also correct to find when the model reaches 15,000, at t ≈ 7.229 months, and explain that predictions after that time exceed the district's population.",
     commonErrors: [
@@ -400,7 +400,7 @@ export const writingQuizzes = [
       "Using b² = 2.25 as the value of b.",
       "Reporting 1500 students, the change, instead of dividing by 2 months.",
       "Saying 'increasing' without comparing two average rates of change.",
-      "Saying the model fails 'because it is a model' without referring to the 15,000-student limit.",
+      "Stating the model fails 'because it is a model' without referring to the 15,000-student limit.",
     ],
   },
   {
@@ -592,9 +592,9 @@ export const writingQuizzes = [
       },
     ],
     modelResponse:
-      "A (i). g(x) = 2 log₃ x − log₃ (9x) = log₃ x² − log₃ (9x) = log₃ (x²/(9x)) = log₃ (x/9), for x > 0.\n\nA (ii). h(x) = 4^(x + 1)·2^(−x) = 4·4ˣ·2^(−x) = 4·(2²)ˣ·2^(−x) = 4·2^(2x)·2^(−x) = 4·2ˣ.\n\nB (i). Let u = eˣ. Then u² − 5u + 6 = 0, so (u − 2)(u − 3) = 0. eˣ = 2 or eˣ = 3, so x = ln 2 or x = ln 3.\n\nB (ii). log₂ ((x + 2)(x − 1)) = 2, so (x + 2)(x − 1) = 4. Then x² + x − 2 = 4, x² + x − 6 = 0, and (x + 3)(x − 2) = 0. x = −3 is not in the domain of k because x − 1 = −4 < 0. So x = 2.\n\nC (i). y = 3(5)^(x − 2) + 1. Reverse x and y: x = 3(5)^(y − 2) + 1. Then (x − 1)/3 = 5^(y − 2), so y − 2 = log₅ ((x − 1)/3) and m⁻¹(x) = log₅ ((x − 1)/3) + 2.\n\nC (ii). Because 3(5)^(x − 2) > 0 for every x, the range of m is y > 1. The domain of m⁻¹ is the range of m, so the domain of m⁻¹ is x > 1. This also matches the requirement (x − 1)/3 > 0 for the logarithm.",
+      "A (i). g(x) = 2 log₃ x − log₃ (9x) = log₃ x² − log₃ (9x) = log₃ (x²/(9x)) = log₃ (x/9), for x > 0.\n\nA (ii). h(x) = 4^(x + 1)·2^(−x) = 4·4ˣ·2^(−x) = 4·(2²)ˣ·2^(−x) = 4·2^(2x)·2^(−x) = 4·2ˣ.\n\nB (i). Let u = eˣ. Then u² − 5u + 6 = 0, so (u − 2)(u − 3) = 0. eˣ = 2 or eˣ = 3, so x = ln 2 or x = ln 3.\n\nB (ii). log₂ ((x + 2)(x − 1)) = 2, so (x + 2)(x − 1) = 4. Then x² + x − 2 = 4, x² + x − 6 = 0, and (x + 3)(x − 2) = 0. x = −3 is not in the domain of k because x − 1 = −4 < 0. Therefore, x = 2.\n\nC (i). y = 3(5)^(x − 2) + 1. Reverse x and y: x = 3(5)^(y − 2) + 1. Then (x − 1)/3 = 5^(y − 2), so y − 2 = log₅ ((x − 1)/3) and m⁻¹(x) = log₅ ((x − 1)/3) + 2.\n\nC (ii). Because 3(5)^(x − 2) > 0 for every x, the range of m is y > 1. The domain of m⁻¹ is the range of m, so the domain of m⁻¹ is x > 1. This also matches the requirement (x − 1)/3 > 0 for the logarithm.",
     alternateModel:
-      "In A (i) you may first write 2 log₃ x − (log₃ 9 + log₃ x) = log₃ x − 2 and then rewrite −2 as −log₃ 9 to get log₃ (x/9). In C (i), m⁻¹(x) = log₅ (x − 1) − log₅ 3 + 2 is an equivalent expression.",
+      "In A (i) you may first write 2 log₃ x − (log₃ 9 + log₃ x) = log₃ x − 2 and then rewrite −2 as −log₃ 9 to obtain log₃ (x/9). In C (i), m⁻¹(x) = log₅ (x − 1) − log₅ 3 + 2 is an equivalent expression.",
     commonErrors: [
       "Writing log₃ (2x − 9x) by combining coefficients inside the logarithm.",
       "Writing 4^(x + 1)·2^(−x) = 8^(1) or another product of bases.",

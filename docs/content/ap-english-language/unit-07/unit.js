@@ -12,7 +12,7 @@ export const unit = {
   period: "Careful claims and strong sentences",
   status: "ready",
   description:
-    "Say exactly as much as you can prove, put the weight of a sentence where you want it, and make every mark of punctuation do some work.",
+    "Qualify claims to match the evidence, control emphasis through sentence structure, and use punctuation purposefully.",
   quizzes: [
     {
       id: "lang-7-practice",

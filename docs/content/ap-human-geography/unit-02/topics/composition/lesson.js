@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary:
-    "Read a population pyramid, and you can guess what a country will need in 20 years.",
+  summary: "How to interpret population pyramids and predict the needs of a population.",
   minutes: 7,
   learningGoals: [
     "2.3 (PSO-2.E) Describe elements of population composition used by geographers.",

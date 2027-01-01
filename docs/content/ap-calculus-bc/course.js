@@ -8,11 +8,11 @@ export const course = {
   title: "AP Calculus BC",
   shortTitle: "AP Calculus BC",
   description:
-    "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
   status: "ready",
   period: "Limits, derivatives, integrals, and series",
   subject: "Math",
   order: 6,
   previewDescription:
-    "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",
+    "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam.",
 };

@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary:
-    "How many standard errors is your sample from the claim? That is all a t-statistic says.",
+  summary: "How to carry out a test for a population mean.",
   minutes: 8,
   learningGoals: [
     "4.5.A Calculate an appropriate test statistic and p-value.",

@@ -17,7 +17,7 @@ export const unit = {
   period: "1754–1800",
   status: "ready",
   description:
-    "Follow the Seven Years' War, the road to independence, the Revolution, the Articles of Confederation and the Constitution, and the first political parties from 1754 to 1800.",
+    "Trace the Seven Years' War, the road to independence, the Revolution, the Articles of Confederation and the Constitution, and the first political parties from 1754 to 1800.",
   quizzes: [
     {
       id: "apush-3-practice",

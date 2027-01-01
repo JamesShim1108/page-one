@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.1", {
-  summary:
-    "A graph shows where something went. Parametric equations also show when, because x and y each depend on time.",
+  summary: "How to define a curve parametrically and find the slope of its tangent line.",
   minutes: 8,
   learningGoals: ["CHA-3.G Calculate derivatives of parametric functions."],
   bigIdea: "dy/dx = (dy/dt)/(dx/dt), as long as dx/dt is not 0.",

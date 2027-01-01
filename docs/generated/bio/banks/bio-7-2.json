@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -344,10 +344,10 @@
     "title": "Natural Selection",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Selection sees what an organism does and never what its genes say. Three curves show what it can do to a population."
+    "summary": "How selection acts on phenotypes, and how directional, stabilizing, and disruptive selection differ."
   },
   "framework": null,
-  "contentRevision": "c34410b333dd47c8",
+  "contentRevision": "48a61a3ab08102d2",
   "questions": [
     {
       "id": "bio-7-2-q01",
@@ -455,13 +455,13 @@
       "correctAnswer": 2,
       "explanation": "In disruptive selection, both extremes do better than the middle, so the curve splits into two peaks.",
       "choiceExplanations": [
-        "The whole curve has moved one way.",
+        "The entire curve has moved one way.",
         "The curve has become narrower in the middle.",
         "In disruptive selection, both extremes do better than the middle, so the curve splits into two peaks.",
         "One of them has two peaks."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for two peaks where there used to be one.",
+      "distinguisher": "Identify two peaks where there used to be one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -483,7 +483,7 @@
       "concept": "shapes",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "A drought leaves only large, hard seeds. Birds with large beaks can open them, and the others cannot. Which panel fits the next generation?",
+      "prompt": "After a drought, only large, hard seeds remain. Birds with large beaks can open them, but the others cannot. Which panel best represents the next generation?",
       "choices": [
         "Panel C",
         "Panel B",
@@ -491,15 +491,15 @@
         "Panel A"
       ],
       "correctAnswer": 3,
-      "explanation": "One extreme is favored, so the whole curve shifts toward larger beaks. This is directional selection.",
+      "explanation": "One extreme is favored, so the entire curve shifts toward larger beaks. This is directional selection.",
       "choiceExplanations": [
-        "This would mean that small beaks were favored too.",
+        "This would mean that small beaks were favored as well.",
         "This would mean that medium beaks were favored.",
         "One of them shows a shift.",
-        "One extreme is favored, so the whole curve shifts toward larger beaks. This is directional selection."
+        "One extreme is favored, so the entire curve shifts toward larger beaks. This is directional selection."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "How many kinds of beaks do well? At which end?",
+      "distinguisher": "How many types of beaks do well? At which end?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -521,7 +521,7 @@
       "concept": "molecules",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "A plant has two kinds of chlorophyll that absorb slightly different colors of light. How could this raise its fitness?",
+      "prompt": "A plant has two types of chlorophyll that absorb slightly different colors of light. How could this raise its fitness?",
       "choices": [
         "It lets the plant live without water.",
         "It can use more of the light that it gets.",
@@ -529,10 +529,10 @@
         "It stops mutations in its DNA."
       ],
       "correctAnswer": 1,
-      "explanation": "Having more than one kind of a molecule can help an organism to live in more conditions.",
+      "explanation": "Having more than one type of a molecule can help an organism to live in more conditions.",
       "choiceExplanations": [
         "Chlorophyll does not take the place of water.",
-        "Having more than one kind of a molecule can help an organism to live in more conditions.",
+        "Having more than one type of a molecule can help an organism to live in more conditions.",
         "Nothing here supports this.",
         "Pigments that absorb light for photosynthesis do not do this."
       ],
@@ -551,7 +551,7 @@
       "concept": "pressure",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "In which region would you expect the sickle allele to be most common?",
+      "prompt": "In which region is the sickle cell allele expected to be most common?",
       "choices": [
         "One with very cold winters",
         "One where malaria has never been found",
@@ -667,7 +667,7 @@
       "concept": "molecules",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Some fish in the Antarctic make many slightly different proteins that keep ice from forming in their blood. Fish in warm seas make none. Which claim is best supported?",
+      "prompt": "Some fish in the Antarctic make many slightly different proteins that keep ice from forming in their blood. Fish in warm seas make none. Which of the following claims is best supported?",
       "choices": [
         "Cold water caused the fish to make the genes.",
         "The proteins raise fitness in icy water.",

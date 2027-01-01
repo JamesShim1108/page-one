@@ -6,11 +6,12 @@ export const course = {
   id: "bio",
   title: "AP Biology",
   shortTitle: "AP Biology",
-  description: "See how the shape of a molecule decides what a cell can do.",
+  description:
+    "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
   status: "ready",
   period: "Molecules, cells, and living systems",
   subject: "Science",
   order: 10,
   previewDescription:
-    "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for.",
+    "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam.",
 };

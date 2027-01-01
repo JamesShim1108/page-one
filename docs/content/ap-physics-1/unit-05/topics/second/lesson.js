@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("5.6", {
   summary:
-    "Net torque over rotational inertia gives angular acceleration. It is F = ma with new letters.",
+    "How Newton’s second law in rotational form relates net torque to angular acceleration.",
   minutes: 9,
   learningGoals: [
     "5.6.A Describe the conditions under which a system’s angular velocity changes.",

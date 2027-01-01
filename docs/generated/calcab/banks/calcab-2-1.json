@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcab-2-practice",
@@ -273,11 +273,11 @@
       "choiceExplanations": [
         "The width of the interval is (2 + h) − 2 = h.",
         "The numerator needs the change in output, so g(2) must be subtracted.",
-        "g(2) + h adds h to the output and not to the input.",
+        "g(2) + h adds h to the output rather than to the input.",
         "The change in output is g(2 + h) − g(2), and the change in input is h."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Divide by the width of the interval and not by its right endpoint.",
+      "distinguisher": "Divide by the width of the interval rather than by its right endpoint.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -301,7 +301,7 @@
       "correctAnswer": 2,
       "explanation": "(W(9) − W(2))/(9 − 2) = (30 − 20)/7 = 10/7.",
       "choiceExplanations": [
-        "The interval begins at t = 2, so its width is 7 and not 9.",
+        "The interval begins at t = 2, so its width is 7 rather than 9.",
         "This uses t = 0 as the start of the interval.",
         "(W(9) − W(2))/(9 − 2) = (30 − 20)/7 = 10/7.",
         "This divides the change in t by the change in W."
@@ -354,7 +354,7 @@
       "explanation": "The numerator simplifies to h + h². Dividing by h gives 1 + h, which approaches 1.",
       "choiceExplanations": [
         "The numerator simplifies to h + h². Dividing by h gives 1 + h, which approaches 1.",
-        "This is f(2), a height and not a rate.",
+        "This is f(2), a height rather than a rate.",
         "This is the rate for x² alone. The −3x term also changes.",
         "The numerator approaches 0, but so does the denominator, so simplify first."
       ],
@@ -373,7 +373,7 @@
       "concept": "instantaneous-rate",
       "difficulty": "medium",
       "skill": "representations",
-      "prompt": "The graph of f is shown. Which statement compares the average rate of change of f from x = 0 to x = 4 with the instantaneous rate at x = 4?",
+      "prompt": "The graph of f is shown. Which of the following statements compares the average rate of change of f from x = 0 to x = 4 with the instantaneous rate at x = 4?",
       "choices": [
         "They are equal, because both use the point (4, 8).",
         "The average rate is greater, because it covers a longer interval.",
@@ -507,7 +507,7 @@
       "explanation": "(1/(2 + h) − 1/2)/h = −1/(2(2 + h)), which approaches −1/4.",
       "choiceExplanations": [
         "This is the value f(2).",
-        "The simplified quotient is −1/(2(2 + h)), so both factors of 2 stay in the denominator.",
+        "The simplified quotient is −1/(2(2 + h)), so both factors of 2 remain in the denominator.",
         "(1/(2 + h) − 1/2)/h = −1/(2(2 + h)), which approaches −1/4.",
         "1/(2 + h) − 1/2 = −h/(2(2 + h)), which has a minus sign."
       ],
@@ -526,7 +526,7 @@
       "concept": "instantaneous-rate",
       "difficulty": "hard",
       "skill": "notation",
-      "prompt": "For a function f, lim h→0 (f(3 + h) − f(3))/h = 4. Which statement must be true?",
+      "prompt": "For a function f, lim h→0 (f(3 + h) − f(3))/h = 4. Which of the following statements must be true?",
       "choices": [
         "The slopes of secant lines through (3, f(3)) and (3 + h, f(3 + h)) approach 4 as h approaches 0.",
         "The average rate of change of f from x = 0 to x = 3 is equal to 4, the same as the limit.",
@@ -537,12 +537,12 @@
       "explanation": "Each quotient is the slope of a secant line through (3, f(3)). The limit says what those slopes approach.",
       "choiceExplanations": [
         "Each quotient is the slope of a secant line through (3, f(3)). The limit says what those slopes approach.",
-        "The limit describes intervals that shrink to 3 and says nothing about x = 0.",
+        "The limit describes intervals that shrink to 3 and does not address x = 0.",
         "The outputs approach f(3). The quotients approach 4.",
         "The rate can change between x = 3 and x = 4."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The limit is taken of a slope and not of an output.",
+      "distinguisher": "The limit is taken of a slope rather than of an output.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

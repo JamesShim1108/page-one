@@ -12,7 +12,7 @@ export const unit = {
   period: "Reasons that build on one another",
   status: "ready",
   description:
-    "Follow an argument from step to step, find where one breaks, use other people’s work fairly, and write your first synthesis essay.",
+    "Trace a line of reasoning, identify flaws in an argument, attribute sources properly, and write a synthesis essay.",
   quizzes: [
     {
       id: "lang-3-practice",

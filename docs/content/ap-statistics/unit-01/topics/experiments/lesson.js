@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("1.13", {
   summary:
-    "Build an experiment that can say “caused,” and choose the right design for it.",
+    "How to design an experiment that supports conclusions about cause and effect.",
   minutes: 10,
   learningGoals: [
     "1.13.A Identify the elements of a well-designed experiment.",

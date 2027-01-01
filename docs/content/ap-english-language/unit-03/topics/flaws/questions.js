@@ -38,7 +38,7 @@ export const bank = build("3.2", [
     ],
     "D",
     "There are surely other days, other software, and other ways to keep a company alive.",
-    "Look for two choices with nothing allowed between them.",
+    "Identify two choices with nothing allowed between them.",
   ),
   question(
     "common-breaks",
@@ -97,7 +97,7 @@ export const bank = build("3.2", [
       ],
       [
         "The crew had caught “a great many” fish while the ship lay still near the island.",
-        "This is not in the passage, and it says nothing about his reasoning.",
+        "This is not in the passage, and it does not address his reasoning.",
       ],
     ],
     "B",
@@ -134,13 +134,13 @@ export const bank = build("3.2", [
     "Which sentence of the draft has a false dilemma?",
     [
       ["Sentence 2", "It reports two events."],
-      ["Sentence 3", "It has a flaw, but the flaw is about cause."],
+      ["Sentence 3", "It has a flaw, but the flaw concerns cause."],
       ["Sentence 4", null],
       ["Sentence 6", "This is a reasonable observation."],
     ],
     "B",
     "A school can care about learning and still find another way to deal with phones.",
-    "Look for “either.”",
+    "Identify “either.”",
     phones,
   ),
   question(
@@ -184,7 +184,7 @@ export const bank = build("3.2", [
       ],
       [
         "Everyone at Lincoln likes the ban, as my cousin has told me many times.",
-        "She can speak for herself and not for everyone.",
+        "She can speak for herself rather than for everyone.",
       ],
       [
         "Students everywhere would like the ban if they were as sensible as my cousin.",

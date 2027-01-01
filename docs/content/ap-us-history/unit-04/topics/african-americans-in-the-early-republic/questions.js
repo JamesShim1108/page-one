@@ -27,7 +27,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Plots and rebellions such as those of Gabriel, Vesey, and Turner were crushed, though enslaved people also resisted in daily ways.",
-    d: "The state laws choice is close because Northern states did pass such laws, but Southern states did not.",
+    d: "The “state laws” choice is plausible because Northern states did pass such laws, but Southern states did not.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "White Southerners responded to the rebellion with harsher laws, and a debate over ending slavery in Virginia produced no change.",
-    d: "The Virginia ended slavery choice is close because the legislature debated the issue in 1832, but it did not act.",
+    d: "The “Virginia ended slavery” choice is plausible because the legislature debated the issue in 1832, but it did not act.",
   },
   {
     id: "q03",
@@ -78,7 +78,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Authorities uncovered the plan and executed Vesey and others, and South Carolina tightened its laws.",
-    d: "The Gabriel choice is close because both were planned rebellions, but Gabriel's plot was in Virginia in 1800.",
+    d: "The “Gabriel” choice is plausible because both were planned rebellions, but Gabriel's plot was in Virginia in 1800.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Enslaved people built families and kin networks that gave comfort and cultural continuity, even when the law did not recognize them.",
-    d: "The slaveholder requirement choice is close because some owners kept families together, but the law did not require it.",
+    d: "The “slaveholder requirement” choice is plausible because some owners kept families together, but the law did not require it.",
   },
   {
     id: "q05",
@@ -125,11 +125,11 @@ export const bank = topicBank("4.12", [
       ],
       [
         "an abolitionist newspaper that demanded the immediate end of slavery",
-        "It was a church and not a newspaper.",
+        "It was a church rather than a newspaper.",
       ],
     ],
     why: "Free African Americans built churches, schools, and mutual aid societies that served as centers of community life and activism.",
-    d: "The missionary society choice is close because it also concerned Black Americans, but the AME Church was a church.",
+    d: "The “missionary society” choice is plausible because it also concerned Black Americans, but the AME Church was a church.",
   },
   {
     id: "q06",
@@ -156,7 +156,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "The power of slavery and racial prejudice continued even as free Black institutions and abolitionism grew.",
-    d: "The ending of slavery choice is close because the importation of enslaved Africans ended in 1808, but slavery itself expanded.",
+    d: "The “ending of slavery” choice is plausible because the importation of enslaved Africans ended in 1808, but slavery itself expanded.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Walker's pamphlet alarmed Southern leaders and encouraged more militant Black activism.",
-    d: "The colonization choice is close because many writers discussed it, but Walker urged resistance.",
+    d: "The “colonization” choice is plausible because many writers discussed it, but Walker urged resistance.",
   },
   {
     id: "q08",
@@ -207,7 +207,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Excluded from many white institutions, free Black communities created their own and used them for mutual support and activism.",
-    d: "The state law choice is close because segregation was often enforced by law, but communities also built institutions by choice.",
+    d: "The “state law” choice is plausible because segregation was often enforced by law, but communities also built institutions by choice.",
   },
   {
     id: "q09",
@@ -232,7 +232,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "With the importation of enslaved Africans banned, planters in the Deep South bought people from the Upper South.",
-    d: "The declining demand choice is close because the Upper South's tobacco economy weakened, but the demand for cotton workers rose.",
+    d: "The “declining demand” choice is plausible because the Upper South's tobacco economy weakened, but the demand for cotton workers rose.",
   },
   {
     id: "t01",
@@ -257,7 +257,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Douglass says that he understood “the pathway from slavery to freedom” once he understood the white man's power to enslave.",
-    d: "The kindness choice is close because the excerpt is about learning, but Douglass drew a lesson about power and freedom.",
+    d: "The “kindness” choice is plausible because the excerpt is about learning, but Douglass drew a lesson about power and freedom.",
     stim: excerpts.douglassPathway,
   },
   {
@@ -271,7 +271,7 @@ export const bank = topicBank("4.12", [
     wrong: [
       [
         "provide a legal brief for a lawsuit seeking the freedom of his family from their owners",
-        "It was a published autobiography and not a legal brief.",
+        "It was a published autobiography rather than a legal brief.",
       ],
       [
         "defend the slaveholders who had taught him to read from the charges of cruelty",
@@ -283,7 +283,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Douglass was a leading abolitionist, and his narrative gave Northern readers a firsthand account of the injustice of slavery.",
-    d: "The legal brief choice is close because Douglass later sought legal rights, but the Narrative was written for a public audience.",
+    d: "The “legal brief” choice is plausible because Douglass later sought legal rights, but the Narrative was written for a public audience.",
     stim: excerpts.douglassPathway,
   },
   {
@@ -310,7 +310,7 @@ export const bank = topicBank("4.12", [
       ],
     ],
     why: "Hugh Auld's objections taught Douglass that knowledge made slavery impossible to keep, and he determined to learn.",
-    d: "The give-up choice is close because the words were a warning, but Douglass drew the opposite lesson.",
+    d: "The “give-up” choice is plausible because the words were a warning, but Douglass drew the opposite lesson.",
     stim: excerpts.douglassPathway,
   },
 ]);

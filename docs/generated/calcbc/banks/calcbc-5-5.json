@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcbc-5-practice",
@@ -206,7 +206,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,7 +248,7 @@
       "concept": "the-method",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "The function f is continuous on [a, b]. Which points must you compare to find its absolute maximum?",
+      "prompt": "The function f is continuous on [a, b]. Which points must be compared to determine its absolute maximum?",
       "choices": [
         "Critical points in (a, b), together with a and b",
         "Critical points in (a, b) only",
@@ -373,10 +373,10 @@
         "This is f(−2), but −2 is not in the interval.",
         "f′(x) = 3x² − 12 is 0 at ±2, and only 2 is in [0, 3]. f(0) = 0, f(2) = −16, and f(3) = −9.",
         "This is f(3). f(0) is greater.",
-        "This is an endpoint and not a value of f."
+        "This is an endpoint rather than a value of f."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Leave out critical points that are not in the interval.",
+      "distinguisher": "Omit critical points that are not in the interval.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -432,7 +432,7 @@
       "choiceExplanations": [
         "This shows only that 2 is a critical point.",
         "The candidates are 0, 2, and 5. If f(2) is the least of the three values, it is the absolute minimum.",
-        "Compare values of f and not of f′.",
+        "Compare values of f rather than of f′.",
         "These are not the candidates. The endpoints are 0 and 5."
       ],
       "nearMissIndex": 2,

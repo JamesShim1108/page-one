@@ -36,7 +36,7 @@ export const items = [
       ],
       [
         "France at the time;",
-        "The phrase “at the time” belongs to the second sentence and not to the first.",
+        "The phrase “at the time” belongs to the second sentence rather than to the first.",
       ],
     ],
     "“Coleman earned a pilot’s license” and “no flying school would teach her” are both complete sentences. A period can separate them.",
@@ -191,10 +191,10 @@ export const items = [
     [
       [
         "has planted",
-        "This connects the past with the present, but the sentence is about a time before 2004.",
+        "This connects the past with the present, but the sentence concerns a time before 2004.",
       ],
-      ["plants", "The sentence is about the past."],
-      ["will plant", "This is about the future."],
+      ["plants", "The sentence concerns the past."],
+      ["will plant", "This concerns the future."],
       ["had planted", null],
     ],
     "“By the time she won” names a moment in the past. What was finished before that moment takes “had.”",
@@ -212,7 +212,7 @@ export const items = [
       ["the statue has a calm face.", null],
       [
         "a calm face was given to the statue.",
-        "This says that the face, and not the statue, was carved from a single stone.",
+        "This says that the face, not the statue, was carved from a single stone.",
       ],
       [
         "visitors notice the statue’s calm face.",
@@ -245,7 +245,7 @@ export const items = [
         "When subjects are joined by “nor,” the verb agrees with the nearer one, “sailors.”",
       ],
       ["were aware", null],
-      ["is aware", "This is singular, and the text is about the past."],
+      ["is aware", "This is singular, and the text concerns the past."],
       ["has been aware", "This is singular, and the nearer subject is plural."],
     ],
     "With “neither … nor,” the verb agrees with the subject closer to it. “Sailors” is plural, so the verb is “were.”",
@@ -295,7 +295,7 @@ export const items = [
       ["However,", "Nothing here goes against the sentences before it."],
       [
         "Meanwhile,",
-        "The sentence is not about something else that happens at the same time.",
+        "The sentence is not about something else that occurs at the same time.",
       ],
     ],
     "The last sentence says what the two numbers mean, in simpler words.",
@@ -333,7 +333,7 @@ export const items = [
     "B",
     [
       ["Next,", null],
-      ["For instance,", "Adding iron is a new step and not an example of soaking."],
+      ["For instance,", "Adding iron is a new step rather than an example of soaking."],
       ["Nevertheless,", "The second step does not go against the first."],
       ["In short,", "The sentence does not sum up what came before."],
     ],
@@ -348,7 +348,7 @@ export const items = [
       ["Still,", "The last sentence does not go against the others."],
       ["Thus,", null],
       ["Otherwise,", "This would introduce what happens if the rate were not steady."],
-      ["Next,", "The last sentence is a conclusion and not a later step."],
+      ["Next,", "The last sentence is a conclusion rather than a later step."],
     ],
     "The steady rate is the reason that lichens can be used in this way. The last sentence is the conclusion.",
   ),
@@ -363,7 +363,10 @@ export const items = [
         "That few had heard of him fits with the small number of paintings and does not go against it.",
       ],
       ["By comparison,", "Nothing is being compared."],
-      ["Specifically,", "The sentence is a result and not a detail of the one before."],
+      [
+        "Specifically,",
+        "The sentence is a result rather than a detail of the one before.",
+      ],
       ["Consequently,", null],
     ],
     "With so few paintings to be seen, it is not surprising that he was little known elsewhere. The second sentence gives a result.",
@@ -392,7 +395,7 @@ export const items = [
     [
       ["As such,", null],
       ["On the contrary,", "The sentence agrees with the ones before it."],
-      ["At the same time,", "The sentence gives a result and not another event."],
+      ["At the same time,", "The sentence gives a result rather than another event."],
       ["In the first place,", "The sentence does not begin a list of reasons."],
     ],
     "Because it has areas that ring at different notes, the pan can play a melody. The last sentence follows from the one before.",
@@ -425,7 +428,7 @@ export const items = [
       ],
       [
         "In the 1970s, a team found a treatment for malaria in a plant.",
-        "This leaves out her name.",
+        "This omits her name.",
       ],
     ],
     "People who do not know her need to be told who she is and what she did.",
@@ -477,15 +480,15 @@ export const items = [
     [
       [
         "By the 1950s, ships could send a sound to the sea floor and wait for its echo.",
-        "This names a date, which the student wants to leave out.",
+        "This names a date, which the student wants to omit.",
       ],
       [
         "Lowering a rope with a weight could take hours, so sailors measured few places.",
-        "This describes an older method and not how the floor was mapped.",
+        "This describes an older method rather than how the floor was mapped.",
       ],
       [
         "The sea floor has mountains and valleys, just as the land does.",
-        "This says what was found and not how it was mapped.",
+        "This says what was found rather than how it was mapped.",
       ],
       [
         "Ships timed the echo of a sound to find the depth, and mapmakers joined many of these readings.",
@@ -509,7 +512,7 @@ export const items = [
     [
       [
         "About 900 stone statues stand on Easter Island, which is about 15 miles long.",
-        "This is about how many there are and not about their size.",
+        "This concerns how many there are rather than their size.",
       ],
       [
         "On an island only about 15 miles long, people carved statues that weigh about 14 tons on average.",
@@ -517,7 +520,7 @@ export const items = [
       ],
       [
         "Most of the statues on Easter Island were carved between about 1200 and 1600.",
-        "This is about when they were made.",
+        "This concerns when they were made.",
       ],
       [
         "The statues, which are called moai, are made of stone and stand near the Pacific Ocean.",
@@ -581,7 +584,7 @@ export const items = [
       ],
       [
         "The stones in a dry lake in Death Valley leave long trails, as if they had been pushed.",
-        "This describes the puzzle and not an explanation.",
+        "This describes the puzzle rather than an explanation.",
       ],
       [
         "In 2013, researchers watched the stones of a dry lake in Death Valley.",

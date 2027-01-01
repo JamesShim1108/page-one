@@ -27,7 +27,7 @@ export const bank = build("1.1", [
     ],
     "A",
     "The δ+ hydrogen of one molecule is attracted to the δ− oxygen of its neighbor.",
-    "Ask whether the bond is inside one molecule or between two.",
+    "Determine whether the bond is inside one molecule or between two.",
   ),
   question(
     "sticking",
@@ -36,13 +36,13 @@ export const bank = build("1.1", [
     "Water is pulled up the narrow tubes of a plant partly because it sticks to the polar walls of the tubes. What is this property called?",
     [
       ["Cohesion", "This is water sticking to water."],
-      ["Surface tension", "This is about the surface of a liquid."],
+      ["Surface tension", "This concerns the surface of a liquid."],
       ["Adhesion", null],
       ["Evaporation", "This is liquid turning into gas."],
     ],
     "A",
     "Adhesion is the attraction between water and a different surface.",
-    "Cohesion is between water molecules. Here, the water sticks to a wall.",
+    "Cohesion is between water molecules. Here, the water adheres to a wall.",
   ),
   question(
     "heat",
@@ -142,7 +142,7 @@ export const bank = build("1.1", [
     ],
     "D",
     "Water piles up on a coin because of cohesion. If fewer drops fit with soap, cohesion was reduced.",
-    "Ask what holds the dome of water together. It is water pulling on water.",
+    "Determine what holds the dome of water together. It is water pulling on water.",
   ),
   question(
     "heat",
@@ -155,7 +155,7 @@ export const bank = build("1.1", [
         null,
       ],
       [
-        "The lake stays at the same temperature all year, so the air above it does too.",
+        "The lake remains at the same temperature all year, so the air above it does as well.",
         "The lake does warm and cool. It just does so slowly.",
       ],
       [
@@ -168,7 +168,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "High specific heat lets the lake take in or give off a great deal of heat while its temperature changes only a little.",
+    "High specific heat lets the lake take in or release a great deal of heat while its temperature changes only slightly.",
     "“Changes slowly” is not the same as “never changes.”",
   ),
   question(
@@ -192,7 +192,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "Cohesion links the molecules into a column, so pulling on the top pulls on the whole column.",
+    "Cohesion links the molecules into a column, so pulling on the top pulls on the entire column.",
     "Name the bond between the molecules. It is the hydrogen bond.",
   ),
 ]);

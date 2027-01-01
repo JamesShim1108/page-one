@@ -14,15 +14,15 @@ export const bank = topicBank("7.12", [
     1,
     "Government spending and hiring for World War II",
     [
-      ["The return of the gold standard", "This did not take place."],
+      ["The return of the gold standard", "This did not occur."],
       [
         "The first hundred days of the New Deal",
-        "Unemployment stayed high for years after.",
+        "Unemployment remained high for years after.",
       ],
       ["The rise in stock prices during 1929", "This came before the Depression."],
     ],
     "Unemployment fell below two percent during the war.",
-    "The New Deal choice is close because it gave real relief, but in 1940 about one worker in seven was still without a job.",
+    "The “New Deal” choice is plausible because it gave real relief, but in 1940 about one worker in seven was still without a job.",
   ),
   mc(
     "q02",
@@ -36,21 +36,21 @@ export const bank = topicBank("7.12", [
         "It was the only industry in the world that made airplanes",
         "Several nations made them.",
       ],
-      ["It had been moved to Britain for safety", "It stayed at home."],
+      ["It had been moved to Britain for safety", "It remained at home."],
       [
         "It had stopped making tanks in order to make goods for families",
         "It did the opposite.",
       ],
     ],
     "The Soviet Union and Britain both received large amounts of American goods.",
-    "The airplanes choice is close because the United States did make more planes than any other nation, but others made them too.",
+    "The “airplanes” choice is plausible because the United States did make more planes than any other nation, but others made them as well.",
     { r: "causation" },
   ),
   mc(
     "q03",
     "opportunity",
     "1.B",
-    "Which statement best describes the effect of the war on women’s work?",
+    "Which of the following statements best describes the effect of the war on women’s work?",
     0,
     "Millions took factory jobs, but many were expected to leave them afterward",
     [
@@ -61,11 +61,11 @@ export const bank = topicBank("7.12", [
       ],
       [
         "Women won equal pay by law in every industry, and most kept their jobs after 1945",
-        "Pay stayed unequal, and many lost their jobs.",
+        "Pay remained unequal, and many lost their jobs.",
       ],
     ],
     "The government’s posters asked women to help “for the duration.”",
-    "The equal pay choice is close because the War Labor Board did support the idea, but it was rarely carried out.",
+    "The “equal pay” choice is plausible because the War Labor Board did support the idea, but it was rarely carried out.",
     { kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
@@ -84,7 +84,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "Randolph called off the march when the order was signed.",
-    "The Supreme Court choice is close because courts did become important to civil rights, but this change came from protest.",
+    "The “Supreme Court” choice is plausible because courts did become important to civil rights, but this change came from protest.",
     { r: "causation", kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
@@ -103,14 +103,14 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "A Black newspaper, the Pittsburgh Courier, spread the slogan in 1942.",
-    "The Europe choice is close because it also names two fights, but the campaign was about civil rights.",
+    "The “Europe” choice is plausible because it also names two fights, but the campaign was about civil rights.",
     { kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
     "q06",
     "incarceration",
     "1.B",
-    "Which statement about the incarceration of Japanese Americans is most accurate?",
+    "Which of the following statements about the incarceration of Japanese Americans is most accurate?",
     3,
     "Most of those held were citizens of the United States",
     [
@@ -125,7 +125,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "About 120,000 people were held, and about two-thirds had been born in the United States.",
-    "The Korematsu choice is close because the case did challenge the policy, but the Court sided with the government.",
+    "The “Korematsu” choice is plausible because the case did challenge the policy, but the Court sided with the government.",
     { kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
@@ -144,7 +144,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "Growers said that the war had left them without workers.",
-    "The Southern farms choice is close because that movement was also strong in the war years, but it was within the nation.",
+    "The “Southern farms” choice is plausible because that movement was also strong in the war years, but it was within the nation.",
     { kc: ["KC-7.2.II.D"] },
   ),
   mc(
@@ -166,7 +166,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "In the 1930s, many families, some of them citizens, were pushed to go to Mexico.",
-    "The hostile choice is close because there was much hostility, but the need for labor changed the policy.",
+    "The “hostile” choice is plausible because there was much hostility, but the need for labor changed the policy.",
     { r: "continuity", kc: ["KC-7.2.II.D"] },
   ),
   mc(
@@ -191,7 +191,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "He says that the claim of necessity had “neither substance nor support.”",
-    "The never question choice is close because he does accept that officers need room to act, but he adds “definite limits.”",
+    "The “never question” choice is plausible because he does accept that officers need room to act, but he adds “definite limits.”",
     { ...T, kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
@@ -210,7 +210,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "President Roosevelt signed Executive Order 9066 in February 1942.",
-    "The immigration law choice is close because it shows older hostility toward the same group, but it was not what set off the order.",
+    "The “immigration law” choice is plausible because it shows older hostility toward the same group, but it was not what set off the order.",
     { ...T, kc: ["KC-7.3.III.C.i"] },
   ),
   mc(
@@ -232,7 +232,7 @@ export const bank = topicBank("7.12", [
       ],
     ],
     "Each case asked how far the government may limit rights in wartime.",
-    "The Dawes Act choice is close because it also shows unfair treatment of a group, but it did not turn on wartime need.",
+    "The “Dawes Act” choice is plausible because it also shows unfair treatment of a group, but it did not turn on wartime need.",
     { ...T, r: "comparison", kc: ["KC-7.3.III.C.i"] },
   ),
 ]);

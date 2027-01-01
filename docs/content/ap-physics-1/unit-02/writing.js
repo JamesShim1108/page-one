@@ -5,7 +5,8 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(2, 1, {
     title: "Two blocks and a pulley",
-    headline: "Draw the forces, derive the acceleration, and predict what a change does.",
+    headline:
+      "Draw the forces, derive the acceleration, and predict the effect of a change.",
     kind: "Translation between representations",
     prompt:
       "Block 1, with mass M, is on a level table. A light string runs from block 1 over an ideal pulley to block 2, with mass m, which hangs in the air. The coefficient of kinetic friction between block 1 and the table is μ_k. The blocks are released, and block 1 slides toward the pulley.",
@@ -66,7 +67,7 @@ export const writingQuizzes = [
           ],
           [
             "Slope",
-            "Earn the point for saying that the slope is the acceleration a from part (b).",
+            "Earn the point for stating that the slope is the acceleration a from part (b).",
           ],
         ],
         answer:
@@ -76,7 +77,7 @@ export const writingQuizzes = [
       {
         id: "d1",
         ask: "The experiment is repeated on a table with less friction. Is the tension in the string larger than, smaller than, or the same as before? Answer without calculating.",
-        points: [["Smaller", "Earn the point for saying that the tension is smaller."]],
+        points: [["Smaller", "Earn the point for stating that the tension is smaller."]],
         answer: "The tension is smaller.",
         review: ["2.5", "connected", "Objects that move together"],
       },
@@ -86,11 +87,11 @@ export const writingQuizzes = [
         points: [
           [
             "Larger acceleration",
-            "Earn the point for saying that a smaller μ_k makes a larger in the expression from (b).",
+            "Earn the point for stating that a smaller μ_k makes a larger in the expression from (b).",
           ],
           [
             "Block 2",
-            "Earn the point for saying that F_T = m(g − a), so a larger a means a smaller tension.",
+            "Earn the point for stating that F_T = m(g − a), so a larger a means a smaller tension.",
           ],
         ],
         answer:
@@ -108,7 +109,7 @@ export const writingQuizzes = [
   }),
   frq(2, 2, {
     title: "Around the banked curve",
-    headline: "Explain in words first, and then show it with an equation.",
+    headline: "Provide a qualitative explanation, and then support it with an equation.",
     kind: "Qualitative and quantitative translation",
     prompt:
       "A curve on a race track is part of a circle with radius r. The track is banked at an angle θ to the horizontal. At one speed, v₀, a car can go around the curve without any help from friction.",
@@ -116,7 +117,7 @@ export const writingQuizzes = [
       {
         id: "a1",
         ask: "Car 1 and car 2 have the same shape, but car 2 has twice the mass. Is the speed at which car 2 needs no friction larger than, smaller than, or equal to v₀?",
-        points: [["Equal", "Earn the point for saying that the speed is the same."]],
+        points: [["Equal", "Earn the point for stating that the speed is the same."]],
         answer: "It is equal to v₀.",
         review: ["2.9", "loop", "Vertical circles"],
       },
@@ -126,15 +127,15 @@ export const writingQuizzes = [
         points: [
           [
             "Forces grow",
-            "Earn the point for saying that both the weight and the normal force on car 2 are twice as large.",
+            "Earn the point for stating that both the weight and the normal force on car 2 are twice as large.",
           ],
           [
             "Mass to turn grows",
-            "Earn the point for saying that car 2 also needs twice the net force to turn in the same way, so the effects cancel.",
+            "Earn the point for stating that car 2 also needs twice the net force to turn in the same way, so the effects cancel.",
           ],
         ],
         answer:
-          "Twice the mass doubles the weight, and the track has to push twice as hard. So the part of the normal force that points to the center is doubled. Car 2 has twice the mass to turn, so it needs exactly this doubled force at the same speed.",
+          "Twice the mass doubles the weight, and the track has to push twice as hard. Therefore, the part of the normal force that points to the center is doubled. Car 2 has twice the mass to turn, so it needs exactly this doubled force at the same speed.",
         review: ["2.9", "supply", "What supplies the force?"],
       },
       {
@@ -168,7 +169,7 @@ export const writingQuizzes = [
         points: [
           [
             "Down the bank with a reason",
-            "Earn the point for saying that friction points down the bank, because the car tends to slide up, or because a larger force toward the center is needed.",
+            "Earn the point for stating that friction points down the bank, because the car tends to slide up, or because a larger force toward the center is needed.",
           ],
         ],
         answer:
@@ -177,7 +178,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a), you may say that the acceleration of an object under gravity and a normal force depends on the angle and not on the mass, like the acceleration on a ramp.",
+      "In (a), you may state that the acceleration of an object under gravity and a normal force depends on the angle and not on the mass, like the acceleration on a ramp.",
     errors: [
       "Adding a “centripetal force” to the gravity and the normal force.",
       "Setting F_N = mg cos θ. That holds for a block that slides down a ramp. A car on a banked curve accelerates horizontally, so F_N cos θ = mg.",

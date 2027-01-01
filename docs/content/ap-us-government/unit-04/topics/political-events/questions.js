@@ -38,7 +38,7 @@ export const bank = build("4.4", [
     ],
     "B",
     "Events are a form of political socialization.",
-    "Think of two steps: an attitude first, and then a view on policy.",
+    "Consider two steps: an attitude first, and then a view on policy.",
   ),
   question(
     "trust",
@@ -97,7 +97,7 @@ export const bank = build("4.4", [
     "events",
     1,
     "medium",
-    "After the financial crisis of 2008, some Americans wanted stricter rules for banks, and others wanted the government to spend and borrow less. What does this show?",
+    "After the financial crisis of 2008, some Americans wanted stricter rules for banks, and others wanted the government to spend and borrow less. What does this demonstrate?",
     [
       ["People read an event through beliefs that they hold already.", null],
       [
@@ -135,8 +135,8 @@ export const bank = build("4.4", [
       ],
     ],
     "A",
-    "A cause has to come before its effect. More than half of the drop came first.",
-    "Look for a fact about timing.",
+    "A cause must come before its effect. More than half of the drop came first.",
+    "Identify a fact about timing.",
     trust,
   ),
   question(
@@ -168,11 +168,11 @@ export const bank = build("4.4", [
     [
       [
         "Many young people protested against the war in the late 1960s.",
-        "Protest shows an attitude, and not a policy.",
+        "Protest shows an attitude, not a policy.",
       ],
       [
         "The share of Americans who trusted the government fell below 40%.",
-        "This shows an attitude, and not a policy.",
+        "This shows an attitude, not a policy.",
       ],
       [
         "In 2001, Congress passed a law to give the executive branch more power to search.",

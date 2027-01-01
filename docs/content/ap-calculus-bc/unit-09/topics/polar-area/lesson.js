@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.8", {
-  summary:
-    "Area under a graph is made of rectangles. Area inside a polar curve is made of pizza slices.",
+  summary: "How to find the area of a region bounded by a polar curve.",
   minutes: 7,
   learningGoals: [
     "CHA-5.D Calculate areas of regions defined by polar curves using definite integrals.",

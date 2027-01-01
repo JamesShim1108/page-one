@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "description": "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
     "quizzes": [
       {
         "id": "phys1-8-practice",
@@ -161,7 +161,7 @@
       "title": "Internal Structure and Density",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+      "summary": "How density describes a fluid, and how fluids differ from solids."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -274,7 +274,7 @@
       {
         "id": "e1",
         "label": "Part (e) (i)",
-        "prompt": "(e) (i) The water in the tank slowly runs out through the hole. Describe what happens to the distance x, and say why.",
+        "prompt": "(e) (i) The water in the tank slowly drains through the hole. Describe what happens to the distance x, and say why.",
         "required": true,
         "rows": 4,
         "placeholder": "Show your steps with units, or explain in one or two sentences.",
@@ -300,7 +300,7 @@
         "field": "a1",
         "label": "(a) (i) Simplify",
         "points": 1,
-        "guidance": "Earn the point for saying that the pressure is the same at both points and that the water at the surface hardly moves."
+        "guidance": "Earn the point for stating that the pressure is the same at both points and that the water at the surface hardly moves."
       },
       {
         "id": "a1-p3",
@@ -342,29 +342,29 @@
         "field": "d1",
         "label": "(d) (i) Speed",
         "points": 1,
-        "guidance": "Earn the point for saying that the speed is the same."
+        "guidance": "Earn the point for stating that the speed is the same."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Volume",
         "points": 1,
-        "guidance": "Earn the point for saying that the volume each second is 4 times as large, because the area is 4 times as large."
+        "guidance": "Earn the point for stating that the volume each second is 4 times as large, because the area is 4 times as large."
       },
       {
         "id": "e1-p1",
         "field": "e1",
         "label": "(e) (i) Falls, with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that x gets smaller, because the depth of the hole below the surface shrinks and the water leaves more slowly."
+        "guidance": "Earn the point for stating that x becomes smaller, because the depth of the hole below the surface shrinks and the water leaves more slowly."
       }
     ],
-    "modelResponse": "(a) (i) P₀ + ρgH + 0 = P₀ + ρgy + ½ρv². The pressure at both points is that of the air, and the speed at the surface is close to zero. So v = √(2g(H − y)).\n\n(b) (i) The fall takes t = √(2y/g). So x = vt = √(2g(H − y)) · √(2y/g) = 2√(y(H − y)).\n\n(c) (i) v = √(2(10)(0.80)) = 4.0 m/s. x = 2√(0.20 · 0.80) = 2(0.40) = 0.80 m.\n\n(d) (i) The speed is the same, because it depends only on the depth of the hole. The area is πr², so it is 4 times as large, and 4 times as much water leaves each second.\n\n(e) (i) x gets smaller. As the surface sinks, the depth H − y shrinks, so the water leaves more slowly. The time to fall stays the same.",
+    "modelResponse": "(a) (i) P₀ + ρgH + 0 = P₀ + ρgy + ½ρv². The pressure at both points is that of the air, and the speed at the surface is close to zero. Therefore, v = √(2g(H − y)).\n\n(b) (i) The fall takes t = √(2y/g). Therefore, x = vt = √(2g(H − y)) · √(2y/g) = 2√(y(H − y)).\n\n(c) (i) v = √(2(10)(0.80)) = 4.0 m/s. x = 2√(0.20 · 0.80) = 2(0.40) = 0.80 m.\n\n(d) (i) The speed is the same, because it depends only on the depth of the hole. The area is πr², so it is 4 times as large, and 4 times as much water leaves each second.\n\n(e) (i) x becomes smaller. As the surface sinks, the depth H − y shrinks, so the water leaves more slowly. The time to fall remains the same.",
     "alternateModel": "In (a), you may use Torricelli’s theorem directly if you say that it comes from the conservation of energy, with the depth H − y.",
     "commonErrors": [
       "Using H or y as the depth in place of H − y.",
       "Giving the water a vertical velocity as it leaves the hole.",
-      "Saying in (d) that a larger hole makes the water faster."
+      "Stating in (d) that a larger hole makes the water faster."
     ],
     "title": "A fountain from a tank",
     "headline": "Combine pressure, flow, and the motion of a projectile.",

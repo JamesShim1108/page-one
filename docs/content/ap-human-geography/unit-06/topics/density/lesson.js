@@ -2,7 +2,7 @@ import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
   summary:
-    "One acre can hold 4 families or 200. What a city builds on it says a good deal about money, machines, and taste.",
+    "How housing density reflects a city’s economy, technology, culture, and development.",
   minutes: 5,
   learningGoals: [
     "IMP-6.A Explain how low-, medium-, and high-density housing characteristics represent different patterns of residential land use.",

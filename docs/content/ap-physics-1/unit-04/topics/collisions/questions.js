@@ -16,7 +16,7 @@ export const bank = build("4.4", [
         "Neither momentum nor kinetic energy",
         "No outside force acts, so the total momentum cannot change.",
       ],
-      ["Kinetic energy only", "The kinetic energy falls. The momentum stays the same."],
+      ["Kinetic energy only", "The kinetic energy falls. The momentum remains the same."],
     ],
     "A",
     "This collision is perfectly inelastic. Momentum is conserved, and kinetic energy is not.",
@@ -41,7 +41,7 @@ export const bank = build("4.4", [
     "test",
     3,
     "medium",
-    "A 2 kg ball at 3 m/s hits a 2 kg ball at rest. Afterward the first ball is at rest, and the second moves at 3 m/s. What kind of collision was it?",
+    "A 2 kg ball at 3 m/s hits a 2 kg ball at rest. Afterward the first ball is at rest, and the second moves at 3 m/s. What type of collision was it?",
     [
       ["Elastic, because the total kinetic energy did not change", null],
       [
@@ -54,7 +54,7 @@ export const bank = build("4.4", [
       ],
       [
         "Inelastic, because the first ball lost all of its energy",
-        "Look at the total. The second ball has all of that energy.",
+        "Consider the total. The second ball has all of that energy.",
       ],
     ],
     "D",
@@ -65,7 +65,7 @@ export const bank = build("4.4", [
     "steps",
     3,
     "medium",
-    "A bullet hits a wooden block that hangs from a cord, and it stays inside. Then the block swings up. Which law connects the speed of the bullet with the speed of the block just after the hit?",
+    "A bullet hits a wooden block that hangs from a cord, and it remains inside. Then the block swings up. Which law connects the speed of the bullet with the speed of the block just after the hit?",
     [
       [
         "Conservation of kinetic energy",
@@ -73,7 +73,7 @@ export const bank = build("4.4", [
       ],
       [
         "Conservation of mechanical energy for the bullet and the block",
-        "This works for the swing that follows, not for the hit.",
+        "This applies to the swing that follows, not to the collision.",
       ],
       ["Conservation of momentum for the bullet and the block", null],
       [
@@ -89,7 +89,7 @@ export const bank = build("4.4", [
     "test",
     2,
     "medium",
-    "What do the data show about the collision?",
+    "What do the data demonstrate about the collision?",
     [
       [
         "Momentum is not conserved, and the collision is inelastic.",
@@ -97,7 +97,7 @@ export const bank = build("4.4", [
       ],
       [
         "Momentum is conserved, and the collision is inelastic.",
-        "The first part is right. Work out the kinetic energies: 0.036 J before.",
+        "The first part is correct. Work out the kinetic energies: 0.036 J before.",
       ],
       [
         "Momentum is not conserved, and the collision is elastic.",
@@ -123,13 +123,13 @@ export const bank = build("4.4", [
     "kinds",
     3,
     "medium",
-    "In an elastic collision between two balls, which statement is always true?",
+    "In an elastic collision between two balls, which of the following statements is always true?",
     [
       [
         "Each ball keeps its own kinetic energy.",
-        "Only the total stays the same. Energy can pass from one to the other.",
+        "Only the total remains the same. Energy can pass from one to the other.",
       ],
-      ["The total kinetic energy of the two balls stays the same.", null],
+      ["The total kinetic energy of the two balls remains the same.", null],
       [
         "The balls stop moving after the collision.",
         "Then the kinetic energy would be gone.",
@@ -144,7 +144,7 @@ export const bank = build("4.4", [
     "kinds",
     3,
     "easy",
-    "Where does the “missing” kinetic energy go when two cars crash and crumple?",
+    "What happens to the “missing” kinetic energy when two cars collide and crumple?",
     [
       ["Into the momentum of the cars", "Momentum is not a form of energy."],
       ["It is destroyed in the crash.", "Energy is never destroyed."],
@@ -166,7 +166,7 @@ export const bank = build("4.4", [
         "0.80 m",
         "This sets all the first kinetic energy, 32 J, equal to the energy at the top.",
       ],
-      ["0.10 m", "This leaves out the square on the speed."],
+      ["0.10 m", "This omits the square on the speed."],
       ["3.2 m", "This uses the clay’s first speed, as if nothing were lost in the hit."],
     ],
     "D",

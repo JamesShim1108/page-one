@@ -27,7 +27,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Britain seized sailors and ships during its wars with France, and many Americans also blamed Britain for aiding Native resistance in the West.",
-    d: "The Florida choice is close because Florida was a diplomatic issue in these years, but the war was fought over British actions.",
+    d: "The “Florida” choice is plausible because Florida was a diplomatic issue in these years, but the war was fought over British actions.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Neither side won territory, and the treaty restored the conditions before the war.",
-    d: "The impressment choice is close because impressment was a cause of the war, but the treaty did not address it.",
+    d: "The “impressment” choice is plausible because impressment was a cause of the war, but the treaty did not address it.",
   },
   {
     id: "q03",
@@ -77,7 +77,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Federalists had opposed the war, and their Hartford Convention was widely viewed as unpatriotic, which left the party weak.",
-    d: "The gain-power choice is close because the party was strong in New England before the war, but its antiwar stance hurt it.",
+    d: "The “gain-power” choice is plausible because the party was strong in New England before the war, but its antiwar stance hurt it.",
   },
   {
     id: "q04",
@@ -103,7 +103,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Spain gave up Florida and accepted a boundary that gave the United States a claim to the Pacific coast.",
-    d: "The Oregon choice is close because the treaty touched the Pacific, but the Oregon dispute was settled with Britain later.",
+    d: "The “Oregon” choice is plausible because the treaty touched the Pacific, but the Oregon dispute was settled with Britain later.",
   },
   {
     id: "q05",
@@ -117,7 +117,7 @@ export const bank = topicBank("4.4", [
     wrong: [
       [
         "it would form an alliance with Britain to defend the new nations of Latin America",
-        "The United States acted on its own and not in an alliance with Britain.",
+        "The United States acted on its own rather than in an alliance with Britain.",
       ],
       [
         "it would take control of the existing European colonies in the Western Hemisphere",
@@ -129,7 +129,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Monroe warned European powers not to extend their systems to the Americas and promised that the United States would stay out of Europe's wars.",
-    d: "The Britain alliance choice is close because Britain had proposed a joint statement, but Adams persuaded Monroe to act alone.",
+    d: "The “Britain alliance” choice is plausible because Britain had proposed a joint statement, but Adams persuaded Monroe to act alone.",
   },
   {
     id: "q06",
@@ -156,7 +156,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Most of Spain's colonies had won independence, and the United States wanted to keep European monarchies from regaining them.",
-    d: "The annexation choice is close because American expansion was a theme of the period, but the Doctrine defended independence.",
+    d: "The “annexation” choice is plausible because American expansion was a theme of the period, but the Doctrine defended independence.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "After the war, both nations chose to limit naval forces on the Great Lakes and fix the northern boundary.",
-    d: "The second war choice is close because the agreements followed a war, but they lowered tensions.",
+    d: "The “second war” choice is plausible because the agreements followed a war, but they lowered tensions.",
   },
   {
     id: "q08",
@@ -195,7 +195,7 @@ export const bank = topicBank("4.4", [
     wrong: [
       [
         "A commitment to join Britain or France whenever either went to war",
-        "American leaders chose neutrality and not commitments to join either power.",
+        "American leaders chose neutrality rather than commitments to join either power.",
       ],
       [
         "A refusal to claim new territory in North America or in the Caribbean",
@@ -207,7 +207,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Washington's Farewell Address and Monroe's message both urged the nation to stay out of Europe's quarrels.",
-    d: "The join-either-power choice is close because the nation had treaties with France, but leaders later avoided such commitments.",
+    d: "The “join-either-power” choice is plausible because the nation had treaties with France, but leaders later avoided such commitments.",
   },
   {
     id: "t01",
@@ -233,7 +233,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Monroe says that any European attempt to oppress or control the independent governments would be viewed as unfriendly to the United States.",
-    d: "The alliance choice is close because Britain had proposed joint action, but the excerpt shows a unilateral warning.",
+    d: "The “alliance” choice is plausible because Britain had proposed joint action, but the excerpt shows a unilateral warning.",
     stim: excerpts.monroeDoctrine,
   },
   {
@@ -260,7 +260,7 @@ export const bank = topicBank("4.4", [
       ],
     ],
     why: "Monroe separates existing colonies, which the United States will leave alone, from independent governments, which it will defend against European control.",
-    d: "The remove-all-colonies choice is close because the Doctrine opposed new colonization, but it accepted the colonies that already existed.",
+    d: "The “remove-all-colonies” choice is plausible because the Doctrine opposed new colonization, but it accepted the colonies that already existed.",
     stim: excerpts.monroeDoctrine,
   },
   {
@@ -284,11 +284,11 @@ export const bank = topicBank("4.4", [
       ],
       [
         "The Missouri Compromise, which had set the boundary between slave and free territory",
-        "That compromise concerned slavery and not European colonies.",
+        "That compromise concerned slavery rather than European colonies.",
       ],
     ],
     why: "The independence of Latin American nations and the fear of European intervention led the United States to declare its hemispheric policy.",
-    d: "The Louisiana choice is close because it also expanded American influence, but the Doctrine responded to events in Latin America.",
+    d: "The “Louisiana” choice is plausible because it also expanded American influence, but the Doctrine responded to events in Latin America.",
     stim: excerpts.monroeDoctrine,
   },
 ]);

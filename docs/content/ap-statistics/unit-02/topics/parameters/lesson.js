@@ -2,7 +2,7 @@ import { chances, lesson as build, section, sort, table } from "../../../kit.js"
 
 export const lesson = build("2.9", {
   summary:
-    "What would you get on average if you played forever, and how far off is one try?",
+    "How to calculate and interpret the mean and standard deviation of a random variable.",
   minutes: 7,
   learningGoals: [
     "2.9.A Calculate the mean and the standard deviation of a discrete random variable.",

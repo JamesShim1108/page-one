@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary: "How to find dy/dx when x and y are mixed together in one equation.",
+  summary: "How to find dy/dx for an equation that defines y implicitly.",
   minutes: 11,
   learningGoals: ["FUN-3.D Calculate derivatives of implicitly defined functions."],
   bigIdea:

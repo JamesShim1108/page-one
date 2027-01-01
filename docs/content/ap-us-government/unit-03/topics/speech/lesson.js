@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
   summary:
-    "Nearly all speech is protected, including much that people hate. Here is where the line falls.",
+    "How the Supreme Court has interpreted the protection of speech, including symbolic speech.",
   minutes: 8,
   learningGoals: [
     "3.3.A Explain the extent to which the Supreme Court’s interpretation of the First Amendment reflects a commitment to free speech.",

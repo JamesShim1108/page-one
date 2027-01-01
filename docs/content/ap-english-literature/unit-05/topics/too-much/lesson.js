@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("5.2", {
   summary:
-    "One speaker promises to love until the seas run dry. Another says that war is “quaint.” Neither of them means it, and both of them do.",
+    "How hyperbole, understatement, and literal and figurative language convey a speaker’s attitude.",
   minutes: 9,
   learningGoals: [
     "5.A (FIG-1) Distinguish between the literal and figurative meanings of words and phrases.",

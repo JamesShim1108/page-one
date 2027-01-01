@@ -36,14 +36,14 @@ export const bank = build("3.4", [
     ],
     "B",
     "“MRS HALE slips box under quilt pieces, and sinks into her chair.”",
-    "The answer is in the stage direction and not in a speech.",
+    "The answer is in the stage direction rather than in a speech.",
     bird,
   ),
   question(
     "values",
     3,
     "easy",
-    "Which statement names the values in a conflict?",
+    "Which of the following statements names the values in a conflict?",
     [
       ["The captain does not get along with the doctor.", "It names two people."],
       [
@@ -55,7 +55,7 @@ export const bank = build("3.4", [
     ],
     "A",
     "It says what each person cares about most, and it shows why they cannot agree.",
-    "Look for something that each side believes in.",
+    "Identify something that each side believes in.",
   ),
   question(
     "events",
@@ -75,8 +75,8 @@ export const bank = build("3.4", [
       ["It gives the men the evidence that they needed.", "The men never see it."],
     ],
     "D",
-    "Before this, they were only guessing. Now they hold a possible motive, and they have to decide what to do with it.",
-    "Ask what the women can no longer say after this moment.",
+    "Before this, they were only guessing. Now they hold a possible motive, and they must decide what to do with it.",
+    "Determine what the women can no longer say after this moment.",
     bird,
   ),
   question(
@@ -129,7 +129,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "She is the Sheriff’s wife, and she could speak. Instead she gives a small answer to a small question.",
-    "What she leaves out matters more than what she says.",
+    "What she omits matters more than what she says.",
     bird,
   ),
   question(
@@ -164,7 +164,7 @@ export const bank = build("3.4", [
       ["He speaks of justice and of what a maker owes to the one he makes.", null],
       [
         "He explains that Victor has misunderstood the laws of nature.",
-        "He talks about duty and not about science.",
+        "He talks about duty rather than about science.",
       ],
       [
         "He reminds Victor that all men are cruel to those who are different.",
@@ -173,14 +173,14 @@ export const bank = build("3.4", [
     ],
     "D",
     "The words “justice,” “bound by ties,” and “thy Adam” move the question from who is stronger to who has failed in a duty.",
-    "Look for the words that a judge might use.",
+    "Identify the words that a judge might use.",
     creature,
   ),
   question(
     "crossing",
     7,
     "hard",
-    "Which claim about the bird is the strongest?",
+    "Which of the following claims about the bird is the strongest?",
     [
       [
         "The bird is a symbol that Glaspell uses to make her play more interesting to the audience.",
@@ -188,7 +188,7 @@ export const bank = build("3.4", [
       ],
       [
         "The bird is a symbol of freedom, because birds are able to fly wherever they like.",
-        "This bird lived in a cage. The claim is about birds in general.",
+        "This bird lived in a cage. The claim concerns birds in general.",
       ],
       [
         "The bird is evidence of a crime, and it is also the only thing in the house that still sang.",

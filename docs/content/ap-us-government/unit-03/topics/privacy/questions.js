@@ -7,10 +7,10 @@ export const bank = build("3.9", [
     "easy",
     "In which case did the Court first find a constitutional right to privacy?",
     [
-      ["Gideon v. Wainwright", "This is about the right to a lawyer."],
+      ["Gideon v. Wainwright", "This concerns the right to a lawyer."],
       ["Roe v. Wade", "This extended the right in 1973."],
       ["Griswold v. Connecticut", null],
-      ["McDonald v. Chicago", "This is about the Second Amendment."],
+      ["McDonald v. Chicago", "This concerns the Second Amendment."],
     ],
     "B",
     "It struck down a ban on birth control in 1965.",
@@ -40,10 +40,10 @@ export const bank = build("3.9", [
       ["May the government limit this choice at all?", null],
       ["Did the trial follow the right steps?", "This is procedural."],
       ["Did the state spend its money wisely?", "This is a question of policy."],
-      ["Was the law passed by both houses?", "This is about how laws are made."],
+      ["Was the law passed by both houses?", "This concerns how laws are made."],
     ],
     "B",
-    "It looks at the substance of a law and not only at how it is carried out.",
+    "It examines the substance of a law and not only how it is carried out.",
     "“Substance” is what a thing is made of.",
   ),
   question(
@@ -57,7 +57,7 @@ export const bank = build("3.9", [
         "It helps to suggest privacy at home, but it does not speak of other rights.",
       ],
       ["The Sixth", "It lists rights at a trial."],
-      ["The Tenth", "It is about powers and not about rights."],
+      ["The Tenth", "It concerns powers rather than rights."],
       ["The Ninth", null],
     ],
     "C",
@@ -68,7 +68,7 @@ export const bank = build("3.9", [
     "two-kinds",
     1,
     "medium",
-    "A state bans all private schools. Parents sue. Which claim fits best?",
+    "A state bans all private schools. Parents sue. Which of the following claims fits best?",
     [
       [
         "Procedural due process, because the parents had no lawyer",
@@ -84,7 +84,7 @@ export const bank = build("3.9", [
       ],
       [
         "The exclusionary rule, because the state has kept children out of schools that they wanted",
-        "This rule is about evidence.",
+        "This rule concerns evidence.",
       ],
     ],
     "D",

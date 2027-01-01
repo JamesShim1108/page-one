@@ -135,7 +135,7 @@ export const items = [
       ],
       [
         "It describes a famous discovery and then names the tool that made it possible.",
-        "No past discovery is mentioned; the text is about what the reader can see.",
+        "No past discovery is mentioned; the text concerns what the reader can see.",
       ],
       [
         "It gives directions for using a tool and then warns about a common mistake.",
@@ -170,7 +170,7 @@ export const items = [
       ],
       [
         "It shows that Galileo himself had begun to question his discovery.",
-        "The sentence is about a philosopher who doubted Galileo, not about Galileo’s own views.",
+        "The sentence concerns a philosopher who doubted Galileo, not Galileo’s own views.",
       ],
       ["It gives an extreme example of the disbelief described earlier.", null],
     ],
@@ -300,7 +300,7 @@ export const items = [
       ],
       ["She repeats her gestures with more energy.", null],
     ],
-    "She points from the sky to eyes again and again, gets up on her knees, wrings her hands, and nods “violently.” Her gestures grow stronger as she keeps trying.",
+    "She points from the sky to eyes repeatedly, gets up on her knees, wrings her hands, and nods “violently.” Her gestures grow stronger as she keeps trying.",
   ),
   item(
     "013",
@@ -339,7 +339,7 @@ export const items = [
     [
       [
         "Winning a battle brings people less joy than winning at other things does.",
-        "Battle is the poem’s example, and it is not compared with other kinds of success.",
+        "Battle is the poem’s example, and it is not compared with other types of success.",
       ],
       [
         "People who fail often stop caring about success.",
@@ -372,7 +372,7 @@ export const items = [
       ],
       [
         "“some of them were as big as little trees”",
-        "This is about the size of the sunflowers.",
+        "This concerns the size of the sunflowers.",
       ],
       ["“The road ran about like a wild thing, avoiding the deep draws”", null],
       [
@@ -400,7 +400,7 @@ export const items = [
       ],
       [
         "Webs with a zigzag caught about as many insects as webs of the same size without one.",
-        "This is about catching food, and the author’s conclusion is about firmness.",
+        "This concerns catching food, and the author’s conclusion concerns firmness.",
       ],
       [
         "Spiders of several species add a zigzag to their webs, though its shape differs from one species to another.",
@@ -446,7 +446,7 @@ export const items = [
     [
       [
         "the light which we need in order to see them at a great distance.",
-        "The text is about motion, and it never discusses the light of the stars.",
+        "The text concerns motion, and it never discusses the light of the stars.",
       ],
       [
         "the stillness which we should have attributed to the vessel and the shore.",
@@ -458,7 +458,7 @@ export const items = [
       ],
       ["the displacement which was actually the consequence of our own motion.", null],
     ],
-    "People on a smoothly moving ship think that the shore is moving. In the same way, people on a turning Earth would think that the stars are moving, when the motion is really their own.",
+    "People on a smoothly moving ship think that the shore is moving. In the same way, people on a turning Earth would think that the stars are moving, when the motion is actually their own.",
   ),
   item(
     "019",
@@ -479,10 +479,10 @@ export const items = [
       ],
       [
         "the swallows from drinking all the water which they need.",
-        "The sentence is about how little is taken from the river, not whether the bird gets enough.",
+        "The sentence concerns how little is taken from the river, not whether the bird gets enough.",
       ],
     ],
-    "The text argues that the planets catch only a tiny part of the sun’s heat. A swallow’s sip hardly touches the river, and likewise the planets hardly touch the sun’s supply.",
+    "The text argues that the planets catch only a very small part of the sun’s heat. A swallow’s sip hardly touches the river, and likewise the planets hardly touch the sun’s supply.",
   ),
   item(
     "020",

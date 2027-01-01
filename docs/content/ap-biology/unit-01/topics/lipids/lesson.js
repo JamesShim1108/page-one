@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.5", {
   summary:
-    "Molecules that avoid water, and why a single double bond turns butter into oil.",
+    "The structure and functions of lipids, and how double bonds affect their physical properties.",
   minutes: 9,
   learningGoals: ["1.5.A Describe the structure and function of lipids."],
   bigIdea:

@@ -36,7 +36,7 @@ export const bank = {
         "No such general rule existed; converts joined Muslim worship.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Ask what else, besides religion, determined status.",
+      distinguisher: "Determine what else, besides religion, determined status.",
     },
     {
       id: "world-1-3-q2",
@@ -66,7 +66,7 @@ export const bank = {
         "Each relied on its own armies, revenue, and alliances, and none could absorb the others.",
         "Rajput kingdoms and Vijayanagara were independent rivals, not sultanate provinces.",
         "These states did fight, and alliances crossed religious lines when politics required.",
-        "Separate power bases are right, but the Mongols never conquered India; the sultanate repelled their invasions.",
+        "The reference to separate power bases is accurate, but the Mongols never conquered India; the sultanate repelled their invasions.",
       ],
       nearMissIndex: 3,
       distinguisher:
@@ -99,7 +99,7 @@ export const bank = {
       choiceExplanations: [
         "Sufis traveled with or after armies at times, but both spread mainly through teachers and communities.",
         "Some Bhakti teachers criticized caste, but neither movement abolished hierarchy.",
-        "Bhakti stayed within Hindu traditions and Sufism within Islam.",
+        "Bhakti remained within Hindu traditions and Sufism within Islam.",
         "Each stressed a direct, devotional relationship with the divine and reached people beyond religious specialists.",
       ],
       nearMissIndex: 1,
@@ -132,7 +132,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Attracting ships is right, but forced conversion would drive merchants to rival ports.",
+        "The reference to attracting ships is accurate, but forced conversion would drive merchants to rival ports.",
         "Revenue and good relations with traders turned a strategic harbor into wealth and influence.",
         "Closing the port would remove the revenue that made location valuable.",
         "Maritime Southeast Asia depended on sea routes; roads could not replace them.",

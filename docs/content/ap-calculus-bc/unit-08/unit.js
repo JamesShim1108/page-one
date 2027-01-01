@@ -10,7 +10,7 @@ export const unit = {
   ...base,
   period: "AP Exam weighting 5–10%",
   description:
-    "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "Apply definite integrals to average value, distance, area, volume, and arc length.",
   quizzes: [
     { ...quiz, selections: [...quiz.selections, mix("8.13", [4]), mix("8.13", [6])] },
   ],

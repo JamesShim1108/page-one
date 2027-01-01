@@ -3,7 +3,7 @@ import { graph, image, lesson as build, section, sort, table } from "../../../ki
 const bell = "exp(-(x - m)^2/(2*s^2))/(s*2.5066)";
 
 export const lesson = build("2.11", {
-  summary: "One curve, two numbers, and three percents that you will know by heart.",
+  summary: "How to use the normal distribution to find probabilities and percentiles.",
   minutes: 9,
   learningGoals: [
     "2.11.A Compare normal distributions by their means and standard deviations.",

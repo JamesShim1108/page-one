@@ -39,16 +39,16 @@ export const bank = build("7.8", [
     "watch",
     1,
     "easy",
-    "Which statement about evolution is correct?",
+    "Which of the following statements about evolution is correct?",
     [
-      ["It ended when humans appeared.", "Humans are still evolving too."],
-      ["It takes place only in simple organisms.", "All living things evolve."],
+      ["It ended when humans appeared.", "Humans are still evolving as well."],
+      ["It occurs only in simple organisms.", "All living things evolve."],
       ["It can be seen only in fossils.", "It can be watched in bacteria within weeks."],
       ["It goes on in all living things.", null],
     ],
     "B",
     "Mutation, drift, and selection never stop.",
-    "Is there any population in which mutation never takes place?",
+    "Is there any population in which mutation never occurs?",
   ),
   question(
     "resistance",
@@ -58,7 +58,7 @@ export const bank = build("7.8", [
     [
       ["The virus keeps evolving.", null],
       ["Vaccines turn into the virus.", "They do not."],
-      ["The virus stops changing in winter.", "It goes on changing."],
+      ["The virus stops changing in winter.", "It continues changing."],
       [
         "The body forgets every vaccine within a few weeks.",
         "Protection lasts longer than this.",
@@ -76,7 +76,7 @@ export const bank = build("7.8", [
     [
       [
         "Bacteria want to evolve more than elephants do.",
-        "Evolution has nothing to do with wanting.",
+        "Evolution is unrelated to wanting.",
       ],
       ["Elephants have stopped evolving.", "All species continue to evolve."],
       ["Bacteria have a new generation in minutes.", null],
@@ -108,14 +108,11 @@ export const bank = build("7.8", [
     "medium",
     "A doctor says that the drug caused the rise in resistance. What would be the best next study?",
     [
-      [
-        "Ask patients whether they liked the drug",
-        "This has nothing to do with resistance.",
-      ],
+      ["Ask patients whether they liked the drug", "This is unrelated to resistance."],
       ["Compare it with clinics that did not use the drug", null],
       [
         "Give the drug to more patients in the same clinic",
-        "There would still be nothing to compare it with.",
+        "There would still be no basis for comparison.",
       ],
       ["Measure the use of the drug again in 2020", "This has been done."],
     ],
@@ -171,7 +168,7 @@ export const bank = build("7.8", [
       ["The tumor cells decided to resist.", "Cells do not decide."],
       [
         "The body of the patient became used to the drug.",
-        "The tumor cells and not the body are what changed.",
+        "The tumor cells rather than the body are what changed.",
       ],
     ],
     "C",
@@ -182,7 +179,7 @@ export const bank = build("7.8", [
     "resistance",
     6,
     "hard",
-    "A patient stops taking an antibiotic as soon as he feels better, though his doctor told him to go on. Why might this be a problem?",
+    "A patient stops taking an antibiotic as soon as he feels better, although his doctor instructed him to complete the full course. Why might this be a problem?",
     [
       [
         "The antibiotic will turn into a virus and infect him again.",

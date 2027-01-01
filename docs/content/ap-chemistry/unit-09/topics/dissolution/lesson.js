@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.6", {
-  summary:
-    "Why does salt dissolve and chalk does not? Add up three small energy changes, and then count the freedom that is gained and lost.",
+  summary: "How enthalpy and entropy changes determine the free energy of dissolution.",
   minutes: 6,
   learningGoals: [
     "9.6.A Explain the relationship between the solubility of a salt and changes in the enthalpy and entropy that occur in the dissolution process.",

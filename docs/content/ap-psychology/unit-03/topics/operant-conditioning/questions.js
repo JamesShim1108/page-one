@@ -16,7 +16,7 @@ export const bank = build("3.8", [
     "consequences",
     1,
     "easy",
-    "A car beeps until the driver fastens the seat belt. The driver now fastens it sooner. What is this an example of?",
+    "A car beeps until the driver fastens the seat belt. The driver now fastens it sooner. Of which concept is this an example?",
     [
       ["Positive punishment", "The behavior increased, so it is not punishment."],
       ["Negative punishment", "The behavior increased, so it is not punishment."],
@@ -37,7 +37,10 @@ export const bank = build("3.8", [
     "A coffee shop gives a free drink after every ten drinks that a customer buys. Which schedule is this?",
     [
       ["Variable ratio", "The number does not change. It is always ten."],
-      ["Fixed interval", "The reward depends on the number of drinks and not on time."],
+      [
+        "Fixed interval",
+        "The reward depends on the number of drinks rather than on time.",
+      ],
       ["Continuous", "Most purchases do not earn a reward."],
       ["Fixed ratio", null],
     ],
@@ -49,7 +52,7 @@ export const bank = build("3.8", [
     "consequences",
     1,
     "easy",
-    "Ty argues with a referee and is sent to the bench. He argues less in later games. What is this an example of?",
+    "Ty argues with a referee and is sent to the bench. He argues less in later games. Of which concept is this an example?",
     [
       ["Negative punishment", null],
       ["Negative reinforcement", "Arguing decreased, so it is punishment."],
@@ -66,14 +69,14 @@ export const bank = build("3.8", [
     "medium",
     "To teach a parrot to ring a bell, a trainer rewards it for looking at the bell, then for touching it, and then only for ringing it. What is the trainer using?",
     [
-      ["Extinction", "The trainer is building a behavior and not ending one."],
+      ["Extinction", "The trainer is building a behavior rather than ending one."],
       ["Shaping", null],
       ["Instinctive drift", "This is a return to natural behavior."],
       ["Negative reinforcement", "Nothing unpleasant is taken away."],
     ],
     "D",
     "The trainer rewards steps that get closer and closer to the goal.",
-    "Look for a standard that rises. Each reward asks for a little more than the last.",
+    "Look for a standard that rises. Each reward asks for slightly more than the last.",
   ),
   question(
     "schedules",
@@ -83,7 +86,10 @@ export const bank = build("3.8", [
     [
       ["Fixed interval", null],
       ["Variable interval", "Quizzes on unknown days would lead to steadier studying."],
-      ["Fixed ratio", "The quiz depends on the day and not on how much students study."],
+      [
+        "Fixed ratio",
+        "The quiz depends on the day rather than on how much students study.",
+      ],
       ["Variable ratio", "The quiz does not come after a changing number of responses."],
     ],
     "B",
@@ -119,7 +125,7 @@ export const bank = build("3.8", [
     "strange-results",
     1,
     "medium",
-    "A golfer taps her shoe twice, makes a long putt, and taps her shoe before every putt from then on. What does this show?",
+    "A golfer taps her shoe twice, makes a long putt, and taps her shoe before every putt from then on. What does this demonstrate?",
     [
       ["Shaping", "No one is rewarding steps toward a goal."],
       ["Superstitious behavior", null],
@@ -128,13 +134,13 @@ export const bank = build("3.8", [
     ],
     "A",
     "The tapping was followed by a good result by chance, and it became more likely.",
-    "Ask whether the behavior caused the result. Here it did not.",
+    "Determine whether the behavior caused the result. Here it did not.",
   ),
   question(
     "reinforcers-and-shaping",
     1,
     "medium",
-    "Which of these is a primary reinforcer?",
+    "Which of the following is a primary reinforcer?",
     [
       ["A gold star", "A star has value only because of what it stands for."],
       ["Money", "Money has value because it can be exchanged for other things."],
@@ -149,7 +155,7 @@ export const bank = build("3.8", [
     "consequences",
     1,
     "hard",
-    "Whenever Ivy whines in a store, her father buys her candy, and the whining stops. Over time, she whines more, and he buys candy more quickly. Which statement describes both people?",
+    "Whenever Ivy whines in a store, her father buys her candy, and the whining stops. Over time, she whines more, and he buys candy more quickly. Which of the following statements describes both people?",
     [
       [
         "Ivy is punished, and her father is reinforced.",
@@ -157,7 +163,7 @@ export const bank = build("3.8", [
       ],
       [
         "Both are positively reinforced.",
-        "The father does not gain something. He gets rid of the whining.",
+        "The father does not gain something. He eliminates the whining.",
       ],
       ["Ivy gets positive reinforcement, and he gets negative.", null],
       [
@@ -166,7 +172,7 @@ export const bank = build("3.8", [
       ],
     ],
     "B",
-    "Ivy gets candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
+    "Ivy receives candy, so she whines more. Her father ends the noise by buying candy, so he does it more.",
     "Take one person at a time, and ask what that person’s behavior leads to.",
   ),
   question(

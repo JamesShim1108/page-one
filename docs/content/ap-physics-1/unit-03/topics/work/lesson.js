@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("3.2", {
   summary:
-    "Work is energy on the move. A force does work only along the direction of motion.",
+    "How work transfers energy, and how to calculate it from a force and a displacement.",
   minutes: 11,
   learningGoals: [
     "3.2.A Describe the work done on an object or system by a force or a set of forces.",

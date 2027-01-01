@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemistry of Life",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "description": "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
     "quizzes": [
       {
         "id": "bio-1-practice",
@@ -173,7 +173,7 @@
       "title": "Structure of Water and Hydrogen Bonding",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Why one small, lopsided molecule lets life work."
+      "summary": "How the polarity of water and hydrogen bonding give water the properties that support life."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -204,10 +204,10 @@
     "title": "Lipids",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Molecules that avoid water, and why a single double bond turns butter into oil."
+    "summary": "The structure and functions of lipids, and how double bonds affect their physical properties."
   },
   "framework": null,
-  "contentRevision": "526afc7d26eed31c",
+  "contentRevision": "8c51e2a89562ac42",
   "questions": [
     {
       "id": "bio-1-5-q01",
@@ -258,7 +258,7 @@
         "Fatty acid tails do not form hydrogen bonds with water.",
         "The phosphate is in the head of a phospholipid.",
         "A double bond between carbons puts a kink in the chain, so the fatty acid is unsaturated.",
-        "A double bond means fewer hydrogens and not more."
+        "A double bond means fewer hydrogens rather than more."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Saturated means full of hydrogen. A tail with a kink is not full.",
@@ -288,7 +288,7 @@
         "The polar heads face the water.",
         "The tails are hydrophobic, so they face each other and are shielded from the water.",
         "The tails are hydrophobic, so they group together.",
-        "The tails point toward each other and not at proteins on the surface."
+        "The tails point toward each other rather than at proteins on the surface."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Heads are hydrophilic. Tails are hydrophobic.",
@@ -305,7 +305,7 @@
       "concept": "saturation",
       "difficulty": "medium",
       "skill": "representing-data",
-      "prompt": "Which statement best describes the pattern in the table?",
+      "prompt": "Which of the following statements best describes the pattern in the table?",
       "choices": [
         "As the number of carbons increases, the melting point decreases.",
         "As the number of double bonds increases, the melting point increases.",
@@ -437,7 +437,7 @@
         "Glucose and glycogen do this."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Phospholipids are building material for membranes and not a fuel.",
+      "distinguisher": "Phospholipids are building material for membranes rather than a fuel.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -451,7 +451,7 @@
       "concept": "phospholipids",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A student changes the phospholipids in an artificial membrane so that more of the tails are saturated. The temperature stays the same. What is the most likely effect?",
+      "prompt": "A student changes the phospholipids in an artificial membrane so that more of the tails are saturated. The temperature remains the same. What is the most likely effect?",
       "choices": [
         "The membrane becomes more fluid, because the tails have more kinks.",
         "The membrane becomes less fluid, because the tails pack more closely.",

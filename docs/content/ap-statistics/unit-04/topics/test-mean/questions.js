@@ -10,7 +10,7 @@ export const bank = build("4.5", [
       ["0.22", "This divides by 9 and forgets √n."],
       ["1.33", null],
       ["2", "This is only the difference of the means."],
-      ["8", "This divides by 9/36 and leaves out the square root."],
+      ["8", "This divides by 9/36 and omits the square root."],
     ],
     "A",
     "t = (52 − 50)/(9/√36) = 2/1.5 = 1.33.",
@@ -27,7 +27,7 @@ export const bank = build("4.5", [
         "A small p-value is evidence against H₀.",
       ],
       ["Accept H₀, because 0.032 is less than 0.05", "We never accept H₀."],
-      ["Reject Hₐ, because 0.032 is not 0", "The decision is about H₀."],
+      ["Reject Hₐ, because 0.032 is not 0", "The decision concerns H₀."],
       ["Reject H₀, because 0.032 is less than 0.05", null],
     ],
     "C",
@@ -42,7 +42,7 @@ export const bank = build("4.5", [
     [
       ["That H₀ is true", null],
       ["That the sample mean equals μ₀", "The sample mean is nearly always different."],
-      ["That the sample is the whole population", "It is a sample."],
+      ["That the sample is the entire population", "It is a sample."],
       ["That Hₐ is true", "It assumes the reverse."],
     ],
     "B",
@@ -55,7 +55,7 @@ export const bank = build("4.5", [
     "medium",
     "In a test of H₀: μ = 20 and Hₐ: μ > 20, a sample of 16 has x̄ = 22.5 and s = 4. What are t and the degrees of freedom?",
     [
-      ["t = 0.625, df = 15", "This divides by 4 and not by the standard error."],
+      ["t = 0.625, df = 15", "This divides by 4 rather than by the standard error."],
       ["t = 2.5, df = 16", "Subtract 1 from n for df."],
       ["t = 2.5, df = 15", null],
       ["t = 10, df = 15", "This divides 2.5 by 4/16."],
@@ -101,7 +101,7 @@ export const bank = build("4.5", [
     "conclusion",
     4,
     "hard",
-    "A test of H₀: μd = 0 and Hₐ: μd > 0 gives a p-value of 0.19. Here, μd is the mean change in the speed of all runners who might train with a new method (after − before). Which conclusion is best?",
+    "A test of H₀: μd = 0 and Hₐ: μd > 0 gives a p-value of 0.19. Here, μd is the mean change in the speed of all runners who might train with a new method (after − before). Which of the following conclusions is best?",
     [
       ["The method does not work", "Failing to find evidence is not proof of no effect."],
       [
@@ -116,7 +116,7 @@ export const bank = build("4.5", [
     ],
     "A",
     "The p-value is large, so we fail to reject H₀. Say it in terms of the alternative and the population.",
-    "Look for careful language about Hₐ.",
+    "Identify careful language about Hₐ.",
   ),
   question(
     "conclusion",
@@ -139,7 +139,7 @@ export const bank = build("4.5", [
       ],
     ],
     "C",
-    "With a very large sample, even a tiny difference can be statistically significant.",
+    "With a very large sample, even a very small difference can be statistically significant.",
     "Ask two questions. Is there an effect? Is it large?",
   ),
 ]);

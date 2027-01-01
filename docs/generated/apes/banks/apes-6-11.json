@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -221,7 +221,7 @@
       "title": "Renewable and Nonrenewable Resources",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      "summary": "How renewable and nonrenewable energy sources differ."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Hydrogen Fuel Cell",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "The only thing that comes out of the exhaust pipe is water. So why isn’t every car a hydrogen car?"
+    "summary": "How hydrogen fuel cells operate, and the advantages and limitations of the technology."
   },
   "framework": null,
-  "contentRevision": "f5f5ed3b1ff890d9",
+  "contentRevision": "052bd73d3bde99ea",
   "questions": [
     {
       "id": "apes-6-11-q01",
@@ -263,7 +263,7 @@
       "concept": "cell",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "What comes out of a hydrogen fuel cell as it makes electricity?",
+      "prompt": "What does a hydrogen fuel cell emit as it generates electricity?",
       "choices": [
         "Carbon dioxide",
         "Water",
@@ -276,7 +276,7 @@
         "No carbon goes into the cell.",
         "Hydrogen joins with oxygen from the air to form water.",
         "This comes from burning coal and oil.",
-        "This is a fuel and not a product of the cell."
+        "This is a fuel rather than a product of the cell."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What do H₂ and O₂ make?",
@@ -331,9 +331,9 @@
         "It is found in large wells near the surface."
       ],
       "correctAnswer": 0,
-      "explanation": "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+      "explanation": "The hydrogen returns energy that someone put in to separate it from water or methane.",
       "choiceExplanations": [
-        "The hydrogen gives back energy that someone put in to separate it from water or methane.",
+        "The hydrogen returns energy that someone put in to separate it from water or methane.",
         "It releases energy in a fuel cell.",
         "It is the lightest gas.",
         "Hydrogen on Earth is mostly locked up in compounds."
@@ -391,12 +391,12 @@
         "Few stations sell hydrogen."
       ],
       "correctAnswer": 3,
-      "explanation": "The technology costs a great deal, and hydrogen is hard to store and move.",
+      "explanation": "The technology costs a great deal, and hydrogen is difficult to store and move.",
       "choiceExplanations": [
         "They release only water.",
         "Weather is not the issue.",
         "It can, with electricity.",
-        "The technology costs a great deal, and hydrogen is hard to store and move."
+        "The technology costs a great deal, and hydrogen is difficult to store and move."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Think about cost and about where you would fill the tank.",
@@ -413,7 +413,7 @@
       "concept": "source",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "What do the data show about hydrogen from natural gas?",
+      "prompt": "What do the data demonstrate about hydrogen from natural gas?",
       "choices": [
         "The bus releases more from its exhaust than a diesel bus does.",
         "The exhaust is clean, but making the fuel is not.",
@@ -429,7 +429,7 @@
         "It releases 900 g for each kilometer."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at both columns.",
+      "distinguisher": "Consider both columns.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -532,9 +532,9 @@
       "prompt": "A mayor says, “We should buy hydrogen buses, because they are pollution-free.” Which response is most accurate?",
       "choices": [
         "It depends on how the hydrogen is made.",
-        "The mayor is wrong, because all hydrogen comes from coal.",
-        "The mayor is right only if the buses are small.",
-        "The mayor is right, because nothing leaves the exhaust."
+        "The mayor is incorrect, because all hydrogen comes from coal.",
+        "The mayor is correct only if the buses are small.",
+        "The mayor is correct, because nothing leaves the exhaust."
       ],
       "correctAnswer": 0,
       "explanation": "With hydrogen from natural gas, the total is 900 g/km. With wind power, it is 40 g/km.",

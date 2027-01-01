@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "The nth Term Test for Divergence",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges."
+    "summary": "How to apply the nth term test for divergence, and why it cannot establish convergence."
   },
   "framework": null,
-  "contentRevision": "9499f9171493b92e",
+  "contentRevision": "f299bc0f42549a63",
   "lesson": {
     "schemaVersion": 1,
     "id": "calcbc-10-3",
@@ -404,7 +404,7 @@
       "fiveable-10",
       "albert-10"
     ],
-    "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges.",
+    "summary": "How to apply the nth term test for divergence, and why it cannot establish convergence.",
     "minutes": 5,
     "learningGoals": [
       "LIM-7.A Determine whether a series converges or diverges."

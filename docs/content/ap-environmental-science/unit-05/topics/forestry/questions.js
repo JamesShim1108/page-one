@@ -36,7 +36,7 @@ export const bank = build("5.17", [
     "wood",
     1,
     "easy",
-    "Which action by a shopper would help to reduce deforestation?",
+    "Which consumer action would help reduce deforestation?",
     [
       [
         "Buying furniture made from old rainforest trees",
@@ -50,14 +50,14 @@ export const bank = build("5.17", [
       ["Buying wood from forests that are managed sustainably", null],
     ],
     "C",
-    "Buyers can reward companies that replant and that cut with care. Reusing wood helps too.",
+    "Buyers can reward companies that replant and that cut with care. Reusing wood helps as well.",
     "How could your money reward careful forestry?",
   ),
   question(
     "fire",
     1,
     "medium",
-    "What is the main purpose of a prescribed burn?",
+    "What is the primary purpose of a prescribed burn?",
     [
       ["To make later wildfires less severe", null],
       ["To clear land for a parking lot", "The forest is meant to stay a forest."],
@@ -96,7 +96,7 @@ export const bank = build("5.17", [
     "A forest has a few trees with bark beetles. Which step fits sustainable forestry best?",
     [
       [
-        "Clearcut the whole forest",
+        "Clearcut the entire forest",
         "This would harm the forest far more than the beetles have.",
       ],
       [
@@ -114,7 +114,7 @@ export const bank = build("5.17", [
     "fire",
     5,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       [
         "Prescribed burns increased the amount of dead wood.",

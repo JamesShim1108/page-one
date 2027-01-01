@@ -23,7 +23,7 @@ export const writingQuizzes = [
         points: [
           [
             "Application",
-            "Earn the point for saying that each farmer gains from pumping more, and that the loss of water is shared by all.",
+            "Earn the point for stating that each farmer gains from pumping more, and that the loss of water is shared by all.",
           ],
         ],
         answer:
@@ -37,7 +37,7 @@ export const writingQuizzes = [
           ["Process", "Earn the point for salinization."],
           [
             "Harm",
-            "Earn the point for saying that salt in the soil becomes toxic to plants or makes it hard for roots to take up water.",
+            "Earn the point for stating that salt in the soil becomes toxic to plants or makes it difficult for roots to take up water.",
           ],
         ],
         answer:
@@ -96,7 +96,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying what the practice does to the wind or the soil.",
+            "Earn the point for stating what the practice does to the wind or the soil.",
           ],
         ],
         answer:
@@ -105,7 +105,7 @@ export const writingQuizzes = [
       },
       {
         id: "e1",
-        ask: "Propose one policy, other than a change in the method of irrigation, that would protect the aquifer for the whole region.",
+        ask: "Propose one policy, other than a change in the method of irrigation, that would protect the aquifer for the entire region.",
         points: [
           [
             "Policy",
@@ -122,21 +122,21 @@ export const writingQuizzes = [
     errors: [
       "Calling the white crust waterlogging. A crust means that water has left and salt has stayed.",
       "Naming saltwater intrusion in (b1). That happens to aquifers near a coast.",
-      "Writing “it uses less water” in (c2) without saying why less is lost.",
+      "Writing “it uses less water” in (c2) without explaining why less is lost.",
       "Proposing terraces in (d1). They slow water on a slope, and this land is flat and windy.",
     ],
   }),
   frq(5, 2, {
     title: "How much forest, how much fish?",
     headline:
-      "Show each step of the math, and use the results to judge what is sustainable.",
+      "Show each step of the calculation, and use the results to evaluate what is sustainable.",
     kind: "Analyze a problem and do the calculations",
     prompt:
       "An island has a forest of 12,000 hectares that holds 200 m³ of wood in each hectare. The forest grows by 2.5% each year. The island also has a fishery and imports beef from the mainland.",
     parts: [
       {
         id: "a1",
-        ask: "Calculate the volume of wood in the whole forest. Show your work.",
+        ask: "Calculate the volume of wood in the entire forest. Show your work.",
         points: [
           [
             "Setup and answer",
@@ -202,7 +202,7 @@ export const writingQuizzes = [
           ],
           [
             "Explanation",
-            "Earn the point for saying how the practice protects soil, water, or habitat.",
+            "Earn the point for stating how the practice protects soil, water, or habitat.",
           ],
         ],
         answer:
@@ -215,7 +215,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that the population is shrinking, because the same or greater effort finds fewer fish.",
+            "Earn the point for stating that the population is shrinking, because the same or greater effort finds fewer fish.",
           ],
         ],
         answer:
@@ -240,9 +240,9 @@ export const writingQuizzes = [
       "In (a4), you can also compare areas. A harvest of 60,000 m³ would clear 300 hectares a year, and the company clears 420.",
     errors: [
       "Using 2.5 in place of 0.025 in (a2).",
-      "Leaving out units.",
+      "Omitting units.",
       "Answering (a4) with “no” and no numbers.",
-      "Naming the practice in (b2) without saying what it protects. That earns one point and not two.",
+      "Naming the practice in (b2) without stating what it protects. That earns one point and not two.",
     ],
   }),
 ];

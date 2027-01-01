@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("1.15", {
   summary:
-    "What happens to a function far to the left and right, and how to tell which part of it wins.",
+    "How to determine the limits of a function at infinity, and how to identify the dominant term.",
   minutes: 10,
   learningGoals: [
     "LIM-2.D Interpret the behavior of functions using limits involving infinity.",

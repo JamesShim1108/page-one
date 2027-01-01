@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
   summary:
-    "Three letters at a time, a ribosome turns a message into a protein. Nearly every living thing on Earth reads the message in the same way.",
+    "How ribosomes translate mRNA into protein, and what the shared genetic code indicates about common ancestry.",
   minutes: 9,
   learningGoals: [
     "6.4.A Explain how the phenotype of an organism is determined by its genotype.",

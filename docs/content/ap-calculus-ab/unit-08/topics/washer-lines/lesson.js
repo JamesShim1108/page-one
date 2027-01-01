@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.12", {
   summary:
-    "Two curves, one line, two distances. This is the last and longest setup in AB, and there is nothing new in it.",
+    "How to apply the washer method to revolution about lines other than the axes.",
   minutes: 8,
   learningGoals: [
     "CHA-5.C Calculate volumes of solids of revolution using definite integrals.",

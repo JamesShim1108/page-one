@@ -47,7 +47,7 @@ export const bank = build("7.4", [
     ],
     "A",
     "“Personally, I believe that congenial work, with excitement and change, would do me good.”",
-    "Look for the sentences that begin with “Personally.”",
+    "Identify the sentences that begin with “Personally.”",
     w,
   ),
   question(
@@ -70,7 +70,7 @@ export const bank = build("7.4", [
     "hidden",
     4,
     "medium",
-    "What can this narrator tell us that John could not?",
+    "What can this narrator indicate that John could not?",
     [
       ["the correct medical name for her illness", "She does not claim to know it."],
       ["the price that was paid for the house", "She does not know this either."],
@@ -93,7 +93,7 @@ export const bank = build("7.4", [
     [
       [
         "Both would think that John is a cruel man who hates his wife.",
-        "Neither one has to think so.",
+        "Neither one must think so.",
       ],
       [
         "Both would think that it is a good joke about married life.",
@@ -101,7 +101,7 @@ export const bank = build("7.4", [
       ],
       [
         "The narrator is sad about it, and the reader is likely to be amused.",
-        "It is closer to the other way around.",
+        "It is closer to the reverse.",
       ],
       [
         "She passes over it as something normal, and the reader stops and wonders whether it should be.",
@@ -131,7 +131,7 @@ export const bank = build("7.4", [
       ],
     ],
     "A",
-    "She uses “one” and not “I,” as if it were somebody else’s trouble. The question sounds calm. By the third time, it does not.",
+    "She uses “one” rather than “I,” as if it were somebody else’s trouble. The question sounds calm. By the third time, it does not.",
     "Does she ever answer it?",
     w,
   ),
@@ -177,12 +177,12 @@ export const bank = build("7.4", [
       ],
       [
         "One of them must be lying, and we have to find out which.",
-        "Neither of them has to be lying.",
+        "Neither of them must be lying.",
       ],
     ],
     "D",
     "Perhaps one of them did all of the talking. The disagreement is not a problem to be solved. It is information.",
-    "What kind of talk might one of them not count as talk?",
+    "What type of talk might one of them not count as talk?",
   ),
   question(
     "hidden",
@@ -197,7 +197,7 @@ export const bank = build("7.4", [
       ["It tells us beforehand what John will not be able to see.", null],
       [
         "It shows that the narrator is afraid of numbers and does not understand them.",
-        "It is John, and not she, who puts his faith in numbers.",
+        "It is John, not she, who puts his faith in numbers.",
       ],
       [
         "It shows that the house is really haunted, although John denies it.",

@@ -281,7 +281,7 @@ export function mountReadingMarks(
           ? "Saved in this tab temporarily."
           : result.status === "removed"
             ? "Mark cleared."
-            : "Saved for now."
+            : "Saved temporarily."
       : result.status === "conflict"
         ? "This mark changed in another tab. Reload before changing it again."
         : "This mark could not be saved.";
@@ -372,7 +372,7 @@ export function reviewPage({ records, courses, courseId = "", returnToken = "" }
     <header class="page-intro"><h1>My review</h1><p>Lesson passages that you marked, saved in this browser.</p>
       ${filter}
     </header>
-    ${visible.length ? `<div class="reading-review-list">${visible.map((record) => reviewRow(record, saveNavigationContext("reading-review", { courseId: record.payload.courseId, focusedRecordId: record.recordId, scroll: globalThis.scrollY || 0 }))).join("")}</div>` : `<section class="empty-state"><h2>Nothing marked yet</h2><p>In a lesson, choose “Review this” beside any passage, and it will show up here.</p>${link(courseId ? `/course/${courseId}` : "/courses", "Browse lessons", "btn")}</section>`}
+    ${visible.length ? `<div class="reading-review-list">${visible.map((record) => reviewRow(record, saveNavigationContext("reading-review", { courseId: record.payload.courseId, focusedRecordId: record.recordId, scroll: globalThis.scrollY || 0 }))).join("")}</div>` : `<section class="empty-state"><h2>No marked passages</h2><p>To add a passage, select “Review this” beside it in any lesson.</p>${link(courseId ? `/course/${courseId}` : "/courses", "Browse lessons", "btn")}</section>`}
   </div>`;
 }
 

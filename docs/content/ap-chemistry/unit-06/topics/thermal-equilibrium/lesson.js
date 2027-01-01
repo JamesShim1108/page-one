@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.3", {
   summary:
-    "Drop a hot nail into cold water. Billions of tiny collisions later, both are at the same temperature.",
+    "How particle collisions transfer energy until thermal equilibrium is reached.",
   minutes: 5,
   learningGoals: [
     "6.3.A Explain the relationship between the transfer of thermal energy and molecular collisions.",

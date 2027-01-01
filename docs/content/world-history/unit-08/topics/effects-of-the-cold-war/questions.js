@@ -246,7 +246,7 @@ export const bank = {
         "The war ended close to the 38th parallel.",
       ],
       nearMissIndex: 2,
-      distinguisher: "UN forces pushed north for a time, but Korea stayed divided.",
+      distinguisher: "UN forces pushed north for a time, but Korea remained divided.",
       stimulusId: "original-proxy-wars",
       stimulusBlocks: [excerpts.originalProxyWars],
     },
@@ -287,7 +287,8 @@ export const bank = {
       concept: "proxy-wars",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "The passage best supports which claim about the Cold War?",
+      prompt:
+        "The passage best supports which of the following claims about the Cold War?",
       choices: [
         "It was limited mainly to Europe and the Atlantic",
         "It had little effect on Africa or the Middle East",

@@ -43,7 +43,7 @@ export const bank = build("8.9", [
       ["Water that has passed through trash", null],
     ],
     "C",
-    "It picks up chemicals on the way, so it must be collected and treated.",
+    "It acquires chemicals on the way, so it must be collected and treated.",
     "What happens to rain that falls on trash?",
   ),
   question(
@@ -58,7 +58,7 @@ export const bank = build("8.9", [
       ["Nitrogen", "It does not burn."],
     ],
     "C",
-    "Bacteria make methane as they break down trash without oxygen.",
+    "Bacteria make methane as they decompose trash without oxygen.",
     "It is also the main part of natural gas.",
   ),
   question(
@@ -84,7 +84,7 @@ export const bank = build("8.9", [
     [
       ["They release radon as they become old.", "Radon comes from rock."],
       ["They attract birds that carry plague.", "Fleas on rodents carry plague."],
-      ["They turn into toxic leachate overnight.", "They break down very slowly."],
+      ["They turn into toxic leachate overnight.", "They decompose very slowly."],
       ["Mosquitoes breed in the water inside them.", null],
     ],
     "B",
@@ -100,7 +100,7 @@ export const bank = build("8.9", [
       ["8,700 tons", "This is the amount that is kept out."],
       ["6,300 tons", null],
       ["42 tons", "This is the percent that is left."],
-      ["9,900 tons", "This leaves out only the food and yard waste."],
+      ["9,900 tons", "This omits only the food and yard waste."],
     ],
     "A",
     "34% + 24% = 58% is kept out, so 42% is left. 15,000 × 0.42 = 6,300 tons.",
@@ -129,7 +129,7 @@ export const bank = build("8.9", [
     "special",
     7,
     "hard",
-    "A city wants to keep lead and mercury out of its groundwater. Which program would help most?",
+    "A city wants to keep lead and mercury out of its groundwater. Which program would be most effective?",
     [
       ["Free collection of old electronics", null],
       ["A ban on plastic bags in stores", "Bags contain little lead or mercury."],
@@ -141,6 +141,6 @@ export const bank = build("8.9", [
     ],
     "D",
     "E-waste holds these metals. If people can hand it in easily, less of it goes into the trash.",
-    "Which kind of waste contains lead and mercury?",
+    "Which type of waste contains lead and mercury?",
   ),
 ]);

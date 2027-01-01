@@ -9,7 +9,8 @@ export const unit = {
   title: "Inference for Quantitative Data: Means",
   period: "AP Exam weighting 10–20%",
   status: "ready",
-  description: "Estimate and test means: one group, matched pairs, and two groups.",
+  description:
+    "Estimate and test means for one sample, matched pairs, and two independent samples.",
   quizzes: [
     {
       id: "stats-4-practice",

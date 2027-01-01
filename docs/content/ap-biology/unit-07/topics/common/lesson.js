@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.7", {
-  summary: "A mushroom, an oak, and you: three clues that say you are family.",
+  summary:
+    "The structural and molecular evidence for the common ancestry of all eukaryotes.",
   minutes: 5,
   learningGoals: [
     "7.7.A Describe structural and functional evidence on cellular and molecular levels that provides evidence for the common ancestry of all eukaryotes.",

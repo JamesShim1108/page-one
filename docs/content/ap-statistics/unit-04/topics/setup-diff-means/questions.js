@@ -11,7 +11,7 @@ export const bank = build("4.9", [
       ["A two-sample t-test for a difference in means", null],
       [
         "A two-sample z-test for a difference in proportions",
-        "Harvest is a number and not a yes or no.",
+        "Harvest is a number rather than a yes or no.",
       ],
       ["A chi-square test for homogeneity", "This is for categorical data."],
     ],
@@ -27,7 +27,7 @@ export const bank = build("4.9", [
     [
       ["x̄₁ − x̄₂ = 0", "Hypotheses are about population means."],
       ["μ₁ − μ₂ > 0", "This is an alternative."],
-      ["μ₁ ≠ μ₂", "This is an alternative too."],
+      ["μ₁ ≠ μ₂", "This is an alternative as well."],
       ["μ₁ − μ₂ = 0", null],
     ],
     "C",
@@ -82,14 +82,14 @@ export const bank = build("4.9", [
         "This is about two categorical variables.",
       ],
       [
-        "Did the same 30 runners get faster after a month of training?",
+        "Did the same 30 runners become faster after a month of training?",
         "This is paired.",
       ],
       ["Do nurses sleep fewer hours on average than teachers do?", null],
     ],
     "C",
     "It compares the means of a quantitative variable for two separate populations.",
-    "Look for two separate groups and a number.",
+    "Identify two separate groups and a number.",
   ),
   question(
     "parameter",
@@ -146,6 +146,6 @@ export const bank = build("4.9", [
     ],
     "C",
     "Random assignment supports a claim about cause. Without random sampling, we cannot apply it to everyone.",
-    "Which two kinds of randomness are there, and which one was used?",
+    "Which two types of randomness are there, and which one was used?",
   ),
 ]);

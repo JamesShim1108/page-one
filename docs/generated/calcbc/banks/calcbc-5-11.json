@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcbc-5-practice",
@@ -206,7 +206,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -237,10 +237,10 @@
     "title": "Solving Optimization Problems",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How to solve an optimization problem, prove the answer, and say what it means."
+    "summary": "How to solve an optimization problem, justify the answer, and interpret it in context."
   },
   "framework": null,
-  "contentRevision": "f54e01d4d38dbc61",
+  "contentRevision": "9c66f65bd819517d",
   "questions": [
     {
       "id": "calcbc-5-11-q01",
@@ -260,7 +260,7 @@
       "choiceExplanations": [
         "This exchanges the input and the output.",
         "The input, 50, is a number of tickets. The output, 800, is the profit in dollars.",
-        "800 is the total profit and not the profit for one ticket.",
+        "800 is the total profit rather than the profit for one ticket.",
         "The profit is greatest at 50, so it is not greater for more tickets."
       ],
       "nearMissIndex": 0,
@@ -291,10 +291,10 @@
         "P′(x) = −4x + 80, which is 0 at 20.",
         "This is the greatest profit, P(20).",
         "P′(x) = −4x + 80 = 0 gives x = 20. P″(x) = −4 < 0, so P is greatest there.",
-        "This is P′(0) and not a solution of P′(x) = 0."
+        "This is P′(0) rather than a solution of P′(x) = 0."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The question asks for the price and not for the profit.",
+      "distinguisher": "The question asks for the price rather than for the profit.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -384,7 +384,7 @@
         "S(1) = 34π, but another radius gives 24π."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Multiply S′(r) = 0 by r² to get 4πr³ = 32π.",
+      "distinguisher": "Multiply S′(r) = 0 by r² to obtain 4πr³ = 32π.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -428,7 +428,7 @@
       "concept": "full-solution",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which statement justifies that S(4) is the absolute minimum?",
+      "prompt": "For x > 0, S(x) has exactly one critical point, x = 4, and S″(4) > 0. Which of the following statements justifies that S(4) is the absolute minimum?",
       "choices": [
         "S has a relative minimum at 4, and 4 is the only critical point.",
         "S′(4) = 0, and every zero of S′ is a minimum.",

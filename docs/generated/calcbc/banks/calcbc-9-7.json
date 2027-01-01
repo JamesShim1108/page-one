@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -248,7 +248,7 @@
       "title": "Defining and Differentiating Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+      "summary": "How to define a curve parametrically and find the slope of its tangent line."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Defining Polar Coordinates and Differentiating in Polar Form",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y."
+    "summary": "How to differentiate functions given in polar coordinates."
   },
   "framework": null,
-  "contentRevision": "12d89d58a891237b",
+  "contentRevision": "3d099d444d86f76c",
   "questions": [
     {
       "id": "calcbc-9-7-q01",
@@ -300,7 +300,7 @@
       "correctAnswer": 1,
       "explanation": "x = 4cos(π/6) = 2√3 and y = 4sin(π/6) = 2.",
       "choiceExplanations": [
-        "Cosine goes with x, and sine goes with y.",
+        "Cosine corresponds to x, and sine corresponds to y.",
         "x = 4cos(π/6) = 2√3 and y = 4sin(π/6) = 2.",
         "The sine of π/6 is positive.",
         "Multiply 4 by √3/2 and by 1/2."
@@ -362,7 +362,7 @@
       "choiceExplanations": [
         "Differentiate the first times the second, plus the first times the derivative of the second.",
         "This is dy/dθ.",
-        "This would be right only if r were constant.",
+        "This would be correct only if r were constant.",
         "Use the product rule."
       ],
       "nearMissIndex": 1,
@@ -421,7 +421,7 @@
       "explanation": "dx/dθ = 2cos θ − 2θsin θ = −π, and dy/dθ = 2sin θ + 2θcos θ = 2. The slope is −2/π.",
       "choiceExplanations": [
         "This is dr/dθ and also dy/dθ. Divide by dx/dθ.",
-        "This is upside down.",
+        "This is inverted.",
         "Check the sign of dx/dθ.",
         "dx/dθ = 2cos θ − 2θsin θ = −π, and dy/dθ = 2sin θ + 2θcos θ = 2. The slope is −2/π."
       ],

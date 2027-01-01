@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.10", {
-  summary: "Reduce, reuse, recycle. The order is the point.",
+  summary:
+    "How reducing, reusing, recycling, and composting decrease the amount of solid waste.",
   minutes: 6,
   learningGoals: [
     "STB-3.M Describe changes to current practices that could reduce the amount of generated waste and their associated benefits and drawbacks.",

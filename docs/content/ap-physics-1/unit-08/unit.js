@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
   quizzes: [
     {
       id: "phys1-8-practice",

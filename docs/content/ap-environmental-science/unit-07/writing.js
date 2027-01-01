@@ -5,13 +5,14 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(7, 1, {
     title: "A brown sky by afternoon",
-    headline: "Explain a day of smog, test an idea about it, and reduce it.",
+    headline:
+      "Explain a smog event, test a hypothesis about it, and propose a way to reduce it.",
     kind: "Design an investigation",
     prompt:
       "A student thinks that ozone in her city is higher on hot days. She records the highest temperature and the highest ozone level at the same station on five weekdays in July.",
     blocks: [
       table(
-        "Five July days (data made up for practice)",
+        "Five July days (hypothetical data)",
         ["Day", "Highest temperature (°C)", "Highest ozone (ppb)"],
         [
           ["1", "24", "42"],
@@ -29,7 +30,7 @@ export const writingQuizzes = [
         points: [
           [
             "Hypothesis",
-            "Earn the point for saying that ozone is higher when the temperature is higher.",
+            "Earn the point for stating that ozone is higher when the temperature is higher.",
           ],
         ],
         answer: "If the temperature is higher, then the level of ozone will be higher.",
@@ -41,7 +42,7 @@ export const writingQuizzes = [
         points: [
           [
             "Relationship",
-            "Earn the point for saying that ozone rises as temperature rises, with values from the table.",
+            "Earn the point for stating that ozone rises as temperature rises, with values from the table.",
           ],
         ],
         answer:
@@ -54,7 +55,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that traffic is different on weekends, so emissions of NOₓ and VOCs would also change.",
+            "Earn the point for stating that traffic is different on weekends, so emissions of NOₓ and VOCs would also change.",
           ],
         ],
         answer:
@@ -76,7 +77,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Identify the TWO kinds of primary pollutant that react to form photochemical smog.",
+        ask: "Identify the TWO types of primary pollutant that react to form photochemical smog.",
         points: [
           [
             "Pollutants",
@@ -92,11 +93,11 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that sunlight is needed for the reactions, so ozone builds up after the primary pollutants have been released.",
+            "Earn the point for stating that sunlight is needed for the reactions, so ozone accumulates after the primary pollutants have been released.",
           ],
         ],
         answer:
-          "Cars release nitrogen oxides in the morning, but sunlight has to break them apart before ozone can form. The sun is strongest later, so ozone builds up until the afternoon.",
+          "Cars release nitrogen oxides in the morning, but sunlight has to break them apart before ozone can form. The sun is strongest later, so ozone accumulates until the afternoon.",
         review: ["7.2", "day", "Read the graph of a day"],
       },
       {
@@ -139,11 +140,11 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (a3), you could also say that using the same kind of day keeps other variables constant.",
+      "In (a3), you could also state that using the same type of day keeps other variables constant.",
     errors: [
       "Writing a hypothesis as a question in (a1).",
       "Naming ozone as a primary pollutant in (b1).",
-      "Saying in (b2) that traffic is heaviest in the afternoon. The prompt says that it is heaviest in the morning.",
+      "Stating in (b2) that traffic is heaviest in the afternoon. The prompt says that it is heaviest in the morning.",
       "Proposing a scrubber on a coal plant in (c2) without linking it to NOₓ. Scrubbers mainly remove SO₂.",
     ],
   }),
@@ -167,7 +168,7 @@ export const writingQuizzes = [
         points: [
           [
             "Description",
-            "Earn the point for saying that it reacts with water and oxygen in the air to form sulfuric or nitric acid.",
+            "Earn the point for stating that it reacts with water and oxygen in the air to form sulfuric or nitric acid.",
           ],
         ],
         answer:
@@ -180,7 +181,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that wind carries the gases or acids before they fall.",
+            "Earn the point for stating that wind carries the gases or acids before they fall.",
           ],
         ],
         answer:
@@ -201,7 +202,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that limestone, or calcium carbonate, neutralizes the acid.",
+            "Earn the point for stating that limestone, or calcium carbonate, neutralizes the acid.",
           ],
         ],
         answer:
@@ -230,7 +231,7 @@ export const writingQuizzes = [
           ],
           [
             "How it works",
-            "Earn the point for saying that the smoke passes through a spray or powder, often lime, that reacts with the gas and removes it.",
+            "Earn the point for stating that the smoke passes through a spray or powder, often lime, that reacts with the gas and removes it.",
           ],
         ],
         answer:
@@ -251,11 +252,11 @@ export const writingQuizzes = [
       },
       {
         id: "d3",
-        ask: "A resident suggests adding limestone to Lake Pine each year. Explain why this would not solve the problem for good.",
+        ask: "A resident suggests adding limestone to Lake Pine each year. Explain why this would not solve the problem permanently.",
         points: [
           [
             "Explanation",
-            "Earn the point for saying that acid would keep falling, because the source has not changed, so the limestone would have to be added again and again.",
+            "Earn the point for stating that acid would keep falling, because the source has not changed, so the limestone would have to be added repeatedly.",
           ],
         ],
         answer:
@@ -269,7 +270,7 @@ export const writingQuizzes = [
       "Naming carbon dioxide in (a1). It makes rain slightly acidic but is not the cause of acid rain.",
       "Writing “2 times” in (b1).",
       "Naming an electrostatic precipitator in (d1). It removes particulates and not gases.",
-      "Saying that limestone “absorbs” acid without naming the reaction. “Neutralizes” is the word to use.",
+      "Stating that limestone “absorbs” acid without naming the reaction. “Neutralizes” is the word to use.",
     ],
   }),
 ];

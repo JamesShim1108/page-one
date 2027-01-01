@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary:
-    "Strawberry growers cannot plant more on the morning when the price jumps. T-shirt makers can print more by lunch.",
+  summary: "How to calculate and interpret the price elasticity of supply.",
   minutes: 7,
   learningGoals: ["MKT-3.E Define, calculate, and explain price elasticity of supply."],
   bigIdea:

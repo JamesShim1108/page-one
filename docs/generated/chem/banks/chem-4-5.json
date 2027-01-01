@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemical Reactions",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "description": "Represent chemical reactions with balanced equations, and use stoichiometry to calculate the amounts of reactants and products.",
     "quizzes": [
       {
         "id": "chem-4-practice",
@@ -193,7 +193,7 @@
       "title": "Introduction for Reactions",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How to tell from what you see whether a new substance has formed."
+      "summary": "How to use observations as evidence that a new substance has formed."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -224,10 +224,10 @@
     "title": "Stoichiometry",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How to find how much product you can make, and which reactant runs out."
+    "summary": "How to calculate the amount of product formed, and how to identify the limiting reactant."
   },
   "framework": null,
-  "contentRevision": "cb909403ee98e12e",
+  "contentRevision": "2e2bf89c2406063e",
   "questions": [
     {
       "id": "chem-4-5-q01",
@@ -273,11 +273,11 @@
         "The reactant that is left at the end"
       ],
       "correctAnswer": 0,
-      "explanation": "When one reactant runs out, no more product can form.",
+      "explanation": "When one reactant is depleted, no more product can form.",
       "choiceExplanations": [
-        "When one reactant runs out, no more product can form.",
+        "When one reactant is depleted, no more product can form.",
         "A small mass can still be more than enough.",
-        "The coefficient gives the ratio needed and not the amount present.",
+        "The coefficient gives the ratio needed rather than the amount present.",
         "This is the reactant in excess."
       ],
       "nearMissIndex": 1,
@@ -308,10 +308,10 @@
         "This divides the theoretical yield by the actual yield.",
         "This is the percent that is missing.",
         "(15.0 ÷ 20.0) × 100% = 75.0%.",
-        "This is the difference in grams and not a percent."
+        "This is the difference in grams rather than a percent."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "What you got goes on top. What you expected goes on the bottom.",
+      "distinguisher": "The amount obtained belongs in the numerator. The amount expected belongs in the denominator.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -335,9 +335,9 @@
       "correctAnswer": 1,
       "explanation": "14.0 ÷ 28.02 = 0.500 mol N₂. This makes 1.00 mol NH₃, which has a mass of 17.0 g.",
       "choiceExplanations": [
-        "This uses a ratio of 1 to 1 and leaves out the 2 in front of NH₃.",
+        "This uses a ratio of 1 to 1 and omits the 2 in front of NH₃.",
         "14.0 ÷ 28.02 = 0.500 mol N₂. This makes 1.00 mol NH₃, which has a mass of 17.0 g.",
-        "This doubles the mass of N₂. The ratio is for moles and not for grams.",
+        "This doubles the mass of N₂. The ratio is for moles rather than for grams.",
         "This is the mass of 2 mol. Only 1.00 mol forms."
       ],
       "nearMissIndex": 0,
@@ -398,7 +398,7 @@
         "10.0 ÷ 100.1 = 0.0999 mol CaCO₃, which gives 0.0999 mol CO₂. V = nRT/P = (0.0999)(0.08206)(300.)/1.00 = 2.46 L.",
         "This is the volume of 1.00 mol. There is 0.0999 mol here.",
         "This uses 10.0 as the number of moles.",
-        "The number of moles is about 0.100 and not 0.0100."
+        "The number of moles is about 0.100 rather than 0.0100."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Change grams to moles before you use the gas law.",
@@ -426,7 +426,7 @@
       "explanation": "0.0500 L × 0.200 mol/L = 0.0100 mol Ag⁺. This makes 0.0100 mol AgCl, or 1.43 g.",
       "choiceExplanations": [
         "The volume must be in liters.",
-        "This leaves out the volume of the solution.",
+        "This omits the volume of the solution.",
         "0.0500 L × 0.200 mol/L = 0.0100 mol Ag⁺. This makes 0.0100 mol AgCl, or 1.43 g.",
         "This is the number of moles."
       ],
@@ -453,15 +453,15 @@
         "The reaction made more product than the equation allows."
       ],
       "correctAnswer": 1,
-      "explanation": "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass stays constant solves the problem.",
+      "explanation": "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass remains constant solves the problem.",
       "choiceExplanations": [
         "Losing product makes the yield too low.",
-        "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass stays constant solves the problem.",
+        "Water adds to the mass, so the actual yield seems larger than it is. Drying the solid until its mass remains constant solves the problem.",
         "Then the theoretical yield would also be smaller, so the percent would not rise.",
         "Atoms are conserved, so this cannot happen."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Above 100% means that the measured mass is too large. Look for something extra on the balance.",
+      "distinguisher": "Above 100% means that the measured mass is too large. Identify something extra on the balance.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

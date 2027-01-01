@@ -40,7 +40,7 @@ export const bank = build("3.1", [
     [
       ["Output divided by the number of workers", "This is the average product."],
       ["The largest output that a firm can reach", "This is the peak of total product."],
-      ["The cost of hiring one more worker", "This is a cost and not a product."],
+      ["The cost of hiring one more worker", "This is a cost rather than a product."],
       ["The additional output from one more worker", null],
     ],
     "B",
@@ -70,7 +70,7 @@ export const bank = build("3.1", [
     "What is the average product of labor with 4 workers?",
     [
       ["15 boxes", "This is the marginal product of the fourth worker."],
-      ["18 boxes", "Divide by 4, and not by 5."],
+      ["18 boxes", "Divide by 4, not by 5."],
       ["22.5 boxes", null],
       ["90 boxes", "This is the total product."],
     ],
@@ -105,25 +105,25 @@ export const bank = build("3.1", [
         "The later workers are less skilled than the earlier ones.",
         "The law holds even if all workers are equal.",
       ],
-      ["More workers have to share the same machine.", null],
+      ["More workers must share the same machine.", null],
       [
         "The wage rises as the shop hires more workers.",
         "The wage is a cost and does not affect output.",
       ],
       [
         "The shop runs out of customers in the afternoon.",
-        "The law is about production and not demand.",
+        "The law concerns production rather than demand.",
       ],
     ],
     "A",
     "The fixed input limits what each additional worker can do.",
-    "What stays the same as workers are added?",
+    "What remains the same as workers are added?",
   ),
   question(
     "diminish",
     3,
     "medium",
-    "Total product rises from 200 to 212 when a tenth worker is hired. The ninth worker added 20. What can you conclude?",
+    "Total product rises from 200 to 212 when a tenth worker is hired. The ninth worker added 20. What can be concluded?",
     [
       ["Total product is falling.", "It has just risen by 12."],
       [
@@ -135,7 +135,7 @@ export const bank = build("3.1", [
     ],
     "B",
     "Twelve is more than 0 and less than 20.",
-    "Is output going up? Is it going up as fast as before?",
+    "Is output increasing? Is it going up as fast as before?",
   ),
   question(
     "product",

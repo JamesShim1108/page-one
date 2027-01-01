@@ -138,7 +138,7 @@ export function createQuizController(
       return questionView(current, engine, data.bank.assets, true, { reportContext });
     const result = engine.summarize(current);
     return `<div class="quick-complete"><h3>Quick check complete: ${result.correct} / ${result.total}</h3>
-      <p>${result.correct === result.total ? "Nice work. Try the topic quiz to connect these ideas." : "Revisit any concepts that felt uncertain, then try the topic quiz."}</p>
+      <p>${result.correct === result.total ? "Well done. Continue with the topic quiz to connect these concepts." : "Review any concepts that remain unclear, and then take the topic quiz."}</p>
       <p class="muted">These answers are separate from your topic quiz score.</p>
       <button type="button" class="btn secondary" data-action="restart-quick" data-quiz="${quiz.id}">Try these checks again</button>
     </div>`;
@@ -264,7 +264,7 @@ export function createQuizController(
     }
     const outcome = engine.checkValues(current, values);
     if (outcome.reason === "empty") {
-      notice = "Type an answer first.";
+      notice = "Enter an answer first.";
       refresh(current.quizId, "[data-free-field]");
       return;
     }

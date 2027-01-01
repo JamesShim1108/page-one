@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.5", {
   summary:
-    "Who eats whom is only the beginning. Species also crowd, help, ignore, and quietly rearrange one another.",
+    "How species interactions shape community structure, and how to measure species diversity.",
   minutes: 10,
   learningGoals: [
     "8.5.A Describe the structure of a community according to its species composition and diversity.",
@@ -18,7 +18,7 @@ export const lesson = build("8.5", {
       [
         "Two things make a community diverse: how many species there are, and how evenly the individuals are spread among them. Simpson’s index puts both into one number. For each species, find its share of the total, and square it. Add up the squares, and subtract the sum from 1.",
         table(
-          "Two plots with four species each (made up for practice)",
+          "Two plots with four species each (hypothetical data)",
           ["Species", "Plot 1", "Share²", "Plot 2", "Share²"],
           [
             ["Clover", "25", "0.0625", "91", "0.8281"],

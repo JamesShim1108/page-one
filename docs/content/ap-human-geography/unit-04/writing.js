@@ -4,7 +4,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "A country under strain",
-    headline: "Use a table to judge whether a state is likely to hold together.",
+    headline: "Use a table to evaluate whether a state is likely to remain unified.",
     kind: "One stimulus",
     prompt:
       "The table describes the four regions of a country called Marat. The government in the capital, in the Center, is considering whether to give the regions more power. (The country and the data are made up for practice.)",
@@ -33,7 +33,7 @@ export const writingQuizzes = [
         points: [
           [
             "Definition",
-            "Earn the point for saying that it is a state with more than one nation inside its borders.",
+            "Earn the point for stating that it is a state with more than one nation inside its borders.",
           ],
         ],
         answer:
@@ -116,10 +116,10 @@ export const writingQuizzes = [
     alternate:
       "In (g), any force works if you say how it brings people together. A law that makes both languages official could also earn the point.",
     errors: [
-      "Using nation and state as if they meant the same thing in (a).",
+      "Using nation and state as if they were synonymous in (a).",
       "Choosing the Islands in (b) because they are the poorest. The vote and the language point to the East.",
       "Giving only one piece of evidence in (c).",
-      "Saying in (e) that federal states are “more democratic.” Explain what regions could decide.",
+      "Stating in (e) that federal states are “more democratic.” Explain what regions could decide.",
     ],
   }),
   frq(4, 2, {
@@ -135,7 +135,7 @@ export const writingQuizzes = [
         points: [
           [
             "Definition",
-            "Earn the point for saying that it is placed by an outside power on people who already live there, without regard to their cultures.",
+            "Earn the point for stating that it is placed by an outside power on people who already live there, without regard to their cultures.",
           ],
         ],
         answer:
@@ -148,7 +148,7 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that delimiting is drawing it on a map and demarcating is marking it on the ground.",
+            "Earn the point for stating that delimiting is drawing it on a map and demarcating is marking it on the ground.",
           ],
         ],
         answer:
@@ -174,7 +174,7 @@ export const writingQuizzes = [
         points: [
           [
             "EEZ",
-            "Earn the point for saying that it controls the resources, such as fish and oil, up to 200 nautical miles from its coast.",
+            "Earn the point for stating that it controls the resources, such as fish and oil, up to 200 nautical miles from its coast.",
           ],
         ],
         answer:
@@ -224,10 +224,10 @@ export const writingQuizzes = [
     alternate:
       "In (c), you could write about Kashmir, Nigeria, or the Somali people, who were divided among several colonies.",
     errors: [
-      "Saying in (d) that the state is sovereign for 200 nautical miles. It is sovereign for 12.",
-      "Mixing up delimit and demarcate. To demarcate is to mark the ground.",
-      "Naming a conflict in (c) without saying what the boundary had to do with it.",
-      "Writing “it is good for trade” in (f). Say who depends on the passage and what they fear.",
+      "Stating in (d) that the state is sovereign for 200 nautical miles. It is sovereign for 12.",
+      "Confusing delimit and demarcate. To demarcate is to mark the ground.",
+      "Naming a conflict in (c) without stating what the boundary had to do with it.",
+      "Writing “it is good for trade” in (f). Explain who depends on the passage and what they fear.",
     ],
   }),
 ];

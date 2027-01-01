@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.15", {
   summary:
-    "It can take centuries to form a few centimeters of topsoil. These methods keep it on the farm.",
+    "How soil conservation, crop rotation, and other sustainable practices protect farmland.",
   minutes: 7,
   learningGoals: [
     "STB-1.E Describe sustainable agricultural and food production practices.",

@@ -28,7 +28,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "The CED calls this approach “unilateral”: the nation acted when it chose to, and on its own terms.",
-    "The closed choice is close because the period is often called isolationist, but the nation was busy abroad.",
+    "The “closed” choice is plausible because the period is often called isolationist, but the nation was busy abroad.",
   ),
   mc(
     "q02",
@@ -49,7 +49,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "It had no way to punish a nation that broke its word.",
-    "The battleships choice is close because it is also a treaty for peace, but it dates from 1922.",
+    "The “battleships” choice is plausible because it is also a treaty for peace, but it dates from 1922.",
   ),
   mc(
     "q03",
@@ -67,7 +67,7 @@ export const bank = topicBank("7.11", [
       ["end trade with every nation in Latin America", "They dealt with nations at war."],
     ],
     "Congress wanted to avoid the loans, arms sales, and travel that it blamed for the war in 1917.",
-    "The Britain choice is close because later changes did let the Allies buy arms, but the first acts did not.",
+    "The “Britain” choice is plausible because later changes did let the Allies buy arms, but the first acts did not.",
     { kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -86,7 +86,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "A Senate investigation blamed bankers and arms makers for the war, and many readers agreed.",
-    "The promise choice is close because the Senate had refused the League in 1919, but that was not a promise to stay out.",
+    "The “promise” choice is plausible because the Senate had refused the League in 1919, but that was not a promise to stay out.",
     { r: "causation", kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -105,7 +105,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "Roosevelt compared it to lending a garden hose to a neighbor whose house is on fire.",
-    "The pay choice is close because “cash and carry” had been the rule, but Britain was running out of money.",
+    "The “pay” choice is plausible because “cash and carry” had been the rule, but Britain was running out of money.",
     { kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -116,7 +116,7 @@ export const bank = topicBank("7.11", [
     3,
     "The end of oil sales to Japan",
     [
-      ["The purchase of the Philippines", "This took place in 1898."],
+      ["The purchase of the Philippines", "This occurred in 1898."],
       ["The passage of the Neutrality Act of 1935", "This was six years earlier."],
       [
         "The sale of fifty old destroyers to Britain in return for the use of bases",
@@ -124,7 +124,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "Japan depended on American oil, and its leaders chose war over giving up their conquests.",
-    "The destroyers choice is close because it was also a step toward war, but it dealt with the Atlantic.",
+    "The “destroyers” choice is plausible because it was also a step toward war, but it dealt with the Atlantic.",
     { r: "causation", kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -149,7 +149,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "The loans tied the American economy closely to that of Europe.",
-    "The League choice is close because it is the best-known fact on this subject, but it supports the other side.",
+    "The “League” choice is plausible because it is the best-known fact on this subject, but it supports the other side.",
   ),
   mc(
     "q08",
@@ -167,7 +167,7 @@ export const bank = topicBank("7.11", [
       ["led Britain to declare war on Germany", "Britain had been at war since 1939."],
     ],
     "Congress declared war on Japan the next day, with only one vote against.",
-    "The navy choice is close because the losses were heavy, but many of the ships were repaired and the carriers were safe.",
+    "The “navy” choice is plausible because the losses were heavy, but many of the ships were repaired and the carriers were safe.",
     { kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -183,7 +183,7 @@ export const bank = topicBank("7.11", [
       ["a trial in which nations are judged", "He does not use this image."],
     ],
     "He speaks of an “epidemic of world lawlessness” and of a “quarantine.”",
-    "The fire choice is close because he did use a fire to explain Lend-Lease, but that was in 1940.",
+    "The “fire” choice is plausible because he did use a fire to explain Lend-Lease, but that was in 1940.",
     { ...T, kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -202,7 +202,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "Japan had begun a full war in China in July, a few months before the speech.",
-    "The Poland choice is close because it is also an act of aggression, but it came two years later.",
+    "The “Poland” choice is plausible because it is also an act of aggression, but it came two years later.",
     { ...T, kc: ["KC-7.3.II.E"] },
   ),
   mc(
@@ -224,7 +224,7 @@ export const bank = topicBank("7.11", [
       ],
     ],
     "The response was so mixed that the president stepped back from the idea.",
-    "The League choice is close because the League did discuss the war in China, but it could not stop it.",
+    "The “League” choice is plausible because the League did discuss the war in China, but it could not stop it.",
     { ...T, r: "causation", kc: ["KC-7.3.II.E"] },
   ),
 ]);

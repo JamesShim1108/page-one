@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.3", {
   summary:
-    "Some chemicals do not poison an animal. They send its body the wrong message.",
+    "How endocrine disruptors enter ecosystems and affect the hormones of animals.",
   minutes: 4,
   learningGoals: [
     "STB-3.C Describe endocrine disruptors.",

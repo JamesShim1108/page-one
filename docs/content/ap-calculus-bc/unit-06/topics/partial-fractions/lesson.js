@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.12", {
   summary:
-    "How to split a fraction into simpler ones. This topic is on the BC Exam only.",
+    "How to integrate with linear partial fractions. This topic is on the BC Exam only.",
   minutes: 12,
   learningGoals: [
     "FUN-6.F.a Determine indefinite integrals that require linear partial fractions.",

@@ -345,7 +345,7 @@ export const bank = {
       skill: "connections",
       reasoning: "continuity",
       prompt:
-        "Which statement best describes how the casta system worked in practice, according to the passage?",
+        "Which of the following statements best describes how the casta system worked in practice, according to the passage?",
       choices: [
         "It assigned legal status by religion rather than ancestry",
         "It prevented any mixing of ancestry among colonial groups",

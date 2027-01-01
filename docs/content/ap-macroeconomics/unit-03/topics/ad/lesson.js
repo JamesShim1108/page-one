@@ -1,8 +1,7 @@
 import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary:
-    "A curve for everything that a whole country buys. It looks like demand, but it bends for its own reasons.",
+  summary: "Why the aggregate demand curve slopes downward, and what shifts it.",
   minutes: 10,
   learningGoals: [
     "MOD-2.A Define the aggregate demand curve, and explain its slope and what shifts it.",

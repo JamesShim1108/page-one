@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 13–20%",
   status: "ready",
   description:
-    "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
   quizzes: [
     {
       id: "bio-7-practice",

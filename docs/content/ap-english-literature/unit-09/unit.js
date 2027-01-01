@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 15–18% with Units 3 and 6",
   status: "ready",
   description:
-    "Read Austen, Shakespeare, Ibsen, and Twain. Use the people who never change, study a chance that is missed, listen to a door, and get ready for the last essay.",
+    "Read Austen, Shakespeare, Ibsen, and Twain. Analyze static characters, missed opportunities, and dramatic endings, and prepare for the literary argument essay.",
   quizzes: [
     {
       id: "lit-9-practice",

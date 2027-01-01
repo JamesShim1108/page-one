@@ -41,14 +41,14 @@ export const bank = build("5.4", [
       ["that he will not let anyone know what he feels", null],
     ],
     "B",
-    "A metaphor picks out particular traits. “Locked” tells us which ones to use.",
+    "A metaphor picks out particular traits. “Locked” indicates which ones to use.",
     "What does a locked door do?",
   ),
   question(
     "person",
     6,
     "easy",
-    "“The old house coughed and settled.” What kind of comparison is this?",
+    "“The old house coughed and settled.” What type of comparison is this?",
     [
       ["personification, because the house is given a human action", null],
       ["a simile, because it uses the word “like”", "The word “like” does not appear."],
@@ -62,17 +62,17 @@ export const bank = build("5.4", [
       ],
     ],
     "B",
-    "The house becomes a tired old person. This tells us how the speaker feels about it.",
+    "The house becomes a tired old person. This indicates how the speaker feels about it.",
     "Who coughs?",
   ),
   question(
     "extend",
     6,
     "medium",
-    "Which of these details extends the comparison of hope to a bird?",
+    "Which of the following details extends the comparison of hope to a bird?",
     [
       ["“in the soul”", "This tells where hope lives, and it is not a trait of a bird."],
-      ["“chillest land”", "This is about the place."],
+      ["“chillest land”", "This concerns the place."],
       ["“It asked a crumb”", null],
       ["“And never stops at all”", "This could describe many things."],
     ],
@@ -152,7 +152,7 @@ export const bank = build("5.4", [
       ],
     ],
     "A",
-    "The poem tells us which traits to carry over: patience, solitude, and throwing out threads. The context decides what is transferred.",
+    "The poem indicates which traits to carry over: patience, solitude, and throwing out threads. The context decides what is transferred.",
     "What would happen to the poem if the spider caught a fly?",
     sp,
   ),
@@ -165,7 +165,7 @@ export const bank = build("5.4", [
       ["as a parent who is guiding or holding someone", null],
       [
         "as a child that wants to play with a toy",
-        "The hand is steadying and not playing.",
+        "The hand is steadying rather than playing.",
       ],
       [
         "as a thief that is quietly trying to steal the boat",
@@ -184,7 +184,7 @@ export const bank = build("5.4", [
     "extend",
     6,
     "hard",
-    "The spider stands on a “promontory,” a point of land, and the soul in “measureless oceans of space.” What does the change of scale do?",
+    "The spider stands on a “promontory,” a point of land, and the soul in “measureless oceans of space.” What does the change of scale accomplish?",
     [
       [
         "It shows that the spider is a good deal larger than the speaker had thought when he first saw it.",
@@ -220,7 +220,7 @@ export const bank = build("5.4", [
       ],
       [
         "The bird is a symbol of hope, and hope is a very important thing in our lives.",
-        "This is a remark about life and not about the poem.",
+        "This is a remark about life rather than about the poem.",
       ],
       [
         "The metaphor of the bird is effective because it is extended through the whole poem.",

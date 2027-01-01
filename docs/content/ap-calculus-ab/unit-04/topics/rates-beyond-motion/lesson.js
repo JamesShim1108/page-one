@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "How to use derivatives for tanks, crowds, costs, and other changing amounts.",
+  summary: "How to use derivatives to interpret rates of change in applied contexts.",
   minutes: 9,
   learningGoals: ["CHA-3.C Interpret rates of change in applied contexts."],
   bigIdea:

@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.11", {
   summary:
-    "Grape boycotts, sit-ins at Alcatraz, a riot at a bar in New York: in the late 1960s, many groups picked up the tools of the Black freedom movement.",
+    "How Latino, American Indian, Asian American, women’s, and gay rights movements built on the methods of the civil rights movement.",
   minutes: 8,
   goals: [
     "Explain what women’s groups won and what they did not.",

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, and the volumes of solids.",
+    "description": "Apply definite integrals to average value, distance, area, and the volumes of solids.",
     "quizzes": [
       {
         "id": "calcab-8-practice",
@@ -217,7 +217,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Finding the Average Value of a Function on an Interval",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "How do you average infinitely many numbers? Level out the area."
+    "summary": "How to find the average value of a function on an interval."
   },
   "framework": null,
-  "contentRevision": "6fee9b3023d07c75",
+  "contentRevision": "83f8e6f9268f943c",
   "questions": [
     {
       "id": "calcab-8-1-q01",
@@ -389,7 +389,7 @@
       "correctAnswer": 3,
       "explanation": "The integral is k² + k, so the average is k + 1. Setting k + 1 = 7 gives k = 6.",
       "choiceExplanations": [
-        "At x = 3, f is 7, but 7 has to be the average over the interval.",
+        "At x = 3, f is 7, but 7 must be the average over the interval.",
         "The average for k = 7 would be 8.",
         "This finds where f(k) would be 27.",
         "The integral is k² + k, so the average is k + 1. Setting k + 1 = 7 gives k = 6."
@@ -422,7 +422,7 @@
         "This is the integral without the 1/10.",
         "The average value of R has the same units as R.",
         "This is R(10).",
-        "R is a rate and not an amount."
+        "R is a rate rather than an amount."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Dividing by the length of time gives an average of whatever is inside.",
@@ -439,7 +439,7 @@
       "concept": "theorem",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "f is continuous on [1, 5], and ∫[1, 5] f(x) dx = 20. Which statement must be true?",
+      "prompt": "f is continuous on [1, 5], and ∫[1, 5] f(x) dx = 20. Which of the following statements must be true?",
       "choices": [
         "f(3) = 5",
         "f(c) = 20 for some c in [1, 5].",
@@ -481,7 +481,7 @@
       "choiceExplanations": [
         "The integral of v from 0 to 4 is 64 − 96 + 36 = 4. Divided by 4, it is 1.",
         "This is v at the halfway time, t = 2.",
-        "This is the displacement and has to be divided by 4.",
+        "This is the displacement and must be divided by 4.",
         "This is v(0) and also v(4)."
       ],
       "nearMissIndex": 1,

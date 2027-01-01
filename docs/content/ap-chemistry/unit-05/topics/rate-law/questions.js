@@ -40,7 +40,7 @@ export const bank = build("5.2", [
       ["1", null],
     ],
     "C",
-    "From trial 1 to trial 2, [A] doubles, [B] stays the same, and the rate doubles.",
+    "From trial 1 to trial 2, [A] doubles, [B] remains the same, and the rate doubles.",
     "Compare trials 1 and 2.",
     trials,
   ),
@@ -53,7 +53,7 @@ export const bank = build("5.2", [
       ["rate = k[A][B]²", null],
       [
         "rate = k[A][B]",
-        "From trial 2 to trial 3, the rate is multiplied by 4 and not by 2.",
+        "From trial 2 to trial 3, the rate is multiplied by 4 rather than by 2.",
       ],
       ["rate = k[A]²[B]²", "From trial 1 to trial 2, the rate only doubles."],
       ["rate = k[A]²[B]", "The orders are switched."],
@@ -100,11 +100,14 @@ export const bank = build("5.2", [
     "medium",
     "Which change would change the value of k?",
     [
-      ["Doubling the concentration of a reactant", "This changes the rate and not k."],
+      [
+        "Doubling the concentration of a reactant",
+        "This changes the rate rather than k.",
+      ],
       ["Raising the temperature", null],
       [
         "Waiting until half of the reactant is gone",
-        "k is the same during the whole reaction.",
+        "k is the same during the entire reaction.",
       ],
       ["Adding more solvent", "This lowers the concentrations."],
     ],
@@ -116,7 +119,7 @@ export const bank = build("5.2", [
     "data",
     4,
     "medium",
-    "Why can you not write the rate law of 2 NO + 2 H₂ → N₂ + 2 H₂O from its coefficients?",
+    "Why can the rate law of 2 NO + 2 H₂ → N₂ + 2 H₂O not be determined from its coefficients?",
     [
       ["The equation is not balanced.", "It is balanced."],
       ["Gases do not have rate laws.", "They do."],
@@ -125,7 +128,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "The orders depend on the mechanism, so you need data.",
-    "What does an overall equation leave out?",
+    "What does an overall equation omit?",
   ),
   question(
     "data",

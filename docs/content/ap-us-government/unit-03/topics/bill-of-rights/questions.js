@@ -53,11 +53,11 @@ export const bank = build("3.1", [
     "liberties-or-rights",
     1,
     "medium",
-    "A state lets men serve on juries but does not let women serve. What is the best way to describe the problem?",
+    "A state permits men, but not women, to serve on juries. What is the best way to describe the problem?",
     [
       [
         "It is mainly a civil liberties issue, because a trial is involved.",
-        "The unfairness is about who may serve and not about how the trial is run.",
+        "The unfairness concerns who may serve rather than how the trial is run.",
       ],
       [
         "It is mainly a question of federalism, because a state made the rule.",
@@ -91,7 +91,7 @@ export const bank = build("3.1", [
       ["The states vote on them again after each census.", "They were ratified once."],
     ],
     "C",
-    "Words such as “unreasonable” and “cruel” have to be read by judges in every new case.",
+    "Words such as “unreasonable” and “cruel” must be read by judges in every new case.",
     "Who decides what “unreasonable” means?",
   ),
   question(
@@ -113,7 +113,7 @@ export const bank = build("3.1", [
     "who-decides",
     5,
     "hard",
-    "Which claim is best supported by the history of the Bill of Rights?",
+    "Which of the following claims is best supported by the history of the Bill of Rights?",
     [
       [
         "It was written to give the national government more power over the states.",
@@ -143,7 +143,7 @@ export const bank = build("3.1", [
         "Banning a book, and banning a protest",
         "Both are cases of the government doing more to limit expression.",
       ],
-      ["Building a road, and lowering a tax", "Neither is about liberty or equality."],
+      ["Building a road, and lowering a tax", "Neither concerns liberty or equality."],
       [
         "Letting a critic speak, and stopping a restaurant from refusing Black customers",
         null,

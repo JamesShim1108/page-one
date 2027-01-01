@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+    "Trace energy and matter through ecosystems, model population growth, and evaluate the effects of adding or losing a species.",
   quizzes: [
     {
       id: "bio-8-practice",

@@ -403,7 +403,7 @@ export const problems = [
         ],
         solution: [
           `At t = ${t0}, the input of cosine is 2π(${t0} − ${h})/${P} = ${piText(new Q(k, 3))}, and cos(${piText(new Q(k, 3))}) = ${cos0Text}. So ${c.fn}(${t0}) = ${A}(${cos0Text}) + ${d} = ${dec(t0Value)}.`,
-          `${c.fn}(t) = ${dec(target)} means cos(2π(t − ${h})/${P}) = ${uText}. That happens when the input is ${piText(alpha)} or −${piText(alpha)}, plus whole cycles. Setting 2π(t − ${h})/${P} = ±${piText(alpha)} gives t = ${h} ± ${dec(reach)}, and then every ${P} units. The first value with t ≥ 0 is ${dec(first)}.`,
+          `${c.fn}(t) = ${dec(target)} means cos(2π(t − ${h})/${P}) = ${uText}. That occurs when the input is ${piText(alpha)} or −${piText(alpha)}, plus whole cycles. Setting 2π(t − ${h})/${P} = ±${piText(alpha)} gives t = ${h} ± ${dec(reach)}, and then every ${P} units. The first value with t ≥ 0 is ${dec(first)}.`,
           `${c.fn}(t) > ${dec(target)} where cos(2π(t − ${h})/${P}) > ${uText}. Within one cycle, that is when the input is between −${piText(alpha)} and ${piText(alpha)}, so t − ${h} is between −${dec(reach)} and ${dec(reach)}. The length of that stretch is 2(${dec(reach)}) = ${dec(above)} ${c.word}.`,
         ],
         data: { P, h, A, d, t0, t0Value, target, first, above, model },

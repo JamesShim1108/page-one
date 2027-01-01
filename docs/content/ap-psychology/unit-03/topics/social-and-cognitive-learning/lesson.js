@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary: "Learning by watching, by sudden insight, and without showing it yet.",
+  summary: "How observational learning, insight learning, and latent learning occur.",
   minutes: 8,
   learningGoals: [
     "3.9.A Explain how social learning applies to behavior and mental processes.",
@@ -32,7 +32,7 @@ export const lesson = build("3.9", {
         "Insight learning is the sudden appearance of a solution, without trial and error, a reward, or a model. You stare at a puzzle, look away, and then the answer is simply there.",
         "Latent learning is learning that does not show until there is a reason to use it. In a classic kind of study, rats explore a maze for days with no food. When food is finally placed at the end, they run to it with few errors almost at once. They had been learning the maze all along.",
         graph(
-          "Errors in a maze (invented data for practice)",
+          "Errors in a maze (hypothetical data)",
           "Two falling lines. The group that always gets food falls steadily from 10 errors to 2. The group with no food until day 6 stays near 8 errors until then, and drops to 2 by day 8.",
           [0, 12],
           [0, 12],

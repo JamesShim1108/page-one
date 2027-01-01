@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -547,47 +547,47 @@
         "field": "c1",
         "label": "(c) (i) Evidence",
         "points": 1,
-        "guidance": "Earn the point for saying that it did, because the frequency of d fell from 0.70 to 0.30."
+        "guidance": "Earn the point for stating that it did, because the frequency of d fell from 0.70 to 0.30."
       },
       {
         "id": "c2-p1",
         "field": "c2",
         "label": "(c) (ii) Comparison",
         "points": 1,
-        "guidance": "Earn the point for saying that light models were attacked more often (34% and 11%), and that the ranges 29–39 and 8–14 do not overlap, so the difference is probably real."
+        "guidance": "Earn the point for stating that light models were attacked more often (34% and 11%), and that the ranges 29–39 and 8–14 do not overlap, so the difference is probably real."
       },
       {
         "id": "c3-p1",
         "field": "c3",
         "label": "(c) (iii) Difference in survival",
         "points": 1,
-        "guidance": "Earn the point for saying that owls caught more light mice on the dark rock, so dark mice were more likely to survive and reproduce."
+        "guidance": "Earn the point for stating that owls caught more light mice on the dark rock, so dark mice were more likely to survive and reproduce."
       },
       {
         "id": "c3-p2",
         "field": "c3",
         "label": "(c) (iii) Change in the population",
         "points": 1,
-        "guidance": "Earn the point for saying that dark mice passed on the D allele to more offspring, so D became more common and d less common over generations."
+        "guidance": "Earn the point for stating that dark mice passed on the D allele to more offspring, so D became more common and d less common over generations."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Prediction",
         "points": 1,
-        "guidance": "Earn the point for saying that gene flow keeps d more common on the flow than it would otherwise be."
+        "guidance": "Earn the point for stating that gene flow keeps d more common on the flow than it would otherwise be."
       }
     ],
     "modelResponse": "(a) There must be no natural selection at the gene. Every genotype must have the same chance of surviving and reproducing.\n\n(b) (i) Light mice are dd, so their share is q². In 1980, q² = 245 ÷ 500 = 0.49, so q = 0.70. In 2020, q² = 45 ÷ 500 = 0.09, so q = 0.30.\n\n(b) (ii) p = 1 − 0.30 = 0.70. 2pq = 2 × 0.70 × 0.30 = 0.42. 0.42 × 500 = 210 mice.\n\n(c) (i) It evolved. The frequency of the d allele fell from 0.70 to 0.30, and a change in allele frequencies over generations is evolution.\n\n(c) (ii) Light models were attacked about three times as often as dark ones, 34% to 11%. The ranges, 29 to 39 and 8 to 14, do not overlap, so the difference is probably not due to chance.\n\n(c) (iii) On dark rock, light mice are easier for owls to see. More of them are eaten, so dark mice leave more offspring. The offspring inherit the D allele. Over many generations, D became more common, and d became less common.\n\n(d) Light mice that move onto the flow bring d alleles with them. This gene flow keeps the frequency of d higher than selection alone would allow.",
     "alternateModel": "In (b1), you may write the answers as 70% and 30%. In (c1), you can use the change in the share of light mice, 49% to 9%, if you link it to alleles.",
     "commonErrors": [
       "Taking the square root of the share of dark mice. It includes both DD and Dd.",
-      "Writing that the mice turned dark in order to hide. Say which mice survived.",
-      "Saying that the owls caused the mutation. The D allele was already there in 1980.",
-      "Reporting 34% and 11% without saying what the error bars mean."
+      "Writing that the mice turned dark in order to hide. Explain which mice survived.",
+      "Stating that the owls caused the mutation. The D allele was already there in 1980.",
+      "Reporting 34% and 11% without stating what the error bars mean."
     ],
     "title": "Light mice on a dark flow",
-    "headline": "Use Hardy–Weinberg to ask whether a population is evolving, and then explain why.",
+    "headline": "Use Hardy–Weinberg equilibrium to determine whether a population is evolving, and explain why.",
     "prompt": "A lava flow of dark rock lies in a desert of pale sand. In one species of mouse, dark fur (D) is dominant to light fur (d). Researchers counted mice with dark and light fur on the lava flow in 1980 and in 2020. They also placed clay models of dark and light mice on the dark rock and counted how many were attacked by owls. (The study and the data are made up for practice.)"
   }
 }

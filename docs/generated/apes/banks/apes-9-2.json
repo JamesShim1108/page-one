@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "Reducing Ozone Depletion",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "Nearly every country on Earth agreed to stop making a useful chemical. The ozone layer is healing."
+    "summary": "How international agreements and substitutes for CFCs have reduced ozone depletion."
   },
   "framework": null,
-  "contentRevision": "e05fcdf9e73c8d9c",
+  "contentRevision": "122aa66eb7aa4cce",
   "questions": [
     {
       "id": "apes-9-2-q01",
@@ -264,7 +264,7 @@
         "Other agreements deal with fishing.",
         "Countries agreed in 1987 to stop making chemicals that destroy ozone.",
         "CITES deals with trade in endangered species.",
-        "This treaty is about ozone."
+        "This treaty concerns ozone."
       ],
       "nearMissIndex": 0,
       "distinguisher": "It is about the ozone layer.",
@@ -357,7 +357,7 @@
         "CFCs are made by people."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "How long do CFCs stay in the air?",
+      "distinguisher": "How long do CFCs remain in the air?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -387,7 +387,7 @@
         "Its harm to ozone is 0, and its GWP is 1,400."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for 0 in one column and a large number in the other.",
+      "distinguisher": "Identify 0 in one column and a large number in the other.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -446,7 +446,7 @@
       "choiceExplanations": [
         "This divides 10,000 by 3.",
         "3 × 10,000 = 30,000 tons.",
-        "This uses the harm to ozone and not the GWP.",
+        "This uses the harm to ozone rather than the GWP.",
         "This adds the numbers. Multiply them."
       ],
       "nearMissIndex": 2,
@@ -497,7 +497,7 @@
       "concept": "substitutes",
       "difficulty": "medium",
       "skill": "environmental-solutions",
-      "prompt": "Which coolant would you choose to protect both the ozone layer and the climate, and what might limit its use?",
+      "prompt": "Which coolant would best protect both the ozone layer and the climate, and what might limit its use?",
       "choices": [
         "CFC-12, because it is easy to make",
         "HFC-134a, because it has no effect on ozone",

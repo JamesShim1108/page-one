@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -221,7 +221,7 @@
       "title": "Renewable and Nonrenewable Resources",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      "summary": "How renewable and nonrenewable energy sources differ."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Energy from Biomass",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "The oldest fuel is still the main one for billions of people who cook over a fire."
+    "summary": "The uses and environmental effects of energy from biomass."
   },
   "framework": null,
-  "contentRevision": "5f2e0e169ca11637",
+  "contentRevision": "fd59530dc14ab0d5",
   "questions": [
     {
       "id": "apes-6-7-q01",
@@ -276,7 +276,7 @@
         "It is a fossil fuel.",
         "Charcoal is made from wood, so its energy came from plants that lived not long ago.",
         "It is a metal that is mined.",
-        "It is a fossil fuel too."
+        "It is a fossil fuel as well."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Which one comes from trees?",
@@ -309,7 +309,7 @@
         "Families can gather it themselves, even where there is no gas or electricity."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about price and access.",
+      "distinguisher": "Consider price and access.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -357,7 +357,7 @@
       "choices": [
         "Wood contains no carbon at all.",
         "Wood smoke contains no carbon dioxide.",
-        "The tree took in that carbon while it grew.",
+        "The tree absorbed that carbon while it grew.",
         "The carbon turns into ash and stays on the ground."
       ],
       "correctAnswer": 2,
@@ -466,7 +466,7 @@
       "concept": "ethanol",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "It takes 50 MJ of energy to make fuel A, which holds 65 MJ, and 10 MJ to make fuel B, which holds 40 MJ. Which statement is correct?",
+      "prompt": "It takes 50 MJ of energy to make fuel A, which holds 65 MJ, and 10 MJ to make fuel B, which holds 40 MJ. Which of the following statements is correct?",
       "choices": [
         "Fuel A has the better ratio, because it holds more energy.",
         "The two fuels have the same ratio.",
@@ -479,7 +479,7 @@
         "Compare the energy out with the energy in.",
         "65 ÷ 50 = 1.3 and 40 ÷ 10 = 4.0.",
         "Energy return on energy investment is energy out ÷ energy in. A: 65 ÷ 50 = 1.3. B: 40 ÷ 10 = 4.0.",
-        "These are differences and not ratios."
+        "These are differences rather than ratios."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Divide the energy out by the energy in.",
@@ -504,9 +504,9 @@
         "The plant makes electricity day and night."
       ],
       "correctAnswer": 0,
-      "explanation": "If no trees grow back, the carbon stays in the air. The claim depends on regrowth.",
+      "explanation": "If no trees grow back, the carbon remains in the air. The claim depends on regrowth.",
       "choiceExplanations": [
-        "If no trees grow back, the carbon stays in the air. The claim depends on regrowth.",
+        "If no trees grow back, the carbon remains in the air. The claim depends on regrowth.",
         "This is why people make the claim at all.",
         "Its height does not change the carbon.",
         "This does not concern carbon."

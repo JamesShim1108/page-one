@@ -86,7 +86,7 @@ export const bank = build("8.1", [
     "run",
     3,
     "medium",
-    "“The only other sound’s the sweep / Of easy wind and downy flake.” What does the run-on line do here?",
+    "“The only other sound’s the sweep / Of easy wind and downy flake.” What is the effect of the run-on line here?",
     [
       [
         "It makes us stop for a long time after the word “sweep.”",
@@ -115,7 +115,7 @@ export const bank = build("8.1", [
     [
       [
         "The reader is told at once how the speaker feels about America.",
-        "We have to wait for it.",
+        "We must wait for it.",
       ],
       ["The hurt has to be read through before the love can be said.", null],
       [
@@ -136,7 +136,7 @@ export const bank = build("8.1", [
     "mark",
     3,
     "medium",
-    "A poem in short, complete sentences suddenly contains one that runs for nine lines. What should you ask?",
+    "A poem in short, complete sentences suddenly contains one that extends for nine lines. Which question should a reader ask?",
     [
       ["whether the poet knew the rules of punctuation", "Begin by trusting the poet."],
       ["how many syllables there are in the nine lines", "A count is not a meaning."],
@@ -183,7 +183,7 @@ export const bank = build("8.1", [
     [
       [
         "Because the poet needed one more line to finish the stanza",
-        "This explains the need and not the choice.",
+        "This explains the need rather than the choice.",
       ],
       [
         "Because the first time is a fact about the road, and the second begins to sound like a thought about a life",

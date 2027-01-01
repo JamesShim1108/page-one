@@ -112,7 +112,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Exporting more is right, but mercantilists saw colonies as essential sources of raw materials and markets.",
+        "The reference to exporting more is accurate, but mercantilists saw colonies as essential sources of raw materials and markets.",
     },
     {
       id: "world-4-2-q05",
@@ -338,7 +338,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Competition is right, but Columbus sought Asia, not African settlement.",
+        "The reference to competition is accurate, but Columbus sought Asia, not African settlement.",
       stimulusId: "original-spanish-voyages",
       stimulusBlocks: [excerpts.originalSpanishVoyages],
     },

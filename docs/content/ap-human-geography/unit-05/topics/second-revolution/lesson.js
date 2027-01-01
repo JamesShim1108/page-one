@@ -2,7 +2,7 @@ import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
   summary:
-    "The turnip does not look like a revolutionary. But it helped to fill the factories of Manchester.",
+    "How the Second Agricultural Revolution increased food production and supported industrialization.",
   minutes: 6,
   learningGoals: [
     "SPS-5.C Explain the advances and impacts of the second agricultural revolution.",

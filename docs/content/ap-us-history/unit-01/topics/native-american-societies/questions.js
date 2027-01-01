@@ -16,7 +16,7 @@ export const bank = topicBank("1.2", [
     wrong: [
       [
         "Irrigated farming supported larger settlements, and the region's peoples united under one centralized empire",
-        "Farming did support larger settlements, but Southwest societies stayed politically separate.",
+        "Farming did support larger settlements, but Southwest societies remained politically separate.",
       ],
       [
         "Farmers abandoned permanent settlements so that they could follow bison herds across the grasslands",
@@ -94,7 +94,7 @@ export const bank = topicBank("1.2", [
     wrong: [
       [
         "Trade with Spanish colonists provided steady food, so hunting was no longer necessary for survival",
-        "This took place before European contact, so trade with colonists cannot explain it.",
+        "This occurred before European contact, so trade with colonists cannot explain it.",
       ],
       [
         "Hunting supplied almost all food, and villages were occupied only briefly each year during the winter",
@@ -155,7 +155,7 @@ export const bank = topicBank("1.2", [
       ],
       [
         "All Native societies changed from mobile to settled life as farming spread north from Mexico",
-        "Farming did not suit every environment, and many societies stayed mobile.",
+        "Farming did not suit every environment, and many societies remained mobile.",
       ],
     ],
     why: "The Southwest supported irrigation and settlement, while the Great Basin's dryness supported mobile gathering, showing that environment shaped economic choices.",
@@ -239,7 +239,7 @@ export const bank = topicBank("1.2", [
       ],
     ],
     why: "The passage describes different regional societies and then says they also reshaped their environments.",
-    d: "The near miss treats maize farming as a single shared pattern, but the passage stresses variety.",
+    d: "The closest incorrect choice treats maize farming as a single shared pattern, but the passage stresses variety.",
     stim: excerpts.originalNativeSocieties,
   },
   {

@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.11", {
   summary:
-    "Did they choose to go? And did they cross a border? Two questions sort almost every case.",
+    "How to distinguish forced from voluntary migration, and internal from international migration.",
   minutes: 7,
   learningGoals: ["2.11 (IMP-2.D) Describe types of forced and voluntary migration."],
   bigIdea:

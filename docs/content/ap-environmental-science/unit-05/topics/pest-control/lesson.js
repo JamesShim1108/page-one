@@ -2,7 +2,7 @@ import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
   summary:
-    "A spray that kills 99 percent of the insects has one more effect. It chooses the parents of the next generation.",
+    "The benefits and drawbacks of common methods of pest control, including the development of resistance.",
   minutes: 7,
   learningGoals: [
     "EIN-2.G Describe the benefits and drawbacks of different methods of pest control.",

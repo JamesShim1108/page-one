@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -197,7 +197,7 @@
       "title": "Cell Structure and Function",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      "summary": "The structure and function of the organelles, traced through the synthesis and secretion of a protein."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Origins of Cell Compartmentalization",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Your mitochondria have their own DNA. That is because they used to be somebody else."
+    "summary": "The evidence that mitochondria and chloroplasts originated as free-living prokaryotes."
   },
   "framework": null,
-  "contentRevision": "a4ba6c935da628d2",
+  "contentRevision": "6d22d7562e21d065",
   "questions": [
     {
       "id": "bio-2-10-q01",
@@ -285,7 +285,7 @@
         "Every cell must make proteins."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for the one with no membrane.",
+      "distinguisher": "Identify the one with no membrane.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -311,11 +311,11 @@
       "choiceExplanations": [
         "Bacteria also have circular DNA.",
         "This does not show where they came from.",
-        "This is what they do and not where they came from.",
+        "This is what they do rather than where they came from.",
         "So is every organelle."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for a trait that bacteria share.",
+      "distinguisher": "Identify a trait that bacteria share.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -387,11 +387,11 @@
       "concept": "evidence",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Which claim about mitochondria and chloroplasts do the data support?",
+      "prompt": "Which of the following claims about mitochondria and chloroplasts do the data support?",
       "choices": [
         "They came from the same bacterium at the same time.",
         "They share no genes with any bacteria.",
-        "They came from two different kinds of bacteria.",
+        "They came from two different types of bacteria.",
         "They were made by the plant when it needed energy."
       ],
       "correctAnswer": 2,
@@ -505,7 +505,7 @@
       "concept": "evidence",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Some antibiotics stop bacterial ribosomes and do not affect the ribosomes in human cytosol. In high doses, they can harm human mitochondria. Why does this support endosymbiosis?",
+      "prompt": "Some antibiotics inhibit bacterial ribosomes but do not affect the ribosomes in human cytosol. In high doses, these antibiotics can harm human mitochondria. Why does this support endosymbiosis?",
       "choices": [
         "Mitochondria have no ribosomes, as bacteria do not.",
         "The ribosomes of mitochondria are like those of bacteria.",

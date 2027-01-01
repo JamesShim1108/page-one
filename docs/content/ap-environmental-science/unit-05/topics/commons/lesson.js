@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary:
-    "One extra cow helps the family that owns it. If every family adds one, the pasture dies.",
+  summary: "How individual use of shared resources can lead to their depletion.",
   minutes: 6,
   learningGoals: ["EIN-2.A Explain the concept of the tragedy of the commons."],
   bigIdea:

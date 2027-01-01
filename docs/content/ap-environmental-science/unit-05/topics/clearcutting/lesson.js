@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary:
-    "Cutting every tree at once is the cheapest way to harvest a forest. The stream below pays part of the bill.",
+  summary: "The economic advantages and environmental consequences of clearcutting.",
   minutes: 6,
   learningGoals: ["EIN-2.B Describe the effect of clearcutting on forests."],
   bigIdea:

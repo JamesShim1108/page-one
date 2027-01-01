@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary:
-    "The same price ceiling can empty the shelves in one market and fill them in another.",
+  summary: "How government policies affect efficiency in different market structures.",
   minutes: 13,
   learningGoals: [
     "POL-4.A Define policies for imperfect markets, and explain and calculate how they change outcomes in different market structures.",

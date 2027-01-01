@@ -3,7 +3,7 @@ import { order, section, sort, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.6", {
   summary:
-    "On a clear Tuesday morning in September 2001, nineteen men with box cutters changed American foreign policy for a generation.",
+    "How the attacks of September 11, 2001, changed American foreign policy and debates over security and civil liberties.",
   minutes: 8,
   goals: [
     "Explain how the attacks of 2001 changed American policy abroad.",

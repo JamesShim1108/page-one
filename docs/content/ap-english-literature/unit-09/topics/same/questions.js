@@ -8,7 +8,7 @@ export const bank = build("9.1", [
     "minor",
     1,
     "easy",
-    "Why do minor characters often stay the same from the beginning of a novel to the end?",
+    "Why do minor characters often remain the same from the beginning of a novel to the end?",
     [
       [
         "because their authors forget about them after the first few chapters",
@@ -66,7 +66,7 @@ export const bank = build("9.1", [
       ],
       [
         "that her sister Jane has been hiding a secret from her for a long time",
-        "The discovery is about herself.",
+        "The discovery concerns herself.",
       ],
       [
         "that she has been in love with Mr. Wickham since the day that they met",
@@ -86,7 +86,7 @@ export const bank = build("9.1", [
     [
       [
         "She wants to hide from the reader that she has fallen in love with Darcy.",
-        "She is being hard on herself, and not hiding.",
+        "She is being hard on herself, not hiding.",
       ],
       [
         "She thinks that vanity is a smaller fault than being in love would have been.",
@@ -107,7 +107,7 @@ export const bank = build("9.1", [
     "minor",
     1,
     "medium",
-    "Mr. Collins gives his reasons for marrying in a numbered list: “first,” “secondly,” “thirdly.” What does this show about him?",
+    "Mr. Collins gives his reasons for marrying in a numbered list: “first,” “secondly,” “thirdly.” What does this demonstrate about him?",
     [
       [
         "that he has thought about Elizabeth for a long time and wants to get every detail right",
@@ -200,7 +200,7 @@ export const bank = build("9.1", [
       ],
       [
         "It might show that the celebration has been going on for a very long time already.",
-        "The raking does not tell us this.",
+        "The raking does not indicate this.",
       ],
       [
         "It might show that he has not been told about the good news and is waiting to hear it.",
@@ -243,7 +243,7 @@ export const bank = build("9.1", [
     "measure",
     7,
     "hard",
-    "Which claim about Mr. Collins is worth an essay?",
+    "Which of the following claims about Mr. Collins is worth an essay?",
     [
       [
         "Mr. Collins is a minor character who is very funny and who proposes to Elizabeth.",

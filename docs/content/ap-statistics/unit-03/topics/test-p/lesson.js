@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.7", {
-  summary:
-    "Turn the data into a z-score, the z-score into a p-value, and the p-value into a sentence.",
+  summary: "How to carry out a test for a population proportion.",
   minutes: 8,
   learningGoals: [
     "3.7.A Calculate a test statistic and a p-value for a population proportion.",

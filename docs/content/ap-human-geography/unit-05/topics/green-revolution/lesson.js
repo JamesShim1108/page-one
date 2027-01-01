@@ -1,7 +1,7 @@
 import { lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary: "New seeds saved many people from famine. They also came with a bill.",
+  summary: "The benefits and consequences of the Green Revolution.",
   minutes: 7,
   learningGoals: [
     "SPS-5.D Explain the consequences of the Green Revolution on food supply and the environment in the developing world.",

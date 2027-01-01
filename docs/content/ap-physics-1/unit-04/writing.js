@@ -5,7 +5,8 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "Clay on a cart",
-    headline: "Go from a story to graphs and equations for a collision that sticks.",
+    headline:
+      "Translate a description of an inelastic collision into graphs and equations.",
     kind: "Translation between representations",
     prompt:
       "A cart of mass 2M rolls to the right at speed v₀ on a level, smooth track. It hits a second cart of mass M that is at rest. The two stick together. The collision lasts a short time, from t₁ to t₂.",
@@ -35,10 +36,13 @@ export const writingQuizzes = [
         id: "a2",
         ask: "Describe the graph of the total momentum of the two carts on the same axes.",
         points: [
-          ["Total", "Earn the point for one horizontal line at 2Mv₀ for the whole time."],
+          [
+            "Total",
+            "Earn the point for one horizontal line at 2Mv₀ for the entire time.",
+          ],
         ],
         answer:
-          "The total is a horizontal line at 2Mv₀ for the whole time, because no external force acts along the track.",
+          "The total is a horizontal line at 2Mv₀ for the entire time, because no external force acts along the track.",
         review: ["4.3", "choose", "Conserved for whom?"],
       },
       {
@@ -53,7 +57,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for v = (2/3)v₀."],
         ],
         answer:
-          "The total momentum of the two carts is conserved: 2Mv₀ + 0 = (2M + M)v. So v = (2/3)v₀.",
+          "The total momentum of the two carts is conserved: 2Mv₀ + 0 = (2M + M)v. Therefore, v = (2/3)v₀.",
         review: ["4.3", "law", "Before equals after"],
       },
       {
@@ -69,15 +73,15 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "During the collision, how does the size of the force on the first cart compare with the size of the force on the second? Explain.",
+        ask: "During the collision, how does the magnitude of the force on the first cart compare with the magnitude of the force on the second? Explain.",
         points: [
           [
             "Equal",
-            "Earn the point for saying that the forces have the same size at every moment.",
+            "Earn the point for stating that the forces have the same size at every moment.",
           ],
           [
             "Reason",
-            "Earn the point for naming Newton’s third law, or saying that the momentum lost by one equals the momentum gained by the other in the same time.",
+            "Earn the point for naming Newton’s third law, or stating that the momentum lost by one equals the momentum gained by the other in the same time.",
           ],
         ],
         answer:
@@ -90,7 +94,7 @@ export const writingQuizzes = [
         points: [
           [
             "Force only",
-            "Earn the point for saying that the average force is smaller and the final speed is the same, because the total momentum does not depend on the time.",
+            "Earn the point for stating that the average force is smaller and the final speed is the same, because the total momentum does not depend on the time.",
           ],
         ],
         answer:
@@ -99,10 +103,10 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b) (i), you may use the center of mass: it moves at (2/3)v₀ the whole time, and the joined carts move with it.",
+      "In (b) (i), you may use the center of mass: it moves at (2/3)v₀ the entire time, and the joined carts move with it.",
     errors: [
       "Using conservation of kinetic energy in (b). The carts stick, so kinetic energy is not conserved.",
-      "Saying that the lighter cart feels the larger force.",
+      "Stating that the lighter cart feels the larger force.",
       "Drawing the total momentum lower after the collision.",
     ],
   }),
@@ -120,11 +124,11 @@ export const writingQuizzes = [
           ["Rubber ball", "Earn the point for choosing the rubber ball."],
           [
             "Reason",
-            "Earn the point for saying that the rubber ball reverses its direction, so its velocity changes by more than that of the clay ball.",
+            "Earn the point for stating that the rubber ball reverses its direction, so its velocity changes by more than that of the clay ball.",
           ],
           [
             "Pair",
-            "Earn the point for saying that the impulse on the block has the same size as the impulse on the ball.",
+            "Earn the point for stating that the impulse on the block has the same size as the impulse on the ball.",
           ],
         ],
         answer:
@@ -133,7 +137,7 @@ export const writingQuizzes = [
       },
       {
         id: "b1",
-        ask: "Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the size of the impulse on the block for each ball, in terms of m and v.",
+        ask: "Suppose that the block hardly moves during the collision, and that the rubber ball bounces back at speed 0.8v. Derive an expression for the magnitude of the impulse on the block for each ball, in terms of m and v.",
         points: [
           ["Theorem", "Earn the point for writing J = Δp, or an equal statement."],
           ["Clay", "Earn the point for mv."],
@@ -162,7 +166,7 @@ export const writingQuizzes = [
         points: [
           [
             "Energy",
-            "Earn the point for saying that the collision with the clay is inelastic, so its kinetic energy turns mostly into thermal energy and not into motion of the block.",
+            "Earn the point for stating that the collision with the clay is inelastic, so its kinetic energy turns mostly into thermal energy and not into motion of the block.",
           ],
         ],
         answer:
@@ -175,7 +179,7 @@ export const writingQuizzes = [
     errors: [
       "Subtracting 0.8v from v for the rubber ball. The velocities have opposite signs, so the sizes add.",
       "Answering (a) with an equation only. The question asks for words.",
-      "Saying that momentum is lost when the clay sticks.",
+      "Stating that momentum is lost when the clay sticks.",
     ],
   }),
 ];

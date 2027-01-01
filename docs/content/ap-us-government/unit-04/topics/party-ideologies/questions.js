@@ -35,7 +35,7 @@ export const bank = build("4.7", [
     ],
     "C",
     "Libertarians want very little government of any kind.",
-    "Look for less government on both scales.",
+    "Identify less government on both scales.",
   ),
   question(
     "platforms",
@@ -56,13 +56,13 @@ export const bank = build("4.7", [
     ],
     "A",
     "Voters can read it to learn what a party says that it will do.",
-    "Think of the ideas that a party stands on.",
+    "Consider the ideas that a party stands on.",
   ),
   question(
     "ideologies",
     3,
     "medium",
-    "Which statement is supported by the table?",
+    "Which of the following statements is supported by the table?",
     [
       [
         "Conservatives want the government to do less about every issue.",
@@ -151,7 +151,7 @@ export const bank = build("4.7", [
     ],
     "D",
     "A party is a broad group. Its members share many views and not all of them.",
-    "“Generally” means most of the time, and not never.",
+    "“Generally” means most of the time, not never.",
   ),
   question(
     "debates",
@@ -165,7 +165,7 @@ export const bank = build("4.7", [
       ],
       [
         "A libertarian belief that no government should make any rule",
-        "She would let states decide.",
+        "She would allow states to decide.",
       ],
       [
         "A liberal belief that the government should set farm prices",

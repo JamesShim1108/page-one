@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -244,10 +244,10 @@
     "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "What happens to a function far to the left and right, and how to tell which part of it wins."
+    "summary": "How to determine the limits of a function at infinity, and how to identify the dominant term."
   },
   "framework": null,
-  "contentRevision": "a3c7c2e7ee105fd3",
+  "contentRevision": "1c7cf0d6c87e116f",
   "questions": [
     {
       "id": "calcab-1-15-q01",
@@ -297,7 +297,7 @@
       "choiceExplanations": [
         "This is a vertical line.",
         "This is a vertical line, and the sign has been changed.",
-        "The outputs approach 4 and not −4.",
+        "The outputs approach 4 rather than −4.",
         "The outputs approach 4 at the far left, so the graph approaches y = 4 there."
       ],
       "nearMissIndex": 0,
@@ -356,12 +356,12 @@
       "explanation": "For x < 0, √(9x² + 2) is about 3|x| = −3x. Dividing by x gives −3.",
       "choiceExplanations": [
         "This is the limit as x→∞.",
-        "This leaves out the square root.",
+        "This omits the square root.",
         "For x < 0, √(9x² + 2) is about 3|x| = −3x. Dividing by x gives −3.",
         "The numerator grows as fast as the denominator."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The root is positive and x is negative, so the ratio has to be negative.",
+      "distinguisher": "The root is positive and x is negative, so the ratio must be negative.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -405,7 +405,7 @@
       "concept": "horizontal-asymptotes",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement about horizontal asymptotes is true?",
+      "prompt": "Which of the following statements about horizontal asymptotes is true?",
       "choices": [
         "A graph can never cross its horizontal asymptote.",
         "Every rational function has one.",
@@ -415,7 +415,7 @@
       "correctAnswer": 2,
       "explanation": "The limits as x→∞ and x→−∞ can be different numbers. The graph of arctan x has y = π/2 and y = −π/2.",
       "choiceExplanations": [
-        "Many graphs do, such as (sin x)/x, which crosses y = 0 again and again.",
+        "Many graphs do, such as (sin x)/x, which crosses y = 0 repeatedly.",
         "If the numerator has the higher degree, there is none.",
         "The limits as x→∞ and x→−∞ can be different numbers. The graph of arctan x has y = π/2 and y = −π/2.",
         "That is where vertical asymptotes may occur."
@@ -465,7 +465,7 @@
       "concept": "growth",
       "difficulty": "hard",
       "skill": "representations",
-      "prompt": "For positive functions f and g, lim x→∞ f(x)/g(x) = ∞. Which conclusion is best supported?",
+      "prompt": "For positive functions f and g, lim x→∞ f(x)/g(x) = ∞. Which of the following conclusions is best supported?",
       "choices": [
         "g(x) approaches 0 as x→∞.",
         "f and g grow at the same rate.",

@@ -7,7 +7,7 @@ export const bank = build("9.7", [
     "easy",
     "What are the rectangular coordinates of the polar point (4, π/6)?",
     [
-      ["(2, 2√3)", "Cosine goes with x, and sine goes with y."],
+      ["(2, 2√3)", "Cosine corresponds to x, and sine corresponds to y."],
       ["(2√3, 2)", null],
       ["(2√3, −2)", "The sine of π/6 is positive."],
       ["(4√3, 4)", "Multiply 4 by √3/2 and by 1/2."],
@@ -39,7 +39,7 @@ export const bank = build("9.7", [
     [
       ["(dr/dθ)cos θ − r sin θ", null],
       ["(dr/dθ)sin θ + r cos θ", "This is dy/dθ."],
-      ["−r sin θ", "This would be right only if r were constant."],
+      ["−r sin θ", "This would be correct only if r were constant."],
       ["(dr/dθ)(−sin θ)", "Use the product rule."],
     ],
     "B",
@@ -68,7 +68,7 @@ export const bank = build("9.7", [
     "What is the slope of the line tangent to the spiral r = 2θ at θ = π/2?",
     [
       ["2", "This is dr/dθ and also dy/dθ. Divide by dx/dθ."],
-      ["−π/2", "This is upside down."],
+      ["−π/2", "This is inverted."],
       ["2/π", "Check the sign of dx/dθ."],
       ["−2/π", null],
     ],

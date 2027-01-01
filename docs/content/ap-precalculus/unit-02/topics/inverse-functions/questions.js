@@ -91,7 +91,7 @@ export const bank = {
         "f(−1) = f(1) = 2.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Look for two inputs with the same output.",
+      distinguisher: "Identify two inputs with the same output.",
     },
     {
       id: "precalculus-2-8-q05",
@@ -194,13 +194,13 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-8"],
       choiceExplanations: [
         "Reflecting over the x-axis gives the graph of −f(x).",
-        "Reflecting over y = x swaps the coordinates.",
+        "Reflecting over y = x interchanges the coordinates.",
         "Reflecting over the y-axis gives the graph of f(−x).",
         "A rotation about the origin gives the graph of −f(−x).",
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Inverse means swapped coordinates, which is a reflection over y = x.",
+        "Inverse means interchanged coordinates, which is a reflection over y = x.",
     },
     {
       id: "precalculus-2-8-q09",
@@ -231,7 +231,7 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "A taxi fare is F(m) = 3.50 + 2.25m dollars for m miles, where 0 ≤ m ≤ 40. The inverse F⁻¹ gives the number of miles for a fare. Which statement about F⁻¹ is true?",
+        "A taxi fare is F(m) = 3.50 + 2.25m dollars for m miles, where 0 ≤ m ≤ 40. The inverse F⁻¹ gives the number of miles for a fare. Which of the following statements about F⁻¹ is true?",
       choices: [
         "F⁻¹(f) = (f − 3.50)/2.25, and it applies only for fares 3.50 ≤ f ≤ 93.50.",
         "F⁻¹(f) = (f − 3.50)/2.25, and it applies for every real fare f.",
@@ -244,7 +244,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-8"],
       choiceExplanations: [
         "Correct formula, and the domain of F⁻¹ is the range of F.",
-        "The formula is right, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
+        "The formula is correct, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
         "This is F itself, and 0 ≤ f ≤ 40 is the domain of F, not of F⁻¹.",
         "Subtract 3.50 before dividing by 2.25.",
       ],

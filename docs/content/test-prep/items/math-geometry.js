@@ -56,7 +56,7 @@ export const items = [
     answer: "D",
     nearMiss: "A",
     explanation:
-      "Corresponding sides share one scale factor: ST / PQ = 10 / 6 = 5/3. So TU = QR × 5/3 = 7 × 5/3 = 35/3.",
+      "Corresponding sides share one scale factor: ST / PQ = 10 / 6 = 5/3. Therefore, TU = QR × 5/3 = 7 × 5/3 = 35/3.",
     rationales: {
       A: "This adds the difference ST − PQ = 4 to QR, but similar triangles scale by multiplying, not adding.",
       B: "This uses the scale factor upside down, multiplying 7 by 6/10.",
@@ -147,7 +147,7 @@ export const items = [
     stem: "In a right triangle, one acute angle measures x°, and sin(x°) = 0.6. What is the value of cos((90 − x)°)?",
     acceptedAnswers: ["3/5", "0.6", ".6"],
     explanation:
-      "The two acute angles of a right triangle are complementary, and the sine of one equals the cosine of the other. So cos((90 − x)°) = sin(x°) = 0.6.",
+      "The two acute angles of a right triangle are complementary, and the sine of one equals the cosine of the other. Therefore, cos((90 − x)°) = sin(x°) = 0.6.",
     verification: { kind: "value", compute: "R(6, 10)" },
   },
   {
@@ -230,7 +230,7 @@ export const items = [
     answer: "A",
     nearMiss: "C",
     explanation:
-      "The arc is 72/360 = 1/5 of the circumference, 2π(10) = 20π. So the arc length is 20π / 5 = 4π.",
+      "The arc is 72/360 = 1/5 of the circumference, 2π(10) = 20π. Therefore, the arc length is 20π / 5 = 4π.",
     rationales: {
       B: "This is the whole circumference, not the fraction cut off by the angle.",
       C: "This uses πr instead of 2πr for the circumference.",

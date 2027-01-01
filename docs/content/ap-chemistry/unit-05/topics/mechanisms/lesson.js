@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.7", {
-  summary: "The balanced equation is the headline. The mechanism is the story.",
+  summary:
+    "How a series of elementary steps forms a mechanism consistent with the overall equation.",
   minutes: 6,
   learningGoals: ["5.7.A Identify the components of a reaction mechanism."],
   bigIdea: "The steps of a mechanism must add up to the overall equation.",

@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("2.1", {
   summary:
-    "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles.",
+    "The structure and function of the organelles, traced through the synthesis and secretion of a protein.",
   minutes: 8,
   learningGoals: [
     "2.1.A Explain how the structure and function of subcellular components and organelles contribute to the function of cells.",

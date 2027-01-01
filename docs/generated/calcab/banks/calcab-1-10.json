@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -244,10 +244,10 @@
     "title": "Exploring Types of Discontinuities",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "The three ways a graph can break: a hole, a jump, or a vertical asymptote."
+    "summary": "The types of discontinuity: removable, jump, and infinite."
   },
   "framework": null,
-  "contentRevision": "3029f96ad93fb45a",
+  "contentRevision": "c1eefa9f2c0b7a96",
   "questions": [
     {
       "id": "calcab-1-10-q01",
@@ -266,7 +266,7 @@
       "explanation": "The two-sided limit is 1, but f(−2) = 5, so the discontinuity is removable.",
       "choiceExplanations": [
         "Both sides approach the same height, 1.",
-        "The values stay close to 1 near x = −2.",
+        "The values remain close to 1 near x = −2.",
         "The two-sided limit is 1, but f(−2) = 5, so the discontinuity is removable.",
         "f(−2) = 5 does not equal the limit, 1."
       ],
@@ -503,7 +503,7 @@
       "concept": "three-types",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "lim x→2⁻ h(x) = 6, lim x→2⁺ h(x) = 6, and h(2) = −6. Which statement is true?",
+      "prompt": "lim x→2⁻ h(x) = 6, lim x→2⁺ h(x) = 6, and h(2) = −6. Which of the following statements is true?",
       "choices": [
         "h has a jump discontinuity at x = 2",
         "h is continuous at x = 2",
@@ -593,7 +593,7 @@
       "concept": "three-types",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "Which statement is true of every removable discontinuity at x = c?",
+      "prompt": "Which of the following statements is true of every removable discontinuity at x = c?",
       "choices": [
         "f(c) is undefined.",
         "lim x→c f(x) exists.",

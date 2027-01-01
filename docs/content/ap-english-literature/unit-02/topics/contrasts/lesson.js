@@ -1,7 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary: "Find the place where the poem turns. The meaning is usually waiting there.",
+  summary: "How to identify a shift in a poem and explain its contribution to meaning.",
   minutes: 8,
   learningGoals: ["3.D (STR-1) Explain the function of contrasts within a text."],
   bigIdea:

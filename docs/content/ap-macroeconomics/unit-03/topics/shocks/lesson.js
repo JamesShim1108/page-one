@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary: "One event, one shift, and three answers: output, jobs, and prices.",
+  summary:
+    "How shifts in aggregate demand and supply affect output, employment, and the price level.",
   minutes: 10,
   learningGoals: [
     "MOD-2.H Explain how the economy responds in the short run to a shock to AD or SRAS.",
