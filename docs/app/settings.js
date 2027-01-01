@@ -88,7 +88,7 @@ export function settingsPage({
             resetButton(
               `course:${course.id}`,
               course.shortTitle,
-              "Delete quiz attempts, drafts, and term progress for this course.",
+              `Delete quiz attempts, drafts, ${course.book ? "term progress, and your book" : "and term progress"} for this course.`,
               records,
             ),
           )

@@ -9,6 +9,7 @@ import {
 } from "../ui.js";
 import { cover, coverArt, coverCaption, coverKind } from "../covers.js";
 import { HOME_QUESTIONS } from "../home-questions.js";
+import { bookStack, pagesLeft, thickCover } from "../book/cover.js";
 
 const isReady = (course) => course.status === "ready" && course.readyTopicCount > 0;
 const number = (value) => value.toLocaleString("en-US");
@@ -57,12 +58,20 @@ function courseSize(course) {
     .join(" · ");
 }
 
-function shelf(courses) {
+// A book that the student has started shows the pages that are left at its edge.
+const shelfNote = (course, book) =>
+  book?.started
+    ? pagesLeft(book.pages)
+    : isReady(course)
+      ? `${course.readyTopicCount} topics`
+      : "Coming soon";
+
+function shelf(courses, books) {
   return `<ul class="shelf">${listed(courses)
     .toSorted((a, b) => enrollmentRank(a) - enrollmentRank(b))
     .map(
       (course) =>
-        `<li><a href="#/course/${esc(course.id)}">${cover(course, esc(course.title))}<span class="shelf-note">${isReady(course) ? `${course.readyTopicCount} topics` : "Coming soon"}</span></a></li>`,
+        `<li><a href="#/course/${esc(course.id)}">${thickCover(cover(course, esc(course.title)), books.get(course.id))}<span class="shelf-note">${shelfNote(course, books.get(course.id))}</span></a></li>`,
     )
     .join("")}</ul>`;
 }
@@ -163,7 +172,18 @@ function satSection() {
   </section>`;
 }
 
-export function homePage({ courses }, recent = null) {
+// Checks wait for a certain day, so the home page says when some are ready.
+function booksDue(courses, books) {
+  return courses
+    .filter((course) => books.get(course.id)?.due)
+    .map((course) => {
+      const { due, pages } = books.get(course.id);
+      return `<p class="book-due"><span><strong>${esc(course.shortTitle)} book:</strong> ${pagesLeft(pages)}. ${due === 1 ? "One check is" : `${due} checks are`} ready today.</span>${link(`/book/${course.id}?view=check`, `Answer ${due === 1 ? "it" : "them"} ${arrow}`, "text-link")}</p>`;
+    })
+    .join("");
+}
+
+export function homePage({ courses }, recent = null, books = new Map()) {
   const work =
     recent && (Object.hasOwn(recent, "resume") || Object.hasOwn(recent, "items"))
       ? recent
@@ -203,7 +223,7 @@ export function homePage({ courses }, recent = null) {
     ${recentWorkSection(work)}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
       <div class="section-heading"><h2 id="courses-title">Courses</h2>${link("/courses", "Compare all courses", "text-link")}</div>
-      ${shelf(courses)}
+      ${booksDue(courses, books)}${shelf(courses, books)}
     </section>
     ${satSection()}
   </div>`;
@@ -288,7 +308,17 @@ function multipleChoiceRow(course, units) {
     <div><h3>Multiple-choice practice</h3><p>${count} four-choice sets by unit and by topic, each with a reason for every choice.</p></div></a></div>`;
 }
 
-export function coursePage({ course, units, exams = [] }) {
+function bookRow(course, book) {
+  if (!book) return "";
+  return `<a href="#/book/${esc(course.id)}" class="book-row">${bookStack(book)}
+    <span><strong>${pagesLeft(book.pages)}</strong> ${
+      book.started
+        ? `Your book started at ${book.startPages} pages. ${book.due ? `${book.due === 1 ? "One check is" : `${book.due} checks are`} ready today.` : "Continue reading."}`
+        : "All the reading in this course, as a book that gets shorter as you show that you know it."
+    }</span>${arrow}</a>`;
+}
+
+export function coursePage({ course, units, exams = [], book = null }) {
   const firstTopic = course.firstTopic;
   if (!units.length && course.emptyShell) {
     return `<div class="container">${breadcrumbs([["Courses", "/courses"], [course.shortTitle]])}
@@ -301,12 +331,13 @@ export function coursePage({ course, units, exams = [] }) {
     course.questionCount ? `${number(course.questionCount)} questions` : "",
   ].filter(Boolean);
   return `<div class="container">${breadcrumbs([["Courses", "/courses"], [course.shortTitle]])}
-    <header class="course-head">${cover(course, esc(course.shortTitle))}
+    <header class="course-head">${thickCover(cover(course, esc(course.shortTitle)), book)}
       <div><h1>${esc(course.title)}</h1><p class="course-head-text">${esc(course.description)}</p>
       <p class="course-head-facts">${facts.join(", ")}</p>
       ${firstTopic ? `<div class="actions">${link(`/topic/${firstTopic.id}`, `Start with ${esc(firstTopic.code)}, ${esc(firstTopic.title)}`, "btn")}</div>` : ""}
       ${coverCaption(course.id) ? `<p class="cover-caption">On the cover: ${esc(coverCaption(course.id))}</p>` : ""}</div>
     </header>
+    ${bookRow(course, book)}
     <h2 class="list-title">Units</h2>
     <ol class="unit-list">${units.map((unit) => unitRow(unit)).join("")}</ol>
     ${multipleChoiceRow(course, units)}

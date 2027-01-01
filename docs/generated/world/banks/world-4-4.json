@@ -1126,6 +1126,66 @@
       ],
       "skillLabel": "Contextualization",
       "skillCode": "4"
+    },
+    {
+      "id": "world-4-4-b1",
+      "topicId": "world-4-4",
+      "concept": "joint-stock-companies",
+      "difficulty": "Apply",
+      "skill": "developments",
+      "prompt": "In which way did the Dutch and English East India Companies act like governments?",
+      "choices": [
+        "They were owned by kings, who appointed every captain and sailor",
+        "They kept armies, built forts, and made treaties",
+        "They wrote the constitutions of England and the Dutch Republic",
+        "They banned all private trade within Europe and set prices in every port"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Their governments gave them these powers, which usually belong to a state.",
+      "sourceIds": [
+        "ced-topic-4-4"
+      ],
+      "choiceExplanations": [
+        "Private investors owned the shares, although governments granted the charters.",
+        "Their governments gave them these powers, which usually belong to a state.",
+        "The companies received their powers from their governments; they did not write their laws.",
+        "Their special rights applied to trade with Asia, not to all trade within Europe."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "The companies held powers that a state granted, but private shareholders owned them.",
+      "skillLabel": "Developments and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "world-4-4-b2",
+      "topicId": "world-4-4",
+      "concept": "spanish-conquests",
+      "difficulty": "Apply",
+      "skill": "connections",
+      "reasoning": "causation",
+      "prompt": "Which condition most helped Francisco Pizarro's forces conquer the Inca Empire in the 1530s?",
+      "choices": [
+        "A civil war had divided the Inca Empire",
+        "The Mexica had sent armies south to fight beside the Spanish",
+        "The Inca had never built roads or kept an organized army",
+        "The Inca had already agreed to become subjects of the Spanish crown"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Two brothers had just fought a civil war over the throne, which left the empire divided and less able to resist the Spanish.",
+      "sourceIds": [
+        "ced-topic-4-4"
+      ],
+      "choiceExplanations": [
+        "Two brothers had just fought a civil war over the throne, which left the empire divided and less able to resist the Spanish.",
+        "The Mexica had been defeated by 1521; the Spanish found other Indigenous allies in the Andes.",
+        "The Inca had a large road system and strong armies.",
+        "No such agreement existed; Spanish rule followed conquest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Indigenous allies mattered in both conquests, but the Mexica were not Pizarro's allies in Peru.",
+      "skillLabel": "Making connections",
+      "skillCode": "5",
+      "reasoningLabel": "Causation"
     }
   ],
   "quizzes": [

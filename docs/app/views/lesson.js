@@ -117,6 +117,7 @@ export function lessonPage(data, quizController) {
       <details class="reading-nav-disclosure" open><summary>On this page</summary><div class="reading-nav-links">${sections.map(([id, label]) => navLink(id, label)).join("")}</div></details>${entry()}
       ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions, untimed</p>` : ""}
       ${quiz && !offlineReading ? link(`/weak-spots?course=${encodeURIComponent(lesson.courseId)}&topic=${encodeURIComponent(lesson.id)}`, "Areas to improve in this topic", "text-link") : ""}
+      ${data.hasBook && !offlineReading ? link(`/book/${encodeURIComponent(lesson.courseId)}?topic=${encodeURIComponent(lesson.id)}`, "This topic in your book", "text-link") : ""}
       <details class="reading-settings-disclosure"><summary>Reading settings</summary>${readingSettingsPanel(data.readingPreferences, { compact: true })}</details>
       <p id="reading-position-status" class="muted" role="status" aria-live="polite"></p>
     </aside>

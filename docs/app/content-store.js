@@ -88,22 +88,26 @@ export function createContentStore({ fetchJson = readJson } = {}) {
     if (type === "test-kinds") return testKindsPage(id);
     if (type === "test-practice") return testPracticePage(id);
     // Course IDs have no hyphens; content IDs begin with the owning course ID.
-    const courseId = type === "course" ? id : id?.split("-")[0];
+    const courseId = ["course", "book"].includes(type) ? id : id?.split("-")[0];
     const course = courses.find((item) => item.id === courseId);
     if (!course) return null;
     if (type === "course" || (type === "mcq" && id === courseId))
       return load(course.indexPath);
+    // The book of a course: the size of every section, and the questions that fold it.
+    if (type === "book")
+      return course.book ? { course, book: await load(course.book.path) } : null;
     const routes = await load(course.routesPath);
     const path = routes[type === "results" ? "quiz" : type]?.[id];
     if (!path) return null;
     const data = await load(path);
     if (type === "topic") {
+      const hasBook = Boolean(course.book);
       try {
-        return { ...data, bank: await load(data.bankPath) };
+        return { ...data, hasBook, bank: await load(data.bankPath) };
       } catch (error) {
         // A lesson remains useful when its optional practice bank is temporarily
         // unavailable. Required quiz routes still fail as a whole below.
-        return { ...data, bank: null, optionalBankError: error };
+        return { ...data, hasBook, bank: null, optionalBankError: error };
       }
     }
     if (type === "quiz" || type === "results") {

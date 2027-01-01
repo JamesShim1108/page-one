@@ -361,6 +361,35 @@ export const bank = {
       stimulusId: "original-new-empires",
       stimulusBlocks: [excerpts.originalNewEmpires],
     },
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-6-2-b1",
+      topicId: "world-6-2",
+      concept: "existing-colonies",
+      difficulty: "Apply",
+      skill: "connections",
+      reasoning: "comparison",
+      prompt: "How did Australia and New Zealand differ from British India in the 1800s?",
+      choices: [
+        "Large numbers of British settlers took land there to live on",
+        "The East India Company governed them until the British Crown took over in 1858",
+        "The Dutch forced farmers there to grow crops for export",
+        "Indigenous peoples there kept control of nearly all of their land",
+      ],
+      correctAnswer: 0,
+      explanation:
+        "In settler colonies, newcomers took Indigenous land; in India, a small number of British officials ruled a large population.",
+      sourceIds: ["ced-topic-6-2"],
+      choiceExplanations: [
+        "In settler colonies, newcomers took Indigenous land; in India, a small number of British officials ruled a large population.",
+        "This describes India.",
+        "This describes Indonesia under the Netherlands.",
+        "British settlers took much of the land from Indigenous peoples.",
+      ],
+      nearMissIndex: 1,
+      distinguisher:
+        "All three were under British rule, but the East India Company and the change of 1858 belong to India.",
+    },
   ],
   quizzes: [
     {

@@ -202,6 +202,7 @@ function scopeMatches(record, scope) {
         "attempt",
         "attempt-summary",
         "attempt-annotation",
+        "book-answers",
         "conflict-copy",
         "draft-checkpoint",
         "imported-archive",

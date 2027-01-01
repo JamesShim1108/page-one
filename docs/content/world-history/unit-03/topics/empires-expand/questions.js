@@ -805,6 +805,34 @@ export const bank = {
       stimulusBlocks: [excerpts.m3Mehmed],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-3-1-b1",
+      topicId: "world-3-1",
+      concept: "qing-expansion",
+      difficulty: "Apply",
+      skill: "developments",
+
+      prompt: "The Manchu banners helped the Qing dynasty mainly by",
+      choices: [
+        "choosing officials through examinations on Confucian texts",
+        "collecting a special tax from people who were not Muslim",
+        "organizing Manchu society for war",
+        "taking Christian boys to train as salaried infantry",
+      ],
+      correctAnswer: 2,
+      explanation:
+        "Manchu society was organized into military banners, which made conquest possible.",
+      sourceIds: ["ced-topic-3-1"],
+      choiceExplanations: [
+        "The Qing did keep the civil service examinations, but those were separate from the military banners.",
+        "The jizya was a tax on non-Muslims in Muslim empires, not part of the banner system.",
+        "Manchu society was organized into military banners, which made conquest possible.",
+        "That describes the Ottoman devshirme and the Janissaries.",
+      ],
+      nearMissIndex: 0,
+      distinguisher: "Banners were military units; examinations chose civil officials.",
+    },
   ],
   quizzes: [
     {

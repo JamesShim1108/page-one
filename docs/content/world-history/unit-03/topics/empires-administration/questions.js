@@ -886,6 +886,34 @@ export const bank = {
       stimulusBlocks: [excerpts.m3Architecture],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-3-2-b1",
+      topicId: "world-3-2",
+      concept: "art-architecture",
+      difficulty: "Core",
+      skill: "developments",
+
+      prompt: "Which building is correctly matched with the ruler for whom it was built?",
+      choices: [
+        "Taj Mahal: Akbar of the Mughal Empire",
+        "Süleymaniye Mosque: Suleiman I of the Ottoman Empire",
+        "Palace of Versailles: Philip II of Spain",
+        "Temple of the Sun at Cusco: Moctezuma II of the Mexica Empire",
+      ],
+      correctAnswer: 1,
+      explanation: "The architect Sinan designed this mosque for Suleiman I.",
+      sourceIds: ["ced-topic-3-2"],
+      choiceExplanations: [
+        "The Taj Mahal is Mughal, but Shah Jahan built it as a tomb for his wife.",
+        "The architect Sinan designed this mosque for Suleiman I.",
+        "Louis XIV of France moved his court to Versailles in 1682.",
+        "Cusco was the Inca capital, so its Temple of the Sun was not a Mexica building.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "The empire is right, but the ruler is wrong: Shah Jahan, not Akbar, built the Taj Mahal.",
+    },
   ],
   quizzes: [
     {

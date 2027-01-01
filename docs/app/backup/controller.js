@@ -40,7 +40,7 @@ export async function createBackupController({
   const state = {
     courses,
     records: [...records],
-    categories: ["attempts", "writing", "terms", "reading"],
+    categories: ["attempts", "writing", "terms", "books", "reading"],
     courseIds: courses.map((course) => course.id),
     availableCourseIds: [],
     courseLabels: {},

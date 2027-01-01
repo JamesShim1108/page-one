@@ -1,3 +1,4 @@
+import { BOOK_RECORD_KIND, joinAnswers } from "../book/engine.js";
 import { validateRecord } from "../storage/adapter.js";
 
 export const BACKUP_FORMAT = "page-one-study-data";
@@ -11,6 +12,7 @@ export const BACKUP_CATEGORIES = Object.freeze([
   "writing",
   "checkpoints",
   "terms",
+  "books",
   "reading",
   "preferences",
 ]);
@@ -20,6 +22,7 @@ export const CATEGORY_LABELS = Object.freeze({
   writing: "Writing drafts and recovery copies",
   checkpoints: "Earlier writing checkpoints",
   terms: "Terms progress and notes",
+  books: "Course books and margin notes",
   reading: "Reading marks and positions",
   preferences: "Reading preferences",
 });
@@ -29,6 +32,7 @@ const CATEGORY_KINDS = Object.freeze({
   writing: ["writing-draft", "writing-recovery"],
   checkpoints: ["draft-checkpoint"],
   terms: ["terms-progress", "terms-note"],
+  books: [BOOK_RECORD_KIND],
   reading: ["reading-mark", "reading-position"],
   preferences: ["preferences"],
 });
@@ -211,6 +215,7 @@ const PAYLOAD_FIELDS = Object.freeze({
     "setRevision",
     "cardTextHash",
   ],
+  [BOOK_RECORD_KIND]: ["schemaVersion", "courseId", "answers"],
   "reading-mark": [
     "schemaVersion",
     "pageId",
@@ -723,6 +728,20 @@ export function planImport(
       }
       records.push(incomingRecord);
       details.push({ key, action: "import" });
+      continue;
+    }
+    // Two copies of a book are two lists of answers, so keeping both means joining them.
+    if (conflictStrategy !== "replace" && source.kind === BOOK_RECORD_KIND) {
+      incomingRecord.payload = {
+        ...incomingRecord.payload,
+        answers: joinAnswers(
+          current.payload?.answers || [],
+          incomingRecord.payload.answers || [],
+        ),
+      };
+      records.push(incomingRecord);
+      removeRecords.push(current);
+      details.push({ key, action: "keep-both", remappedId: source.recordId });
       continue;
     }
     if (

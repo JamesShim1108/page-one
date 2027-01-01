@@ -546,6 +546,35 @@ export const bank = {
       stimulusBlocks: [excerpts.m2Haiti],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-5-2-b1",
+      topicId: "world-5-2",
+      concept: "atlantic-revolutions",
+      difficulty: "Core",
+      skill: "developments",
+
+      prompt:
+        "How did Olympe de Gouges respond to the Declaration of the Rights of Man and of the Citizen?",
+      choices: [
+        "She helped the National Assembly write it and defended it as complete",
+        "She argued that only the king of France could grant rights to his subjects",
+        "She wrote a declaration that claimed rights for women",
+        "She wrote a pamphlet that urged American colonists to leave the British Empire",
+      ],
+      correctAnswer: 2,
+      explanation: "In 1791, she answered with a declaration of the rights of women.",
+      sourceIds: ["ced-topic-5-2"],
+      choiceExplanations: [
+        "She did write about rights during the Revolution, but she challenged this declaration for leaving women out.",
+        "She used the language of natural rights, not of royal grants.",
+        "In 1791, she answered with a declaration of the rights of women.",
+        "Thomas Paine did this in Common Sense.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "She used the same ideas about rights to show that women had been left out.",
+    },
   ],
   quizzes: [
     {

@@ -598,6 +598,35 @@ export const bank = {
       stimulusBlocks: [excerpts.battutaMali],
     },
     // END unit-01 practice test
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-1-5-b1",
+      topicId: "world-1-5",
+      concept: "africa-culture",
+      difficulty: "Core",
+      skill: "developments",
+
+      prompt: "Which role did griots and griottes play in parts of West Africa?",
+      choices: [
+        "They wrote legal opinions in Arabic at the schools of Timbuktu",
+        "They kept the histories of rulers and families through performance",
+        "They led the camel caravans that carried gold and salt across the Sahara",
+        "They collected tribute from villages on behalf of the emperor of Mali",
+      ],
+      correctAnswer: 1,
+      explanation:
+        "Oral historians preserved genealogies and stories, and their performances could support a ruler's legitimacy.",
+      sourceIds: ["ced-topic-1-5"],
+      choiceExplanations: [
+        "Written scholarship did flourish in Muslim African communities, but griots worked through the spoken word.",
+        "Oral historians preserved genealogies and stories, and their performances could support a ruler's legitimacy.",
+        "Merchants and guides led caravans; griots were oral historians.",
+        "Griots could praise and advise rulers, but their role was to preserve memory, not to collect tribute.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "Ask whether the knowledge was written or spoken; griots passed it on by performing it.",
+    },
   ],
   quizzes: [
     {

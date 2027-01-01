@@ -1083,6 +1083,64 @@
       "skillLabel": "Contextualization",
       "skillCode": "4",
       "reasoningLabel": "Continuity and change"
+    },
+    {
+      "id": "world-4-5-b1",
+      "topicId": "world-4-5",
+      "concept": "silver-trade",
+      "difficulty": "Core",
+      "skill": "developments",
+      "prompt": "What did the Manila galleons mostly carry from Asia back to the Americas?",
+      "choices": [
+        "American silver",
+        "Beaver pelts",
+        "Enslaved West Africans",
+        "Chinese silk and porcelain"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Silver from the Americas paid for Chinese goods, which the galleons carried back across the Pacific.",
+      "sourceIds": [
+        "ced-topic-4-5"
+      ],
+      "choiceExplanations": [
+        "Silver traveled the other way, from the Americas to Manila and on to China.",
+        "Pelts came from the northern Atlantic fur trade.",
+        "That forced migration crossed the Atlantic, not the Pacific from Manila.",
+        "Silver from the Americas paid for Chinese goods, which the galleons carried back across the Pacific."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Follow each cargo: silver went to Asia, and Chinese goods came back.",
+      "skillLabel": "Developments and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "world-4-5-b2",
+      "topicId": "world-4-5",
+      "concept": "trade-restrictions",
+      "difficulty": "Core",
+      "skill": "developments",
+      "prompt": "Which policy toward European merchants had the Qing adopted by the late 1750s?",
+      "choices": [
+        "They let only the Dutch trade, and only at Nagasaki",
+        "They limited European merchants to the port of Canton",
+        "They opened every port on the coast to European merchants",
+        "They ended all trade with Europe and expelled every foreign merchant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "From 1757, the Qing limited European sea trade to one port, where the state could control it.",
+      "sourceIds": [
+        "ced-topic-4-5"
+      ],
+      "choiceExplanations": [
+        "This was the policy of Tokugawa Japan.",
+        "From 1757, the Qing limited European sea trade to one port, where the state could control it.",
+        "Qing policy narrowed European access; it did not widen it.",
+        "Trade continued, but under state control."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Both states limited trade: Japan at Nagasaki, and the Qing at Canton.",
+      "skillLabel": "Developments and processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

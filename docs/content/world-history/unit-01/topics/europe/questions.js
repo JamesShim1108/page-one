@@ -740,6 +740,36 @@ export const bank = {
       stimulusBlocks: [excerpts.m1Europe],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-1-6-b1",
+      topicId: "world-1-6",
+      concept: "europe-exchange",
+      difficulty: "Apply",
+      skill: "connections",
+      reasoning: "causation",
+      prompt:
+        "Which contact most helped scholars in medieval Europe recover works of classical Greek thought?",
+      choices: [
+        "Mongol rulers who sent Greek manuscripts west along the Silk Roads",
+        "The arrival of printed books from presses in the German states",
+        "Crusaders who brought complete libraries home from Jerusalem",
+        "Exchange with the Mediterranean world, including Arabic translations",
+      ],
+      correctAnswer: 3,
+      explanation:
+        "Greek and Arabic texts moved through the Mediterranean, even while Christians and Muslims fought elsewhere.",
+      sourceIds: ["ced-topic-1-6"],
+      choiceExplanations: [
+        "The Silk Roads carried goods and ideas, but Greek works reached these scholars mainly through the Mediterranean world.",
+        "Printing with movable type spread in Europe only after about 1450, long after this recovery began.",
+        "Translators in places such as Spain and Sicily, not captured libraries, supplied most of these texts.",
+        "Greek and Arabic texts moved through the Mediterranean, even while Christians and Muslims fought elsewhere.",
+      ],
+      nearMissIndex: 1,
+      distinguisher:
+        "Printing later spread these works widely, but scholars already had them through Mediterranean exchange.",
+    },
   ],
   quizzes: [
     {

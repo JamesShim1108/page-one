@@ -804,6 +804,36 @@ export const bank = {
       stimulusBlocks: [excerpts.m1Monsoon],
     },
     // END mock exam questions
+    // Extra checks for the shrinking book. No quiz lists them.
+    {
+      id: "world-2-3-b1",
+      topicId: "world-2-3",
+      concept: "ports-products",
+      difficulty: "Apply",
+      skill: "connections",
+      reasoning: "causation",
+      prompt:
+        "Which reason best explains why ports such as Calicut, Malacca, and Kilwa became important in Indian Ocean trade?",
+      choices: [
+        "Each one produced most of the spices sold in the region",
+        "They linked sea routes and offered merchants services",
+        "They were provinces of a single empire that ruled the whole ocean",
+        "They kept out foreign merchants so that local traders could control all sales",
+      ],
+      correctAnswer: 1,
+      explanation:
+        "Location, harbors, and services for traders let these ports connect producers with distant buyers.",
+      sourceIds: ["ced-topic-2-3"],
+      choiceExplanations: [
+        "Some ports did sell spices, but their role was to link routes and merchants, not to grow the goods themselves.",
+        "Location, harbors, and services for traders let these ports connect producers with distant buyers.",
+        "No one empire ruled the Indian Ocean; these ports had separate governments.",
+        "These ports grew because they welcomed merchants from many places.",
+      ],
+      nearMissIndex: 0,
+      distinguisher:
+        "A port can be rich in a good that it does not produce; its strength is the connection.",
+    },
   ],
   quizzes: [
     {
